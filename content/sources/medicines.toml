@@ -1,0 +1,533 @@
+# Nguồn cho trang thuốc và thực phẩm bảo vệ sức khỏe. Mọi id bắt đầu bằng "th-".
+# Sources for medicines and supplements. Every id starts with "th-".
+# Chỉ ghi các trang đã mở và đọc ngày 2026-12-19. Chuyên luận thuốc MedlinePlus (ASHP)
+# có bản quyền: chỉ trích dẫn và diễn đạt lại, không chép.
+
+# ---------- Việt Nam: văn bản pháp luật và cơ quan y tế ----------
+
+[[source]]
+id = "th-tt07-2017"
+title = "Thông tư 07/2017/TT-BYT ban hành Danh mục thuốc không kê đơn"
+publisher = "Bộ Y tế (bản đăng trên Luật Minh Khuê)"
+url = "https://luatminhkhue.vn/van-ban/thong-tu-07-2017-tt-byt.aspx"
+date = "2017-05-03"
+accessed = "2026-12-19"
+kind = "law"
+note = "Văn bản cũ, chỉ dùng để tra cứu. Phần nội dung về thuốc hóa dược, sinh phẩm, thuốc dược liệu hết hiệu lực từ 01/07/2025 theo Điều 52 khoản 2 Thông tư 12/2025/TT-BYT; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Số dòng ghi trong trang thuốc là số thứ tự trong Phụ lục I của danh mục năm 2017. Đối chiếu nhãn sản phẩm."
+
+[[source]]
+id = "th-tt12-2025"
+title = "Thông tư 12/2025/TT-BYT quy định việc đăng ký lưu hành thuốc, nguyên liệu làm thuốc, Điều 52 (Hiệu lực thi hành)"
+publisher = "Bộ Y tế (bản đăng trên LawPlayer)"
+url = "https://lawplayer.com/vn/article/vn-vbpl-177797/e0052"
+date = "2025-05-16"
+accessed = "2026-12-19"
+kind = "law"
+note = "Điều 52 khoản 1: hiệu lực từ 01/07/2025. Khoản 2: nội dung về thuốc hóa dược, sinh phẩm, thuốc dược liệu trong Thông tư 07/2017/TT-BYT (danh mục thuốc không kê đơn) hết hiệu lực từ ngày đó."
+
+[[source]]
+id = "th-tt07-2017-tvpl"
+title = "Thông tư 07/2017/TT-BYT Danh mục thuốc không kê đơn (bản trên Thư Viện Pháp Luật)"
+publisher = "Bộ Y tế (bản đăng trên Thư Viện Pháp Luật)"
+url = "https://thuvienphapluat.vn/van-ban/the-thao-y-te/thong-tu-07-2017-tt-byt-danh-muc-thuoc-khong-ke-don-331815.aspx"
+date = "2017-05-03"
+accessed = "2026-12-19"
+kind = "law"
+note = "Bản đọc được đến dòng 168; dùng để đối chiếu các dòng 1 đến 168."
+
+[[source]]
+id = "th-byt-amr-2025"
+title = "Nội dung cung cấp báo chí: Tuần lễ Thế giới nâng cao nhận thức về kháng thuốc 18-24/11/2025"
+publisher = "Bộ Y tế, Bộ Nông nghiệp và Môi trường, WHO (Cục Quản lý Khám, chữa bệnh đăng tải)"
+url = "https://kcb.vn/upload/2005611/20251125/0__Thong_tin_cung_cap_bao_chi_VN_869ed.pdf"
+date = "2025-11-24"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-who-vn-amr-2023"
+title = "Mỗi chúng ta đều có bổn phận ngăn chặn kháng thuốc tại Việt Nam"
+publisher = "WHO Việt Nam (thông cáo chung với Bộ Y tế)"
+url = "https://www.who.int/vietnam/vi/news/detail/20-11-2023-everyone-has-a-responsibility-to-prevent-antimicrobial-resistance-in-viet-nam"
+date = "2023-11-20"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-vdd-unicef-me-2019"
+title = "Dinh dưỡng bà mẹ Việt Nam 2019 (Maternal Nutrition Brief và Profile)"
+publisher = "UNICEF, đăng trên Cổng thông tin Viện Dinh dưỡng"
+url = "https://viendinhduong.vn/storage/app/uploads/public/2026/01/07/dd_ba_me_va_tre_em_2019_va_khung_hanh_dong_ninun110.pdf"
+date = "2019"
+accessed = "2026-12-19"
+kind = "official"
+note = "Tài liệu do UNICEF soạn, Viện Dinh dưỡng đăng lại; không ghi liều."
+
+# ---------- WHO và cơ quan quản lý nước ngoài ----------
+
+[[source]]
+id = "th-who-diarrhoea"
+title = "Diarrhoeal disease (fact sheet)"
+publisher = "Tổ chức Y tế Thế giới (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+date = "2024-03-07"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-who-ifa-pregnancy"
+title = "Daily iron and folic acid supplementation during pregnancy (eLENA)"
+publisher = "Tổ chức Y tế Thế giới (WHO)"
+url = "https://www.who.int/tools/elena/interventions/daily-iron-pregnancy"
+date = "2024-07-26"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-ansm-argile-2019"
+title = "Médicaments à base d'argile dans le traitement symptomatique de la diarrhée aiguë chez l'enfant"
+publisher = "ANSM (Cơ quan quản lý dược phẩm Pháp)"
+url = "https://ansm.sante.fr/actualites/medicaments-a-base-dargile-dans-le-traitement-symptomatique-de-la-diarrhee-aigue-chez-lenfant"
+date = "2019-02-28 (cập nhật 2021-03-16)"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-fda-neti"
+title = "Is Rinsing Your Sinuses With Neti Pots Safe?"
+publisher = "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA)"
+url = "https://www.fda.gov/consumers/consumer-updates/rinsing-your-sinuses-neti-pots-safe"
+date = "2025-04-28"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-fda-bluegreen"
+title = "Blue-Green Algae Products and Microcystins"
+publisher = "Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA)"
+url = "https://www.fda.gov/food/natural-toxins-food/blue-green-algae-products-and-microcystins"
+date = "2024-03-05"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "th-uspstf-ab"
+title = "A and B Recommendations"
+publisher = "U.S. Preventive Services Task Force (USPSTF)"
+url = "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+date = "2023-08"
+accessed = "2026-12-19"
+kind = "official"
+note = "Dòng acid folic (mức A, ban hành 08/2023): người dự định hoặc có thể mang thai dùng mỗi ngày viên bổ sung có 0,4 đến 0,8 mg (400 đến 800 µg) acid folic."
+
+[[source]]
+id = "th-uspstf-2022"
+title = "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: Preventive Medication"
+publisher = "U.S. Preventive Services Task Force (USPSTF)"
+url = "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication"
+date = "2022-06-21"
+accessed = "2026-12-19"
+kind = "official"
+note = "Áp dụng cho người lớn không mang thai, không có thiếu hụt dinh dưỡng đã biết."
+
+[[source]]
+id = "th-nei-areds2"
+title = "AREDS 2 Supplements for Age-Related Macular Degeneration (AMD)"
+publisher = "National Eye Institute (NIH, Hoa Kỳ)"
+url = "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration/nutritional-supplements-age-related-macular-degeneration"
+date = "2021-06-22"
+accessed = "2026-12-19"
+kind = "official"
+
+# ---------- MedlinePlus (NLM, Hoa Kỳ): chuyên luận thuốc, chỉ trích dẫn ----------
+
+[[source]]
+id = "th-mp-acetaminophen"
+title = "Acetaminophen: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a681004.html"
+date = "2025-10-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-ibuprofen"
+title = "Ibuprofen: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682159.html"
+date = "2023-09-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-aspirin"
+title = "Aspirin: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682878.html"
+date = "2025-11-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-loratadine"
+title = "Loratadine: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a697038.html"
+date = "2026-03-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-cetirizine"
+title = "Cetirizine: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a623043.html"
+date = "2026-04-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-chlorpheniramine"
+title = "Chlorpheniramine: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682543.html"
+date = "2026-03-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-omeprazole"
+title = "Omeprazole: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a693050.html"
+date = "2023-11-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-antacid"
+title = "Aluminum Hydroxide and Magnesium Hydroxide: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a601013.html"
+date = "2026-11-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-loperamide"
+title = "Loperamide: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682280.html"
+date = "2026-11-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-dextromethorphan"
+title = "Dextromethorphan: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682492.html"
+date = "2022-01-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-mupirocin"
+title = "Mupirocin Topical: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a688004.html"
+date = "2017-12-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-hydrocortisone-topical"
+title = "Hydrocortisone Topical: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a682793.html"
+date = "2018-01-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-conjunctivitis"
+title = "Conjunctivitis or pink eye: MedlinePlus Medical Encyclopedia"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ); nội dung A.D.A.M."
+url = "https://medlineplus.gov/ency/article/001010.htm"
+date = "2024-07-09"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-amlodipine"
+title = "Amlodipine: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a692044.html"
+date = "2025-09-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-metformin"
+title = "Metformin: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a696005.html"
+date = "2026-10-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-atorvastatin"
+title = "Atorvastatin: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a600045.html"
+date = "2026-02-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-losartan"
+title = "Losartan: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a695008.html"
+date = "2018-02-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-amoxicillin"
+title = "Amoxicillin: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a685001.html"
+date = "2026-05-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mp-prednisolone"
+title = "Prednisolone: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (Hoa Kỳ)"
+url = "https://medlineplus.gov/druginfo/meds/a615042.html"
+date = "2015-10-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+# ---------- Tài liệu tham khảo khác về thuốc ----------
+
+[[source]]
+id = "th-vidal-acetylcysteine"
+title = "Acétylcystéine: substance active (VIDAL)"
+publisher = "VIDAL (Pháp)"
+url = "https://www.vidal.fr/substances/148/acetylcysteine/"
+date = "2024-11-04 (chuyên luận dạng gói uống)"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-emc-acetylcysteine-inj"
+title = "Acetylcysteine 200mg/ml Injection: Patient Information Leaflet"
+publisher = "electronic medicines compendium (emc, Vương quốc Anh)"
+url = "https://www.medicines.org.uk/emc/product/3447/pil"
+date = "2019-12"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-msf-povidone"
+title = "Povidone iodine 10%, aqueous solution (Essential drugs)"
+publisher = "Médecins Sans Frontières (MSF)"
+url = "https://medicalguidelines.msf.org/en/viewport/EssDr/english/povidone-iodine-polyvidone-iodine-pvi-aqueous-solution-16687962.html"
+date = "2026-01"
+accessed = "2026-12-19"
+kind = "reference"
+
+# ---------- Thực phẩm bổ sung: NIH ODS, NCCIH và tài liệu khác ----------
+
+[[source]]
+id = "th-ods-mvm"
+title = "Multivitamin/mineral Supplements: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/MVMS-Consumer/"
+date = "2024-02-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-vitc"
+title = "Vitamin C: Fact Sheet for Consumers (PDF)"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/pdf/factsheets/vitaminc-Consumer.pdf"
+date = "2019-12-10"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-vitd"
+title = "Vitamin D: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+date = "2022-11-08"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-calcium"
+title = "Calcium: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+date = "2023-09-14"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-iron"
+title = "Iron: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Iron-Consumer/"
+date = "không ghi ngày"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-folate"
+title = "Folate: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+date = "2022-11-01"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-zinc"
+title = "Zinc: Fact Sheet for Health Professionals"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/zinc-healthprofessional/"
+date = "2026-01-06"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-magnesium"
+title = "Magnesium: Fact Sheet for Consumers (PDF)"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/pdf/factsheets/Magnesium-Consumer.pdf"
+date = "2020-03-24"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-b12"
+title = "Vitamin B12: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/"
+date = "2023-12-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-b6"
+title = "Vitamin B6: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminB6-Consumer/"
+date = "2023-06-16"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-ods-omega3"
+title = "Omega-3 Fatty Acids: Fact Sheet for Consumers"
+publisher = "Office of Dietary Supplements, NIH (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+date = "2022-07-18"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-cochrane-omega3"
+title = "Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease (CD003177)"
+publisher = "Cochrane Database of Systematic Reviews (tóm tắt trên PubMed)"
+url = "https://pubmed.ncbi.nlm.nih.gov/32114706/"
+date = "2020-02-29"
+accessed = "2026-12-19"
+kind = "research"
+
+[[source]]
+id = "th-nccih-probiotics"
+title = "Probiotics: Usefulness and Safety"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
+date = "2019-08"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-nccih-glucosamine"
+title = "Glucosamine and Chondroitin for Osteoarthritis: What You Need To Know"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know"
+date = "2023-10"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-nccih-ginkgo"
+title = "Ginkgo: Usefulness and Safety"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/ginkgo"
+date = "2025-02"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-nccih-ginseng"
+title = "Asian Ginseng: Usefulness and Safety"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/asian-ginseng"
+date = "2025-02"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-nccih-melatonin"
+title = "Melatonin: What You Need To Know"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"
+date = "2024-05"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-msd-melatonin"
+title = "Melatonin (Cẩm nang MSD, bản tiếng Việt cho chuyên gia)"
+publisher = "Cẩm nang MSD (MSD Manuals)"
+url = "https://www.msdmanuals.com/vi/professional/đối-tượng-đặc-biệt/dinh-dưỡng-bổ-sung/melatonin"
+date = "2025-07"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mskcc-cordyceps"
+title = "Cordyceps (About Herbs)"
+publisher = "Memorial Sloan Kettering Cancer Center (Hoa Kỳ)"
+url = "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cordyceps"
+date = "2023-01-18"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-mskcc-bluegreen"
+title = "Blue-green Algae (About Herbs)"
+publisher = "Memorial Sloan Kettering Cancer Center (Hoa Kỳ)"
+url = "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/blue-green-algae"
+date = "2025-05-23"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "th-harvard-collagen"
+title = "Collagen (The Nutrition Source)"
+publisher = "Harvard T.H. Chan School of Public Health"
+url = "https://nutritionsource.hsph.harvard.edu/collagen/"
+date = "2021-05-26 (sửa 2024-11-07)"
+accessed = "2026-12-19"
+kind = "reference"

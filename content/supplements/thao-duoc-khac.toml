@@ -1,0 +1,226 @@
+# Thực phẩm bảo vệ sức khỏe khác: men vi sinh, khớp, mắt, thảo dược, giấc ngủ.
+# Không hứa hẹn tác dụng; không ghi liều dùng.
+
+[[supplement]]
+slug = "probiotic"
+name = "Men vi sinh (probiotic)"
+name_en = "Probiotics"
+aliases = ["men vi sinh", "lợi khuẩn", "probiotic", "Lactobacillus", "Bifidobacterium"]
+nutrient = ""
+evidence = "moderate"
+summary = "Vi sinh vật sống uống vào với mong muốn có lợi cho sức khỏe. Có bằng chứng ở mức trung bình rằng một số chủng giảm tiêu chảy khi dùng kháng sinh, nhưng tác dụng khác nhau theo từng chủng và chưa rõ loại nào, lượng bao nhiêu, ai được lợi."
+may_help = [
+  "Người đang dùng kháng sinh: có thể giảm nguy cơ tiêu chảy do kháng sinh và nhiễm Clostridioides difficile (bằng chứng mức trung bình; chưa thấy lợi ở người cao tuổi).",
+  "Trẻ bú mẹ hoàn toàn bị khóc dạ dày (colic): một chủng Lactobacillus reuteri cụ thể có kết quả trong một số nghiên cứu.",
+  "Hội chứng ruột kích thích: có thể giúp giảm triệu chứng chung và đau bụng, chưa kết luận chắc.",
+]
+not_shown = [
+  "Chưa rõ hoặc không có lợi với bệnh Crohn, hen, mụn trứng cá, nhiễm khuẩn tiết niệu, sâu răng.",
+  "Tác dụng của một chủng không áp dụng được cho chủng khác.",
+]
+cautions = [
+  "Đã có báo cáo nhiễm trùng nặng, có ca tử vong, ở trẻ sinh non dùng men vi sinh.",
+  "Người bệnh nặng hoặc suy giảm miễn dịch có nguy cơ cao hơn: hỏi bác sĩ.",
+  "Có sản phẩm chứa vi sinh vật không ghi trên nhãn.",
+]
+food_first = "Chưa có khuyến nghị dùng men vi sinh thường xuyên cho người khoẻ. Hỏi bác sĩ khi rối loạn tiêu hoá kéo dài."
+refs = ["th-nccih-probiotics"]
+
+[[supplement]]
+slug = "collagen"
+name = "Collagen"
+name_en = "Collagen peptides"
+aliases = ["collagen thuỷ phân", "collagen peptide", "hydrolyzed collagen"]
+nutrient = ""
+evidence = "limited"
+summary = "Collagen là protein chính của da, xương, gân. Một số thử nghiệm thấy da đàn hồi hơn hoặc giảm đau khớp, nhưng theo Đại học Harvard, gần như mọi nghiên cứu đều do ngành công nghiệp liên quan tài trợ hoặc có tác giả liên quan, nên khó đánh giá hiệu quả thật."
+may_help = [
+  "Chưa xác định được nhóm người chắc chắn có lợi.",
+]
+not_shown = [
+  "Chưa chứng minh được làm đẹp da, chống lão hoá một cách độc lập.",
+  "Chưa có bằng chứng rõ cho xương và cơ.",
+  "Có rất ít nghiên cứu cho thấy ăn collagen trực tiếp có lợi cho da hay khớp.",
+]
+cautions = [
+  "Có lo ngại về kim loại nặng trong sản phẩm collagen.",
+  "Ở Hoa Kỳ, FDA không đánh giá an toàn và hiệu quả của thực phẩm bổ sung trước khi bán.",
+]
+food_first = "Cơ thể tự tạo collagen từ đạm trong cá, thịt, trứng, sữa, đậu đỗ, đậu nành, cùng với vitamin C (cam, ổi, ớt chuông, rau xanh) và kẽm (hải sản, đậu, hạt)."
+refs = ["th-harvard-collagen"]
+
+[[supplement]]
+slug = "glucosamin"
+name = "Glucosamin (và chondroitin)"
+name_en = "Glucosamine and chondroitin"
+aliases = ["glucosamine", "chondroitin", "thuốc bổ khớp"]
+nutrient = ""
+evidence = "limited"
+summary = "Hay dùng cho thoái hoá khớp gối. Kết quả nghiên cứu về giảm đau không thống nhất, và các hướng dẫn chuyên môn trái ngược nhau: hai hội chuyên khoa lớn (ACR/AF, OARSI, 2019) khuyên không dùng, một số hội khác cho là có thể giúp. Với khớp háng, không thấy lợi."
+may_help = [
+  "Người thoái hoá khớp gối mức nhẹ đến vừa: có thể thử khi đã bàn với bác sĩ; hiệu quả khác nhau theo sản phẩm.",
+]
+not_shown = [
+  "Không thấy hiệu quả với thoái hoá khớp háng.",
+  "Chưa thống nhất về việc làm chậm hẹp khe khớp gối.",
+]
+cautions = [
+  "Glucosamin có thể làm tăng đường huyết ở một số người: người đái tháo đường hỏi bác sĩ.",
+  "Có thể tăng nguy cơ chảy máu khi dùng cùng warfarin.",
+  "Chưa đủ nghiên cứu về an toàn khi mang thai, cho con bú.",
+]
+food_first = "Không có thực phẩm thay thế cụ thể. Hỏi bác sĩ về cách chăm sóc khớp."
+refs = ["th-nccih-glucosamine"]
+
+[[supplement]]
+slug = "lutein"
+name = "Lutein và zeaxanthin (bổ mắt)"
+name_en = "Lutein and zeaxanthin"
+aliases = ["lutein", "zeaxanthin", "AREDS2", "thuốc bổ mắt"]
+nutrient = ""
+evidence = "moderate"
+summary = "Lutein và zeaxanthin nằm trong công thức AREDS2 (cùng vitamin C, vitamin E, kẽm, đồng). Theo Viện Mắt Quốc gia Hoa Kỳ, công thức này có thể làm chậm thoái hoá điểm vàng tuổi già từ mức trung bình sang giai đoạn muộn. Lợi ích là của cả công thức, cho đúng nhóm bệnh nhân, không phải của lutein dùng riêng."
+may_help = [
+  "Người thoái hoá điểm vàng tuổi già mức trung bình ở một hoặc hai mắt.",
+  "Người đã thoái hoá điểm vàng giai đoạn muộn ở một mắt: có thể làm chậm tiến triển ở mắt còn lại.",
+]
+not_shown = [
+  "Không ngăn được thoái hoá điểm vàng giai đoạn sớm tiến triển thành mức trung bình.",
+  "Có lẽ không giúp người đã thoái hoá điểm vàng giai đoạn muộn ở cả hai mắt.",
+  "Công thức AREDS không ngăn được việc mắc thoái hoá điểm vàng hay đục thuỷ tinh thể.",
+]
+cautions = [
+  "Hỏi bác sĩ mắt trước khi dùng: các thành phần có thể ảnh hưởng tiêu hoá và tác dụng của thuốc khác.",
+  "Người đang hoặc đã hút thuốc chọn công thức không có beta-caroten, vì beta-caroten có thể tăng nguy cơ ung thư phổi ở nhóm này.",
+  "Thoái hoá điểm vàng giai đoạn sớm: khám mắt có nhỏ giãn đồng tử ít nhất mỗi năm một lần.",
+]
+food_first = "Theo Viện Mắt Quốc gia Hoa Kỳ, không thể có đúng hỗn hợp này chỉ từ thức ăn hay vitamin tổng hợp thông thường."
+refs = ["th-nei-areds2", "th-ods-mvm"]
+
+[[supplement]]
+slug = "ginkgo"
+name = "Bạch quả (ginkgo)"
+name_en = "Ginkgo biloba"
+aliases = ["ginkgo biloba", "bạch quả", "hoạt huyết dưỡng não", "bổ não"]
+nutrient = ""
+evidence = "limited"
+summary = "Chiết xuất lá bạch quả hay được quảng cáo cho trí nhớ và tuần hoàn não. Theo NCCIH (Hoa Kỳ), chưa có bằng chứng chắc chắn rằng bạch quả có ích cho bất kỳ bệnh nào. Thử nghiệm GEM trên hơn 3.000 người từ 75 tuổi không thấy giảm sa sút trí tuệ."
+may_help = [
+  "Chưa xác định được nhóm người chắc chắn có lợi.",
+]
+not_shown = [
+  "Không giảm nguy cơ sa sút trí tuệ hay bệnh Alzheimer.",
+  "Chưa chắc cải thiện trí nhớ ở người khoẻ.",
+  "Không có lợi cho ù tai, bệnh tim, tăng huyết áp, đa xơ cứng.",
+]
+cautions = [
+  "Tăng nguy cơ chảy máu khi dùng cùng thuốc chống đông như warfarin.",
+  "Có thai: có thể không an toàn, có thể gây chuyển dạ sớm hoặc chảy máu nhiều khi sinh. Cho con bú: chưa rõ.",
+  "Hạt bạch quả tươi độc; hạt rang hoặc dùng nguyên cây đã gây tác dụng phụ nặng.",
+  "Tác dụng phụ hay gặp: chóng mặt, rối loạn tiêu hoá, đau đầu.",
+]
+food_first = "Không có thực phẩm thay thế. Khi thấy trí nhớ giảm, hãy đi khám."
+refs = ["th-nccih-ginkgo"]
+
+[[supplement]]
+slug = "nhan-sam"
+name = "Nhân sâm"
+name_en = "Asian ginseng (Panax ginseng)"
+aliases = ["sâm", "hồng sâm", "sâm Hàn Quốc", "Panax ginseng", "ginseng"]
+nutrient = ""
+evidence = "limited"
+summary = "Rễ nhân sâm được quảng cáo cho sức khoẻ, trí nhớ, chống mệt mỏi. Các nghiên cứu phần lớn nhỏ và ngắn (dưới 3 tháng), kết quả không thống nhất. Có thể làm hạ đường huyết và ảnh hưởng đông máu."
+may_help = [
+  "Chưa xác định được nhóm người chắc chắn có lợi; một số nghiên cứu nhỏ gợi ý tác dụng nhẹ với mệt mỏi chung và chức năng tình dục nam.",
+]
+not_shown = [
+  "Không cải thiện thành tích thể thao trong phần lớn nghiên cứu.",
+  "Chưa rõ tác dụng kiểm soát đường huyết ở người đái tháo đường.",
+  "Chưa đủ bằng chứng cho chống lão hoá, hen, lo âu.",
+  "Chưa rõ tác dụng phòng cảm cúm.",
+]
+cautions = [
+  "Dùng ngắn hạn (đến 6 tháng) có vẻ dung nạp được ở phần lớn người lớn; dùng lâu dài chưa rõ.",
+  "Không nên dùng cho trẻ nhỏ, trẻ em, phụ nữ có thai và cho con bú (theo một số chuyên gia).",
+  "Hay gây mất ngủ; hiếm khi phát ban nặng, tổn thương gan, dị ứng nặng.",
+  "Có thể làm hạ đường huyết: người đái tháo đường hỏi bác sĩ.",
+  "Có thể làm bệnh tự miễn nặng thêm và ảnh hưởng đông máu; có thể tương tác với thuốc.",
+]
+food_first = "Không có thực phẩm thay thế. Mệt mỏi kéo dài nên đi khám để tìm nguyên nhân."
+refs = ["th-nccih-ginseng"]
+
+[[supplement]]
+slug = "dong-trung-ha-thao"
+name = "Đông trùng hạ thảo"
+name_en = "Cordyceps"
+aliases = ["cordyceps", "Ophiocordyceps sinensis", "Cordyceps sinensis", "trùng thảo"]
+nutrient = ""
+evidence = "limited"
+summary = "Phức hợp nấm ký sinh trên ấu trùng sâu bướm, dùng trong y học cổ truyền Trung Quốc. Phần lớn tác dụng được nêu chỉ thấy trong phòng thí nghiệm và trên động vật; nghiên cứu trên người cho kết quả lẫn lộn."
+may_help = [
+  "Chưa xác định được nhóm người chắc chắn có lợi.",
+]
+not_shown = [
+  "Chưa đủ bằng chứng cho người ghép thận và chạy thận.",
+  "Kết quả không thống nhất về sức bền khi tập luyện ở người khoẻ.",
+  "Các tác dụng chống ung thư, tăng miễn dịch mới thấy trong phòng thí nghiệm, trên động vật.",
+]
+cautions = [
+  "Có thể tăng nguy cơ chảy máu khi dùng cùng thuốc chống đông, chống kết tập tiểu cầu như warfarin.",
+  "Có thể làm hạ đường huyết: người dùng insulin hoặc thuốc hạ đường huyết hỏi bác sĩ.",
+  "Người bị ung thư dòng tuỷ không nên dùng (dựa trên dữ liệu trên động vật).",
+]
+food_first = "Không có thực phẩm thay thế. Đông trùng hạ thảo không thay được thuốc điều trị."
+refs = ["th-mskcc-cordyceps"]
+
+[[supplement]]
+slug = "tao-spirulina"
+name = "Tảo xoắn spirulina"
+name_en = "Spirulina (blue-green algae)"
+aliases = ["spirulina", "tảo xoắn", "tảo lam", "blue-green algae"]
+nutrient = ""
+evidence = "limited"
+summary = "Spirulina là một loại tảo lam (vi khuẩn lam). Bằng chứng trên người còn ít: vài nghiên cứu nhỏ gợi ý cải thiện mỡ máu hoặc cân nặng, cần nghiên cứu lớn hơn. Sản phẩm tảo lam có thể nhiễm độc tố microcystin gây hại gan."
+may_help = [
+  "Chưa xác định được nhóm người chắc chắn có lợi.",
+]
+not_shown = [
+  "Không có bằng chứng giảm cảm giác thèm ăn, giảm mệt mỏi hay cải thiện tăng động giảm chú ý.",
+  "Các tác dụng phòng chống ung thư, chống virus mới thấy trong phòng thí nghiệm và trên động vật.",
+]
+cautions = [
+  "Sản phẩm tảo lam có thể nhiễm độc tố vi khuẩn lam như microcystin, gây hại gan, thận; ở Hoa Kỳ đã có các đợt thu hồi.",
+  "Đã có báo cáo sốc phản vệ và một số ca tác dụng phụ nặng hiếm gặp.",
+  "Có thể làm tăng nồng độ một số thuốc trong máu: báo bác sĩ thuốc đang dùng.",
+  "Phụ nữ có thai, cho con bú, người có bệnh mạn tính hỏi bác sĩ trước; hỏi bác sĩ nhi trước khi cho trẻ dùng.",
+]
+food_first = "Không có thực phẩm thay thế cụ thể; bữa ăn đa dạng vẫn là nền tảng."
+refs = ["th-mskcc-bluegreen", "th-fda-bluegreen"]
+
+[[supplement]]
+slug = "melatonin"
+name = "Melatonin"
+name_en = "Melatonin"
+aliases = ["melatonine", "viên ngủ", "hormone giấc ngủ"]
+nutrient = ""
+evidence = "moderate"
+summary = "Melatonin là hormone cơ thể tiết ra theo nhịp ngày đêm. Viên melatonin có thể giảm triệu chứng lệch múi giờ (jet lag) và giúp người bị rối loạn giờ ngủ thức đến muộn ngủ sớm hơn. Với mất ngủ mạn tính, chưa đủ bằng chứng mạnh; liệu pháp nhận thức hành vi được khuyên dùng trước. Ở Hoa Kỳ melatonin là thực phẩm bổ sung, còn ở một số nước khác là thuốc kê đơn; chúng tôi chưa xác minh tình trạng pháp lý ở Việt Nam."
+may_help = [
+  "Người bị lệch múi giờ sau chuyến bay dài.",
+  "Người bị rối loạn giờ ngủ thức đến muộn: theo bác sĩ.",
+  "Một số trẻ có rối loạn giấc ngủ: chỉ dùng khi bác sĩ chỉ định.",
+]
+not_shown = [
+  "Chưa đủ bằng chứng mạnh cho mất ngủ mạn tính.",
+  "Kết quả với người làm ca đêm còn nhỏ hoặc chưa rõ.",
+  "An toàn khi dùng lâu dài chưa rõ.",
+]
+cautions = [
+  "Tác dụng phụ thường nhẹ: đau đầu, chóng mặt, buồn nôn, buồn ngủ ban ngày (nhất là ở người cao tuổi).",
+  "Không dùng cho người cao tuổi bị sa sút trí tuệ (theo Hội Y học Giấc ngủ Hoa Kỳ).",
+  "Người bị động kinh hoặc dùng thuốc chống đông cần bác sĩ theo dõi; melatonin có thể tương tác với warfarin, thuốc chống động kinh, thuốc an thần nhóm benzodiazepin.",
+  "Hàm lượng thực tế trong nhiều sản phẩm khác xa nhãn; kẹo dẻo melatonin dễ bị trẻ ăn nhầm: cất xa tầm tay trẻ.",
+  "Phụ nữ có thai, cho con bú: ít nghiên cứu về an toàn.",
+]
+food_first = "Không có thực phẩm thay thế cụ thể. Mất ngủ kéo dài nên đi khám; liệu pháp nhận thức hành vi cho mất ngủ được khuyên dùng trước thuốc."
+refs = ["th-nccih-melatonin", "th-msd-melatonin"]

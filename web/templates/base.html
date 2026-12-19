@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi" data-theme="{{ page.theme }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}{% if page.path != "/" %} · QHealth{% endif %}</title>
+{% if !page.description.is_empty() %}<meta name="description" content="{{ page.description }}">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% endif %}
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0e6b55">
+<link rel="icon" href="{{ page.icon }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ page.css }}">
+<script type="module" src="{{ page.js }}"></script>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="QHealth, trang chủ">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="9"/><path d="M16 9v14M9 16h14"/></svg>
+      <span class="brand-name">QHealth</span>
+      <span class="brand-tag">Sổ tay sức khỏe gia đình</span>
+    </a>
+    <form class="search" action="/tim-kiem" method="get" role="search">
+      <label class="sr" for="q">Tìm kiếm</label>
+      <input id="q" name="q" type="search" value="{{ page.q }}" placeholder="Tìm: sắt, cá thu, 50 tuổi, paracetamol…" autocomplete="off" enterkeyhint="search" data-instant>
+      <button type="submit" aria-label="Tìm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <div class="instant" role="listbox" aria-label="Gợi ý" hidden></div>
+    </form>
+    <a class="theme-btn" href="/giao-dien?chon={% if page.theme == "dark" %}light{% else %}dark{% endif %}&amp;ve={{ page.path|urlencode }}" data-theme-toggle aria-label="Đổi giao diện sáng hoặc tối">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+    </a>
+  </div>
+  <nav class="wrap nav" aria-label="Mục chính">
+    {% for item in page.nav_items() %}<a href="{{ item.href }}"{% if item.key == page.nav %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+    <a class="nav-vault" href="/don-thuoc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Đơn thuốc</a>
+  </nav>
+</header>
+<main id="main" class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="disclaimer"><strong>Lưu ý:</strong> Thông tin trên QHealth chỉ nhằm tham khảo và phổ biến kiến thức sức khỏe, không phải lời khuyên y khoa, chẩn đoán hay hướng dẫn điều trị cho bất kỳ ai. Không tự ý dùng, ngừng hoặc đổi liều thuốc theo nội dung trang này; hãy hỏi bác sĩ, dược sĩ và đọc kỹ tờ hướng dẫn sử dụng. Khẩn cấp: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.</p>
+    <p class="foot-links"><a href="/nguon">Nguồn tham khảo</a> · <a href="/huong-dan/gioi-thieu">Giới thiệu và cách dùng</a> · <a href="https://github.com/mquan1192/qhealth">Mã nguồn</a></p>
+  </div>
+</footer>
+</body>
+</html>

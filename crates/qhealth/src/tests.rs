@@ -1,0 +1,410 @@
+//! Router tests: every page renders, headers are set, the vault flow works
+//! and refuses what it must.
+
+use axum::Router;
+use axum::body::Body;
+use axum::http::{Request, StatusCode, header};
+use tower::ServiceExt;
+
+use crate::config::{Config, VaultConfig};
+use qhealth_vault::{KdfParams, Pepper, seal};
+
+const SAMPLE: &str = include_str!("../../../config/example/vault-sample.toml");
+const PIN: &str = "246810";
+
+struct Fixture {
+    app: Router,
+    dir: std::path::PathBuf,
+}
+
+impl Drop for Fixture {
+    fn drop(&mut self) {
+        let _ = std::fs::remove_dir_all(&self.dir);
+    }
+}
+
+fn fixture(name: &str, with_vault: bool) -> Fixture {
+    let dir = std::env::temp_dir().join(format!("qhealth-test-{name}-{}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&dir);
+    std::fs::create_dir_all(&dir).unwrap();
+    let mut cfg = Config::local();
+    if with_vault {
+        let pepper = Pepper::generate().unwrap();
+        std::fs::write(dir.join("pepper"), pepper.to_file_text()).unwrap();
+        let env = seal(SAMPLE.as_bytes(), PIN, &pepper, KdfParams::TEST).unwrap();
+        std::fs::write(dir.join("vault.qhv"), env.to_file_text()).unwrap();
+        cfg.vault = Some(VaultConfig {
+            file: dir.join("vault.qhv"),
+            pepper_file: dir.join("pepper"),
+            guard_file: dir.join("guard.json"),
+            idle_minutes: 10,
+            max_minutes: 30,
+        });
+    }
+    let state = crate::state(cfg).unwrap();
+    Fixture {
+        app: crate::app::router(state),
+        dir,
+    }
+}
+
+async fn get(app: &Router, uri: &str) -> (StatusCode, axum::http::HeaderMap, String) {
+    send(app, Request::get(uri).body(Body::empty()).unwrap()).await
+}
+
+async fn send(app: &Router, req: Request<Body>) -> (StatusCode, axum::http::HeaderMap, String) {
+    let res = app.clone().oneshot(req).await.unwrap();
+    let status = res.status();
+    let headers = res.headers().clone();
+    let bytes = axum::body::to_bytes(res.into_body(), 4 << 20)
+        .await
+        .unwrap();
+    (
+        status,
+        headers,
+        String::from_utf8_lossy(&bytes).into_owned(),
+    )
+}
+
+fn post_pin(pin: &str, cookie: Option<&str>) -> Request<Body> {
+    let mut b = Request::post("/don-thuoc/mo-khoa")
+        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
+        .header("sec-fetch-site", "same-origin");
+    if let Some(c) = cookie {
+        b = b.header(header::COOKIE, c);
+    }
+    b.body(Body::from(format!("pin={pin}"))).unwrap()
+}
+
+#[tokio::test]
+async fn every_listed_page_renders() {
+    let f = fixture("pages", false);
+    let state = crate::state(Config::local()).unwrap();
+    let lib = &state.lib;
+    let mut uris: Vec<String> = [
+        "/",
+        "/dinh-duong",
+        "/thuc-pham",
+        "/theo-tuoi",
+        "/thuoc",
+        "/thuc-pham-chuc-nang",
+        "/bac-si",
+        "/bo-y-te",
+        "/nguon",
+        "/tim-kiem",
+        "/tim-kiem?q=vitamin",
+        "/don-thuoc",
+        "/healthz",
+        "/robots.txt",
+        "/favicon.svg",
+        "/api/search.json",
+    ]
+    .iter()
+    .map(|s| s.to_string())
+    .collect();
+    uris.extend(
+        lib.nutrients
+            .iter()
+            .map(|n| format!("/dinh-duong/{}", n.slug)),
+    );
+    uris.extend(lib.foods.iter().map(|x| format!("/thuc-pham/{}", x.slug)));
+    uris.extend(lib.stages.iter().map(|x| format!("/theo-tuoi/{}", x.slug)));
+    uris.extend(lib.medicines.iter().map(|x| format!("/thuoc/{}", x.slug)));
+    uris.extend(
+        lib.supplements
+            .iter()
+            .map(|x| format!("/thuc-pham-chuc-nang/{}", x.slug)),
+    );
+    uris.extend(
+        lib.guides
+            .iter()
+            .map(|x| format!("/huong-dan/{}", x.meta.slug)),
+    );
+    for uri in &uris {
+        let (status, headers, body) = get(&f.app, uri).await;
+        assert_eq!(status, StatusCode::OK, "{uri}");
+        assert!(
+            headers.get("content-security-policy").is_some(),
+            "{uri}: CSP"
+        );
+        assert_eq!(headers.get("x-content-type-options").unwrap(), "nosniff");
+        if headers
+            .get(header::CONTENT_TYPE)
+            .unwrap()
+            .to_str()
+            .unwrap()
+            .starts_with("text/html")
+        {
+            assert!(body.contains("<html lang=\"vi\""), "{uri}");
+            assert!(
+                body.contains("không phải lời khuyên y khoa"),
+                "{uri}: disclaimer"
+            );
+            assert!(!body.contains("<script>"), "{uri}: inline script");
+        }
+    }
+}
+
+#[tokio::test]
+async fn unknown_pages_are_404() {
+    let f = fixture("404", false);
+    for uri in [
+        "/khong-co",
+        "/dinh-duong/khong-co",
+        "/thuc-pham/x",
+        "/thuoc/x",
+        "/assets/app.css",
+        "/huong-dan/x",
+    ] {
+        let (status, headers, body) = get(&f.app, uri).await;
+        assert_eq!(status, StatusCode::NOT_FOUND, "{uri}");
+        assert_eq!(headers.get(header::CACHE_CONTROL).unwrap(), "no-store");
+        assert!(
+            body.contains("Không tìm thấy") || body == "not found",
+            "{uri}"
+        );
+    }
+}
+
+#[tokio::test]
+async fn hashed_assets_are_immutable() {
+    let f = fixture("assets", false);
+    let (_, _, home) = get(&f.app, "/").await;
+    let css = home
+        .split("href=\"/assets/")
+        .nth(1)
+        .unwrap()
+        .split('"')
+        .next()
+        .unwrap();
+    assert!(css.starts_with("app.") && css.ends_with(".css"), "{css}");
+    let (status, headers, _) = get(&f.app, &format!("/assets/{css}")).await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(
+        headers.get(header::CACHE_CONTROL).unwrap(),
+        crate::assets::IMMUTABLE
+    );
+}
+
+#[tokio::test]
+async fn theme_cookie_and_redirect() {
+    let f = fixture("theme", false);
+    let (status, headers, _) = get(&f.app, "/giao-dien?chon=dark&ve=/thuoc").await;
+    assert_eq!(status, StatusCode::SEE_OTHER);
+    assert_eq!(headers.get(header::LOCATION).unwrap(), "/thuoc");
+    assert!(
+        headers
+            .get(header::SET_COOKIE)
+            .unwrap()
+            .to_str()
+            .unwrap()
+            .starts_with("qh_theme=dark")
+    );
+    let (_, headers, _) = get(&f.app, "/giao-dien?chon=dark&ve=//evil.example").await;
+    assert_eq!(headers.get(header::LOCATION).unwrap(), "/");
+    let req = Request::get("/")
+        .header(header::COOKIE, "qh_theme=dark")
+        .body(Body::empty())
+        .unwrap();
+    let (_, _, body) = send(&f.app, req).await;
+    assert!(body.contains("data-theme=\"dark\""));
+}
+
+#[tokio::test]
+async fn vault_not_configured() {
+    let f = fixture("novault", false);
+    let (status, _, body) = get(&f.app, "/don-thuoc").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains("chưa được bật"));
+    let (status, _, _) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn vault_unlock_view_lock() {
+    let f = fixture("vault", true);
+    let (status, headers, body) = get(&f.app, "/don-thuoc").await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(headers.get(header::CACHE_CONTROL).unwrap(), "no-store");
+    assert_eq!(headers.get("x-robots-tag").unwrap(), "noindex, nofollow");
+    assert!(body.contains("name=\"pin\""));
+    assert!(!body.contains("Thành viên A"));
+
+    let (status, headers, _) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::SEE_OTHER);
+    let set = headers
+        .get(header::SET_COOKIE)
+        .unwrap()
+        .to_str()
+        .unwrap()
+        .to_owned();
+    assert!(
+        set.contains("HttpOnly") && set.contains("SameSite=Strict"),
+        "{set}"
+    );
+    let cookie = set.split(';').next().unwrap().to_owned();
+
+    let req = Request::get("/don-thuoc")
+        .header(header::COOKIE, &cookie)
+        .body(Body::empty())
+        .unwrap();
+    let (status, headers, body) = send(&f.app, req).await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(headers.get(header::CACHE_CONTROL).unwrap(), "no-store");
+    assert!(body.contains("Thành viên A") && body.contains("Thuốc mẫu X 5 mg"));
+
+    let req = Request::post("/don-thuoc/khoa")
+        .header("sec-fetch-site", "same-origin")
+        .header(header::COOKIE, &cookie)
+        .body(Body::empty())
+        .unwrap();
+    let (status, _, _) = send(&f.app, req).await;
+    assert_eq!(status, StatusCode::SEE_OTHER);
+    let req = Request::get("/don-thuoc")
+        .header(header::COOKIE, &cookie)
+        .body(Body::empty())
+        .unwrap();
+    let (_, _, body) = send(&f.app, req).await;
+    assert!(!body.contains("Thành viên A"), "session must end on lock");
+
+    // A made-up session id shows nothing.
+    let req = Request::get("/don-thuoc")
+        .header(header::COOKIE, "qh_vault=00ff")
+        .body(Body::empty())
+        .unwrap();
+    let (_, _, body) = send(&f.app, req).await;
+    assert!(!body.contains("Thành viên A"));
+}
+
+#[tokio::test]
+async fn vault_wrong_pins_lock_out_and_persist() {
+    let f = fixture("vaultlock", true);
+    for left in [2, 1, 0] {
+        let (status, _, body) = send(&f.app, post_pin("000000", None)).await;
+        assert_eq!(status, StatusCode::UNAUTHORIZED);
+        assert!(body.contains(&format!("Còn {left} lần thử")), "{body}");
+    }
+    let (status, _, body) = send(&f.app, post_pin("000000", None)).await;
+    assert_eq!(status, StatusCode::UNAUTHORIZED);
+    assert!(body.contains("Tạm khoá"));
+    // Even the right PIN is refused while locked.
+    let (status, headers, body) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
+    assert!(headers.get(header::SET_COOKIE).is_none());
+    assert!(!body.contains("name=\"pin\""), "no form while locked");
+    let saved = std::fs::read_to_string(f.dir.join("guard.json")).unwrap();
+    assert!(saved.contains("\"failures\":4"), "{saved}");
+}
+
+#[tokio::test]
+async fn vault_rejects_cross_site_and_bad_format() {
+    let f = fixture("vaultcsrf", true);
+    let req = Request::post("/don-thuoc/mo-khoa")
+        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
+        .header("sec-fetch-site", "cross-site")
+        .body(Body::from(format!("pin={PIN}")))
+        .unwrap();
+    let (status, _, _) = send(&f.app, req).await;
+    assert_eq!(status, StatusCode::FORBIDDEN);
+    let req = Request::post("/don-thuoc/mo-khoa")
+        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
+        .header(header::ORIGIN, "https://evil.example")
+        .body(Body::from(format!("pin={PIN}")))
+        .unwrap();
+    let (status, _, _) = send(&f.app, req).await;
+    assert_eq!(status, StatusCode::FORBIDDEN);
+    let (status, _, _) = send(&f.app, post_pin("12ab56", None)).await;
+    assert_eq!(status, StatusCode::BAD_REQUEST);
+    // A malformed PIN is not counted as a guess.
+    assert!(!f.dir.join("guard.json").exists());
+}
+
+#[tokio::test]
+async fn theme_redirect_rejects_tricks() {
+    let f = fixture("redirect", false);
+    for ve in [
+        "/%09/evil.example/x",
+        "/%5Cevil.example",
+        "//evil.example",
+        "https://evil.example",
+        "/a%20b",
+        "/%0A/evil",
+    ] {
+        let (_, headers, _) = get(&f.app, &format!("/giao-dien?chon=dark&ve={ve}")).await;
+        assert_eq!(headers.get(header::LOCATION).unwrap(), "/", "{ve}");
+    }
+    let (_, headers, _) = get(&f.app, "/giao-dien?chon=light&ve=/tim-kiem%3Fq%3Dsat").await;
+    assert_eq!(headers.get(header::LOCATION).unwrap(), "/tim-kiem?q=sat");
+}
+
+#[tokio::test]
+async fn vault_origin_fallback() {
+    let f = fixture("origin", true);
+    let post = |origin: Option<&str>| {
+        let mut b = Request::post("/don-thuoc/mo-khoa")
+            .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded");
+        if let Some(o) = origin {
+            b = b.header(header::ORIGIN, o);
+        }
+        b.body(Body::from(format!("pin={PIN}"))).unwrap()
+    };
+    let (status, _, _) = send(&f.app, post(Some("http://127.0.0.1:8095"))).await;
+    assert_eq!(status, StatusCode::SEE_OTHER, "matching Origin is accepted");
+    let (status, _, _) = send(&f.app, post(None)).await;
+    assert_eq!(
+        status,
+        StatusCode::FORBIDDEN,
+        "no Origin and no Sec-Fetch-Site is refused"
+    );
+}
+
+#[tokio::test]
+async fn vault_guard_reset_and_reload_without_restart() {
+    let f = fixture("reload", true);
+    for _ in 0..4 {
+        send(&f.app, post_pin("000000", None)).await;
+    }
+    let (status, _, _) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
+    // The operator resets the guard file while the server runs.
+    qhealth_vault::Guard::fresh_at(f.dir.join("guard.json"))
+        .reset()
+        .unwrap();
+    let (status, _, _) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(
+        status,
+        StatusCode::SEE_OTHER,
+        "reset takes effect without restart"
+    );
+    // A corrupt guard file closes the vault but not the site.
+    std::fs::write(f.dir.join("guard.json"), "garbage").unwrap();
+    let (status, _, _) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::SERVICE_UNAVAILABLE);
+    let (status, _, _) = get(&f.app, "/").await;
+    assert_eq!(status, StatusCode::OK);
+}
+
+#[tokio::test]
+async fn vault_bad_content_is_not_logged_and_not_shown() {
+    let f = fixture("badcontent", true);
+    let pepper = Pepper::parse(&std::fs::read_to_string(f.dir.join("pepper")).unwrap()).unwrap();
+    let secret = "[[members]]\nid='x'\nname='BÍ MẬT'\n[[prescriptions]]\nmember='nobody'\ntitle='TÊN ĐƠN BÍ MẬT'\ndate='2026-01-01'\n[[prescriptions.items]]\ndrug='d'\n";
+    let env = seal(secret.as_bytes(), PIN, &pepper, KdfParams::TEST).unwrap();
+    std::fs::write(f.dir.join("vault.qhv"), env.to_file_text()).unwrap();
+    let (status, _, body) = send(&f.app, post_pin(PIN, None)).await;
+    assert_eq!(status, StatusCode::SERVICE_UNAVAILABLE);
+    assert!(!body.contains("BÍ MẬT"));
+    let guard = std::fs::read_to_string(f.dir.join("guard.json")).unwrap();
+    assert!(
+        guard.contains("\"failures\":0"),
+        "right PIN is not a failure: {guard}"
+    );
+}
+
+#[test]
+fn https_origin_needs_secure_cookies() {
+    assert!(Config::parse("public_origin = \"https://a\"\nsecure_cookies = false").is_err());
+    assert!(
+        Config::parse("public_origin = \"http://127.0.0.1:1\"\nsecure_cookies = false").is_ok()
+    );
+}

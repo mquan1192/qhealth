@@ -1,0 +1,131 @@
+# Danh sách kênh được phép (allow-list) và video.
+# Quy tắc: docs/brief/02-CONTENT.md mục 7. Chỉ video từ channel_id trong danh sách.
+# `checked = false`: chưa đối chiếu được channel id người đăng của từng video
+# (YouTube chặn công cụ đọc trong lúc nghiên cứu); tiêu đề lấy từ kết quả tìm kiếm.
+
+[[channel]]
+slug = "bo-y-te"
+name = "Bộ Y tế"
+url = "https://www.youtube.com/channel/UCfUUVsaHvBCaSq44Xh-vx_g"
+channel_id = "UCfUUVsaHvBCaSq44Xh-vx_g"
+who = "Kênh chính thức của Bộ Y tế Việt Nam"
+trust = "official"
+refs = ["vd-byt"]
+
+[[channel]]
+slug = "gdsk-trung-uong"
+name = "Trung tâm Truyền thông GDSK Trung ương"
+url = "https://www.youtube.com/channel/UCvZjlWIrxsVP5wBbNfuowFA"
+channel_id = "UCvZjlWIrxsVP5wBbNfuowFA"
+who = "Đơn vị truyền thông giáo dục sức khỏe thuộc Bộ Y tế"
+trust = "official"
+refs = ["vd-gdsk"]
+
+[[channel]]
+slug = "vien-dinh-duong"
+name = "Viện Dinh dưỡng Quốc gia"
+url = "https://www.youtube.com/channel/UC-DNUlCDAz_9LTrxqot4BeQ"
+channel_id = "UC-DNUlCDAz_9LTrxqot4BeQ"
+who = "Viện Dinh dưỡng Quốc gia, Bộ Y tế: cơ quan về nhu cầu dinh dưỡng của người Việt"
+trust = "official"
+refs = ["vd-vdd"]
+
+[[channel]]
+slug = "bach-mai"
+name = "Bệnh viện Bạch Mai"
+url = "https://www.youtube.com/channel/UCouAEVtQeC8cmk1p8VBRXxQ"
+channel_id = "UCouAEVtQeC8cmk1p8VBRXxQ"
+who = "Bệnh viện tuyến cuối ở Hà Nội"
+trust = "hospital"
+note = "Trang kênh chưa ghi đơn vị vận hành; QHealth đang đối chiếu với website bệnh viện."
+refs = ["vd-bachmai"]
+
+[[channel]]
+slug = "vinmec"
+name = "Bệnh viện Đa khoa Quốc tế Vinmec"
+url = "https://www.youtube.com/channel/UCuqtKp77ZbFRUFLq05-ddkw"
+channel_id = "UCuqtKp77ZbFRUFLq05-ddkw"
+who = "Hệ thống bệnh viện tư nhân, thành lập năm 2012"
+trust = "hospital"
+note = "Bệnh viện tư: một số video có nội dung giới thiệu dịch vụ."
+refs = ["vd-vinmec"]
+
+[[channel]]
+slug = "tam-anh"
+name = "Bệnh viện Đa khoa Tâm Anh"
+url = "https://www.youtube.com/channel/UCpfNT4Shp-UJ8Dbzowm_YRQ"
+channel_id = "UCpfNT4Shp-UJ8Dbzowm_YRQ"
+who = "Hệ thống bệnh viện tư nhân; bác sĩ xuất hiện có tên"
+trust = "hospital"
+note = "Bệnh viện tư: một số video có nội dung giới thiệu dịch vụ."
+refs = ["vd-tamanh"]
+
+[[channel]]
+slug = "bs-tran-van-phuc"
+name = "Bác sĩ Trần Văn Phúc Official"
+url = "https://www.youtube.com/@BacsiTranVanPhucOfficial"
+channel_id = "UC79E6KatRfXbmdWVWGncsew"
+who = "BS Trần Văn Phúc, Bệnh viện Đa khoa Saint Paul (Hà Nội), chuyên ngành chẩn đoán hình ảnh"
+trust = "opinion"
+note = "Nhiều video nói về liều vi chất và thực phẩm bổ sung. Đây là ý kiến của một bác sĩ, chuyên ngành chính là chẩn đoán hình ảnh: hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trước khi tự bổ sung. Có kênh khác dùng tên tương tự; QHealth chỉ liệt kê kênh này."
+refs = ["vd-phuc-about", "vd-dantri-phuc", "vd-xaydung-phuc"]
+
+[[video]]
+id = "Z6KdKyVze40"
+title = "Uống nước đúng cách"
+channel = "bs-tran-van-phuc"
+tags = ["nước", "thói quen"]
+
+[[video]]
+id = "jDksz8YJeD8"
+title = "Xét nghiệm quan trọng nhất để biết thận tốt hay không?"
+channel = "bs-tran-van-phuc"
+tags = ["thận", "xét nghiệm"]
+
+[[video]]
+id = "NVp0xPeJb7Q"
+title = "Chất gây ung thư"
+channel = "bs-tran-van-phuc"
+tags = ["ung thư", "phòng bệnh"]
+
+[[video]]
+id = "8HXSUShdMIA"
+title = "Ung thư tuyến giáp"
+channel = "bs-tran-van-phuc"
+tags = ["ung thư", "tuyến giáp"]
+
+[[video]]
+id = "v_xHmAzrym4"
+title = "Số 124: Tràn dịch khớp gối"
+channel = "bs-tran-van-phuc"
+tags = ["xương khớp", "người cao tuổi"]
+
+[[video]]
+id = "WOUKie_9i38"
+title = "Thiếu canxi"
+channel = "bs-tran-van-phuc"
+tags = ["canxi", "vi chất"]
+
+[[video]]
+id = "tDGan-oGBHM"
+title = "Cảnh báo thiếu magie"
+channel = "bs-tran-van-phuc"
+tags = ["magie", "vi chất"]
+
+[[video]]
+id = "OGRBwN4Guhc"
+title = "Số 114: Vitamin B3, điểm tựa cân bằng nội môi"
+channel = "bs-tran-van-phuc"
+tags = ["vitamin", "vi chất"]
+
+[[video]]
+id = "8aMwAF6nXnM"
+title = "Làm sạch ruột"
+channel = "bs-tran-van-phuc"
+tags = ["tiêu hoá"]
+
+[[video]]
+id = "iBBm8xIn6J4"
+title = "Trò chuyện với Bác sĩ Trần Văn Phúc"
+channel = "bs-tran-van-phuc"
+tags = ["trò chuyện"]

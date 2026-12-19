@@ -1,0 +1,59 @@
+# DỮ LIỆU GIẢ để thử giao diện và kiểm thử. Không phải đơn thuốc thật,
+# không dùng để tự điều trị. FAKE DATA for tests and screenshots only.
+#
+# Đơn thuốc thật của gia đình KHÔNG BAO GIỜ được đưa vào repository này
+# (repository public). Cách làm: soạn file TOML giống mẫu này trên máy tin cậy,
+# chạy `qhealth vault seal`, rồi xoá bản rõ. Xem docs/brief/04-VAULT.md.
+
+[[members]]
+id = "thanh-vien-a"
+name = "Thành viên A"
+birth_year = 1960
+notes = "Ví dụ: dị ứng penicillin (dữ liệu giả)."
+
+[[members]]
+id = "thanh-vien-b"
+name = "Thành viên B"
+birth_year = 2018
+notes = ""
+
+[[prescriptions]]
+member = "thanh-vien-a"
+title = "Ví dụ: tái khám huyết áp"
+date = "2026-09-12"
+doctor = "BS. Ví dụ"
+place = "Phòng khám mẫu"
+diagnosis = "Ví dụ chẩn đoán (dữ liệu giả)"
+tags = ["huyết áp", "tái khám"]
+notes = "Đo huyết áp sáng và tối, ghi lại để mang theo khi tái khám."
+
+[[prescriptions.items]]
+drug = "Thuốc mẫu X 5 mg"
+dose = "1 viên"
+schedule = "Sáng, sau ăn"
+duration = "30 ngày"
+note = "Theo chỉ định của bác sĩ."
+
+[[prescriptions]]
+member = "thanh-vien-b"
+title = "Ví dụ: sốt sau tiêm chủng"
+date = "2026-11-03"
+doctor = "BS. Ví dụ"
+place = "Phòng khám mẫu"
+diagnosis = "Ví dụ chẩn đoán (dữ liệu giả)"
+tags = ["trẻ em", "sốt"]
+notes = "Liều thuốc hạ sốt cho trẻ tính theo cân nặng: luôn hỏi bác sĩ hoặc dược sĩ."
+
+[[prescriptions.items]]
+drug = "Thuốc mẫu Y (dạng siro)"
+dose = "Theo cân nặng, bác sĩ ghi"
+schedule = "Khi sốt"
+duration = "Tối đa 3 ngày"
+note = "Quá 3 ngày còn sốt: đi khám lại."
+
+[[prescriptions.items]]
+drug = "Dung dịch bù nước mẫu Z"
+dose = "Theo hướng dẫn trên gói"
+schedule = "Uống từng ngụm nhỏ"
+duration = "Khi cần"
+note = ""

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head">
+  <h1>Tìm kiếm</h1>
+  <form class="hero-search" action="/tim-kiem" method="get" role="search">
+    <label class="sr" for="sq">Từ khoá</label>
+    <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="Ví dụ: canxi, trứng, tiêm phòng" autocomplete="off" enterkeyhint="search">
+    <button type="submit">Tìm</button>
+  </form>
+</header>
+{% if page.q.trim().is_empty() %}
+<p class="empty">Gõ tên chất dinh dưỡng, thực phẩm, thuốc hay độ tuổi. Không cần gõ dấu.</p>
+{% else %}
+<p class="muted" role="status">{{ hits.len() }} kết quả cho “{{ page.q.trim() }}”</p>
+<ul class="results">
+{% for h in hits %}
+  <li><a href="{{ h.url }}"><span class="badge">{{ h.kind }}</span> <span class="res-title">{{ h.title }}</span></a>{% if !h.summary.is_empty() %}<p>{{ h.summary }}</p>{% endif %}</li>
+{% else %}
+  <li class="empty">Không tìm thấy. Thử từ ngắn hơn, ví dụ “sắt” thay vì “thiếu sắt ở trẻ”.</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

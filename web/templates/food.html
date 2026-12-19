@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/thuc-pham">Thực phẩm</a> › <span>{{ group }}</span></nav>
+<article class="article">
+<header class="page-head t-food">
+  <p class="eyebrow">{{ group }}{% if !f.name_en.is_empty() %} · {{ f.name_en }}{% endif %}</p>
+  <h1>{{ f.name }}</h1>
+  {% if !f.summary.is_empty() %}<p class="lead">{{ f.summary }}</p>{% endif %}
+</header>
+{% if !rows.is_empty() %}
+<section class="block">
+  <h2>Thành phần trong 100 g phần ăn được</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Thành phần dinh dưỡng">
+  <table>
+    <thead><tr><th scope="col">Chất</th><th scope="col" class="num">Lượng</th><th scope="col">Đơn vị</th></tr></thead>
+    <tbody>{% for r in rows %}<tr><th scope="row"><a href="/dinh-duong/{{ r.nutrient.slug }}">{{ r.nutrient.name }}</a></th><td class="num">{{ r.value }}</td><td>{{ r.nutrient.unit }}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+{% endif %}
+{% if !f.notes.is_empty() %}<section class="block"><h2>Ghi chú</h2><ul class="checks">{% for t in f.notes %}<li>{{ t }}</li>{% endfor %}</ul></section>{% endif %}
+{% include "partials/refs.html" %}
+</article>
+{% endblock %}

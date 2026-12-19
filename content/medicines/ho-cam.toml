@@ -1,0 +1,61 @@
+# Ho, cảm. Không ghi liều.
+
+[[medicine]]
+slug = "dextromethorphan"
+name = "Dextromethorphan"
+name_en = "Dextromethorphan"
+aliases = ["DXM", "thuốc giảm ho"]
+group = "Ho, cảm"
+status = "unknown"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký, và chúng tôi chưa đối chiếu nhãn sản phẩm hay hồ sơ đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc giảm ho, tác động lên trung tâm ho ở não. Chỉ làm dịu cơn ho, không chữa nguyên nhân và không giúp khỏi bệnh nhanh hơn. Có trong nhiều thuốc ho cảm phối hợp."
+uses = [
+  "Giảm tạm thời ho khan do cảm lạnh, cúm hoặc bệnh khác.",
+]
+warnings = [
+  "Không cho trẻ dưới 4 tuổi dùng; trẻ 4 đến 11 tuổi cần thận trọng. Không dùng thuốc của người lớn cho trẻ.",
+  "Nhiều thuốc ho cảm có cùng hoạt chất: dùng hai thuốc cùng lúc có thể quá liều.",
+  "Ho kéo dài quá 7 ngày, hết rồi lại ho, hoặc ho kèm sốt, phát ban, đau đầu: ngừng thuốc và đi khám.",
+  "Dùng lượng lớn có thể gây ảo giác, co giật, khó thở, hôn mê, thậm chí tử vong.",
+]
+avoid = [
+  "Người đang dùng hoặc mới ngừng thuốc ức chế MAO (một nhóm thuốc chống trầm cảm, chống Parkinson) trong 2 tuần qua.",
+  "Người ho nhiều đờm, người hút thuốc, người bị hen, khí phế thũng, viêm phế quản mạn: hỏi bác sĩ.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
+  "Người bị phenylceton niệu: viên nhai có thể chứa aspartam.",
+]
+interactions = [
+  "Thuốc ức chế MAO (như selegilin, phenelzin): không dùng cùng.",
+  "Thuốc ho cảm phối hợp có cùng hoạt chất.",
+]
+cabinet = false
+refs = ["th-mp-dextromethorphan", "th-tt07-2017", "th-tt07-2017-tvpl", "th-tt12-2025"]
+
+[[medicine]]
+slug = "acetylcystein"
+name = "Acetylcystein"
+name_en = "Acetylcysteine (N-acetylcysteine)"
+aliases = ["acetylcysteine", "N-acetylcystein", "NAC", "thuốc long đờm"]
+group = "Ho, cảm"
+status = "otc"
+status_note = "Acetylcystein dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 1). Dạng tiêm truyền dùng tại bệnh viện. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc làm loãng đờm (cắt các liên kết trong chất nhầy). Dạng tiêm truyền còn là thuốc giải độc khi quá liều paracetamol, dùng tại bệnh viện."
+uses = [
+  "Làm loãng đờm đặc, dễ khạc khi có rối loạn tiết dịch phế quản.",
+  "Tại bệnh viện: tiêm truyền để bảo vệ gan khi quá liều paracetamol; càng sớm càng tốt.",
+]
+warnings = [
+  "Có thể gây co thắt phế quản (khó thở, khò khè) hoặc phản ứng da nặng: ngừng thuốc và đi khám.",
+  "Người khó khạc đờm có thể bị ứ đọng đờm nhiều hơn: hỏi bác sĩ.",
+]
+avoid = [
+  "Trẻ dưới 2 tuổi: chống chỉ định với dạng làm loãng đờm (theo VIDAL, Pháp).",
+  "Người bị hen hoặc khó thở: hỏi bác sĩ trước.",
+  "Người đang hoặc từng bị loét dạ dày tá tràng.",
+  "Phụ nữ có thai hoặc cho con bú: hỏi bác sĩ.",
+]
+interactions = [
+  "Thuốc kháng acid, chất hấp phụ đường tiêu hoá và một số thuốc khác có thể làm giảm hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-vidal-acetylcysteine", "th-emc-acetylcysteine-inj", "th-tt12-2025"]

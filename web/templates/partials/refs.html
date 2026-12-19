@@ -1,0 +1,10 @@
+{% if !refs.is_empty() %}
+<section class="refs" aria-labelledby="refs-h">
+  <h2 id="refs-h">Nguồn</h2>
+  <ol>
+  {% for s in refs %}
+    <li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a> <span class="muted">· {{ s.publisher }} · {{ s.date }}</span></li>
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}

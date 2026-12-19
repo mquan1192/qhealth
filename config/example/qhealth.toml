@@ -1,0 +1,17 @@
+# Mẫu cấu hình QHealth. Trên server: /etc/qhealth/qhealth.toml.
+# Sample configuration. Public values only; real paths are the operator's.
+
+listen = "127.0.0.1:8095"
+public_origin = "https://health.qhome.cloud"
+secure_cookies = true
+
+[vault]
+# Tệp đơn thuốc đã mã hoá (kết quả của `qhealth vault seal`).
+file = "/var/lib/qhealth/vault.qhv"
+# Khoá bí mật của server: 64 chữ số hex, chỉ user dịch vụ đọc được,
+# KHÔNG nằm cùng thư mục dữ liệu và KHÔNG nằm trong bản sao lưu của vault.
+pepper_file = "/etc/qhealth/vault.pepper"
+# Bộ đếm nhập sai (server tự ghi).
+guard_file = "/var/lib/qhealth/vault-guard.json"
+idle_minutes = 10
+max_minutes = 30

@@ -1,0 +1,35 @@
+# Thực phẩm, nhóm drink. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "nuoc-dua"
+name = "Nước dừa"
+name_en = "Coconut water"
+aliases = ["nước dừa tươi"]
+group = "drink"
+summary = "Nước dừa tươi chủ yếu là nước, có kali, ít năng lượng."
+notes = [
+  "Số liệu cho nước lấy trực tiếp từ quả dừa; nước dừa đóng hộp có thể thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12119"]
+[food.per_100g]
+nang-luong = 19.0
+protein = 0.72
+lipid = 0.2
+glucid = 3.71
+chat-xo = 1.1
+duong = 2.61
+canxi = 24.0
+sat = 0.29
+magie = 25.0
+kali = 250.0
+natri = 105.0
+kem = 0.1
+vitamin-c = 2.4
+vitamin-b9 = 3.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.18
+cholesterol = 0.0
+nuoc = 94.99

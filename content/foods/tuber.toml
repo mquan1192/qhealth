@@ -1,0 +1,137 @@
+# Thực phẩm, nhóm tuber. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "khoai-lang"
+name = "Khoai lang"
+name_en = "Sweet potato, raw"
+aliases = ["khoai lang ruột vàng", "khoai lang cam"]
+group = "tuber"
+summary = "Khoai lang cho tinh bột, chất xơ và nhiều tiền vitamin A, nhất là loại ruột vàng, cam."
+notes = [
+  "Số liệu cho khoai lang sống, đã gọt bỏ phần không ăn được.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11507"]
+[food.per_100g]
+nang-luong = 86.0
+protein = 1.57
+lipid = 0.05
+glucid = 20.12
+chat-xo = 3.0
+duong = 4.18
+canxi = 30.0
+sat = 0.61
+magie = 25.0
+kali = 337.0
+natri = 55.0
+kem = 0.3
+vitamin-c = 2.4
+vitamin-b9 = 11.0
+vitamin-b12 = 0.0
+vitamin-a = 709.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 77.28
+
+[[food]]
+slug = "khoai-tay"
+name = "Khoai tây"
+name_en = "Potato, raw"
+aliases = ["khoai tây cả vỏ"]
+group = "tuber"
+summary = "Khoai tây cho tinh bột, kali và vitamin C."
+notes = [
+  "Số liệu cho khoai tây sống cả vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11352"]
+[food.per_100g]
+nang-luong = 77.0
+protein = 2.05
+lipid = 0.09
+glucid = 17.49
+chat-xo = 2.1
+duong = 0.82
+canxi = 12.0
+sat = 0.81
+magie = 23.0
+kali = 425.0
+natri = 6.0
+kem = 0.3
+vitamin-c = 19.7
+vitamin-b9 = 15.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 79.25
+
+[[food]]
+slug = "san"
+name = "Sắn"
+name_en = "Cassava, raw"
+aliases = ["khoai mì", "củ mì"]
+group = "tuber"
+summary = "Sắn giàu tinh bột, cho nhiều năng lượng nhưng ít chất đạm."
+notes = [
+  "Số liệu cho củ sắn sống ; luôn nấu chín trước khi ăn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11134"]
+[food.per_100g]
+nang-luong = 160.0
+protein = 1.36
+lipid = 0.28
+glucid = 38.06
+chat-xo = 1.8
+duong = 1.7
+canxi = 16.0
+sat = 0.27
+magie = 21.0
+kali = 271.0
+natri = 14.0
+kem = 0.34
+vitamin-c = 20.6
+vitamin-b9 = 27.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.07
+cholesterol = 0.0
+nuoc = 59.68
+
+[[food]]
+slug = "khoai-mon"
+name = "Khoai môn"
+name_en = "Taro, raw"
+aliases = ["khoai sọ", "môn"]
+group = "tuber"
+summary = "Khoai môn cho tinh bột, chất xơ và nhiều kali."
+notes = [
+  "Số liệu cho củ khoai môn sống đã gọt vỏ; luôn nấu chín trước khi ăn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11518"]
+[food.per_100g]
+nang-luong = 112.0
+protein = 1.5
+lipid = 0.2
+glucid = 26.46
+chat-xo = 4.1
+duong = 0.4
+canxi = 43.0
+sat = 0.55
+magie = 33.0
+kali = 591.0
+natri = 11.0
+kem = 0.23
+vitamin-c = 4.5
+vitamin-b9 = 22.0
+vitamin-b12 = 0.0
+vitamin-a = 4.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 70.64

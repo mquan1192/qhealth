@@ -1,0 +1,69 @@
+# Thực phẩm, nhóm egg. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "trung-ga"
+name = "Trứng gà"
+name_en = "Chicken egg, raw"
+aliases = ["trứng"]
+group = "egg"
+summary = "Trứng gà cho đạm chất lượng cao, vitamin A, D và B12."
+notes = [
+  "Số liệu cho trứng tươi cả lòng trắng và lòng đỏ, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01123"]
+[food.per_100g]
+nang-luong = 143.0
+protein = 12.56
+lipid = 9.51
+glucid = 0.72
+chat-xo = 0.0
+duong = 0.37
+canxi = 56.0
+sat = 1.75
+magie = 12.0
+kali = 138.0
+natri = 142.0
+kem = 1.29
+vitamin-c = 0.0
+vitamin-b9 = 47.0
+vitamin-b12 = 0.89
+vitamin-a = 160.0
+vitamin-d = 2.0
+acid-beo-bao-hoa = 3.13
+cholesterol = 372.0
+nuoc = 76.15
+
+[[food]]
+slug = "trung-vit"
+name = "Trứng vịt"
+name_en = "Duck egg, raw"
+aliases = ["trứng vịt tươi"]
+group = "egg"
+summary = "Trứng vịt cho đạm, vitamin B12 và folate, nhưng nhiều cholesterol hơn trứng gà."
+notes = [
+  "Số liệu cho trứng vịt tươi chưa nấu; 100 g có 884 mg cholesterol, so với 372 mg ở trứng gà (cùng nguồn).",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01138", "tp-usda-sr28-01123"]
+[food.per_100g]
+nang-luong = 185.0
+protein = 12.81
+lipid = 13.77
+glucid = 1.45
+chat-xo = 0.0
+duong = 0.93
+canxi = 64.0
+sat = 3.85
+magie = 17.0
+kali = 222.0
+natri = 146.0
+kem = 1.41
+vitamin-c = 0.0
+vitamin-b9 = 80.0
+vitamin-b12 = 5.4
+vitamin-a = 194.0
+vitamin-d = 1.7
+acid-beo-bao-hoa = 3.68
+cholesterol = 884.0
+nuoc = 70.83

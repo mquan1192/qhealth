@@ -1,0 +1,84 @@
+# Nguồn cho danh sách kênh và video (docs/research/RQ-03-doctor-channels.md).
+
+[[source]]
+id = "vd-phuc-about"
+title = "Bác sĩ Trần Văn Phúc Official: phần giới thiệu kênh"
+publisher = "YouTube, kênh Bác sĩ Trần Văn Phúc Official"
+url = "https://www.youtube.com/@BacsiTranVanPhucOfficial/about"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+note = "Kênh tự giới thiệu là kênh của BS Trần Văn Phúc, Bệnh viện Saint Paul, Hà Nội."
+
+[[source]]
+id = "vd-dantri-phuc"
+title = "Bác sĩ Trần Văn Phúc: ùn tắc ở bệnh viện đáng sợ hơn ùn tắc giao thông"
+publisher = "Báo Dân trí"
+url = "https://dantri.com.vn/thoi-su/bac-si-tran-van-phuc-un-tac-o-benh-vien-dang-so-hon-un-tac-giao-thong-20251016062142309.htm"
+date = "2025-10-16"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "vd-xaydung-phuc"
+title = "Khi bác sĩ, tiến sĩ kinh tế đam mê viết báo"
+publisher = "Báo Xây dựng"
+url = "https://baoxaydung.vn/khi-bac-si-tien-si-kinh-te-dam-me-viet-bao-192556392.htm"
+date = "không rõ"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "vd-byt"
+title = "Kênh YouTube Bộ Y tế (Vietnam Ministry of Health)"
+publisher = "Bộ Y tế"
+url = "https://www.youtube.com/channel/UCfUUVsaHvBCaSq44Xh-vx_g"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+
+[[source]]
+id = "vd-gdsk"
+title = "Kênh YouTube Trung tâm Truyền thông Giáo dục sức khỏe Trung ương"
+publisher = "Trung tâm Truyền thông GDSK Trung ương, Bộ Y tế"
+url = "https://www.youtube.com/channel/UCvZjlWIrxsVP5wBbNfuowFA"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+
+[[source]]
+id = "vd-vdd"
+title = "Kênh YouTube Viện Dinh dưỡng Quốc gia"
+publisher = "Viện Dinh dưỡng Quốc gia"
+url = "https://www.youtube.com/channel/UC-DNUlCDAz_9LTrxqot4BeQ"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+
+[[source]]
+id = "vd-bachmai"
+title = "Kênh YouTube Bệnh viện Bạch Mai"
+publisher = "YouTube"
+url = "https://www.youtube.com/channel/UCouAEVtQeC8cmk1p8VBRXxQ"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+note = "Trang kênh không ghi đơn vị vận hành; cần đối chiếu với website bệnh viện."
+
+[[source]]
+id = "vd-vinmec"
+title = "Kênh YouTube Bệnh viện Đa khoa Quốc tế Vinmec: giới thiệu"
+publisher = "Vinmec"
+url = "https://www.youtube.com/channel/UCuqtKp77ZbFRUFLq05-ddkw/about"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"
+
+[[source]]
+id = "vd-tamanh"
+title = "Kênh YouTube Bệnh viện Đa khoa Tâm Anh"
+publisher = "Bệnh viện Đa khoa Tâm Anh"
+url = "https://www.youtube.com/channel/UCpfNT4Shp-UJ8Dbzowm_YRQ"
+date = "2026"
+accessed = "2026-12-19"
+kind = "video"

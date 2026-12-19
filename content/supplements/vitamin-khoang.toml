@@ -1,0 +1,284 @@
+# Vitamin và chất khoáng dạng thực phẩm bảo vệ sức khỏe. Không hứa hẹn tác dụng; không ghi liều dùng.
+# Trang hiển thị cảnh báo: thực phẩm bảo vệ sức khỏe không phải là thuốc, không có tác dụng thay thế thuốc chữa bệnh.
+
+[[supplement]]
+slug = "vitamin-tong-hop"
+name = "Vitamin tổng hợp"
+name_en = "Multivitamin/mineral supplements"
+aliases = ["vitamin tổng hợp", "multivitamin", "vitamin khoáng chất", "MVM"]
+nutrient = ""
+evidence = "limited"
+summary = "Viên phối hợp nhiều vitamin và chất khoáng, không có công thức chuẩn. Với người khoẻ mạnh ăn uống đủ, phần lớn nghiên cứu thấy ít hoặc không có tác dụng lên nguy cơ bệnh mạn tính hay tử vong. USPSTF (Hoa Kỳ, 2022) kết luận chưa đủ bằng chứng để khuyên hay không khuyên dùng vitamin tổng hợp để phòng bệnh tim mạch và ung thư."
+may_help = [
+  "Phụ nữ có thể mang thai và phụ nữ có thai: loại dành cho thai kỳ giúp đủ acid folic, sắt, iod, vitamin D.",
+  "Người ăn chay trường, người ăn rất ít hoặc kém ăn.",
+  "Người trên 50 tuổi có thể cần thêm vitamin B12 từ thực phẩm tăng cường hoặc viên bổ sung.",
+]
+not_shown = [
+  "Không thấy giảm bệnh tim mạch ở người khoẻ mạnh.",
+  "Tác dụng phòng ung thư chưa rõ, các nghiên cứu cho kết quả trái ngược.",
+  "Không thay được bữa ăn đa dạng, vì thực phẩm còn có chất xơ và nhiều chất có lợi khác.",
+]
+cautions = [
+  "Dùng cùng thực phẩm tăng cường hoặc viên bổ sung khác dễ vượt giới hạn tối đa (UL) của sắt, vitamin A, kẽm, niacin, acid folic.",
+  "Người hút thuốc hoặc đã từng hút thuốc: tránh loại có nhiều beta-caroten hoặc vitamin A vì có thể tăng nguy cơ ung thư phổi.",
+  "Phụ nữ có thai: quá nhiều vitamin A có thể tăng nguy cơ dị tật thai.",
+  "Người đang dùng warfarin: hỏi bác sĩ trước khi dùng loại có vitamin K.",
+]
+food_first = "Ưu tiên bữa ăn đa dạng: rau, quả, ngũ cốc, đạm động vật và thực vật. Viên bổ sung chỉ hữu ích khi nhu cầu không thể đáp ứng bằng thức ăn, ví dụ khi mang thai. Hỏi nhân viên y tế trước khi chọn."
+refs = ["th-ods-mvm", "th-uspstf-2022"]
+
+[[supplement]]
+slug = "vitamin-c"
+name = "Vitamin C"
+name_en = "Vitamin C (ascorbic acid)"
+aliases = ["acid ascorbic", "ascorbic acid", "vitamin C sủi"]
+nutrient = "vitamin-c"
+evidence = "limited"
+summary = "Thiếu vitamin C hiếm gặp ở người ăn đủ rau quả. Uống đều đặn không làm giảm nguy cơ bị cảm ở phần lớn mọi người, chỉ có thể rút ngắn hoặc làm nhẹ cơn cảm một chút; bắt đầu uống khi đã có triệu chứng thì dường như không có tác dụng."
+may_help = [
+  "Người hút thuốc hoặc hít khói thuốc thụ động (nhu cầu cao hơn).",
+  "Người ăn rất hạn chế, kém hấp thu nặng, một số bệnh ung thư, người chạy thận nhân tạo: theo bác sĩ.",
+  "Người có nguy cơ cao thoái hoá điểm vàng giai đoạn muộn: dùng trong công thức phối hợp riêng theo bác sĩ mắt.",
+]
+not_shown = [
+  "Không phòng được cảm lạnh ở người bình thường.",
+  "Viên bổ sung không cho thấy phòng được ung thư.",
+  "Chưa rõ có giảm bệnh tim mạch hay đục thuỷ tinh thể.",
+]
+cautions = [
+  "Dùng liều cao có thể gây tiêu chảy, buồn nôn, đau quặn bụng.",
+  "Người bị bệnh ứ sắt (hemochromatosis) có thể nặng thêm.",
+  "Đang hoá trị hoặc xạ trị: hỏi bác sĩ trước.",
+]
+food_first = "Cam, quýt, bưởi, ổi, ớt chuông, kiwi, bông cải xanh, dâu tây, cà chua. Nấu lâu và để lâu làm mất vitamin C; hấp ít mất hơn luộc lâu."
+refs = ["th-ods-vitc", "th-uspstf-2022"]
+
+[[supplement]]
+slug = "vitamin-d"
+name = "Vitamin D"
+name_en = "Vitamin D"
+aliases = ["vitamin D3", "cholecalciferol", "D3 K2"]
+nutrient = "vitamin-d"
+evidence = "strong"
+summary = "Rõ lợi ích cho đúng đối tượng: trẻ bú mẹ cần bổ sung vitamin D theo khuyến nghị, và người được chẩn đoán thiếu vitamin D cần bổ sung theo bác sĩ. Với người không thiếu, các nghiên cứu lớn không cho thấy vitamin D phòng được ung thư, bệnh tim, trầm cảm hay đái tháo đường."
+may_help = [
+  "Trẻ bú mẹ (theo khuyến nghị của NIH ODS, Hoa Kỳ).",
+  "Người được bác sĩ chẩn đoán thiếu vitamin D.",
+  "Người có nguy cơ thiếu: người cao tuổi, ít ra nắng hoặc che kín da, da sẫm màu, béo phì, đã phẫu thuật giảm cân, bệnh gây kém hấp thu chất béo (Crohn, celiac, viêm loét đại tràng): hỏi bác sĩ.",
+]
+not_shown = [
+  "Không giảm nguy cơ ung thư vú, đại trực tràng, phổi.",
+  "Không giảm bệnh tim hay tử vong do tim mạch.",
+  "Không phòng hay giảm trầm cảm.",
+  "Không cải thiện đường huyết và không ngăn tiền đái tháo đường chuyển thành đái tháo đường ở phần lớn người.",
+  "Phối hợp với canxi chỉ làm xương chắc hơn chút ít ở người cao tuổi; chưa rõ có giảm té ngã, gãy xương không.",
+]
+cautions = [
+  "Thừa vitamin D, thường do uống quá nhiều viên bổ sung, có thể gây hại nghiêm trọng. Giới hạn tối đa (UL) cho người lớn là 100 µg (4.000 IU) mỗi ngày từ mọi nguồn; trẻ nhỏ thấp hơn.",
+  "Tương tác: orlistat làm giảm hấp thu; corticoid như prednisolon làm giảm vitamin D; statin có thể kém tác dụng khi dùng vitamin D liều cao; lợi tiểu thiazid cùng vitamin D có thể làm tăng canxi máu.",
+]
+food_first = "Ít thực phẩm tự nhiên giàu vitamin D: cá béo (cá hồi, cá ngừ, cá thu), dầu gan cá, lòng đỏ trứng, gan, nấm được chiếu tia UV, và thực phẩm tăng cường như sữa."
+refs = ["th-ods-vitd", "th-ods-mvm", "th-uspstf-2022"]
+
+[[supplement]]
+slug = "canxi"
+name = "Canxi"
+name_en = "Calcium"
+aliases = ["calci", "canxi cacbonat", "canxi citrat", "calcium"]
+nutrient = "canxi"
+evidence = "moderate"
+summary = "Canxi cần cho xương và răng. Viên canxi, có hoặc không kèm vitamin D, làm tăng mật độ xương ở người cao tuổi trong một số nghiên cứu nhưng không phải tất cả; chưa rõ có phòng được gãy xương không. Lấy canxi từ thức ăn là chính."
+may_help = [
+  "Người ăn uống không đủ canxi: phụ nữ sau mãn kinh, người không uống sữa (bất dung nạp lactose, dị ứng sữa, ăn chay trường).",
+  "Người được bác sĩ chỉ định trong điều trị loãng xương.",
+]
+not_shown = [
+  "Chưa rõ có giảm gãy xương ở người khoẻ mạnh.",
+  "Kết quả về ung thư đại trực tràng và bệnh tim còn trái ngược.",
+]
+cautions = [
+  "Có thể gây đầy hơi, chướng bụng, táo bón.",
+  "Giới hạn tối đa (UL) từ mọi nguồn: 2.500 mg/ngày cho người 19–50 tuổi, 2.000 mg/ngày từ 51 tuổi.",
+  "Tương tác với levothyroxin (thuốc tuyến giáp), kháng sinh nhóm quinolon, lithium và dolutegravir (thuốc HIV). Hỏi dược sĩ về khoảng cách giữa các thuốc.",
+  "Canxi cacbonat hấp thu tốt nhất khi uống cùng bữa ăn; canxi citrat hấp thu được cả khi đói.",
+]
+food_first = "Sữa, sữa chua, phô mai; cá nhỏ ăn cả xương (cá mòi, cá hộp có xương); một số loại đậu phụ; cải xoăn, bông cải xanh, cải thìa; sữa đậu nành tăng cường canxi."
+refs = ["th-ods-calcium"]
+
+[[supplement]]
+slug = "sat"
+name = "Sắt"
+name_en = "Iron"
+aliases = ["viên sắt", "sắt fumarat", "sắt sulfat", "iron"]
+nutrient = "sat"
+evidence = "strong"
+summary = "Rõ lợi ích cho đúng đối tượng: WHO khuyến nghị phụ nữ có thai uống sắt và acid folic hằng ngày để phòng thiếu máu ở mẹ, nhẹ cân và sinh non. Người được chẩn đoán thiếu máu thiếu sắt bổ sung theo bác sĩ. Người không thiếu sắt không nên tự uống."
+may_help = [
+  "Phụ nữ có thai: sắt kèm acid folic hằng ngày theo khuyến nghị của WHO và nhân viên y tế.",
+  "Người được chẩn đoán thiếu sắt hoặc thiếu máu thiếu sắt.",
+  "Nhóm hay thiếu sắt: trẻ nhỏ, phụ nữ dưới 50 tuổi, người mất máu, người ăn chay không ăn thịt cá, người bệnh tiêu hoá kém hấp thu: hỏi nhân viên y tế.",
+]
+not_shown = [
+  "Không cải thiện thiếu máu do bệnh mạn tính.",
+  "Không có lợi cho người đủ sắt.",
+]
+cautions = [
+  "Ngộ độc sắt do trẻ uống nhầm là nguyên nhân hàng đầu gây tử vong do ngộ độc ở trẻ dưới 6 tuổi: cất xa tầm tay trẻ.",
+  "Liều cao, nhất là khi đói, có thể gây đau dạ dày, buồn nôn, nôn, táo bón, tiêu chảy.",
+  "Giới hạn tối đa (UL) từ mọi nguồn: 45 mg/ngày cho người lớn, 40 mg/ngày cho trẻ đến 13 tuổi, trừ khi bác sĩ chỉ định điều trị.",
+  "Người bị bệnh ứ sắt (hemochromatosis) không dùng viên sắt và vitamin C.",
+  "Tương tác: làm giảm tác dụng levothyroxin và levodopa; thuốc ức chế bơm proton như omeprazol làm giảm hấp thu sắt; thuốc kháng acid nên uống cách xa.",
+]
+food_first = "Thịt nạc, hải sản, thịt gia cầm (sắt dễ hấp thu); đậu đỗ, rau lá xanh đậm, các loại hạt. Ăn kèm rau quả giàu vitamin C hoặc kèm thịt cá giúp hấp thu sắt từ thực vật tốt hơn."
+refs = ["th-who-ifa-pregnancy", "th-vdd-unicef-me-2019", "th-ods-iron", "th-mp-antacid"]
+
+[[supplement]]
+slug = "acid-folic"
+name = "Acid folic"
+name_en = "Folic acid (folate)"
+aliases = ["axit folic", "folate", "vitamin B9", "folic"]
+nutrient = "vitamin-b9"
+evidence = "strong"
+summary = "Rõ lợi ích cho đúng đối tượng: uống acid folic trước khi mang thai và trong những tuần đầu thai kỳ giúp phòng dị tật ống thần kinh (dị tật não và cột sống) ở thai nhi. WHO khuyên bắt đầu càng sớm càng tốt, tốt nhất là trước khi thụ thai."
+may_help = [
+  "Phụ nữ và thiếu nữ có thể mang thai: 400 µg acid folic mỗi ngày từ viên bổ sung hoặc thực phẩm tăng cường theo NIH ODS; USPSTF khuyến nghị 400–800 µg mỗi ngày cho người dự định hoặc có thể mang thai.",
+  "Phụ nữ có thai: acid folic kèm sắt hằng ngày theo WHO.",
+  "Người nghiện rượu, người bệnh kém hấp thu (celiac, viêm ruột): theo bác sĩ.",
+]
+not_shown = [
+  "USPSTF (2022) chưa đủ bằng chứng để khuyên người lớn không mang thai dùng các vitamin đơn lẻ để phòng bệnh tim mạch và ung thư.",
+]
+cautions = [
+  "Liều cao có thể che lấp thiếu vitamin B12: thiếu máu được sửa nhưng tổn thương thần kinh vẫn tiến triển.",
+  "Giới hạn tối đa (UL) của acid folic từ viên bổ sung và thực phẩm tăng cường: 1.000 µg/ngày cho người lớn.",
+  "Tương tác: methotrexat; thuốc chống động kinh (phenytoin, carbamazepin, valproat); sulfasalazin. Báo bác sĩ.",
+]
+food_first = "Rau lá xanh đậm, măng tây, cải Brussels, cam, các loại đậu, hạt, gan. Phụ nữ có thể mang thai được khuyên dùng thêm acid folic từ viên bổ sung hoặc thực phẩm tăng cường, ngoài folate trong bữa ăn."
+refs = ["th-ods-folate", "th-who-ifa-pregnancy", "th-uspstf-ab", "th-uspstf-2022", "th-vdd-unicef-me-2019"]
+
+[[supplement]]
+slug = "kem"
+name = "Kẽm"
+name_en = "Zinc"
+aliases = ["zinc", "kẽm gluconat", "kẽm sulfat"]
+nutrient = "kem"
+evidence = "moderate"
+summary = "Kẽm rút ngắn thời gian tiêu chảy ở trẻ em ở các nước thu nhập thấp; WHO và UNICEF khuyến nghị dùng kẽm kèm ORS khi trẻ tiêu chảy. Với cảm lạnh, kết quả không thống nhất và bằng chứng có độ tin cậy thấp."
+may_help = [
+  "Trẻ bị tiêu chảy: dùng kẽm 10–14 ngày kèm ORS theo hướng dẫn của nhân viên y tế; tác dụng có thể ít ở trẻ đủ dinh dưỡng.",
+  "Nhóm dễ thiếu kẽm: người ăn chay, phụ nữ có thai và cho con bú, trẻ bú mẹ hoàn toàn sau 6 tháng, người bệnh viêm ruột hoặc đã phẫu thuật dạ dày ruột, người nghiện rượu.",
+  "Người thoái hoá điểm vàng mức trung bình: kẽm nằm trong công thức AREDS theo chỉ định bác sĩ mắt.",
+]
+not_shown = [
+  "Không rõ phòng được cảm lạnh; có thể rút ngắn cơn cảm khi dùng sớm, bằng chứng độ tin cậy thấp.",
+]
+cautions = [
+  "Dùng nhiều có thể gây buồn nôn, chóng mặt, đau đầu, nôn, chán ăn.",
+  "Dùng lâu liều cao làm giảm hấp thu đồng, giảm miễn dịch. Giới hạn tối đa (UL) cho người lớn: 40 mg/ngày.",
+  "Tương tác: làm giảm hấp thu kháng sinh nhóm quinolon và tetracyclin, và penicilamin; lợi tiểu thiazid làm mất kẽm qua nước tiểu.",
+]
+food_first = "Hàu, hải sản có vỏ, thịt đỏ, thịt gia cầm, đậu đỗ, các loại hạt, ngũ cốc nguyên hạt."
+refs = ["th-ods-zinc", "th-who-diarrhoea", "th-vdd-unicef-me-2019"]
+
+[[supplement]]
+slug = "magie"
+name = "Magie"
+name_en = "Magnesium"
+aliases = ["magnesi", "magnesium", "magie B6", "Mg-B6"]
+nutrient = "magie"
+evidence = "limited"
+summary = "Magie có nhiều trong thức ăn. Viên bổ sung có thể làm huyết áp giảm nhẹ và giảm nhẹ tần suất đau nửa đầu trong vài nghiên cứu nhỏ; các tác dụng khác còn đang được nghiên cứu."
+may_help = [
+  "Người dễ thiếu magie: bệnh tiêu hoá (Crohn, celiac), đái tháo đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ.",
+  "Đau nửa đầu: chỉ dùng khi có bác sĩ theo dõi.",
+]
+not_shown = [
+  "Chưa rõ viên bổ sung có giúp người đã bị đái tháo đường.",
+  "Tác dụng lên mật độ xương cần thêm nghiên cứu.",
+]
+cautions = [
+  "Liều cao từ viên bổ sung hay thuốc gây tiêu chảy, buồn nôn, đau quặn bụng; rất cao có thể gây loạn nhịp tim, ngừng tim.",
+  "Giới hạn tối đa (UL) từ viên bổ sung và thuốc: 350 mg/ngày cho người từ 9 tuổi.",
+  "Tương tác: giảm hấp thu thuốc loãng xương nhóm bisphosphonat và một số kháng sinh nếu uống gần nhau; thuốc lợi tiểu và thuốc dạ dày dùng lâu làm thay đổi magie máu.",
+]
+food_first = "Đậu đỗ, các loại hạt, ngũ cốc nguyên hạt, rau lá xanh như rau bina, sữa và sữa chua."
+refs = ["th-ods-magnesium"]
+
+[[supplement]]
+slug = "vitamin-b12"
+name = "Vitamin B12"
+name_en = "Vitamin B12 (cobalamin)"
+aliases = ["cobalamin", "cyanocobalamin", "methylcobalamin", "B12"]
+nutrient = "vitamin-b12"
+evidence = "moderate"
+summary = "B12 chỉ có tự nhiên trong thức ăn nguồn động vật. Người ăn chay trường, người cao tuổi kém hấp thu và người dùng lâu một số thuốc dễ thiếu. Với người đã đủ B12, viên bổ sung không làm tăng năng lượng hay sức bền."
+may_help = [
+  "Người ăn chay trường hoặc ăn chay lâu ngày; phụ nữ ăn chay đang mang thai hoặc cho con bú.",
+  "Người trên 50 tuổi: nên có B12 từ thực phẩm tăng cường hoặc viên bổ sung vì hấp thu từ thức ăn giảm.",
+  "Người thiếu máu ác tính, viêm teo dạ dày, đã phẫu thuật dạ dày ruột, bệnh celiac hoặc Crohn: điều trị theo bác sĩ.",
+]
+not_shown = [
+  "Không giảm bệnh tim, đột quỵ dù làm giảm homocystein.",
+  "Không thấy cải thiện trí nhớ ở phần lớn người cao tuổi.",
+  "Không tăng năng lượng, sức bền ở người đã đủ B12.",
+]
+cautions = [
+  "Chưa ghi nhận tác hại kể cả liều cao; chưa đặt giới hạn tối đa (UL).",
+  "Metformin và thuốc giảm tiết acid dạ dày (omeprazol, lansoprazol, cimetidin) dùng lâu có thể làm giảm B12: hỏi bác sĩ về xét nghiệm.",
+]
+food_first = "Cá, thịt, gia cầm, trứng, sữa; nghêu, hàu, gan bò rất giàu B12. Thực vật không có B12 trừ khi được tăng cường."
+refs = ["th-ods-b12", "th-ods-mvm"]
+
+[[supplement]]
+slug = "vitamin-nhom-b"
+name = "Vitamin nhóm B"
+name_en = "B-complex vitamins"
+aliases = ["B complex", "vitamin 3B", "B1 B6 B12", "vitamin B6"]
+nutrient = ""
+evidence = "limited"
+summary = "Viên phối hợp nhiều vitamin nhóm B. Thiếu thì cần bổ sung, nhưng ở người ăn uống đủ, vitamin B không cho thấy giảm bệnh tim, đột quỵ hay cải thiện trí nhớ. Dùng lâu vitamin B6 liều cao có thể gây tổn thương thần kinh."
+may_help = [
+  "Người được chẩn đoán thiếu một vitamin nhóm B cụ thể: theo bác sĩ.",
+  "Nhóm dễ thiếu B6: bệnh thận, bệnh tự miễn, viêm ruột, nghiện rượu.",
+  "Buồn nôn khi mang thai: vitamin B6 có thể được dùng dưới sự theo dõi của bác sĩ.",
+]
+not_shown = [
+  "B6 và B12 làm giảm homocystein nhưng không giảm bệnh tim, đột quỵ.",
+  "Không cải thiện trí nhớ hay tâm trạng ở người khoẻ hoặc người sa sút trí tuệ.",
+  "Không phòng được ung thư.",
+]
+cautions = [
+  "Dùng vitamin B6 liều cao kéo dài từ một năm trở lên có thể gây tổn thương thần kinh nặng, mất kiểm soát cử động; thường hết khi ngừng.",
+  "Giới hạn tối đa (UL) của B6 cho người lớn ở Hoa Kỳ là 100 mg/ngày từ mọi nguồn; năm 2023 Cơ quan An toàn Thực phẩm châu Âu đặt mức thấp hơn, 12 mg/ngày.",
+  "Tương tác của B6: một số thuốc chống động kinh, theophyllin, cycloserin.",
+]
+food_first = "Thịt, cá, trứng, sữa, đậu đỗ, ngũ cốc nguyên hạt, rau xanh cung cấp đủ các vitamin nhóm B cho phần lớn người ăn uống đa dạng."
+refs = ["th-ods-b6", "th-ods-b12", "th-ods-mvm"]
+
+[[supplement]]
+slug = "omega-3-dau-ca"
+name = "Omega-3, dầu cá"
+name_en = "Omega-3 fatty acids, fish oil"
+aliases = ["dầu cá", "fish oil", "DHA", "EPA", "omega 3"]
+nutrient = "omega-3"
+evidence = "moderate"
+summary = "Tổng quan Cochrane 2020 (86 thử nghiệm, 162.796 người): omega-3 chuỗi dài gần như không thay đổi tử vong chung và biến cố tim mạch (bằng chứng độ tin cậy cao), có thể giảm nhẹ biến cố mạch vành (độ tin cậy thấp), và làm giảm triglycerid khoảng 15%."
+may_help = [
+  "Người có triglycerid máu cao: theo bác sĩ.",
+  "Người đã có bệnh tim: Hiệp hội Tim Hoa Kỳ gợi ý ưu tiên lấy từ thức ăn, viên bổ sung là lựa chọn khi có bác sĩ hướng dẫn.",
+  "Phụ nữ có thai, cho con bú ăn chay: có thể cần DHA, EPA; hỏi nhân viên y tế.",
+]
+not_shown = [
+  "Không giảm tử vong chung hay biến cố tim mạch nói chung.",
+  "Không giảm nguy cơ ung thư chung trong thử nghiệm lớn.",
+  "Không làm chậm thoái hoá điểm vàng đã có; khô mắt không cải thiện hơn giả dược trong thử nghiệm lớn.",
+  "Tác dụng lên trí nhớ, sa sút trí tuệ chưa thống nhất.",
+]
+cautions = [
+  "Tác dụng phụ nhẹ: vị tanh, hôi miệng, ợ nóng, buồn nôn, khó chịu bụng, tiêu chảy, đau đầu.",
+  "Liều cao có thể gây chảy máu khi dùng cùng warfarin hoặc thuốc chống đông khác.",
+  "FDA Hoa Kỳ khuyên không quá 5 g EPA và DHA mỗi ngày từ viên bổ sung.",
+]
+food_first = "Cá béo (cá hồi, cá thu, cá trích, cá mòi, cá ngừ); hạt lanh, hạt chia, óc chó; dầu đậu nành, dầu hạt cải. Phụ nữ có thai nên chọn cá ít thủy ngân."
+refs = ["th-cochrane-omega3", "th-ods-omega3", "th-ods-mvm"]

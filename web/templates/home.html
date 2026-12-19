@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">Có nguồn Bộ Y tế, Viện Dinh dưỡng, WHO</p>
+  <h1>Ăn gì, uống gì, khám gì ở mỗi độ tuổi</h1>
+  <p class="lead">Sổ tay sức khỏe của gia đình: chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng, kèm việc cần làm để phòng bệnh theo từng giai đoạn của đời người.</p>
+  <form class="hero-search" action="/tim-kiem" method="get" role="search">
+    <label class="sr" for="hq">Tìm trong QHealth</label>
+    <input id="hq" name="q" type="search" placeholder="Ví dụ: vitamin D, rau ngót, 40 tuổi" autocomplete="off" enterkeyhint="search">
+    <button type="submit">Tìm</button>
+  </form>
+</section>
+
+{% if !stages.is_empty() %}
+<section class="block" aria-labelledby="ages-h">
+  <div class="block-head"><h2 id="ages-h">Theo độ tuổi</h2><a href="/theo-tuoi">Xem cả hành trình</a></div>
+  <ol class="age-strip">
+  {% for st in stages %}
+    <li><a href="/theo-tuoi/{{ st.slug }}"><span class="age">{{ st.ages }}</span><span class="age-name">{{ st.name }}</span></a></li>
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+<section class="block" aria-labelledby="sec-h">
+  <h2 id="sec-h" class="sr">Các mục</h2>
+  <div class="tiles">
+    <a class="tile t-nutri" href="/dinh-duong"><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M12 21c5-3 8-7.5 8-12.5A4.5 4.5 0 0 0 12 6a4.5 4.5 0 0 0-8 2.5C4 13.5 7 18 12 21Z"/></svg></span><span class="tile-title">Dinh dưỡng</span><span class="tile-sub">{{ lib.nutrients.len() }} chất: vai trò, nhu cầu, thiếu và thừa</span></a>
+    <a class="tile t-food" href="/thuc-pham"><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M4 12h16a8 8 0 0 1-16 0ZM8 8c0-2 1-3 2-4M12 8c0-2 1-3 2-4"/></svg></span><span class="tile-title">Thực phẩm</span><span class="tile-sub">{{ lib.foods.len() }} loại: thành phần trong 100 g</span></a>
+    <a class="tile t-age" href="/theo-tuoi"><span class="tile-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="tile-title">Theo độ tuổi</span><span class="tile-sub">Tiêm chủng, khám, tầm soát cho từng giai đoạn</span></a>
+    <a class="tile t-med" href="/thuoc"><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="m9.2 8 5.6 8"/></svg></span><span class="tile-title">Thuốc</span><span class="tile-sub">Tủ thuốc gia đình, thuốc kê đơn và không kê đơn</span></a>
+    <a class="tile t-supp" href="/thuc-pham-chuc-nang"><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="13.5" rx="2.5"/><path d="M8.5 3.5h7V7h-7zM10 13h4M12 11v4"/></svg></span><span class="tile-title">Thực phẩm chức năng</span><span class="tile-sub">Loại nào có bằng chứng, loại nào không</span></a>
+    <a class="tile t-moh" href="/bo-y-te"><span class="tile-ico"><svg viewBox="0 0 24 24"><path d="M12 3.5 4.5 6.5v5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5v-5Z"/><path d="M12 9v6M9 12h6"/></svg></span><span class="tile-title">Bộ Y tế</span><span class="tile-sub">Tháp dinh dưỡng, lời khuyên, thực đơn mẫu</span></a>
+    <a class="tile t-doc" href="/bac-si"><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="3"/><path d="m10.5 9.5 4 2.5-4 2.5Z"/></svg></span><span class="tile-title">Lời khuyên bác sĩ</span><span class="tile-sub">{{ lib.channels.len() }} kênh chính thức, bệnh viện và bác sĩ, ghi rõ mức tin cậy</span></a>
+    <a class="tile t-vault" href="/don-thuoc"><span class="tile-ico"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg></span><span class="tile-title">Đơn thuốc gia đình</span><span class="tile-sub">Khu vực riêng, mở bằng mã PIN 6 số</span></a>
+  </div>
+</section>
+
+<section class="block note-block">
+  <h2>Cách QHealth chọn thông tin</h2>
+  <ul class="checks">
+    <li>Ưu tiên hướng dẫn của Bộ Y tế và Viện Dinh dưỡng Quốc gia; khi Việt Nam chưa có, dùng WHO và cơ quan y tế uy tín.</li>
+    <li>Mỗi trang ghi nguồn và ngày đọc. <a href="/nguon">Xem toàn bộ nguồn</a>.</li>
+    <li>Trang thuốc không ghi liều dùng: liều do bác sĩ, dược sĩ và tờ hướng dẫn quyết định.</li>
+  </ul>
+</section>
+{% endblock %}

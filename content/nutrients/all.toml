@@ -1,0 +1,1450 @@
+# Chất dinh dưỡng. Slug và đơn vị là khóa dùng chung với content/foods (per_100g): không đổi.
+# Nutrients. Slugs and units are shared keys with content/foods (per_100g): do not change them.
+#
+# Nhu cầu khuyến nghị lấy từ "Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam" (Bộ Y tế – Viện Dinh dưỡng, 2016,
+# QĐ 2615/QĐ-BYT), đọc trực tiếp (dd-byt-nhu-cau-2016) hoặc qua tài liệu của Bộ Y tế / Viện Dinh dưỡng trích lại.
+# Dòng nào lấy giá trị của Hoa Kỳ (NIH) thì ghi rõ trong note và ref.
+
+# ───────────────────────── Năng lượng ─────────────────────────
+
+[[nutrient]]
+slug = "nang-luong"
+name = "Năng lượng"
+name_en = "Energy"
+aliases = ["calo", "kcal", "calories", "năng lượng khẩu phần"]
+group = "energy"
+unit = "kcal"
+summary = "Năng lượng là \"nhiên liệu\" cơ thể lấy từ chất bột đường, chất béo và chất đạm trong bữa ăn. Nhu cầu mỗi người khác nhau theo tuổi, giới và mức lao động; ăn thừa lâu ngày gây thừa cân, ăn thiếu gây sụt cân và suy dinh dưỡng."
+roles = [
+  "Giữ cho tim đập, phổi thở, thân nhiệt ổn định ngay cả khi nằm nghỉ.",
+  "Cung cấp sức cho lao động, học tập, vận động.",
+  "Giúp trẻ lớn lên và giúp phụ nữ có thai nuôi thai, bà mẹ tạo sữa.",
+]
+food_sources = [
+  "Cơm, bún, phở, bánh mì, ngô, khoai (chất bột đường).",
+  "Dầu ăn, mỡ, lạc, vừng (chất béo cho nhiều năng lượng nhất trên mỗi gam).",
+  "Thịt, cá, trứng, đậu phụ, sữa (chất đạm).",
+]
+deficiency = [
+  "Sụt cân, mệt mỏi, giảm sức lao động.",
+  "Ở trẻ em: chậm lớn, suy dinh dưỡng thấp còi.",
+]
+excess = [
+  "Năng lượng thừa được tích thành mỡ, lâu ngày gây thừa cân, béo phì.",
+  "Thừa cân làm tăng nguy cơ đái tháo đường týp 2, tăng huyết áp, bệnh tim mạch.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "1.000 kcal (trai); 930 kcal (gái)" },
+  { who = "Nam 20–29 tuổi", amount = "2.200 kcal", note = "Lao động nhẹ. Lao động vừa 2.570 kcal, lao động nặng 2.940 kcal." },
+  { who = "Nữ 20–29 tuổi", amount = "1.760 kcal", note = "Lao động nhẹ. Lao động vừa 2.050 kcal, lao động nặng 2.340 kcal." },
+  { who = "Nam 30–49 tuổi", amount = "2.010 kcal", note = "Lao động nhẹ. Lao động vừa 2.350 kcal, lao động nặng 2.680 kcal." },
+  { who = "Nữ 30–49 tuổi", amount = "1.730 kcal", note = "Lao động nhẹ. Lao động vừa 2.010 kcal, lao động nặng 2.300 kcal." },
+  { who = "Nam từ 70 tuổi", amount = "1.870 kcal", note = "Lao động nhẹ. Lao động vừa 2.190 kcal, lao động nặng 2.520 kcal." },
+  { who = "Nữ từ 70 tuổi", amount = "1.550 kcal", note = "Lao động nhẹ. Lao động vừa 1.820 kcal, lao động nặng 2.090 kcal." },
+  { who = "Phụ nữ có thai", amount = "+50 / +250 / +450 kcal", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi, lần lượt cho 3 tháng đầu, 3 tháng giữa, 3 tháng cuối." },
+  { who = "Bà mẹ cho con bú", amount = "+500 kcal", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+tips = [
+  "Theo dõi cân nặng và vòng eo là cách đơn giản nhất để biết mình ăn đủ, thiếu hay thừa năng lượng.",
+  "Ưu tiên luộc, hấp, nấu canh; bớt chiên rán để giảm năng lượng từ dầu mỡ.",
+  "Đồ uống có đường, trà sữa, nước ngọt cho nhiều năng lượng mà ít chất dinh dưỡng khác.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017"]
+
+# ─────────────────── Chất sinh năng lượng và chất xơ ───────────────────
+
+[[nutrient]]
+slug = "protein"
+name = "Chất đạm (protein)"
+name_en = "Protein"
+aliases = ["đạm", "protid", "chất đạm động vật", "chất đạm thực vật"]
+group = "macro"
+unit = "g"
+summary = "Chất đạm là nguyên liệu xây dựng cơ bắp, máu, da và men tiêu hóa. Nên ăn cả đạm động vật (thịt, cá, trứng, sữa) và đạm thực vật (đậu, đỗ, đậu phụ)."
+roles = [
+  "Xây dựng và sửa chữa cơ, xương, da, tóc, máu.",
+  "Tạo men tiêu hóa, hormone và kháng thể chống nhiễm trùng.",
+  "Giúp trẻ tăng chiều cao và cân nặng.",
+]
+food_sources = [
+  "Cá, tôm, cua, thịt lợn, thịt gà, thịt bò, trứng.",
+  "Sữa, sữa chua.",
+  "Đậu phụ, đậu nành, đậu xanh, đậu đen, lạc, vừng.",
+]
+deficiency = [
+  "Trẻ chậm lớn, thấp còi, dễ ốm.",
+  "Người lớn teo cơ, mệt mỏi, vết thương lâu lành; người cao tuổi dễ yếu cơ, dễ ngã.",
+]
+excess = [
+  "Ăn quá nhiều thịt đỏ và thịt chế biến sẵn kéo theo nhiều chất béo bão hòa và muối.",
+  "Người bệnh thận cần theo chỉ định của bác sĩ về lượng đạm.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "20 g (trai); 19 g (gái)" },
+  { who = "Nam 20–29 tuổi", amount = "69 g" },
+  { who = "Nữ 20–29 tuổi", amount = "60 g" },
+  { who = "Nam 30–49 tuổi", amount = "68 g" },
+  { who = "Nữ 30–49 tuổi", amount = "60 g" },
+  { who = "Nam từ 70 tuổi", amount = "68 g" },
+  { who = "Nữ từ 70 tuổi", amount = "59 g" },
+  { who = "Phụ nữ có thai", amount = "+1 / +10 / +31 g", note = "Cộng thêm, lần lượt cho 3 tháng đầu, 3 tháng giữa, 3 tháng cuối." },
+  { who = "Bà mẹ cho con bú", amount = "+19 g (6 tháng đầu); +13 g (6–12 tháng)", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+tips = [
+  "Thay một phần thịt bằng cá và đậu phụ trong tuần: vừa đủ đạm vừa ít mỡ.",
+  "Bữa sáng có trứng, sữa hoặc đậu giúp no lâu hơn.",
+  "Người cao tuổi nên có món giàu đạm trong mỗi bữa chính (cá, trứng, đậu phụ mềm) để giữ cơ.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017"]
+
+[[nutrient]]
+slug = "lipid"
+name = "Chất béo (lipid)"
+name_en = "Fat"
+aliases = ["chất béo", "dầu mỡ", "mỡ", "lipit"]
+group = "macro"
+unit = "g"
+summary = "Chất béo cho nhiều năng lượng nhất và giúp hấp thu các vitamin A, D, E, K. Người trưởng thành Việt Nam được khuyến nghị lấy 20–25% năng lượng từ chất béo, ưu tiên dầu thực vật và mỡ cá."
+roles = [
+  "Nguồn năng lượng đậm đặc và năng lượng dự trữ.",
+  "Giúp hấp thu vitamin tan trong dầu (A, D, E, K).",
+  "Là thành phần của màng tế bào và não bộ.",
+]
+food_sources = [
+  "Dầu đậu nành, dầu lạc, dầu vừng, dầu ô liu.",
+  "Lạc, vừng, hạt điều, cá béo (cá thu, cá trích, cá hồi).",
+  "Mỡ lợn, da gà, thịt mỡ, bơ, sữa nguyên kem (nhiều chất béo bão hòa).",
+]
+deficiency = [
+  "Trẻ nhỏ ăn quá ít dầu mỡ dễ thiếu năng lượng và thiếu vitamin tan trong dầu.",
+]
+excess = [
+  "Thừa năng lượng, tăng cân.",
+  "Ăn nhiều chất béo bão hòa và chất béo chuyển hóa làm tăng nguy cơ bệnh tim mạch.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "33–44 g (trai); 31–41 g (gái)", note = "30–40% năng lượng khẩu phần." },
+  { who = "Nam 20–29 tuổi", amount = "57–71 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Nữ 20–29 tuổi", amount = "46–57 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Nam 30–49 tuổi", amount = "52–65 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Nữ 30–49 tuổi", amount = "45–56 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Nam từ 70 tuổi", amount = "49–61 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Nữ từ 70 tuổi", amount = "40–51 g", note = "20–25% năng lượng khẩu phần." },
+  { who = "Phụ nữ có thai", amount = "+1,5 / +7,5 / +15 g", note = "Cộng thêm, lần lượt cho 3 tháng đầu, giữa, cuối. Có thể tới 25–30% năng lượng." },
+  { who = "Bà mẹ cho con bú", amount = "+10 g", note = "Cộng thêm. Có thể tới 25–30% năng lượng." },
+]
+tips = [
+  "Đong dầu bằng thìa khi nấu thay vì rót thẳng từ chai.",
+  "Chiên rán nhiều lần bằng một chảo dầu cũ là thói quen nên bỏ.",
+  "Trẻ nhỏ nên có thêm một ít dầu ăn hoặc mỡ trong bát bột, bát cháo.",
+]
+refs = ["dd-byt-nhu-cau-2016"]
+
+[[nutrient]]
+slug = "acid-beo-bao-hoa"
+name = "Acid béo bão hòa"
+name_en = "Saturated fatty acids"
+aliases = ["chất béo bão hòa", "mỡ bão hòa", "saturated fat"]
+group = "macro"
+unit = "g"
+summary = "Acid béo bão hòa có nhiều trong mỡ động vật, bơ, dầu dừa, dầu cọ. Ăn nhiều làm tăng cholesterol xấu (LDL), nên giữ dưới 10% năng lượng mỗi ngày."
+roles = [
+  "Là một nguồn năng lượng như các chất béo khác.",
+]
+food_sources = [
+  "Mỡ lợn, da gà, thịt ba chỉ, xúc xích, lạp xưởng.",
+  "Bơ, phô mai, sữa nguyên kem, kem.",
+  "Dầu dừa, dầu cọ, nước cốt dừa, bánh quy, đồ chiên công nghiệp.",
+]
+excess = [
+  "Làm tăng LDL-cholesterol trong máu, góp phần gây xơ vữa động mạch và bệnh mạch vành.",
+]
+intake = [
+  { who = "Người trưởng thành", amount = "Không quá 10% năng lượng" },
+  { who = "Người lớn (WHO)", amount = "Không quá 10% năng lượng", ref = "dd-who-che-do-an", note = "WHO cũng khuyên chất béo chuyển hóa không quá 1% năng lượng." },
+]
+tips = [
+  "Lọc bỏ da và mỡ của thịt trước khi nấu.",
+  "Thay một phần mỡ lợn bằng dầu đậu nành, dầu lạc hoặc dầu vừng.",
+  "Dùng nước cốt dừa cho món chè, món kho ở mức vừa phải.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-who-che-do-an", "dd-medlineplus-cholesterol"]
+
+[[nutrient]]
+slug = "omega-3"
+name = "Acid béo omega-3"
+name_en = "Omega-3 fatty acids"
+aliases = ["omega 3", "acid alpha-linolenic", "ALA", "DHA", "EPA", "dầu cá"]
+group = "macro"
+unit = "g"
+summary = "Omega-3 là nhóm chất béo không no mà cơ thể không tự tạo đủ, phải lấy từ thức ăn. Có hai nguồn: thực vật (ALA trong dầu đậu nành, hạt) và cá biển (EPA, DHA)."
+roles = [
+  "Là thành phần của màng tế bào, đặc biệt ở não và võng mạc mắt.",
+  "Là một phần của chế độ ăn tốt cho tim mạch khi thay cho chất béo bão hòa.",
+]
+food_sources = [
+  "Cá thu, cá trích, cá nục, cá hồi, cá mòi.",
+  "Dầu đậu nành, dầu hạt cải, hạt lanh, hạt óc chó.",
+]
+deficiency = [
+  "Thiếu nặng hiếm gặp khi chế độ ăn có dầu thực vật và cá.",
+]
+excess = [
+  "Viên dầu cá liều cao có thể làm tăng nguy cơ chảy máu ở người đang dùng thuốc chống đông; hỏi bác sĩ trước khi dùng.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "0,5 g", note = "Acid alpha-linolenic (ALA)." },
+  { who = "Người trưởng thành", amount = "0,5 g", note = "Acid alpha-linolenic (ALA), các nhóm 20–29, 30–49 và từ 70 tuổi." },
+  { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "0,5 g", note = "Acid alpha-linolenic (ALA)." },
+]
+tips = [
+  "Ăn cá 2–3 bữa mỗi tuần; cá nục, cá thu kho hoặc hấp đều tốt và rẻ.",
+  "Dầu đậu nành là nguồn ALA sẵn có trong bếp Việt.",
+]
+refs = ["dd-byt-nhu-cau-2016"]
+
+[[nutrient]]
+slug = "cholesterol"
+name = "Cholesterol"
+name_en = "Cholesterol"
+aliases = ["mỡ máu", "LDL", "HDL", "cholesterol xấu", "cholesterol tốt"]
+group = "macro"
+unit = "mg"
+summary = "Cholesterol là một chất béo cơ thể tự tạo đủ dùng; ngoài ra nó có trong thức ăn nguồn động vật như lòng đỏ trứng, thịt, phô mai. Điều quan trọng hơn cho mỡ máu là hạn chế chất béo bão hòa."
+roles = [
+  "Tham gia cấu tạo màng tế bào.",
+  "Là nguyên liệu tạo một số hormone, vitamin D và mật.",
+]
+food_sources = [
+  "Lòng đỏ trứng, phủ tạng (gan, lòng, óc), tôm, mực.",
+  "Thịt, phô mai, bơ.",
+]
+excess = [
+  "LDL-cholesterol cao trong máu làm đọng mảng bám ở thành động mạch, dẫn tới bệnh mạch vành.",
+]
+tips = [
+  "Không cần kiêng hẳn trứng; người có mỡ máu cao nên hỏi bác sĩ về lượng phù hợp.",
+  "Giảm mỡ động vật, đồ chiên rán và thịt chế biến sẵn có tác dụng lớn hơn với mỡ máu.",
+  "Thử mỡ máu khi đi khám sức khỏe định kỳ theo chỉ định của bác sĩ.",
+]
+refs = ["dd-medlineplus-cholesterol"]
+
+[[nutrient]]
+slug = "glucid"
+name = "Chất bột đường (glucid)"
+name_en = "Carbohydrate"
+aliases = ["tinh bột", "carbohydrate", "carb", "gluxit", "chất bột"]
+group = "macro"
+unit = "g"
+summary = "Chất bột đường là nguồn năng lượng chính trong bữa ăn Việt, từ cơm, bún, phở, khoai. Người trưởng thành nên lấy khoảng 55–65% năng lượng từ nhóm này, ưu tiên ngũ cốc nguyên hạt, khoai củ và đậu."
+roles = [
+  "Nguồn năng lượng chính, đặc biệt cho não và cơ.",
+  "Ngũ cốc nguyên hạt, khoai, đậu còn mang theo chất xơ, vitamin nhóm B và khoáng chất.",
+]
+food_sources = [
+  "Gạo, gạo lứt, bún, phở, miến, bánh mì, ngô.",
+  "Khoai lang, khoai sọ, sắn.",
+  "Đậu xanh, đậu đỏ, đậu đen; trái cây.",
+]
+deficiency = [
+  "Ăn quá ít chất bột đường làm mệt mỏi, cơ thể phải đốt đạm để lấy năng lượng.",
+]
+excess = [
+  "Ăn quá nhiều cơm trắng, bánh ngọt, đồ uống có đường gây tăng cân và tăng đường huyết.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "140–150 g (trai); 135–145 g (gái)" },
+  { who = "Nam 20–29 tuổi", amount = "370–400 g" },
+  { who = "Nữ 20–29 tuổi", amount = "320–360 g" },
+  { who = "Nam 30–49 tuổi", amount = "330–360 g" },
+  { who = "Nữ 30–49 tuổi", amount = "290–320 g" },
+  { who = "Nam từ 70 tuổi", amount = "300–320 g" },
+  { who = "Nữ từ 70 tuổi", amount = "250–280 g" },
+  { who = "Phụ nữ có thai", amount = "+7–10 / +35–40 / +65–70 g", note = "Cộng thêm, lần lượt cho 3 tháng đầu, giữa, cuối." },
+  { who = "Bà mẹ cho con bú", amount = "+50–55 g", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+tips = [
+  "Trộn gạo lứt hoặc khoai lang với cơm trắng vài bữa mỗi tuần.",
+  "Ăn rau trước, cơm sau giúp bữa ăn no lâu và đường huyết lên chậm hơn.",
+  "Người đái tháo đường nên chia đều lượng cơm giữa các bữa theo hướng dẫn của bác sĩ.",
+]
+refs = ["dd-byt-nhu-cau-2016"]
+
+[[nutrient]]
+slug = "duong"
+name = "Đường"
+name_en = "Sugars"
+aliases = ["đường tự do", "đường kính", "đường ăn", "sugar"]
+group = "macro"
+unit = "g"
+summary = "Đường tự do là đường được thêm vào thức ăn, đồ uống, cùng đường có sẵn trong mật ong và nước ép. Nên giữ dưới 10% năng lượng mỗi ngày, tốt hơn nữa là dưới 5%."
+roles = [
+  "Cho năng lượng nhanh, nhưng không mang theo chất dinh dưỡng khác.",
+]
+food_sources = [
+  "Nước ngọt, trà sữa, cà phê sữa, nước tăng lực.",
+  "Bánh kẹo, chè, kem, sữa có đường.",
+  "Mật ong, nước ép trái cây, nước mía.",
+]
+excess = [
+  "Tăng cân, béo phì và sâu răng.",
+  "Làm khó kiểm soát đường huyết ở người đái tháo đường.",
+]
+intake = [
+  { who = "Mọi người", amount = "Dưới 10% năng lượng", note = "Đường tự do (đơn và đôi). Tốt hơn nữa là dưới 5%." },
+  { who = "Người lớn ăn 2.000 kcal/ngày (WHO)", amount = "Khoảng 50 g", ref = "dd-who-che-do-an", note = "WHO quy đổi mức 10% năng lượng thành khoảng 50 g, tức 12 thìa cà phê." },
+]
+tips = [
+  "Gọi đồ uống ít đường hoặc không đường; giảm dần để quen vị.",
+  "Ăn trái cây nguyên quả thay cho nước ép.",
+  "Đọc nhãn: đường có thể mang tên khác như siro ngô, mạch nha, sucrose.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
+
+[[nutrient]]
+slug = "chat-xo"
+name = "Chất xơ"
+name_en = "Dietary fibre"
+aliases = ["xơ", "chất xơ hòa tan", "fiber", "fibre"]
+group = "macro"
+unit = "g"
+summary = "Chất xơ là phần của rau, quả, đậu và ngũ cốc mà ruột không tiêu hóa hết. Nó giúp đi ngoài đều, no lâu và có lợi cho mỡ máu, đường huyết."
+roles = [
+  "Giúp nhu động ruột đều, phòng táo bón.",
+  "Làm no lâu, hỗ trợ giữ cân nặng.",
+  "Làm đường huyết lên chậm hơn sau bữa ăn.",
+]
+food_sources = [
+  "Rau muống, rau ngót, rau cải, mồng tơi, bắp cải, đậu đũa.",
+  "Ổi, cam, bưởi, chuối, thanh long.",
+  "Gạo lứt, ngô, khoai lang, đậu đỗ các loại.",
+]
+deficiency = [
+  "Táo bón, trĩ; khẩu phần ít rau quả thường đi kèm thiếu vitamin và khoáng chất.",
+]
+excess = [
+  "Tăng chất xơ quá nhanh có thể gây đầy bụng; nên tăng dần và uống đủ nước.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "19 g" },
+  { who = "Nam 20–29 và 30–49 tuổi", amount = "38 g" },
+  { who = "Nữ 20–29 và 30–49 tuổi", amount = "25 g" },
+  { who = "Nam từ 70 tuổi", amount = "30 g" },
+  { who = "Nữ từ 70 tuổi", amount = "21 g" },
+  { who = "Phụ nữ có thai", amount = "28 g" },
+  { who = "Bà mẹ cho con bú", amount = "29 g" },
+  { who = "Người trưởng thành, mức tối thiểu", amount = "20–22 g", note = "Phần lời của cùng cuốn sách nêu mức tối thiểu này; bảng cho mức cao hơn ở trên." },
+  { who = "Từ 10 tuổi trở lên (WHO)", amount = "Ít nhất 25 g", ref = "dd-who-che-do-an", note = "Chất xơ tự nhiên trong thức ăn." },
+]
+tips = [
+  "Mỗi bữa có một đĩa rau hoặc bát canh rau.",
+  "Ăn cả vỏ với quả có vỏ ăn được (ổi, táo) sau khi rửa sạch.",
+  "Thay một phần cơm trắng bằng gạo lứt, khoai lang hoặc ngô.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
+
+# ───────────────────────── Vitamin ─────────────────────────
+
+[[nutrient]]
+slug = "vitamin-a"
+name = "Vitamin A"
+name_en = "Vitamin A"
+aliases = ["retinol", "beta-caroten", "caroten", "tiền vitamin A"]
+group = "vitamin"
+unit = "µg"
+summary = "Vitamin A giúp mắt nhìn trong bóng tối, giữ da và niêm mạc khỏe và chống nhiễm trùng. Có hai dạng: retinol trong gan, trứng, sữa và beta-caroten trong rau quả màu xanh đậm, vàng, cam."
+roles = [
+  "Giúp mắt thích nghi với bóng tối.",
+  "Giữ da, niêm mạc mắt, đường hô hấp và ruột lành lặn.",
+  "Hỗ trợ miễn dịch và sự lớn của trẻ.",
+]
+food_sources = [
+  "Gan gà, gan lợn, lòng đỏ trứng, sữa (vitamin A có sẵn).",
+  "Rau ngót, rau muống, rau dền, cải xanh, cà rốt, bí đỏ (beta-caroten).",
+  "Xoài chín, đu đủ chín, gấc.",
+]
+deficiency = [
+  "Quáng gà (nhìn kém lúc chập tối) là dấu hiệu sớm; nặng có thể gây khô mắt, tổn thương giác mạc và mù.",
+  "Trẻ dễ mắc tiêu chảy, nhiễm khuẩn hô hấp.",
+]
+excess = [
+  "Uống vitamin A liều cao: đau đầu, buồn nôn, nhìn mờ, tổn thương gan.",
+  "Dùng quá mức khi mang thai có thể gây dị tật thai nhi.",
+  "Beta-caroten từ rau quả không gây ngộ độc vitamin A.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "400 µg (trai); 350 µg (gái)" },
+  { who = "Nam 20–29 tuổi", amount = "850 µg" },
+  { who = "Nữ 20–29 tuổi", amount = "650 µg" },
+  { who = "Nam 30–49 tuổi", amount = "900 µg" },
+  { who = "Nữ 30–49 tuổi", amount = "700 µg" },
+  { who = "Nam từ 70 tuổi", amount = "800 µg" },
+  { who = "Nữ từ 70 tuổi", amount = "650 µg" },
+  { who = "Phụ nữ có thai", amount = "+0 µg (3 tháng đầu và giữa); +80 µg (3 tháng cuối)", ref = "dd-byt-qd776-2017", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+  { who = "Bà mẹ cho con bú", amount = "+450 µg", ref = "dd-byt-qd776-2017", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+upper_limit = "Vitamin A dạng có sẵn (retinol, từ thuốc bổ và thức ăn động vật): 3.000 µg/ngày cho người lớn, 600 µg/ngày cho trẻ 1–3 tuổi. Đây là mức của Hoa Kỳ (NIH); không áp dụng cho beta-caroten trong rau quả."
+tips = [
+  "Xào rau, bí đỏ, cà rốt với một ít dầu giúp hấp thu beta-caroten tốt hơn.",
+  "Gan rất giàu vitamin A; ăn một bữa nhỏ mỗi tuần là đủ, không cần ăn hằng ngày.",
+  "Phụ nữ có thai không tự uống vitamin A liều cao.",
+]
+refs = ["dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-vitamin-a"]
+
+[[nutrient]]
+slug = "vitamin-d"
+name = "Vitamin D"
+name_en = "Vitamin D"
+aliases = ["calciferol", "vitamin D3", "cholecalciferol", "vitamin ánh nắng"]
+group = "vitamin"
+unit = "µg"
+summary = "Vitamin D giúp cơ thể hấp thu canxi để xương và răng chắc. Da tự tạo vitamin D khi gặp nắng; thức ăn giàu vitamin D gồm cá béo, lòng đỏ trứng và sữa bổ sung."
+roles = [
+  "Giúp ruột hấp thu canxi và phospho.",
+  "Giữ xương chắc, phòng còi xương ở trẻ và loãng xương ở người lớn.",
+]
+food_sources = [
+  "Cá béo: cá hồi, cá thu, cá trích, cá mòi.",
+  "Lòng đỏ trứng, gan.",
+  "Sữa và thực phẩm có bổ sung vitamin D.",
+  "Ánh nắng trên da.",
+]
+deficiency = [
+  "Trẻ em: còi xương, chậm mọc răng, chân cong.",
+  "Người lớn: nhuyễn xương, đau xương, tăng nguy cơ loãng xương.",
+]
+excess = [
+  "Chỉ xảy ra khi uống thuốc liều cao: tăng canxi máu, chán ăn, sụt cân, rối loạn nhịp tim, tổn thương thận.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "15 µg" },
+  { who = "Nam, nữ 20–29 tuổi", amount = "15 µg" },
+  { who = "Nam, nữ 30–49 tuổi", amount = "15 µg" },
+  { who = "Nam, nữ 50–69 tuổi", amount = "20 µg" },
+  { who = "Nam, nữ từ 70 tuổi", amount = "20 µg" },
+  { who = "Phụ nữ có thai", amount = "20 µg", ref = "dd-byt-qd776-2017" },
+  { who = "Bà mẹ cho con bú", amount = "20 µg", ref = "dd-byt-qd776-2017" },
+]
+upper_limit = "100 µg/ngày (4.000 IU) cho người lớn; 63 µg/ngày (2.500 IU) cho trẻ 1–3 tuổi. Đây là mức của Hoa Kỳ (NIH)."
+tips = [
+  "Cho trẻ chơi ngoài trời mỗi ngày; người cao tuổi nên đi bộ ngoài trời.",
+  "Ăn cá béo 2 lần mỗi tuần.",
+  "Chỉ uống vitamin D liều cao khi bác sĩ chỉ định.",
+]
+refs = ["dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-vitamin-d"]
+
+[[nutrient]]
+slug = "vitamin-e"
+name = "Vitamin E"
+name_en = "Vitamin E"
+aliases = ["tocopherol", "alpha-tocopherol"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin E là chất chống oxy hóa tan trong dầu, giúp bảo vệ tế bào. Có nhiều trong dầu thực vật, lạc, vừng, hạt hướng dương và rau lá xanh."
+roles = [
+  "Chống oxy hóa, bảo vệ màng tế bào.",
+  "Hỗ trợ miễn dịch.",
+]
+food_sources = [
+  "Dầu hướng dương, dầu đậu nành, dầu ngô.",
+  "Lạc, vừng, hạt hướng dương, hạnh nhân.",
+  "Rau lá xanh như rau bina, súp lơ xanh.",
+]
+deficiency = [
+  "Hiếm gặp; thường chỉ ở người kém hấp thu chất béo.",
+]
+excess = [
+  "Viên vitamin E liều cao có thể tăng nguy cơ chảy máu, nhất là ở người dùng thuốc chống đông như warfarin.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "3,5 mg" },
+  { who = "Nam 20–29 và 30–49 tuổi", amount = "6,5 mg" },
+  { who = "Nữ 20–29 và 30–49 tuổi", amount = "6 mg" },
+  { who = "Nam từ 70 tuổi", amount = "6,5 mg" },
+  { who = "Nữ từ 70 tuổi", amount = "6 mg" },
+  { who = "Phụ nữ có thai", amount = "6,5 mg", ref = "dd-byt-qd776-2017" },
+  { who = "Bà mẹ cho con bú", amount = "7 mg", ref = "dd-byt-qd776-2017" },
+]
+upper_limit = "1.000 mg/ngày vitamin E dạng thuốc bổ cho người lớn (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Một nắm nhỏ lạc rang hoặc vừng rắc lên món ăn đã cho thêm vitamin E.",
+  "Người đang dùng thuốc chống đông hỏi bác sĩ trước khi uống vitamin E.",
+]
+refs = ["dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-vitamin-e"]
+
+[[nutrient]]
+slug = "vitamin-k"
+name = "Vitamin K"
+name_en = "Vitamin K"
+aliases = ["phylloquinon", "vitamin K1", "vitamin K2", "menaquinon"]
+group = "vitamin"
+unit = "µg"
+summary = "Vitamin K cần cho máu đông bình thường và cho xương. Rau lá xanh đậm là nguồn chính."
+roles = [
+  "Giúp tạo các yếu tố đông máu.",
+  "Tham gia chuyển hóa xương.",
+]
+food_sources = [
+  "Rau lá xanh đậm: rau cải, rau ngót, rau muống, rau bina, súp lơ xanh.",
+  "Dầu đậu nành.",
+  "Đậu nành lên men (natto) rất giàu vitamin K2.",
+]
+deficiency = [
+  "Chảy máu kéo dài, dễ bầm tím.",
+  "Trẻ sơ sinh có nguy cơ xuất huyết do thiếu vitamin K, vì vậy thường được tiêm vitamin K sau sinh.",
+]
+excess = [
+  "Không thấy tác hại từ vitamin K trong thức ăn hay thuốc bổ; Hoa Kỳ không đặt mức tối đa.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "60 µg" },
+  { who = "Nam, nữ 20–29 và 30–49 tuổi", amount = "150 µg" },
+  { who = "Nam, nữ từ 70 tuổi", amount = "150 µg" },
+  { who = "Phụ nữ có thai", amount = "150 µg", ref = "dd-byt-qd776-2017" },
+  { who = "Bà mẹ cho con bú", amount = "150 µg", ref = "dd-byt-qd776-2017" },
+]
+tips = [
+  "Người đang uống warfarin: giữ lượng rau xanh mỗi ngày đều đặn, không đột ngột ăn rất nhiều hay bỏ hẳn, và báo bác sĩ khi đổi chế độ ăn.",
+]
+refs = ["dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-vitamin-k"]
+
+[[nutrient]]
+slug = "vitamin-b1"
+name = "Vitamin B1 (thiamin)"
+name_en = "Thiamin"
+aliases = ["thiamin", "thiamine", "B1"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin B1 giúp cơ thể chuyển chất bột đường thành năng lượng và giữ thần kinh khỏe. Gạo xát quá trắng mất nhiều B1; thịt lợn, ngũ cốc nguyên hạt và đậu là nguồn tốt."
+roles = [
+  "Giúp chuyển hóa glucid, chất béo và chất đạm thành năng lượng.",
+  "Cần cho hoạt động của thần kinh và tim.",
+]
+food_sources = [
+  "Thịt lợn nạc, cá.",
+  "Gạo lứt, gạo không xát quá kỹ, ngô.",
+  "Đậu xanh, đậu đen, lạc, vừng.",
+]
+deficiency = [
+  "Bệnh tê phù (beriberi): tê bì chân tay, yếu cơ, có thể suy tim.",
+  "Người nghiện rượu dễ thiếu B1 và có thể bị tổn thương não (hội chứng Wernicke).",
+]
+excess = [
+  "Không thấy tác hại khi ăn nhiều; Hoa Kỳ không đặt mức tối đa.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "0,5 mg" },
+  { who = "Nam 20–29 tuổi", amount = "1,3 mg" },
+  { who = "Nữ 20–29 tuổi", amount = "1,1 mg" },
+  { who = "Nam 30–49 tuổi", amount = "1,2 mg" },
+  { who = "Nữ 30–49 tuổi", amount = "1,0 mg" },
+  { who = "Nam từ 70 tuổi", amount = "1,1 mg" },
+  { who = "Nữ từ 70 tuổi", amount = "1,0 mg" },
+  { who = "Phụ nữ có thai", amount = "+0,2 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+  { who = "Bà mẹ cho con bú", amount = "+0,2 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+tips = [
+  "Vo gạo nhẹ tay, không vo kỹ nhiều lần để đỡ mất vitamin nhóm B.",
+  "Trộn gạo lứt hoặc đậu vào cơm vài bữa mỗi tuần.",
+  "Người uống nhiều rượu bia nên được bác sĩ kiểm tra tình trạng dinh dưỡng.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-byt-qd776-2017", "dd-nih-thiamin"]
+
+[[nutrient]]
+slug = "vitamin-b2"
+name = "Vitamin B2 (riboflavin)"
+name_en = "Riboflavin"
+aliases = ["riboflavin", "B2"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin B2 tham gia tạo năng lượng trong tế bào và giữ da, niêm mạc khỏe. Có nhiều trong sữa, trứng, gan và thịt."
+roles = [
+  "Là thành phần của các coenzym tạo năng lượng.",
+  "Giúp chuyển hóa các vitamin B khác (niacin, B6).",
+]
+food_sources = [
+  "Sữa, sữa chua, trứng.",
+  "Gan, thận (cật), thịt nạc.",
+  "Rau lá xanh, nấm.",
+]
+deficiency = [
+  "Nứt khóe miệng, viêm môi, lưỡi đỏ, đau họng.",
+  "Mắt đỏ ngứa, viêm da.",
+]
+excess = [
+  "Không thấy tác hại khi ăn nhiều; Hoa Kỳ không đặt mức tối đa.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "0,6 mg (trai); 0,5 mg (gái)" },
+  { who = "Nam 20–29 tuổi", amount = "1,5 mg" },
+  { who = "Nữ 20–29 tuổi", amount = "1,2 mg" },
+  { who = "Nam 30–49 tuổi", amount = "1,4 mg" },
+  { who = "Nữ 30–49 tuổi", amount = "1,2 mg" },
+  { who = "Nam từ 70 tuổi", amount = "1,3 mg" },
+  { who = "Nữ từ 70 tuổi", amount = "1,1 mg" },
+  { who = "Phụ nữ có thai", amount = "+0,3 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+  { who = "Bà mẹ cho con bú", amount = "+0,6 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+tips = [
+  "Một ly sữa hoặc hũ sữa chua mỗi ngày giúp đủ B2.",
+  "Vitamin B2 dễ hỏng dưới ánh sáng: cất sữa nơi tối, mát.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-byt-qd776-2017", "dd-nih-riboflavin"]
+
+[[nutrient]]
+slug = "vitamin-b3"
+name = "Vitamin B3 (niacin)"
+name_en = "Niacin"
+aliases = ["niacin", "vitamin PP", "nicotinamid", "acid nicotinic", "B3"]
+group = "vitamin"
+unit = "mg"
+summary = "Niacin giúp tế bào tạo năng lượng và giữ da, ruột, thần kinh khỏe. Thịt, cá, lạc và ngũ cốc là nguồn chính."
+roles = [
+  "Là thành phần của các coenzym chuyển hóa năng lượng.",
+  "Giữ da, đường tiêu hóa và thần kinh hoạt động bình thường.",
+]
+food_sources = [
+  "Thịt gà, thịt lợn, thịt bò, gan.",
+  "Cá ngừ, cá thu.",
+  "Lạc, nấm, gạo lứt.",
+]
+deficiency = [
+  "Bệnh pellagra: viêm da vùng hở nắng, lưỡi đỏ, tiêu chảy, rối loạn tâm thần.",
+]
+excess = [
+  "Thuốc bổ niacin liều cao gây bừng đỏ mặt, ngứa; liều rất cao lâu ngày có thể hại gan.",
+  "Niacin có sẵn trong thức ăn không gây tác hại.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "6 mg" },
+  { who = "Nam 20–29, 30–49 và từ 70 tuổi", amount = "16 mg" },
+  { who = "Nữ 20–29, 30–49 và từ 70 tuổi", amount = "14 mg" },
+  { who = "Phụ nữ có thai", amount = "18 mg" },
+  { who = "Bà mẹ cho con bú", amount = "17 mg" },
+]
+upper_limit = "Niacin từ thuốc bổ và thực phẩm bổ sung: 35 mg/ngày cho người lớn, 10 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Bữa ăn có thịt hoặc cá và một ít lạc thường đã đủ niacin.",
+  "Không tự dùng niacin liều cao để hạ mỡ máu; việc này cần bác sĩ theo dõi.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-niacin"]
+
+[[nutrient]]
+slug = "vitamin-b5"
+name = "Vitamin B5 (acid pantothenic)"
+name_en = "Pantothenic acid"
+aliases = ["acid pantothenic", "pantothenat", "B5"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin B5 cần để tạo coenzym A, chất giúp chuyển hóa chất béo và tạo năng lượng. Có trong hầu hết thức ăn nên thiếu rất hiếm."
+roles = [
+  "Tạo coenzym A, tham gia tổng hợp và phân giải chất béo.",
+  "Tham gia chuyển hóa năng lượng.",
+]
+food_sources = [
+  "Thịt bò, thịt gà, gan.",
+  "Ngũ cốc nguyên hạt, nấm, một số loại rau.",
+]
+deficiency = [
+  "Hiếm gặp, chỉ khi suy dinh dưỡng nặng: tê, nóng rát bàn tay bàn chân, mệt mỏi, mất ngủ.",
+]
+excess = [
+  "Liều thuốc bổ rất cao có thể gây tiêu chảy nhẹ; Hoa Kỳ không đặt mức tối đa.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "2 mg" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "5 mg" },
+  { who = "Phụ nữ có thai", amount = "6 mg" },
+  { who = "Bà mẹ cho con bú", amount = "7 mg" },
+]
+tips = [
+  "Bữa ăn đa dạng thịt, cá, ngũ cốc và rau đã đủ B5; không cần thuốc bổ riêng.",
+]
+refs = ["dd-vdd-hcm-2021", "dd-nih-pantothenic"]
+
+[[nutrient]]
+slug = "vitamin-b6"
+name = "Vitamin B6"
+name_en = "Vitamin B6"
+aliases = ["pyridoxin", "pyridoxine", "B6"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin B6 tham gia chuyển hóa chất đạm, tạo máu và chất dẫn truyền thần kinh. Người cao tuổi cần nhiều hơn người trẻ."
+roles = [
+  "Tham gia chuyển hóa acid amin (chất đạm).",
+  "Giúp tạo hồng cầu và chất dẫn truyền thần kinh.",
+]
+food_sources = [
+  "Cá, thịt gà, thịt lợn, gan.",
+  "Khoai tây, khoai lang, chuối.",
+  "Đậu đỗ, lạc.",
+]
+deficiency = [
+  "Thiếu máu, viêm da, nứt khóe miệng, lưỡi viêm.",
+  "Mệt mỏi, dễ cáu, giảm miễn dịch.",
+]
+excess = [
+  "Uống B6 liều cao kéo dài có thể gây tổn thương thần kinh: tê bì, mất thăng bằng.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "0,5 mg" },
+  { who = "Nam, nữ 20–29 và 30–49 tuổi", amount = "1,3 mg" },
+  { who = "Nam từ 70 tuổi", amount = "1,7 mg" },
+  { who = "Nữ từ 70 tuổi", amount = "1,5 mg" },
+  { who = "Phụ nữ có thai", amount = "1,9 mg" },
+  { who = "Bà mẹ cho con bú", amount = "2,0 mg" },
+]
+upper_limit = "100 mg/ngày cho người lớn, 30 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Cá, thịt gà và chuối là nguồn B6 dễ tìm hằng ngày.",
+  "Cẩn thận khi uống nhiều loại thuốc bổ cùng lúc: B6 có thể bị cộng dồn.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-byt-qd776-2017", "dd-nih-vitamin-b6"]
+
+[[nutrient]]
+slug = "vitamin-b7"
+name = "Vitamin B7 (biotin)"
+name_en = "Biotin"
+aliases = ["biotin", "vitamin H", "B7"]
+group = "vitamin"
+unit = "µg"
+summary = "Biotin tham gia chuyển hóa chất béo, chất bột đường và chất đạm. Thiếu biotin rất hiếm; điều cần lưu ý là biotin liều cao có thể làm sai kết quả xét nghiệm máu."
+roles = [
+  "Là coenzym của nhiều phản ứng chuyển hóa năng lượng.",
+]
+food_sources = [
+  "Gan, trứng (đã nấu chín), cá hồi, thịt lợn.",
+  "Hạt hướng dương, khoai lang.",
+]
+deficiency = [
+  "Hiếm gặp: tóc mỏng, rụng tóc, móng giòn, phát ban đỏ quanh mắt, mũi, miệng.",
+  "Lòng trắng trứng sống chứa chất cản hấp thu biotin; nấu chín thì hết.",
+]
+excess = [
+  "Chưa thấy độc tính; Hoa Kỳ không đặt mức tối đa.",
+  "Thuốc bổ biotin liều cao có thể làm sai kết quả một số xét nghiệm (tuyến giáp, men tim).",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "8 µg", ref = "dd-nih-biotin", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam, nữ từ 19 tuổi", amount = "30 µg", ref = "dd-nih-biotin", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai", amount = "30 µg", ref = "dd-nih-biotin", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Bà mẹ cho con bú", amount = "35 µg", ref = "dd-nih-biotin", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+]
+tips = [
+  "Nếu đang uống viên biotin (thường có trong thuốc bổ tóc, móng), hãy báo bác sĩ trước khi xét nghiệm máu.",
+  "Ăn trứng đã nấu chín, không ăn lòng trắng sống.",
+]
+refs = ["dd-nih-biotin"]
+
+[[nutrient]]
+slug = "vitamin-b9"
+name = "Folat (vitamin B9)"
+name_en = "Folate"
+aliases = ["acid folic", "axit folic", "folate", "vitamin B9", "B9"]
+group = "vitamin"
+unit = "µg"
+summary = "Folat cần cho tạo máu và cho ống thần kinh của thai nhi phát triển bình thường. Phụ nữ có thai cần nhiều hơn, và Bộ Y tế khuyên bổ sung sắt – acid folic theo hướng dẫn của nhân viên y tế."
+roles = [
+  "Cần cho phân chia tế bào và tạo hồng cầu.",
+  "Giúp phòng dị tật ống thần kinh ở thai nhi khi người mẹ đủ folat trước và đầu thai kỳ.",
+]
+food_sources = [
+  "Rau lá xanh đậm: rau ngót, rau muống, cải bó xôi, súp lơ xanh.",
+  "Đậu xanh, đậu đen, đậu nành.",
+  "Gan, trứng, cam, bưởi.",
+]
+deficiency = [
+  "Thiếu máu hồng cầu to: mệt, da xanh.",
+  "Thiếu ở người mẹ làm tăng nguy cơ dị tật ống thần kinh của thai.",
+]
+excess = [
+  "Acid folic liều cao từ thuốc có thể che lấp thiếu vitamin B12, làm chậm phát hiện tổn thương thần kinh.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "100 µg" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "400 µg" },
+  { who = "Phụ nữ có thai", amount = "600 µg" },
+  { who = "Bà mẹ cho con bú", amount = "500 µg" },
+]
+upper_limit = "Acid folic từ thuốc bổ và thực phẩm bổ sung: 1.000 µg/ngày cho người lớn, 300 µg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH). Không có mức tối đa cho folat trong thức ăn."
+tips = [
+  "Phụ nữ định có thai nên đi khám trước khi mang thai để được tư vấn bổ sung acid folic.",
+  "Rau lá xanh nên nấu vừa chín tới; nấu lâu làm mất folat.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-folate"]
+
+[[nutrient]]
+slug = "vitamin-b12"
+name = "Vitamin B12"
+name_en = "Vitamin B12"
+aliases = ["cobalamin", "cyanocobalamin", "methylcobalamin", "B12"]
+group = "vitamin"
+unit = "µg"
+summary = "Vitamin B12 cần cho tạo máu và giữ thần kinh khỏe. Chỉ có tự nhiên trong thức ăn nguồn động vật, nên người ăn chay trường và người cao tuổi dễ thiếu."
+roles = [
+  "Cần cho tạo hồng cầu và tổng hợp ADN.",
+  "Giữ lớp vỏ bọc dây thần kinh.",
+]
+food_sources = [
+  "Cá, nghêu, sò, thịt, gan.",
+  "Trứng, sữa, sữa chua.",
+  "Thực vật không có B12 tự nhiên, trừ thực phẩm được bổ sung.",
+]
+deficiency = [
+  "Thiếu máu, mệt mỏi, da xanh, lưỡi viêm.",
+  "Tê bì tay chân, giảm trí nhớ; tổn thương thần kinh có thể xảy ra trước khi thiếu máu.",
+  "Nhóm dễ thiếu: người cao tuổi, người ăn chay trường, người đã mổ dạ dày, người dùng metformin hoặc thuốc giảm acid dạ dày lâu ngày.",
+]
+excess = [
+  "Độc tính thấp; Hoa Kỳ không đặt mức tối đa.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "0,9 µg" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "2,4 µg" },
+  { who = "Phụ nữ có thai", amount = "2,6 µg" },
+  { who = "Bà mẹ cho con bú", amount = "2,8 µg" },
+]
+tips = [
+  "Người ăn chay trường nên hỏi bác sĩ về nguồn B12 bổ sung.",
+  "Người dùng metformin lâu năm nên hỏi bác sĩ có cần kiểm tra B12 không.",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-byt-qd776-2017", "dd-nih-vitamin-b12"]
+
+[[nutrient]]
+slug = "vitamin-c"
+name = "Vitamin C"
+name_en = "Vitamin C"
+aliases = ["acid ascorbic", "ascorbic acid", "axit ascorbic"]
+group = "vitamin"
+unit = "mg"
+summary = "Vitamin C giúp lành vết thương, chống oxy hóa và tăng hấp thu sắt từ thực vật. Rau quả tươi như ổi, cam, bưởi, rau cải là nguồn dồi dào."
+roles = [
+  "Cần để tạo collagen cho da, lợi, mạch máu và vết thương.",
+  "Giúp hấp thu sắt từ thức ăn thực vật.",
+  "Chống oxy hóa, hỗ trợ miễn dịch.",
+]
+food_sources = [
+  "Ổi, bưởi, cam, quýt, đu đủ, xoài, dứa.",
+  "Rau cải, súp lơ xanh, rau ngót, ớt chuông, cà chua.",
+]
+deficiency = [
+  "Mệt mỏi, viêm và chảy máu lợi.",
+  "Thiếu nặng (bệnh scorbut): chấm xuất huyết dưới da, đau khớp, vết thương lâu lành.",
+]
+excess = [
+  "Liều thuốc cao có thể gây tiêu chảy, buồn nôn, đau bụng.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "35 mg" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "100 mg" },
+  { who = "Phụ nữ có thai", amount = "+10 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+  { who = "Bà mẹ cho con bú", amount = "+45 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+]
+upper_limit = "2.000 mg/ngày cho người lớn, 400 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Một quả ổi hoặc vài múi bưởi mỗi ngày đã giúp đủ vitamin C.",
+  "Vitamin C mất nhiều khi nấu lâu: rau nên nấu chín tới, ăn ngay.",
+  "Ăn trái cây sau bữa có rau, đậu giúp hấp thu sắt tốt hơn.",
+  "Người hút thuốc lá cần thêm vitamin C (theo NIH, thêm 35 mg/ngày).",
+]
+refs = ["dd-vdd-bai-giang-vitamin", "dd-vdd-hcm-2021", "dd-byt-qd776-2017", "dd-nih-vitamin-c"]
+
+# ───────────────────────── Chất khoáng ─────────────────────────
+
+[[nutrient]]
+slug = "canxi"
+name = "Canxi"
+name_en = "Calcium"
+aliases = ["calci", "calcium", "can-xi"]
+group = "mineral"
+unit = "mg"
+summary = "Canxi là khoáng chất chính của xương và răng, còn cần cho cơ, thần kinh và đông máu. Sữa, tôm cua nhỏ ăn cả vỏ, cá nhỏ ăn cả xương và đậu phụ là nguồn tốt."
+roles = [
+  "Tạo và giữ xương, răng chắc khỏe.",
+  "Cần cho co cơ, dẫn truyền thần kinh, đông máu.",
+]
+food_sources = [
+  "Sữa, sữa chua, phô mai.",
+  "Tôm, tép, cua đồng, cá nhỏ ăn cả xương, cá hộp còn xương.",
+  "Đậu phụ, vừng, rau cải xanh, súp lơ xanh.",
+]
+deficiency = [
+  "Trẻ em: còi xương, chậm lớn.",
+  "Người lớn: xương yếu, loãng xương, dễ gãy xương khi ngã.",
+]
+excess = [
+  "Thường do uống viên canxi: táo bón, đầy hơi; canxi máu quá cao gây buồn nôn, mệt, rối loạn nhịp tim.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "500 mg" },
+  { who = "Nam, nữ 20–29 và 30–49 tuổi", amount = "800 mg" },
+  { who = "Nam 50–69 tuổi", amount = "800 mg" },
+  { who = "Nữ 50–69 tuổi", amount = "900 mg" },
+  { who = "Nam, nữ từ 70 tuổi", amount = "1.000 mg" },
+  { who = "Phụ nữ có thai", amount = "1.200 mg" },
+  { who = "Bà mẹ cho con bú", amount = "1.300 mg" },
+]
+upper_limit = "2.500 mg/ngày cho người 20–49 tuổi, phụ nữ có thai và cho con bú; 2.000 mg/ngày từ 50 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+tips = [
+  "Canh cua, tép rang, cá kho nhừ ăn cả xương là món giàu canxi của bếp Việt.",
+  "Rau bina (cải bó xôi) có nhiều canxi nhưng hấp thu kém; rau cải xanh tốt hơn.",
+  "Kết hợp vận động ngoài trời để có vitamin D giúp hấp thu canxi.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-calcium"]
+
+[[nutrient]]
+slug = "phospho"
+name = "Phospho"
+name_en = "Phosphorus"
+aliases = ["phốt pho", "photpho", "phosphat"]
+group = "mineral"
+unit = "mg"
+summary = "Phospho cùng canxi tạo nên xương, răng và có trong mọi tế bào để dự trữ năng lượng. Hầu hết chế độ ăn đã đủ; người bệnh thận lại cần hạn chế."
+roles = [
+  "Cùng canxi tạo xương và răng.",
+  "Là thành phần của ADN, màng tế bào và phân tử năng lượng ATP.",
+]
+food_sources = [
+  "Sữa, thịt, cá, trứng.",
+  "Đậu đỗ, ngũ cốc, lạc.",
+  "Phụ gia phosphat trong thực phẩm chế biến sẵn, nước ngọt có ga.",
+]
+deficiency = [
+  "Hiếm khi do ăn thiếu; thường do bệnh: chán ăn, yếu cơ, đau xương.",
+]
+excess = [
+  "Người bệnh thận mạn thải phospho kém, phospho máu cao gây hại xương và tim mạch.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "460 mg" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "700 mg" },
+  { who = "Phụ nữ có thai", amount = "700 mg" },
+  { who = "Bà mẹ cho con bú", amount = "700 mg" },
+]
+upper_limit = "3.000 mg/ngày cho người trưởng thành; 3.500 mg/ngày khi có thai; 4.000 mg/ngày khi cho con bú (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+tips = [
+  "Người bệnh thận mạn nên hỏi bác sĩ về đồ ăn chế biến sẵn và nước ngọt có ga vì chứa phụ gia phosphat.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-phosphorus"]
+
+[[nutrient]]
+slug = "magie"
+name = "Magie"
+name_en = "Magnesium"
+aliases = ["magnesium", "magiê", "Mg"]
+group = "mineral"
+unit = "mg"
+summary = "Magie tham gia hàng trăm phản ứng trong cơ thể, cần cho cơ, thần kinh, nhịp tim và xương. Rau lá xanh, đậu, hạt và ngũ cốc nguyên hạt là nguồn tốt."
+roles = [
+  "Cần cho co cơ, dẫn truyền thần kinh và nhịp tim đều.",
+  "Tham gia tạo xương và chuyển hóa năng lượng.",
+]
+food_sources = [
+  "Rau lá xanh đậm, rau dền, rau ngót.",
+  "Đậu đen, đậu nành, đậu phụ, lạc, vừng, hạt điều.",
+  "Gạo lứt, ngô, chuối.",
+]
+deficiency = [
+  "Chán ăn, buồn nôn, mệt, yếu cơ.",
+  "Thiếu nặng: tê, chuột rút, co giật, rối loạn nhịp tim.",
+]
+excess = [
+  "Thuốc hoặc viên magie liều cao gây tiêu chảy, đau bụng; người suy thận dễ bị ngộ độc magie.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "70 mg" },
+  { who = "Nam 20–29 tuổi", amount = "340 mg" },
+  { who = "Nữ 20–29 tuổi", amount = "270 mg" },
+  { who = "Nam 30–49 tuổi", amount = "370 mg" },
+  { who = "Nữ 30–49 tuổi", amount = "290 mg" },
+  { who = "Nam từ 70 tuổi", amount = "320 mg" },
+  { who = "Nữ từ 70 tuổi", amount = "260 mg" },
+  { who = "Phụ nữ có thai", amount = "+40 mg", note = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi." },
+  { who = "Bà mẹ cho con bú", amount = "+0 mg", note = "Không cần thêm so với phụ nữ cùng tuổi." },
+]
+upper_limit = "Magie từ thuốc bổ và thuốc: 350 mg/ngày cho người lớn, 65 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH). Không tính magie trong thức ăn."
+tips = [
+  "Thêm một nắm lạc, vừng hoặc đậu vào bữa ăn giúp tăng magie.",
+  "Người bệnh thận không tự uống viên magie.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-magnesium"]
+
+[[nutrient]]
+slug = "natri"
+name = "Natri (muối)"
+name_en = "Sodium"
+aliases = ["muối", "sodium", "muối ăn", "Na"]
+group = "mineral"
+unit = "mg"
+summary = "Natri chủ yếu đến từ muối ăn, nước mắm, bột canh, mì chính và đồ chế biến sẵn. Người Việt thường ăn mặn; ăn ít muối là một cách hiệu quả để phòng tăng huyết áp, đột quỵ."
+roles = [
+  "Giữ cân bằng nước và huyết áp.",
+  "Cần cho dẫn truyền thần kinh và co cơ.",
+]
+food_sources = [
+  "Muối, nước mắm, xì dầu, bột canh, hạt nêm, mì chính.",
+  "Dưa muối, cà muối, mắm, giò chả, xúc xích, mì ăn liền.",
+]
+deficiency = [
+  "Thiếu do ăn uống rất hiếm; thường gặp khi nôn, tiêu chảy nặng hay đổ nhiều mồ hôi.",
+]
+excess = [
+  "Ăn mặn lâu ngày gây tăng huyết áp, tăng nguy cơ đột quỵ, bệnh tim và bệnh thận.",
+]
+intake = [
+  { who = "Người trưởng thành", amount = "Không quá 5 g muối", note = "Tính cả muối trong nước mắm, xì dầu, bột canh và các gia vị mặn khác." },
+  { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "Dưới 2.000 mg natri (dưới 5 g muối)", ref = "dd-byt-qd776-2017" },
+  { who = "Người lớn (WHO)", amount = "Dưới 5 g muối (2.000 mg natri)", ref = "dd-who-che-do-an" },
+]
+tips = [
+  "Nêm nhạt dần, không chấm thêm nước mắm khi món đã đậm.",
+  "Không để lọ muối, bát nước mắm sẵn trên mâm.",
+  "Hạn chế dưa cà muối, mì ăn liền; khi ăn mì bỏ bớt gói gia vị.",
+  "Dùng muối iod hoặc bột canh iod cho đủ iod.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017", "dd-who-che-do-an"]
+
+[[nutrient]]
+slug = "kali"
+name = "Kali"
+name_en = "Potassium"
+aliases = ["potassium", "K"]
+group = "mineral"
+unit = "mg"
+summary = "Kali giúp giữ nhịp tim, co cơ và cân bằng tác hại của natri lên huyết áp. Rau, quả, khoai và đậu là nguồn chính."
+roles = [
+  "Cần cho nhịp tim, co cơ và dẫn truyền thần kinh.",
+  "Giúp hạ bớt tác động làm tăng huyết áp của muối.",
+]
+food_sources = [
+  "Chuối, cam, đu đủ, dừa (nước dừa).",
+  "Khoai tây, khoai lang, rau lá xanh, cà chua.",
+  "Đậu nành, đậu đỗ, cá, thịt, sữa.",
+]
+deficiency = [
+  "Ăn ít kali làm tăng huyết áp và nguy cơ sỏi thận.",
+]
+excess = [
+  "Người bệnh thận mạn, người dùng một số thuốc huyết áp hoặc thuốc lợi tiểu giữ kali có thể bị tăng kali máu nguy hiểm.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "2.000 mg", ref = "dd-nih-potassium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam 19–50 tuổi", amount = "3.400 mg", ref = "dd-nih-potassium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ 19–50 tuổi", amount = "2.600 mg", ref = "dd-nih-potassium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "2.000 mg", ref = "dd-byt-qd776-2017", note = "Mức đủ dùng; mục tiêu trên 3.510 mg/ngày." },
+  { who = "Người lớn (WHO)", amount = "Ít nhất 3.510 mg", ref = "dd-who-che-do-an" },
+]
+tips = [
+  "Ăn rau quả mỗi bữa là cách đơn giản nhất để đủ kali.",
+  "Người bệnh thận hoặc đang dùng thuốc huyết áp hỏi bác sĩ trước khi dùng muối thay thế có kali.",
+]
+refs = ["dd-byt-qd776-2017", "dd-nih-potassium", "dd-who-che-do-an"]
+
+[[nutrient]]
+slug = "sat"
+name = "Sắt"
+name_en = "Iron"
+aliases = ["iron", "Fe", "viên sắt"]
+group = "mineral"
+unit = "mg"
+summary = "Sắt cần để tạo hemoglobin chở oxy trong máu. Phụ nữ tuổi sinh đẻ, phụ nữ có thai và trẻ nhỏ dễ thiếu sắt; nhu cầu phụ thuộc vào mức hấp thu của khẩu phần."
+roles = [
+  "Tạo hemoglobin trong hồng cầu để chở oxy.",
+  "Cần cho phát triển trí não của trẻ và sức làm việc của người lớn.",
+]
+food_sources = [
+  "Thịt bò, thịt lợn nạc, gan, tiết (sắt dễ hấp thu).",
+  "Cá, trứng, nghêu, sò.",
+  "Đậu đỗ, rau lá xanh đậm, mộc nhĩ (sắt khó hấp thu hơn).",
+]
+deficiency = [
+  "Thiếu máu: da xanh, mệt, chóng mặt, khó tập trung.",
+  "Trẻ chậm phát triển; phụ nữ có thai thiếu máu tăng nguy cơ sinh non, con nhẹ cân.",
+]
+excess = [
+  "Uống quá nhiều viên sắt gây đau bụng, táo bón, buồn nôn.",
+  "Trẻ nhỏ uống nhầm viên sắt của người lớn có thể ngộ độc nặng.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "5,4 mg (trai); 5,1 mg (gái)", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 3,6 mg (trai), 3,5 mg (gái)." },
+  { who = "Nam 20–29 và 30–49 tuổi", amount = "11,9 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 7,9 mg." },
+  { who = "Nữ 20–29 và 30–49 tuổi", amount = "26,1 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 17,4 mg." },
+  { who = "Nam từ 70 tuổi", amount = "11,0 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 7,3 mg." },
+  { who = "Nữ từ 70 tuổi", amount = "9,4 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 6,3 mg." },
+  { who = "Phụ nữ có thai", amount = "+15 mg", note = "Cộng thêm, khẩu phần hấp thu 10% (+10 mg nếu hấp thu 15%). Cần viên sắt theo hướng dẫn của nhân viên y tế." },
+  { who = "Bà mẹ cho con bú, chưa có kinh lại", amount = "13,3 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 8,9 mg." },
+  { who = "Bà mẹ cho con bú, đã có kinh lại", amount = "26,1 mg", note = "Khẩu phần hấp thu 10%. Hấp thu 15%: 17,4 mg." },
+]
+upper_limit = "45 mg sắt nguyên tố/ngày cho người lớn, 40 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Ăn kèm rau quả giàu vitamin C (ổi, cam, cà chua) với bữa có đậu, rau để hấp thu sắt tốt hơn.",
+  "Một ít thịt hoặc cá trong bữa cũng giúp hấp thu sắt từ rau, đậu.",
+  "Uống viên canxi và viên sắt cách nhau vài giờ.",
+  "Cất viên sắt xa tầm tay trẻ em.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017", "dd-nih-iron"]
+
+[[nutrient]]
+slug = "kem"
+name = "Kẽm"
+name_en = "Zinc"
+aliases = ["zinc", "Zn"]
+group = "mineral"
+unit = "mg"
+summary = "Kẽm cần cho miễn dịch, sự lớn của trẻ, vị giác và lành vết thương. Hải sản và thịt cho kẽm dễ hấp thu; khẩu phần nhiều ngũ cốc, ít thịt cá thì hấp thu kém hơn."
+roles = [
+  "Hỗ trợ miễn dịch, giảm nguy cơ nhiễm trùng.",
+  "Cần cho sự lớn và phát triển của trẻ.",
+  "Giúp lành vết thương và giữ vị giác.",
+]
+food_sources = [
+  "Hàu, sò, hến, tôm, cua.",
+  "Thịt bò, thịt lợn, gan, trứng.",
+  "Đậu đỗ, lạc, vừng, hạt bí.",
+]
+deficiency = [
+  "Trẻ chậm lớn, biếng ăn, hay tiêu chảy, dễ nhiễm trùng.",
+  "Rụng tóc, giảm vị giác, vết thương lâu lành.",
+]
+excess = [
+  "Uống viên kẽm liều cao gây buồn nôn, đau đầu; dùng lâu ngày làm thiếu đồng.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "4,1 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 8,3 mg; hấp thu tốt: 2,4 mg." },
+  { who = "Nam 20–29 và 30–49 tuổi", amount = "10,0 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 20 mg; hấp thu tốt: 6,0 mg." },
+  { who = "Nữ 20–29 và 30–49 tuổi", amount = "8,0 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 16,0 mg; hấp thu tốt: 4,8 mg." },
+  { who = "Nam từ 70 tuổi", amount = "9,0 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 18 mg; hấp thu tốt: 5,4 mg." },
+  { who = "Nữ từ 70 tuổi", amount = "7,0 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 14,0 mg; hấp thu tốt: 4,2 mg." },
+  { who = "Phụ nữ có thai", amount = "10,0 mg", note = "Khẩu phần hấp thu vừa, cả 3 giai đoạn. Hấp thu kém: 20,0 mg; hấp thu tốt: 6,0 mg." },
+  { who = "Bà mẹ cho con bú", amount = "11,0 mg", note = "Khẩu phần hấp thu vừa. Hấp thu kém: 22,0 mg; hấp thu tốt: 6,6 mg." },
+]
+upper_limit = "40 mg/ngày cho người lớn, 7 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Cháo hàu, canh hến, thịt bò xào là món giàu kẽm.",
+  "Cho trẻ ăn dặm đủ thịt, cá, trứng xay nhuyễn để có kẽm.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-zinc"]
+
+[[nutrient]]
+slug = "iod"
+name = "Iod"
+name_en = "Iodine"
+aliases = ["i-ốt", "iốt", "iodine", "muối iod"]
+group = "mineral"
+unit = "µg"
+summary = "Iod cần để tuyến giáp tạo hormone điều hòa chuyển hóa và phát triển não của thai nhi, trẻ nhỏ. Dùng muối iod hoặc bột canh iod là cách đơn giản nhất để đủ iod."
+roles = [
+  "Là thành phần của hormone tuyến giáp.",
+  "Cần cho phát triển não và xương của thai nhi và trẻ nhỏ.",
+]
+food_sources = [
+  "Muối iod, bột canh iod, nước mắm có iod.",
+  "Rong biển, cá biển, tôm, trứng, sữa.",
+]
+deficiency = [
+  "Bướu cổ, suy giáp.",
+  "Thiếu khi mang thai có thể gây sảy thai, thai chết lưu, trẻ chậm phát triển trí tuệ.",
+]
+excess = [
+  "Quá nhiều iod cũng có thể gây bướu cổ, rối loạn chức năng tuyến giáp, nhất là ở người có bệnh tuyến giáp.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "90 µg" },
+  { who = "Người trưởng thành 20–69 tuổi", amount = "150 µg" },
+  { who = "Từ 70 tuổi", amount = "150 µg" },
+  { who = "Phụ nữ có thai", amount = "220 µg" },
+  { who = "Bà mẹ cho con bú", amount = "250 µg" },
+]
+upper_limit = "1.100 µg/ngày cho người trưởng thành, phụ nữ có thai và cho con bú; 250 µg/ngày cho trẻ 1–2 tuổi; 350 µg/ngày cho trẻ 3–5 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+tips = [
+  "Mua muối, bột canh có ghi iod trên bao bì; đậy kín, để nơi khô mát.",
+  "Cho muối iod vào cuối khi nấu thay vì rang muối lâu.",
+  "Giảm muối vẫn đủ iod nếu muối bạn dùng là muối iod.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017", "dd-nih-iodine"]
+
+[[nutrient]]
+slug = "selen"
+name = "Selen"
+name_en = "Selenium"
+aliases = ["selenium", "Se"]
+group = "mineral"
+unit = "µg"
+summary = "Selen là thành phần của nhiều enzym chống oxy hóa và tham gia chuyển hóa hormone tuyến giáp. Hải sản, thịt, trứng và ngũ cốc cung cấp selen; thuốc bổ liều cao có thể gây ngộ độc."
+roles = [
+  "Chống oxy hóa, bảo vệ tế bào.",
+  "Tham gia chuyển hóa hormone tuyến giáp và miễn dịch.",
+]
+food_sources = [
+  "Cá biển, tôm, cua, thịt, gan, trứng.",
+  "Ngũ cốc, sữa; hàm lượng trong thực vật phụ thuộc vào đất trồng.",
+]
+deficiency = [
+  "Hiếm gặp; ở vùng đất nghèo selen có liên quan tới bệnh cơ tim (bệnh Keshan) và bệnh xương khớp.",
+]
+excess = [
+  "Ngộ độc selen: hơi thở mùi tỏi, vị kim loại, rụng tóc, móng giòn, mệt mỏi.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "17 µg" },
+  { who = "Nam 20–29 và 30–49 tuổi", amount = "34 µg" },
+  { who = "Nữ 20–29 và 30–49 tuổi", amount = "26 µg" },
+  { who = "Nam từ 70 tuổi", amount = "33 µg" },
+  { who = "Nữ từ 70 tuổi", amount = "25 µg" },
+  { who = "Phụ nữ có thai", amount = "26 / 28 / 30 µg", note = "Lần lượt cho 3 tháng đầu, giữa, cuối." },
+  { who = "Bà mẹ cho con bú", amount = "35 µg (6 tháng đầu); 42 µg (6–12 tháng)" },
+]
+upper_limit = "Nam 20–29 tuổi 420 µg, 30–49 tuổi 460 µg, từ 70 tuổi 400 µg; nữ 20–29 tuổi 330 µg, 30–49 tuổi 350 µg, từ 70 tuổi 330 µg; phụ nữ có thai và cho con bú 400 µg; trẻ 1–2 tuổi 80 µg (trai), 70 µg (gái) mỗi ngày (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+tips = [
+  "Bữa ăn có cá, trứng và ngũ cốc thường đã đủ selen; không cần viên selen nếu bác sĩ không chỉ định.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-selenium"]
+
+[[nutrient]]
+slug = "dong"
+name = "Đồng"
+name_en = "Copper"
+aliases = ["copper", "Cu"]
+group = "mineral"
+unit = "mg"
+summary = "Đồng là thành phần của nhiều enzym, cần cho tạo máu, chuyển hóa sắt, mô liên kết và thần kinh. Hải sản có vỏ, gan, hạt và ngũ cốc nguyên hạt là nguồn tốt."
+roles = [
+  "Giúp chuyển hóa sắt và tạo hồng cầu.",
+  "Cần cho mô liên kết, xương và thần kinh.",
+  "Là thành phần của enzym chống oxy hóa.",
+]
+food_sources = [
+  "Hàu, sò, cua, gan.",
+  "Lạc, vừng, hạt điều, hạt hướng dương.",
+  "Ngũ cốc nguyên hạt, đậu đỗ, ca cao.",
+]
+deficiency = [
+  "Ít gặp: thiếu máu, giảm bạch cầu, loãng xương, rối loạn thần kinh.",
+  "Có thể xảy ra khi uống kẽm liều cao lâu ngày.",
+]
+excess = [
+  "Thừa đồng lâu ngày gây đau bụng, buồn nôn, tổn thương gan; người bệnh Wilson có nguy cơ cao.",
+]
+intake = [
+  { who = "Trẻ 1–2 tuổi", amount = "340 µg (0,34 mg)" },
+  { who = "Nam, nữ 20–29, 30–49 và từ 70 tuổi", amount = "900 µg (0,9 mg)" },
+  { who = "Phụ nữ có thai", amount = "1.000 µg (1,0 mg)" },
+  { who = "Bà mẹ cho con bú", amount = "1.300 µg (1,3 mg)" },
+]
+upper_limit = "10.000 µg (10 mg)/ngày cho người trưởng thành, phụ nữ có thai và cho con bú; 1.000 µg (1 mg)/ngày cho trẻ 1–2 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+tips = [
+  "Chế độ ăn đa dạng có hải sản, hạt và ngũ cốc đã đủ đồng.",
+]
+refs = ["dd-byt-nhu-cau-2016", "dd-nih-copper"]
+
+[[nutrient]]
+slug = "mangan"
+name = "Mangan"
+name_en = "Manganese"
+aliases = ["manganese", "Mn"]
+group = "mineral"
+unit = "mg"
+summary = "Mangan là vi chất tham gia nhiều enzym chuyển hóa và tạo xương. Ngũ cốc, chè, rau và hạt cung cấp đủ cho hầu hết mọi người."
+roles = [
+  "Là thành phần hoặc chất hoạt hóa của nhiều enzym.",
+  "Tham gia tạo xương và chuyển hóa chất bột đường, chất béo.",
+]
+food_sources = [
+  "Gạo lứt, ngũ cốc nguyên hạt.",
+  "Chè (trà), rau lá xanh.",
+  "Các loại hạt, trai, hến, hàu.",
+]
+deficiency = [
+  "Rất hiếm; dấu hiệu chưa được xác định rõ.",
+]
+excess = [
+  "Ngộ độc chủ yếu do hít bụi mangan (hàn, khai mỏ) hoặc nước giếng nhiễm mangan: run tay, co cứng cơ, rối loạn vận động giống Parkinson.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "1,2 mg", ref = "dd-nih-manganese", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam từ 19 tuổi", amount = "2,3 mg", ref = "dd-nih-manganese", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ từ 19 tuổi", amount = "1,8 mg", ref = "dd-nih-manganese", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai", amount = "2,0 mg", ref = "dd-nih-manganese", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Bà mẹ cho con bú", amount = "2,6 mg", ref = "dd-nih-manganese", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+]
+upper_limit = "11 mg/ngày cho người lớn, 2 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Nhà dùng nước giếng khoan nên xét nghiệm nước, vì nước có thể nhiễm mangan, sắt.",
+]
+refs = ["dd-nih-manganese"]
+
+[[nutrient]]
+slug = "fluor"
+name = "Fluor"
+name_en = "Fluoride"
+aliases = ["flo", "fluoride", "F"]
+group = "mineral"
+unit = "mg"
+summary = "Fluor giúp men răng cứng hơn và giảm sâu răng. Nguồn chính là kem đánh răng có fluor, nước, chè; dùng quá nhiều khi còn nhỏ gây đốm men răng."
+roles = [
+  "Làm men răng chắc hơn, giảm sâu răng.",
+]
+food_sources = [
+  "Kem đánh răng có fluor (bôi lên răng, không phải ăn).",
+  "Nước uống có fluor, chè (trà), cá biển.",
+]
+deficiency = [
+  "Ít fluor làm tăng nguy cơ sâu răng.",
+]
+excess = [
+  "Trẻ dùng quá nhiều fluor lâu ngày khi răng đang hình thành có thể bị nhiễm fluor răng (vệt trắng hoặc nâu trên men răng).",
+  "Thừa rất nhiều kéo dài gây nhiễm fluor xương: đau, cứng khớp.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "0,7 mg", ref = "dd-nih-fluoride", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam từ 19 tuổi", amount = "4 mg", ref = "dd-nih-fluoride", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ từ 19 tuổi", amount = "3 mg", ref = "dd-nih-fluoride", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "3 mg", ref = "dd-nih-fluoride", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+]
+upper_limit = "10 mg/ngày cho người lớn, 1,3 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Trẻ nhỏ chỉ dùng lượng kem đánh răng rất nhỏ và được người lớn trông để không nuốt.",
+  "Đánh răng hai lần mỗi ngày với kem có fluor.",
+]
+refs = ["dd-nih-fluoride"]
+
+[[nutrient]]
+slug = "crom"
+name = "Crom"
+name_en = "Chromium"
+aliases = ["chromium", "Cr", "crom picolinat"]
+group = "mineral"
+unit = "µg"
+summary = "Crom là vi chất có trong thịt, ngũ cốc, rau quả và gia vị, được cho là tham gia chuyển hóa đường. Người khỏe mạnh ăn uống bình thường hầu như không thiếu."
+roles = [
+  "Được cho là hỗ trợ tác dụng của insulin trong chuyển hóa đường; bằng chứng còn hạn chế.",
+]
+food_sources = [
+  "Thịt, ngũ cốc nguyên hạt.",
+  "Rau, quả, các loại hạt, gia vị.",
+]
+deficiency = [
+  "Chưa ghi nhận thiếu crom ở người khỏe mạnh.",
+]
+excess = [
+  "Viên crom đã có báo cáo gây hại gan, thận, hạ đường huyết khi dùng cùng insulin hoặc metformin.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "11 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam 19–50 tuổi", amount = "35 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ 19–50 tuổi", amount = "25 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam từ 51 tuổi", amount = "30 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ từ 51 tuổi", amount = "20 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai", amount = "30 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Bà mẹ cho con bú", amount = "45 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+]
+tips = [
+  "Người đái tháo đường không tự dùng viên crom; hỏi bác sĩ vì có thể gây hạ đường huyết khi dùng cùng thuốc.",
+]
+refs = ["dd-nih-chromium"]
+
+[[nutrient]]
+slug = "molybden"
+name = "Molybden"
+name_en = "Molybdenum"
+aliases = ["molybdenum", "Mo", "molipden"]
+group = "mineral"
+unit = "µg"
+summary = "Molybden là vi chất giúp một số enzym phân giải chất đạm và chất độc. Đậu đỗ, ngũ cốc và gan cung cấp đủ; thiếu do ăn uống chưa được ghi nhận."
+roles = [
+  "Là đồng yếu tố của các enzym chuyển hóa acid amin chứa lưu huỳnh và purin.",
+]
+food_sources = [
+  "Đậu đỗ các loại (đậu nành, đậu đen, đậu trắng).",
+  "Gan, ngũ cốc nguyên hạt, các loại hạt, sữa, sữa chua, rau lá.",
+]
+deficiency = [
+  "Chưa ghi nhận thiếu do ăn uống; chỉ gặp trong một bệnh di truyền hiếm.",
+]
+excess = [
+  "Hiếm; ở vùng phơi nhiễm rất cao có báo cáo đau khớp, triệu chứng giống gút.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "17 µg", ref = "dd-nih-molybdenum", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam, nữ từ 19 tuổi", amount = "45 µg", ref = "dd-nih-molybdenum", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "50 µg", ref = "dd-nih-molybdenum", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+]
+upper_limit = "2.000 µg/ngày cho người lớn, 300 µg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Bữa ăn có đậu đỗ và ngũ cốc là đủ; không cần thuốc bổ riêng.",
+]
+refs = ["dd-nih-molybdenum"]
+
+# ─────────────────────── Nước và chất khác ───────────────────────
+
+[[nutrient]]
+slug = "choline"
+name = "Cholin"
+name_en = "Choline"
+aliases = ["choline", "cholin"]
+group = "other"
+unit = "mg"
+summary = "Cholin cần cho màng tế bào, gan và phát triển não của thai nhi. Trứng, gan, thịt, cá và đậu nành là nguồn tốt; phụ nữ có thai và cho con bú cần nhiều hơn."
+roles = [
+  "Là thành phần của màng tế bào.",
+  "Cần cho chức năng gan và tạo chất dẫn truyền thần kinh.",
+  "Quan trọng cho phát triển não của thai nhi.",
+]
+food_sources = [
+  "Trứng, gan bò, gan gà.",
+  "Thịt, cá, sữa.",
+  "Đậu nành, đậu đỗ, súp lơ, các loại hạt.",
+]
+deficiency = [
+  "Tổn thương cơ, tổn thương gan, gan nhiễm mỡ.",
+]
+excess = [
+  "Liều thuốc bổ rất cao: mùi cơ thể tanh như cá, nôn, vã mồ hôi, tụt huyết áp, hại gan.",
+]
+intake = [
+  { who = "Trẻ 1–3 tuổi", amount = "200 mg", ref = "dd-nih-choline", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nam từ 19 tuổi", amount = "550 mg", ref = "dd-nih-choline", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Nữ từ 19 tuổi", amount = "425 mg", ref = "dd-nih-choline", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
+  { who = "Phụ nữ có thai", amount = "450 mg", ref = "dd-byt-qd776-2017" },
+  { who = "Bà mẹ cho con bú", amount = "550 mg", ref = "dd-byt-qd776-2017" },
+]
+upper_limit = "3.500 mg/ngày cho người lớn, 1.000 mg/ngày cho trẻ 1–8 tuổi (mức của Hoa Kỳ, NIH)."
+tips = [
+  "Một quả trứng mỗi ngày là nguồn cholin dễ có cho phụ nữ có thai và cho con bú.",
+]
+refs = ["dd-byt-qd776-2017", "dd-nih-choline"]
+
+[[nutrient]]
+slug = "nuoc"
+name = "Nước"
+name_en = "Water"
+aliases = ["uống nước", "nước uống", "dịch"]
+group = "other"
+unit = "ml"
+summary = "Nước chiếm phần lớn cơ thể, giúp điều hòa thân nhiệt, vận chuyển chất dinh dưỡng và thải chất cặn. Người trưởng thành cần trung bình khoảng 2.500 ml mỗi ngày, lấy từ nước uống và thức ăn."
+roles = [
+  "Điều hòa thân nhiệt qua mồ hôi.",
+  "Vận chuyển chất dinh dưỡng, thải chất cặn qua nước tiểu.",
+  "Giúp tiêu hóa và phòng táo bón.",
+]
+food_sources = [
+  "Nước lọc, nước đun sôi để nguội.",
+  "Canh, súp, sữa, trái cây và rau nhiều nước.",
+]
+deficiency = [
+  "Khát, khô miệng, nước tiểu sẫm màu, mệt, chóng mặt, táo bón.",
+  "Trẻ nhỏ và người cao tuổi dễ mất nước khi trời nóng, sốt hoặc tiêu chảy.",
+]
+excess = [
+  "Người suy tim, suy thận cần uống theo lượng bác sĩ dặn.",
+]
+intake = [
+  { who = "Người trưởng thành", amount = "Trung bình 2.500 ml (2.200–2.700 ml)", note = "Tổng nhu cầu nước mỗi ngày theo bảng của tài liệu." },
+  { who = "Bà mẹ cho con bú", amount = "2.500–3.000 ml", note = "Tài liệu ghi 2,5–3 lít nước uống mỗi ngày, khoảng 12–15 cốc." },
+]
+tips = [
+  "Uống rải rác trong ngày, không đợi khát mới uống.",
+  "Người cao tuổi ít thấy khát: đặt cốc nước ở chỗ dễ thấy và uống theo giờ.",
+  "Hạn chế đồ uống có đường thay cho nước lọc.",
+]
+refs = ["dd-byt-qd776-2017"]

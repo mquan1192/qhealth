@@ -1,0 +1,36 @@
+# Thực phẩm, nhóm other. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "nuoc-mam"
+name = "Nước mắm"
+name_en = "Fish sauce"
+aliases = ["mắm"]
+group = "other"
+summary = "Nước mắm là gia vị rất mặn; nên dùng ít để giảm muối."
+notes = [
+  "Bản ghi là nước mắm đóng chai theo dữ liệu Mỹ; độ mặn nước mắm Việt Nam khác nhau theo loại và độ đạm.",
+  "100 g nước mắm có 7.851 mg natri; nguồn ghi 1 thìa canh nước mắm nặng 18 g.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06179"]
+[food.per_100g]
+nang-luong = 35.0
+protein = 5.06
+lipid = 0.01
+glucid = 3.64
+chat-xo = 0.0
+duong = 3.64
+canxi = 43.0
+sat = 0.78
+magie = 175.0
+kali = 288.0
+natri = 7851.0
+kem = 0.2
+vitamin-c = 0.5
+vitamin-b9 = 51.0
+vitamin-b12 = 0.48
+vitamin-a = 4.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 71.07

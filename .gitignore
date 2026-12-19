@@ -1,0 +1,17 @@
+/target
+/target-*
+/node_modules
+/test-results
+/playwright-report
+*.env
+.env*
+*.pem
+*.key
+# Real vault files and decrypted copies never enter this public repository.
+*.qhv
+*.vault
+vault-plain*.toml
+/data/
+*.pepper
+vault-guard*.json
+*.qhv.*

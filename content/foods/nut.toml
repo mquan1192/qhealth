@@ -1,0 +1,137 @@
+# Thực phẩm, nhóm nut. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "lac"
+name = "Lạc"
+name_en = "Peanuts, raw"
+aliases = ["đậu phộng"]
+group = "nut"
+summary = "Lạc cho đạm, chất béo không bão hòa, magie và folate."
+notes = [
+  "Số liệu cho lạc nhân sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16087"]
+[food.per_100g]
+nang-luong = 567.0
+protein = 25.8
+lipid = 49.24
+glucid = 16.13
+chat-xo = 8.5
+duong = 4.72
+canxi = 92.0
+sat = 4.58
+magie = 168.0
+kali = 705.0
+natri = 18.0
+kem = 3.27
+vitamin-c = 0.0
+vitamin-b9 = 240.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 6.28
+cholesterol = 0.0
+nuoc = 6.5
+
+[[food]]
+slug = "vung"
+name = "Vừng"
+name_en = "Sesame seeds, whole, dried"
+aliases = ["mè"]
+group = "nut"
+summary = "Vừng cả vỏ rất giàu canxi, sắt và magie, dùng với lượng nhỏ."
+notes = [
+  "Số liệu cho hạt vừng nguyên vỏ đã phơi khô; mỗi lần thường chỉ rắc vài gam.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12023"]
+[food.per_100g]
+nang-luong = 573.0
+protein = 17.73
+lipid = 49.67
+glucid = 23.45
+chat-xo = 11.8
+duong = 0.3
+canxi = 975.0
+sat = 14.55
+magie = 351.0
+kali = 468.0
+natri = 11.0
+kem = 7.75
+vitamin-c = 0.0
+vitamin-b9 = 97.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 6.96
+cholesterol = 0.0
+nuoc = 4.69
+
+[[food]]
+slug = "hat-dieu"
+name = "Hạt điều"
+name_en = "Cashew nuts, raw"
+aliases = ["điều"]
+group = "nut"
+summary = "Hạt điều cho chất béo không bão hòa, magie, kẽm và đạm."
+notes = [
+  "Số liệu cho nhân điều sống (đã bóc vỏ cứng); hạt điều rang muối có thêm natri.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12087"]
+[food.per_100g]
+nang-luong = 553.0
+protein = 18.22
+lipid = 43.85
+glucid = 30.19
+chat-xo = 3.3
+duong = 5.91
+canxi = 37.0
+sat = 6.68
+magie = 292.0
+kali = 660.0
+natri = 12.0
+kem = 5.78
+vitamin-c = 0.5
+vitamin-b9 = 25.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 7.78
+cholesterol = 0.0
+nuoc = 5.2
+
+[[food]]
+slug = "oc-cho"
+name = "Óc chó"
+name_en = "Walnuts"
+aliases = ["hạt óc chó", "quả óc chó"]
+group = "nut"
+summary = "Óc chó nhiều chất béo không bão hòa, magie và folate."
+notes = [
+  "Số liệu cho nhân óc chó Anh (English walnut); nguồn dạng rút gọn không tách riêng omega-3.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12155"]
+[food.per_100g]
+nang-luong = 654.0
+protein = 15.23
+lipid = 65.21
+glucid = 13.71
+chat-xo = 6.7
+duong = 2.61
+canxi = 98.0
+sat = 2.91
+magie = 158.0
+kali = 441.0
+natri = 2.0
+kem = 3.09
+vitamin-c = 1.3
+vitamin-b9 = 98.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 6.13
+cholesterol = 0.0
+nuoc = 4.07

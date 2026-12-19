@@ -1,0 +1,17 @@
+[package]
+name = "qhealth-content"
+description = "Health content model: nutrients, foods, life stages, medicines, supplements, videos, sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+toml.workspace = true
+pulldown-cmark.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head vault-head">
+  <div>
+    <p class="eyebrow">Khu vực riêng</p>
+    <h1>Đơn thuốc gia đình</h1>
+    <p class="muted">Tự khoá sau {{ idle }} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn.</p>
+  </div>
+  <form method="post" action="/don-thuoc/khoa"><button type="submit" class="btn-ghost">Khoá lại</button></form>
+</header>
+{% for mv in members %}
+<section class="block member" aria-labelledby="m-{{ mv.m.id }}">
+  <h2 id="m-{{ mv.m.id }}">{{ mv.m.name }}{% if let Some(y) = mv.m.birth_year %} <span class="muted">· sinh năm {{ y }}</span>{% endif %}</h2>
+  {% if !mv.m.notes.is_empty() %}<p class="callout warn">{{ mv.m.notes }}</p>{% endif %}
+  {% for p in mv.list %}
+  <details class="rx">
+    <summary><span class="rx-date">{{ p.date }}</span> <span class="rx-title">{{ p.title }}</span></summary>
+    <dl class="rx-meta">
+      {% if !p.diagnosis.is_empty() %}<dt>Chẩn đoán</dt><dd>{{ p.diagnosis }}</dd>{% endif %}
+      {% if !p.doctor.is_empty() %}<dt>Bác sĩ</dt><dd>{{ p.doctor }}{% if !p.place.is_empty() %}, {{ p.place }}{% endif %}</dd>{% endif %}
+    </dl>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Thuốc trong đơn">
+    <table>
+      <thead><tr><th scope="col">Thuốc</th><th scope="col">Liều</th><th scope="col">Cách dùng</th><th scope="col">Thời gian</th><th scope="col">Ghi chú</th></tr></thead>
+      <tbody>{% for it in p.items %}<tr><th scope="row">{{ it.drug }}</th><td>{{ it.dose }}</td><td>{{ it.schedule }}</td><td>{{ it.duration }}</td><td>{{ it.note }}</td></tr>{% endfor %}</tbody>
+    </table>
+    </div>
+    {% if !p.notes.is_empty() %}<p>{{ p.notes }}</p>{% endif %}
+    {% if !p.tags.is_empty() %}<p class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+  </details>
+  {% else %}
+  <p class="empty">Chưa có đơn nào.</p>
+  {% endfor %}
+</section>
+{% else %}
+<p class="empty">Kho đơn thuốc trống.</p>
+{% endfor %}
+{% endblock %}

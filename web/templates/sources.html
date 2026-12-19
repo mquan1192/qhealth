@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Danh sách nguồn">
+<table>
+  <thead><tr><th scope="col">Tài liệu</th><th scope="col">Đơn vị</th><th scope="col">Loại</th><th scope="col">Năm</th><th scope="col">Ngày đọc</th></tr></thead>
+  <tbody>{% for s in sources %}<tr id="src-{{ s.id }}"><th scope="row"><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a>{% if !s.note.is_empty() %}<br><span class="muted">{{ s.note }}</span>{% endif %}</th><td>{{ s.publisher }}</td><td>{{ s.kind.label() }}</td><td>{{ s.date }}</td><td>{{ s.accessed }}</td></tr>{% endfor %}</tbody>
+</table>
+</div>
+{% endblock %}
