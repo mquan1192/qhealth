@@ -1,0 +1,100 @@
+# Thực phẩm, nhóm fat. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "dau-an"
+name = "Dầu ăn (dầu đậu nành)"
+name_en = "Soybean oil"
+aliases = ["dầu thực vật", "dầu đậu nành"]
+group = "fat"
+summary = "Dầu đậu nành cho nhiều năng lượng, phần lớn là chất béo không bão hòa."
+notes = [
+  "Bản ghi là dầu đậu nành tinh luyện; nguồn ghi 1 thìa canh dầu nặng 13,6 g.",
+]
+refs = ["tp-usda-sr28-04044"]
+[food.per_100g]
+nang-luong = 884.0
+protein = 0.0
+lipid = 100.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 0.0
+sat = 0.05
+magie = 0.0
+kali = 0.0
+natri = 0.0
+kem = 0.01
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 15.65
+cholesterol = 0.0
+nuoc = 0.0
+
+[[food]]
+slug = "mo-lon"
+name = "Mỡ lợn"
+name_en = "Lard"
+aliases = ["mỡ heo", "mỡ nước"]
+group = "fat"
+summary = "Mỡ lợn cho nhiều năng lượng nhưng có nhiều chất béo bão hòa và cholesterol."
+notes = [
+  "Bản ghi là mỡ lợn đã rán, lọc.",
+]
+refs = ["tp-usda-sr28-04002"]
+[food.per_100g]
+nang-luong = 902.0
+protein = 0.0
+lipid = 100.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 0.0
+sat = 0.0
+magie = 0.0
+kali = 0.0
+natri = 0.0
+kem = 0.11
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 2.5
+acid-beo-bao-hoa = 39.2
+cholesterol = 95.0
+nuoc = 0.0
+
+[[food]]
+slug = "bo"
+name = "Bơ (bơ động vật)"
+name_en = "Butter, unsalted"
+aliases = ["bơ lạt", "bơ sữa"]
+group = "fat"
+summary = "Bơ làm từ chất béo sữa, giàu vitamin A nhưng rất nhiều chất béo bão hòa."
+notes = [
+  "Bản ghi là bơ không muối. Không nhầm với quả bơ (xem trang quả bơ).",
+]
+refs = ["tp-usda-sr28-01145"]
+[food.per_100g]
+nang-luong = 717.0
+protein = 0.85
+lipid = 81.11
+glucid = 0.06
+chat-xo = 0.0
+duong = 0.06
+canxi = 24.0
+sat = 0.02
+magie = 2.0
+kali = 24.0
+natri = 11.0
+kem = 0.09
+vitamin-c = 0.0
+vitamin-b9 = 3.0
+vitamin-b12 = 0.17
+vitamin-a = 684.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 50.49
+cholesterol = 215.0
+nuoc = 17.94

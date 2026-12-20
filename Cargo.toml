@@ -1,0 +1,52 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/qhealth",
+    "crates/qhealth-content",
+    "crates/qhealth-vault",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Apache-2.0"
+repository = "https://github.com/mquan1192/qhealth"
+publish = false
+
+# One place for every external version. Crates use `name.workspace = true`.
+# Choices and reasons: docs/brief/03-ARCHITECTURE.md § Crates.
+[workspace.dependencies]
+qhealth-content = { path = "crates/qhealth-content" }
+qhealth-vault = { path = "crates/qhealth-vault" }
+
+# Server: the same stack as qdash (axum + tokio, HTTP/1.1).
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "form", "query", "tokio", "matched-path"] }
+tokio = { version = "1.54.2", default-features = false, features = ["rt-multi-thread", "macros", "net", "time", "sync", "signal", "fs"] }
+tower = { version = "0.5.2", default-features = false }
+tower-http = { version = "0.7.1", default-features = false, features = ["compression-br", "compression-gzip"] }
+# Compile-time templates.
+askama = "0.16.1"
+# Content files and config.
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+serde_json = "1.0.157"
+pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
+# Hashing for asset names.
+sha2 = "0.11.3"
+# Vault cryptography (RustCrypto, MIT OR Apache-2.0).
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc"] }
+chacha20poly1305 = { version = "0.11.0", default-features = false, features = ["alloc"] }
+hkdf = "0.13.0"
+getrandom = { version = "0.4.4", features = ["std"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.cargo]
+unused_workspace_dependencies = "deny"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

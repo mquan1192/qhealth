@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/dinh-duong">Dinh dưỡng</a> › <span>{{ group }}</span></nav>
+<article class="article">
+<header class="page-head t-nutri">
+  <p class="eyebrow">{{ group }}{% if !n.name_en.is_empty() && n.name_en != n.name %} · {{ n.name_en }}{% endif %}</p>
+  <h1>{{ n.name }}</h1>
+  <p class="lead">{{ n.summary }}</p>
+  {% if !n.aliases.is_empty() %}<p class="muted">Tên khác: {{ n.aliases|join(", ") }}</p>{% endif %}
+</header>
+
+<div class="grid-2">
+{% if !n.roles.is_empty() %}
+<section class="panel"><h2>Vai trò</h2><ul>{% for r in n.roles %}<li>{{ r }}</li>{% endfor %}</ul></section>
+{% endif %}
+{% if !n.food_sources.is_empty() %}
+<section class="panel"><h2>Có nhiều trong</h2><ul>{% for r in n.food_sources %}<li>{{ r }}</li>{% endfor %}</ul></section>
+{% endif %}
+</div>
+
+{% if !n.intake.is_empty() %}
+<section class="block">
+  <h2>Nhu cầu khuyến nghị mỗi ngày</h2>
+  {% if n.intake_has_sex() %}{% include "partials/sex_filter.html" %}{% endif %}
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng nhu cầu khuyến nghị">
+  <table>
+    <thead><tr><th scope="col">Đối tượng</th><th scope="col">Lượng</th><th scope="col">Ghi chú</th><th scope="col">Nguồn</th></tr></thead>
+    <tbody>
+    {% for i in n.intake %}<tr{% if let Some(s) = i.sex() %} data-sex="{{ s.key() }}"{% endif %}><th scope="row">{% let sex = i.sex() %}{% include "partials/sex_mark.html" %}{{ i.who }}</th><td class="num">{{ i.amount }}</td><td>{{ i.note }}</td><td class="muted">{{ self.intake_ref(i) }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% if !n.upper_limit.is_empty() %}<p class="callout warn"><strong>Giới hạn trên:</strong> {{ n.upper_limit }}</p>{% endif %}
+</section>
+{% endif %}
+
+<div class="grid-2">
+{% if !n.deficiency.is_empty() %}
+<section class="panel"><h2>Khi thiếu</h2><ul>{% for r in n.deficiency %}<li>{{ r }}</li>{% endfor %}</ul></section>
+{% endif %}
+{% if !n.excess.is_empty() %}
+<section class="panel"><h2>Khi thừa</h2><ul>{% for r in n.excess %}<li>{{ r }}</li>{% endfor %}</ul></section>
+{% endif %}
+</div>
+
+{% if !rich.is_empty() %}
+<section class="block">
+  <h2>Thực phẩm giàu {{ n.name|lower }} trong QHealth</h2>
+  <ol class="rank">{% for (f, v) in rich %}<li><a href="/thuc-pham/{{ f.slug }}">{{ f.name }}</a><span class="num">{{ v }} / 100 g</span></li>{% endfor %}</ol>
+</section>
+{% endif %}
+
+{% if !n.tips.is_empty() %}
+<section class="block"><h2>Mẹo trong bữa ăn</h2><ul class="checks">{% for t in n.tips %}<li>{{ t }}</li>{% endfor %}</ul></section>
+{% endif %}
+
+{% if !supplements.is_empty() %}
+<section class="block"><h2>Dạng bổ sung</h2><ul class="cards">{% for sp in supplements %}<li><a class="card" href="/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ sp.evidence.label() }}</span></a></li>{% endfor %}</ul></section>
+{% endif %}
+
+{% include "partials/refs.html" %}
+</article>
+{% endblock %}

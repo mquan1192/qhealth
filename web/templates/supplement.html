@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/thuc-pham-chuc-nang">Thực phẩm chức năng</a> › <span>{{ sp.name }}</span></nav>
+<article class="article">
+<header class="page-head t-supp">
+  <p class="eyebrow">Thực phẩm chức năng{% if !sp.name_en.is_empty() %} · {{ sp.name_en }}{% endif %}</p>
+  <h1>{{ sp.name }}</h1>
+  <p class="lead">{{ sp.summary }}</p>
+  <p><span class="badge ev-{{ sp.evidence.key() }}">{{ sp.evidence.label() }}</span></p>
+</header>
+<div class="grid-2">
+{% if !sp.may_help.is_empty() %}<section class="panel"><h2>Có thể có ích cho</h2><ul>{% for r in sp.may_help %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
+{% if !sp.not_shown.is_empty() %}<section class="panel"><h2>Chưa chứng minh được</h2><ul>{% for r in sp.not_shown %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
+</div>
+{% if !sp.cautions.is_empty() %}<section class="block"><h2>Thận trọng</h2><ul class="warns">{% for r in sp.cautions %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
+{% if !sp.food_first.is_empty() %}<p class="callout"><strong>Ưu tiên thực phẩm:</strong> {{ sp.food_first }}</p>{% endif %}
+{% if let Some(n) = nutrient %}<p>Xem thêm: <a href="/dinh-duong/{{ n.slug }}">{{ n.name }}: vai trò và nhu cầu khuyến nghị</a></p>{% endif %}
+<p class="callout warn">Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+{% include "partials/refs.html" %}
+</article>
+{% endblock %}

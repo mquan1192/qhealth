@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/theo-tuoi">Theo độ tuổi</a> › <span>{{ st.ages }}</span></nav>
+<article class="article">
+<header class="page-head t-age">
+  <p class="eyebrow">{{ st.ages }}</p>
+  <h1>{{ st.name }}</h1>
+  <p class="lead">{{ st.summary }}</p>
+</header>
+{% if st.has_sex_specific() %}{% include "partials/sex_filter.html" %}{% endif %}
+<ul class="actions">
+{% for a in st.actions %}
+  <li class="action k-{{ a.kind.key() }}"{% if let Some(s) = a.sex %} data-sex="{{ s.key() }}"{% endif %}>
+    <span class="badge">{{ a.kind.label() }}</span>
+    <h2>{% let sex = a.sex %}{% include "partials/sex_mark.html" %}{{ a.title }}</h2>
+    {% if !a.when.is_empty() %}<p class="when"><strong>Khi nào:</strong> {{ a.when }}</p>{% endif %}
+    {% if !a.detail.is_empty() %}<p>{{ a.detail }}</p>{% endif %}
+    <p class="src">Nguồn: {% for s in self.action_sources(a) %}{% if !loop.first %}; {% endif %}<a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.publisher }}</a>{% endfor %}</p>
+  </li>
+{% endfor %}
+</ul>
+<nav class="pager" aria-label="Giai đoạn khác">
+  {% if let Some(p) = prev %}<a rel="prev" href="/theo-tuoi/{{ p.slug }}">← {{ p.ages }}: {{ p.name }}</a>{% else %}<span></span>{% endif %}
+  {% if let Some(n) = next %}<a rel="next" href="/theo-tuoi/{{ n.slug }}">{{ n.ages }}: {{ n.name }} →</a>{% endif %}
+</nav>
+</article>
+{% endblock %}

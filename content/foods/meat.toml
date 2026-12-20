@@ -1,0 +1,135 @@
+# Thực phẩm, nhóm meat. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "thit-lon-nac"
+name = "Thịt lợn nạc"
+name_en = "Pork, lean, raw"
+aliases = ["thịt heo nạc", "thịt nạc mông", "thịt nạc đùi"]
+group = "meat"
+summary = "Thịt lợn nạc là nguồn đạm, kẽm và vitamin B12."
+notes = [
+  "Số liệu cho thịt nạc đùi sống đã lọc bỏ mỡ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10010"]
+[food.per_100g]
+nang-luong = 136.0
+protein = 20.48
+lipid = 5.41
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 6.0
+sat = 1.01
+magie = 25.0
+kali = 369.0
+natri = 55.0
+kem = 2.27
+vitamin-c = 0.9
+vitamin-b9 = 9.0
+vitamin-b12 = 0.71
+vitamin-a = 2.0
+vitamin-d = 0.6
+acid-beo-bao-hoa = 1.87
+cholesterol = 68.0
+nuoc = 72.9
+
+[[food]]
+slug = "thit-bo"
+name = "Thịt bò nạc"
+name_en = "Beef, lean, raw"
+aliases = ["thịt bò", "bò thăn"]
+group = "meat"
+summary = "Thịt bò nạc giàu đạm, sắt, kẽm và vitamin B12."
+notes = [
+  "Số liệu cho thịt bò nạc phần đùi (top round) sống, lọc hết mỡ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-23354"]
+[food.per_100g]
+nang-luong = 121.0
+protein = 23.59
+lipid = 2.94
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 13.0
+sat = 2.34
+magie = 12.0
+kali = 313.0
+natri = 54.0
+kem = 3.7
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 1.64
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.12
+cholesterol = 62.0
+nuoc = 72.96
+
+[[food]]
+slug = "thit-ga"
+name = "Thịt gà"
+name_en = "Chicken meat, raw"
+aliases = ["gà", "thịt gà bỏ da"]
+group = "meat"
+summary = "Thịt gà bỏ da là nguồn đạm ít chất béo."
+notes = [
+  "Số liệu cho thịt gà công nghiệp sống, chỉ phần thịt, không da.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05011"]
+[food.per_100g]
+nang-luong = 119.0
+protein = 21.39
+lipid = 3.08
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 12.0
+sat = 0.89
+magie = 25.0
+kali = 229.0
+natri = 77.0
+kem = 1.54
+vitamin-c = 2.3
+vitamin-b9 = 7.0
+vitamin-b12 = 0.37
+vitamin-a = 16.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 0.79
+cholesterol = 70.0
+nuoc = 75.46
+
+[[food]]
+slug = "gan-lon"
+name = "Gan lợn"
+name_en = "Pork liver, raw"
+aliases = ["gan heo"]
+group = "meat"
+summary = "Gan lợn rất giàu sắt, vitamin A và vitamin B12, nhưng cũng nhiều cholesterol."
+notes = [
+  "Số liệu cho gan sống. 100 g gan có 6.502 µg vitamin A (RAE), vượt xa nhu cầu một ngày: xem mức tối đa ở trang vitamin A trước khi ăn thường xuyên.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10110"]
+[food.per_100g]
+nang-luong = 134.0
+protein = 21.39
+lipid = 3.65
+glucid = 2.47
+chat-xo = 0.0
+canxi = 9.0
+sat = 23.3
+magie = 18.0
+kali = 273.0
+natri = 87.0
+kem = 5.76
+vitamin-c = 25.3
+vitamin-b9 = 212.0
+vitamin-b12 = 26.0
+vitamin-a = 6502.0
+acid-beo-bao-hoa = 1.17
+cholesterol = 301.0
+nuoc = 71.06

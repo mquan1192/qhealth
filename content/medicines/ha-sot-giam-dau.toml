@@ -1,0 +1,107 @@
+# Hạ sốt, giảm đau. Không ghi liều: liều do bác sĩ, dược sĩ và tờ hướng dẫn sử dụng quyết định.
+
+[[medicine]]
+slug = "paracetamol"
+name = "Paracetamol"
+name_en = "Paracetamol (acetaminophen)"
+aliases = ["acetaminophen", "APAP", "Panadol", "Efferalgan", "Hapacol"]
+group = "Hạ sốt, giảm đau"
+status = "otc"
+status_note = "Paracetamol đơn thành phần dạng uống và dạng đặt hậu môn có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 193). Dạng tiêm truyền chỉ dùng tại cơ sở y tế. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc hạ sốt, giảm đau nhẹ đến vừa. Dùng đúng cách thì ít tác dụng phụ, nhưng quá liều gây tổn thương gan nặng, có thể tử vong. Nhiều thuốc cảm cúm có sẵn paracetamol, nên dễ uống trùng mà không biết."
+uses = [
+  "Hạ sốt.",
+  "Giảm đau nhẹ đến vừa: đau đầu, đau răng, đau cơ, đau bụng kinh.",
+]
+warnings = [
+  "Quá liều gây tổn thương gan nặng, có thể tử vong. Quá liều thường xảy ra khi uống cùng lúc hai thuốc đều có paracetamol.",
+  "Nhiều thuốc cảm, cúm, ho có chứa paracetamol. Đọc thành phần trên nhãn; tên có thể ghi là acetaminophen hoặc APAP.",
+  "Dấu hiệu quá liều: buồn nôn, nôn, chán ăn, đau bụng vùng trên, vàng da hoặc vàng mắt, vã mồ hôi, mệt lả. Nghi quá liều thì đến cơ sở y tế ngay, kể cả khi chưa có triệu chứng.",
+  "Ngừng thuốc và đi khám ngay khi da đỏ, bong tróc, phồng rộp, nổi mẩn, hoặc sưng mặt, môi, họng, khó thở.",
+]
+avoid = [
+  "Người đang hoặc đã từng bị bệnh gan: hỏi bác sĩ trước.",
+  "Người uống rượu thường xuyên (từ 3 ly trở lên mỗi ngày): hỏi bác sĩ trước.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi bác sĩ trước.",
+  "Người bị phenylceton niệu (bệnh chuyển hoá bẩm sinh, phải tránh phenylalanin): một số viên nhai có chứa aspartam.",
+]
+interactions = [
+  "Thuốc cảm, cúm, ho có sẵn paracetamol: dùng cùng dễ quá liều.",
+  "Rượu: tăng nguy cơ hại gan.",
+  "Báo bác sĩ, dược sĩ mọi thuốc và thực phẩm bảo vệ sức khỏe đang dùng.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-mp-acetaminophen", "th-tt12-2025"]
+
+[[medicine]]
+slug = "ibuprofen"
+name = "Ibuprofen"
+name_en = "Ibuprofen"
+aliases = ["Advil", "Motrin"]
+group = "Hạ sốt, giảm đau"
+status = "mixed"
+status_note = "Dạng uống có hàm lượng trong giới hạn và dạng dùng ngoài có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 125); hàm lượng cao hơn giới hạn thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc chống viêm không steroid (NSAID): hạ sốt, giảm đau, giảm viêm. Có thể gây loét và chảy máu dạ dày, và làm tăng nguy cơ nhồi máu cơ tim, đột quỵ; nguy cơ cao hơn ở người lớn tuổi và khi dùng lâu."
+uses = [
+  "Hạ sốt.",
+  "Giảm đau nhẹ: đau đầu, đau răng, đau cơ, đau lưng, đau bụng kinh, đau nhức khi cảm.",
+  "Theo đơn bác sĩ: giảm đau, sưng, cứng khớp trong thoái hoá khớp và viêm khớp dạng thấp.",
+]
+warnings = [
+  "Có thể gây loét, chảy máu hoặc thủng dạ dày, ruột mà không báo trước. Nguy cơ cao hơn khi dùng lâu, ở người lớn tuổi, người hút thuốc hoặc uống nhiều rượu.",
+  "Ngừng thuốc và đi khám khi đau bụng, ợ nóng, nôn ra máu hoặc chất như bã cà phê, đi ngoài phân đen hoặc có máu.",
+  "Có thể làm tăng nguy cơ nhồi máu cơ tim và đột quỵ. Đau ngực, khó thở, yếu nửa người, nói khó: gọi cấp cứu ngay.",
+  "Không dùng ngay trước hoặc sau mổ bắc cầu động mạch vành.",
+  "Đau kéo dài quá 10 ngày hoặc sốt quá 3 ngày: đi khám.",
+]
+avoid = [
+  "Phụ nữ có thai từ khoảng tuần thứ 20 trở đi, trừ khi bác sĩ chỉ định.",
+  "Người vừa bị nhồi máu cơ tim, trừ khi bác sĩ chỉ định.",
+  "Người bị suy tim, bệnh tim, bệnh gan, bệnh thận, lupus, rối loạn đông máu: hỏi bác sĩ trước.",
+  "Người từng bị loét hoặc chảy máu dạ dày.",
+  "Người bị hen, nhất là có polyp mũi, hoặc từng dị ứng với aspirin hay NSAID khác.",
+  "Người từ 75 tuổi: hỏi bác sĩ về lợi ích và nguy cơ.",
+]
+interactions = [
+  "Aspirin và các NSAID khác (như naproxen): không dùng cùng nếu bác sĩ không chỉ định.",
+  "Thuốc chống đông máu: tăng nguy cơ chảy máu.",
+  "Corticoid uống (như prednisolon): tăng nguy cơ hại dạ dày.",
+  "Một số thuốc chống trầm cảm (nhóm SSRI, SNRI).",
+  "Thuốc huyết áp nhóm chẹn thụ thể angiotensin như losartan: báo bác sĩ trước khi dùng cùng.",
+  "Rượu: uống nhiều làm tăng nguy cơ chảy máu dạ dày.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-mp-ibuprofen", "th-mp-losartan", "th-tt12-2025"]
+
+[[medicine]]
+slug = "aspirin"
+name = "Acid acetylsalicylic (aspirin)"
+name_en = "Aspirin (acetylsalicylic acid)"
+aliases = ["aspirin", "acid acetylsalicylic", "ASA"]
+group = "Hạ sốt, giảm đau"
+status = "mixed"
+status_note = "Có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 3) chỉ với chỉ định giảm đau, hạ sốt, chống viêm. Dùng aspirin để phòng nhồi máu cơ tim, đột quỵ là việc của bác sĩ. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc nhóm salicylat: giảm đau, hạ sốt, chống viêm, và chống kết tập tiểu cầu (giúp máu khó đông). Không cho trẻ em và thiếu niên dùng khi chưa hỏi bác sĩ vì nguy cơ hội chứng Reye."
+uses = [
+  "Giảm đau nhẹ đến vừa, hạ sốt, giảm viêm.",
+  "Theo chỉ định của bác sĩ: phòng nhồi máu cơ tim, đột quỵ ở người có nguy cơ và một số bệnh khác.",
+]
+warnings = [
+  "Trẻ em và thiếu niên dùng aspirin, nhất là khi đang mắc bệnh do virus như thuỷ đậu hoặc cúm, có thể bị hội chứng Reye (bệnh hiếm gặp, tổn thương não và gan nặng). Hỏi bác sĩ trước khi cho trẻ dùng.",
+  "Có thể gây chảy máu và loét dạ dày. Nôn ra máu hoặc chất như bã cà phê, phân đen hoặc có máu đỏ tươi: đi khám ngay.",
+  "Người uống từ 3 ly rượu trở lên mỗi ngày: hỏi bác sĩ trước.",
+]
+avoid = [
+  "Trẻ em và thiếu niên: chỉ dùng khi bác sĩ chỉ định.",
+  "Phụ nữ có thai từ khoảng tuần thứ 20 trở đi, phụ nữ định có thai hoặc đang cho con bú: hỏi bác sĩ.",
+  "Người bị hen, hay ngạt hoặc chảy nước mũi, có polyp mũi: dễ bị phản ứng dị ứng.",
+  "Người vừa mổ răng hoặc cắt amidan trong 7 ngày qua, hoặc sắp phẫu thuật.",
+  "Người bị loét dạ dày, thiếu máu, rối loạn đông máu, bệnh gan hoặc thận: hỏi bác sĩ.",
+  "Người từng dị ứng với aspirin hoặc thuốc tương tự.",
+]
+interactions = [
+  "Ibuprofen: người đang dùng aspirin hằng ngày để bảo vệ tim mạch không tự dùng thêm ibuprofen khi chưa hỏi bác sĩ.",
+  "Các thuốc khác, thực phẩm bảo vệ sức khỏe, thảo dược: báo bác sĩ vì có thể cần chỉnh thuốc.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-aspirin", "th-tt12-2025"]

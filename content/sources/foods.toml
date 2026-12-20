@@ -1,0 +1,632 @@
+# Nguồn số liệu thực phẩm. Mỗi bản ghi USDA SR28 một nguồn; id bắt đầu bằng "tp-".
+
+[[source]]
+id = "tp-usda-sr28-01009"
+title = "USDA SR28: Cheese, cheddar (NDB No. 01009)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-01116"
+title = "USDA SR28: Yogurt, plain, whole milk, 8 grams protein per 8 ounce (NDB No. 01116)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-01123"
+title = "USDA SR28: Egg, whole, raw, fresh (NDB No. 01123)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-01138"
+title = "USDA SR28: Egg, duck, whole, fresh, raw (NDB No. 01138)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-01145"
+title = "USDA SR28: Butter, without salt (NDB No. 01145)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-01211"
+title = "USDA SR28: Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D (NDB No. 01211)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-04002"
+title = "USDA SR28: Lard (NDB No. 04002)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-04044"
+title = "USDA SR28: Oil, soybean, salad or cooking (NDB No. 04044)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-05011"
+title = "USDA SR28: Chicken, broilers or fryers, meat only, raw (NDB No. 05011)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-06179"
+title = "USDA SR28: Sauce, fish, ready-to-serve (NDB No. 06179)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09037"
+title = "USDA SR28: Avocados, raw, all commercial varieties (NDB No. 09037)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09040"
+title = "USDA SR28: Bananas, raw (NDB No. 09040)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09139"
+title = "USDA SR28: Guavas, common, raw (NDB No. 09139)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09176"
+title = "USDA SR28: Mangos, raw (NDB No. 09176)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09200"
+title = "USDA SR28: Oranges, raw, all commercial varieties (NDB No. 09200)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09226"
+title = "USDA SR28: Papayas, raw (NDB No. 09226)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09295"
+title = "USDA SR28: Pummelo, raw (NDB No. 09295)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-09326"
+title = "USDA SR28: Watermelon, raw (NDB No. 09326)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-10010"
+title = "USDA SR28: Pork, fresh, leg (ham), whole, separable lean only, raw (NDB No. 10010)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-10110"
+title = "USDA SR28: Pork, fresh, variety meats and by-products, liver, raw (NDB No. 10110)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11003"
+title = "USDA SR28: Amaranth leaves, raw (NDB No. 11003)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11004"
+title = "USDA SR28: Amaranth leaves, cooked, boiled, drained, without salt (NDB No. 11004)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11043"
+title = "USDA SR28: Mung beans, mature seeds, sprouted, raw (NDB No. 11043)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11044"
+title = "USDA SR28: Mung beans, mature seeds, sprouted, cooked, boiled, drained, without salt (NDB No. 11044)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11052"
+title = "USDA SR28: Beans, snap, green, raw (NDB No. 11052)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11090"
+title = "USDA SR28: Broccoli, raw (NDB No. 11090)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11109"
+title = "USDA SR28: Cabbage, raw (NDB No. 11109)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11124"
+title = "USDA SR28: Carrots, raw (NDB No. 11124)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11134"
+title = "USDA SR28: Cassava, raw (NDB No. 11134)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11205"
+title = "USDA SR28: Cucumber, with peel, raw (NDB No. 11205)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11215"
+title = "USDA SR28: Garlic, raw (NDB No. 11215)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11218"
+title = "USDA SR28: Gourd, white-flowered (calabash), raw (NDB No. 11218)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11241"
+title = "USDA SR28: Kohlrabi, raw (NDB No. 11241)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11270"
+title = "USDA SR28: Mustard greens, raw (NDB No. 11270)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11352"
+title = "USDA SR28: Potatoes, flesh and skin, raw (NDB No. 11352)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11422"
+title = "USDA SR28: Pumpkin, raw (NDB No. 11422)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11503"
+title = "USDA SR28: Swamp cabbage, (skunk cabbage), raw (NDB No. 11503)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11504"
+title = "USDA SR28: Swamp cabbage (skunk  cabbage), cooked, boiled, drained, without salt (NDB No. 11504)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11507"
+title = "USDA SR28: Sweet potato, raw, unprepared (NDB No. 11507)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11518"
+title = "USDA SR28: Taro, raw (NDB No. 11518)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11529"
+title = "USDA SR28: Tomatoes, red, ripe, raw, year round average (NDB No. 11529)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11587"
+title = "USDA SR28: Vinespinach, (basella), raw (NDB No. 11587)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-11900"
+title = "USDA SR28: Corn, sweet, white, raw (NDB No. 11900)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-12023"
+title = "USDA SR28: Seeds, sesame seeds, whole, dried (NDB No. 12023)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-12087"
+title = "USDA SR28: Nuts, cashew nuts, raw (NDB No. 12087)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-12119"
+title = "USDA SR28: Nuts, coconut water (liquid from coconuts) (NDB No. 12119)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-12155"
+title = "USDA SR28: Nuts, walnuts, english (NDB No. 12155)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15051"
+title = "USDA SR28: Fish, mackerel, spanish, raw (NDB No. 15051)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15149"
+title = "USDA SR28: Crustaceans, shrimp, mixed species, raw (may have been previously frozen) (NDB No. 15149)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15157"
+title = "USDA SR28: Mollusks, clam, mixed species, raw (NDB No. 15157)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15175"
+title = "USDA SR28: Mollusks, squid, mixed species, raw (NDB No. 15175)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15236"
+title = "USDA SR28: Fish, salmon, Atlantic, farmed, raw (NDB No. 15236)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-15261"
+title = "USDA SR28: Fish, tilapia, raw (NDB No. 15261)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-16014"
+title = "USDA SR28: Beans, black, mature seeds, raw (NDB No. 16014)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-16080"
+title = "USDA SR28: Mung beans, mature seeds, raw (NDB No. 16080)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-16087"
+title = "USDA SR28: Peanuts, all types, raw (NDB No. 16087)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-16108"
+title = "USDA SR28: Soybeans, mature seeds, raw (NDB No. 16108)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-16427"
+title = "USDA SR28: Tofu, raw, regular, prepared with calcium sulfate (NDB No. 16427)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-18029"
+title = "USDA SR28: Bread, french or vienna (includes sourdough) (NDB No. 18029)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-20037"
+title = "USDA SR28: Rice, brown, long-grain, cooked (NDB No. 20037)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-20134"
+title = "USDA SR28: Rice noodles, cooked (NDB No. 20134)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-20445"
+title = "USDA SR28: Rice, white, long-grain, regular, unenriched, cooked without salt (NDB No. 20445)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+
+[[source]]
+id = "tp-usda-sr28-23354"
+title = "USDA SR28: Beef, round, top round steak, boneless, separable lean only, trimmed to 0\" fat, all grades, raw (NDB No. 23354)"
+publisher = "USDA Agricultural Research Service, Nutrient Data Laboratory"
+url = "https://agdatacommons.nal.usda.gov/articles/dataset/Composition_of_Foods_Raw_Processed_Prepared_USDA_National_Nutrient_Database_for_Standard_Reference_Release_27/25060841"
+date = "2016-05"
+accessed = "2026-12-19"
+kind = "database"
+note = "USDA National Nutrient Database for Standard Reference, Release 28 (Version Current: September 2015, slightly revised May 2016); dữ liệu thuộc phạm vi công cộng của Chính phủ Mỹ, là thực phẩm ở Mỹ. Số liệu đọc từ tệp rút gọn ABBREV.txt của SR28 (bản sao trong gói npm fda-nutrient-database 1.0.2) vì API và trang FoodData Central bị chặn từ môi trường soạn; chưa đối chiếu với bản ghi SR Legacy tương ứng trên FoodData Central. Glucid là carbohydrate tính theo hiệu số (gồm cả chất xơ). Vitamin A tính theo µg RAE, folate theo µg DFE, vitamin D theo µg. Nước ghi theo g của nguồn (1 g nước coi như 1 ml). Giá trị làm tròn tối đa 2 chữ số thập phân."
+

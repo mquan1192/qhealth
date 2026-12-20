@@ -1,0 +1,39 @@
+# qhealth status
+Updated: 2026-12-19 by Opus 5.5 (coordinator, high effort)
+Phase: P0 Foundation, in progress.
+
+## Owner decisions
+- 2026-12-20 (answered): host `health.qhome.cloud`; Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
+- 2026-12-20 (pending): approve the Liquid Glass UI proposal (design canvas shared in the project thread) before it is applied.
+
+## Tasks
+| ID | Task | Tier | Model used | Files | State |
+|---|---|---|---|---|---|
+| T-001 | RQ-01 nutrition, MOH guidance, prevention timeline | T1 | Fable 5.2 high | docs/research/RQ-01-nutrition-moh.md | done |
+| T-002 | RQ-02 medicines, supplements, VN law | T1 | Fable 5.2 high | docs/research/RQ-02-medicines-law.md | done |
+| T-003 | RQ-03 doctor YouTube channels | T3 | Sonnet 5.5 high (catalogue work; YouTube blocked, so titles only) | docs/research/RQ-03-doctor-channels.md | done |
+| T-004 | Workspace, vault crate, content crate, server, templates, CSS/JS, tests | T2 | Opus 5.5 high | crates/, web/, config/ | done |
+| T-005 | Nutrients (38) with RNI 2016 | T2 | Opus 5.5 high | content/nutrients/, content/sources/nutrients.toml | done (38; values to check against the printed RNI 2016 book) |
+| T-006 | Foods (~60) from USDA FDC / Viện Dinh dưỡng | T2 | Opus 5.5 high | content/foods/, content/sources/foods.toml | done (60; USDA SR28 copy, not yet compared with FoodData Central) |
+| T-007 | Life stages + MOH guides + intro | T2 | Opus 5.5 high | content/life-stages.toml, content/guides/, content/sources/stages.toml | done (10 stages, 102 actions, 9 guides) |
+| T-008 | Medicines + supplements | T2 | Opus 5.5 high | content/medicines/, content/supplements/, content/sources/medicines.toml | done (25 medicines, 20 supplements) |
+| T-009 | Channel allow-list and videos | T2 | Opus 5.5 | content/videos.toml, content/sources/videos.toml | done (10 titles, uploader not yet checked) |
+| T-010 | Content fact-check review (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-content.md | done: PASS WITH FIXES (0 blocker, 2 major, 6 minor, 6 nit), all fixed |
+| T-012 | UI audit: crawl of every page at 390/1440 light/dark, ui_lint, contrast | T2 | Opus 5.5 high | web/css/app.css | done |
+| T-013 | BMI calculator `/bmi` (server + live script, QĐ 2892/QĐ-BYT scale, waist rule) | T2 | Opus 5.5 high | crates/qhealth/src/bmi.rs, web/templates/bmi.html, content/sources/tools.toml | done |
+| T-014 | UI/UX proposal with Liquid Glass (q-design:web + q-design:liquid-glass, path A: CSS only) | T2 | Opus 5.5 high | design canvas (not in repo); applied in PR #1 | done 2026-12-20: owner approved mockup; glass header + mobile tab bar + age-peek home. VERIFIED fmt, clippy, 44 tests, check, 174-page crawl at 390/1440 light/dark, contrast gate 34/34. UNKNOWN: Safari/Firefox, real devices |
+| T-015 | Men/women marks and filter (♀/♂) on life stages, home peek and intake tables; gentler words ("tuyến vú", "tiểu đường", owner chose 2026-12-20; source titles kept verbatim, search maps "đái tháo đường" to "tiểu đường") | T2 | Opus 5.5 high | PR #1 | done 2026-12-20. VERIFIED fmt, clippy, 46 tests, check, 174-page crawl at 390/1440 light/dark, filter test in Playwright; symbol contrast ≥ 6.8:1 |
+| T-016 | QHome site contract (qhome-network contracts/site.md): pepper from `QHEALTH_VAULT_PEPPER` (EnvironmentFile /etc/qhome/health.env), paths /opt/health + /var/lib/health, hardened unit deploy/qhealth.service, deploy/README.md, release workflow (static musl, SHA256SUMS, Sigstore attestation, no secrets) | T2 | Opus 5.5 high | PR #1; then sites/health.yaml in qhome-network | VERIFIED 2026-12-20: 47 tests, musl build static (no NEEDED/INTERP), unlock with env pepper, systemd-analyze verify clean and exposure 1.5, RSS 7 MB idle / 29 MB after all pages / 92 MB peak during unlock. Release v0.1.0 waits for the merge of PR #1 |
+| T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
+
+## Decisions and assumptions
+| Date | Decision / Assumption | Why | How to undo |
+|---|---|---|---|
+| 2026-12-19 | Rust Axum + Askama SSR, plain CSS/JS, no framework | Content site; fastest on phones; same stack as qdash (03-ARCHITECTURE) | Add islands later |
+| 2026-12-19 | Vault: Argon2id + server pepper + XChaCha20-Poly1305; persistent global guard; in-memory sessions | 6-digit PIN needs both online and offline protection (04-VAULT) | Raise KDF params in the file header |
+| 2026-12-19 | No dosage on public medicine pages | RQ-02 § 4.2; safety | — |
+| 2026-12-19 | Videos: click-to-load youtube-nocookie, no thumbnails | No third-party request before a click; CSP stays tight | Allow i.ytimg.com in img-src |
+| 2026-12-19 | Food data from USDA FoodData Central (public domain) where VN table is not openly licensed | RQ-01 § 3 | Switch per food when VN data licence is clarified |
+| 2026-12-19 | Vietnamese UI only in P0 | Family audience | Add Fluent like qdash |
+| 2026-12-20 | BMI on the adult scale of QĐ 2892/QĐ-BYT (WHO for Asians: 18,5 / 23 / 25 / 30), rounded to one decimal before banding; under 18 sent to WHO BMI-for-age | Owner request; Vietnamese official scale | Change `BANDS` in bmi.rs |
+| 2026-12-20 | Liquid Glass only on floating layers (header, mobile tab bar), solid fallback for reduced transparency | q-design:liquid-glass rules; readability | Drop the `.lg` class |

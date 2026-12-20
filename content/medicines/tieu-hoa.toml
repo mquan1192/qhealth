@@ -1,0 +1,172 @@
+# Tiêu hoá. Không ghi liều.
+
+[[medicine]]
+slug = "oresol"
+name = "Oresol (muối bù nước uống, ORS)"
+name_en = "Oral rehydration salts (ORS)"
+aliases = ["ORS", "oresol", "dung dịch bù nước", "bù điện giải"]
+group = "Tiêu hoá"
+status = "otc"
+status_note = "Natri clorid dạng uống phối hợp các muối kali, natri citrat (dòng 173) và glucose phối hợp muối natri, kali để bổ sung đường và chất điện giải (dòng 114) có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Gói muối và đường pha với nước sạch để bù nước và muối khoáng mất đi khi tiêu chảy. Theo WHO, dung dịch này được hấp thu ở ruột non và là cách xử trí chính, rẻ tiền khi tiêu chảy. Với trẻ dưới 2 tuổi bị tiêu chảy cấp, cơ quan quản lý dược Pháp (ANSM) coi ORS là điều trị tham chiếu."
+uses = [
+  "Bù nước và chất điện giải bị mất do tiêu chảy.",
+  "Với trẻ em bị tiêu chảy, WHO khuyến nghị dùng ORS kèm kẽm; hỏi nhân viên y tế về cách dùng.",
+]
+warnings = [
+  "Pha bằng nước sạch, theo đúng hướng dẫn in trên gói.",
+  "Đi khám khi tiêu chảy kéo dài, phân có máu hoặc có dấu hiệu mất nước.",
+  "Dấu hiệu mất nước nặng theo WHO: li bì hoặc mê, mắt trũng, không uống được hoặc uống kém, véo da rất lâu mới trở lại (từ 2 giây trở lên). Trường hợp này cần truyền dịch tại cơ sở y tế.",
+  "Dấu hiệu có mất nước: vật vã, quấy khóc, mắt trũng, khát và uống háo hức.",
+]
+avoid = [
+  "Người mất nước nặng: không chỉ uống ORS ở nhà mà cần đến cơ sở y tế ngay.",
+]
+interactions = []
+cabinet = true
+refs = ["th-who-diarrhoea", "th-ansm-argile-2019", "th-tt07-2017", "th-tt12-2025"]
+
+[[medicine]]
+slug = "diosmectit"
+name = "Diosmectit"
+name_en = "Diosmectite"
+aliases = ["diosmectite", "Smecta", "smectit"]
+group = "Tiêu hoá"
+status = "otc"
+status_note = "Diosmectit dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 95). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Một loại đất sét y tế dùng để giảm triệu chứng tiêu chảy cấp. Năm 2019 cơ quan quản lý dược Pháp (ANSM) khuyến cáo, để thận trọng, không dùng cho trẻ dưới 2 tuổi vì đất sét tự nhiên có thể chứa vết chì; ANSM cũng cho biết chưa ghi nhận ca nhiễm độc chì nào do thuốc này."
+uses = [
+  "Giảm triệu chứng tiêu chảy cấp ở người lớn và trẻ trên 2 tuổi (theo ANSM).",
+]
+warnings = [
+  "Diosmectit không thay thế việc bù nước. Khi tiêu chảy, bù nước bằng ORS vẫn là việc chính.",
+  "Đi khám khi tiêu chảy kéo dài, phân có máu, sốt cao hoặc có dấu hiệu mất nước.",
+]
+avoid = [
+  "Trẻ dưới 2 tuổi: ANSM khuyến cáo không dùng, kể cả đợt ngắn.",
+  "Phụ nữ có thai hoặc cho con bú: ANSM không khuyến cáo dùng.",
+]
+interactions = [
+  "Có thể ảnh hưởng đến việc hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc.",
+]
+cabinet = false
+refs = ["th-ansm-argile-2019", "th-tt07-2017", "th-tt07-2017-tvpl", "th-who-diarrhoea", "th-tt12-2025"]
+
+[[medicine]]
+slug = "men-vi-sinh"
+name = "Men vi sinh (vi khuẩn có lợi cho đường tiêu hoá)"
+name_en = "Probiotics (Bacillus, Lactobacillus)"
+aliases = ["probiotic", "Bacillus subtilis", "Bacillus clausii", "Lactobacillus acidophilus", "men tiêu hoá"]
+group = "Tiêu hoá"
+status = "otc"
+status_note = "Vi khuẩn có lợi cho đường tiêu hoá (Bacillus subtilis, Bacillus clausii, Lactobacillus acidophilus...) dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 241). Nhiều sản phẩm men vi sinh khác là thực phẩm bảo vệ sức khỏe: xem trên nhãn. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Vi sinh vật sống dùng qua đường uống. Theo NCCIH (Hoa Kỳ), có bằng chứng ở mức trung bình rằng một số chủng giúp giảm tiêu chảy khi dùng kháng sinh, nhưng tác dụng khác nhau theo từng chủng và chưa rõ ai được lợi nhiều nhất."
+uses = [
+  "Có thể giúp giảm nguy cơ tiêu chảy do dùng kháng sinh (bằng chứng mức trung bình; chưa thấy lợi ở người cao tuổi).",
+  "Có bằng chứng mức trung bình về giảm nguy cơ nhiễm Clostridioides difficile ở người đang dùng kháng sinh.",
+]
+warnings = [
+  "Tác dụng của một chủng không suy ra được cho chủng khác.",
+  "Đã có báo cáo nhiễm trùng nặng, có ca tử vong, ở trẻ sinh non dùng men vi sinh.",
+  "Có sản phẩm chứa vi sinh vật không ghi trên nhãn.",
+]
+avoid = [
+  "Trẻ sinh non: chỉ dùng khi bác sĩ chỉ định.",
+  "Người suy giảm miễn dịch hoặc đang bệnh nặng: hỏi bác sĩ trước.",
+]
+interactions = []
+cabinet = false
+refs = ["th-tt07-2017", "th-nccih-probiotics", "th-tt12-2025"]
+
+[[medicine]]
+slug = "omeprazol"
+name = "Omeprazol"
+name_en = "Omeprazole"
+aliases = ["omeprazole", "Prilosec", "thuốc ức chế bơm proton", "PPI"]
+group = "Tiêu hoá"
+status = "mixed"
+status_note = "Chỉ dạng uống hàm lượng thấp trong giới hạn, dùng cho chứng ợ nóng và bán không đơn với số lượng giới hạn, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 185); các dạng, hàm lượng khác thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc ức chế bơm proton (PPI), làm giảm tiết acid dạ dày. Dùng cho trào ngược dạ dày thực quản, loét dạ dày tá tràng và ợ nóng thường xuyên. Dùng lâu dài có một số nguy cơ cần bác sĩ theo dõi."
+uses = [
+  "Theo đơn: trào ngược dạ dày thực quản, loét dạ dày tá tràng, phối hợp thuốc khác để diệt vi khuẩn H. pylori.",
+  "Dạng không kê đơn: ợ nóng thường xuyên ở người lớn.",
+]
+warnings = [
+  "Dùng liều cao hoặc kéo dài từ một năm trở lên có thể làm tăng nguy cơ gãy xương cổ tay, háng, cột sống.",
+  "Dùng lâu có thể kèm thiếu magie, canxi, kali hoặc vitamin B12: báo bác sĩ nếu đã từng thiếu.",
+  "Có dấu hiệu báo động thì đi khám trước, không tự dùng: nuốt khó, nôn ra máu, phân đen hoặc có máu, đau ngực hoặc vai, sụt cân không rõ lý do.",
+  "Ợ nóng kéo dài từ 3 tháng trở lên: hỏi bác sĩ trước khi tự dùng.",
+  "Tiêu chảy nặng kéo dài, đau bụng, sốt không đỡ: đi khám.",
+]
+avoid = [
+  "Người dị ứng omeprazol hoặc thuốc cùng nhóm PPI.",
+  "Người bị loãng xương, bệnh gan, lupus hoặc bệnh tự miễn khác, thiếu magie, canxi, kali hoặc B12: hỏi bác sĩ.",
+]
+interactions = [
+  "Có thể làm giảm hấp thu sắt từ thực phẩm và vitamin B12 từ thức ăn.",
+  "Viên sắt và cỏ St. John: báo bác sĩ.",
+  "Một số thuốc không được dùng cùng omeprazol: báo bác sĩ, dược sĩ mọi thuốc đang dùng.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-omeprazole", "th-ods-iron", "th-ods-b12", "th-tt12-2025"]
+
+[[medicine]]
+slug = "thuoc-khang-acid-nhom-magie"
+name = "Nhôm hydroxyd và magnesi hydroxyd (thuốc kháng acid)"
+name_en = "Aluminum hydroxide and magnesium hydroxide (antacid)"
+aliases = ["antacid", "thuốc dạ dày", "thuốc trung hoà acid"]
+group = "Tiêu hoá"
+status = "otc"
+status_note = "Các hợp chất nhôm, magnesi, calci dạng uống với chỉ định trung hoà acid dịch vị có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 181; magnesi dòng 148). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc trung hoà acid dạ dày, giảm nhanh ợ nóng, khó tiêu. Chỉ dùng ngắn ngày; triệu chứng kéo dài cần đi khám."
+uses = [
+  "Giảm ợ nóng, ợ chua, khó tiêu, đầy bụng do acid.",
+]
+warnings = [
+  "Nếu triệu chứng kéo dài quá 2 tuần, hãy đi khám thay vì tự dùng tiếp.",
+  "Tác dụng phụ ít gặp: tiêu chảy, táo bón, chán ăn, mệt, yếu cơ.",
+]
+avoid = [
+  "Người đang hoặc đã từng bị bệnh thận: hỏi bác sĩ trước.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
+]
+interactions = [
+  "Thuốc kháng acid có thể làm giảm hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc.",
+  "Viên sắt và vitamin tổng hợp: hỏi dược sĩ trước khi dùng cùng.",
+  "Magie có thể làm giảm hấp thu một số kháng sinh nếu uống gần nhau.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-mp-antacid", "th-ods-magnesium", "th-tt12-2025"]
+
+[[medicine]]
+slug = "loperamid"
+name = "Loperamid"
+name_en = "Loperamide"
+aliases = ["loperamide", "Imodium"]
+group = "Tiêu hoá"
+status = "otc"
+status_note = "Loperamid dạng uống có hàm lượng trong giới hạn có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 143). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc làm chậm nhu động ruột, giảm số lần đi ngoài khi tiêu chảy cấp. Không bù lại nước đã mất; dùng quá liều có thể gây rối loạn nhịp tim nguy hiểm."
+uses = [
+  "Kiểm soát tiêu chảy cấp.",
+]
+warnings = [
+  "Dùng nhiều hơn hướng dẫn có thể gây rối loạn nhịp tim nghiêm trọng, có thể tử vong.",
+  "Tim đập nhanh, không đều, chóng mặt, ngất: cấp cứu ngay.",
+  "Tiêu chảy nặng hơn hoặc kéo dài quá 48 giờ: ngừng thuốc và đi khám.",
+  "Sốt, phân có máu, đau hoặc chướng bụng, phát ban, khó thở: đi khám.",
+  "Có thể gây buồn ngủ, chóng mặt.",
+  "Khi tiêu chảy, bù nước bằng ORS vẫn là việc chính.",
+]
+avoid = [
+  "Trẻ dưới 2 tuổi: không dùng.",
+  "Người có khoảng QT kéo dài, nhịp tim chậm hoặc không đều, hạ kali máu.",
+  "Người bị viêm loét đại tràng; người có sốt, phân có máu hoặc nhầy, phân đen.",
+  "Người bị bệnh gan hoặc AIDS: hỏi bác sĩ.",
+  "Phụ nữ có thai hoặc đang cho con bú: hỏi bác sĩ.",
+]
+interactions = [
+  "Các thuốc ảnh hưởng nhịp tim như amiodaron, haloperidol, methadon, moxifloxacin, quinidin, sotalol: báo bác sĩ.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loperamide", "th-who-diarrhoea", "th-tt12-2025"]

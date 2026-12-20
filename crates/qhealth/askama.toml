@@ -1,0 +1,4 @@
+# Templates live in web/templates/ beside the CSS and JS they use.
+[general]
+dirs = ["../../web/templates"]
+whitespace = "minimize"

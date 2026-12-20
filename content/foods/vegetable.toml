@@ -1,0 +1,502 @@
+# Thực phẩm, nhóm vegetable. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "rau-muong"
+name = "Rau muống"
+name_en = "Water spinach, raw"
+aliases = ["rau muống nước", "rau muống cạn"]
+group = "vegetable"
+summary = "Rau muống cho vitamin C, tiền vitamin A, sắt và chất xơ với rất ít năng lượng."
+notes = [
+  "Số liệu cho rau sống. Theo cùng nguồn, rau muống luộc để ráo còn 16 mg vitamin C trong 100 g, so với 55 mg khi sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11503", "tp-usda-sr28-11504"]
+[food.per_100g]
+nang-luong = 19.0
+protein = 2.6
+lipid = 0.2
+glucid = 3.14
+chat-xo = 2.1
+canxi = 77.0
+sat = 1.67
+magie = 71.0
+kali = 312.0
+natri = 113.0
+kem = 0.18
+vitamin-c = 55.0
+vitamin-b9 = 57.0
+vitamin-b12 = 0.0
+vitamin-a = 315.0
+vitamin-d = 0.0
+cholesterol = 0.0
+nuoc = 92.47
+
+[[food]]
+slug = "cai-xanh"
+name = "Cải xanh"
+name_en = "Mustard greens, raw"
+aliases = ["cải bẹ xanh", "cải cay"]
+group = "vegetable"
+summary = "Cải xanh giàu vitamin C, canxi và chất xơ."
+notes = [
+  "Số liệu cho lá cải sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11270"]
+[food.per_100g]
+nang-luong = 27.0
+protein = 2.86
+lipid = 0.42
+glucid = 4.67
+chat-xo = 3.2
+duong = 1.32
+canxi = 115.0
+sat = 1.64
+magie = 32.0
+kali = 384.0
+natri = 20.0
+kem = 0.25
+vitamin-c = 70.0
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 151.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 90.7
+
+[[food]]
+slug = "cai-bap"
+name = "Cải bắp"
+name_en = "Cabbage, raw"
+aliases = ["bắp cải"]
+group = "vegetable"
+summary = "Cải bắp cho vitamin C và chất xơ, ít năng lượng."
+notes = [
+  "Số liệu cho bắp cải sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11109"]
+[food.per_100g]
+nang-luong = 25.0
+protein = 1.28
+lipid = 0.1
+glucid = 5.8
+chat-xo = 2.5
+duong = 3.2
+canxi = 40.0
+sat = 0.47
+magie = 12.0
+kali = 170.0
+natri = 18.0
+kem = 0.18
+vitamin-c = 36.6
+vitamin-b9 = 43.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 92.18
+
+[[food]]
+slug = "bong-cai-xanh"
+name = "Bông cải xanh"
+name_en = "Broccoli, raw"
+aliases = ["súp lơ xanh", "cải bông xanh"]
+group = "vegetable"
+summary = "Bông cải xanh giàu vitamin C và folate."
+notes = [
+  "Số liệu cho bông cải sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11090"]
+[food.per_100g]
+nang-luong = 34.0
+protein = 2.82
+lipid = 0.37
+glucid = 6.64
+chat-xo = 2.6
+duong = 1.7
+canxi = 47.0
+sat = 0.73
+magie = 21.0
+kali = 316.0
+natri = 33.0
+kem = 0.41
+vitamin-c = 89.2
+vitamin-b9 = 63.0
+vitamin-b12 = 0.0
+vitamin-a = 31.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 89.3
+
+[[food]]
+slug = "ca-rot"
+name = "Cà rốt"
+name_en = "Carrot, raw"
+aliases = ["củ cà rốt"]
+group = "vegetable"
+summary = "Cà rốt là nguồn tiền vitamin A (beta-caroten) rất tốt."
+notes = [
+  "Số liệu cho cà rốt sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11124"]
+[food.per_100g]
+nang-luong = 41.0
+protein = 0.93
+lipid = 0.24
+glucid = 9.58
+chat-xo = 2.8
+duong = 4.74
+canxi = 33.0
+sat = 0.3
+magie = 12.0
+kali = 320.0
+natri = 69.0
+kem = 0.24
+vitamin-c = 5.9
+vitamin-b9 = 19.0
+vitamin-b12 = 0.0
+vitamin-a = 835.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 88.29
+
+[[food]]
+slug = "ca-chua"
+name = "Cà chua"
+name_en = "Tomato, raw"
+aliases = ["cà chua chín"]
+group = "vegetable"
+summary = "Cà chua cho vitamin C và kali với rất ít năng lượng."
+notes = [
+  "Số liệu cho cà chua đỏ chín, trung bình cả năm.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11529"]
+[food.per_100g]
+nang-luong = 18.0
+protein = 0.88
+lipid = 0.2
+glucid = 3.89
+chat-xo = 1.2
+duong = 2.63
+canxi = 10.0
+sat = 0.27
+magie = 11.0
+kali = 237.0
+natri = 5.0
+kem = 0.17
+vitamin-c = 13.7
+vitamin-b9 = 15.0
+vitamin-b12 = 0.0
+vitamin-a = 42.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 94.52
+
+[[food]]
+slug = "bi-do"
+name = "Bí đỏ"
+name_en = "Pumpkin, raw"
+aliases = ["bí ngô"]
+group = "vegetable"
+summary = "Bí đỏ giàu tiền vitamin A và kali, ít năng lượng."
+notes = [
+  "Số liệu cho phần thịt quả sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11422"]
+[food.per_100g]
+nang-luong = 26.0
+protein = 1.0
+lipid = 0.1
+glucid = 6.5
+chat-xo = 0.5
+duong = 2.76
+canxi = 21.0
+sat = 0.8
+magie = 12.0
+kali = 340.0
+natri = 1.0
+kem = 0.32
+vitamin-c = 9.0
+vitamin-b9 = 16.0
+vitamin-b12 = 0.0
+vitamin-a = 426.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.05
+cholesterol = 0.0
+nuoc = 91.6
+
+[[food]]
+slug = "mong-toi"
+name = "Mồng tơi"
+name_en = "Malabar spinach (basella), raw"
+aliases = ["rau mồng tơi", "mùng tơi"]
+group = "vegetable"
+summary = "Mồng tơi giàu vitamin C, canxi, folate và tiền vitamin A."
+notes = [
+  "Số liệu cho lá sống; nguồn không ghi chất xơ cho loại rau này.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11587"]
+[food.per_100g]
+nang-luong = 19.0
+protein = 1.8
+lipid = 0.3
+glucid = 3.4
+canxi = 109.0
+sat = 1.2
+magie = 65.0
+kali = 510.0
+natri = 24.0
+kem = 0.43
+vitamin-c = 102.0
+vitamin-b9 = 140.0
+vitamin-b12 = 0.0
+vitamin-a = 400.0
+vitamin-d = 0.0
+cholesterol = 0.0
+nuoc = 93.1
+
+[[food]]
+slug = "rau-den"
+name = "Rau dền"
+name_en = "Amaranth leaves, raw"
+aliases = ["dền đỏ", "dền cơm"]
+group = "vegetable"
+summary = "Rau dền rất giàu canxi, sắt và kali so với các loại rau khác."
+notes = [
+  "Số liệu cho lá sống; nguồn không ghi chất xơ. Theo cùng nguồn, rau dền luộc để ráo vẫn giữ gần hết canxi và sắt (209 mg và 2,26 mg trong 100 g).",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11003", "tp-usda-sr28-11004"]
+[food.per_100g]
+nang-luong = 23.0
+protein = 2.46
+lipid = 0.33
+glucid = 4.02
+canxi = 215.0
+sat = 2.32
+magie = 55.0
+kali = 611.0
+natri = 20.0
+kem = 0.9
+vitamin-c = 43.3
+vitamin-b9 = 85.0
+vitamin-b12 = 0.0
+vitamin-a = 146.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.09
+cholesterol = 0.0
+nuoc = 91.69
+
+[[food]]
+slug = "gia-do"
+name = "Giá đỗ"
+name_en = "Mung bean sprouts, raw"
+aliases = ["giá", "giá đậu xanh"]
+group = "vegetable"
+summary = "Giá đỗ cho vitamin C, folate và một ít đạm với rất ít năng lượng."
+notes = [
+  "Số liệu cho giá sống. Theo cùng nguồn, giá luộc để ráo còn 29 µg folate DFE trong 100 g, so với 61 µg khi sống. Giá ăn sống cần rửa thật sạch.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11043", "tp-usda-sr28-11044"]
+[food.per_100g]
+nang-luong = 30.0
+protein = 3.04
+lipid = 0.18
+glucid = 5.94
+chat-xo = 1.8
+duong = 4.13
+canxi = 13.0
+sat = 0.91
+magie = 21.0
+kali = 149.0
+natri = 6.0
+kem = 0.41
+vitamin-c = 13.2
+vitamin-b9 = 61.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.05
+cholesterol = 0.0
+nuoc = 90.4
+
+[[food]]
+slug = "su-hao"
+name = "Su hào"
+name_en = "Kohlrabi, raw"
+aliases = ["củ su hào"]
+group = "vegetable"
+summary = "Su hào cho vitamin C và chất xơ, ít năng lượng."
+notes = [
+  "Số liệu cho củ sống đã gọt vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11241"]
+[food.per_100g]
+nang-luong = 27.0
+protein = 1.7
+lipid = 0.1
+glucid = 6.2
+chat-xo = 3.6
+duong = 2.6
+canxi = 24.0
+sat = 0.4
+magie = 19.0
+kali = 350.0
+natri = 20.0
+kem = 0.03
+vitamin-c = 62.0
+vitamin-b9 = 16.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 91.0
+
+[[food]]
+slug = "dua-chuot"
+name = "Dưa chuột"
+name_en = "Cucumber, raw"
+aliases = ["dưa leo"]
+group = "vegetable"
+summary = "Dưa chuột chủ yếu là nước, rất ít năng lượng, hợp để ăn kèm."
+notes = [
+  "Số liệu cho quả sống cả vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11205"]
+[food.per_100g]
+nang-luong = 15.0
+protein = 0.65
+lipid = 0.11
+glucid = 3.63
+chat-xo = 0.5
+duong = 1.67
+canxi = 16.0
+sat = 0.28
+magie = 13.0
+kali = 147.0
+natri = 2.0
+kem = 0.2
+vitamin-c = 2.8
+vitamin-b9 = 7.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 95.23
+
+[[food]]
+slug = "dau-cove"
+name = "Đậu cô ve"
+name_en = "Green beans, raw"
+aliases = ["đậu que", "đậu ve"]
+group = "vegetable"
+summary = "Đậu cô ve cho chất xơ, vitamin C và folate."
+notes = [
+  "Số liệu cho quả đậu non còn sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11052"]
+[food.per_100g]
+nang-luong = 31.0
+protein = 1.83
+lipid = 0.22
+glucid = 6.97
+chat-xo = 2.7
+duong = 3.26
+canxi = 37.0
+sat = 1.03
+magie = 25.0
+kali = 211.0
+natri = 6.0
+kem = 0.24
+vitamin-c = 12.2
+vitamin-b9 = 33.0
+vitamin-b12 = 0.0
+vitamin-a = 35.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.05
+cholesterol = 0.0
+nuoc = 90.32
+
+[[food]]
+slug = "bau"
+name = "Bầu"
+name_en = "Calabash gourd, raw"
+aliases = ["quả bầu", "bầu nậm"]
+group = "vegetable"
+summary = "Bầu chủ yếu là nước, rất ít năng lượng, hợp nấu canh."
+notes = [
+  "Số liệu cho phần thịt quả sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11218"]
+[food.per_100g]
+nang-luong = 14.0
+protein = 0.62
+lipid = 0.02
+glucid = 3.39
+chat-xo = 0.5
+canxi = 26.0
+sat = 0.2
+magie = 11.0
+kali = 150.0
+natri = 2.0
+kem = 0.7
+vitamin-c = 10.1
+vitamin-b9 = 6.0
+vitamin-b12 = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 95.54
+
+[[food]]
+slug = "toi"
+name = "Tỏi"
+name_en = "Garlic, raw"
+aliases = ["tỏi ta", "tỏi tây (củ)"]
+group = "vegetable"
+summary = "Tỏi dùng làm gia vị với lượng nhỏ nên góp ít chất dinh dưỡng trong bữa ăn."
+notes = [
+  "Số liệu cho tép tỏi sống; mỗi bữa thường chỉ dùng vài gam.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11215"]
+[food.per_100g]
+nang-luong = 149.0
+protein = 6.36
+lipid = 0.5
+glucid = 33.06
+chat-xo = 2.1
+duong = 1.0
+canxi = 181.0
+sat = 1.7
+magie = 25.0
+kali = 401.0
+natri = 17.0
+kem = 1.16
+vitamin-c = 31.2
+vitamin-b9 = 3.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.09
+cholesterol = 0.0
+nuoc = 58.58

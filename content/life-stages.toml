@@ -1,0 +1,810 @@
+# Theo độ tuổi: việc nên làm để phòng bệnh ở từng giai đoạn của đời người.
+# Life stages. Sources in content/sources/stages.toml (ids `yt-`).
+# Quy tắc: quy định Việt Nam trước, rồi WHO, rồi tổ chức nước ngoài có tên (ghi rõ trong detail).
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "mang-thai"
+name = "Mang thai"
+ages = "Trong thai kỳ"
+from_years = -1.0
+summary = "Chín tháng mang thai là lúc chăm sóc cho cả mẹ và con: khám thai đều, ăn uống hợp lý và tiêm phòng đúng lịch. Nhiều bệnh bẩm sinh và bệnh lây từ mẹ sang con có thể phát hiện hoặc phòng được trong giai đoạn này."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám thai sớm và đều đặn"
+detail = "WHO khuyến nghị ít nhất 8 lần tiếp xúc với nhân viên y tế trong thai kỳ, lần đầu trong 12 tuần đầu. Hỏi cơ sở y tế nơi bạn khám về lịch cụ thể."
+when = "Lần đầu trước 12 tuần; ít nhất 8 lần trong thai kỳ"
+refs = ["yt-who-kham-thai-2016"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Làm sàng lọc trước sinh theo danh mục của Bộ Y tế"
+detail = "Từ 01/07/2026, Bộ Y tế quy định danh mục bệnh bẩm sinh cần sàng lọc trước sinh, như tan máu bẩm sinh (thalassemia), hội chứng Down (thể ba nhiễm sắc thể 21), thể ba 18, thể ba 13 và nhiều dị tật hình thái của thai. Bác sĩ sản khoa sẽ chọn xét nghiệm, siêu âm và thời điểm phù hợp."
+when = "Theo chỉ định trong các lần khám thai"
+refs = ["yt-tt12-2026-sang-loc-bam-sinh"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm viêm gan B khi mang thai"
+detail = "Phụ nữ có thai thuộc nhóm được xét nghiệm viêm gan B theo hướng dẫn năm 2026 của Bộ Y tế; WHO cũng khuyến nghị xét nghiệm cho mọi phụ nữ có thai. Biết sớm giúp bác sĩ phòng lây cho bé ngay khi sinh."
+when = "Mỗi lần mang thai"
+refs = ["yt-tt34-2026-viem-gan", "yt-who-viem-gan-b"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm phòng uốn ván theo tiền sử tiêm"
+detail = "Lịch tiêm chủng mở rộng có vắc xin uốn ván cho phụ nữ có thai; số mũi tùy bạn đã tiêm trước đây bao nhiêu mũi, và mũi cuối phải cách ngày dự sinh ít nhất 2 tuần. Mang theo sổ tiêm chủng khi đi khám."
+when = "Mỗi lần mang thai, theo hướng dẫn của trạm y tế"
+refs = ["yt-tt52-2025-tiem-chung", "yt-tt13-2026-tiem-chung"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Hỏi bác sĩ về tiêm vắc xin cúm"
+detail = "WHO khuyến nghị phụ nữ có thai tiêm vắc xin cúm mỗi năm. Ở Việt Nam, vắc xin cúm chỉ nằm trong danh mục tiêm chống dịch, không thuộc tiêm chủng mở rộng, nên thường phải tiêm dịch vụ."
+when = "Mỗi mùa cúm"
+refs = ["yt-who-cum", "yt-tt13-2026-tiem-chung"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn thêm năng lượng và chất đạm theo từng quý thai kỳ"
+detail = "Theo nhu cầu khuyến nghị của Bộ Y tế (2016), phụ nữ có thai cần thêm khoảng 50 kcal/ngày ở 3 tháng đầu, 250 kcal ở 3 tháng giữa và 450 kcal ở 3 tháng cuối; chất đạm thêm 1 g, 10 g và 31 g mỗi ngày. Ăn đủ, cân đối và đa dạng các loại thực phẩm."
+when = "Hằng ngày trong thai kỳ"
+refs = ["yt-rni-2016", "yt-rni-2016-ban-2", "yt-10-loi-khuyen-dbnd"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Bổ sung sắt và axit folic theo hướng dẫn"
+detail = "Lời khuyên số 5 của Bộ Y tế (2024): phụ nữ có thai và cho con bú ăn uống hợp lý, bổ sung sắt và axit folic hoặc đa vi chất theo hướng dẫn của nhân viên y tế. Đừng tự mua liều cao."
+when = "Hằng ngày, theo chỉ dẫn"
+refs = ["yt-10-loi-khuyen-vdd", "yt-10-loi-khuyen-nnmt"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động vừa sức ít nhất 150 phút mỗi tuần"
+detail = "WHO khuyến nghị phụ nữ có thai và sau sinh, nếu không có chống chỉ định, vận động cường độ vừa (đi bộ nhanh, bơi) ít nhất 150 phút mỗi tuần, kết hợp bài tập tăng sức cơ. Hỏi bác sĩ nếu thai kỳ có nguy cơ."
+when = "Hằng tuần"
+refs = ["yt-who-van-dong-2020"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Để ý tâm trạng trong và sau thai kỳ"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm và lo âu cho cả người đang mang thai và sau sinh; Việt Nam chưa có quy định riêng mà chúng tôi tìm được. Nếu buồn chán, lo lắng kéo dài, hãy nói với bác sĩ."
+when = "Trong thai kỳ và sau sinh"
+refs = ["yt-uspstf-ab"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "0-1-tuoi"
+name = "Sơ sinh và nhũ nhi"
+ages = "0–1 tuổi"
+from_years = 0.0
+summary = "Năm đầu đời là năm tiêm chủng dày nhất và là lúc sữa mẹ quan trọng nhất. Sàng lọc sơ sinh và khám định kỳ giúp phát hiện sớm bệnh bẩm sinh khi còn chữa được."
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm viêm gan B trong 24 giờ đầu và BCG trong tháng đầu"
+detail = "Mũi viêm gan B sơ sinh tiêm trong vòng 24 giờ sau sinh; cơ sở có phòng sinh phải tiêm mũi này. Vắc xin lao (BCG) tiêm trong vòng 1 tháng sau sinh, nếu lỡ thì tiêm bù trước 12 tháng."
+when = "Trong 24 giờ và trong tháng đầu"
+refs = ["yt-tt52-2025-tiem-chung", "yt-tt13-2026-tiem-chung"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm đủ 3 mũi vắc xin phối hợp lúc 2, 3, 4 tháng"
+detail = "Vắc xin phối hợp phòng bạch hầu, ho gà, uốn ván, viêm gan B và Hib tiêm 3 mũi bắt đầu từ 2 tháng, các mũi cách nhau ít nhất 1 tháng; cùng lịch có vắc xin bại liệt uống. Vắc xin bại liệt tiêm (IPV) lúc 5 và 9 tháng."
+when = "2, 3, 4 tháng; IPV lúc 5 và 9 tháng"
+refs = ["yt-tt52-2025-tiem-chung"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Uống vắc xin Rota và tiêm phế cầu nếu địa phương đã triển khai"
+detail = "Vắc xin Rota (phòng tiêu chảy) uống liều 1 lúc 2 tháng, liều 2 cách ít nhất 1 tháng và phải xong trước 6 tháng tuổi. Phế cầu tiêm mũi 1 lúc 2 tháng, mũi 2 cách ít nhất 2 tháng; vắc xin phế cầu đang được mở rộng dần theo tỉnh (10 tỉnh trong nửa đầu năm 2026), hãy hỏi trạm y tế."
+when = "Từ 2 tháng tuổi"
+refs = ["yt-tt52-2025-tiem-chung", "yt-ke-hoach-tcmr-2026-2028"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm sởi lúc 9 tháng"
+detail = "Mũi sởi đơn tiêm lúc 9 tháng tuổi trong chương trình tiêm chủng mở rộng; mũi sởi – rubella nhắc lại lúc 18 tháng."
+when = "9 tháng"
+refs = ["yt-tt52-2025-tiem-chung"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Làm sàng lọc sơ sinh"
+detail = "Danh mục sàng lọc sơ sinh của Bộ Y tế (hiệu lực 01/07/2026) gồm nghe kém, tim bẩm sinh và các bệnh xét nghiệm bằng giọt máu gót chân như suy giáp bẩm sinh, tăng sản thượng thận bẩm sinh, thiếu men G6PD. Hỏi nơi sinh về thời điểm lấy mẫu."
+when = "Những ngày đầu sau sinh"
+refs = ["yt-tt12-2026-sang-loc-bam-sinh"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Cho bú mẹ trong giờ đầu và bú mẹ hoàn toàn 6 tháng"
+detail = "Lời khuyên số 6 của Bộ Y tế (2024): cho trẻ bú mẹ trong vòng một giờ đầu sau sinh, chỉ bú mẹ trong 6 tháng đầu, sau đó ăn bổ sung hợp lý và tiếp tục bú mẹ đến 24 tháng tuổi hoặc lâu hơn."
+when = "Từ lúc sinh đến 6 tháng, rồi ăn dặm"
+refs = ["yt-10-loi-khuyen-vdd", "yt-10-loi-khuyen-dbnd"]
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ cho bé"
+detail = "Theo Quyết định 1675/QĐ-BYT (2026), trẻ dưới 6 tuổi được khám định kỳ ít nhất mỗi năm một lần: dấu hiệu sinh tồn, dinh dưỡng, phát triển tâm thần – vận động, tình trạng tiêm chủng, khám toàn thân và sàng lọc nguy cơ tự kỷ."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-qd1675-tre-duoi-6", "yt-luat-phong-benh-2025"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Cho bé chơi trên sàn và nằm sấp mỗi ngày"
+detail = "WHO và cẩm nang của Bộ Y tế: trẻ dưới 1 tuổi nên vận động nhiều lần trong ngày, trẻ chưa bò được nằm sấp ít nhất 30 phút khi thức. Không để bé ngồi xe đẩy, ghế ăn quá 1 giờ liền; không cho xem màn hình."
+when = "Hằng ngày"
+refs = ["yt-who-tre-duoi-5-2019", "yt-cam-nang-van-dong-2026"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Cho bé ngủ đủ giấc"
+detail = "Theo WHO, trẻ 0–3 tháng cần 14–17 giờ và trẻ 4–11 tháng cần 12–16 giờ ngủ mỗi ngày, kể cả giấc ngủ ngắn ban ngày."
+when = "Mỗi 24 giờ"
+refs = ["yt-who-tre-duoi-5-2019"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "1-5-tuoi"
+name = "Trẻ nhỏ"
+ages = "1–5 tuổi"
+from_years = 1.0
+summary = "Trẻ 1–5 tuổi hoàn tất các mũi tiêm cơ bản và hình thành thói quen ăn, ngủ, chơi. Vận động nhiều, ít màn hình và khám định kỳ mỗi năm giúp trẻ lớn khỏe."
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm viêm não Nhật Bản từ 1 tuổi"
+detail = "Viêm não Nhật Bản tiêm mũi 1 lúc 1 tuổi, mũi 2 cách 1–2 tuần, mũi 3 cách mũi 1 một năm."
+when = "12 tháng, rồi nhắc theo lịch"
+refs = ["yt-tt52-2025-tiem-chung"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm nhắc sởi – rubella và bạch hầu – ho gà – uốn ván lúc 18 tháng"
+detail = "Lúc 18 tháng, trẻ tiêm vắc xin sởi – rubella và mũi nhắc bạch hầu – ho gà – uốn ván. Kiểm tra sổ tiêm để tiêm bù mũi còn thiếu."
+when = "18 tháng"
+refs = ["yt-tt52-2025-tiem-chung"]
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám định kỳ mỗi năm và khi vào trường mầm non"
+detail = "Trẻ dưới 6 tuổi được khám định kỳ ít nhất mỗi năm một lần (Quyết định 1675/QĐ-BYT). Ở trường, trẻ từ 36 tháng được đo chiều cao, cân nặng, huyết áp, mạch và thị lực đầu năm học."
+when = "Ít nhất mỗi năm; đầu mỗi năm học"
+refs = ["yt-qd1675-tre-duoi-6", "yt-ttlt13-2016-y-te-truong-hoc"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Kiểm tra mắt ít nhất một lần từ 3 đến 5 tuổi"
+detail = "Việt Nam đo thị lực ở trường từ 36 tháng. USPSTF (Hoa Kỳ) khuyến nghị kiểm tra thị lực ít nhất một lần cho trẻ 3–5 tuổi."
+when = "Ít nhất một lần lúc 3–5 tuổi"
+refs = ["yt-uspstf-ab", "yt-ttlt13-2016-y-te-truong-hoc"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Cho trẻ ăn đủ bữa, đủ nhóm và tiếp tục bú mẹ đến 2 tuổi"
+detail = "Nhu cầu năng lượng khuyến nghị: trẻ 1–2 tuổi khoảng 1.000 kcal (trai) và 930 kcal (gái), trẻ 3–5 tuổi 1.320 và 1.230 kcal mỗi ngày. WHO khuyên trẻ 2–5 tuổi ăn ít nhất 250 g rau quả mỗi ngày."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-10-loi-khuyen-vdd", "yt-who-che-do-an"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Hạn chế đồ ngọt, nước ngọt và đồ ăn mặn"
+detail = "Bộ Y tế khuyên hạn chế thức ăn nhiều muối, nhiều đường và đồ uống có đường. WHO lưu ý trẻ em cần ít muối hơn người lớn và nên hạn chế đường tự do suốt đời."
+when = "Hằng ngày"
+refs = ["yt-10-loi-khuyen-nnmt", "yt-who-che-do-an"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Cho trẻ chạy nhảy ít nhất 3 giờ mỗi ngày"
+detail = "Theo WHO và cẩm nang của Bộ Y tế, trẻ 1–4 tuổi vận động ít nhất 180 phút mỗi ngày; từ 3 tuổi, trong đó có ít nhất 60 phút vận động vừa đến mạnh. Màn hình: không cho trẻ 1 tuổi xem, trẻ 2–4 tuổi không quá 1 giờ mỗi ngày."
+when = "Hằng ngày"
+refs = ["yt-who-tre-duoi-5-2019", "yt-cam-nang-van-dong-2026"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Giữ giờ ngủ đều cho trẻ"
+detail = "WHO khuyến nghị trẻ 1–2 tuổi ngủ 11–14 giờ, trẻ 3–4 tuổi ngủ 10–13 giờ mỗi ngày, kể cả giấc trưa, với giờ ngủ và giờ dậy đều đặn. AASM (Hoa Kỳ) cũng đưa ra 10–13 giờ cho trẻ 3–5 tuổi."
+when = "Mỗi 24 giờ"
+refs = ["yt-who-tre-duoi-5-2019", "yt-aasm-tre-em-2016"]
+
+[[stage.actions]]
+kind = "habit"
+title = "Chải răng cho trẻ hai lần mỗi ngày bằng kem có fluor"
+detail = "WHO khuyến khích chải răng hai lần mỗi ngày với kem đánh răng có fluor (1.000–1.500 ppm) và ăn ít đường tự do để phòng sâu răng. Răng miệng cũng được khám trong lần khám định kỳ cho trẻ dưới 6 tuổi."
+when = "Sáng và tối"
+refs = ["yt-who-rang-mieng", "yt-qd1675-tre-duoi-6"]
+
+[[stage.actions]]
+kind = "safety"
+title = "Không cho trẻ ngồi cùng hàng ghế với tài xế ô tô"
+detail = "Từ 01/01/2026, Luật Trật tự, an toàn giao thông đường bộ yêu cầu trẻ dưới 10 tuổi và cao dưới 1,35 m không ngồi cùng hàng ghế với người lái (trừ xe chỉ có một hàng ghế) và phải dùng thiết bị an toàn phù hợp."
+when = "Mỗi lần đi ô tô"
+refs = ["yt-luat-giao-thong-tre-em", "yt-oto-tre-em-nhan-dan"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "6-11-tuoi"
+name = "Tuổi tiểu học"
+ages = "6–11 tuổi"
+from_years = 6.0
+summary = "Ở tuổi đi học, mắt, răng, cân nặng và thói quen vận động cần được theo dõi mỗi năm. Đây cũng là lúc tiêm nhắc và, với bé gái, chuẩn bị tiêm phòng HPV."
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm nhắc bạch hầu – uốn ván lúc 7 tuổi"
+detail = "Lịch tiêm chủng mở rộng có mũi nhắc bạch hầu – uốn ván giảm liều lúc 7 tuổi."
+when = "7 tuổi"
+refs = ["yt-tt52-2025-tiem-chung"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Theo dõi lịch tiêm HPV cho bé gái"
+sex = "nu"
+detail = "Từ 01/07/2026, bệnh do HPV nằm trong danh mục tiêm chủng bắt buộc. Kế hoạch của Bộ Y tế thí điểm tiêm miễn phí cho bé gái 11 tuổi tại Tuyên Quang, Quảng Ngãi, Đắk Lắk và Trà Vinh (nay là Vĩnh Long) giai đoạn 2026–2028; độ tuổi và số mũi toàn quốc đang chờ hướng dẫn. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, 1 hoặc 2 liều."
+when = "Bé gái 11 tuổi (thí điểm); WHO: 9–14 tuổi"
+refs = ["yt-tt13-2026-tiem-chung", "yt-ke-hoach-tcmr-2026-2028", "yt-hpv-bat-buoc-2026", "yt-who-hpv"]
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+detail = "Theo Luật Phòng bệnh và hướng dẫn của Bộ Y tế (2026), người từ 6 đến dưới 18 tuổi được khám lâm sàng đầy đủ các chuyên khoa ít nhất mỗi năm một lần; xét nghiệm chỉ làm khi bác sĩ chỉ định. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Đo thị lực đầu năm học và khám mắt khi nhìn kém"
+detail = "Trường học đo chiều cao, cân nặng, huyết áp, mạch, thị lực đầu năm và theo dõi giảm thị lực, cong vẹo cột sống, bệnh răng miệng. Học viện Nhãn khoa Hoa Kỳ (AAO) khuyên kiểm tra thị lực trẻ đi học khoảng 1–2 năm một lần."
+when = "Đầu mỗi năm học"
+refs = ["yt-ttlt13-2016-y-te-truong-hoc", "yt-aao-kham-mat"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn đủ ba bữa, có bữa sáng, nhiều rau quả"
+detail = "Nhu cầu năng lượng (hoạt động vừa) của trẻ 6–7 tuổi là 1.570 kcal (trai) và 1.460 kcal (gái), trẻ 10–11 tuổi là 2.150 và 1.980 kcal. WHO khuyên trẻ 6–9 tuổi ăn ít nhất 350 g rau quả mỗi ngày, từ 10 tuổi ít nhất 400 g."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-10-loi-khuyen-dbnd", "yt-who-che-do-an"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Hạn chế nước ngọt, đồ chiên rán và thức ăn nhanh"
+detail = "Lời khuyên số 7 của Bộ Y tế: hạn chế đồ chiên rán, thức ăn nhanh nhiều dầu mỡ, thức ăn nhiều muối, nhiều đường, đồ uống có đường. Đường tự do nên dưới 10% năng lượng, tốt hơn dưới 5%."
+when = "Hằng ngày"
+refs = ["yt-10-loi-khuyen-nnmt", "yt-rni-2016"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động ít nhất 60 phút mỗi ngày"
+detail = "WHO và Bộ Y tế: trẻ 5–17 tuổi vận động vừa đến mạnh trung bình ít nhất 60 phút mỗi ngày; ít nhất 3 ngày mỗi tuần có hoạt động mạnh và bài tập cho cơ, xương. Hạn chế thời gian ngồi xem màn hình để giải trí."
+when = "Hằng ngày; 3 ngày/tuần tập cơ, xương"
+refs = ["yt-who-van-dong-2020", "yt-cam-nang-van-dong-2026"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Ngủ 9–12 giờ mỗi đêm"
+detail = "Theo AASM (Hoa Kỳ), trẻ 6–12 tuổi nên ngủ 9–12 giờ mỗi 24 giờ; Việt Nam chưa có khuyến nghị riêng mà chúng tôi tìm được."
+when = "Mỗi đêm"
+refs = ["yt-aasm-tre-em-2016"]
+
+[[stage.actions]]
+kind = "habit"
+title = "Chải răng hai lần mỗi ngày"
+detail = "WHO khuyến khích chải răng hai lần mỗi ngày bằng kem có fluor; khi đi xe máy, xe đạp nên dùng đồ bảo hộ để tránh chấn thương mặt và răng."
+when = "Sáng và tối"
+refs = ["yt-who-rang-mieng"]
+
+[[stage.actions]]
+kind = "safety"
+title = "Cho trẻ ngồi hàng ghế sau với thiết bị an toàn trên ô tô"
+detail = "Trẻ dưới 10 tuổi và cao dưới 1,35 m không được ngồi cùng hàng ghế với tài xế và phải dùng thiết bị an toàn phù hợp (áp dụng từ 01/01/2026)."
+when = "Mỗi lần đi ô tô, đến khi đủ 10 tuổi hoặc cao từ 1,35 m"
+refs = ["yt-luat-giao-thong-tre-em"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "12-18-tuoi"
+name = "Vị thành niên"
+ages = "12–18 tuổi"
+from_years = 12.0
+summary = "Tuổi dậy thì cần nhiều năng lượng và chất đạm nhất đời người, đồng thời dễ thiếu ngủ và ít vận động. Thói quen ăn, ngủ, không thuốc lá và rượu bia hình thành lúc này theo bạn cả đời."
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm phòng HPV nếu chưa tiêm"
+sex = "nu"
+detail = "HPV là nguyên nhân chính của ung thư cổ tử cung. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, trước khi có quan hệ tình dục. Chương trình miễn phí của Việt Nam đang thí điểm cho bé gái 11 tuổi; ngoài phạm vi đó, hãy hỏi cơ sở tiêm chủng."
+when = "Càng sớm càng tốt, lý tưởng trước 15 tuổi"
+refs = ["yt-who-hpv", "yt-ke-hoach-tcmr-2026-2028"]
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ mỗi năm"
+detail = "Từ 6 đến dưới 18 tuổi: khám lâm sàng các chuyên khoa ít nhất mỗi năm một lần, miễn phí theo Luật Phòng bệnh; từ 18 tuổi chuyển sang gói khám người lớn có xét nghiệm máu, nước tiểu và X-quang ngực. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Theo dõi cân nặng, chiều cao và chỉ số BMI ở trường"
+detail = "Quy định y tế trường học: đo chiều cao, cân nặng, huyết áp, thị lực đầu năm học và tính BMI ít nhất 2 lần mỗi năm học. Chiến lược quốc gia đặt mục tiêu giữ tỉ lệ thừa cân, béo phì ở tuổi 5–18 dưới 19%."
+when = "Ít nhất 2 lần mỗi năm học"
+refs = ["yt-ttlt13-2016-y-te-truong-hoc", "yt-qd02-chien-luoc-dinh-duong"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn đủ năng lượng và chất đạm cho tuổi dậy thì"
+detail = "Nhu cầu ở mức hoạt động vừa: nam 12–14 tuổi 2.500 kcal, 15–19 tuổi 2.820 kcal; nữ 2.310 và 2.380 kcal. Chất đạm: nam 65 g và 74 g, nữ 60 g và 63 g mỗi ngày. Đừng bỏ bữa sáng."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-rni-2016-ban-2", "yt-10-loi-khuyen-dbnd"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Giữ muối dưới 5 g và hạn chế đồ uống có đường"
+detail = "Bộ Y tế khuyến nghị người lớn ăn không quá 5 g muối mỗi ngày (tính cả nước mắm, bột nêm) và đường tự do dưới 10% năng lượng. Chiến lược quốc gia muốn hạ lượng muối trung bình của người 15–49 tuổi xuống dưới 7 g/ngày vào năm 2030."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-qd02-chien-luoc-dinh-duong"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động ít nhất 60 phút mỗi ngày"
+detail = "Trẻ 5–17 tuổi: trung bình ít nhất 60 phút vận động vừa đến mạnh mỗi ngày, ít nhất 3 ngày mỗi tuần có bài tập mạnh và tăng sức cơ, xương (WHO, Bộ Y tế)."
+when = "Hằng ngày"
+refs = ["yt-who-van-dong-2020", "yt-cam-nang-van-dong-2026"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Ngủ 8–10 giờ mỗi đêm"
+detail = "AASM (Hoa Kỳ) khuyến nghị thanh thiếu niên 13–18 tuổi ngủ 8–10 giờ mỗi 24 giờ."
+when = "Mỗi đêm"
+refs = ["yt-aasm-tre-em-2016"]
+
+[[stage.actions]]
+kind = "habit"
+title = "Nói không với thuốc lá và đồ uống có cồn"
+detail = "Bộ Y tế khuyên hạn chế đồ uống có cồn; WHO khuyên bỏ mọi dạng thuốc lá (kể cả nhai trầu cau) vì hại cả răng miệng lẫn toàn thân."
+when = "Luôn luôn"
+refs = ["yt-10-loi-khuyen-nnmt", "yt-who-rang-mieng"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám mắt khi thấy nhìn bảng mờ"
+detail = "Trường học theo dõi giảm thị lực và cong vẹo cột sống trong năm học; AAO (Hoa Kỳ) khuyên kiểm tra thị lực khoảng 1–2 năm một lần ở tuổi đi học."
+when = "Đầu năm học và khi có dấu hiệu"
+refs = ["yt-ttlt13-2016-y-te-truong-hoc", "yt-aao-kham-mat"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "19-29-tuoi"
+name = "Thanh niên"
+ages = "19–29 tuổi"
+from_years = 19.0
+summary = "Ở tuổi 20, bệnh mạn tính còn ít nhưng nguy cơ bắt đầu từ thói quen: ăn mặn, ít vận động, thức khuya, rượu bia. Từ 01/07/2026, người dân được khám sức khỏe miễn phí ít nhất mỗi năm một lần, triển khai theo nhóm ưu tiên và lộ trình – hãy hỏi trạm y tế nơi bạn ở và dùng quyền này."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Đi khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+detail = "Luật Phòng bệnh (hiệu lực 01/07/2026) cho người dân khám định kỳ hoặc khám sàng lọc miễn phí ít nhất mỗi năm một lần, triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở. Gói cho người từ 18 tuổi gồm khám lâm sàng, công thức máu, đường huyết, urê, creatinin, men gan AST, ALT, nước tiểu và X-quang ngực. Lao động nữ được khám phụ khoa theo mẫu của Thông tư 32/2023/TT-BYT; nhóm khác hỏi nơi khám."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Đo huyết áp ít nhất mỗi năm"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc tăng huyết áp cho mọi người từ 18 tuổi; Hà Nội đưa tăng huyết áp vào 12 nhóm bệnh sàng lọc miễn phí. Đo trong mỗi lần khám định kỳ."
+when = "Mỗi lần khám định kỳ"
+refs = ["yt-uspstf-ab", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tầm soát ung thư cổ tử cung từ 21 tuổi (đã có quan hệ tình dục)"
+sex = "nu"
+detail = "Phác đồ dựa trên tài liệu của Bộ Y tế: phết tế bào từ 21 tuổi; xét nghiệm HPV từ 25 tuổi, âm tính thì làm lại sau 3 năm; nơi không có xét nghiệm có thể quan sát cổ tử cung với axit axetic (VIA), âm tính làm lại sau 2 năm. WHO khuyến nghị bắt đầu xét nghiệm HPV từ 30 tuổi."
+when = "2–3 năm một lần tùy phương pháp"
+refs = ["yt-tu-du-co-tu-cung", "yt-who-hpv"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám tuyến vú lâm sàng từ 25 tuổi"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (8/2026): phụ nữ 25–39 tuổi khám tuyến vú lâm sàng 1–3 năm một lần; người có nguy cơ cao (ví dụ gia đình có người ung thư tuyến vú): khám tuyến vú lâm sàng 6–12 tháng một lần; phụ nữ trẻ có nguy cơ cao bắt đầu sàng lọc từ 25 tuổi, mỗi năm một lần."
+when = "1–3 năm một lần"
+refs = ["yt-quy-trinh-sang-loc-vu-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm viêm gan B ít nhất một lần"
+detail = "WHO khuyến nghị mọi người lớn được xét nghiệm HBsAg ở nơi tỉ lệ nhiễm trong dân số trên 2%. Nếu bạn chưa từng xét nghiệm hoặc không rõ đã tiêm vắc xin, hãy hỏi bác sĩ; người mang virus cần theo dõi gan định kỳ."
+when = "Một lần, nếu chưa làm"
+refs = ["yt-who-viem-gan-b", "yt-tt34-2026-viem-gan", "yt-qd3129-ung-thu-gan"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm đường huyết nếu thừa cân và có yếu tố nguy cơ"
+detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT) khuyên xét nghiệm tiểu đường ở mọi tuổi khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em bị tiểu đường, tăng huyết áp, ít vận động, buồng trứng đa nang. Bình thường thì làm lại trong 1–3 năm."
+when = "Khi có nguy cơ; nhắc lại 1–3 năm"
+refs = ["yt-qd5481-dai-thao-duong"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn nhạt, ít đường, nhiều rau quả"
+detail = "Nhu cầu năng lượng tuổi 20–29 (hoạt động vừa): nam 2.570 kcal, nữ 2.050 kcal. Giữ muối không quá 5 g/ngày, chất béo 20–25% năng lượng, đường tự do dưới 10%; WHO khuyên ít nhất 400 g rau quả mỗi ngày."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-who-che-do-an"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động 150–300 phút mỗi tuần"
+detail = "Cẩm nang của Bộ Y tế cho người 18–59 tuổi và WHO: 150–300 phút cường độ vừa hoặc 75–150 phút cường độ mạnh mỗi tuần. WHO khuyên thêm bài tập tăng sức cơ ít nhất 2 ngày mỗi tuần; ngồi ít lại."
+when = "Hằng tuần"
+refs = ["yt-cam-nang-van-dong-2026", "yt-who-van-dong-2020"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Ngủ ít nhất 7 giờ mỗi đêm"
+detail = "Việt Nam chưa có khuyến nghị số giờ ngủ cho người lớn mà chúng tôi tìm được; theo AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ), người trưởng thành nên ngủ 7 giờ trở lên mỗi đêm một cách đều đặn."
+when = "Mỗi đêm"
+refs = ["yt-aasm-nguoi-lon-2015"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Quan tâm sức khỏe tâm thần"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm cho người lớn và lo âu cho người đến 64 tuổi. Hà Nội sàng lọc miễn phí trầm cảm, lo âu và rối loạn do rượu cho người từ 18 tuổi."
+when = "Trong lần khám định kỳ, hoặc khi cần"
+refs = ["yt-uspstf-ab", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "habit"
+title = "Hạn chế rượu bia, không hút thuốc"
+detail = "Bộ Y tế khuyên hạn chế đồ uống có cồn; WHO khuyên bỏ mọi dạng thuốc lá và giảm rượu."
+when = "Luôn luôn"
+refs = ["yt-10-loi-khuyen-nnmt", "yt-who-rang-mieng"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "30-39-tuoi"
+name = "Tuổi trưởng thành"
+ages = "30–39 tuổi"
+from_years = 30.0
+summary = "Tuổi 30 thường bận công việc và con nhỏ, dễ bỏ quên sức khỏe bản thân. Đây là lúc giữ cân nặng, đo huyết áp đều và với phụ nữ, tầm soát ung thư cổ tử cung và tuyến vú định kỳ."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+detail = "Gói khám từ 18 tuổi gồm khám lâm sàng, xét nghiệm máu, nước tiểu và X-quang ngực, ít nhất mỗi năm một lần, được quỹ bảo hiểm y tế chi trả theo lộ trình (Luật Phòng bệnh). Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tầm soát ung thư cổ tử cung đều đặn"
+sex = "nu"
+detail = "Từ 30 tuổi có thể làm đồng thời phết tế bào và HPV; cả hai âm tính thì 3 năm sau làm lại (phác đồ dựa trên tài liệu Bộ Y tế). WHO: xét nghiệm HPV 5–10 năm một lần từ 30 tuổi. Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
+when = "3 năm một lần (phác đồ Việt Nam); WHO: xét nghiệm HPV 5–10 năm"
+refs = ["yt-tu-du-co-tu-cung", "yt-who-hpv", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám tuyến vú lâm sàng 1–3 năm một lần"
+sex = "nu"
+detail = "Theo hướng dẫn của Bộ Y tế (2026) cho phụ nữ 25–39 tuổi; người có nguy cơ cao khám 6–12 tháng một lần, kèm chụp X-quang tuyến vú hoặc cộng hưởng từ nếu có điều kiện."
+when = "1–3 năm một lần"
+refs = ["yt-quy-trinh-sang-loc-vu-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Đo huyết áp và xét nghiệm đường huyết"
+detail = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Xét nghiệm tiểu đường nếu BMI từ 23 kèm yếu tố nguy cơ; phụ nữ từng bị tiểu đường thai kỳ cần xét nghiệm ít nhất 3 năm một lần (Quyết định 5481/QĐ-BYT)."
+when = "Mỗi năm; đường huyết 1–3 năm nếu có nguy cơ"
+refs = ["yt-uspstf-ab", "yt-qd5481-dai-thao-duong"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Theo dõi gan nếu đang mang virus viêm gan B hoặc C"
+detail = "Bộ Y tế (Quyết định 3129/QĐ-BYT) khuyên người viêm gan B, C mạn siêu âm bụng kèm xét nghiệm AFP, AFP-L3, PIVKA-II mỗi 6 tháng để phát hiện sớm ung thư gan; người đã xơ gan do virus thì mỗi 3 tháng."
+when = "Mỗi 6 tháng (xơ gan: mỗi 3 tháng)"
+refs = ["yt-qd3129-ung-thu-gan"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Giữ cân nặng hợp lý, ăn đủ bữa"
+detail = "Nhu cầu năng lượng tuổi 30–49 (hoạt động vừa): nam 2.350 kcal, nữ 2.010 kcal. Bộ Y tế khuyên duy trì cân nặng hợp lý, ăn đủ ba bữa, không ăn quá no, không bỏ bữa."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-10-loi-khuyen-dbnd"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn không quá 5 g muối mỗi ngày"
+detail = "Tính cả muối trong nước mắm, bột canh, hạt nêm. WHO: dưới 5 g muối tương đương dưới 2 g natri mỗi ngày."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-who-che-do-an"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động 150–300 phút mỗi tuần và tập cơ 2 buổi"
+detail = "Theo cẩm nang của Bộ Y tế và WHO cho người 18–59 tuổi. Ví dụ: 30 phút mỗi ngày trong 5 ngày là đủ 150 phút."
+when = "Hằng tuần"
+refs = ["yt-cam-nang-van-dong-2026", "yt-who-van-dong-2020"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Ngủ ít nhất 7 giờ mỗi đêm"
+detail = "Khuyến nghị của AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ) cho người trưởng thành; Việt Nam chưa có số giờ khuyến nghị riêng mà chúng tôi tìm được."
+when = "Mỗi đêm"
+refs = ["yt-aasm-nguoi-lon-2015"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Hỏi bác sĩ khi buồn chán, lo âu kéo dài"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm và lo âu ở người lớn, kể cả sau sinh. Hà Nội có sàng lọc miễn phí cho người từ 18 tuổi."
+when = "Khi khám định kỳ hoặc khi cần"
+refs = ["yt-uspstf-ab", "yt-ha-noi-sang-loc-2026"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "40-49-tuoi"
+name = "Trung niên"
+ages = "40–49 tuổi"
+from_years = 40.0
+summary = "Sau 40 tuổi, nguy cơ tiểu đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp X-quang tuyến vú, đường huyết từ 45 tuổi, khám mắt nền."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+detail = "Khám lâm sàng, xét nghiệm máu, nước tiểu, X-quang ngực ít nhất mỗi năm một lần theo Luật Phòng bệnh. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám tuyến vú mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (2026): từ 40 tuổi, khám tuyến vú lâm sàng mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện. USPSTF (Hoa Kỳ) khuyên chụp 2 năm một lần cho phụ nữ 40–74 tuổi."
+when = "Khám mỗi năm; chụp 1–2 năm"
+refs = ["yt-quy-trinh-sang-loc-vu-2026", "yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm tiểu đường cho mọi người từ 45 tuổi"
+detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT): mọi người từ 45 tuổi nên xét nghiệm, không cần có yếu tố nguy cơ; kết quả bình thường thì làm lại trong 1–3 năm. Hà Nội sàng lọc miễn phí tiểu đường típ 2 từ 45 tuổi."
+when = "Từ 45 tuổi, 1–3 năm một lần"
+refs = ["yt-qd5481-dai-thao-duong", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Hỏi bác sĩ về xét nghiệm mỡ máu"
+detail = "Gói khám miễn phí không có mỡ máu và Việt Nam chưa có quy định tuổi xét nghiệm mỡ máu mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên cân nhắc thuốc statin cho người 40–75 tuổi có yếu tố nguy cơ tim mạch và nguy cơ 10 năm từ 10%; việc tính nguy cơ cần đo mỡ máu."
+when = "Hỏi trong lần khám định kỳ"
+refs = ["yt-uspstf-ab", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tầm soát ung thư đại trực tràng từ 45–50 tuổi"
+detail = "Hà Nội sàng lọc ung thư đại trực tràng từ 50 tuổi. USPSTF (Hoa Kỳ) khuyến nghị bắt đầu từ 45 tuổi, ví dụ xét nghiệm máu ẩn trong phân (FIT) mỗi năm hoặc nội soi đại tràng 10 năm một lần. Bàn với bác sĩ, nhất là khi gia đình có người mắc."
+when = "Từ 45 tuổi (USPSTF) hoặc 50 tuổi (Hà Nội)"
+refs = ["yt-ha-noi-sang-loc-2026", "yt-uspstf-dai-trang"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tiếp tục tầm soát ung thư cổ tử cung"
+sex = "nu"
+detail = "Duy trì lịch xét nghiệm HPV, phết tế bào hoặc VIA như tuổi 30; Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
+when = "3 năm một lần (phác đồ Việt Nam); WHO: xét nghiệm HPV 5–10 năm"
+refs = ["yt-tu-du-co-tu-cung", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám mắt toàn diện lần đầu lúc 40 tuổi"
+detail = "Việt Nam chưa có lịch khám mắt cho người lớn mà chúng tôi tìm được. Học viện Nhãn khoa Hoa Kỳ (AAO) khuyên khám mắt toàn diện lúc 40 tuổi, sau đó 2–4 năm một lần đến 54 tuổi."
+when = "Lúc 40 tuổi, rồi 2–4 năm một lần"
+refs = ["yt-aao-kham-mat"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Theo dõi gan mỗi 6 tháng nếu mang virus viêm gan B, C"
+detail = "Siêu âm bụng kèm AFP, AFP-L3, PIVKA-II mỗi 6 tháng (xơ gan do virus: mỗi 3 tháng), theo hướng dẫn của Bộ Y tế."
+when = "Mỗi 6 tháng"
+refs = ["yt-qd3129-ung-thu-gan"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Đi khám nếu ho kéo dài, khó thở khi hút thuốc lâu năm"
+detail = "Hà Nội sàng lọc bệnh phổi tắc nghẽn mạn tính (COPD) cho người từ 40 tuổi và ung thư khoang miệng cho nam trên 45 tuổi."
+when = "Từ 40 tuổi"
+refs = ["yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Giữ 150–300 phút vận động mỗi tuần"
+detail = "Theo cẩm nang của Bộ Y tế và WHO. WHO khuyên thêm bài tập tăng sức cơ ít nhất 2 ngày mỗi tuần."
+when = "Hằng tuần"
+refs = ["yt-cam-nang-van-dong-2026", "yt-who-van-dong-2020"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Giảm muối, đường và mỡ bão hòa"
+detail = "Muối không quá 5 g/ngày, chất béo bão hòa không quá 10% năng lượng, đường tự do dưới 10% (Nhu cầu dinh dưỡng khuyến nghị 2016, WHO). Ăn có mức độ thịt đỏ, nên ăn cá, thịt gia cầm và các loại hạt."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-who-che-do-an", "yt-10-loi-khuyen-nnmt"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "50-64-tuoi"
+name = "Tuổi trung niên muộn"
+ages = "50–64 tuổi"
+from_years = 50.0
+summary = "Từ 50 tuổi, tầm soát ung thư đại trực tràng, tuyến vú, phổi (với người hút thuốc) và theo dõi mắt, xương trở nên quan trọng. Vận động và ăn uống hợp lý vẫn là nền tảng để giữ sức khỏe."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+detail = "Gói khám từ 18 tuổi, ít nhất mỗi năm một lần, theo Luật Phòng bệnh. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở. Mang theo kết quả cũ để bác sĩ so sánh."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tầm soát ung thư đại trực tràng"
+detail = "Hà Nội sàng lọc miễn phí từ 50 tuổi. USPSTF (Hoa Kỳ) khuyến nghị mạnh cho người 50–75 tuổi: xét nghiệm máu ẩn trong phân (FIT) mỗi năm, hoặc nội soi đại tràng 10 năm một lần, hoặc cách khác bác sĩ chọn."
+when = "FIT mỗi năm hoặc nội soi 10 năm"
+refs = ["yt-ha-noi-sang-loc-2026", "yt-uspstf-dai-trang"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám tuyến vú mỗi năm, chụp X-quang tuyến vú 1–2 năm"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (2026) cho phụ nữ từ 40 tuổi; Hà Nội sàng lọc ung thư tuyến vú cho phụ nữ 40–70 tuổi."
+when = "Khám mỗi năm; chụp 1–2 năm"
+refs = ["yt-quy-trinh-sang-loc-vu-2026", "yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Chụp CT phổi liều thấp nếu hút thuốc nhiều năm"
+detail = "Việt Nam chưa có quy định toàn quốc mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên chụp CT liều thấp mỗi năm cho người 50–80 tuổi đã hút 20 gói-năm trở lên, đang hút hoặc bỏ chưa quá 15 năm."
+when = "Mỗi năm, nếu đủ điều kiện"
+refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Bàn với bác sĩ về tầm soát ung thư tuyến tiền liệt"
+sex = "nam"
+detail = "Hà Nội đưa ung thư tuyến tiền liệt cho nam 50–69 tuổi vào danh sách sàng lọc miễn phí. Hỏi bác sĩ về xét nghiệm phù hợp với bạn."
+when = "Nam 50–69 tuổi"
+refs = ["yt-ha-noi-sang-loc-2026"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm đường huyết và hỏi về mỡ máu"
+detail = "Đường huyết 1–3 năm một lần từ 45 tuổi (Quyết định 5481/QĐ-BYT). USPSTF (Hoa Kỳ) khuyên cân nhắc statin cho người 40–75 tuổi có nguy cơ tim mạch, cần đo mỡ máu để tính nguy cơ."
+when = "1–3 năm một lần"
+refs = ["yt-qd5481-dai-thao-duong", "yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám mắt định kỳ"
+detail = "Theo AAO (Hoa Kỳ): 2–4 năm một lần đến 54 tuổi, 1–3 năm một lần ở tuổi 55–64. Người tiểu đường khám mắt ít nhất mỗi năm."
+when = "1–4 năm một lần tùy tuổi"
+refs = ["yt-aao-kham-mat"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Hỏi bác sĩ về đo mật độ xương sau mãn kinh"
+sex = "nu"
+detail = "Việt Nam chưa có quy định tuổi đo mật độ xương mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho phụ nữ sau mãn kinh dưới 65 tuổi có ít nhất một yếu tố nguy cơ."
+when = "Sau mãn kinh, nếu có nguy cơ"
+refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Kiểm tra tai khi nghe kém"
+detail = "WHO khuyên sàng lọc thính lực cho người cao tuổi và người làm việc trong môi trường ồn. Hãy nói với bác sĩ nếu bạn phải nghe to tivi hay hỏi lại nhiều lần."
+when = "Khi có dấu hiệu, hoặc trong khám định kỳ"
+refs = ["yt-who-thinh-luc"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Vận động đều và tập sức cơ, thăng bằng"
+detail = "Người 18–59 tuổi: 150–300 phút vận động vừa mỗi tuần (Bộ Y tế); từ 60 tuổi tập theo khả năng và sức khỏe, chú ý phòng ngã."
+when = "Hằng tuần"
+refs = ["yt-cam-nang-van-dong-2026", "yt-who-van-dong-2020"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn đủ đạm, ít muối khi nhu cầu năng lượng giảm"
+detail = "Tuổi 50–69 (hoạt động vừa): nam 2.330 kcal và 70 g đạm, nữ 1.980 kcal và 62 g đạm mỗi ngày. Muối không quá 5 g/ngày."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-rni-2016-ban-2"]
+
+[[stage.actions]]
+kind = "sleep"
+title = "Giữ giấc ngủ đều, ít nhất 7 giờ"
+detail = "Khuyến nghị cho người trưởng thành của AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ)."
+when = "Mỗi đêm"
+refs = ["yt-aasm-nguoi-lon-2015"]
+
+# ---------------------------------------------------------------------------
+[[stage]]
+slug = "65-tuoi-tro-len"
+name = "Người cao tuổi"
+ages = "65 tuổi trở lên"
+from_years = 65.0
+summary = "Tuổi già cần giữ sức cơ, thăng bằng, mắt và tai để sống độc lập và tránh té ngã. Khám định kỳ mỗi năm, tiêm cúm và ăn đủ đạm giúp phòng nhiều bệnh."
+
+[[stage.actions]]
+kind = "checkup"
+title = "Khám sức khỏe định kỳ ít nhất mỗi năm một lần"
+detail = "Luật Phòng bệnh cho người dân khám miễn phí ít nhất mỗi năm, triển khai theo nhóm ưu tiên và lộ trình (hỏi trạm y tế nơi bạn ở); Thông tư 35/2011/TT-BYT cũng quy định người cao tuổi khám định kỳ ít nhất một lần một năm và có hồ sơ theo dõi sức khỏe."
+when = "Ít nhất mỗi năm một lần"
+refs = ["yt-luat-phong-benh-2025", "yt-tt35-2011-nguoi-cao-tuoi"]
+
+[[stage.actions]]
+kind = "vaccine"
+title = "Tiêm vắc xin cúm mỗi năm"
+detail = "WHO khuyến nghị người trên 65 tuổi và người có bệnh mạn tính tiêm cúm hằng năm. Ở Việt Nam vắc xin cúm chưa thuộc tiêm chủng mở rộng, thường phải tiêm dịch vụ."
+when = "Mỗi năm, trước mùa cúm"
+refs = ["yt-who-cum", "yt-tt13-2026-tiem-chung"]
+
+[[stage.actions]]
+kind = "activity"
+title = "Tập thăng bằng và sức cơ ít nhất 3 ngày mỗi tuần"
+detail = "WHO: người từ 65 tuổi vận động như người lớn và thêm bài tập kết hợp thăng bằng, sức cơ ít nhất 3 ngày mỗi tuần để phòng ngã. Cẩm nang của Bộ Y tế cho người từ 60 tuổi cũng đặt mục tiêu phòng té ngã."
+when = "Ít nhất 3 ngày mỗi tuần"
+refs = ["yt-who-van-dong-2020", "yt-cam-nang-van-dong-2026"]
+
+[[stage.actions]]
+kind = "safety"
+title = "Phòng té ngã trong nhà"
+detail = "USPSTF (Hoa Kỳ) khuyên người từ 65 tuổi có nguy cơ té ngã tập luyện để phòng ngã. Hãy nói với bác sĩ nếu bạn đã từng ngã, chóng mặt hoặc đi không vững."
+when = "Hằng ngày; báo bác sĩ khi từng ngã"
+refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Đo mật độ xương"
+sex = "nu"
+detail = "Việt Nam chưa có quy định mà chúng tôi tìm được; USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho mọi phụ nữ từ 65 tuổi."
+when = "Hỏi bác sĩ về thời điểm và tần suất"
+refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Khám mắt 1–2 năm một lần"
+detail = "AAO (Hoa Kỳ) khuyên người từ 65 tuổi khám mắt toàn diện 1–2 năm một lần để phát hiện sớm bệnh mắt."
+when = "1–2 năm một lần"
+refs = ["yt-aao-kham-mat"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Kiểm tra thính lực"
+detail = "WHO xếp người cao tuổi vào nhóm nên được sàng lọc nghe kém có hệ thống."
+when = "Trong khám định kỳ hoặc khi nghe kém"
+refs = ["yt-who-thinh-luc"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Tiếp tục hoặc dừng tầm soát ung thư theo tư vấn"
+detail = "Đại trực tràng: USPSTF khuyên tầm soát đến 75 tuổi, 76–85 tuổi cân nhắc từng người. Tuyến vú: USPSTF đến 74 tuổi; Hà Nội đến 70 tuổi. Cổ tử cung: có thể dừng ở 65 tuổi nếu đã 3 lần phết tế bào hoặc 2 lần xét nghiệm kết hợp âm tính (phác đồ dựa trên tài liệu Bộ Y tế)."
+when = "Bàn với bác sĩ mỗi năm"
+refs = ["yt-uspstf-dai-trang", "yt-uspstf-ab", "yt-ha-noi-sang-loc-2026", "yt-tu-du-co-tu-cung"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Siêu âm động mạch chủ bụng một lần (từng hút thuốc)"
+sex = "nam"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị siêu âm một lần cho nam 65–75 tuổi đã từng hút thuốc để phát hiện phình động mạch chủ bụng; Việt Nam chưa có quy định mà chúng tôi tìm được."
+when = "Một lần, nam 65–75 tuổi"
+refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "nutrition"
+title = "Ăn đủ đạm và rau quả, ít muối"
+detail = "Từ 70 tuổi (hoạt động vừa): nam khoảng 2.190 kcal và 68 g đạm, nữ 1.820 kcal và 59 g đạm mỗi ngày. Giữ muối không quá 5 g/ngày và uống đủ nước."
+when = "Hằng ngày"
+refs = ["yt-rni-2016", "yt-rni-2016-ban-2", "yt-10-loi-khuyen-dbnd"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Để ý dấu hiệu trầm cảm"
+detail = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm cho cả người từ 65 tuổi. Người thân nên báo bác sĩ khi thấy ông bà buồn bã, thu mình kéo dài."
+when = "Trong khám định kỳ"
+refs = ["yt-uspstf-ab"]

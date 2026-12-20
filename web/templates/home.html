@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="home">
+<section class="home-intro">
+  <p class="eyebrow">Có nguồn Bộ Y tế, Viện Dinh dưỡng, WHO</p>
+  <h1>Bạn bao nhiêu tuổi, cần làm gì?</h1>
+  <p class="lead">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi; chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng, có nguồn rõ ràng.</p>
+  <form class="hero-search" action="/tim-kiem" method="get" role="search">
+    <label class="sr" for="hq">Tìm trong QHealth</label>
+    <input id="hq" name="q" type="search" placeholder="Ví dụ: vitamin D, rau ngót, 40 tuổi" autocomplete="off" enterkeyhint="search">
+    <button type="submit">Tìm</button>
+  </form>
+</section>
+
+{% if !stages.is_empty() %}
+<section class="home-ages" aria-labelledby="ages-h">
+  <div class="block-head"><h2 id="ages-h">Theo độ tuổi</h2><a href="/theo-tuoi">Xem cả hành trình</a></div>
+  <ul class="age-chips" data-peeks>
+  {% for st in stages %}
+    <li><a href="/theo-tuoi/{{ st.slug }}" data-peek="{{ st.slug }}">{{ st.ages }}</a></li>
+  {% endfor %}
+  </ul>
+  {% include "partials/sex_filter.html" %}
+</section>
+
+<section class="home-peek card-solid" aria-live="polite" aria-label="Việc nên làm theo độ tuổi đã chọn">
+  <p class="peek-hint" data-peek-hint>Chọn một độ tuổi ở trên để xem nhanh việc nên làm. QHealth chỉ nhớ lựa chọn trên máy của bạn.</p>
+  {% for st in stages %}
+  <div class="peek" id="peek-{{ st.slug }}" data-peek-panel="{{ st.slug }}" hidden>
+    <p class="peek-head">{{ st.ages }} · {{ st.name }} · {{ st.actions.len() }} việc nên làm</p>
+    <ol class="peek-list">
+    {% for a in st.actions %}
+      <li{% if let Some(s) = a.sex %} data-sex="{{ s.key() }}"{% endif %}><span class="peek-kind">{{ a.kind.label() }}</span><b>{% let sex = a.sex %}{% include "partials/sex_mark.html" %}{{ a.title }}</b>{% if !a.when.is_empty() %}<span class="muted">{{ a.when }}</span>{% endif %}</li>
+    {% endfor %}
+    </ol>
+    <a class="peek-more" href="/theo-tuoi/{{ st.slug }}">Xem cả {{ st.actions.len() }} việc và nguồn</a>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="home-tiles" aria-labelledby="sec-h">
+  <h2 id="sec-h" class="sr">Các mục</h2>
+  <div class="tiles">
+    <a class="tile t-nutri" href="/dinh-duong"><span class="tile-title">Dinh dưỡng</span><span class="tile-sub">{{ lib.nutrients.len() }} chất</span></a>
+    <a class="tile t-food" href="/thuc-pham"><span class="tile-title">Thực phẩm</span><span class="tile-sub">{{ lib.foods.len() }} loại</span></a>
+    <a class="tile t-age" href="/theo-tuoi"><span class="tile-title">Theo độ tuổi</span><span class="tile-sub">{{ stages.len() }} giai đoạn</span></a>
+    <a class="tile t-med" href="/thuoc"><span class="tile-title">Thuốc</span><span class="tile-sub">{{ lib.medicines.len() }} hoạt chất</span></a>
+    <a class="tile t-supp" href="/thuc-pham-chuc-nang"><span class="tile-title">Thực phẩm chức năng</span><span class="tile-sub">{{ lib.supplements.len() }} loại</span></a>
+    <a class="tile t-moh" href="/bo-y-te"><span class="tile-title">Bộ Y tế</span><span class="tile-sub">Hướng dẫn, tháp dinh dưỡng</span></a>
+    <a class="tile t-doc" href="/bac-si"><span class="tile-title">Bác sĩ</span><span class="tile-sub">{{ lib.channels.len() }} kênh được chọn</span></a>
+    <a class="tile t-vault" href="/don-thuoc"><span class="tile-title">Đơn thuốc</span><span class="tile-sub">Khoá bằng mã PIN</span></a>
+  </div>
+</section>
+
+<a class="home-bmi card-solid" href="/bmi">
+  <span class="eyebrow">Công cụ</span>
+  <span class="bmi-cta-title">Tính BMI của bạn</span>
+  <span class="muted">Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng Bộ Y tế dùng cho người châu Á.</span>
+  <span class="bmi-cta-btn">Tính ngay</span>
+</a>
+</div>
+
+<section class="block note-block">
+  <h2>Cách QHealth chọn thông tin</h2>
+  <ul class="checks">
+    <li>Ưu tiên hướng dẫn của Bộ Y tế và Viện Dinh dưỡng Quốc gia; khi Việt Nam chưa có, dùng WHO và cơ quan y tế uy tín.</li>
+    <li>Mỗi trang ghi nguồn và ngày đọc. <a href="/nguon">Xem toàn bộ nguồn</a>.</li>
+    <li>Trang thuốc không ghi liều dùng: liều do bác sĩ, dược sĩ và tờ hướng dẫn quyết định.</li>
+  </ul>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+# Mẫu cấu hình QHealth. Trên server QHome: /etc/qhome/health.toml (deploy/README.md).
+# Sample configuration. Public values only; real paths are the operator's.
+
+listen = "127.0.0.1:8095"
+public_origin = "https://health.qhome.cloud"
+secure_cookies = true
+
+[vault]
+# Tệp đơn thuốc đã mã hoá (kết quả của `qhealth vault seal`).
+file = "/var/lib/health/vault.qhv"
+# Khoá bí mật của server (pepper): đặt trong /etc/qhome/health.env dưới dạng
+# QHEALTH_VAULT_PEPPER=<64 chữ số hex> (root, 0600), systemd nạp bằng
+# EnvironmentFile. KHÔNG nằm cùng thư mục dữ liệu, KHÔNG nằm trong bản sao lưu
+# của vault. Không dùng systemd thì có thể chỉ tới một tệp:
+# pepper_file = "/etc/qhome/health.pepper"
+# Bộ đếm nhập sai (server tự ghi).
+guard_file = "/var/lib/health/vault-guard.json"
+idle_minutes = 10
+max_minutes = 30

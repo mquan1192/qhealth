@@ -1,0 +1,142 @@
+# Ngoài da và mắt. Không ghi liều.
+
+[[medicine]]
+slug = "povidon-iod"
+name = "Povidon iod"
+name_en = "Povidone-iodine"
+aliases = ["povidone iodine", "povidon iodin", "PVI", "Betadine"]
+group = "Ngoài da và mắt"
+status = "otc"
+status_note = "Povidon iodin dùng ngoài, kể cả dung dịch súc miệng nồng độ thấp, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 206). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc sát khuẩn chứa iod, dùng trên da lành hoặc tổn thương và niêm mạc. Dùng nhiều, trên diện rộng có thể làm cơ thể hấp thu iod và ảnh hưởng tuyến giáp."
+uses = [
+  "Sát khuẩn da trước khi tiêm, chích.",
+  "Rửa và chăm sóc vết thương, vết bỏng nhỏ.",
+]
+warnings = [
+  "Dùng thường xuyên có thể làm khô và kích ứng da; hiếm khi gây dị ứng.",
+  "Có thể gây rối loạn tuyến giáp ở người nhạy cảm.",
+  "Thận trọng với vết thương rộng hoặc sâu vì iod hấp thu vào cơ thể nhiều hơn.",
+  "Nếu dính vào mắt, rửa ngay bằng nước.",
+]
+avoid = [
+  "Trẻ sinh non hoặc trẻ sơ sinh dưới 1.500 g: không dùng. Trẻ sơ sinh đủ tháng: thận trọng.",
+  "Phụ nữ có thai hoặc cho con bú: chỉ dùng khi thật cần, tránh dùng nhắc lại và trên diện rộng.",
+  "Người có bệnh tuyến giáp: hỏi bác sĩ.",
+]
+interactions = [
+  "Không dùng cùng thuốc sát khuẩn khác vì có thể tương kỵ.",
+  "Không dùng cùng hợp chất chứa thuỷ ngân: nguy cơ hoại tử da.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-msf-povidone", "th-tt12-2025"]
+
+[[medicine]]
+slug = "natri-clorid-0-9"
+name = "Natri clorid 0,9% (nước muối sinh lý)"
+name_en = "Sodium chloride 0.9% (normal saline)"
+aliases = ["nước muối sinh lý", "NaCl 0,9%", "nước muối 0,9%", "saline"]
+group = "Ngoài da và mắt"
+status = "otc"
+status_note = "Natri clorid dạng tra mắt, tra mũi nồng độ 0,9% có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 173). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Dung dịch muối loãng 0,9%, dùng để nhỏ, rửa mũi và mắt. Khi rửa mũi, nước dùng phải sạch: nước máy chưa xử lý có thể mang sinh vật gây nhiễm trùng nặng."
+uses = [
+  "Nhỏ hoặc rửa mũi khi nghẹt mũi, sổ mũi.",
+  "Nhỏ hoặc rửa mắt.",
+]
+warnings = [
+  "Nếu tự pha nước rửa mũi, chỉ dùng nước cất, nước vô khuẩn, hoặc nước máy đã đun sôi 3–5 phút rồi để nguội đến ấm. Không dùng nước máy chưa xử lý.",
+  "Rửa sạch và làm khô dụng cụ rửa mũi sau mỗi lần dùng.",
+  "Trẻ nhỏ: hỏi bác sĩ nhi trước khi rửa mũi; trẻ rất nhỏ có thể không chịu được.",
+  "Triệu chứng không đỡ hoặc nặng hơn, nhất là kèm sốt, chảy máu mũi hoặc đau đầu khi rửa: đi khám.",
+]
+avoid = [
+  "Người suy giảm miễn dịch: hỏi bác sĩ trước khi rửa mũi.",
+]
+interactions = []
+cabinet = true
+refs = ["th-tt07-2017", "th-fda-neti", "th-tt12-2025"]
+
+[[medicine]]
+slug = "khang-sinh-boi-da"
+name = "Kháng sinh bôi da (mupirocin, acid fusidic)"
+name_en = "Topical antibiotics (mupirocin, fusidic acid)"
+aliases = ["kem kháng sinh", "thuốc mỡ kháng sinh", "mupirocin", "acid fusidic", "Bactroban"]
+group = "Ngoài da và mắt"
+status = "mixed"
+status_note = "Mupirocin dùng ngoài có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 164); acid fusidic không có trong danh mục này. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc mỡ, kem kháng sinh bôi lên da để trị nhiễm khuẩn ngoài da như chốc lở. Không có tác dụng với nấm hay virus. Như mọi kháng sinh, dùng không đúng làm vi khuẩn kháng thuốc."
+uses = [
+  "Chốc lở và một số nhiễm khuẩn da khác do vi khuẩn (mupirocin).",
+]
+warnings = [
+  "Chỉ bôi ngoài da. Không bôi vào mắt, tránh mũi và miệng, không nuốt.",
+  "Không bôi lên vết bỏng nếu bác sĩ không chỉ định.",
+  "Không có tác dụng với nhiễm nấm hoặc virus.",
+  "Bỏng rát, ngứa, nổi mẩn nhiều hoặc kéo dài: báo bác sĩ. Hết đợt thuốc mà vẫn còn nhiễm trùng: đi khám.",
+  "Không bôi mỹ phẩm, kem dưỡng hay thuốc bôi khác lên chỗ đang bôi thuốc nếu bác sĩ không dặn.",
+]
+avoid = [
+  "Người dị ứng với mupirocin hoặc thành phần của thuốc.",
+  "Phụ nữ có thai, định có thai hoặc cho con bú: hỏi bác sĩ, dược sĩ.",
+]
+interactions = [
+  "Báo bác sĩ, dược sĩ mọi thuốc đang dùng, kể cả thuốc bôi.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-mupirocin", "th-byt-amr-2025", "th-tt12-2025"]
+
+[[medicine]]
+slug = "hydrocortison-boi-da"
+name = "Hydrocortison bôi da"
+name_en = "Hydrocortisone topical"
+aliases = ["hydrocortisone", "kem corticoid nhẹ"]
+group = "Ngoài da và mắt"
+status = "mixed"
+status_note = "Hydrocortison dùng ngoài nồng độ thấp, đơn thành phần hoặc phối hợp với miconazol, econazol, tioconazol, neomycin, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 120); nồng độ cao hơn và các corticoid khác thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Corticoid bôi da, làm giảm đỏ, sưng, ngứa trong một số bệnh da. Trẻ em dễ bị tác dụng phụ hơn."
+uses = [
+  "Giảm đỏ, sưng, ngứa, khó chịu do một số bệnh ngoài da.",
+]
+warnings = [
+  "Chỉ dùng ngoài da; tránh mắt, miệng, không nuốt.",
+  "Không băng kín chỗ bôi nếu bác sĩ không dặn. Ở vùng tã của trẻ, không mặc tã chật hoặc quần nhựa phủ lên.",
+  "Không dùng cho vùng da hoặc bệnh khác ngoài chỉ định.",
+  "Dùng sản phẩm không kê đơn 7 ngày không đỡ: ngừng và đi khám.",
+  "Mẩn đỏ nặng, sưng đỏ hoặc dấu hiệu nhiễm trùng ở chỗ bôi: báo bác sĩ ngay.",
+]
+avoid = [
+  "Trẻ em: nguy cơ tác dụng phụ cao hơn, kể cả chậm lớn và chậm tăng cân; hỏi bác sĩ.",
+  "Người bị tiểu đường hoặc hội chứng Cushing: hỏi trước.",
+  "Phụ nữ có thai, định có thai hoặc cho con bú: hỏi trước.",
+]
+interactions = [
+  "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-hydrocortisone-topical", "th-tt12-2025"]
+
+[[medicine]]
+slug = "thuoc-nho-mat"
+name = "Thuốc nhỏ mắt (nhóm)"
+name_en = "Eye drops"
+aliases = ["nhỏ mắt", "đau mắt đỏ", "viêm kết mạc", "cloramphenicol nhỏ mắt"]
+group = "Ngoài da và mắt"
+status = "mixed"
+status_note = "Natri clorid 0,9% tra mắt (dòng 173) và vitamin nhóm B, PP tra mắt (dòng 240) có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT; thuốc nhỏ mắt kháng sinh như cloramphenicol, tetracyclin và corticoid như dexamethason thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Đau mắt đỏ (viêm kết mạc) phần lớn do virus hoặc vi khuẩn, cũng có thể do dị ứng hay kích ứng. Kháng sinh nhỏ mắt chỉ dùng cho nhiễm khuẩn; phần lớn ca do virus tự khỏi không cần kháng sinh. Thuốc nhỏ mắt có kháng sinh hoặc corticoid cần bác sĩ khám và kê đơn."
+uses = [
+  "Nước muối sinh lý: rửa, nhỏ mắt.",
+  "Theo đơn: kháng sinh nhỏ mắt cho viêm kết mạc do vi khuẩn; thuốc chống dị ứng nhỏ mắt cho viêm kết mạc dị ứng.",
+]
+warnings = [
+  "Đi khám khi: triệu chứng kéo dài quá 3–4 ngày, nhìn mờ, sợ ánh sáng, đau mắt nhiều hoặc tăng dần, mi mắt sưng đỏ, kèm đau đầu.",
+  "Trẻ sơ sinh bị nhiễm trùng mắt cần được điều trị ngay để giữ thị lực.",
+  "Viêm kết mạc do virus lây rất nhanh: không dùng chung khăn, đồ trang điểm mắt; rửa tay thường xuyên, tránh đưa tay lên mắt; thay vỏ gối hằng ngày.",
+]
+avoid = [
+  "Không tự dùng thuốc nhỏ mắt chứa kháng sinh hoặc corticoid khi chưa được khám.",
+]
+interactions = []
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-conjunctivitis", "th-tt12-2025"]

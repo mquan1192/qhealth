@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head t-food">
+  <p class="eyebrow">Thực phẩm</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+{% for g in groups %}
+<section class="block" aria-labelledby="fg-{{ loop.index }}">
+  <h2 id="fg-{{ loop.index }}">{{ g.label }}</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ g.label }}">
+  <table class="food-table">
+    <thead><tr><th scope="col">Thực phẩm</th><th scope="col" class="num">Năng lượng (kcal)</th><th scope="col" class="num">Đạm (g)</th></tr></thead>
+    <tbody>{% for r in g.items %}<tr><th scope="row"><a href="/thuc-pham/{{ r.food.slug }}">{{ r.food.name }}</a></th><td class="num">{{ r.energy }}</td><td class="num">{{ r.protein }}</td></tr>{% endfor %}</tbody>
+  </table>
+  </div>
+</section>
+{% else %}
+<p class="empty">Chưa có dữ liệu thực phẩm.</p>
+{% endfor %}
+{% endblock %}

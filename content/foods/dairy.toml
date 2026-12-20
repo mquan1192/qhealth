@@ -1,0 +1,103 @@
+# Thực phẩm, nhóm dairy. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "sua-bo-tuoi"
+name = "Sữa bò tươi nguyên kem"
+name_en = "Whole milk"
+aliases = ["sữa tươi", "sữa bò"]
+group = "dairy"
+summary = "Sữa bò tươi là nguồn canxi và đạm dễ dùng cho mọi lứa tuổi."
+notes = [
+  "Bản ghi là sữa nguyên kem 3,25% béo, không bổ sung vitamin A, D; sữa có bổ sung sẽ ghi trên nhãn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01211"]
+[food.per_100g]
+nang-luong = 61.0
+protein = 3.15
+lipid = 3.27
+glucid = 4.78
+chat-xo = 0.0
+duong = 5.05
+canxi = 113.0
+sat = 0.03
+magie = 10.0
+kali = 132.0
+natri = 43.0
+kem = 0.37
+vitamin-c = 0.0
+vitamin-b9 = 5.0
+vitamin-b12 = 0.45
+vitamin-a = 46.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 1.86
+cholesterol = 10.0
+nuoc = 88.13
+
+[[food]]
+slug = "sua-chua"
+name = "Sữa chua"
+name_en = "Yogurt, plain, whole milk"
+aliases = ["yaourt", "da-ua"]
+group = "dairy"
+summary = "Sữa chua cho canxi và đạm tương tự sữa tươi."
+notes = [
+  "Bản ghi là sữa chua không đường làm từ sữa nguyên kem; sữa chua có đường có thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01116"]
+[food.per_100g]
+nang-luong = 61.0
+protein = 3.47
+lipid = 3.25
+glucid = 4.66
+chat-xo = 0.0
+duong = 4.66
+canxi = 121.0
+sat = 0.05
+magie = 12.0
+kali = 155.0
+natri = 46.0
+kem = 0.59
+vitamin-c = 0.5
+vitamin-b9 = 7.0
+vitamin-b12 = 0.37
+vitamin-a = 27.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 2.1
+cholesterol = 13.0
+nuoc = 87.9
+
+[[food]]
+slug = "pho-mai"
+name = "Phô mai"
+name_en = "Cheddar cheese"
+aliases = ["phó mát", "pho mát"]
+group = "dairy"
+summary = "Phô mai rất giàu canxi và đạm, nhưng nhiều béo bão hòa và muối."
+notes = [
+  "Bản ghi là phô mai cheddar; phô mai miếng tam giác cho trẻ là phô mai chế biến, thành phần khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01009"]
+[food.per_100g]
+nang-luong = 404.0
+protein = 22.87
+lipid = 33.31
+glucid = 3.09
+chat-xo = 0.0
+duong = 0.48
+canxi = 710.0
+sat = 0.14
+magie = 27.0
+kali = 76.0
+natri = 653.0
+kem = 3.64
+vitamin-c = 0.0
+vitamin-b9 = 27.0
+vitamin-b12 = 1.1
+vitamin-a = 330.0
+vitamin-d = 0.6
+acid-beo-bao-hoa = 18.87
+cholesterol = 99.0
+nuoc = 37.02

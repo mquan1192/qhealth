@@ -1,0 +1,303 @@
+# Nguồn cho các trang chất dinh dưỡng (content/nutrients/). Mọi id bắt đầu bằng "dd-".
+# Sources for the nutrient pages. Every id starts with "dd-".
+
+[[source]]
+id = "dd-byt-nhu-cau-2016"
+title = "Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam"
+publisher = "Bộ Y tế – Viện Dinh dưỡng (Nhà xuất bản Y học, Hà Nội)"
+url = "https://tranbinhduong.com/wp-content/uploads/2024/09/NIN_Vietamese-RDAs-2016.pdf"
+date = "2016"
+accessed = "2026-12-19"
+kind = "official"
+note = "Phê duyệt theo Quyết định 2615/QĐ-BYT ngày 16/6/2016. Bản PDF đăng trên trang của bên thứ ba; phần đọc được dừng ở mục 5.2.6 (crom), trước chương vitamin. Các bảng đã dùng: 6, 8, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23."
+
+[[source]]
+id = "dd-byt-qd776-2017"
+title = "Hướng dẫn quốc gia về dinh dưỡng cho phụ nữ có thai và bà mẹ cho con bú"
+publisher = "Bộ Y tế"
+url = "https://cvdvn.net/wp-content/uploads/2017/04/hdqg_dinh-dc6b0e1bba1ng.pdf"
+date = "2017-03-08"
+accessed = "2026-12-19"
+kind = "official"
+note = "Ban hành kèm Quyết định 776/QĐ-BYT ngày 08/3/2017; các bảng nhu cầu dẫn theo khuyến nghị 2016 của Viện Dinh dưỡng. Bản PDF đăng trên trang của bên thứ ba."
+
+[[source]]
+id = "dd-vdd-hcm-2021"
+title = "Nhu cầu dinh dưỡng khuyến nghị"
+publisher = "Viện Dinh dưỡng TP. Hồ Chí Minh"
+url = "https://viendinhduongtphcm.org/vi/dinh-duong-co-ban/nhu-cau-dinh-duong-khuyen-nghi.html"
+date = "2021-10-21"
+accessed = "2026-12-19"
+kind = "official"
+note = "Bài của BS.CK1 Nguyễn Thị Ngọc Hương, trình bày lại các bảng của sách Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam (Bộ Y tế, 2016). Dùng cho vitamin A, D, E, K, B5."
+
+[[source]]
+id = "dd-vdd-bai-giang-vitamin"
+title = "Vitamin tan trong nước (bài giảng)"
+publisher = "Viện Dinh dưỡng – TS. BS. Trần Thúy Nga, Khoa Vi chất dinh dưỡng"
+url = "https://www.slideshare.net/slideshow/vitamin-tan-trong-n-c-tt-nga_vdd-220720-pdf/273616973"
+date = "không ghi ngày"
+accessed = "2026-12-19"
+kind = "official"
+note = "Các bảng RDA trích từ Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam 2016 (Bộ Y tế). Dùng cho vitamin B1, B2, B6, B12 và đối chiếu niacin, folat, vitamin C."
+
+[[source]]
+id = "dd-who-che-do-an"
+title = "Healthy diet (fact sheet)"
+publisher = "Tổ chức Y tế Thế giới (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+date = "2026-01-26"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "dd-medlineplus-cholesterol"
+title = "Cholesterol"
+publisher = "MedlinePlus, U.S. National Library of Medicine"
+url = "https://medlineplus.gov/cholesterol.html"
+date = "2025-03-18"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-a"
+title = "Vitamin A and Carotenoids – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+date = "2022-06-15"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-d"
+title = "Vitamin D – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+date = "không ghi ngày cập nhật trên phần đã đọc"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-e"
+title = "Vitamin E – Fact Sheet for Consumers"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminE-Consumer/"
+date = "2021-03-22"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-k"
+title = "Vitamin K – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+date = "2026-10-22"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-thiamin"
+title = "Thiamin – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Thiamin-HealthProfessional/"
+date = "2023-02-09"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-riboflavin"
+title = "Riboflavin – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/"
+date = "2022-05-11"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-niacin"
+title = "Niacin – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/"
+date = "2022-11-18"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-pantothenic"
+title = "Pantothenic Acid – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/"
+date = "2026-05-01"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-b6"
+title = "Vitamin B6 – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+date = "2023-06-16"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-biotin"
+title = "Biotin – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+date = "không ghi ngày cập nhật trên phần đã đọc"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-folate"
+title = "Folate – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/"
+date = "2018-10-04"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-b12"
+title = "Vitamin B12 – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/"
+date = "2025-07-02"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-vitamin-c"
+title = "Vitamin C – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/"
+date = "2025-07-31"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-calcium"
+title = "Calcium – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+date = "2021-08-17"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-phosphorus"
+title = "Phosphorus – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Phosphorus-HealthProfessional/"
+date = "2023-05-04"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-magnesium"
+title = "Magnesium – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+date = "2026-01-06"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-potassium"
+title = "Potassium – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/"
+date = "2022-06-02"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-iron"
+title = "Iron – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+date = "không ghi ngày cập nhật trên phần đã đọc"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-zinc"
+title = "Zinc – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"
+date = "2026-01-06"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-iodine"
+title = "Iodine – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+date = "2024-11-05"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-selenium"
+title = "Selenium – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+date = "không ghi ngày cập nhật trên phần đã đọc"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-copper"
+title = "Copper – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/"
+date = "không ghi ngày cập nhật trên phần đã đọc"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-manganese"
+title = "Manganese – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/"
+date = "2021-03-29"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-fluoride"
+title = "Fluoride – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Fluoride-HealthProfessional/"
+date = "2025-04-11"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-chromium"
+title = "Chromium – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/"
+date = "2022-06-02"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-molybdenum"
+title = "Molybdenum – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/"
+date = "2021-03-30"
+accessed = "2026-12-19"
+kind = "reference"
+
+[[source]]
+id = "dd-nih-choline"
+title = "Choline – Fact Sheet for Health Professionals"
+publisher = "NIH Office of Dietary Supplements (Hoa Kỳ)"
+url = "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/"
+date = "2022-06-02"
+accessed = "2026-12-19"
+kind = "reference"

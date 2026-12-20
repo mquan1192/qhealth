@@ -1,0 +1,268 @@
+# Thực phẩm, nhóm fruit. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "chuoi"
+name = "Chuối"
+name_en = "Banana, raw"
+aliases = ["chuối tiêu", "chuối già"]
+group = "fruit"
+summary = "Chuối cho năng lượng nhanh, kali và chất xơ."
+notes = [
+  "Số liệu cho phần thịt quả chín đã bóc vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09040"]
+[food.per_100g]
+nang-luong = 89.0
+protein = 1.09
+lipid = 0.33
+glucid = 22.84
+chat-xo = 2.6
+duong = 12.23
+canxi = 5.0
+sat = 0.26
+magie = 27.0
+kali = 358.0
+natri = 1.0
+kem = 0.15
+vitamin-c = 8.7
+vitamin-b9 = 20.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.11
+cholesterol = 0.0
+nuoc = 74.91
+
+[[food]]
+slug = "cam"
+name = "Cam"
+name_en = "Orange, raw"
+aliases = ["cam sành", "cam canh"]
+group = "fruit"
+summary = "Cam giàu vitamin C và có chất xơ khi ăn cả múi."
+notes = [
+  "Số liệu cho múi cam tươi, trung bình các giống thương mại.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09200"]
+[food.per_100g]
+nang-luong = 47.0
+protein = 0.94
+lipid = 0.12
+glucid = 11.75
+chat-xo = 2.4
+duong = 9.35
+canxi = 40.0
+sat = 0.1
+magie = 10.0
+kali = 181.0
+natri = 0.0
+kem = 0.07
+vitamin-c = 53.2
+vitamin-b9 = 30.0
+vitamin-b12 = 0.0
+vitamin-a = 11.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 86.75
+
+[[food]]
+slug = "du-du"
+name = "Đu đủ chín"
+name_en = "Papaya, raw"
+aliases = ["đu đủ"]
+group = "fruit"
+summary = "Đu đủ chín giàu vitamin C và có tiền vitamin A."
+notes = [
+  "Số liệu cho thịt quả chín.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09226"]
+[food.per_100g]
+nang-luong = 43.0
+protein = 0.47
+lipid = 0.26
+glucid = 10.82
+chat-xo = 1.7
+duong = 7.82
+canxi = 20.0
+sat = 0.25
+magie = 21.0
+kali = 182.0
+natri = 8.0
+kem = 0.08
+vitamin-c = 60.9
+vitamin-b9 = 37.0
+vitamin-b12 = 0.0
+vitamin-a = 47.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.08
+cholesterol = 0.0
+nuoc = 88.06
+
+[[food]]
+slug = "xoai"
+name = "Xoài chín"
+name_en = "Mango, raw"
+aliases = ["xoài cát", "xoài"]
+group = "fruit"
+summary = "Xoài chín cho vitamin C và tiền vitamin A, nhưng khá nhiều đường."
+notes = [
+  "Số liệu cho thịt quả chín; 100 g có 13,66 g đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09176"]
+[food.per_100g]
+nang-luong = 60.0
+protein = 0.82
+lipid = 0.38
+glucid = 14.98
+chat-xo = 1.6
+duong = 13.66
+canxi = 11.0
+sat = 0.16
+magie = 10.0
+kali = 168.0
+natri = 1.0
+kem = 0.09
+vitamin-c = 36.4
+vitamin-b9 = 43.0
+vitamin-b12 = 0.0
+vitamin-a = 54.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.09
+cholesterol = 0.0
+nuoc = 83.46
+
+[[food]]
+slug = "dua-hau"
+name = "Dưa hấu"
+name_en = "Watermelon, raw"
+aliases = ["dưa đỏ"]
+group = "fruit"
+summary = "Dưa hấu chủ yếu là nước, ít năng lượng, giúp giải khát."
+notes = [
+  "Số liệu cho phần ruột quả.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09326"]
+[food.per_100g]
+nang-luong = 30.0
+protein = 0.61
+lipid = 0.15
+glucid = 7.55
+chat-xo = 0.4
+duong = 6.2
+canxi = 7.0
+sat = 0.24
+magie = 10.0
+kali = 112.0
+natri = 1.0
+kem = 0.1
+vitamin-c = 8.1
+vitamin-b9 = 3.0
+vitamin-b12 = 0.0
+vitamin-a = 28.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 91.45
+
+[[food]]
+slug = "buoi"
+name = "Bưởi"
+name_en = "Pummelo, raw"
+aliases = ["bưởi da xanh", "bưởi năm roi"]
+group = "fruit"
+summary = "Bưởi giàu vitamin C và kali, ít năng lượng."
+notes = [
+  "Số liệu cho múi bưởi; nguồn không ghi folate và đường cho quả này.",
+]
+refs = ["tp-usda-sr28-09295"]
+[food.per_100g]
+nang-luong = 38.0
+protein = 0.76
+lipid = 0.04
+glucid = 9.62
+chat-xo = 1.0
+canxi = 4.0
+sat = 0.11
+magie = 6.0
+kali = 216.0
+natri = 1.0
+kem = 0.08
+vitamin-c = 61.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+cholesterol = 0.0
+nuoc = 89.1
+
+[[food]]
+slug = "oi"
+name = "Ổi"
+name_en = "Guava, raw"
+aliases = ["ổi ta", "ổi lê"]
+group = "fruit"
+summary = "Ổi là một trong những quả nhiều vitamin C nhất, kèm nhiều chất xơ."
+notes = [
+  "Số liệu cho quả ổi thường, ăn cả vỏ; 100 g có 228,3 mg vitamin C.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09139"]
+[food.per_100g]
+nang-luong = 68.0
+protein = 2.55
+lipid = 0.95
+glucid = 14.32
+chat-xo = 5.4
+duong = 8.92
+canxi = 18.0
+sat = 0.26
+magie = 22.0
+kali = 417.0
+natri = 2.0
+kem = 0.23
+vitamin-c = 228.3
+vitamin-b9 = 49.0
+vitamin-b12 = 0.0
+vitamin-a = 31.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.27
+cholesterol = 0.0
+nuoc = 80.8
+
+[[food]]
+slug = "qua-bo"
+name = "Quả bơ"
+name_en = "Avocado, raw"
+aliases = ["bơ sáp", "trái bơ"]
+group = "fruit"
+summary = "Quả bơ nhiều chất béo không bão hòa, chất xơ, kali và folate."
+notes = [
+  "Số liệu cho thịt quả, trung bình các giống thương mại; 160 kcal trong 100 g, cao nhất trong các loại quả ở trang này.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09037"]
+[food.per_100g]
+nang-luong = 160.0
+protein = 2.0
+lipid = 14.66
+glucid = 8.53
+chat-xo = 6.7
+duong = 0.66
+canxi = 12.0
+sat = 0.55
+magie = 29.0
+kali = 485.0
+natri = 7.0
+kem = 0.64
+vitamin-c = 10.0
+vitamin-b9 = 81.0
+vitamin-b12 = 0.0
+vitamin-a = 7.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 2.13
+cholesterol = 0.0
+nuoc = 73.23

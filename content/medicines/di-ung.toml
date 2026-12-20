@@ -1,0 +1,93 @@
+# Chống dị ứng (kháng histamin). Không ghi liều.
+
+[[medicine]]
+slug = "loratadin"
+name = "Loratadin"
+name_en = "Loratadine"
+aliases = ["loratadine", "Claritin"]
+group = "Chống dị ứng"
+status = "otc"
+status_note = "Loratadin dạng uống, đơn thành phần hoặc phối hợp, có hàm lượng trong giới hạn, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 144); dạng phối hợp với pseudoephedrin chỉ được bán không đơn với số lượng giới hạn. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc kháng histamin (chặn histamin, chất gây triệu chứng dị ứng). Giảm hắt hơi, sổ mũi, ngứa mũi họng, chảy nước mắt và ngứa do mày đay. Có thể gây buồn ngủ, mệt."
+uses = [
+  "Viêm mũi dị ứng: hắt hơi, sổ mũi, ngứa mũi hoặc họng, mắt đỏ ngứa chảy nước.",
+  "Ngứa và đỏ da do mày đay.",
+]
+warnings = [
+  "Tác dụng phụ hay gặp: đau đầu, buồn ngủ, mệt.",
+  "Ngừng thuốc và đi khám ngay khi nổi mẩn, ngứa, khó thở, khó nuốt, sưng mặt, môi, lưỡi hoặc họng.",
+  "Thuốc phối hợp loratadin với pseudoephedrin (thuốc chống nghẹt mũi) là một thuốc khác, có thêm lưu ý riêng: hỏi dược sĩ.",
+]
+avoid = [
+  "Người bị bệnh gan hoặc thận: hỏi bác sĩ, dược sĩ trước.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
+  "Người bị phenylceton niệu: viên nhai có thể chứa aspartam.",
+]
+interactions = [
+  "Nguồn tham khảo không nêu tương tác cụ thể. Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loratadine", "th-tt12-2025"]
+
+[[medicine]]
+slug = "cetirizin"
+name = "Cetirizin"
+name_en = "Cetirizine"
+aliases = ["cetirizine", "Zyrtec"]
+group = "Chống dị ứng"
+status = "otc"
+status_note = "Cetirizin dihydroclorid dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 61). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc kháng histamin dùng cho viêm mũi dị ứng và mày đay. Có thể gây buồn ngủ, mệt; rượu làm buồn ngủ nhiều hơn."
+uses = [
+  "Viêm mũi dị ứng: hắt hơi, sổ mũi, ngứa mũi họng, mắt đỏ chảy nước.",
+  "Mày đay (nổi mề đay).",
+]
+warnings = [
+  "Có thể gây buồn ngủ, mệt. Chưa lái xe, vận hành máy cho đến khi biết thuốc ảnh hưởng đến mình thế nào.",
+  "Tránh rượu vì làm tăng buồn ngủ.",
+  "Sau khi ngừng thuốc, nhất là khi đã dùng lâu, có thể ngứa nhiều trong vài ngày: báo bác sĩ.",
+]
+avoid = [
+  "Người bị bệnh thận hoặc gan: hỏi trước.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
+]
+interactions = [
+  "Rượu và các thuốc gây buồn ngủ: tăng buồn ngủ.",
+  "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
+]
+cabinet = true
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-cetirizine", "th-tt12-2025"]
+
+[[medicine]]
+slug = "clorpheniramin"
+name = "Clorpheniramin"
+name_en = "Chlorpheniramine"
+aliases = ["chlorpheniramine", "clorpheniramin maleat", "chlorphenamine"]
+group = "Chống dị ứng"
+status = "otc"
+status_note = "Clorpheniramin maleat dạng đơn thành phần có hàm lượng trong giới hạn, và một số dạng phối hợp, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 76, 77). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+summary = "Thuốc kháng histamin thế hệ cũ, gây buồn ngủ rõ. Có mặt trong rất nhiều thuốc cảm cúm phối hợp, nên dễ dùng trùng."
+uses = [
+  "Giảm hắt hơi, sổ mũi, ngứa mũi họng, mắt đỏ chảy nước do dị ứng.",
+]
+warnings = [
+  "Gây buồn ngủ: không lái xe, vận hành máy khi chưa biết thuốc ảnh hưởng ra sao.",
+  "Rượu làm tác dụng phụ nặng hơn.",
+  "Nhiều thuốc cảm cúm có sẵn clorpheniramin. Dùng hai thuốc cùng lúc có thể quá liều: đọc thành phần trên nhãn.",
+  "Người từ 65 tuổi thường không nên dùng vì có thuốc khác phù hợp hơn.",
+  "Báo bác sĩ khi nhìn mờ hoặc khó tiểu.",
+]
+avoid = [
+  "Người bị hen, khí phế thũng, viêm phế quản mạn hoặc bệnh phổi khác: hỏi trước.",
+  "Người bị glôcôm (tăng nhãn áp), loét dạ dày, tiểu đường, khó tiểu do phì đại tuyến tiền liệt: hỏi trước.",
+  "Người có bệnh tim, tăng huyết áp, động kinh, cường giáp: hỏi trước.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
+  "Trẻ em: thận trọng với thuốc ho cảm phối hợp; hỏi bác sĩ, dược sĩ.",
+]
+interactions = [
+  "Thuốc cảm cúm phối hợp có cùng hoạt chất: nguy cơ quá liều.",
+  "Rượu và thuốc gây buồn ngủ khác.",
+  "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-chlorpheniramine", "th-tt12-2025"]

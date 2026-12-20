@@ -1,0 +1,6 @@
+# Pinned stable toolchain: the same compiler and lints locally and in CI.
+# Bump with a PR (clippy may add lints).
+[toolchain]
+channel = "1.100.1"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

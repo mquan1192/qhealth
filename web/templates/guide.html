@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+{% if g.meta.section == "bo-y-te" %}<nav class="crumbs" aria-label="Đường dẫn"><a href="/bo-y-te">Bộ Y tế</a> › <span>{{ g.meta.title }}</span></nav>{% endif %}
+<article class="article prose">
+<header class="page-head t-moh">
+  <h1>{{ g.meta.title }}</h1>
+  <p class="lead">{{ g.meta.summary }}</p>
+  <p class="muted">Rà soát lần cuối: {{ g.meta.reviewed }}</p>
+</header>
+{{ g.html|safe }}
+{% include "partials/refs.html" %}
+</article>
+{% endblock %}

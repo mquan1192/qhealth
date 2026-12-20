@@ -1,0 +1,186 @@
+# Thuốc kê đơn: bệnh mạn tính hay gặp ở người lớn tuổi, kháng sinh, corticoid.
+# Chỉ để hiểu thuốc người thân đang dùng. Không ghi liều; không tự bắt đầu, ngừng hay đổi thuốc.
+
+[[medicine]]
+slug = "amlodipin"
+name = "Amlodipin"
+name_en = "Amlodipine"
+aliases = ["amlodipine", "Norvasc", "thuốc huyết áp"]
+group = "Bệnh mạn tính (tham khảo)"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Thuốc chẹn kênh canxi, làm giãn mạch máu để tim đỡ phải gắng sức. Dùng cho tăng huyết áp và một số loại đau thắt ngực. Trang này chỉ giúp bạn hiểu thuốc; việc dùng, ngừng hay đổi thuốc do bác sĩ quyết định."
+uses = [
+  "Tăng huyết áp.",
+  "Một số loại đau thắt ngực và bệnh mạch vành: dùng đều đặn giúp kiểm soát cơn đau, nhưng không cắt được cơn đau đang xảy ra.",
+]
+warnings = [
+  "Tác dụng phụ hay gặp: phù tay, chân, mắt cá; chóng mặt; buồn ngủ; mệt; buồn nôn; đau bụng; đỏ bừng mặt.",
+  "Đau ngực nhiều hơn hoặc thường hơn, tim đập nhanh hoặc không đều, ngất: đi khám ngay.",
+  "Bác sĩ thường khuyên ăn ít muối, ít chất béo, giữ cân nặng hợp lý, vận động khoảng 30 phút hầu hết các ngày, không hút thuốc, uống rượu điều độ, và đo huyết áp định kỳ.",
+]
+avoid = [
+  "Người bị suy tim, bệnh tim hoặc bệnh gan: báo bác sĩ.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ.",
+]
+interactions = [
+  "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng vì có thể cần chỉnh liều.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-amlodipine", "th-tt12-2025"]
+
+[[medicine]]
+slug = "metformin"
+name = "Metformin"
+name_en = "Metformin"
+aliases = ["metformin hydrochloride", "Glucophage", "thuốc tiểu đường"]
+group = "Bệnh mạn tính (tham khảo)"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Thuốc nhóm biguanid điều trị tiểu đường típ 2: giảm lượng đường gan tạo ra và giúp cơ thể đáp ứng insulin tốt hơn. Không dùng cho tiểu đường típ 1. Trang này chỉ giúp bạn hiểu thuốc."
+uses = [
+  "Hạ đường huyết ở người tiểu đường típ 2, cùng với ăn uống và vận động hợp lý.",
+]
+warnings = [
+  "Nhiễm toan lactic: biến chứng hiếm nhưng nguy hiểm. Mệt lả, buồn nôn, nôn, đau bụng, tim đập nhanh hoặc chậm, khó thở, chóng mặt, đau cơ, người lạnh: ngừng thuốc và gọi bác sĩ ngay.",
+  "Trước khi chụp X-quang hoặc chụp chiếu có tiêm thuốc cản quang, trước phẫu thuật hay nhổ răng: báo bác sĩ là đang dùng metformin.",
+  "Uống rượu thường xuyên hoặc uống nhiều một lúc làm tăng nguy cơ nhiễm toan lactic và hạ đường huyết.",
+  "Dùng lâu có thể làm giảm vitamin B12 trong máu.",
+]
+avoid = [
+  "Người bị bệnh thận: bác sĩ thường không cho dùng; cần xét nghiệm chức năng thận trước và trong khi dùng.",
+  "Người trên 65 tuổi, người từng nhồi máu cơ tim, đột quỵ, nhiễm toan ceton, bệnh tim, bệnh gan, nhiễm trùng nặng, tiêu chảy, nôn hoặc sốt nặng: báo bác sĩ.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ.",
+]
+interactions = [
+  "Một số thuốc làm tăng nguy cơ nhiễm toan lactic: báo bác sĩ, dược sĩ mọi thuốc đang dùng.",
+  "Rượu.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-metformin", "th-ods-b12", "th-tt12-2025"]
+
+[[medicine]]
+slug = "atorvastatin"
+name = "Atorvastatin"
+name_en = "Atorvastatin"
+aliases = ["Lipitor", "statin", "thuốc mỡ máu"]
+group = "Bệnh mạn tính (tham khảo)"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Thuốc nhóm statin, làm giảm lượng cholesterol cơ thể tự tạo ra. Giúp giảm nguy cơ nhồi máu cơ tim và đột quỵ. Trang này chỉ giúp bạn hiểu thuốc."
+uses = [
+  "Giảm cholesterol máu.",
+  "Giảm nguy cơ nhồi máu cơ tim và đột quỵ ở người có nguy cơ.",
+]
+warnings = [
+  "Đau, mỏi hoặc yếu cơ, nhất là kèm sốt hoặc mệt như cúm: báo bác sĩ ngay.",
+  "Bác sĩ sẽ cho xét nghiệm chức năng gan; có thể ngừng thuốc nếu gan có vấn đề.",
+  "Có thể gây hại cho thai nhi: có thai thì ngừng thuốc và báo bác sĩ ngay. Không cho con bú khi đang dùng.",
+  "Vẫn cần ăn ít chất béo, ít cholesterol và vận động theo lời khuyên của bác sĩ.",
+]
+avoid = [
+  "Người bị bệnh gan hoặc xét nghiệm gợi ý bệnh gan: bác sĩ thường không cho dùng.",
+  "Phụ nữ có thai hoặc đang cho con bú.",
+  "Người từ 65 tuổi, uống trên 2 ly rượu mỗi ngày, từng bị bệnh cơ, có bệnh tuyến giáp, bệnh thận, động kinh, huyết áp thấp: báo bác sĩ.",
+]
+interactions = [
+  "Bưởi chùm (grapefruit) và nước ép bưởi chùm: hỏi bác sĩ.",
+  "Cimetidin, niacin (vitamin B3) liều cao: không tự dùng thêm khi chưa hỏi bác sĩ.",
+  "Vitamin D liều cao có thể làm statin kém tác dụng.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-atorvastatin", "th-ods-vitd", "th-tt12-2025"]
+
+[[medicine]]
+slug = "losartan"
+name = "Losartan"
+name_en = "Losartan"
+aliases = ["Cozaar", "thuốc chẹn thụ thể angiotensin", "ARB"]
+group = "Bệnh mạn tính (tham khảo)"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Thuốc chẹn thụ thể angiotensin II, làm mạch máu bớt co lại. Dùng cho tăng huyết áp và bệnh thận ở người tiểu đường típ 2 có tăng huyết áp. Không được dùng khi có thai. Trang này chỉ giúp bạn hiểu thuốc."
+uses = [
+  "Tăng huyết áp.",
+  "Bệnh thận ở người tiểu đường típ 2 có tăng huyết áp.",
+  "Giảm nguy cơ đột quỵ ở một số người tăng huyết áp có dày thất trái.",
+]
+warnings = [
+  "Dùng trong 6 tháng cuối thai kỳ có thể gây tử vong hoặc tổn thương nặng cho thai nhi. Có thai thì ngừng thuốc và báo bác sĩ ngay.",
+  "Có thể chóng mặt, choáng khi đứng dậy nhanh, nhất là những ngày đầu. Nôn, tiêu chảy, uống ít nước, ra nhiều mồ hôi cũng làm tụt huyết áp.",
+]
+avoid = [
+  "Phụ nữ có thai.",
+  "Người tiểu đường đang dùng aliskiren: bác sĩ thường không cho dùng cùng.",
+  "Người bị suy tim, bệnh thận, bệnh gan: báo bác sĩ.",
+]
+interactions = [
+  "Viên bổ sung kali và muối ăn thay thế có chứa kali: không dùng nếu bác sĩ không đồng ý.",
+  "Aspirin và thuốc chống viêm không steroid như ibuprofen, naproxen.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-losartan", "th-tt12-2025"]
+
+[[medicine]]
+slug = "amoxicilin"
+name = "Amoxicilin"
+name_en = "Amoxicillin"
+aliases = ["amoxicillin", "amoxycilin", "kháng sinh"]
+group = "Kháng sinh"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Kháng sinh nhóm penicilin, diệt vi khuẩn. Không tự mua, không tự dùng kháng sinh: Bộ Y tế khuyến cáo chỉ dùng kháng sinh theo đơn của nhân viên y tế được phép kê đơn. Kháng sinh không có tác dụng với cảm lạnh, cúm và các bệnh do virus; dùng sai làm vi khuẩn kháng thuốc."
+uses = [
+  "Theo đơn bác sĩ: nhiễm khuẩn như viêm phổi, nhiễm khuẩn da, nhiễm khuẩn đường tiết niệu.",
+  "Theo đơn bác sĩ: phối hợp thuốc khác để diệt vi khuẩn H. pylori ở dạ dày.",
+]
+warnings = [
+  "Kháng sinh không chữa được cảm lạnh, cúm hay bệnh do virus khác.",
+  "Dùng kháng sinh khi không cần làm tăng nguy cơ bị nhiễm khuẩn kháng thuốc về sau.",
+  "Dùng đúng và đủ đợt theo đơn, kể cả khi đã thấy khoẻ; ngừng sớm hoặc bỏ liều có thể làm nhiễm khuẩn chưa được trị hết và vi khuẩn kháng thuốc.",
+  "Không bao giờ chia sẻ kháng sinh cho người khác hay dùng kháng sinh còn thừa.",
+  "Ngừng thuốc và đi khám ngay khi nổi mẩn, mày đay, phồng rộp hoặc bong da, khó thở, khó nuốt, sưng mặt họng.",
+  "Tiêu chảy nặng, có khi xuất hiện đến 2 tháng hoặc lâu hơn sau đợt thuốc: báo bác sĩ.",
+]
+avoid = [
+  "Người từng dị ứng với thuốc này hoặc thuốc khác: báo bác sĩ triệu chứng dị ứng đã gặp.",
+  "Người bị bạch cầu đơn nhân nhiễm khuẩn (mononucleosis), bệnh thận, bệnh gan, hen, mày đay: báo bác sĩ.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ.",
+]
+interactions = [
+  "Thuốc tránh thai nội tiết có thể kém tác dụng: dùng thêm biện pháp tránh thai khác.",
+  "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe, thảo dược đang dùng.",
+]
+cabinet = false
+refs = ["th-byt-amr-2025", "th-who-vn-amr-2023", "th-tt07-2017", "th-mp-amoxicillin", "th-tt12-2025"]
+
+[[medicine]]
+slug = "prednisolon"
+name = "Prednisolon"
+name_en = "Prednisolone"
+aliases = ["prednisolone", "corticoid", "corticosteroid"]
+group = "Corticoid"
+status = "rx"
+status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+summary = "Corticoid dạng uống: giảm sưng viêm và thay đổi cách hệ miễn dịch hoạt động. Dùng cho nhiều bệnh theo chỉ định của bác sĩ. Không tự mua, tự dùng corticoid, và không tự ngừng đột ngột khi đang dùng."
+uses = [
+  "Theo đơn bác sĩ: dị ứng nặng, một số bệnh khớp, bệnh da, mắt, phổi, thận, tiêu hoá, máu, thần kinh và một số tình trạng khác.",
+]
+warnings = [
+  "Không ngừng thuốc đột ngột: có thể gây mệt lả, yếu, buồn nôn, sụt cân. Bác sĩ sẽ giảm dần.",
+  "Làm giảm sức chống nhiễm trùng và che lấp triệu chứng nhiễm trùng. Báo bác sĩ nếu tiếp xúc người bị thuỷ đậu hoặc sởi.",
+  "Không tiêm vắc xin khi chưa hỏi bác sĩ.",
+  "Có thể làm tăng đường huyết, tăng nguy cơ loãng xương, làm chậm lớn ở trẻ em.",
+  "Có thể gây thay đổi tâm trạng nặng, trầm cảm; có vấn đề về mắt hoặc nhìn mờ thì báo bác sĩ.",
+]
+avoid = [
+  "Người bị nhiễm nấm (trừ nấm da, móng), nhiễm trùng mắt, đục thuỷ tinh thể, glôcôm: báo bác sĩ.",
+  "Người bị tiểu đường, tăng huyết áp, suy tim, loãng xương, lao, loét dạ dày, bệnh gan, thận, tuyến giáp, trầm cảm: báo bác sĩ.",
+  "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ.",
+]
+interactions = [
+  "Aspirin và thuốc chống viêm không steroid như ibuprofen, naproxen: không tự dùng thêm.",
+  "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe đang dùng.",
+]
+cabinet = false
+refs = ["th-tt07-2017", "th-mp-prednisolone", "th-tt12-2025"]

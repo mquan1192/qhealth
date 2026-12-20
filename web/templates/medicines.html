@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head t-med">
+  <p class="eyebrow">Thuốc</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+<p class="callout warn"><strong>QHealth không ghi liều dùng.</strong> Liều phụ thuộc tuổi, cân nặng, bệnh kèm theo và dạng thuốc: hãy làm theo chỉ định của bác sĩ, dược sĩ và tờ hướng dẫn sử dụng trong hộp thuốc.</p>
+<p class="callout">Nhãn “kê đơn / không kê đơn” trên QHealth dựa trên danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Danh mục này đã hết hiệu lực từ 01/07/2025; nay mỗi sản phẩm được xếp loại khi đăng ký, nên cùng một hoạt chất có thể khác nhau giữa các sản phẩm. Hãy xem nhãn hộp thuốc hoặc hỏi dược sĩ.</p>
+{% for (g, list) in groups %}
+<section class="block" aria-labelledby="mg-{{ loop.index }}">
+  <h2 id="mg-{{ loop.index }}">{{ g }}</h2>
+  <ul class="cards">
+  {% for m in list %}
+    <li><a class="card" href="/thuoc/{{ m.slug }}"><span class="card-title">{{ m.name }}</span><span class="badge rx-{{ m.status.key() }}">{{ m.status.label() }}</span><span class="card-sub">{{ m.summary }}</span></a></li>
+  {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="empty">Chưa có dữ liệu thuốc.</p>
+{% endfor %}
+{% endblock %}

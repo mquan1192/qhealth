@@ -1,0 +1,417 @@
+# Nguồn cho các giai đoạn tuổi (life-stages.toml) và các hướng dẫn trong content/guides/.
+# Sources for life stages and guides. Ids start with `yt-`.
+
+# --- Văn bản pháp luật Việt Nam ---
+
+[[source]]
+id = "yt-luat-phong-benh-2025"
+title = "Luật Phòng bệnh số 114/2025/QH15"
+publisher = "Quốc hội"
+url = "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat114-2025.pdf"
+date = "2025-12-10"
+accessed = "2026-12-19"
+kind = "law"
+note = "Hiệu lực từ 01/07/2026 (Điều 45). Điều 27: khám sức khỏe định kỳ hoặc khám sàng lọc miễn phí ít nhất mỗi năm một lần. Điều 44: bảo hiểm y tế chi trả 100% chi phí khám này. Điều 34–37: dinh dưỡng trong phòng bệnh."
+
+[[source]]
+id = "yt-tt52-2025-tiem-chung"
+title = "Thông tư 52/2025/TT-BYT quy định phạm vi và đối tượng phải sử dụng vắc xin, sinh phẩm y tế bắt buộc (lịch tiêm chủng mở rộng)"
+publisher = "Bộ Y tế"
+url = "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-52-2025-TT-BYT-pham-vi-phai-su-dung-vac-xin-sinh-pham-y-te-bat-buoc-687438.aspx"
+date = "2025-12-31"
+accessed = "2026-12-19"
+kind = "law"
+note = "Hiệu lực 15/02/2026, thay Thông tư 10/2024/TT-BYT. Bị Thông tư 13/2026/TT-BYT thay thế từ 01/07/2026. Lịch theo tuổi trong văn bản này là mốc tham chiếu cho đến khi Cục Phòng bệnh công bố hướng dẫn chuyên môn mới."
+
+[[source]]
+id = "yt-tt13-2026-tiem-chung"
+title = "Thông tư 13/2026/TT-BYT quy định về hoạt động tiêm chủng"
+publisher = "Bộ Y tế"
+url = "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-13-2026-TT-BYT-hoat-dong-tiem-chung-705873.aspx?tab=4"
+date = "2026-05-16"
+accessed = "2026-12-19"
+kind = "law"
+note = "Hiệu lực 01/07/2026; thay Thông tư 52/2025/TT-BYT và một số thông tư cũ. Danh mục bệnh tiêm chủng mở rộng bắt buộc gồm cả tiêu chảy do Rota, phế cầu, HPV. Lịch tiêm theo hướng dẫn chuyên môn của Cục Phòng bệnh (chưa đọc được)."
+
+[[source]]
+id = "yt-tt12-2026-sang-loc-bam-sinh"
+title = "Thông tư quy định Danh mục bệnh bẩm sinh cần sàng lọc trước sinh và sơ sinh (Thông tư 12/2026/TT-BYT)"
+publisher = "Bộ Y tế (bản đăng trên Thư Viện Pháp Luật)"
+url = "https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-12-2026-TT-BYT-Danh-muc-benh-bam-sinh-can-sang-loc-truoc-sinh-va-so-sinh-705765.aspx"
+date = "2026-05-15"
+accessed = "2026-12-19"
+kind = "law"
+note = "Số hiệu 12/2026/TT-BYT và ngày ban hành 15/05/2026 theo bản trên Thư Viện Pháp Luật; bản đăng trên Cổng Thông tin điện tử Chính phủ (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) để trống số hiệu và ngày ký. Hiệu lực 01/07/2026 (Điều 4)."
+
+[[source]]
+id = "yt-tt35-2011-nguoi-cao-tuoi"
+title = "Thông tư 35/2011/TT-BYT hướng dẫn thực hiện chăm sóc sức khỏe người cao tuổi"
+publisher = "Bộ Y tế"
+url = "https://caselaw.vn/van-ban-phap-luat/267525-thong-tu-35-2011-tt-byt-huong-dan-cham-soc-suc-khoe-nguoi-cao-tuoi-do-bo-y-te-ban-hanh"
+date = "2011-10-15"
+accessed = "2026-12-19"
+kind = "law"
+note = "Điều 3: khám sức khỏe định kỳ người cao tuổi ít nhất một lần một năm. Hiệu lực pháp lý hiện nay sau các thay đổi 2025–2026 chưa được kiểm tra."
+
+[[source]]
+id = "yt-ttlt13-2016-y-te-truong-hoc"
+title = "Thông tư liên tịch 13/2016/TTLT-BYT-BGDĐT quy định về công tác y tế trường học (bản tiếng Anh)"
+publisher = "Bộ Y tế – Bộ Giáo dục và Đào tạo"
+url = "https://thuvienphapluat.vn/van-ban/EN/Giao-duc/Joint-Circular-13-2016-TTLT-BYT-BGDDT-regulations-healthcare-activities-in-schools/316290/tieng-anh.aspx"
+date = "2016-05-12"
+accessed = "2026-12-19"
+kind = "law"
+note = "Điều 9: kiểm tra sức khỏe đầu năm học; theo dõi thị lực, cong vẹo cột sống, bệnh răng miệng trong năm học."
+
+[[source]]
+id = "yt-qd5481-dai-thao-duong"
+title = "Quyết định 5481/QĐ-BYT về tài liệu chuyên môn Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2"
+publisher = "Bộ Y tế"
+url = "https://caselaw.vn/van-ban-phap-luat/369321-quyet-dinh-so-5481-qd-byt-ngay-30-12-2020-ve-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2-ban-hanh-boi-bo-truong-bo-y-te"
+date = "2020-12-30"
+accessed = "2026-12-19"
+kind = "law"
+note = "Mục 1.2: xét nghiệm cho người BMI ≥ 23 có thêm yếu tố nguy cơ và mọi người từ 45 tuổi; nếu bình thường, lặp lại trong vòng 1–3 năm."
+
+[[source]]
+id = "yt-qd3129-ung-thu-gan"
+title = "Quyết định 3129/QĐ-BYT, Hướng dẫn chẩn đoán và điều trị ung thư biểu mô tế bào gan"
+publisher = "Bộ Y tế (bản đăng lại trên vnras.com)"
+url = "https://vnras.com/huong-dan-chan-doan-va-dieu-tri-ung-thu-bieu-mo-te-bao-gan-theo-bo-y-te-quyet-dinh-so-3129-qd-byt-ngay-17-07-2020/"
+date = "2020-07-17"
+accessed = "2026-12-19"
+kind = "law"
+note = "Mục 3, tầm soát: người viêm gan B, C mạn hoặc xơ gan không do virus mỗi 6 tháng; xơ gan do virus B, C mỗi 3 tháng; siêu âm bụng kèm AFP, AFP-L3, PIVKA-II."
+
+[[source]]
+id = "yt-qd02-chien-luoc-dinh-duong"
+title = "Quyết định 02/QĐ-TTg phê duyệt Chiến lược quốc gia về dinh dưỡng giai đoạn 2021–2030 và tầm nhìn đến năm 2045 (bản tiếng Anh)"
+publisher = "Thủ tướng Chính phủ"
+url = "https://hethongphapluat.com/decision-no-02-qd-ttg-dated-january-5-2022-on-approving-the-national-nutrition-strategy-for-the-2021-2030-period-with-a-vision-toward-2045.html"
+date = "2022-01-05"
+accessed = "2026-12-19"
+kind = "law"
+
+[[source]]
+id = "yt-luat-giao-thong-tre-em"
+title = "Thời điểm áp dụng quy định trẻ em dưới 10 tuổi không được ngồi cùng hàng ghế tài xế (trích Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15)"
+publisher = "LuatVietnam"
+url = "https://luatvietnam.vn/tin-van-ban-moi/thoi-diem-ap-dung-quy-dinh-tre-em-duoi-10-tuoi-khong-duoc-ngoi-cung-hang-ghe-tai-xe-186-98633-article.html"
+date = "không ghi ngày"
+accessed = "2026-12-19"
+kind = "news"
+note = "Trích khoản 3 Điều 10 Luật 36/2024/QH15: trẻ dưới 10 tuổi và cao dưới 1,35 m; áp dụng từ 01/01/2026."
+
+[[source]]
+id = "yt-oto-tre-em-nhan-dan"
+title = "Đầu năm 2026, ô tô cá nhân phải có thiết bị an toàn khi chở trẻ em"
+publisher = "Báo Nhân Dân"
+url = "https://nhandan.vn/dau-nam-2026-o-to-ca-nhan-phai-co-thiet-bi-an-toan-khi-cho-tre-em-post845140.html"
+date = "2024-11-15"
+accessed = "2026-12-19"
+kind = "news"
+
+# --- Hướng dẫn của Bộ Y tế, Viện Dinh dưỡng ---
+
+[[source]]
+id = "yt-rni-2016"
+title = "Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam (Bảng 6 năng lượng, Bảng 8 protein)"
+publisher = "Bộ Y tế – Viện Dinh dưỡng, Nhà xuất bản Y học"
+url = "https://tranbinhduong.com/wp-content/uploads/2024/09/NIN_Vietamese-RDAs-2016.pdf"
+date = "2016"
+accessed = "2026-12-19"
+kind = "official"
+note = "Ban hành kèm Quyết định 2615/QĐ-BYT ngày 16/6/2016. Bản PDF do bên thứ ba đăng lại; số liệu đã đối chiếu với bản thứ hai (yt-rni-2016-ban-2)."
+
+[[source]]
+id = "yt-rni-2016-ban-2"
+title = "Nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam (bản PDF thứ hai)"
+publisher = "Bộ Y tế – Viện Dinh dưỡng, Nhà xuất bản Y học"
+url = "https://file.hstatic.net/200000713511/file/nhu-cau-dinh-duong-khuyen-nghi-cho-nguoi-viet-nam-bo-y-te-2016_1351b03467f74a40a14580ae822b6e1c.pdf"
+date = "2016"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-10-loi-khuyen-vdd"
+title = "Ten Recommendations for Proper Nutrition toward 2030 (10 lời khuyên dinh dưỡng hợp lý đến năm 2030)"
+publisher = "Viện Dinh dưỡng Quốc gia"
+url = "https://viendinhduong.vn/en/professional-activities/nutritional-tips/67e957976cff2a3640091f85"
+date = "2025-03-30"
+accessed = "2026-12-19"
+kind = "official"
+note = "Ban hành kèm Quyết định 3594/QĐ-BYT ngày 29/11/2024."
+
+[[source]]
+id = "yt-10-loi-khuyen-dbnd"
+title = "Bộ Y tế đưa ra 10 lời khuyên dinh dưỡng hợp lý đến năm 2030"
+publisher = "Báo Đại biểu Nhân dân"
+url = "https://daibieunhandan.vn/bo-y-te-dua-ra-10-loi-khuyen-dinh-duong-hop-ly-den-nam-2030-10353975.html"
+date = "2024-12-07"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "yt-10-loi-khuyen-nnmt"
+title = "Bộ Y tế đưa ra mười lời khuyên dinh dưỡng hợp lý đến năm 2030"
+publisher = "Báo Nông nghiệp và Môi trường"
+url = "https://nongnghiepmoitruong.vn/bo-y-te-dua-ra-muoi-loi-khuyen-dinh-duong-hop-ly-den-nam-2030-d411566.html"
+date = "không ghi ngày trong bản đọc"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "yt-thap-dd-vdd"
+title = "Các tháp dinh dưỡng hợp lý cho người Việt Nam, phiên bản tiếng Anh (NIN-VN-01 đến NIN-VN-06)"
+publisher = "Viện Dinh dưỡng Quốc gia"
+url = "https://viendinhduong.vn/storage/app/uploads/public/FileUpload/Files/Cac Thap DD hop ly cho nguoi VN-phien ban Tieng Anh.pdf"
+date = "bộ tháp giai đoạn 2016–2020"
+accessed = "2026-12-19"
+kind = "official"
+note = "Lớp văn bản của PDF bị xáo trộn; chỉ dùng các con số gắn rõ với nhóm thực phẩm."
+
+[[source]]
+id = "yt-thap-dd-tam-anh"
+title = "Tháp dinh dưỡng (quy đổi đơn vị, trích tài liệu của Viện Dinh dưỡng)"
+publisher = "Bệnh viện Đa khoa Tâm Anh"
+url = "https://tamanhhospital.vn/thap-dinh-duong/"
+date = "2025-05-23"
+accessed = "2026-12-19"
+kind = "reference"
+note = "Nguồn thứ cấp; chỉ dùng cho định nghĩa đơn vị ăn, có đối chiếu với tháp của Viện Dinh dưỡng."
+
+[[source]]
+id = "yt-thap-dd-vinmec"
+title = "Tháp dinh dưỡng cho người trưởng thành tại Việt Nam"
+publisher = "Vinmec"
+url = "https://www.vinmec.com/vie/bai-viet/thap-dinh-duong-cho-nguoi-truong-thanh-tai-viet-nam-vi"
+date = "2024-07-22"
+accessed = "2026-12-19"
+kind = "reference"
+note = "Nguồn thứ cấp; chỉ dùng cho lượng nước 8–12 đơn vị (200 ml)."
+
+[[source]]
+id = "yt-covid-dinh-duong-2021"
+title = "Hướng dẫn chế độ dinh dưỡng cho người nhiễm COVID-19 tại nhà"
+publisher = "Bộ Y tế (bản lưu trên hệ thống văn bản tỉnh Hà Tĩnh)"
+url = "https://hscvth.hatinh.gov.vn/thachha/vbdh.nsf/692EF5C3C01D512D47258797003697FA/$file/2518-Huong-dan-che-do-dinh-duong-tai-nha-F0-865.pdf"
+date = "2021-08"
+accessed = "2026-12-19"
+kind = "official"
+note = "Phụ lục của một quyết định; số quyết định để trống trong bản đọc. Chủ biên: Cục Quản lý Khám, chữa bệnh."
+
+[[source]]
+id = "yt-kham-dinh-ky-2026"
+title = "Bộ Y tế ban hành danh mục khám sức khỏe định kỳ miễn phí toàn dân"
+publisher = "Báo Tiền Phong"
+url = "https://tienphong.vn/bo-y-te-ban-hanh-danh-muc-kham-suc-khoe-dinh-ky-mien-phi-toan-dan-post1842784.tpo"
+date = "2026-05-12"
+accessed = "2026-12-19"
+kind = "news"
+note = "Đưa tin công văn của Bộ Y tế ngày 12/5/2026; công văn chưa đọc trực tiếp."
+
+[[source]]
+id = "yt-qd1675-tre-duoi-6"
+title = "Bộ Y tế: Trẻ dưới 6 tuổi phải khám sức khỏe định kỳ ít nhất một lần mỗi năm (Quyết định 1675/QĐ-BYT)"
+publisher = "Báo Nhân Dân"
+url = "https://nhandan.vn/bo-y-te-tre-duoi-6-tuoi-phai-kham-suc-khoe-dinh-ky-it-nhat-mot-lan-moi-nam-post968969.html"
+date = "2026-06-13"
+accessed = "2026-12-19"
+kind = "news"
+note = "Quyết định 1675/QĐ-BYT ngày 10/6/2026 thay Quyết định 1284/QĐ-BYT ngày 7/5/2026."
+
+[[source]]
+id = "yt-quy-trinh-sang-loc-vu-2026"
+title = "Bộ Y tế hướng dẫn quy trình khám sàng lọc ung thư vú tại tuyến xã"
+publisher = "VOV"
+url = "https://vov.vn/xa-hoi/bo-y-te-huong-dan-quy-trinh-kham-sang-loc-ung-thu-vu-tai-tuyen-xa-post1322352.vov"
+date = "2026-08-08"
+accessed = "2026-12-19"
+kind = "news"
+note = "Số hiệu văn bản của Bộ Y tế không có trong bài."
+
+[[source]]
+id = "yt-cam-nang-van-dong-2026"
+title = "Bộ Y tế khuyến nghị thời lượng vận động phù hợp cho từng nhóm tuổi (Cẩm nang hướng dẫn hoạt động thể lực nâng cao sức khỏe cho cộng đồng)"
+publisher = "Báo Pháp Luật Việt Nam"
+url = "https://baophapluat.vn/bo-y-te-khuyen-nghi-thoi-luong-van-dong-phu-hop-cho-tung-nhom-tuoi.html"
+date = "2026-07-31"
+accessed = "2026-12-19"
+kind = "news"
+note = "Cẩm nang của Cục Phòng bệnh; số và ngày văn bản chưa xác minh."
+
+[[source]]
+id = "yt-ha-noi-sang-loc-2026"
+title = "Hà Nội hướng dẫn khám sàng lọc miễn phí 12 nhóm bệnh phổ biến cho người dân"
+publisher = "VnEconomy"
+url = "https://vneconomy.vn/ha-noi-huong-dan-kham-sang-loc-mien-phi-12-nhom-benh-pho-bien-cho-nguoi-dan.htm"
+date = "2026-06-11"
+accessed = "2026-12-19"
+kind = "news"
+note = "Chương trình của Hà Nội, không phải quy định toàn quốc."
+
+[[source]]
+id = "yt-tt34-2026-viem-gan"
+title = "Ai được xét nghiệm sàng lọc viêm gan B, C (Thông tư 34 của Bộ Y tế, 2026)"
+publisher = "Znews"
+url = "https://znews.vn/ai-duoc-xet-nghiem-sang-loc-viem-gan-b-c-post1682164.html"
+date = "2026-09-11"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "yt-hpv-bat-buoc-2026"
+title = "Chính thức đưa HPV vào danh mục tiêm chủng bắt buộc từ 1/7/2026"
+publisher = "Cổng Thông tin điện tử tỉnh Hà Tĩnh"
+url = "https://hatinh.gov.vn/vi/bai-viet/chinh-thuc-ua-hpv-vao-danh-muc-tiem-chung-bat-buoc-tu-172026"
+date = "2026-05-20"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-ke-hoach-tcmr-2026-2028"
+title = "Kế hoạch tiêm vaccine phế cầu và HPV trong tiêm chủng mở rộng (Quyết định 2780/QĐ-BYT)"
+publisher = "Báo Lào Cai"
+url = "https://baolaocai.vn/ke-hoach-tiem-vaccine-phe-cau-va-hpv-trong-tiem-chung-mo-rong-post886855.html"
+date = "2025-11-15"
+accessed = "2026-12-19"
+kind = "news"
+
+[[source]]
+id = "yt-tu-du-co-tu-cung"
+title = "Tầm soát ung thư cổ tử cung (phác đồ, dẫn tài liệu của Bộ Y tế 2016–2017)"
+publisher = "Bệnh viện Từ Dũ"
+url = "https://tudu.com.vn/attachment.aspx?id=26432"
+date = "không ghi ngày"
+accessed = "2026-12-19"
+kind = "reference"
+
+# --- WHO ---
+
+[[source]]
+id = "yt-who-van-dong-2020"
+title = "World Health Organization 2020 guidelines on physical activity and sedentary behaviour"
+publisher = "WHO / British Journal of Sports Medicine"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/"
+date = "2020-11"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-tre-duoi-5-2019"
+title = "To grow up healthy, children need to sit less and play more"
+publisher = "WHO"
+url = "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+date = "2019-04-24"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-che-do-an"
+title = "Healthy diet (fact sheet)"
+publisher = "WHO"
+url = "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+date = "2026-01-26"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-hpv"
+title = "Human papillomavirus and cancer (fact sheet)"
+publisher = "WHO"
+url = "https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer"
+date = "2024-03-05"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-viem-gan-b"
+title = "Hepatitis B (fact sheet)"
+publisher = "WHO"
+url = "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+date = "2026-12-11"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-cum"
+title = "Influenza (seasonal) (fact sheet)"
+publisher = "WHO"
+url = "https://who.int/en/news-room/fact-sheets/detail/influenza-(seasonal)"
+date = "2025-02-28"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-rang-mieng"
+title = "Oral health (fact sheet)"
+publisher = "WHO"
+url = "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+date = "2025-03-17"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-thinh-luc"
+title = "Deafness and hearing loss (fact sheet)"
+publisher = "WHO"
+url = "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+date = "2026-03-03"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-who-kham-thai-2016"
+title = "New guidelines on antenatal care for a positive pregnancy experience"
+publisher = "WHO"
+url = "https://www.who.int/news/item/07-11-2016-new-guidelines-on-antenatal-care-for-a-positive-pregnancy-experience"
+date = "2016-11-07"
+accessed = "2026-12-19"
+kind = "official"
+
+# --- Tổ chức chuyên môn nước ngoài (dùng khi Việt Nam chưa có quy định) ---
+
+[[source]]
+id = "yt-uspstf-ab"
+title = "USPSTF A and B Recommendations"
+publisher = "U.S. Preventive Services Task Force"
+url = "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+date = "nhiều năm, từ 2017 đến 2025 tùy khuyến nghị"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-uspstf-dai-trang"
+title = "Colorectal Cancer: Screening (Final Recommendation Statement)"
+publisher = "U.S. Preventive Services Task Force"
+url = "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening?ds=1"
+date = "2021-05-18"
+accessed = "2026-12-19"
+kind = "official"
+
+[[source]]
+id = "yt-aasm-tre-em-2016"
+title = "Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine"
+publisher = "American Academy of Sleep Medicine, Journal of Clinical Sleep Medicine"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308"
+date = "2016-06-15"
+accessed = "2026-12-19"
+kind = "research"
+
+[[source]]
+id = "yt-aasm-nguoi-lon-2015"
+title = "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the AASM and Sleep Research Society"
+publisher = "American Academy of Sleep Medicine – Sleep Research Society, tạp chí Sleep"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/"
+date = "2015-06-01"
+accessed = "2026-12-19"
+kind = "research"
+
+[[source]]
+id = "yt-aao-kham-mat"
+title = "Frequency of Ocular Examinations (clinical statement)"
+publisher = "American Academy of Ophthalmology"
+url = "https://www.aao.org/clinical-statement/frequency-of-ocular-examinations"
+date = "2015-02"
+accessed = "2026-12-19"
+kind = "reference"

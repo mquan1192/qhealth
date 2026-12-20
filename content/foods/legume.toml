@@ -1,0 +1,136 @@
+# Thực phẩm, nhóm legume. Số liệu trên 100 g phần ăn được, từ USDA SR28 (xem content/sources/foods.toml).
+
+[[food]]
+slug = "dau-phu"
+name = "Đậu phụ"
+name_en = "Tofu, regular"
+aliases = ["đậu hũ", "tàu hũ"]
+group = "legume"
+summary = "Đậu phụ là nguồn đạm thực vật, ít béo bão hòa và giàu canxi khi làm bằng thạch cao (calci sulfat)."
+notes = [
+  "Bản ghi là đậu phụ mềm làm đông bằng calci sulfat.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16427"]
+[food.per_100g]
+nang-luong = 76.0
+protein = 8.08
+lipid = 4.78
+glucid = 1.87
+chat-xo = 0.3
+duong = 0.62
+canxi = 350.0
+sat = 5.36
+magie = 30.0
+kali = 121.0
+natri = 7.0
+kem = 0.8
+vitamin-c = 0.1
+vitamin-b9 = 15.0
+vitamin-b12 = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.69
+cholesterol = 0.0
+nuoc = 84.55
+
+[[food]]
+slug = "dau-xanh"
+name = "Đậu xanh (hạt khô)"
+name_en = "Mung beans, raw"
+aliases = ["đỗ xanh"]
+group = "legume"
+summary = "Đậu xanh cho đạm thực vật, chất xơ, kali và rất nhiều folate."
+notes = [
+  "Số liệu cho hạt khô chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16080"]
+[food.per_100g]
+nang-luong = 347.0
+protein = 23.86
+lipid = 1.15
+glucid = 62.62
+chat-xo = 16.3
+duong = 6.6
+canxi = 132.0
+sat = 6.74
+magie = 189.0
+kali = 1246.0
+natri = 15.0
+kem = 2.68
+vitamin-c = 4.8
+vitamin-b9 = 625.0
+vitamin-b12 = 0.0
+vitamin-a = 6.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.35
+cholesterol = 0.0
+nuoc = 9.05
+
+[[food]]
+slug = "dau-nanh"
+name = "Đậu nành (hạt khô)"
+name_en = "Soybeans, raw"
+aliases = ["đậu tương", "đỗ tương"]
+group = "legume"
+summary = "Đậu nành là hạt đậu nhiều đạm nhất, cũng giàu canxi, sắt, magie và kali."
+notes = [
+  "Số liệu cho hạt khô chưa nấu; sữa đậu nành và đậu phụ làm từ hạt này nhưng loãng hơn nhiều.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16108"]
+[food.per_100g]
+nang-luong = 446.0
+protein = 36.49
+lipid = 19.94
+glucid = 30.16
+chat-xo = 9.3
+duong = 7.33
+canxi = 277.0
+sat = 15.7
+magie = 280.0
+kali = 1797.0
+natri = 2.0
+kem = 4.89
+vitamin-c = 6.0
+vitamin-b9 = 375.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 2.88
+cholesterol = 0.0
+nuoc = 8.54
+
+[[food]]
+slug = "dau-den"
+name = "Đậu đen (hạt khô)"
+name_en = "Black beans, raw"
+aliases = ["đỗ đen"]
+group = "legume"
+summary = "Đậu đen cho đạm thực vật, nhiều chất xơ, kali và folate."
+notes = [
+  "Số liệu cho hạt khô chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16014"]
+[food.per_100g]
+nang-luong = 341.0
+protein = 21.6
+lipid = 1.42
+glucid = 62.36
+chat-xo = 15.5
+duong = 2.12
+canxi = 123.0
+sat = 5.02
+magie = 171.0
+kali = 1483.0
+natri = 5.0
+kem = 3.65
+vitamin-c = 0.0
+vitamin-b9 = 444.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.37
+cholesterol = 0.0
+nuoc = 11.02

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head t-age">
+  <p class="eyebrow">Theo độ tuổi</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+<ol class="timeline">
+{% for st in stages %}
+  <li class="tl-item">
+    <a class="tl-card" href="/theo-tuoi/{{ st.slug }}">
+      <span class="tl-age">{{ st.ages }}</span>
+      <span class="tl-title">{{ st.name }}</span>
+      <span class="tl-sub">{{ st.summary }}</span>
+      <span class="tl-count">{{ st.actions.len() }} việc nên làm</span>
+    </a>
+  </li>
+{% else %}
+  <li class="empty">Chưa có dữ liệu.</li>
+{% endfor %}
+</ol>
+{% endblock %}

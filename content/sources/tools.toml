@@ -1,0 +1,31 @@
+# Nguồn cho các công cụ (máy tính BMI). Ids start with `cc-`.
+
+[[source]]
+id = "cc-qd2892-beo-phi"
+title = "Quyết định 2892/QĐ-BYT về tài liệu chuyên môn Hướng dẫn chẩn đoán và điều trị bệnh béo phì"
+publisher = "Bộ Y tế (bản đăng của Sở Y tế Bắc Giang)"
+url = "https://syt.bacgiang.gov.vn/documents/21459/15142499/1666572239661_2892.pdf/da3f900e-0d12-4ac1-ad36-58a40b595bea"
+date = "2022-10-22"
+accessed = "2026-12-20"
+kind = "official"
+note = "Bảng 4.1, phân loại theo tiêu chuẩn WHO áp dụng cho người châu Á: dưới 18,5 thiếu cân; 18,5–22,9 bình thường; 23–24,9 thừa cân; 25–29,9 béo phì độ I; từ 30 béo phì độ II. Mục 4.2: béo phì dạng nam khi vòng bụng từ 90 cm ở nam, từ 80 cm ở nữ. Bản PDF để trống số và ngày; số 2892, ngày 22/10/2022 theo bản đăng trên hoatieu.vn."
+
+[[source]]
+id = "cc-who-bmi-5-19"
+title = "BMI-for-age (5-19 years), Growth reference data for 5-19 years"
+publisher = "WHO"
+url = "https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators/bmi-for-age"
+date = "2007"
+accessed = "2026-12-20"
+kind = "official"
+note = "Bảng và biểu đồ BMI theo tuổi, riêng cho nam và nữ, 5–19 tuổi. Ngưỡng: gầy dưới -2SD, thừa cân trên +1SD (tương đương BMI 25 ở tuổi 19). Bổ sung cho chuẩn tăng trưởng trẻ dưới 5 tuổi (WHO, 4/2006)."
+
+[[source]]
+id = "cc-who-child-growth"
+title = "Child growth standards"
+publisher = "WHO"
+url = "https://www.who.int/tools/child-growth-standards"
+date = "2006"
+accessed = "2026-12-20"
+kind = "official"
+note = "Chuẩn tăng trưởng trẻ từ 0 đến 5 tuổi (60 tháng), có BMI theo tuổi."
