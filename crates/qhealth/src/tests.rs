@@ -440,4 +440,3 @@ async fn bmi_computes_on_the_server() {
     assert_eq!(h.get(header::CACHE_CONTROL).unwrap(), "public, max-age=300");
     assert!(body.contains("2892/QĐ-BYT"));
 }
-
