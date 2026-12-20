@@ -91,6 +91,7 @@ async fn every_listed_page_renders() {
         "/bac-si",
         "/bo-y-te",
         "/nguon",
+        "/bmi",
         "/tim-kiem",
         "/tim-kiem?q=vitamin",
         "/don-thuoc",
@@ -408,3 +409,35 @@ fn https_origin_needs_secure_cookies() {
         Config::parse("public_origin = \"http://127.0.0.1:1\"\nsecure_cookies = false").is_ok()
     );
 }
+
+#[tokio::test]
+async fn bmi_computes_on_the_server() {
+    let f = fixture("bmi", false);
+    let (st, h, body) = get(&f.app, "/bmi?cao=165&nang=68").await;
+    assert_eq!(st, StatusCode::OK);
+    assert!(body.contains("Béo phì độ I"), "68 kg at 165 cm is BMI 25.0");
+    assert!(body.contains(">25<"), "value shown the Vietnamese way");
+    assert_eq!(h.get(header::CACHE_CONTROL).unwrap(), "private, no-store");
+
+    let (_, _, body) = get(&f.app, "/bmi?cao=170&nang=60").await;
+    assert!(body.contains("20,8") && body.contains("Bình thường"));
+
+    // Waist: 92 cm for a man is over the 90 cm line; for a woman 78 cm is not over 80.
+    let (_, _, body) = get(&f.app, "/bmi?cao=170&nang=60&gioi=nam&vong=92").await;
+    assert!(body.contains("data-bmi-waist>"), "waist warning shown");
+    let (_, _, body) = get(&f.app, "/bmi?cao=170&nang=60&gioi=nu&vong=78").await;
+    assert!(body.contains("data-bmi-waist hidden"));
+
+    // Mistakes are explained, not computed.
+    let (st, _, body) = get(&f.app, "/bmi?cao=1,65&nang=68").await;
+    assert_eq!(st, StatusCode::OK);
+    assert!(body.contains("Chiều cao cần trong khoảng"));
+    let (_, _, body) = get(&f.app, "/bmi?cao=abc&nang=%3Cscript%3E").await;
+    assert!(body.contains("bằng số") && !body.contains("<script>"));
+
+    // The blank form is cacheable and lists its sources.
+    let (_, h, body) = get(&f.app, "/bmi").await;
+    assert_eq!(h.get(header::CACHE_CONTROL).unwrap(), "public, max-age=300");
+    assert!(body.contains("2892/QĐ-BYT"));
+}
+

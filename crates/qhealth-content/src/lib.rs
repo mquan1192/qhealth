@@ -458,6 +458,22 @@ impl Library {
                 &g.meta.summary,
             );
         }
+        push(
+            "Công cụ",
+            "Tính chỉ số BMI",
+            &[
+                "bmi",
+                "béo phì",
+                "thừa cân",
+                "thiếu cân",
+                "cân nặng",
+                "chiều cao",
+                "vòng bụng",
+                "vòng eo",
+            ],
+            "/bmi".to_owned(),
+            "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng cho người châu Á.",
+        );
         for v in self.shown_videos() {
             let extra = strs(&v.tags);
             push(

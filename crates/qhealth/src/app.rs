@@ -49,6 +49,7 @@ pub fn router(state: Shared) -> Router {
         .route("/bac-si", get(pages::videos))
         .route("/bo-y-te", get(pages::moh))
         .route("/huong-dan/{slug}", get(pages::guide))
+        .route("/bmi", get(pages::bmi))
         .route("/nguon", get(pages::sources))
         .route("/tim-kiem", get(pages::search))
         .route("/api/search.json", get(pages::search_index))

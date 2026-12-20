@@ -2,11 +2,9 @@
 Updated: 2026-12-19 by Opus 5.5 (coordinator, high effort)
 Phase: P0 Foundation, in progress.
 
-## Owner decisions needed (batched)
-- (non-blocking) Host name: `health.qhome.cloud` assumed in the sample config.
-- (non-blocking) Vault access: also put `/don-thuoc` behind Cloudflare Access (operator side)? Recommendation: yes; the PIN guard alone already makes guessing impractical but strangers could lock the family out.
-- (non-blocking) Doctor channels: Dr. Trần Văn Phúc's channel is listed as "Ý kiến cá nhân bác sĩ" (his documented specialty is imaging; many videos are about supplement dosing). Keep, or remove?
-- (non-blocking) Language: Vietnamese only for now; English later (P2) or never?
+## Owner decisions
+- 2026-12-20 (answered): host `health.qhome.cloud`; Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
+- 2026-12-20 (pending): approve the Liquid Glass UI proposal (design canvas shared in the project thread) before it is applied.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -22,6 +20,8 @@ Phase: P0 Foundation, in progress.
 | T-009 | Channel allow-list and videos | T2 | Opus 5.5 | content/videos.toml, content/sources/videos.toml | done (10 titles, uploader not yet checked) |
 | T-010 | Content fact-check review (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-content.md | done: PASS WITH FIXES (0 blocker, 2 major, 6 minor, 6 nit), all fixed |
 | T-012 | UI audit: crawl of every page at 390/1440 light/dark, ui_lint, contrast | T2 | Opus 5.5 high | web/css/app.css | done |
+| T-013 | BMI calculator `/bmi` (server + live script, QĐ 2892/QĐ-BYT scale, waist rule) | T2 | Opus 5.5 high | crates/qhealth/src/bmi.rs, web/templates/bmi.html, content/sources/tools.toml | done |
+| T-014 | UI/UX proposal with Liquid Glass (q-design:web + q-design:liquid-glass, path A: CSS only) | T2 | Opus 5.5 high | design canvas (not in repo) | waiting for owner |
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
 
 ## Decisions and assumptions
@@ -33,3 +33,5 @@ Phase: P0 Foundation, in progress.
 | 2026-12-19 | Videos: click-to-load youtube-nocookie, no thumbnails | No third-party request before a click; CSP stays tight | Allow i.ytimg.com in img-src |
 | 2026-12-19 | Food data from USDA FoodData Central (public domain) where VN table is not openly licensed | RQ-01 § 3 | Switch per food when VN data licence is clarified |
 | 2026-12-19 | Vietnamese UI only in P0 | Family audience | Add Fluent like qdash |
+| 2026-12-20 | BMI on the adult scale of QĐ 2892/QĐ-BYT (WHO for Asians: 18,5 / 23 / 25 / 30), rounded to one decimal before banding; under 18 sent to WHO BMI-for-age | Owner request; Vietnamese official scale | Change `BANDS` in bmi.rs |
+| 2026-12-20 | Liquid Glass only on floating layers (header, mobile tab bar), solid fallback for reduced transparency | q-design:liquid-glass rules; readability | Drop the `.lg` class |

@@ -746,6 +746,145 @@ pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
     )
 }
 
+// ---------------------------------------------------------------- BMI
+
+#[derive(Deserialize)]
+pub struct BmiQuery {
+    #[serde(default)]
+    cao: String,
+    #[serde(default)]
+    nang: String,
+    #[serde(default)]
+    vong: String,
+    #[serde(default)]
+    gioi: String,
+}
+
+/// The computed result, when the form was sent with valid numbers.
+struct BmiResult {
+    value: String,
+    band: &'static crate::bmi::Band,
+    pos: String,
+    /// `Some(true)` when the waist is at or above the limit for the sex given.
+    waist_over: Option<bool>,
+    waist_limit: String,
+}
+
+#[derive(Template)]
+#[template(path = "bmi.html")]
+struct BmiPage<'a> {
+    page: Chrome<'a>,
+    cao: String,
+    nang: String,
+    vong: String,
+    gioi: String,
+    result: Option<BmiResult>,
+    error: &'static str,
+    bands: &'static [crate::bmi::Band],
+    bands_json: String,
+    waist_men: f64,
+    waist_women: f64,
+    refs: Vec<&'a Source>,
+}
+
+impl BmiPage<'_> {
+    /// Left edge and width of a band on the 0–100 scale drawing.
+    fn band_x(&self, i: &usize) -> String {
+        vn_dot(crate::bmi::position(self.bands[*i].from))
+    }
+    fn band_w(&self, i: &usize) -> String {
+        let start = crate::bmi::position(self.bands[*i].from);
+        let end = self
+            .bands
+            .get(*i + 1)
+            .map_or(100.0, |b| crate::bmi::position(b.from));
+        vn_dot(end - start)
+    }
+}
+
+/// A number for an SVG attribute (always a dot).
+fn vn_dot(v: f64) -> String {
+    format!("{v:.1}")
+}
+
+pub async fn bmi(
+    State(s): State<Shared>,
+    headers: HeaderMap,
+    Query(q): Query<BmiQuery>,
+) -> Response {
+    use crate::bmi;
+    let clip = |v: String| v.chars().take(8).collect::<String>();
+    let (cao, nang, vong) = (clip(q.cao), clip(q.nang), clip(q.vong));
+    let gioi = if q.gioi == "nam" || q.gioi == "nu" {
+        q.gioi
+    } else {
+        String::new()
+    };
+    let mut error = "";
+    let mut result = None;
+    if !cao.is_empty() || !nang.is_empty() {
+        match (bmi::parse(&cao), bmi::parse(&nang)) {
+            (Some(h), Some(w)) => match bmi::bmi(h, w) {
+                Ok(v) => {
+                    let limit = bmi::waist_limit(&gioi);
+                    let waist = bmi::parse(&vong)
+                        .filter(|v| (bmi::WAIST_CM.0..=bmi::WAIST_CM.1).contains(v));
+                    result = Some(BmiResult {
+                        value: vn_num(v),
+                        band: bmi::band(v),
+                        pos: vn_dot(bmi::position(v)),
+                        waist_over: limit.zip(waist).map(|(l, w)| w >= l),
+                        waist_limit: limit.map(vn_num).unwrap_or_default(),
+                    });
+                }
+                Err(e) => error = e,
+            },
+            _ => error = "Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số.",
+        }
+    }
+    let page = chrome(
+        &s,
+        &headers,
+        "Tính chỉ số BMI",
+        "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng Bộ Y tế dùng cho người châu Á.",
+        "bmi",
+        "/bmi",
+    );
+    let ids = [
+        "cc-qd2892-beo-phi".to_owned(),
+        "yt-qd5481-dai-thao-duong".to_owned(),
+        "cc-who-bmi-5-19".to_owned(),
+        "cc-who-child-growth".to_owned(),
+    ];
+    let refs = s.lib.sources_of(&ids);
+    let bands_json = serde_json::to_string(&bmi::BANDS).unwrap_or_default();
+    // A result depends on the query: keep it out of shared caches.
+    let cache = if result.is_some() || !error.is_empty() {
+        "private, no-store"
+    } else {
+        PAGE_CACHE
+    };
+    html(
+        StatusCode::OK,
+        BmiPage {
+            page,
+            cao,
+            nang,
+            vong,
+            gioi,
+            result,
+            error,
+            bands: &bmi::BANDS,
+            bands_json,
+            waist_men: bmi::WAIST_MEN,
+            waist_women: bmi::WAIST_WOMEN,
+            refs,
+        }
+        .render(),
+        cache,
+    )
+}
+
 // ---------------------------------------------------------------- search
 
 #[derive(Deserialize)]

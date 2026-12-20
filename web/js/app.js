@@ -1,7 +1,8 @@
 // QHealth page script. Every page works without it; this adds:
 // 1. instant search suggestions in the header,
 // 2. the theme toggle without a page reload,
-// 3. click-to-load YouTube videos (no request to YouTube before a click).
+// 3. click-to-load YouTube videos (no request to YouTube before a click),
+// 4. the BMI result while typing (same bands as the server, read from the page).
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
 
 const fold = (s) =>
@@ -123,6 +124,71 @@ function setupVideo(btn) {
   });
 }
 
+// ---------------------------------------------------------------- BMI
+// Mirrors crates/qhealth/src/bmi.rs; the bands come from the page, so the
+// thresholds live in one place. Numbers never leave the browser here.
+function setupBmi(box) {
+  const form = box.querySelector("form");
+  let bands;
+  try { bands = JSON.parse(box.dataset.bands); } catch { return; }
+  const lo = Number(box.dataset.scaleLo), hi = Number(box.dataset.scaleHi);
+  const $ = (sel) => box.querySelector(sel);
+  const out = {
+    error: $("[data-bmi-error]"), value: $("[data-bmi-value]"), band: $("[data-bmi-band]"),
+    marker: $("[data-bmi-marker]"), advice: $("[data-bmi-advice]"),
+    waist: $("[data-bmi-waist]"), waistLimit: $("[data-bmi-waist-limit]"),
+  };
+  const parse = (s) => {
+    const t = s.trim().replace(",", ".");
+    if (!t || t.length > 8 || !/^[0-9.]+$/.test(t)) return null;
+    const v = Number(t);
+    return Number.isFinite(v) ? v : null;
+  };
+  const vn = (v) => (Number.isInteger(v) ? String(v) : v.toFixed(1).replace(".", ","));
+  const show = (el, on) => { el.hidden = !on; };
+
+  const update = () => {
+    const h = parse(form.cao.value), w = parse(form.nang.value);
+    const empty = !form.cao.value.trim() || !form.nang.value.trim();
+    let err = "";
+    let b = null;
+    if (!empty) {
+      if (h === null || w === null) err = "Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số.";
+      else if (h < 100 || h > 230) err = "Chiều cao cần trong khoảng 100–230 cm.";
+      else if (w < 25 || w > 300) err = "Cân nặng cần trong khoảng 25–300 kg.";
+      else b = Math.round((w / ((h / 100) ** 2)) * 10) / 10;
+    }
+    out.error.textContent = err;
+    show(out.error, Boolean(err));
+    if (b === null) {
+      out.value.textContent = "–";
+      show(out.band, false);
+      out.marker.setAttribute("transform", "translate(-10 0)");
+      out.advice.textContent = "Nhập chiều cao và cân nặng để xem kết quả.";
+      show(out.waist, false);
+      return;
+    }
+    const band = [...bands].reverse().find((x) => b >= x.from) || bands[0];
+    out.value.textContent = vn(b);
+    out.band.textContent = band.label;
+    out.band.dataset.key = band.key;
+    show(out.band, true);
+    const pos = Math.round(((Math.min(hi, Math.max(lo, b)) - lo) / (hi - lo)) * 1000) / 10;
+    out.marker.setAttribute("transform", `translate(${pos} 0)`);
+    out.advice.textContent = band.advice;
+    const sex = form.querySelector("input[name=gioi]:checked")?.value;
+    const limit = sex === "nam" || sex === "nu" ? Number(box.dataset["waist" + (sex === "nam" ? "Nam" : "Nu")]) : null;
+    const waist = parse(form.vong.value);
+    const over = limit !== null && waist !== null && waist >= 40 && waist <= 200 && waist >= limit;
+    if (limit !== null) out.waistLimit.textContent = String(limit);
+    show(out.waist, over);
+  };
+
+  form.addEventListener("input", update);
+  form.addEventListener("submit", (e) => { e.preventDefault(); update(); });
+}
+
 document.querySelectorAll("form.search").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
+document.querySelectorAll("[data-bmi]").forEach(setupBmi);

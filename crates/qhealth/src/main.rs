@@ -17,6 +17,7 @@
 
 mod app;
 mod assets;
+mod bmi;
 mod cli;
 mod config;
 mod pages;
