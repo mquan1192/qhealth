@@ -167,6 +167,54 @@ pub struct Intake {
     pub r#ref: String,
 }
 
+impl Intake {
+    /// The sex this row is for, read from how `who` starts: `Nam 20–29 tuổi`
+    /// is for men; `Nữ …`, `Phụ nữ có thai` and `Bà mẹ cho con bú` are for
+    /// women. `Nam, nữ …` and every other group is for everyone.
+    pub fn sex(&self) -> Option<Sex> {
+        let w = self.who.as_str();
+        if w.starts_with("Nam ") {
+            Some(Sex::Nam)
+        } else if w.starts_with("Nữ ") || w.starts_with("Phụ nữ") || w.starts_with("Bà mẹ")
+        {
+            Some(Sex::Nu)
+        } else {
+            None
+        }
+    }
+}
+
+/// Who a recommendation is only for. Most are for everyone and carry none.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Sex {
+    Nam,
+    Nu,
+}
+
+impl Sex {
+    pub fn key(self) -> &'static str {
+        match self {
+            Self::Nam => "nam",
+            Self::Nu => "nu",
+        }
+    }
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Nam => "Nam",
+            Self::Nu => "Nữ",
+        }
+    }
+
+    pub fn symbol(self) -> &'static str {
+        match self {
+            Self::Nam => "♂",
+            Self::Nu => "♀",
+        }
+    }
+}
+
 /// A food with its composition per 100 g edible part.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -269,6 +317,9 @@ pub struct Action {
     /// How often or when (`mỗi năm`, `lúc 2 tháng tuổi`).
     #[serde(default)]
     pub when: String,
+    /// Set only when the action is for one sex (cervical screening, prostate).
+    #[serde(default)]
+    pub sex: Option<Sex>,
     pub refs: Vec<String>,
 }
 
@@ -283,6 +334,21 @@ pub enum ActionKind {
     Sleep,
     Habit,
     Safety,
+}
+
+impl Stage {
+    /// True when some action is for one sex only, so the page offers the
+    /// men/women filter.
+    pub fn has_sex_specific(&self) -> bool {
+        self.actions.iter().any(|a| a.sex.is_some())
+    }
+}
+
+impl Nutrient {
+    /// True when some intake row is for one sex only.
+    pub fn intake_has_sex(&self) -> bool {
+        self.intake.iter().any(|i| i.sex().is_some())
+    }
 }
 
 impl ActionKind {

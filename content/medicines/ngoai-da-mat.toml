@@ -107,7 +107,7 @@ warnings = [
 ]
 avoid = [
   "Trẻ em: nguy cơ tác dụng phụ cao hơn, kể cả chậm lớn và chậm tăng cân; hỏi bác sĩ.",
-  "Người bị đái tháo đường hoặc hội chứng Cushing: hỏi trước.",
+  "Người bị tiểu đường hoặc hội chứng Cushing: hỏi trước.",
   "Phụ nữ có thai, định có thai hoặc cho con bú: hỏi trước.",
 ]
 interactions = [

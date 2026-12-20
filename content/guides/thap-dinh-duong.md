@@ -58,5 +58,5 @@ Ví dụ (phép tính của QHealth): nếu cả 12 đơn vị lương thực đ
 ## Đọc tháp thế nào cho đúng
 
 - Tháp là lượng **trung bình cho một ngày**, không cần đúng từng bữa.
-- Đây là mức cho người khỏe mạnh. Người có bệnh (đái tháo đường, thận, gout) cần chế độ ăn riêng theo bác sĩ.
+- Đây là mức cho người khỏe mạnh. Người có bệnh (tiểu đường, thận, gout) cần chế độ ăn riêng theo bác sĩ.
 - Muối tính cả muối "ẩn" trong nước mắm, bột canh, mì gói, đồ chế biến sẵn.

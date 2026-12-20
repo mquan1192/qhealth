@@ -31,7 +31,7 @@ deficiency = [
 ]
 excess = [
   "Năng lượng thừa được tích thành mỡ, lâu ngày gây thừa cân, béo phì.",
-  "Thừa cân làm tăng nguy cơ đái tháo đường týp 2, tăng huyết áp, bệnh tim mạch.",
+  "Thừa cân làm tăng nguy cơ tiểu đường týp 2, tăng huyết áp, bệnh tim mạch.",
 ]
 intake = [
   { who = "Trẻ 1–2 tuổi", amount = "1.000 kcal (trai); 930 kcal (gái)" },
@@ -266,7 +266,7 @@ intake = [
 tips = [
   "Trộn gạo lứt hoặc khoai lang với cơm trắng vài bữa mỗi tuần.",
   "Ăn rau trước, cơm sau giúp bữa ăn no lâu và đường huyết lên chậm hơn.",
-  "Người đái tháo đường nên chia đều lượng cơm giữa các bữa theo hướng dẫn của bác sĩ.",
+  "Người tiểu đường nên chia đều lượng cơm giữa các bữa theo hướng dẫn của bác sĩ.",
 ]
 refs = ["dd-byt-nhu-cau-2016"]
 
@@ -288,7 +288,7 @@ food_sources = [
 ]
 excess = [
   "Tăng cân, béo phì và sâu răng.",
-  "Làm khó kiểm soát đường huyết ở người đái tháo đường.",
+  "Làm khó kiểm soát đường huyết ở người tiểu đường.",
 ]
 intake = [
   { who = "Mọi người", amount = "Dưới 10% năng lượng", note = "Đường tự do (đơn và đôi). Tốt hơn nữa là dưới 5%." },
@@ -1339,7 +1339,7 @@ intake = [
   { who = "Bà mẹ cho con bú", amount = "45 µg", ref = "dd-nih-chromium", note = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được" },
 ]
 tips = [
-  "Người đái tháo đường không tự dùng viên crom; hỏi bác sĩ vì có thể gây hạ đường huyết khi dùng cùng thuốc.",
+  "Người tiểu đường không tự dùng viên crom; hỏi bác sĩ vì có thể gây hạ đường huyết khi dùng cùng thuốc.",
 ]
 refs = ["dd-nih-chromium"]
 

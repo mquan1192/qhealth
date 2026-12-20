@@ -30,7 +30,8 @@ function setupSearch(form) {
   const close = () => { box.hidden = true; active = -1; input.setAttribute("aria-expanded", "false"); };
 
   const render = () => {
-    const q = fold(input.value).trim();
+    // Same synonym as the server: the pages say "tiểu đường".
+    const q = fold(input.value).trim().replace(/dai thao duong/g, "tieu duong");
     const words = q.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
     box.replaceChildren();
     if (!words.length || !index) { close(); return; }
@@ -213,8 +214,30 @@ function setupPeeks(list) {
   if (saved) pick(saved, false);
 }
 
+// Men / women filter. One choice for the whole site, kept on this device.
+function setupSexFilters(filters) {
+  if (!filters.length) return;
+  const apply = (sex, remember) => {
+    document.querySelectorAll("[data-sex]").forEach((el) => { el.hidden = Boolean(sex) && el.dataset.sex !== sex; });
+    filters.forEach((f) => f.querySelectorAll("button[data-sex-pick]").forEach((b) => {
+      b.setAttribute("aria-pressed", String(b.dataset.sexPick === sex));
+    }));
+    if (remember) { try { localStorage.setItem("qh_sex", sex); } catch { /* private mode */ } }
+  };
+  filters.forEach((f) => {
+    f.hidden = false;
+    f.querySelectorAll("button[data-sex-pick]").forEach((b) => {
+      b.addEventListener("click", () => apply(b.dataset.sexPick, true));
+    });
+  });
+  let saved = "";
+  try { saved = localStorage.getItem("qh_sex") || ""; } catch { /* ignore */ }
+  if (saved === "nam" || saved === "nu") apply(saved, false);
+}
+
 document.querySelectorAll("form.search").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
 document.querySelectorAll("[data-peeks]").forEach(setupPeeks);
+setupSexFilters([...document.querySelectorAll("[data-sex-filter]")]);

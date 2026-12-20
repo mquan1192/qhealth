@@ -65,7 +65,7 @@ not_shown = [
   "Chưa thống nhất về việc làm chậm hẹp khe khớp gối.",
 ]
 cautions = [
-  "Glucosamin có thể làm tăng đường huyết ở một số người: người đái tháo đường hỏi bác sĩ.",
+  "Glucosamin có thể làm tăng đường huyết ở một số người: người tiểu đường hỏi bác sĩ.",
   "Có thể tăng nguy cơ chảy máu khi dùng cùng warfarin.",
   "Chưa đủ nghiên cứu về an toàn khi mang thai, cho con bú.",
 ]
@@ -135,7 +135,7 @@ may_help = [
 ]
 not_shown = [
   "Không cải thiện thành tích thể thao trong phần lớn nghiên cứu.",
-  "Chưa rõ tác dụng kiểm soát đường huyết ở người đái tháo đường.",
+  "Chưa rõ tác dụng kiểm soát đường huyết ở người tiểu đường.",
   "Chưa đủ bằng chứng cho chống lão hoá, hen, lo âu.",
   "Chưa rõ tác dụng phòng cảm cúm.",
 ]
@@ -143,7 +143,7 @@ cautions = [
   "Dùng ngắn hạn (đến 6 tháng) có vẻ dung nạp được ở phần lớn người lớn; dùng lâu dài chưa rõ.",
   "Không nên dùng cho trẻ nhỏ, trẻ em, phụ nữ có thai và cho con bú (theo một số chuyên gia).",
   "Hay gây mất ngủ; hiếm khi phát ban nặng, tổn thương gan, dị ứng nặng.",
-  "Có thể làm hạ đường huyết: người đái tháo đường hỏi bác sĩ.",
+  "Có thể làm hạ đường huyết: người tiểu đường hỏi bác sĩ.",
   "Có thể làm bệnh tự miễn nặng thêm và ảnh hưởng đông máu; có thể tương tác với thuốc.",
 ]
 food_first = "Không có thực phẩm thay thế. Mệt mỏi kéo dài nên đi khám để tìm nguyên nhân."

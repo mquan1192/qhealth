@@ -440,3 +440,38 @@ async fn bmi_computes_on_the_server() {
     assert_eq!(h.get(header::CACHE_CONTROL).unwrap(), "public, max-age=300");
     assert!(body.contains("2892/QĐ-BYT"));
 }
+
+#[tokio::test]
+async fn sex_specific_items_carry_a_symbol_and_a_filter() {
+    let f = fixture("sex", false);
+    let (st, _, body) = get(&f.app, "/theo-tuoi/50-64-tuoi").await;
+    assert_eq!(st, StatusCode::OK);
+    assert!(
+        body.contains("data-sex-filter hidden"),
+        "filter waits for JavaScript"
+    );
+    assert!(body.contains(r#"data-sex="nam""#) && body.contains('♂'));
+    assert!(body.contains(r#"data-sex="nu""#) && body.contains('♀'));
+    assert!(body.contains("Dành cho nữ:"), "screen readers hear the sex");
+
+    // A stage with nothing sex-specific offers no filter.
+    let (_, _, body) = get(&f.app, "/theo-tuoi/0-1-tuoi").await;
+    assert!(!body.contains("data-sex-filter"));
+
+    // Intake rows: "Nam 20–29 tuổi" is for men, "Phụ nữ có thai" for women,
+    // "Nam, nữ …" for everyone.
+    let (_, _, body) = get(&f.app, "/dinh-duong/nang-luong").await;
+    assert!(body.contains(r#"<tr data-sex="nam">"#) && body.contains(r#"<tr data-sex="nu">"#));
+
+    // Plain words: screening pages say "tuyến vú".
+    let (_, _, body) = get(&f.app, "/theo-tuoi/40-49-tuoi").await;
+    assert!(body.contains("Khám tuyến vú"));
+}
+
+#[test]
+fn formal_disease_name_finds_the_everyday_one() {
+    let lib = qhealth_content::Library::load().unwrap();
+    let formal = lib.search("đái tháo đường", 50).len();
+    assert!(formal > 0);
+    assert_eq!(formal, lib.search("tiểu đường", 50).len());
+}

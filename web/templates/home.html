@@ -20,6 +20,7 @@
     <li><a href="/theo-tuoi/{{ st.slug }}" data-peek="{{ st.slug }}">{{ st.ages }}</a></li>
   {% endfor %}
   </ul>
+  {% include "partials/sex_filter.html" %}
 </section>
 
 <section class="home-peek card-solid" aria-live="polite" aria-label="Việc nên làm theo độ tuổi đã chọn">
@@ -28,8 +29,8 @@
   <div class="peek" id="peek-{{ st.slug }}" data-peek-panel="{{ st.slug }}" hidden>
     <p class="peek-head">{{ st.ages }} · {{ st.name }} · {{ st.actions.len() }} việc nên làm</p>
     <ol class="peek-list">
-    {% for a in st.actions.iter().take(4) %}
-      <li><span class="peek-kind">{{ a.kind.label() }}</span><b>{{ a.title }}</b>{% if !a.when.is_empty() %}<span class="muted">{{ a.when }}</span>{% endif %}</li>
+    {% for a in st.actions %}
+      <li{% if let Some(s) = a.sex %} data-sex="{{ s.key() }}"{% endif %}><span class="peek-kind">{{ a.kind.label() }}</span><b>{% let sex = a.sex %}{% include "partials/sex_mark.html" %}{{ a.title }}</b>{% if !a.when.is_empty() %}<span class="muted">{{ a.when }}</span>{% endif %}</li>
     {% endfor %}
     </ol>
     <a class="peek-more" href="/theo-tuoi/{{ st.slug }}">Xem cả {{ st.actions.len() }} việc và nguồn</a>

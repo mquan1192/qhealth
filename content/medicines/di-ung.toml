@@ -79,7 +79,7 @@ warnings = [
 ]
 avoid = [
   "Người bị hen, khí phế thũng, viêm phế quản mạn hoặc bệnh phổi khác: hỏi trước.",
-  "Người bị glôcôm (tăng nhãn áp), loét dạ dày, đái tháo đường, khó tiểu do phì đại tuyến tiền liệt: hỏi trước.",
+  "Người bị glôcôm (tăng nhãn áp), loét dạ dày, tiểu đường, khó tiểu do phì đại tuyến tiền liệt: hỏi trước.",
   "Người có bệnh tim, tăng huyết áp, động kinh, cường giáp: hỏi trước.",
   "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước.",
   "Trẻ em: thận trọng với thuốc ho cảm phối hợp; hỏi bác sĩ, dược sĩ.",

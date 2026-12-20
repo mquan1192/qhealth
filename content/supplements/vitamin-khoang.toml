@@ -61,17 +61,17 @@ name_en = "Vitamin D"
 aliases = ["vitamin D3", "cholecalciferol", "D3 K2"]
 nutrient = "vitamin-d"
 evidence = "strong"
-summary = "Rõ lợi ích cho đúng đối tượng: trẻ bú mẹ cần bổ sung vitamin D theo khuyến nghị, và người được chẩn đoán thiếu vitamin D cần bổ sung theo bác sĩ. Với người không thiếu, các nghiên cứu lớn không cho thấy vitamin D phòng được ung thư, bệnh tim, trầm cảm hay đái tháo đường."
+summary = "Rõ lợi ích cho đúng đối tượng: trẻ bú mẹ cần bổ sung vitamin D theo khuyến nghị, và người được chẩn đoán thiếu vitamin D cần bổ sung theo bác sĩ. Với người không thiếu, các nghiên cứu lớn không cho thấy vitamin D phòng được ung thư, bệnh tim, trầm cảm hay tiểu đường."
 may_help = [
   "Trẻ bú mẹ (theo khuyến nghị của NIH ODS, Hoa Kỳ).",
   "Người được bác sĩ chẩn đoán thiếu vitamin D.",
   "Người có nguy cơ thiếu: người cao tuổi, ít ra nắng hoặc che kín da, da sẫm màu, béo phì, đã phẫu thuật giảm cân, bệnh gây kém hấp thu chất béo (Crohn, celiac, viêm loét đại tràng): hỏi bác sĩ.",
 ]
 not_shown = [
-  "Không giảm nguy cơ ung thư vú, đại trực tràng, phổi.",
+  "Không giảm nguy cơ ung thư tuyến vú, đại trực tràng, phổi.",
   "Không giảm bệnh tim hay tử vong do tim mạch.",
   "Không phòng hay giảm trầm cảm.",
-  "Không cải thiện đường huyết và không ngăn tiền đái tháo đường chuyển thành đái tháo đường ở phần lớn người.",
+  "Không cải thiện đường huyết và không ngăn tiền tiểu đường chuyển thành tiểu đường ở phần lớn người.",
   "Phối hợp với canxi chỉ làm xương chắc hơn chút ít ở người cao tuổi; chưa rõ có giảm té ngã, gãy xương không.",
 ]
 cautions = [
@@ -190,11 +190,11 @@ nutrient = "magie"
 evidence = "limited"
 summary = "Magie có nhiều trong thức ăn. Viên bổ sung có thể làm huyết áp giảm nhẹ và giảm nhẹ tần suất đau nửa đầu trong vài nghiên cứu nhỏ; các tác dụng khác còn đang được nghiên cứu."
 may_help = [
-  "Người dễ thiếu magie: bệnh tiêu hoá (Crohn, celiac), đái tháo đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ.",
+  "Người dễ thiếu magie: bệnh tiêu hoá (Crohn, celiac), tiểu đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ.",
   "Đau nửa đầu: chỉ dùng khi có bác sĩ theo dõi.",
 ]
 not_shown = [
-  "Chưa rõ viên bổ sung có giúp người đã bị đái tháo đường.",
+  "Chưa rõ viên bổ sung có giúp người đã bị tiểu đường.",
   "Tác dụng lên mật độ xương cần thêm nghiên cứu.",
 ]
 cautions = [

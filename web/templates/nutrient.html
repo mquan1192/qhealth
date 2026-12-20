@@ -21,11 +21,12 @@
 {% if !n.intake.is_empty() %}
 <section class="block">
   <h2>Nhu cầu khuyến nghị mỗi ngày</h2>
+  {% if n.intake_has_sex() %}{% include "partials/sex_filter.html" %}{% endif %}
   <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng nhu cầu khuyến nghị">
   <table>
     <thead><tr><th scope="col">Đối tượng</th><th scope="col">Lượng</th><th scope="col">Ghi chú</th><th scope="col">Nguồn</th></tr></thead>
     <tbody>
-    {% for i in n.intake %}<tr><th scope="row">{{ i.who }}</th><td class="num">{{ i.amount }}</td><td>{{ i.note }}</td><td class="muted">{{ self.intake_ref(i) }}</td></tr>{% endfor %}
+    {% for i in n.intake %}<tr{% if let Some(s) = i.sex() %} data-sex="{{ s.key() }}"{% endif %}><th scope="row">{% let sex = i.sex() %}{% include "partials/sex_mark.html" %}{{ i.who }}</th><td class="num">{{ i.amount }}</td><td>{{ i.note }}</td><td class="muted">{{ self.intake_ref(i) }}</td></tr>{% endfor %}
     </tbody>
   </table>
   </div>

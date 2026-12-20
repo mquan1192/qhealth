@@ -240,6 +240,7 @@ refs = ["yt-tt52-2025-tiem-chung"]
 [[stage.actions]]
 kind = "vaccine"
 title = "Theo dõi lịch tiêm HPV cho bé gái"
+sex = "nu"
 detail = "Từ 01/07/2026, bệnh do HPV nằm trong danh mục tiêm chủng bắt buộc. Kế hoạch của Bộ Y tế thí điểm tiêm miễn phí cho bé gái 11 tuổi tại Tuyên Quang, Quảng Ngãi, Đắk Lắk và Trà Vinh (nay là Vĩnh Long) giai đoạn 2026–2028; độ tuổi và số mũi toàn quốc đang chờ hướng dẫn. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, 1 hoặc 2 liều."
 when = "Bé gái 11 tuổi (thí điểm); WHO: 9–14 tuổi"
 refs = ["yt-tt13-2026-tiem-chung", "yt-ke-hoach-tcmr-2026-2028", "yt-hpv-bat-buoc-2026", "yt-who-hpv"]
@@ -311,6 +312,7 @@ summary = "Tuổi dậy thì cần nhiều năng lượng và chất đạm nh�
 [[stage.actions]]
 kind = "vaccine"
 title = "Tiêm phòng HPV nếu chưa tiêm"
+sex = "nu"
 detail = "HPV là nguyên nhân chính của ung thư cổ tử cung. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, trước khi có quan hệ tình dục. Chương trình miễn phí của Việt Nam đang thí điểm cho bé gái 11 tuổi; ngoài phạm vi đó, hãy hỏi cơ sở tiêm chủng."
 when = "Càng sớm càng tốt, lý tưởng trước 15 tuổi"
 refs = ["yt-who-hpv", "yt-ke-hoach-tcmr-2026-2028"]
@@ -395,15 +397,17 @@ refs = ["yt-uspstf-ab", "yt-ha-noi-sang-loc-2026"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Tầm soát ung thư cổ tử cung từ 21 tuổi (nữ đã quan hệ tình dục)"
+title = "Tầm soát ung thư cổ tử cung từ 21 tuổi (đã có quan hệ tình dục)"
+sex = "nu"
 detail = "Phác đồ dựa trên tài liệu của Bộ Y tế: phết tế bào từ 21 tuổi; xét nghiệm HPV từ 25 tuổi, âm tính thì làm lại sau 3 năm; nơi không có xét nghiệm có thể quan sát cổ tử cung với axit axetic (VIA), âm tính làm lại sau 2 năm. WHO khuyến nghị bắt đầu xét nghiệm HPV từ 30 tuổi."
 when = "2–3 năm một lần tùy phương pháp"
 refs = ["yt-tu-du-co-tu-cung", "yt-who-hpv"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Khám vú lâm sàng từ 25 tuổi"
-detail = "Hướng dẫn của Bộ Y tế (8/2026): phụ nữ 25–39 tuổi khám vú lâm sàng 1–3 năm một lần; người có nguy cơ cao (ví dụ gia đình có người ung thư vú): khám vú lâm sàng 6–12 tháng một lần; phụ nữ trẻ có nguy cơ cao bắt đầu sàng lọc từ 25 tuổi, mỗi năm một lần."
+title = "Khám tuyến vú lâm sàng từ 25 tuổi"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (8/2026): phụ nữ 25–39 tuổi khám tuyến vú lâm sàng 1–3 năm một lần; người có nguy cơ cao (ví dụ gia đình có người ung thư tuyến vú): khám tuyến vú lâm sàng 6–12 tháng một lần; phụ nữ trẻ có nguy cơ cao bắt đầu sàng lọc từ 25 tuổi, mỗi năm một lần."
 when = "1–3 năm một lần"
 refs = ["yt-quy-trinh-sang-loc-vu-2026"]
 
@@ -417,7 +421,7 @@ refs = ["yt-who-viem-gan-b", "yt-tt34-2026-viem-gan", "yt-qd3129-ung-thu-gan"]
 [[stage.actions]]
 kind = "screening"
 title = "Xét nghiệm đường huyết nếu thừa cân và có yếu tố nguy cơ"
-detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT) khuyên xét nghiệm đái tháo đường ở mọi tuổi khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em bị đái tháo đường, tăng huyết áp, ít vận động, buồng trứng đa nang. Bình thường thì làm lại trong 1–3 năm."
+detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT) khuyên xét nghiệm tiểu đường ở mọi tuổi khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em bị tiểu đường, tăng huyết áp, ít vận động, buồng trứng đa nang. Bình thường thì làm lại trong 1–3 năm."
 when = "Khi có nguy cơ; nhắc lại 1–3 năm"
 refs = ["yt-qd5481-dai-thao-duong"]
 
@@ -462,7 +466,7 @@ slug = "30-39-tuoi"
 name = "Tuổi trưởng thành"
 ages = "30–39 tuổi"
 from_years = 30.0
-summary = "Tuổi 30 thường bận công việc và con nhỏ, dễ bỏ quên sức khỏe bản thân. Đây là lúc giữ cân nặng, đo huyết áp đều và với phụ nữ, tầm soát ung thư cổ tử cung và vú định kỳ."
+summary = "Tuổi 30 thường bận công việc và con nhỏ, dễ bỏ quên sức khỏe bản thân. Đây là lúc giữ cân nặng, đo huyết áp đều và với phụ nữ, tầm soát ung thư cổ tử cung và tuyến vú định kỳ."
 
 [[stage.actions]]
 kind = "checkup"
@@ -474,21 +478,23 @@ refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
 [[stage.actions]]
 kind = "screening"
 title = "Tầm soát ung thư cổ tử cung đều đặn"
+sex = "nu"
 detail = "Từ 30 tuổi có thể làm đồng thời phết tế bào và HPV; cả hai âm tính thì 3 năm sau làm lại (phác đồ dựa trên tài liệu Bộ Y tế). WHO: xét nghiệm HPV 5–10 năm một lần từ 30 tuổi. Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
 when = "3 năm một lần (phác đồ Việt Nam); WHO: xét nghiệm HPV 5–10 năm"
 refs = ["yt-tu-du-co-tu-cung", "yt-who-hpv", "yt-ha-noi-sang-loc-2026"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Khám vú lâm sàng 1–3 năm một lần"
-detail = "Theo hướng dẫn của Bộ Y tế (2026) cho phụ nữ 25–39 tuổi; người có nguy cơ cao khám 6–12 tháng một lần, kèm chụp X-quang vú hoặc cộng hưởng từ nếu có điều kiện."
+title = "Khám tuyến vú lâm sàng 1–3 năm một lần"
+sex = "nu"
+detail = "Theo hướng dẫn của Bộ Y tế (2026) cho phụ nữ 25–39 tuổi; người có nguy cơ cao khám 6–12 tháng một lần, kèm chụp X-quang tuyến vú hoặc cộng hưởng từ nếu có điều kiện."
 when = "1–3 năm một lần"
 refs = ["yt-quy-trinh-sang-loc-vu-2026"]
 
 [[stage.actions]]
 kind = "screening"
 title = "Đo huyết áp và xét nghiệm đường huyết"
-detail = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Xét nghiệm đái tháo đường nếu BMI từ 23 kèm yếu tố nguy cơ; phụ nữ từng bị đái tháo đường thai kỳ cần xét nghiệm ít nhất 3 năm một lần (Quyết định 5481/QĐ-BYT)."
+detail = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Xét nghiệm tiểu đường nếu BMI từ 23 kèm yếu tố nguy cơ; phụ nữ từng bị tiểu đường thai kỳ cần xét nghiệm ít nhất 3 năm một lần (Quyết định 5481/QĐ-BYT)."
 when = "Mỗi năm; đường huyết 1–3 năm nếu có nguy cơ"
 refs = ["yt-uspstf-ab", "yt-qd5481-dai-thao-duong"]
 
@@ -540,7 +546,7 @@ slug = "40-49-tuoi"
 name = "Trung niên"
 ages = "40–49 tuổi"
 from_years = 40.0
-summary = "Sau 40 tuổi, nguy cơ đái tháo đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp vú, đường huyết từ 45 tuổi, khám mắt nền."
+summary = "Sau 40 tuổi, nguy cơ tiểu đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp X-quang tuyến vú, đường huyết từ 45 tuổi, khám mắt nền."
 
 [[stage.actions]]
 kind = "checkup"
@@ -551,15 +557,16 @@ refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Khám vú mỗi năm và chụp X-quang vú 1–2 năm một lần"
-detail = "Hướng dẫn của Bộ Y tế (2026): từ 40 tuổi, khám vú lâm sàng mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện. USPSTF (Hoa Kỳ) khuyên chụp 2 năm một lần cho phụ nữ 40–74 tuổi."
+title = "Khám tuyến vú mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (2026): từ 40 tuổi, khám tuyến vú lâm sàng mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện. USPSTF (Hoa Kỳ) khuyên chụp 2 năm một lần cho phụ nữ 40–74 tuổi."
 when = "Khám mỗi năm; chụp 1–2 năm"
 refs = ["yt-quy-trinh-sang-loc-vu-2026", "yt-uspstf-ab"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Xét nghiệm đái tháo đường cho mọi người từ 45 tuổi"
-detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT): mọi người từ 45 tuổi nên xét nghiệm, không cần có yếu tố nguy cơ; kết quả bình thường thì làm lại trong 1–3 năm. Hà Nội sàng lọc miễn phí đái tháo đường típ 2 từ 45 tuổi."
+title = "Xét nghiệm tiểu đường cho mọi người từ 45 tuổi"
+detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT): mọi người từ 45 tuổi nên xét nghiệm, không cần có yếu tố nguy cơ; kết quả bình thường thì làm lại trong 1–3 năm. Hà Nội sàng lọc miễn phí tiểu đường típ 2 từ 45 tuổi."
 when = "Từ 45 tuổi, 1–3 năm một lần"
 refs = ["yt-qd5481-dai-thao-duong", "yt-ha-noi-sang-loc-2026"]
 
@@ -580,6 +587,7 @@ refs = ["yt-ha-noi-sang-loc-2026", "yt-uspstf-dai-trang"]
 [[stage.actions]]
 kind = "screening"
 title = "Tiếp tục tầm soát ung thư cổ tử cung"
+sex = "nu"
 detail = "Duy trì lịch xét nghiệm HPV, phết tế bào hoặc VIA như tuổi 30; Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
 when = "3 năm một lần (phác đồ Việt Nam); WHO: xét nghiệm HPV 5–10 năm"
 refs = ["yt-tu-du-co-tu-cung", "yt-ha-noi-sang-loc-2026"]
@@ -625,7 +633,7 @@ slug = "50-64-tuoi"
 name = "Tuổi trung niên muộn"
 ages = "50–64 tuổi"
 from_years = 50.0
-summary = "Từ 50 tuổi, tầm soát ung thư đại trực tràng, vú, phổi (với người hút thuốc) và theo dõi mắt, xương trở nên quan trọng. Vận động và ăn uống hợp lý vẫn là nền tảng để giữ sức khỏe."
+summary = "Từ 50 tuổi, tầm soát ung thư đại trực tràng, tuyến vú, phổi (với người hút thuốc) và theo dõi mắt, xương trở nên quan trọng. Vận động và ăn uống hợp lý vẫn là nền tảng để giữ sức khỏe."
 
 [[stage.actions]]
 kind = "checkup"
@@ -643,8 +651,9 @@ refs = ["yt-ha-noi-sang-loc-2026", "yt-uspstf-dai-trang"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Khám vú mỗi năm, chụp X-quang vú 1–2 năm"
-detail = "Hướng dẫn của Bộ Y tế (2026) cho phụ nữ từ 40 tuổi; Hà Nội sàng lọc ung thư vú cho phụ nữ 40–70 tuổi."
+title = "Khám tuyến vú mỗi năm, chụp X-quang tuyến vú 1–2 năm"
+sex = "nu"
+detail = "Hướng dẫn của Bộ Y tế (2026) cho phụ nữ từ 40 tuổi; Hà Nội sàng lọc ung thư tuyến vú cho phụ nữ 40–70 tuổi."
 when = "Khám mỗi năm; chụp 1–2 năm"
 refs = ["yt-quy-trinh-sang-loc-vu-2026", "yt-ha-noi-sang-loc-2026"]
 
@@ -657,7 +666,8 @@ refs = ["yt-uspstf-ab"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Bàn với bác sĩ về tầm soát ung thư tuyến tiền liệt (nam)"
+title = "Bàn với bác sĩ về tầm soát ung thư tuyến tiền liệt"
+sex = "nam"
 detail = "Hà Nội đưa ung thư tuyến tiền liệt cho nam 50–69 tuổi vào danh sách sàng lọc miễn phí. Hỏi bác sĩ về xét nghiệm phù hợp với bạn."
 when = "Nam 50–69 tuổi"
 refs = ["yt-ha-noi-sang-loc-2026"]
@@ -672,13 +682,14 @@ refs = ["yt-qd5481-dai-thao-duong", "yt-uspstf-ab"]
 [[stage.actions]]
 kind = "screening"
 title = "Khám mắt định kỳ"
-detail = "Theo AAO (Hoa Kỳ): 2–4 năm một lần đến 54 tuổi, 1–3 năm một lần ở tuổi 55–64. Người đái tháo đường khám mắt ít nhất mỗi năm."
+detail = "Theo AAO (Hoa Kỳ): 2–4 năm một lần đến 54 tuổi, 1–3 năm một lần ở tuổi 55–64. Người tiểu đường khám mắt ít nhất mỗi năm."
 when = "1–4 năm một lần tùy tuổi"
 refs = ["yt-aao-kham-mat"]
 
 [[stage.actions]]
 kind = "screening"
 title = "Hỏi bác sĩ về đo mật độ xương sau mãn kinh"
+sex = "nu"
 detail = "Việt Nam chưa có quy định tuổi đo mật độ xương mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho phụ nữ sau mãn kinh dưới 65 tuổi có ít nhất một yếu tố nguy cơ."
 when = "Sau mãn kinh, nếu có nguy cơ"
 refs = ["yt-uspstf-ab"]
@@ -749,7 +760,8 @@ refs = ["yt-uspstf-ab"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Đo mật độ xương (phụ nữ)"
+title = "Đo mật độ xương"
+sex = "nu"
 detail = "Việt Nam chưa có quy định mà chúng tôi tìm được; USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho mọi phụ nữ từ 65 tuổi."
 when = "Hỏi bác sĩ về thời điểm và tần suất"
 refs = ["yt-uspstf-ab"]
@@ -771,13 +783,14 @@ refs = ["yt-who-thinh-luc"]
 [[stage.actions]]
 kind = "screening"
 title = "Tiếp tục hoặc dừng tầm soát ung thư theo tư vấn"
-detail = "Đại trực tràng: USPSTF khuyên tầm soát đến 75 tuổi, 76–85 tuổi cân nhắc từng người. Vú: USPSTF đến 74 tuổi; Hà Nội đến 70 tuổi. Cổ tử cung: có thể dừng ở 65 tuổi nếu đã 3 lần phết tế bào hoặc 2 lần xét nghiệm kết hợp âm tính (phác đồ dựa trên tài liệu Bộ Y tế)."
+detail = "Đại trực tràng: USPSTF khuyên tầm soát đến 75 tuổi, 76–85 tuổi cân nhắc từng người. Tuyến vú: USPSTF đến 74 tuổi; Hà Nội đến 70 tuổi. Cổ tử cung: có thể dừng ở 65 tuổi nếu đã 3 lần phết tế bào hoặc 2 lần xét nghiệm kết hợp âm tính (phác đồ dựa trên tài liệu Bộ Y tế)."
 when = "Bàn với bác sĩ mỗi năm"
 refs = ["yt-uspstf-dai-trang", "yt-uspstf-ab", "yt-ha-noi-sang-loc-2026", "yt-tu-du-co-tu-cung"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Siêu âm động mạch chủ bụng một lần (nam từng hút thuốc)"
+title = "Siêu âm động mạch chủ bụng một lần (từng hút thuốc)"
+sex = "nam"
 detail = "USPSTF (Hoa Kỳ) khuyến nghị siêu âm một lần cho nam 65–75 tuổi đã từng hút thuốc để phát hiện phình động mạch chủ bụng; Việt Nam chưa có quy định mà chúng tôi tìm được."
 when = "Một lần, nam 65–75 tuổi"
 refs = ["yt-uspstf-ab"]

@@ -37,10 +37,10 @@ Lưu ý: một số bài báo tháng 5/2026 dẫn Quyết định 1284/QĐ-BYT c
 Gói miễn phí là phần nền. Tùy tuổi, hãy hỏi bác sĩ về các mục dưới đây (có thể phải trả tiền nếu không nằm trong gói của địa phương):
 
 - **Huyết áp và cân nặng (BMI):** mỗi lần khám. USPSTF (Hoa Kỳ) khuyên sàng lọc tăng huyết áp cho mọi người từ 18 tuổi.
-- **Đường huyết:** gói từ 18 tuổi đã có. Bộ Y tế khuyên xét nghiệm đái tháo đường cho mọi người từ 45 tuổi, và ở mọi tuổi nếu BMI từ 23 kèm yếu tố nguy cơ.
+- **Đường huyết:** gói từ 18 tuổi đã có. Bộ Y tế khuyên xét nghiệm tiểu đường cho mọi người từ 45 tuổi, và ở mọi tuổi nếu BMI từ 23 kèm yếu tố nguy cơ.
 - **Mỡ máu:** không có trong gói. Việt Nam chưa có quy định tuổi bắt đầu mà chúng tôi tìm được; USPSTF dùng mức nguy cơ tim mạch ở tuổi 40–75 để quyết định dùng statin.
 - **Ung thư cổ tử cung (nữ):** phác đồ dựa trên tài liệu Bộ Y tế bắt đầu từ 21 tuổi (nữ đã quan hệ tình dục), 2–3 năm một lần tùy phương pháp; WHO khuyên xét nghiệm HPV từ 30 tuổi, 5–10 năm một lần.
-- **Ung thư vú (nữ):** khám vú 1–3 năm một lần từ 25 tuổi; từ 40 tuổi khám mỗi năm và chụp X-quang vú 1–2 năm một lần nếu có điều kiện (hướng dẫn của Bộ Y tế, 8/2026).
+- **Ung thư tuyến vú (nữ):** khám tuyến vú 1–3 năm một lần từ 25 tuổi; từ 40 tuổi khám mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện (hướng dẫn của Bộ Y tế, 8/2026).
 - **Ung thư đại trực tràng:** USPSTF (Hoa Kỳ) khuyên từ 45 tuổi; Hà Nội sàng lọc từ 50 tuổi.
 - **Viêm gan B:** WHO khuyên người lớn xét nghiệm ít nhất một lần ở nơi tỉ lệ nhiễm trong dân số trên 2%; nếu chưa từng làm, hãy hỏi bác sĩ.
 - **Mắt:** khám toàn diện lúc 40 tuổi (khuyến nghị của AAO, Hoa Kỳ).
@@ -49,7 +49,7 @@ Lịch đầy đủ theo từng độ tuổi, kèm nguồn, ở mục [Theo đ�
 
 ## Ví dụ: chương trình của Hà Nội
 
-Hà Nội công bố sàng lọc miễn phí 12 nhóm bệnh, dự kiến bắt đầu từ tháng 9/2026: tăng huyết áp; đái tháo đường típ 2 (từ 45 tuổi); hen phế quản; bệnh phổi tắc nghẽn mạn tính (từ 40 tuổi); ung thư vú (nữ 40–70 tuổi); ung thư cổ tử cung (nữ 30–49 tuổi); ung thư khoang miệng (nam trên 45 tuổi); ung thư đại trực tràng (từ 50 tuổi); ung thư tuyến tiền liệt (nam 50–69 tuổi); trầm cảm, rối loạn lo âu và rối loạn tâm thần do rượu (từ 18 tuổi).
+Hà Nội công bố sàng lọc miễn phí 12 nhóm bệnh, dự kiến bắt đầu từ tháng 9/2026: tăng huyết áp; tiểu đường típ 2 (từ 45 tuổi); hen phế quản; bệnh phổi tắc nghẽn mạn tính (từ 40 tuổi); ung thư tuyến vú (nữ 40–70 tuổi); ung thư cổ tử cung (nữ 30–49 tuổi); ung thư khoang miệng (nam trên 45 tuổi); ung thư đại trực tràng (từ 50 tuổi); ung thư tuyến tiền liệt (nam 50–69 tuổi); trầm cảm, rối loạn lo âu và rối loạn tâm thần do rượu (từ 18 tuổi).
 
 Đây là chương trình của Hà Nội, không phải quy định chung toàn quốc. Tỉnh, thành khác có thể có danh mục khác.
 

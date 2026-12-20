@@ -1,0 +1,1 @@
+{% if let Some(s) = sex %}<span class="sex-mark sex-{{ s.key() }}" title="Dành cho {{ s.label()|lower }}"><span aria-hidden="true">{{ s.symbol() }}</span><span class="sr">Dành cho {{ s.label()|lower }}:</span></span>{% endif %}

@@ -14,7 +14,7 @@ Chúng tôi chưa tìm thấy một bộ **thực đơn mẫu chung cho người
 
 Bộ thực đơn mẫu đầy đủ nhất mà chúng tôi đọc được nằm trong tài liệu **"Hướng dẫn chế độ dinh dưỡng cho người nhiễm COVID-19 tại nhà"** của Bộ Y tế (tháng 8/2021, Cục Quản lý Khám, chữa bệnh chủ biên). Tài liệu viết cho người nhiễm COVID-19 nhẹ hoặc không triệu chứng, nhưng cách chia bữa và khẩu phần là ví dụ cụ thể về một ngày ăn cân đối. Số hiệu quyết định ban hành để trống trong bản chúng tôi đọc.
 
-Đây **không** phải chế độ ăn cho người có bệnh mạn tính (đái tháo đường, bệnh thận…). Người bệnh cần chế độ ăn riêng theo bác sĩ.
+Đây **không** phải chế độ ăn cho người có bệnh mạn tính (tiểu đường, bệnh thận…). Người bệnh cần chế độ ăn riêng theo bác sĩ.
 
 ## Các thực đơn có trong tài liệu
 

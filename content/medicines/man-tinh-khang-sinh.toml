@@ -37,9 +37,9 @@ aliases = ["metformin hydrochloride", "Glucophage", "thuốc tiểu đường"]
 group = "Bệnh mạn tính (tham khảo)"
 status = "rx"
 status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
-summary = "Thuốc nhóm biguanid điều trị đái tháo đường típ 2: giảm lượng đường gan tạo ra và giúp cơ thể đáp ứng insulin tốt hơn. Không dùng cho đái tháo đường típ 1. Trang này chỉ giúp bạn hiểu thuốc."
+summary = "Thuốc nhóm biguanid điều trị tiểu đường típ 2: giảm lượng đường gan tạo ra và giúp cơ thể đáp ứng insulin tốt hơn. Không dùng cho tiểu đường típ 1. Trang này chỉ giúp bạn hiểu thuốc."
 uses = [
-  "Hạ đường huyết ở người đái tháo đường típ 2, cùng với ăn uống và vận động hợp lý.",
+  "Hạ đường huyết ở người tiểu đường típ 2, cùng với ăn uống và vận động hợp lý.",
 ]
 warnings = [
   "Nhiễm toan lactic: biến chứng hiếm nhưng nguy hiểm. Mệt lả, buồn nôn, nôn, đau bụng, tim đập nhanh hoặc chậm, khó thở, chóng mặt, đau cơ, người lạnh: ngừng thuốc và gọi bác sĩ ngay.",
@@ -99,10 +99,10 @@ aliases = ["Cozaar", "thuốc chẹn thụ thể angiotensin", "ARB"]
 group = "Bệnh mạn tính (tham khảo)"
 status = "rx"
 status_note = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
-summary = "Thuốc chẹn thụ thể angiotensin II, làm mạch máu bớt co lại. Dùng cho tăng huyết áp và bệnh thận ở người đái tháo đường típ 2 có tăng huyết áp. Không được dùng khi có thai. Trang này chỉ giúp bạn hiểu thuốc."
+summary = "Thuốc chẹn thụ thể angiotensin II, làm mạch máu bớt co lại. Dùng cho tăng huyết áp và bệnh thận ở người tiểu đường típ 2 có tăng huyết áp. Không được dùng khi có thai. Trang này chỉ giúp bạn hiểu thuốc."
 uses = [
   "Tăng huyết áp.",
-  "Bệnh thận ở người đái tháo đường típ 2 có tăng huyết áp.",
+  "Bệnh thận ở người tiểu đường típ 2 có tăng huyết áp.",
   "Giảm nguy cơ đột quỵ ở một số người tăng huyết áp có dày thất trái.",
 ]
 warnings = [
@@ -111,7 +111,7 @@ warnings = [
 ]
 avoid = [
   "Phụ nữ có thai.",
-  "Người đái tháo đường đang dùng aliskiren: bác sĩ thường không cho dùng cùng.",
+  "Người tiểu đường đang dùng aliskiren: bác sĩ thường không cho dùng cùng.",
   "Người bị suy tim, bệnh thận, bệnh gan: báo bác sĩ.",
 ]
 interactions = [
@@ -175,7 +175,7 @@ warnings = [
 ]
 avoid = [
   "Người bị nhiễm nấm (trừ nấm da, móng), nhiễm trùng mắt, đục thuỷ tinh thể, glôcôm: báo bác sĩ.",
-  "Người bị đái tháo đường, tăng huyết áp, suy tim, loãng xương, lao, loét dạ dày, bệnh gan, thận, tuyến giáp, trầm cảm: báo bác sĩ.",
+  "Người bị tiểu đường, tăng huyết áp, suy tim, loãng xương, lao, loét dạ dày, bệnh gan, thận, tuyến giáp, trầm cảm: báo bác sĩ.",
   "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ.",
 ]
 interactions = [

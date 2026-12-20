@@ -33,7 +33,7 @@ pub const BANDS: [Band; 5] = [
         key: "thua-can",
         label: "Thừa cân",
         from: 23.0,
-        advice: "Từ BMI 23, nếu có thêm yếu tố nguy cơ, Bộ Y tế khuyên xét nghiệm đái tháo đường.",
+        advice: "Từ BMI 23, nếu có thêm yếu tố nguy cơ, Bộ Y tế khuyên xét nghiệm tiểu đường.",
     },
     Band {
         key: "beo-phi-1",

@@ -23,7 +23,7 @@
   /* Section hues: icon tint and soft fill. */
   --c-nutri: #2a7230; --c-nutri-soft: #e6f2e2;
   --c-food: #a35a00; --c-food-soft: #fbeedb;
-  --c-age: #1f5fa8; --c-age-soft: #e3edf9;
+  --c-age: #1f5fa8; --c-age-soft: #e3edf9; --sex-nu: #a12a64; --sex-nam: #1d5aa6;
   --c-med: #b3261e; --c-med-soft: #fbe6e3;
   --c-supp: #6e3fae; --c-supp-soft: #efe7f8;
   --c-moh: #0f6f74; --c-moh-soft: #ddf0f0;
@@ -53,7 +53,7 @@
     --warn-bg: #33270f; --warn-ink: #ffd99c; --warn-line: #6a4f1d; --err-bg: #3a1714; --err-ink: #ffb4aa;
     --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px -12px rgb(0 0 0 / 60%);
     --c-nutri: #8bd48e; --c-nutri-soft: #1b2e1c; --c-food: #f2b45c; --c-food-soft: #33270f;
-    --c-age: #8db9f2; --c-age-soft: #172539; --c-med: #ff9a8f; --c-med-soft: #3a1714;
+    --c-age: #8db9f2; --c-age-soft: #172539; --c-med: #ff9a8f; --c-med-soft: #3a1714; --sex-nu: #f4a3c9; --sex-nam: #9cc3f7;
     --c-supp: #c6a6f2; --c-supp-soft: #2a1f3b; --c-moh: #79d2d6; --c-moh-soft: #12302f;
     --c-doc: #a9b4f5; --c-doc-soft: #1d2140; --c-vault: #d6d3c8; --c-vault-soft: #2a2926;
     --lg-tint: rgb(22 30 27 / 0.86); --lg-line: rgb(255 255 255 / 0.12);
@@ -68,7 +68,7 @@
   --warn-bg: #33270f; --warn-ink: #ffd99c; --warn-line: #6a4f1d; --err-bg: #3a1714; --err-ink: #ffb4aa;
   --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px -12px rgb(0 0 0 / 60%);
   --c-nutri: #8bd48e; --c-nutri-soft: #1b2e1c; --c-food: #f2b45c; --c-food-soft: #33270f;
-  --c-age: #8db9f2; --c-age-soft: #172539; --c-med: #ff9a8f; --c-med-soft: #3a1714;
+  --c-age: #8db9f2; --c-age-soft: #172539; --c-med: #ff9a8f; --c-med-soft: #3a1714; --sex-nu: #f4a3c9; --sex-nam: #9cc3f7;
   --c-supp: #c6a6f2; --c-supp-soft: #2a1f3b; --c-moh: #79d2d6; --c-moh-soft: #12302f;
   --c-doc: #a9b4f5; --c-doc-soft: #1d2140; --c-vault: #d6d3c8; --c-vault-soft: #2a2926;
   --lg-tint: rgb(22 30 27 / 0.86); --lg-line: rgb(255 255 255 / 0.12);
@@ -433,3 +433,23 @@ thead th.num { text-align: right; }
 .bmi-cta-title { font-size: 1.35rem; font-weight: 750; }
 .bmi-cta-btn { align-self: flex-start; margin-top: .25rem; padding: .7rem 1.2rem; border-radius: var(--radius-s); background: var(--brand); color: var(--brand-ink); font-weight: 700; }
 .home-bmi:hover { border-color: var(--brand); }
+
+/* Men / women: a symbol on items for one sex, and a filter that hides the
+   other sex's items. Without JavaScript the filter stays hidden and every
+   item shows with its symbol. */
+.sex-mark { display: inline-block; margin-right: .3em; font-weight: 700; font-size: 1.2em; line-height: 1; }
+.sex-sym { font-size: 1.25em; line-height: 1; }
+.sex-nu { color: var(--sex-nu); }
+.sex-nam { color: var(--sex-nam); }
+[data-sex][hidden] { display: none !important; }
+.sex-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .9rem 0; }
+.sex-filter[hidden] { display: none; }
+.sex-filter-label { font-size: .875rem; color: var(--muted); margin-right: .2rem; }
+.sex-filter button { font: inherit; font-size: .9rem; min-height: 2.5rem; padding: .35rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.sex-filter button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.sex-filter button[aria-pressed="true"] .sex-sym { color: inherit; }
+.sex-filter button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.home-ages .sex-filter { margin-bottom: 0; }
+/* The home peek lists every action but shows only the first four that the
+   filter leaves visible. */
+.peek-list > li:nth-child(n + 5 of :not([hidden])) { display: none; }

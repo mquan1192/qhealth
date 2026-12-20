@@ -15,6 +15,19 @@ pub fn fold(s: &str) -> String {
     out
 }
 
+/// Folded spellings that mean the same thing as a word the pages use. The
+/// pages say "tiểu đường", the formal name is "đái tháo đường".
+const SYNONYMS: [(&str, &str); 1] = [("dai thao duong", "tieu duong")];
+
+/// Rewrites a folded query so a formal name finds the everyday one.
+pub fn synonyms(folded: &str) -> String {
+    let mut q = folded.to_owned();
+    for (from, to) in SYNONYMS {
+        q = q.replace(from, to);
+    }
+    q
+}
+
 fn base(c: char) -> char {
     const TABLE: [(char, &str); 7] = [
         ('a', "àáảãạăằắẳẵặâầấẩẫậ"),

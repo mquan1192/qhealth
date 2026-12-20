@@ -173,7 +173,7 @@ impl Library {
     /// Searches titles, aliases and summaries. Every query word must match;
     /// title matches rank first. Diacritics are ignored.
     pub fn search(&self, query: &str, limit: usize) -> Vec<&Entry> {
-        let q = text::fold(query);
+        let q = text::synonyms(&text::fold(query));
         let words: Vec<&str> = text::words(&q).collect();
         if words.is_empty() {
             return Vec::new();
