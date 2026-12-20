@@ -21,7 +21,7 @@ Phase: P0 Foundation, in progress.
 | T-010 | Content fact-check review (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-content.md | done: PASS WITH FIXES (0 blocker, 2 major, 6 minor, 6 nit), all fixed |
 | T-012 | UI audit: crawl of every page at 390/1440 light/dark, ui_lint, contrast | T2 | Opus 5.5 high | web/css/app.css | done |
 | T-013 | BMI calculator `/bmi` (server + live script, QĐ 2892/QĐ-BYT scale, waist rule) | T2 | Opus 5.5 high | crates/qhealth/src/bmi.rs, web/templates/bmi.html, content/sources/tools.toml | done |
-| T-014 | UI/UX proposal with Liquid Glass (q-design:web + q-design:liquid-glass, path A: CSS only) | T2 | Opus 5.5 high | design canvas (not in repo) | waiting for owner |
+| T-014 | UI/UX proposal with Liquid Glass (q-design:web + q-design:liquid-glass, path A: CSS only) | T2 | Opus 5.5 high | design canvas (not in repo); applied in PR #1 | done 2026-12-20: owner approved mockup; glass header + mobile tab bar + age-peek home. VERIFIED fmt, clippy, 44 tests, check, 174-page crawl at 390/1440 light/dark, contrast gate 34/34. UNKNOWN: Safari/Firefox, real devices |
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
 
 ## Decisions and assumptions

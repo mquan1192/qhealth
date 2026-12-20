@@ -2,7 +2,8 @@
 // 1. instant search suggestions in the header,
 // 2. the theme toggle without a page reload,
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
-// 4. the BMI result while typing (same bands as the server, read from the page).
+// 4. the BMI result while typing (same bands as the server, read from the page),
+// 5. on the home page, a quick look at one age group (remembered on this device only).
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
 
 const fold = (s) =>
@@ -188,7 +189,32 @@ function setupBmi(box) {
   form.addEventListener("submit", (e) => { e.preventDefault(); update(); });
 }
 
+// ---------------------------------------------------------------- age peek
+function setupPeeks(list) {
+  const hint = document.querySelector("[data-peek-hint]");
+  const panels = [...document.querySelectorAll("[data-peek-panel]")];
+  const chips = [...list.querySelectorAll("a[data-peek]")];
+  if (!hint || !panels.length) return;
+  const pick = (slug, remember) => {
+    const panel = panels.find((p) => p.dataset.peekPanel === slug);
+    if (!panel) return false;
+    panels.forEach((p) => { p.hidden = p !== panel; });
+    hint.hidden = true;
+    chips.forEach((c) => { if (c.dataset.peek === slug) c.setAttribute("aria-current", "true"); else c.removeAttribute("aria-current"); });
+    if (remember) { try { localStorage.setItem("qh_stage", slug); } catch { /* private mode */ } }
+    return true;
+  };
+  chips.forEach((c) => {
+    c.setAttribute("aria-controls", `peek-${c.dataset.peek}`);
+    c.addEventListener("click", (e) => { if (pick(c.dataset.peek, true)) e.preventDefault(); });
+  });
+  let saved = null;
+  try { saved = localStorage.getItem("qh_stage"); } catch { /* ignore */ }
+  if (saved) pick(saved, false);
+}
+
 document.querySelectorAll("form.search").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
+document.querySelectorAll("[data-peeks]").forEach(setupPeeks);
