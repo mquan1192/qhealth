@@ -51,8 +51,20 @@ impl VaultRuntime {
     /// attempt, so `qhealth vault reset-guard` and a new vault file take effect
     /// without a restart, and a broken guard file closes only the vault.
     pub fn new(cfg: VaultConfig, secure: bool) -> Result<Self, Error> {
-        let pepper_text = std::fs::read_to_string(&cfg.pepper_file)
-            .map_err(|e| Error::Pepper(format!("{}: {e}", cfg.pepper_file.display())))?;
+        let from_env = std::env::var(Pepper::ENV)
+            .ok()
+            .filter(|v| !v.trim().is_empty());
+        let pepper_text = match (from_env, &cfg.pepper_file) {
+            (Some(v), _) => v,
+            (None, Some(path)) => std::fs::read_to_string(path)
+                .map_err(|e| Error::Pepper(format!("{}: {e}", path.display())))?,
+            (None, None) => {
+                return Err(Error::Pepper(format!(
+                    "set {} or vault.pepper_file",
+                    Pepper::ENV
+                )));
+            }
+        };
         let pepper = Pepper::parse(&pepper_text)?;
         Ok(Self {
             cfg,

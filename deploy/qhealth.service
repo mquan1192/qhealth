@@ -1,0 +1,48 @@
+# systemd unit for QHealth on a QHome web host (site id `health`).
+# Install: /etc/systemd/system/qhealth.service. Memory, CPU weight and the
+# QHome environment files (/etc/qhome/sites.env, /etc/qhome/health.env) come
+# from the QHome drop-in /etc/systemd/system/qhealth.service.d/qhome.conf.
+
+[Unit]
+Description=QHealth, family health handbook
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=health
+Group=health
+ExecStart=/opt/health/current/qhealth serve --config /etc/qhome/health.toml
+Restart=on-failure
+RestartSec=2
+
+# Writes only to /var/lib/health (vault file, failure counter); logs go to journald.
+StateDirectory=health
+StateDirectoryMode=0700
+ProtectSystem=strict
+ReadWritePaths=/var/lib/health
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+NoNewPrivileges=yes
+UMask=0077
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged
+
+[Install]
+WantedBy=multi-user.target

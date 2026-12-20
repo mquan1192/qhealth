@@ -7,7 +7,9 @@ use std::path::Path;
 use qhealth_vault::{Envelope, Guard, KdfParams, Pepper, VaultData, check_pin, open, seal};
 
 pub const VAULT_USAGE: &str = "vault commands:
-  qhealth vault pepper --out FILE                       create a new pepper file (mode 0600)
+  qhealth vault pepper --out FILE [--env]               create a new pepper file (mode 0600);
+                                                        --env writes QHEALTH_VAULT_PEPPER=<hex>
+                                                        for systemd's EnvironmentFile
   qhealth vault seal --in PLAIN.toml --out FILE.qhv --pepper FILE
                                                         check and encrypt the vault TOML
   qhealth vault open --in FILE.qhv --pepper FILE --out PLAIN.toml
@@ -32,7 +34,12 @@ pub fn vault(args: &[String]) -> Result<(), String> {
         Some("pepper") => {
             let out = need(args, "--out")?;
             let pepper = Pepper::generate().map_err(|e| e.to_string())?;
-            write_private(Path::new(&out), pepper.to_file_text().as_bytes(), false)?;
+            let text = if args.iter().any(|a| a == "--env") {
+                pepper.to_env_line()
+            } else {
+                pepper.to_file_text()
+            };
+            write_private(Path::new(&out), text.as_bytes(), false)?;
             eprintln!(
                 "pepper written to {out}. Keep it out of the data directory and out of vault backups."
             );

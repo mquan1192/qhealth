@@ -35,7 +35,7 @@ fn fixture(name: &str, with_vault: bool) -> Fixture {
         std::fs::write(dir.join("vault.qhv"), env.to_file_text()).unwrap();
         cfg.vault = Some(VaultConfig {
             file: dir.join("vault.qhv"),
-            pepper_file: dir.join("pepper"),
+            pepper_file: Some(dir.join("pepper")),
             guard_file: dir.join("guard.json"),
             idle_minutes: 10,
             max_minutes: 30,

@@ -1,4 +1,4 @@
-//! Server configuration (`/etc/qhealth/qhealth.toml`; sample in
+//! Server configuration (`/etc/qhome/health.toml`; sample in
 //! `config/example/qhealth.toml`).
 
 use std::net::SocketAddr;
@@ -31,8 +31,11 @@ pub struct VaultConfig {
     /// unlock, so replacing it needs no restart.
     pub file: PathBuf,
     /// The pepper file: 64 hex digits, readable only by the service user,
-    /// kept outside the data directory and its backups.
-    pub pepper_file: PathBuf,
+    /// kept outside the data directory and its backups. Optional: the
+    /// environment variable `QHEALTH_VAULT_PEPPER` (set by systemd's
+    /// `EnvironmentFile`, a root-owned 0600 file) takes precedence.
+    #[serde(default)]
+    pub pepper_file: Option<PathBuf>,
     /// The failure counter (written by the server).
     pub guard_file: PathBuf,
     /// Minutes an unlocked session lives without activity (default 10).

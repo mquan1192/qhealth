@@ -70,6 +70,13 @@ impl KdfParams {
 #[derive(Clone)]
 pub struct Pepper([u8; PEPPER_LEN]);
 
+/// Name of the pepper's environment variable, usable in `concat!`.
+macro_rules! env_var {
+    () => {
+        "QHEALTH_VAULT_PEPPER"
+    };
+}
+
 impl Pepper {
     /// A new random pepper.
     pub fn generate() -> Result<Self, Error> {
@@ -80,7 +87,11 @@ impl Pepper {
 
     /// Parses the pepper file content: 64 hex digits, surrounding whitespace
     /// ignored.
+    /// Reads 64 hex digits. Also accepts the line of an environment file,
+    /// `QHEALTH_VAULT_PEPPER=<hex>`, so the operator keeps one copy.
     pub fn parse(text: &str) -> Result<Self, Error> {
+        let text = text.trim();
+        let text = text.strip_prefix(concat!(env_var!(), "=")).unwrap_or(text);
         let bytes = hex::decode(text.trim())
             .ok_or_else(|| Error::Pepper("not hex".into()))?
             .try_into()
@@ -94,6 +105,15 @@ impl Pepper {
         s.push('\n');
         s
     }
+
+    /// The pepper as one line of an environment file for systemd's
+    /// `EnvironmentFile` (`QHEALTH_VAULT_PEPPER=<hex>`).
+    pub fn to_env_line(&self) -> String {
+        format!("{}={}\n", Self::ENV, hex::encode(&self.0))
+    }
+
+    /// The environment variable the server reads the pepper from.
+    pub const ENV: &'static str = env_var!();
 }
 
 impl std::fmt::Debug for Pepper {
@@ -252,6 +272,16 @@ mod tests {
 
     fn pepper() -> Pepper {
         Pepper::parse(&"ab".repeat(32)).unwrap()
+    }
+
+    #[test]
+    fn pepper_reads_hex_and_env_line() {
+        let p = Pepper::generate().unwrap();
+        assert_eq!(Pepper::parse(&p.to_file_text()).unwrap().0, p.0);
+        let line = p.to_env_line();
+        assert!(line.starts_with("QHEALTH_VAULT_PEPPER="));
+        assert_eq!(Pepper::parse(&line).unwrap().0, p.0);
+        assert!(Pepper::parse("OTHER_VAR=abcd").is_err());
     }
 
     #[test]

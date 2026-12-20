@@ -17,11 +17,11 @@ Goal: the family's sample prescriptions, readable from any device after entering
 ## Operator workflow (on a trusted machine)
 
 ```sh
-qhealth vault pepper --out /etc/qhealth/vault.pepper          # once; chmod 600, never in backups of the vault
+qhealth vault pepper --out /etc/qhome/health.env --env          # once; chmod 600, never in backups of the vault
 cp config/example/vault-sample.toml ~/vault-plain.toml          # edit with the real data
-qhealth vault seal --in ~/vault-plain.toml --out vault.qhv --pepper /etc/qhealth/vault.pepper
+qhealth vault seal --in ~/vault-plain.toml --out vault.qhv --pepper /etc/qhome/health.env
 shred -u ~/vault-plain.toml                                     # delete the plain copy
-qhealth vault open --in vault.qhv --pepper /etc/qhealth/vault.pepper --out ~/vault-plain.toml   # to edit later (0600)
+qhealth vault open --in vault.qhv --pepper /etc/qhome/health.env --out ~/vault-plain.toml   # to edit later (0600)
 ```
 
 The PIN is asked on standard input without echo (or taken from `QHEALTH_PIN` for scripts; avoid setting it inline, it lands in shell history). Replacing `vault.qhv` on the server and `qhealth vault reset-guard` both take effect on the next attempt, without a restart. A broken guard file closes the vault only; public pages keep working.

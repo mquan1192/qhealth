@@ -2,12 +2,12 @@
 //! manages the prescription vault.
 //!
 //! ```text
-//! qhealth serve [--config /etc/qhealth/qhealth.toml]
+//! qhealth serve [--config /etc/qhome/health.toml]
 //! qhealth check
-//! qhealth vault pepper --out /etc/qhealth/vault.pepper
-//! qhealth vault seal  --in plain.toml --out vault.qhv --pepper /etc/qhealth/vault.pepper
-//! qhealth vault open  --in vault.qhv --pepper /etc/qhealth/vault.pepper
-//! qhealth vault reset-guard --guard /var/lib/qhealth/vault-guard.json
+//! qhealth vault pepper --out /etc/qhome/health.env --env
+//! qhealth vault seal  --in plain.toml --out vault.qhv --pepper /etc/qhome/health.env
+//! qhealth vault open  --in vault.qhv --pepper /etc/qhome/health.env
+//! qhealth vault reset-guard --guard /var/lib/health/vault-guard.json
 //! ```
 //!
 //! The PIN is read from `QHEALTH_PIN` if set, otherwise from standard input
