@@ -39,3 +39,38 @@ ja = "豚レバーは鉄、ビタミンA、ビタミンB12がとても豊富で�
 vi = "Số liệu cho gan sống. 100 g gan có 6.502 µg vitamin A (RAE), vượt xa nhu cầu một ngày: xem mức tối đa ở trang vitamin A trước khi ăn thường xuyên."
 en = "Figures are for raw liver. 100 g has 6,502 µg of vitamin A (RAE), far above a day's needs: see the upper limit on the vitamin A page before eating it often."
 ja = "数値は生のレバーのもの。100 g中のビタミンAは6,502 µg（RAE）で、1日の必要量を大きく超える。よく食べる前にビタミンAのページの上限を確認する。"
+
+[[t]]
+vi = "Thịt ba chỉ có hơn một nửa là chất béo, nên nhiều calo hơn thịt nạc nhiều lần."
+en = "More than half of pork belly is fat, so it has several times the calories of lean pork."
+ja = "豚バラ肉は半分以上が脂質で、カロリーは赤身肉の数倍です。"
+
+[[t]]
+vi = "Số liệu cho thịt sống."
+en = "Figures are for raw meat."
+ja = "数値は生の肉のもの。"
+
+[[t]]
+vi = "Sườn lợn có cả nạc và mỡ, nhiều đạm nhưng cũng nhiều chất béo."
+en = "Pork ribs hold both lean and fat: plenty of protein, but also plenty of fat."
+ja = "豚スペアリブは赤身と脂があり、たんぱく質も脂質も多く含みます。"
+
+[[t]]
+vi = "Số liệu cho phần thịt sống, không tính xương."
+en = "Figures are for the raw meat, bone not counted."
+ja = "数値は骨を除いた生の肉のもの。"
+
+[[t]]
+vi = "Pa tê gan nhiều sắt và vitamin A, đồng thời nhiều chất béo và muối."
+en = "Liver pate is high in iron and vitamin A, and also in fat and salt."
+ja = "レバーパテは鉄とビタミンAが多い一方、脂質と塩分も多めです。"
+
+[[t]]
+vi = "Thịt chế biến sẵn nhiều muối và chất béo."
+en = "Processed meat is high in salt and fat."
+ja = "加工肉は塩分と脂質が多めです。"
+
+[[t]]
+vi = "Số liệu cho thịt lợn hộp; giò, chả Việt Nam có thể khác."
+en = "Figures are for canned pork; Vietnamese gio and cha may differ."
+ja = "数値は豚肉の缶詰のもの。ベトナムのハム（ゾー、チャー）とは異なる場合があります。"

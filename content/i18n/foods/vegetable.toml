@@ -144,3 +144,23 @@ ja = "にんにくは少量を薬味に使うため、食事の栄養素への�
 vi = "Số liệu cho tép tỏi sống; mỗi bữa thường chỉ dùng vài gam."
 en = "Figures are for raw cloves; a meal usually uses only a few grams."
 ja = "数値は生のにんにくのもの。1食に使うのは通常数グラム。"
+
+[[t]]
+vi = "Hành tây tạo vị ngọt cho món ăn, ít calo."
+en = "Onion adds sweetness to a dish with few calories."
+ja = "玉ねぎは料理に甘みを加え、カロリーは控えめです。"
+
+[[t]]
+vi = "Xà lách rất ít calo, thường ăn sống kèm món cuốn, món nướng."
+en = "Lettuce has very few calories and is often eaten raw with rolls and grilled dishes."
+ja = "レタスはカロリーがとても低く、巻き物や焼き物に生で添えます。"
+
+[[t]]
+vi = "Số liệu cho xà lách romaine."
+en = "Figures are for romaine lettuce."
+ja = "数値はロメインレタスのもの。"
+
+[[t]]
+vi = "Nấm hương ít calo, làm món ăn đậm vị."
+en = "Shiitake is low in calories and deepens the flavour of a dish."
+ja = "しいたけは低カロリーで、料理の味に深みを出します。"

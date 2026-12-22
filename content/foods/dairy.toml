@@ -101,3 +101,36 @@ vitamin-d = 0.6
 acid-beo-bao-hoa = 18.87
 cholesterol = 99.0
 nuoc = 37.02
+
+[[food]]
+slug = "sua-dac"
+name = "Sữa đặc có đường"
+name_en = "Sweetened condensed milk"
+aliases = ["sữa đặc", "sữa ông thọ"]
+group = "dairy"
+summary = "Hơn một nửa sữa đặc là đường."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01095"]
+[food.per_100g]
+nang-luong = 321.0
+protein = 7.91
+lipid = 8.7
+glucid = 54.4
+chat-xo = 0.0
+duong = 54.4
+canxi = 284.0
+sat = 0.19
+magie = 26.0
+kali = 371.0
+natri = 127.0
+kem = 0.94
+vitamin-c = 2.6
+vitamin-b9 = 11.0
+vitamin-b12 = 0.44
+vitamin-a = 74.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 5.49
+cholesterol = 34.0
+nuoc = 27.16

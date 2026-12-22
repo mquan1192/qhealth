@@ -17,6 +17,8 @@ pub struct FileDoc {
     #[serde(default)]
     pub food: Vec<Food>,
     #[serde(default)]
+    pub dish: Vec<Dish>,
+    #[serde(default)]
     pub stage: Vec<Stage>,
     #[serde(default)]
     pub medicine: Vec<Medicine>,
@@ -253,12 +255,11 @@ pub enum FoodGroup {
     Fat,
     Nut,
     Drink,
-    Dish,
     Other,
 }
 
 impl FoodGroup {
-    pub const ALL: [Self; 14] = [
+    pub const ALL: [Self; 13] = [
         Self::Grain,
         Self::Tuber,
         Self::Legume,
@@ -271,7 +272,6 @@ impl FoodGroup {
         Self::Fat,
         Self::Nut,
         Self::Drink,
-        Self::Dish,
         Self::Other,
     ];
 
@@ -289,8 +289,70 @@ impl FoodGroup {
             Self::Fat => "Dầu mỡ",
             Self::Nut => "Hạt",
             Self::Drink => "Đồ uống",
-            Self::Dish => "Món ăn",
             Self::Other => "Khác",
+        }
+    }
+}
+
+/// A common dish. It carries no nutrition figures of its own: they are the sum
+/// of its ingredients (see [`crate::Library::dish_facts`]).
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Dish {
+    pub slug: String,
+    pub name: String,
+    #[serde(default)]
+    pub name_en: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
+    pub group: DishGroup,
+    /// What one portion is (`1 tô`).
+    pub serving: String,
+    pub summary: String,
+    /// The assumed portion, in grams of each food as its table describes it.
+    pub ingredients: Vec<Ingredient>,
+    #[serde(default)]
+    pub notes: Vec<String>,
+    pub refs: Vec<String>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Ingredient {
+    /// Slug of a food.
+    pub food: String,
+    pub g: f64,
+    /// Set when the food stands in for something else (`bánh tráng`).
+    #[serde(default)]
+    pub label: String,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum DishGroup {
+    Noodle,
+    Rice,
+    Cake,
+    Savoury,
+    Sweet,
+}
+
+impl DishGroup {
+    pub const ALL: [Self; 5] = [
+        Self::Noodle,
+        Self::Rice,
+        Self::Cake,
+        Self::Savoury,
+        Self::Sweet,
+    ];
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Noodle => "Phở, bún, miến, mì",
+            Self::Rice => "Cơm, xôi, cháo",
+            Self::Cake => "Bánh và món cuốn",
+            Self::Savoury => "Món ăn với cơm",
+            Self::Sweet => "Đồ ngọt, đồ uống",
         }
     }
 }
@@ -588,7 +650,10 @@ pub struct GuideMeta {
     pub slug: String,
     pub title: String,
     pub summary: String,
-    /// Where it is listed (`bo-y-te`, `gioi-thieu`).
+    /// Other words people search for, for search only.
+    #[serde(default)]
+    pub keywords: String,
+    /// Where it is listed (`bo-y-te`, `benh`, `gioi-thieu`).
     pub section: String,
     #[serde(default)]
     pub order: u32,

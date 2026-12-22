@@ -471,3 +471,207 @@ ja = ["ビタミンB群", "ビタミンB6"]
 [supplement.omega-3-dau-ca]
 en = ["Omega-3, fish oil", "fish oil", "omega 3", "DHA", "EPA"]
 ja = ["オメガ3・魚油", "魚油", "オメガ3", "DHA", "EPA"]
+
+[food.gao-nep]
+en = ["Glutinous rice (dry)", "sticky rice", "sweet rice"]
+ja = ["もち米（乾燥）", "もち米", "餅米"]
+
+[food.mi-trung]
+en = ["Egg noodles (cooked)", "noodles"]
+ja = ["卵麺（ゆで）", "中華麺", "麺"]
+
+[food.mien]
+en = ["Glass noodles (dry)", "cellophane noodles", "mung bean noodles"]
+ja = ["春雨（乾燥）", "はるさめ", "緑豆春雨"]
+
+[food.bot-gao]
+en = ["Rice flour", "rice paper"]
+ja = ["米粉", "上新粉", "ライスペーパー"]
+
+[food.bot-mi]
+en = ["Wheat flour", "flour", "white flour"]
+ja = ["小麦粉", "薄力粉", "中力粉"]
+
+[food.thit-ba-chi]
+en = ["Pork belly", "belly pork"]
+ja = ["豚バラ肉", "豚ばら", "バラ肉"]
+
+[food.suon-lon]
+en = ["Pork ribs", "spareribs", "pork spare ribs"]
+ja = ["豚スペアリブ", "スペアリブ", "豚の骨付き肉"]
+
+[food.pate-gan]
+en = ["Liver pate", "pate", "liver pate"]
+ja = ["レバーパテ", "パテ", "レバーペースト"]
+
+[food.thit-nguoi]
+en = ["Luncheon meat (pork)", "spam", "canned pork", "cold cuts"]
+ja = ["ランチョンミート（豚）", "スパム", "缶詰の豚肉"]
+
+[food.cua]
+en = ["Crab", "blue crab"]
+ja = ["かに", "カニ", "蟹"]
+
+[food.ca-tra]
+en = ["Catfish", "pangasius", "basa"]
+ja = ["なまず", "ナマズ", "バサ", "パンガシウス"]
+
+[food.dua-thom]
+en = ["Pineapple", "pineapples"]
+ja = ["パイナップル", "パイン"]
+
+[food.hanh-tay]
+en = ["Onion", "onions"]
+ja = ["玉ねぎ", "たまねぎ", "タマネギ"]
+
+[food.xa-lach]
+en = ["Lettuce", "romaine"]
+ja = ["レタス", "ロメインレタス", "サラダ菜"]
+
+[food.nam-huong]
+en = ["Shiitake mushroom (raw)", "shiitake", "mushrooms"]
+ja = ["しいたけ（生）", "シイタケ", "椎茸", "きのこ"]
+
+[food.nuoc-cot-dua]
+en = ["Coconut milk", "coconut cream"]
+ja = ["ココナッツミルク", "ココナツミルク"]
+
+[food.sua-dac]
+en = ["Sweetened condensed milk", "condensed milk"]
+ja = ["加糖練乳", "練乳", "コンデンスミルク"]
+
+[food.duong-kinh]
+en = ["White sugar", "table sugar", "granulated sugar"]
+ja = ["白砂糖", "砂糖", "グラニュー糖"]
+
+[food.muoi-an]
+en = ["Table salt", "salt"]
+ja = ["食塩", "塩"]
+
+[food.nuoc-dung-bo]
+en = ["Beef stock", "beef broth", "bone broth", "stock"]
+ja = ["牛骨スープ（だし）", "ビーフストック", "スープストック"]
+
+[food.ca-phe]
+en = ["Black coffee (no sugar)", "coffee"]
+ja = ["ブラックコーヒー（無糖）", "コーヒー", "珈琲"]
+
+[dish.pho-bo]
+en = ["Beef pho", "pho", "pho bo", "beef noodle soup"]
+ja = ["牛肉のフォー", "フォー", "フォーボー"]
+
+[dish.pho-ga]
+en = ["Chicken pho", "pho ga", "chicken noodle soup"]
+ja = ["鶏肉のフォー", "フォーガー"]
+
+[dish.bun-bo-hue]
+en = ["Hue beef noodle soup", "bun bo hue"]
+ja = ["フエ風牛肉ブン（ブンボーフエ）", "ブンボーフエ", "ブンボー"]
+
+[dish.bun-cha]
+en = ["Grilled pork with noodles (bun cha)", "bun cha"]
+ja = ["ブンチャー（焼き豚肉のつけ麺）", "ブンチャー"]
+
+[dish.bun-rieu]
+en = ["Crab noodle soup (bun rieu)", "bun rieu"]
+ja = ["ブンリュウ（かにとトマトのスープ麺）", "ブンリュウ"]
+
+[dish.bun-thit-nuong]
+en = ["Noodles with grilled pork", "bun thit nuong"]
+ja = ["焼き豚のせブン（ブンティットヌオン）", "ブンティットヌオン"]
+
+[dish.hu-tieu]
+en = ["Hu tieu Nam Vang (pork and shrimp noodles)", "hu tieu"]
+ja = ["フーティウ・ナムヴァン（豚とえびの麺）", "フーティウ"]
+
+[dish.mien-ga]
+en = ["Glass noodle soup with chicken", "mien ga"]
+ja = ["鶏肉の春雨スープ（ミエンガー）", "ミエンガー"]
+
+[dish.mi-xao-bo]
+en = ["Stir-fried noodles with beef", "mi xao bo"]
+ja = ["牛肉焼きそば", "ミーサオボー"]
+
+[dish.com-tam]
+en = ["Broken rice with pork rib and egg", "com tam", "broken rice"]
+ja = ["コムタム（豚スペアリブと卵の砕き米）", "コムタム"]
+
+[dish.com-ga]
+en = ["Chicken rice", "com ga"]
+ja = ["鶏飯（コムガー）", "コムガー"]
+
+[dish.com-rang]
+en = ["Fried rice", "com rang", "egg fried rice"]
+ja = ["チャーハン（五目）", "コムザン", "焼き飯"]
+
+[dish.xoi-xeo]
+en = ["Sticky rice with mung bean", "xoi xeo", "sticky rice"]
+ja = ["ソイセオ（緑豆のおこわ）", "ソイ", "おこわ"]
+
+[dish.xoi-lac]
+en = ["Sticky rice with peanuts", "xoi lac"]
+ja = ["ソイラック（ピーナッツのおこわ）", "ソイラック"]
+
+[dish.chao-ga]
+en = ["Chicken rice porridge", "chao ga", "congee", "rice porridge"]
+ja = ["鶏がゆ", "おかゆ", "チャオガー"]
+
+[dish.banh-mi-thit]
+en = ["Banh mi with cold cuts", "banh mi", "vietnamese sandwich"]
+ja = ["バインミー（ハムとパテ）", "バインミー"]
+
+[dish.banh-mi-trung]
+en = ["Banh mi with fried eggs", "banh mi trung", "egg sandwich"]
+ja = ["バインミー（目玉焼き）", "バインミーチュン"]
+
+[dish.banh-cuon]
+en = ["Steamed rice rolls", "banh cuon"]
+ja = ["バインクオン（蒸し春巻き）", "バインクオン"]
+
+[dish.banh-xeo]
+en = ["Sizzling pancake (banh xeo)", "banh xeo", "vietnamese pancake"]
+ja = ["バインセオ", "ベトナム風お好み焼き"]
+
+[dish.banh-bao]
+en = ["Steamed pork bun", "banh bao", "bao"]
+ja = ["バインバオ（肉まん）", "肉まん", "バインバオ"]
+
+[dish.goi-cuon]
+en = ["Fresh spring rolls", "goi cuon", "summer rolls"]
+ja = ["生春巻き", "ゴイクオン"]
+
+[dish.nem-ran]
+en = ["Fried spring rolls", "nem ran", "cha gio", "egg rolls"]
+ja = ["揚げ春巻き", "ネムザン", "チャーゾー"]
+
+[dish.thit-kho-trung]
+en = ["Braised pork with egg", "thit kho", "caramelised pork"]
+ja = ["豚肉と卵の煮込み", "ティットコー", "豚の角煮"]
+
+[dish.ca-kho]
+en = ["Caramelised braised fish", "ca kho", "ca kho to"]
+ja = ["魚の甘辛煮（カーコー）", "カーコー"]
+
+[dish.canh-chua-ca]
+en = ["Sweet and sour fish soup", "canh chua"]
+ja = ["魚の甘酸っぱいスープ（カインチュア）", "カインチュア"]
+
+[dish.dau-sot-ca-chua]
+en = ["Tofu in tomato sauce", "dau sot ca chua"]
+ja = ["豆腐のトマト煮", "ダウソットカーチュア"]
+
+[dish.rau-muong-xao-toi]
+en = ["Stir-fried morning glory with garlic", "rau muong xao toi", "water spinach"]
+ja = ["空心菜のにんにく炒め", "空芯菜炒め"]
+
+[dish.trung-ran]
+en = ["Fried eggs (omelette)", "trung ran", "fried egg", "omelette"]
+ja = ["ベトナム風卵焼き", "チュンザン", "オムレツ"]
+
+[dish.che-dau-xanh]
+en = ["Sweet mung bean soup", "che dau xanh", "che"]
+ja = ["緑豆のチェー", "チェー"]
+
+[dish.ca-phe-sua-da]
+en = ["Iced coffee with condensed milk", "ca phe sua da", "vietnamese coffee"]
+ja = ["ベトナム風練乳アイスコーヒー", "カフェスアダー", "ベトナムコーヒー"]

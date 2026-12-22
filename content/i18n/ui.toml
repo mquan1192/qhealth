@@ -1476,3 +1476,183 @@ ja = "妊娠"
 vi = "Rau"
 en = "Vegetables"
 ja = "野菜"
+
+[[t]]
+vi = "Phở, bún, miến, mì"
+en = "Noodle dishes"
+ja = "麺料理"
+
+[[t]]
+vi = "Cơm, xôi, cháo"
+en = "Rice, sticky rice, porridge"
+ja = "ご飯、おこわ、かゆ"
+
+[[t]]
+vi = "Bánh và món cuốn"
+en = "Banh and rolls"
+ja = "バインと巻き物"
+
+[[t]]
+vi = "Món ăn với cơm"
+en = "Dishes eaten with rice"
+ja = "ご飯のおかず"
+
+[[t]]
+vi = "Đồ ngọt, đồ uống"
+en = "Sweets and drinks"
+ja = "甘味と飲み物"
+
+[[t]]
+vi = "Món ăn Việt bao nhiêu calo?"
+en = "How many calories are in Vietnamese dishes?"
+ja = "ベトナム料理のカロリーは？"
+
+[[t]]
+vi = "Calo, đạm và muối ước tính của một phần phở, bún, cơm, bánh mì và món ăn gia đình quen thuộc."
+en = "Estimated calories, protein and salt in one portion of pho, noodles, rice, banh mi and everyday home dishes."
+ja = "フォー、麺、ご飯、バインミー、家庭料理一人前の推定カロリー、たんぱく質、塩分。"
+
+[[t]]
+vi = "Số liệu là ước tính của QHealth, tính từ khối lượng nguyên liệu giả định của một phần. Quán khác nhau, tô to nhỏ khác nhau, nên con số thật có thể chênh nhiều."
+en = "The figures are QHealth estimates, worked out from assumed amounts of ingredients in one portion. Places and bowl sizes differ, so the real figure may be quite different."
+ja = "数値は、一人前の材料の量を仮定して計算したQHealthの推定です。店や器の大きさによって、実際の値は大きく異なることがあります。"
+
+[[t]]
+vi = "Muối tính cả nước chấm và nước dùng, như khi ăn hết."
+en = "Salt includes the dipping sauce and the broth, as if all were eaten."
+ja = "塩分は、つけだれとスープもすべて食べた場合の値です。"
+
+[[t]]
+vi = "Muối (g)"
+en = "Salt (g)"
+ja = "塩分（g）"
+
+[[t]]
+vi = "Muối"
+en = "Salt"
+ja = "塩分"
+
+[[t]]
+vi = "Đạm"
+en = "Protein"
+ja = "たんぱく質"
+
+[[t]]
+vi = "Chất béo"
+en = "Fat"
+ja = "脂質"
+
+[[t]]
+vi = "Bột đường"
+en = "Carbohydrate"
+ja = "炭水化物"
+
+[[t]]
+vi = "Chất xơ"
+en = "Fibre"
+ja = "食物繊維"
+
+[[t]]
+vi = "{0}: bao nhiêu calo?"
+en = "{0}: how many calories?"
+ja = "{0}のカロリーは？"
+
+[[t]]
+vi = "khoảng {0} kcal"
+en = "about {0} kcal"
+ja = "約{0} kcal"
+
+[[t]]
+vi = "Nhiều calo nhất: {0}."
+en = "Most calories: {0}."
+ja = "カロリーが最も多い材料：{0}。"
+
+[[t]]
+vi = "Nhiều muối nhất: {0}."
+en = "Most salt: {0}."
+ja = "塩分が最も多い材料：{0}。"
+
+[[t]]
+vi = "Người lớn nên ăn không quá 5 g muối mỗi ngày"
+en = "Adults should have at most 5 g of salt a day"
+ja = "大人の塩分は1日5 g以下に"
+
+[[t]]
+vi = "Tính từ những gì"
+en = "What went into the sum"
+ja = "計算のもと"
+
+[[t]]
+vi = "QHealth giả định khối lượng từng nguyên liệu rồi cộng lại. Thịt, cá, rau tính theo cân sống; rau thơm và gia vị khác không tính. Nơi bạn ăn có thể khác nhiều."
+en = "QHealth assumed the weight of each ingredient and added them up. Meat, fish and vegetables are weighed raw; herbs and other seasonings are left out. Where you eat may be quite different."
+ja = "各材料の重さを仮定して合計しました。肉、魚、野菜は生の重さで、香草やその他の調味料は含みません。実際に食べる料理とは大きく異なることがあります。"
+
+[[t]]
+vi = "Nguyên liệu"
+en = "Ingredient"
+ja = "材料"
+
+[[t]]
+vi = "Lượng (g)"
+en = "Amount (g)"
+ja = "量（g）"
+
+[[t]]
+vi = "So với số liệu đã công bố"
+en = "Compared with published figures"
+ja = "公表されている数値との比較"
+
+[[t]]
+vi = "{0}, {1}: khoảng {2} kcal, {3} g đạm, {4} g muối. Ước tính từ nguyên liệu."
+en = "{0}, {1}: about {2} kcal, {3} g of protein, {4} g of salt. Estimated from the ingredients."
+ja = "{0}（{1}）：約{2} kcal、たんぱく質{3} g、塩分{4} g。材料からの推定です。"
+
+[[t]]
+vi = "Có trong món"
+en = "Found in these dishes"
+ja = "使われている料理"
+
+[[t]]
+vi = "Xem calo của món ăn: phở, bún, cơm, bánh mì"
+en = "See the calories of dishes: pho, noodles, rice, banh mi"
+ja = "料理のカロリーを見る：フォー、麺、ご飯、バインミー"
+
+[[t]]
+vi = "Calo của {0} món"
+en = "Calories in {0} dishes"
+ja = "{0}品のカロリー"
+
+[[t]]
+vi = "Bệnh thường gặp"
+en = "Common conditions"
+ja = "よくある病気"
+
+[[t]]
+vi = "Ăn gì, khi nào đi khám"
+en = "What to eat, when to see a doctor"
+ja = "食事と受診の目安"
+
+[[t]]
+vi = "Bệnh thường gặp: ăn gì, làm gì, khi nào đi khám"
+en = "Common conditions: what to eat, what to do, when to see a doctor"
+ja = "よくある病気：食事、対処、受診の目安"
+
+[[t]]
+vi = "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết và tay chân miệng; phòng ngừa HPV."
+en = "Eating with diabetes, high blood pressure, high cholesterol, fatty liver and gout; danger signs of dengue and hand, foot and mouth disease; preventing HPV."
+ja = "糖尿病、高血圧、脂質異常症、脂肪肝、痛風の食事。デング熱と手足口病の危険なサイン。HPVの予防。"
+
+[[t]]
+vi = "Các trang này giúp bạn hiểu và chuẩn bị câu hỏi cho bác sĩ, không thay cho khám bệnh."
+en = "These pages help you understand and prepare questions for your doctor; they do not replace a visit."
+ja = "これらのページは、理解を深め、医師への質問を準備するためのもので、診察に代わるものではありません。"
+
+[[t]]
+vi = "calo kcal năng lượng món ăn khẩu phần bao nhiêu"
+en = "calories kcal energy dish portion"
+ja = "カロリー kcal エネルギー 料理 一人前"
+
+[[t]]
+vi = "Bệnh"
+en = "Conditions"
+ja = "病気"

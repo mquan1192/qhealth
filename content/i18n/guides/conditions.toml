@@ -1,0 +1,526 @@
+# English and Japanese for the condition pages (content/guides, section "benh"). The key is one block of the page.
+
+[[t]]
+vi = "Tiểu đường nên ăn gì, hạn chế gì"
+en = "Diabetes: what to eat and what to limit"
+ja = "糖尿病の食事：食べたいもの、控えたいもの"
+
+[[t]]
+vi = "Người bị tiểu đường típ 2 vẫn ăn được cơm và trái cây, quan trọng là lượng và loại. Trang này tóm tắt hướng dẫn của Bộ Y tế về ăn uống, vận động và cách xử trí khi hạ đường huyết."
+en = "People with type 2 diabetes can still eat rice and fruit; the amount and the kind matter. This page sums up the Ministry of Health guidance on food, exercise and what to do when blood sugar drops."
+ja = "2型糖尿病でもご飯や果物は食べられます。大切なのは量と種類です。食事、運動、低血糖のときの対処について、ベトナム保健省の指針をまとめました。"
+
+[[t]]
+vi = "hạ đường huyết, đường huyết cao, kiêng gì, HbA1c"
+en = "low blood sugar, high blood sugar, hypoglycemia, HbA1c, avoid"
+ja = "低血糖, 血糖値, 高血糖, HbA1c, 食べてはいけないもの"
+
+[[t]]
+vi = "> **Run tay, đói cồn cào, tim đập nhanh, lú lẫn** ở người đang dùng thuốc tiểu đường có thể là hạ đường huyết. Xem cách xử trí ở dưới. Nếu người bệnh bất tỉnh, co giật hoặc không tự nuốt được, gọi **115** ngay và không đổ nước hay thức ăn vào miệng."
+en = "> **Shaking, sudden hunger, a fast heartbeat or confusion** in someone taking diabetes medicine may be low blood sugar. See what to do below. If the person is unconscious, has a seizure or cannot swallow, call **115** at once and do not put drink or food in their mouth."
+ja = "> 糖尿病の薬を使っている人の**手の震え、急な空腹感、動悸、混乱**は低血糖かもしれません。対処は下をご覧ください。意識がない、けいれんしている、自分で飲み込めないときは、すぐに**115**（ベトナムの救急）に電話し、口に飲み物や食べ物を入れないでください。"
+
+[[t]]
+vi = "## Nên ăn"
+en = "## What to eat"
+ja = "## 食べたいもの"
+
+[[t]]
+vi = "- **Ngũ cốc nguyên hạt** thay một phần cơm trắng: [gạo lứt](/thuc-pham/gao-lut), ngô, yến mạch.\n- **Rau** trong mọi bữa, để đủ [chất xơ](/dinh-duong/chat-xo).\n- **Trái cây nguyên quả**, ưu tiên loại làm đường huyết tăng chậm: [ổi](/thuc-pham/oi), lê, táo, [cam](/thuc-pham/cam).\n- **Cá, thịt nạc, đậu phụ, đậu đỗ** để có đủ đạm."
+en = "- **Whole grains** in place of some white rice: [brown rice](/thuc-pham/gao-lut), corn, oats.\n- **Vegetables** at every meal, for enough [fibre](/dinh-duong/chat-xo).\n- **Whole fruit**, preferably kinds that raise blood sugar slowly: [guava](/thuc-pham/oi), pear, apple, [orange](/thuc-pham/cam).\n- **Fish, lean meat, tofu and beans** for enough protein."
+ja = "- 白米の一部を**全粒穀物**に：[玄米](/thuc-pham/gao-lut)、とうもろこし、オートミール。\n- **野菜**を毎食。[食物繊維](/dinh-duong/chat-xo)を十分に。\n- **果物は丸ごと**。血糖がゆっくり上がるものを優先：[グアバ](/thuc-pham/oi)、梨、りんご、[オレンジ](/thuc-pham/cam)。\n- **魚、赤身の肉、豆腐、豆類**でたんぱく質を。"
+
+[[t]]
+vi = "## Nên hạn chế"
+en = "## What to limit"
+ja = "## 控えたいもの"
+
+[[t]]
+vi = "- Nước ngọt, trà sữa, nước ép: nên ăn cả quả thay vì uống nước ép.\n- Trái cây làm đường huyết tăng nhanh: [dưa hấu](/thuc-pham/dua-hau), vải, nhãn, [xoài](/thuc-pham/xoai). Chuối và đu đủ ở mức trung bình.\n- Thịt mỡ, da, nội tạng, đồ rán.\n- Rượu bia: có thể gây hạ đường huyết."
+en = "- Soft drinks, milk tea and juice: eat the whole fruit instead of drinking juice.\n- Fruit that raises blood sugar fast: [watermelon](/thuc-pham/dua-hau), lychee, longan, [mango](/thuc-pham/xoai). Banana and papaya are in between.\n- Fatty meat, skin, organ meat and fried food.\n- Alcohol: it can cause low blood sugar."
+ja = "- 清涼飲料、ミルクティー、ジュース：ジュースより果物を丸ごと。\n- 血糖が上がりやすい果物：[すいか](/thuc-pham/dua-hau)、ライチ、龍眼、[マンゴー](/thuc-pham/xoai)。バナナとパパイヤは中程度です。\n- 脂身、皮、内臓、揚げ物。\n- お酒：低血糖を起こすことがあります。"
+
+[[t]]
+vi = "## Mục tiêu mỗi ngày"
+en = "## Daily targets"
+ja = "## 1日の目標"
+
+[[t]]
+vi = "| Mục | Mức trong hướng dẫn của Bộ Y tế (2020) |\n|---|---|\n| Bột đường | 50–60% năng lượng, không dưới 130 g |\n| Đạm | 15–20% năng lượng; người có biến chứng thận cần ít hơn, theo bác sĩ |\n| Chất béo | 20–30% năng lượng (có chỗ trong cùng văn bản ghi 20–25%); chất béo bão hòa dưới 10% |\n| Chất xơ | 20–30 g |\n| Muối | dưới 5 g |\n| Rượu bia | tối đa 1–2 đơn vị, mỗi đơn vị khoảng 300 ml bia hoặc 120 ml vang |"
+en = "| Item | Level in the Ministry of Health guidance (2020) |\n|---|---|\n| Carbohydrate | 50–60% of energy, not below 130 g |\n| Protein | 15–20% of energy; less with kidney complications, as the doctor advises |\n| Fat | 20–30% of energy (20–25% elsewhere in the same document); saturated fat below 10% |\n| Fibre | 20–30 g |\n| Salt | below 5 g |\n| Alcohol | at most 1–2 units, one unit being about 300 ml of beer or 120 ml of wine |"
+ja = "| 項目 | 保健省の指針（2020年）の目安 |\n|---|---|\n| 炭水化物 | エネルギーの50～60%、130 g以上 |\n| たんぱく質 | エネルギーの15～20%。腎臓の合併症がある人は医師の指示で少なめに |\n| 脂質 | エネルギーの20～30%（同じ文書の別の箇所では20～25%）、飽和脂肪酸は10%未満 |\n| 食物繊維 | 20～30 g |\n| 塩分 | 5 g未満 |\n| お酒 | 1～2単位まで。1単位はビール約300 mlまたはワイン120 ml |"
+
+[[t]]
+vi = "Nếu thừa cân, hướng dẫn khuyên giảm 5–10% cân nặng trong 3–6 tháng. Bạn có thể xem [chỉ số BMI](/bmi) của mình."
+en = "If you are overweight, the guidance advises losing 5–10% of your weight in 3–6 months. You can check your [BMI](/bmi)."
+ja = "過体重の場合、指針は3～6か月で体重の5～10%を減らすことを勧めています。[BMI](/bmi)を確かめてみましょう。"
+
+[[t]]
+vi = "## Áp dụng vào bữa ăn Việt"
+en = "## In a Vietnamese meal"
+ja = "## ベトナムの食事では"
+
+[[t]]
+vi = "- Ăn ba bữa đều đặn; có cần bữa phụ hay không là tùy từng người và thuốc đang dùng.\n- Một đĩa [cơm tấm](/mon-an/com-tam) có 250 g cơm: bớt cơm, thêm rau, bớt nước mắm ngọt.\n- Ăn [phở](/mon-an/pho-bo), bún thì bớt bánh, thêm rau và thịt nạc.\n- [Chè](/mon-an/che-dau-xanh) và [cà phê sữa](/mon-an/ca-phe-sua-da) chứa nhiều đường thêm vào."
+en = "- Eat three regular meals; whether you need snacks depends on you and your medicine.\n- A plate of [broken rice](/mon-an/com-tam) holds 250 g of rice: take less rice, more vegetables and less sweet fish sauce.\n- With [pho](/mon-an/pho-bo) and other noodle soups, take fewer noodles, more vegetables and lean meat.\n- [Sweet bean soup](/mon-an/che-dau-xanh) and [coffee with condensed milk](/mon-an/ca-phe-sua-da) hold a lot of added sugar."
+ja = "- 1日3食を規則正しく。間食が必要かどうかは人と薬によります。\n- [コムタム](/mon-an/com-tam)一皿にはご飯が250 g。ご飯と甘いたれを減らし、野菜を増やしましょう。\n- [フォー](/mon-an/pho-bo)や麺類は、麺を減らして野菜と赤身肉を増やします。\n- [チェー](/mon-an/che-dau-xanh)や[練乳コーヒー](/mon-an/ca-phe-sua-da)には砂糖が多く加えられています。"
+
+[[t]]
+vi = "## Vận động"
+en = "## Exercise"
+ja = "## 運動"
+
+[[t]]
+vi = "Bộ Y tế khuyên đi bộ tổng cộng 150 phút mỗi tuần (khoảng 30 phút mỗi ngày), không nghỉ 2 ngày liền, và tập kháng lực 2–3 lần mỗi tuần. Đi bộ 10–15 phút sau bữa ăn cũng có ích. Không tập khi đường huyết trên 14,0 hoặc dưới 5,5 mmol/L."
+en = "The Ministry of Health advises 150 minutes of walking a week (about 30 minutes a day), without skipping 2 days in a row, and resistance training 2–3 times a week. A walk of 10–15 minutes after meals also helps. Do not exercise when blood glucose is above 14.0 or below 5.5 mmol/L."
+ja = "保健省は週150分の歩行（1日約30分）、2日続けて休まないこと、週2～3回の筋力トレーニングを勧めています。食後10～15分の散歩も役立ちます。血糖が14.0 mmol/Lを超えるとき、5.5 mmol/L未満のときは運動を控えます。"
+
+[[t]]
+vi = "## Khi bị hạ đường huyết"
+en = "## When blood sugar is low"
+ja = "## 低血糖のとき"
+
+[[t]]
+vi = "Đường huyết dưới 3,9 mmol/L (70 mg/dL) là thấp. Nếu người bệnh còn tỉnh táo và tự nuốt được:"
+en = "Blood glucose below 3.9 mmol/L (70 mg/dL) is low. If the person is alert and can swallow:"
+ja = "血糖が3.9 mmol/L（70 mg/dL）未満は低血糖です。意識がはっきりしていて、自分で飲み込めるときは："
+
+[[t]]
+vi = "1. Ăn hoặc uống ngay 15–20 g đường glucose hoặc đồ ngọt hấp thu nhanh, ví dụ 1 thìa canh (15 ml) đường hoặc mật ong, hay nửa lon nước ngọt thường (không phải loại ăn kiêng).\n2. Đo lại sau 15 phút; còn thấp thì lặp lại. Vẫn thấp sau khi lặp lại hoặc lú lẫn hơn thì gọi 115.\n3. Khi đã ổn, ăn một bữa nhẹ để không bị hạ lại.\n4. Báo bác sĩ, vì có thể cần chỉnh thuốc."
+en = "1. Eat or drink 15–20 g of glucose or fast-acting sugar at once, for example 1 tablespoon (15 ml) of sugar or honey, or half a can of regular (not diet) soda.\n2. Test again after 15 minutes; repeat if it is still low. If it stays low after that, or confusion gets worse, call 115.\n3. Once it is normal, have a snack so that it does not drop again.\n4. Tell your doctor, as your medicine may need adjusting."
+ja = "1. すぐにブドウ糖または吸収の速い糖分を15～20 gとる。例えば砂糖かはちみつ大さじ1（15 ml）、または普通の（ダイエットではない）炭酸飲料を缶の半分。\n2. 15分後に測り直し、まだ低ければ繰り返す。それでも低い、または混乱が強くなるときは115に電話する。\n3. 落ち着いたら、再び下がらないよう軽食をとる。\n4. 薬の調整が必要なことがあるので医師に伝える。"
+
+[[t]]
+vi = "## Khi nào đi khám"
+en = "## When to see a doctor"
+ja = "## 受診の目安"
+
+[[t]]
+vi = "- Khát nhiều, đi tiểu nhiều, mờ mắt, mệt, sụt cân không rõ lý do: đi xét nghiệm đường huyết.\n- Đã có bệnh: khám đúng hẹn, kiểm tra mắt, thận và bàn chân định kỳ.\n- Bị hạ đường huyết: báo bác sĩ sớm.\n- Mục tiêu đường huyết do bác sĩ đặt cho từng người. Mức chung cho người trưởng thành không mang thai là HbA1c dưới 7%, đường huyết trước ăn 4,4–7,2 mmol/L; người cao tuổi có thể nới hơn."
+en = "- Great thirst, frequent urination, blurred vision, tiredness or unexplained weight loss: have your blood glucose tested.\n- Already diagnosed: keep your appointments and have your eyes, kidneys and feet checked regularly.\n- After an episode of low blood sugar: tell your doctor soon.\n- Your doctor sets your own glucose target. The general level for adults who are not pregnant is HbA1c below 7% and glucose before meals of 4.4–7.2 mmol/L; it may be looser for older people."
+ja = "- 強いのどの渇き、頻尿、目のかすみ、だるさ、原因不明の体重減少：血糖の検査を受けましょう。\n- 診断済みの方：予約どおり受診し、目、腎臓、足を定期的に検査します。\n- 低血糖を起こしたら、早めに医師に伝えます。\n- 血糖の目標は医師が一人ひとりに合わせて決めます。妊娠していない成人の一般的な目安はHbA1c 7%未満、食前血糖4.4～7.2 mmol/Lで、高齢者ではもう少し緩めることがあります。"
+
+[[t]]
+vi = "Tăng huyết áp nên ăn gì, hạn chế gì"
+en = "High blood pressure: what to eat and what to limit"
+ja = "高血圧の食事：食べたいもの、控えたいもの"
+
+[[t]]
+vi = "Giảm muối là việc quan trọng nhất trong bữa ăn của người tăng huyết áp, cùng với nhiều rau quả, giữ cân nặng hợp lý và vận động đều."
+en = "Cutting salt matters most at the table when blood pressure is high, together with plenty of vegetables and fruit, a healthy weight and regular exercise."
+ja = "高血圧の食事で最も大切なのは減塩です。野菜と果物を十分にとり、適正体重を保ち、定期的に体を動かしましょう。"
+
+[[t]]
+vi = "cao huyết áp, huyết áp cao, kiêng gì, ăn nhạt"
+en = "hypertension, low salt diet, avoid"
+ja = "高血圧, 血圧が高い, 減塩, 食べてはいけないもの"
+
+[[t]]
+vi = "> **Huyết áp rất cao (thường từ 180/120 mmHg) kèm đau ngực, khó thở, đau đầu dữ dội, nhìn mờ hoặc lú lẫn:** gọi **115** hoặc đến bệnh viện ngay."
+en = "> **Very high blood pressure (usually 180/120 mmHg or more) with chest pain, trouble breathing, severe headache, blurred vision or confusion:** call **115** or go to hospital at once."
+ja = "> **血圧が非常に高く（多くは180/120 mmHg以上）、胸の痛み、息苦しさ、激しい頭痛、目のかすみ、混乱があるとき：** すぐに**115**（ベトナムの救急）に電話するか病院へ。"
+
+[[t]]
+vi = "## Huyết áp bao nhiêu là cao"
+en = "## What counts as high"
+ja = "## どこからが高血圧か"
+
+[[t]]
+vi = "| Mức | Số đo tại phòng khám (mmHg) |\n|---|---|\n| Tối ưu | dưới 120/80 |\n| Bình thường | 120–129 hoặc 80–84 |\n| Tiền tăng huyết áp | 130–139 hoặc 85–89 |\n| Tăng huyết áp độ 1 | 140–159 hoặc 90–99 |\n| Tăng huyết áp độ 2 | 160–179 hoặc 100–109 |\n| Tăng huyết áp độ 3 | từ 180 hoặc từ 110 |"
+en = "| Level | Reading at a clinic (mmHg) |\n|---|---|\n| Optimal | below 120/80 |\n| Normal | 120–129 or 80–84 |\n| Prehypertension | 130–139 or 85–89 |\n| Hypertension, grade 1 | 140–159 or 90–99 |\n| Hypertension, grade 2 | 160–179 or 100–109 |\n| Hypertension, grade 3 | 180 or more, or 110 or more |"
+ja = "| 区分 | 診察室での値（mmHg） |\n|---|---|\n| 至適 | 120/80未満 |\n| 正常 | 120～129または80～84 |\n| 高血圧前症 | 130～139または85～89 |\n| 高血圧1度 | 140～159または90～99 |\n| 高血圧2度 | 160～179または100～109 |\n| 高血圧3度 | 180以上または110以上 |"
+
+[[t]]
+vi = "Bảng theo hướng dẫn của Bộ Y tế (2010). Nếu hai số rơi vào hai mức khác nhau, lấy mức cao hơn. Đo tại nhà thì ngưỡng thấp hơn: từ 135/85. Phần lớn người tăng huyết áp không thấy triệu chứng, nên cách duy nhất để biết là đo."
+en = "The table follows the Ministry of Health guidance (2010). If the two numbers fall in different levels, take the higher level. At home the threshold is lower: 135/85. Most people with high blood pressure feel nothing, so the only way to know is to measure."
+ja = "表は保健省の指針（2010年）によります。二つの値が別の区分に入るときは、高いほうの区分とします。家庭での測定では基準が低く、135/85以上です。多くの人は自覚症状がないため、測ることでしか分かりません。"
+
+[[t]]
+vi = "- **Rau xanh và quả tươi** mỗi ngày, để có đủ [kali](/dinh-duong/kali) và [chất xơ](/dinh-duong/chat-xo).\n- **Cá, thịt nạc, đậu đỗ** thay cho thịt mỡ.\n- **Dầu thực vật** thay cho mỡ động vật.\n- Nêm bằng chanh, tỏi, gừng, tiêu, rau thơm để món nhạt vẫn ngon."
+en = "- **Green vegetables and fresh fruit** every day, for enough [potassium](/dinh-duong/kali) and [fibre](/dinh-duong/chat-xo).\n- **Fish, lean meat and beans** instead of fatty meat.\n- **Vegetable oil** instead of animal fat.\n- Season with lime, garlic, ginger, pepper and herbs so that food with less salt still tastes good."
+ja = "- **緑の野菜と新鮮な果物**を毎日。[カリウム](/dinh-duong/kali)と[食物繊維](/dinh-duong/chat-xo)を十分に。\n- 脂身の代わりに**魚、赤身の肉、豆類**。\n- 動物性の脂の代わりに**植物油**。\n- ライム、にんにく、しょうが、こしょう、香草で味をつけると、薄味でもおいしく食べられます。"
+
+[[t]]
+vi = "**Lưu ý:** nếu bạn bị bệnh thận hoặc đang dùng thuốc huyết áp, hãy hỏi bác sĩ trước khi ăn nhiều đồ giàu kali hoặc dùng muối thay thế có kali."
+en = "**Note:** if you have kidney disease or take blood pressure medicine, ask your doctor before eating a lot of potassium-rich food or using a potassium salt substitute."
+ja = "**注意：** 腎臓病の方や降圧薬を使っている方は、カリウムの多い食品をたくさん食べたり、カリウム入りの代替塩を使ったりする前に、医師に相談してください。"
+
+[[t]]
+vi = "- [Muối](/dinh-duong/natri) và mọi thứ mặn: nước mắm, bột canh, hạt nêm, mì gói, dưa cà muối, giò chả.\n- Chất béo bão hòa và chất béo chuyển hóa.\n- Rượu bia và thuốc lá."
+en = "- [Salt](/dinh-duong/natri) and everything salty: fish sauce, seasoning powder, stock granules, instant noodles, pickles, processed meat.\n- Saturated fat and trans fat.\n- Alcohol and tobacco."
+ja = "- [塩](/dinh-duong/natri)と塩辛いもの全般：ヌクマム、調味粉、顆粒だし、即席麺、漬物、加工肉。\n- 飽和脂肪酸とトランス脂肪酸。\n- お酒とたばこ。"
+
+[[t]]
+vi = "| Mục | Mức |\n|---|---|\n| Muối | không quá 5 g (Nhu cầu dinh dưỡng khuyến nghị 2016); hướng dẫn điều trị 2010 ghi dưới 6 g |\n| Rượu bia | nam dưới 3 cốc, nữ dưới 2 cốc; mỗi cốc bằng 330 ml bia hoặc 120 ml vang; càng ít càng tốt |\n| Vận động | 30–60 phút |\n| Vòng bụng | nam dưới 90 cm, nữ dưới 80 cm |\n| BMI | 18,5–22,9 |"
+en = "| Item | Level |\n|---|---|\n| Salt | at most 5 g (Recommended Dietary Allowances 2016); the 2010 treatment guidance says below 6 g |\n| Alcohol | men below 3 drinks, women below 2; one drink is 330 ml of beer or 120 ml of wine; less is better |\n| Exercise | 30–60 minutes |\n| Waist | men below 90 cm, women below 80 cm |\n| BMI | 18.5–22.9 |"
+ja = "| 項目 | 目安 |\n|---|---|\n| 塩分 | 5 g以下（2016年の栄養推奨量）。2010年の治療指針では6 g未満 |\n| お酒 | 男性3杯未満、女性2杯未満。1杯はビール330 mlまたはワイン120 ml。少ないほどよい |\n| 運動 | 30～60分 |\n| 腹囲 | 男性90 cm未満、女性80 cm未満 |\n| BMI | 18.5～22.9 |"
+
+[[t]]
+vi = "- Một tô [phở bò](/mon-an/pho-bo) hay [bún bò Huế](/mon-an/bun-bo-hue) ăn hết nước có thể đã gần hoặc bằng lượng muối cả ngày. Hãy để lại nước dùng.\n- Chấm nhẹ thay vì rưới; pha loãng nước chấm.\n- Khoảng 25 g nước mắm đã là 5 g muối.\n- Xem [món nào nhiều muối](/mon-an) và [cách giảm muối](/huong-dan/muoi-duong-chat-beo)."
+en = "- A bowl of [beef pho](/mon-an/pho-bo) or [Hue beef noodle soup](/mon-an/bun-bo-hue), broth included, may come close to or reach a whole day of salt. Leave the broth.\n- Dip lightly instead of pouring; dilute the dipping sauce.\n- About 25 g of fish sauce already holds 5 g of salt.\n- See [which dishes are salty](/mon-an) and [how to cut salt](/huong-dan/muoi-duong-chat-beo)."
+ja = "- [牛肉のフォー](/mon-an/pho-bo)や[ブンボーフエ](/mon-an/bun-bo-hue)は、スープまで飲むと1日分近く、またはそれに達する塩分になることがあります。スープは残しましょう。\n- たれはかけずに軽くつけ、薄めて使います。\n- ヌクマム約25 gで塩分5 gになります。\n- [塩分の多い料理](/mon-an)と[減塩の方法](/huong-dan/muoi-duong-chat-beo)もご覧ください。"
+
+[[t]]
+vi = "- Đo nhiều lần vẫn từ 140/90 (tại nhà từ 135/85): đi khám để được chẩn đoán.\n- Đang dùng thuốc: uống đều và tái khám đúng hẹn, **không tự ngừng thuốc** khi số đo đã đẹp.\n- Mục tiêu chung là dưới 140/90; người bị tiểu đường, bệnh thận hoặc nguy cơ tim mạch cao thường là dưới 130/80, do bác sĩ quyết định."
+en = "- Repeated readings of 140/90 or more (135/85 at home): see a doctor for a diagnosis.\n- On medicine: take it regularly, keep your appointments and **do not stop on your own** when the readings look good.\n- The general goal is below 140/90; with diabetes, kidney disease or high cardiovascular risk it is usually below 130/80, as your doctor decides."
+ja = "- 何度測っても140/90以上（家庭では135/85以上）：受診して診断を受けましょう。\n- 薬を使っている方：毎日続けて予約どおり受診し、値が良くなっても**自分の判断でやめない**でください。\n- 一般的な目標は140/90未満。糖尿病、腎臓病、心血管リスクの高い人は多くの場合130/80未満で、医師が決めます。"
+
+[[t]]
+vi = "Mỡ máu cao nên ăn gì, hạn chế gì"
+en = "High cholesterol: what to eat and what to limit"
+ja = "コレステロールが高いときの食事"
+
+[[t]]
+vi = "Khi mỡ máu cao, đổi loại chất béo quan trọng không kém việc ăn ít béo: bớt mỡ động vật và chất béo chuyển hóa, thêm rau, đậu, cá và dầu thực vật."
+en = "When blood fats are high, the kind of fat matters as much as the amount: less animal fat and trans fat, more vegetables, beans, fish and vegetable oil."
+ja = "血中脂質が高いときは、脂質の量と同じくらい種類が大切です。動物性の脂とトランス脂肪酸を減らし、野菜、豆、魚、植物油を増やしましょう。"
+
+[[t]]
+vi = "máu nhiễm mỡ, cholesterol cao, triglycerid, rối loạn lipid máu, kiêng gì"
+en = "high cholesterol, triglycerides, blood fats, dyslipidaemia, avoid"
+ja = "脂質異常症, 高脂血症, 中性脂肪, 食べてはいけないもの"
+
+[[t]]
+vi = "Mỡ máu cao (rối loạn lipid máu) được phát hiện bằng xét nghiệm máu. Ăn uống hợp lý giúp hạ mỡ máu, nhưng nhiều người vẫn cần thuốc."
+en = "High blood fats (dyslipidaemia) are found with a blood test. Eating well helps lower them, but many people still need medicine."
+ja = "血中脂質の異常（脂質異常症）は血液検査で分かります。食事の改善は役立ちますが、薬が必要な人も多くいます。"
+
+[[t]]
+vi = "- **Rau và quả** mỗi bữa; **yến mạch, [gạo lứt](/thuc-pham/gao-lut)** và ngũ cốc nguyên hạt.\n- **Cá biển** như [cá thu](/thuc-pham/ca-thu), [cá hồi](/thuc-pham/ca-hoi).\n- **Đậu nành và đậu phụ**, các loại hạt không muối.\n- **Dầu ô liu, dầu cải** và dầu thực vật khác thay cho mỡ."
+en = "- **Vegetables and fruit** at every meal; **oats, [brown rice](/thuc-pham/gao-lut)** and other whole grains.\n- **Sea fish** such as [mackerel](/thuc-pham/ca-thu) and [salmon](/thuc-pham/ca-hoi).\n- **Soybeans and tofu**, unsalted nuts.\n- **Olive, canola** and other vegetable oils instead of animal fat."
+ja = "- 毎食の**野菜と果物**、**オートミール、[玄米](/thuc-pham/gao-lut)**などの全粒穀物。\n- [さば類](/thuc-pham/ca-thu)や[サーモン](/thuc-pham/ca-hoi)などの**海の魚**。\n- **大豆と豆腐**、無塩のナッツ。\n- 動物性の脂の代わりに**オリーブ油、菜種油**などの植物油。"
+
+[[t]]
+vi = "- Mỡ động vật, da gà, bơ, phô mai béo.\n- Nội tạng; không ăn quá nhiều lòng đỏ trứng.\n- Xúc xích, thịt nguội, đồ ăn nhanh, đồ rán.\n- Bánh kẹo và thực phẩm có chất béo chuyển hóa (trans).\n- Nước ngọt và rượu bia."
+en = "- Animal fat, chicken skin, butter and full-fat cheese.\n- Organ meat; not too many egg yolks.\n- Sausages, cold cuts, fast food and fried food.\n- Cakes, sweets and other foods with trans fat.\n- Soft drinks and alcohol."
+ja = "- 動物性の脂、鶏皮、バター、脂肪の多いチーズ。\n- 内臓。卵黄の食べすぎも控えます。\n- ソーセージ、ハム、ファストフード、揚げ物。\n- トランス脂肪酸を含む菓子や食品。\n- 清涼飲料とお酒。"
+
+[[t]]
+vi = "| Mục | Mức |\n|---|---|\n| Chất béo bão hòa | dưới 7–10% năng lượng |\n| Cholesterol trong thức ăn | dưới 200–300 mg |\n| Chất xơ | từ 20–30 g |\n| Muối | dưới 5 g |\n| Vận động | ít nhất 150 phút mỗi tuần |"
+en = "| Item | Level |\n|---|---|\n| Saturated fat | below 7–10% of energy |\n| Cholesterol in food | below 200–300 mg |\n| Fibre | 20–30 g or more |\n| Salt | below 5 g |\n| Exercise | at least 150 minutes a week |"
+ja = "| 項目 | 目安 |\n|---|---|\n| 飽和脂肪酸 | エネルギーの7～10%未満 |\n| 食事のコレステロール | 200～300 mg未満 |\n| 食物繊維 | 20～30 g以上 |\n| 塩分 | 5 g未満 |\n| 運動 | 週150分以上 |"
+
+[[t]]
+vi = "Các mức này theo Viện Dinh dưỡng Quốc gia (2025). Với người đã bị rối loạn mỡ máu, Trung tâm Dinh dưỡng TP.HCM (2021) khuyên mức chặt hơn: chất béo bão hòa dưới 7%, cholesterol dưới 200 mg."
+en = "These levels come from the National Institute of Nutrition (2025). For people who already have the condition, the Ho Chi Minh City Nutrition Centre (2021) advises the stricter end: saturated fat below 7% and cholesterol below 200 mg."
+ja = "この目安は国立栄養研究所（2025年）によります。すでに診断された人には、ホーチミン市栄養センター（2021年）が、飽和脂肪酸7%未満、コレステロール200 mg未満という厳しいほうの目安を勧めています。"
+
+[[t]]
+vi = "- [Thịt kho](/mon-an/thit-kho-trung) nên dùng thịt nạc hơn, hớt bớt mỡ.\n- Chọn [gỏi cuốn](/mon-an/goi-cuon) thay [nem rán](/mon-an/nem-ran), món luộc hấp thay món rán.\n- Phở, bún: không thêm nước béo.\n- Xem [thực phẩm nhiều chất xơ](/thuc-pham?chat=chat-xo) và [thực phẩm nhiều cholesterol](/thuc-pham?chat=cholesterol)."
+en = "- For [braised pork](/mon-an/thit-kho-trung), use a leaner cut and skim the fat.\n- Choose [fresh rolls](/mon-an/goi-cuon) over [fried rolls](/mon-an/nem-ran), and boiled or steamed dishes over fried ones.\n- With pho and noodle soups, skip the extra fat.\n- See [foods high in fibre](/thuc-pham?chat=chat-xo) and [foods high in cholesterol](/thuc-pham?chat=cholesterol)."
+ja = "- [豚の煮込み](/mon-an/thit-kho-trung)は脂の少ない部位を使い、浮いた脂を取り除きます。\n- [揚げ春巻き](/mon-an/nem-ran)より[生春巻き](/mon-an/goi-cuon)、揚げ物よりゆで物や蒸し物を。\n- フォーや麺類に脂を足さない。\n- [食物繊維の多い食品](/thuc-pham?chat=chat-xo)と[コレステロールの多い食品](/thuc-pham?chat=cholesterol)もご覧ください。"
+
+[[t]]
+vi = "- Chưa từng xét nghiệm mỡ máu: hỏi bác sĩ khi [khám sức khỏe định kỳ](/huong-dan/kham-suc-khoe-dinh-ky).\n- Đang dùng thuốc như [atorvastatin](/thuoc/atorvastatin): không tự ngừng, và báo bác sĩ nếu bị đau cơ bất thường.\n- Hỏi bác sĩ trước khi dùng thực phẩm chức năng \"hạ mỡ máu\"."
+en = "- Never had your blood fats tested: ask at your [regular health check](/huong-dan/kham-suc-khoe-dinh-ky).\n- On a medicine such as [atorvastatin](/thuoc/atorvastatin): do not stop on your own, and tell your doctor about unusual muscle pain.\n- Ask your doctor before taking supplements sold to \"lower cholesterol\"."
+ja = "- 血中脂質を検査したことがない方：[定期健診](/huong-dan/kham-suc-khoe-dinh-ky)で相談しましょう。\n- [アトルバスタチン](/thuoc/atorvastatin)などの薬を使っている方：自分の判断でやめず、いつもと違う筋肉痛があれば医師に伝えます。\n- 「コレステロールを下げる」サプリメントを使う前に医師に相談しましょう。"
+
+[[t]]
+vi = "Gan nhiễm mỡ nên ăn gì, hạn chế gì"
+en = "Fatty liver: what to eat and what to limit"
+ja = "脂肪肝の食事：食べたいもの、控えたいもの"
+
+[[t]]
+vi = "Giảm cân từ từ là cách có bằng chứng rõ nhất để bớt mỡ trong gan. Trong các nguồn chúng tôi đọc, không có món ăn hay thuốc \"giải độc gan\" nào được khuyên dùng thay cho việc này."
+en = "Losing weight gradually is the best-proven way to reduce liver fat. None of the sources we read recommends a food or \"liver detox\" product in its place."
+ja = "ゆっくり体重を減らすことが、肝臓の脂肪を減らす最も根拠のある方法です。私たちが読んだ資料に、その代わりとして勧められている食べ物や「肝臓デトックス」はありませんでした。"
+
+[[t]]
+vi = "mỡ gan, giải độc gan, mát gan, kiêng gì"
+en = "fatty liver disease, NAFLD, liver detox, avoid"
+ja = "脂肪肝, 肝臓, デトックス, 食べてはいけないもの"
+
+[[t]]
+vi = "Trang này nói về gan nhiễm mỡ không do rượu, theo Viện Tiểu đường, Tiêu hóa và Bệnh thận Hoa Kỳ (NIDDK), vì chúng tôi chưa đọc được hướng dẫn riêng về ăn uống của Bộ Y tế cho bệnh này. Nếu bạn uống nhiều rượu bia, việc đầu tiên là ngừng uống và đi khám."
+en = "This page is about fatty liver not caused by alcohol. It follows the US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), as we have not found separate dietary guidance from the Ministry of Health for this condition. If you drink a lot, the first step is to stop and see a doctor."
+ja = "このページは飲酒が原因ではない脂肪肝について、米国国立糖尿病・消化器・腎疾病研究所（NIDDK）の情報をもとにしています。この病気の食事に関する保健省の個別の指針はまだ確認できていません。お酒を多く飲む方は、まず飲酒をやめて受診しましょう。"
+
+[[t]]
+vi = "## Giảm cân bao nhiêu là đủ"
+en = "## How much weight to lose"
+ja = "## どのくらい減らせばよいか"
+
+[[t]]
+vi = "- Giảm ít nhất **3–5%** cân nặng: bớt mỡ trong gan.\n- Giảm **7–10%**: có thể bớt viêm và xơ hóa gan (sẹo trong gan).\n- Giảm **từ từ**. Giảm quá nhanh hoặc ăn thiếu chất có thể làm gan nặng hơn."
+en = "- Losing at least **3–5%** of body weight reduces fat in the liver.\n- Losing **7–10%** may reduce inflammation and scarring.\n- Lose it **gradually**. Losing weight too fast or through malnutrition can make the liver worse."
+ja = "- 体重を**3～5%**以上減らすと、肝臓の脂肪が減ります。\n- **7～10%**減らすと、炎症や線維化が軽くなることがあります。\n- **ゆっくり**減らしましょう。急な減量や栄養不足は肝臓を悪化させることがあります。"
+
+[[t]]
+vi = "Ví dụ, người nặng 70 kg giảm 5% là 3,5 kg. Vận động có ích cho gan ngay cả khi cân nặng chưa giảm."
+en = "For example, 5% for a person of 70 kg is 3.5 kg. Exercise helps the liver even before the weight goes down."
+ja = "例えば体重70 kgの人の5%は3.5 kgです。運動は、体重が減る前でも肝臓に役立ちます。"
+
+[[t]]
+vi = "- **Rau, quả tươi, ngũ cốc nguyên hạt**: những món làm đường huyết tăng chậm.\n- **Cá, đậu phụ, các loại hạt**, dầu thực vật: chất béo không bão hòa thay cho chất béo bão hòa.\n- Khẩu phần vừa phải; xem [calo của món ăn](/mon-an)."
+en = "- **Vegetables, fresh fruit and whole grains**: foods that raise blood sugar slowly.\n- **Fish, tofu, nuts** and vegetable oil: unsaturated fat in place of saturated fat.\n- Moderate portions; see the [calories of dishes](/mon-an)."
+ja = "- **野菜、新鮮な果物、全粒穀物**：血糖がゆっくり上がる食品。\n- **魚、豆腐、ナッツ**、植物油：飽和脂肪酸を不飽和脂肪酸に置き換えます。\n- 量はほどほどに。[料理のカロリー](/mon-an)も参考に。"
+
+[[t]]
+vi = "- Nước ngọt, nước ép, trà sữa, nước tăng lực, đồ nhiều đường.\n- Mỡ động vật, đồ rán, thực phẩm có chất béo chuyển hóa.\n- Rượu bia: càng ít càng tốt."
+en = "- Soft drinks, juice, milk tea, energy drinks and sugary food.\n- Animal fat, fried food and food with trans fat.\n- Alcohol: the less, the better."
+ja = "- 清涼飲料、ジュース、ミルクティー、エナジードリンク、糖分の多い食品。\n- 動物性の脂、揚げ物、トランス脂肪酸を含む食品。\n- お酒：少ないほどよい。"
+
+[[t]]
+vi = "## Thuốc nam, thuốc \"giải độc gan\""
+en = "## Herbal and \"liver detox\" products"
+ja = "## 生薬や「肝臓デトックス」商品"
+
+[[t]]
+vi = "Hãy hỏi bác sĩ trước khi dùng bất kỳ thực phẩm chức năng hay cây thuốc nào: **một số loại thảo dược có thể gây hại cho gan**."
+en = "Ask your doctor before taking any supplement or herbal remedy: **some herbs can damage the liver**."
+ja = "サプリメントや生薬を使う前に医師に相談してください。**肝臓を傷める生薬もあります**。"
+
+[[t]]
+vi = "- Được báo gan nhiễm mỡ khi siêu âm: đi khám để biết gan có viêm hoặc xơ hóa không, và kiểm tra [tiểu đường](/huong-dan/tieu-duong-nen-an-gi), [mỡ máu](/huong-dan/mo-mau-nen-an-gi), huyết áp.\n- **Đi khám ngay** nếu vàng da, vàng mắt, bụng to lên, phù chân, nước tiểu sẫm màu, dễ bầm tím hoặc lú lẫn: đó có thể là dấu hiệu gan đã suy."
+en = "- Told you have fatty liver after an ultrasound: see a doctor to learn whether there is inflammation or scarring, and to check for [diabetes](/huong-dan/tieu-duong-nen-an-gi), [high blood fats](/huong-dan/mo-mau-nen-an-gi) and high blood pressure.\n- **See a doctor at once** for yellow skin or eyes, a swelling belly, swollen legs, dark urine, easy bruising or confusion: these may be signs of a failing liver."
+ja = "- 超音波検査で脂肪肝と言われたら：炎症や線維化の有無を調べ、[糖尿病](/huong-dan/tieu-duong-nen-an-gi)、[脂質異常症](/huong-dan/mo-mau-nen-an-gi)、高血圧も確認しましょう。\n- 皮膚や目が黄色い、お腹がふくらむ、足がむくむ、尿の色が濃い、あざができやすい、混乱がある場合は**すぐに受診**を。肝臓の働きが落ちているサインかもしれません。"
+
+[[t]]
+vi = "Bệnh gút nên ăn gì, kiêng gì"
+en = "Gout: what to eat and what to avoid"
+ja = "痛風の食事：食べたいもの、避けたいもの"
+
+[[t]]
+vi = "Người bị gút nên tránh nội tạng, rượu bia và nước ngọt, ăn vừa phải thịt và hải sản, uống đủ nước. Ăn kiêng giúp giảm số cơn gút nhưng thường không thay được thuốc."
+en = "With gout, avoid organ meat, alcohol and soft drinks, eat meat and seafood in moderation and drink enough water. Diet helps prevent attacks but usually does not replace medicine."
+ja = "痛風では、内臓、お酒、清涼飲料を避け、肉と魚介はほどほどにし、水分を十分にとります。食事は発作の予防に役立ちますが、薬の代わりにはならないのが普通です。"
+
+[[t]]
+vi = "gout, thống phong, axit uric cao, acid uric, purin, kiêng gì"
+en = "uric acid, purine, gout diet"
+ja = "尿酸値, プリン体, 食べてはいけないもの"
+
+[[t]]
+vi = "> **Khớp sưng nóng, đỏ và đau kèm sốt:** đi khám ngay, vì có thể là nhiễm trùng khớp chứ không chỉ là gút."
+en = "> **A hot, red, swollen and painful joint with fever:** see a doctor at once, as it may be a joint infection and not only gout."
+ja = "> **関節が熱く赤く腫れて痛み、発熱もあるとき：** 痛風だけでなく関節の感染かもしれないので、すぐに受診してください。"
+
+[[t]]
+vi = "Gút xảy ra khi axit uric trong máu cao, tạo tinh thể trong khớp. Axit uric sinh ra từ purin, một chất có nhiều trong một số món ăn."
+en = "Gout happens when uric acid in the blood is high and forms crystals in the joints. Uric acid comes from purines, which some foods hold in large amounts."
+ja = "痛風は、血液中の尿酸が高くなり、関節に結晶ができて起こります。尿酸は、一部の食品に多く含まれるプリン体から作られます。"
+
+[[t]]
+vi = "## Chọn món theo lượng purin"
+en = "## Choosing food by purine content"
+ja = "## プリン体の量で選ぶ"
+
+[[t]]
+vi = "| Nhóm | Thực phẩm | Nên ăn thế nào |\n|---|---|---|\n| Ít purin | cơm, ngũ cốc, trứng, sữa, phô mai, rau, quả, các loại hạt | ăn hằng ngày |\n| Vừa | thịt nạc, cá, gia cầm, hải sản, đậu đỗ | dưới 150 g mỗi ngày |\n| Nhiều | óc, gan, thận, nước hầm thịt, cá mòi | tránh |"
+en = "| Group | Food | How to eat it |\n|---|---|---|\n| Low purine | rice, cereals, eggs, milk, cheese, vegetables, fruit, nuts | daily |\n| Medium | lean meat, fish, poultry, seafood, beans | below 150 g a day |\n| High | brain, liver, kidney, meat broth, sardines | avoid |"
+ja = "| 区分 | 食品 | 食べ方 |\n|---|---|---|\n| 少ない | ご飯、穀物、卵、牛乳、チーズ、野菜、果物、ナッツ | 毎日 |\n| 中程度 | 赤身の肉、魚、鶏肉、魚介、豆類 | 1日150 g未満 |\n| 多い | 脳、レバー、腎臓、肉の煮出し汁、いわし | 避ける |"
+
+[[t]]
+vi = "Các nguồn chưa thống nhất về **nấm và măng tây**: bảng của Bệnh viện Nghệ An xếp vào nhóm nhiều purin, còn Mayo Clinic cho rằng rau nhiều purin như măng tây, đậu Hà Lan, rau bina không làm tăng nguy cơ gút. Nếu bạn hay ăn nấm, hãy hỏi bác sĩ."
+en = "Sources disagree about **mushrooms and asparagus**: the table from Nghệ An hospital puts them in the high-purine group, while Mayo Clinic says that high-purine vegetables such as asparagus, green peas and spinach do not raise the risk of gout. If you often eat mushrooms, ask your doctor."
+ja = "**きのことアスパラガス**については資料の見解が分かれます。Nghệ An病院の表ではプリン体の多い区分ですが、Mayo Clinicは、アスパラガス、グリーンピース、ほうれん草などプリン体の多い野菜は痛風のリスクを高めないとしています。きのこをよく食べる方は医師に相談しましょう。"
+
+[[t]]
+vi = "## Đồ uống"
+en = "## Drinks"
+ja = "## 飲み物"
+
+[[t]]
+vi = "- **Uống ít nhất 2 lít nước mỗi ngày; trong cơn gút cấp uống 2–3 lít**, trừ khi bác sĩ dặn hạn chế nước.\n- **Không uống rượu bia trong cơn gút cấp.** Ngoài cơn cũng nên hạn chế; bia là loại nên tránh nhất.\n- Tránh nước ngọt và đồ uống có nhiều đường fructose.\n- Sữa ít béo là lựa chọn tốt.\n- Cà phê: chế độ ăn bệnh viện của Bộ Y tế (2006) khuyên tránh cà phê và trà, còn Mayo Clinic ghi rằng cà phê có thể đi kèm nguy cơ gút thấp hơn. Hãy hỏi bác sĩ nếu bạn uống hằng ngày."
+en = "- **Drink at least 2 litres of water a day, and 2–3 litres during an attack**, unless your doctor has told you to limit fluids.\n- **No alcohol during an attack.** Limit it at other times too; beer is the first to avoid.\n- Avoid soft drinks and drinks high in fructose.\n- Low-fat milk is a good choice.\n- Coffee: the Ministry of Health hospital diets (2006) advise avoiding coffee and tea, while Mayo Clinic notes that coffee may go with a lower risk of gout. Ask your doctor if you drink it daily."
+ja = "- 医師に水分制限を言われていなければ、**水を1日2リットル以上、発作中は2～3リットル**。\n- **発作中はお酒を飲まない。** ふだんも控えめに。特にビールは避けます。\n- 清涼飲料や果糖の多い飲み物を避けます。\n- 低脂肪乳はよい選択です。\n- コーヒー：保健省の病院食の指針（2006年）はコーヒーとお茶を避けるよう勧めていますが、Mayo Clinicはコーヒーが痛風のリスクの低さと関連する可能性を挙げています。毎日飲む方は医師に相談しましょう。"
+
+[[t]]
+vi = "- Hạn chế [nước dùng](/thuc-pham/nuoc-dung-bo) phở, bún, lẩu; ăn cái, để lại nước.\n- Bỏ lòng, gan, tiết canh; hải sản có vỏ ăn tối đa 1–2 lần mỗi tuần.\n- Lấy đạm từ [trứng](/thuc-pham/trung-ga), sữa ít béo và lượng thịt vừa phải.\n- Giảm cân từ từ nếu thừa cân."
+en = "- Limit the [broth](/thuc-pham/nuoc-dung-bo) of pho, noodle soups and hot pot; eat the solids and leave the liquid.\n- Skip organ meat and raw blood pudding; shellfish at most 1–2 times a week.\n- Get protein from [eggs](/thuc-pham/trung-ga), low-fat milk and a moderate amount of meat.\n- Lose weight gradually if you are overweight."
+ja = "- フォー、麺類、鍋の[スープ](/thuc-pham/nuoc-dung-bo)は控え、具だけ食べて汁は残します。\n- 内臓や生の血の料理はやめ、貝や甲殻類は週1～2回まで。\n- たんぱく質は[卵](/thuc-pham/trung-ga)、低脂肪乳、ほどほどの肉から。\n- 過体重の方はゆっくり減量しましょう。"
+
+[[t]]
+vi = "- Một khớp đột ngột đau dữ dội, nhất là ngón chân cái: đi khám để được chẩn đoán. Gút không điều trị có thể làm hỏng khớp.\n- Đã bị gút: xét nghiệm axit uric theo hẹn; mục tiêu thường là dưới 6 mg/dL.\n- Không tự ngừng hoặc đổi liều thuốc hạ axit uric, kể cả trong cơn cấp hay khi đã hết đau. Báo bác sĩ về mọi thuốc đang dùng."
+en = "- Sudden severe pain in a joint, above all the big toe: see a doctor for a diagnosis. Untreated gout can damage the joint.\n- Already diagnosed: have your uric acid tested as planned; the goal is usually below 6 mg/dL.\n- Do not stop uric acid medicine or change the dose on your own, even during an attack or once the pain is gone. Tell your doctor about every medicine you take."
+ja = "- 関節、特に足の親指が突然激しく痛む：受診して診断を受けましょう。治療しないと関節が傷むことがあります。\n- 診断済みの方：予定どおり尿酸値を検査します。目標は多くの場合6 mg/dL未満です。\n- 発作中でも痛みが消えた後でも、尿酸を下げる薬を自分の判断でやめたり量を変えたりしないでください。使っている薬はすべて医師に伝えましょう。"
+
+[[t]]
+vi = "Sốt xuất huyết: dấu hiệu nguy hiểm và chăm sóc tại nhà"
+en = "Dengue: danger signs and care at home"
+ja = "デング熱：危険なサインと自宅でのケア"
+
+[[t]]
+vi = "Sốt xuất huyết dễ trở nặng vào ngày 3–6, đúng lúc sốt bắt đầu giảm. Trang này ghi các dấu hiệu phải đến viện ngay và cách chăm sóc tại nhà theo hướng dẫn mới nhất của Bộ Y tế."
+en = "Dengue tends to turn severe on days 3–6, just as the fever goes down. This page lists the signs that need hospital care at once and how to care for someone at home, following the latest Ministry of Health guidance."
+ja = "デング熱は熱が下がり始める3～6日目に重くなりやすい病気です。すぐに病院へ行くべきサインと自宅でのケアを、保健省の最新の指針に沿ってまとめました。"
+
+[[t]]
+vi = "dengue, muỗi vằn, sốt xuất huyết ngày thứ mấy nguy hiểm"
+en = "dengue fever, dengue hemorrhagic fever, mosquito"
+ja = "デング, 蚊, デング出血熱"
+
+[[t]]
+vi = "> **Đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - Hết sốt hoặc bớt sốt mà lại **thấy khó chịu hơn**\n> - **Đau bụng nhiều**, nôn nhiều, không ăn uống được\n> - **Chảy máu** mũi, miệng hoặc âm đạo bất thường\n> - **Tay chân lạnh, ẩm**; mệt lả, bứt rứt\n> - **Không đi tiểu hơn 6 giờ**\n> - Lú lẫn, vật vã hoặc li bì"
+en = "> **Go to hospital at once, or call 115, for any of these signs:**\n>\n> - The fever is gone or lower, yet the person **feels worse**\n> - **Severe belly pain**, frequent vomiting, unable to eat or drink\n> - Unusual **bleeding** from the nose, mouth or vagina\n> - **Cold, clammy hands and feet**; exhaustion, restlessness\n> - **No urine for more than 6 hours**\n> - Confusion, agitation or lethargy"
+ja = "> **次のサインが一つでもあれば、すぐに病院へ行くか115（ベトナムの救急）に電話してください：**\n>\n> - 熱が下がったのに**かえって具合が悪い**\n> - **強い腹痛**、何度も吐く、飲食できない\n> - 鼻、口、膣からの異常な**出血**\n> - **手足が冷たく湿っている**、ぐったりする、落ち着かない\n> - **6時間を超えて尿が出ない**\n> - 混乱、興奮、うとうとして反応が鈍い"
+
+[[t]]
+vi = "## Bệnh diễn biến thế nào"
+en = "## How the illness develops"
+ja = "## 病気の経過"
+
+[[t]]
+vi = "| Giai đoạn | Thời gian | Điều cần biết |\n|---|---|---|\n| Sốt | ngày 1–3 | sốt cao đột ngột, đau đầu, đau người |\n| Nguy hiểm | ngày 3–6, thường là ngày 4–5 | sốt có thể giảm nhưng dễ trở nặng; theo dõi sát nhất |\n| Hồi phục | từ ngày 7 | khỏe dần, thèm ăn trở lại |"
+en = "| Phase | Time | What to know |\n|---|---|---|\n| Fever | days 1–3 | sudden high fever, headache, body aches |\n| Critical | days 3–6, usually days 4–5 | the fever may drop, but this is when it turns severe; watch most closely |\n| Recovery | from day 7 | strength and appetite return |"
+ja = "| 時期 | 日数 | 知っておきたいこと |\n|---|---|---|\n| 発熱期 | 1～3日目 | 突然の高熱、頭痛、体の痛み |\n| 危険期 | 3～6日目、多くは4～5日目 | 熱が下がっても重くなりやすい時期。最も注意して見守る |\n| 回復期 | 7日目から | 体力と食欲が戻る |"
+
+[[t]]
+vi = "## Chăm sóc tại nhà"
+en = "## Care at home"
+ja = "## 自宅でのケア"
+
+[[t]]
+vi = "Chỉ chăm sóc tại nhà khi bác sĩ đã khám và cho về. Bác sĩ sẽ hẹn khám lại và thử máu, thường là mỗi ngày."
+en = "Care at home only after a doctor has examined the person and sent them home. The doctor will plan check-ups and blood tests, usually every day."
+ja = "自宅でのケアは、医師の診察を受けて帰宅を認められた場合だけにします。医師は再診と血液検査を、多くは毎日予定します。"
+
+[[t]]
+vi = "- **Uống nhiều nước**: oresol pha đúng hướng dẫn, nước lọc, nước dừa, nước cam, nước chanh, cháo loãng. Xem [cách dùng oresol](/thuoc/oresol).\n- **Tránh đồ uống màu nâu, đỏ** như xá xị, sô-cô-la, vì dễ nhầm với máu khi nôn.\n- Nghỉ ngơi, ăn đồ mềm, dễ tiêu.\n- Hạ sốt chỉ bằng [paracetamol](/thuoc/paracetamol) loại đơn chất, đúng theo hướng dẫn của bác sĩ hoặc tờ thuốc.\n- **Ngủ màn cả ban ngày** để muỗi không truyền bệnh sang người khác."
+en = "- **Drink plenty**: oral rehydration solution mixed as directed, water, coconut water, orange juice, lime juice, thin porridge. See [oral rehydration salts](/thuoc/oresol).\n- **Avoid brown or red drinks** such as sarsaparilla or chocolate, as they can be mistaken for blood in vomit.\n- Rest and eat soft food that is easy to digest.\n- For fever, use only single-ingredient [paracetamol](/thuoc/paracetamol), exactly as the doctor or the leaflet says.\n- **Sleep under a net even in the daytime** so that mosquitoes do not pass the illness on."
+ja = "- **水分を十分に**：説明どおりに溶いた経口補水液、水、ココナッツウォーター、オレンジジュース、ライム水、薄いかゆ。[経口補水塩](/thuoc/oresol)もご覧ください。\n- サルサパリラ飲料やチョコレートなど**茶色や赤の飲み物は避ける**。吐いたときに血と間違えやすいためです。\n- 休養し、やわらかく消化のよいものを食べる。\n- 解熱には単一成分の[パラセタモール](/thuoc/paracetamol)だけを、医師または説明書の指示どおりに使う。\n- 蚊がほかの人にうつさないよう、**昼間も蚊帳の中で寝る**。"
+
+[[t]]
+vi = "> **Không dùng [aspirin](/thuoc/aspirin), [ibuprofen](/thuoc/ibuprofen), diclofenac**: các thuốc này làm tăng nguy cơ chảy máu. Không tự dùng corticoid."
+en = "> **Do not take [aspirin](/thuoc/aspirin), [ibuprofen](/thuoc/ibuprofen) or diclofenac**: they raise the risk of bleeding. Do not take corticosteroids on your own."
+ja = "> **[アスピリン](/thuoc/aspirin)、[イブプロフェン](/thuoc/ibuprofen)、ジクロフェナクは使わない**：出血の危険が高まります。自己判断でのステロイドも使わないでください。"
+
+[[t]]
+vi = "## Ai nên được theo dõi tại bệnh viện"
+en = "## Who may need to stay in hospital"
+ja = "## 入院を考えたほうがよい人"
+
+[[t]]
+vi = "Theo Bộ Y tế, bác sĩ có thể cho nhập viện sớm với trẻ nhũ nhi, phụ nữ có thai, người từ 60 tuổi, người thừa cân, người có bệnh mạn tính, người sống một mình hoặc ở xa cơ sở y tế, người không uống được hoặc uống không đủ, và khi gia đình không theo dõi sát được."
+en = "According to the Ministry of Health, doctors may admit early: infants, pregnant women, people aged 60 or over, people who are overweight or have a chronic illness, people who live alone or far from a health facility, people who cannot drink enough, and anyone whose family cannot watch them closely."
+ja = "保健省によると、乳児、妊婦、60歳以上の人、過体重の人、慢性の病気がある人、一人暮らしの人、医療機関から遠い人、水分を十分にとれない人、家族が注意深く見守れない人は、早めの入院が検討されます。"
+
+[[t]]
+vi = "## Phòng bệnh"
+en = "## Prevention"
+ja = "## 予防"
+
+[[t]]
+vi = "- Bệnh lây qua muỗi vằn. Đậy kín bể nước, thay nước lọ hoa, bỏ vật đọng nước quanh nhà để không có loăng quăng.\n- Ngủ màn, mặc áo dài tay, dùng thuốc xua muỗi.\n- Đã có vắc xin sốt xuất huyết; hỏi cơ sở tiêm chủng xem có phù hợp với bạn không."
+en = "- Dengue spreads through Aedes mosquitoes. Cover water tanks, change the water in vases and clear away anything that holds water around the house, so that larvae cannot grow.\n- Sleep under a net, wear long sleeves and use repellent.\n- A dengue vaccine exists; ask a vaccination centre whether it suits you."
+ja = "- デング熱はネッタイシマカなどが媒介します。水がめにふたをし、花瓶の水を替え、家のまわりの水がたまる物を片付けて、ボウフラを防ぎましょう。\n- 蚊帳で寝る、長袖を着る、虫よけを使う。\n- デング熱のワクチンがあります。自分に合うか、接種施設に相談しましょう。"
+
+[[t]]
+vi = "Nguồn chính là Quyết định 3848/QĐ-BYT ngày 08/12/2026, thay cho hướng dẫn năm 2023."
+en = "The main source is Decision 3848/QĐ-BYT of 8 December 2026, which replaces the 2023 guidance."
+ja = "主な出典は、2023年の指針に代わる2026年12月8日付の決定3848/QĐ-BYTです。"
+
+[[t]]
+vi = "Tay chân miệng ở trẻ: dấu hiệu nguy hiểm và chăm sóc"
+en = "Hand, foot and mouth disease: danger signs and care"
+ja = "子どもの手足口病：危険なサインとケア"
+
+[[t]]
+vi = "Trẻ bị tay chân miệng thường hồi phục hoàn toàn nếu không có biến chứng, nhưng một số ít trở nặng rất nhanh, thường trong ngày 2–5. Giật mình là dấu hiệu quan trọng cần để ý."
+en = "Children with hand, foot and mouth disease usually recover fully when there are no complications, but a few turn severe very fast, usually on days 2–5. Startling is an important sign to watch for."
+ja = "手足口病は合併症がなければ多くは完全に回復しますが、まれに急速に重くなり、多くは2～5日目に起こります。「びくっとする」動きは注意すべき大切なサインです。"
+
+[[t]]
+vi = "chân tay miệng, giật mình, loét miệng, trẻ nổi phỏng nước"
+en = "HFMD, hand foot mouth, mouth sores, blisters in children"
+ja = "手足口病, 口内炎, 水ぶくれ"
+
+[[t]]
+vi = "> **Đưa trẻ đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - **Giật mình**, nhất là lúc thiu thiu ngủ\n> - Sốt trên 39°C, hoặc sốt quá 48 giờ\n> - Nôn nhiều\n> - Lừ đừ hoặc quấy khóc, kích thích khác thường\n> - Bỏ bú, bỏ ăn hoặc ăn quá ít\n> - Thở nhanh, khó thở\n> - Da nổi vân tím; hôn mê, co giật"
+en = "> **Take the child to hospital at once, or call 115, for any of these signs:**\n>\n> - **Startling**, above all when falling asleep\n> - Fever above 39°C, or fever for more than 48 hours\n> - Frequent vomiting\n> - Listless, or unusually fussy and irritable\n> - Refuses to feed or eats very little\n> - Fast or difficult breathing\n> - Mottled purple skin; unconsciousness, seizures"
+ja = "> **次のサインが一つでもあれば、すぐに病院へ連れて行くか115（ベトナムの救急）に電話してください：**\n>\n> - 特に寝入りばなに**びくっとする**\n> - 39°Cを超える熱、または48時間を超えて続く熱\n> - 何度も吐く\n> - ぐったりする、またはいつもと違う不機嫌や興奮\n> - 母乳やミルクを飲まない、ほとんど食べない\n> - 呼吸が速い、苦しそう\n> - 皮膚に紫色のまだら模様、意識がない、けいれん"
+
+[[t]]
+vi = "## Nhận biết bệnh"
+en = "## How to recognise it"
+ja = "## 見分け方"
+
+[[t]]
+vi = "- Thường gặp ở trẻ **dưới 5 tuổi**. Ủ bệnh 3–7 ngày.\n- Bắt đầu bằng sốt nhẹ, đau họng, biếng ăn trong 1–2 ngày.\n- Sau đó có **vết loét trong miệng** và **phỏng nước ở lòng bàn tay, lòng bàn chân, gối, mông**, kéo dài 3–10 ngày.\n- Biến chứng có thể vào thần kinh, tim và phổi."
+en = "- Most common in children **under 5**. Incubation takes 3–7 days.\n- It starts with mild fever, sore throat and poor appetite for 1–2 days.\n- Then come **sores in the mouth** and **blisters on the palms, soles, knees and buttocks**, lasting 3–10 days.\n- Complications can affect the nervous system, heart and lungs."
+ja = "- **5歳未満**の子どもに多く、潜伏期は3～7日です。\n- 微熱、のどの痛み、食欲不振が1～2日続いて始まります。\n- その後、**口の中のただれ**と、**手のひら、足の裏、ひざ、お尻の水ぶくれ**が3～10日続きます。\n- 合併症は神経、心臓、肺に及ぶことがあります。"
+
+[[t]]
+vi = "## Chăm sóc tại nhà với thể nhẹ"
+en = "## Care at home for mild cases"
+ja = "## 軽い場合の自宅でのケア"
+
+[[t]]
+vi = "- Cho ăn đồ mềm, nguội, chia nhiều bữa nhỏ; trẻ còn bú thì tiếp tục cho bú.\n- Cho uống đủ nước; giữ miệng sạch.\n- Để trẻ nghỉ ngơi, tránh kích thích. **Không chọc vỡ phỏng nước.**\n- Hạ sốt theo hướng dẫn của bác sĩ; xem [paracetamol](/thuoc/paracetamol). **Không dùng [aspirin](/thuoc/aspirin)** cho trẻ.\n- **Khám lại mỗi 1–2 ngày** trong 7–10 ngày đầu. Trẻ còn sốt thì khám mỗi ngày cho đến khi hết sốt được 48 giờ."
+en = "- Give soft, cool food in several small meals; keep breastfeeding.\n- Offer enough to drink and keep the mouth clean.\n- Let the child rest quietly. **Do not burst the blisters.**\n- Treat fever as the doctor advises; see [paracetamol](/thuoc/paracetamol). **Do not give the child [aspirin](/thuoc/aspirin).**\n- **See the doctor again every 1–2 days** during the first 7–10 days. While there is fever, go every day until the child has been free of fever for 48 hours."
+ja = "- やわらかく冷ましたものを少しずつ何回かに分けて。授乳は続けます。\n- 水分を十分に与え、口の中を清潔に保ちます。\n- 静かに休ませます。**水ぶくれをつぶさないでください。**\n- 熱は医師の指示どおりに対処します。[パラセタモール](/thuoc/paracetamol)もご覧ください。**子どもに[アスピリン](/thuoc/aspirin)を使わないでください。**\n- 最初の7～10日間は**1～2日ごとに再診**。熱がある間は、熱が下がって48時間たつまで毎日受診します。"
+
+[[t]]
+vi = "## Phòng lây"
+en = "## Preventing spread"
+ja = "## うつさないために"
+
+[[t]]
+vi = "- Bệnh lây chủ yếu qua đường tiêu hóa. **Rửa tay bằng xà phòng** cho cả trẻ và người chăm, nhất là sau khi thay tã và trước khi ăn.\n- Lau sạch đồ chơi, sàn nhà, tay nắm cửa; không dùng chung thìa, cốc.\n- Cho trẻ **nghỉ học 7–10 ngày** đầu của bệnh.\n- Hướng dẫn của Bộ Y tế (2024) ghi rằng thế giới đã có vắc xin; chúng tôi chưa thấy lịch tiêm chính thức ở Việt Nam trong văn bản này."
+en = "- It spreads mainly through the digestive route. **Wash hands with soap**, both child and carer, above all after changing nappies and before eating.\n- Clean toys, floors and door handles; do not share spoons or cups.\n- Keep the child **home from school for the first 7–10 days** of the illness.\n- The Ministry of Health guidance (2024) says a vaccine exists in the world; we found no official schedule for Vietnam in that document."
+ja = "- 主に消化管を通じてうつります。特におむつ替えの後と食事の前は、子どもも世話をする人も**石けんで手を洗い**ましょう。\n- おもちゃ、床、ドアノブを拭き、スプーンやコップを共用しない。\n- 発病から**最初の7～10日間は登園・登校を休ませます**。\n- 保健省の指針（2024年）には世界にワクチンがあると書かれていますが、この文書にベトナムの公式な接種日程は見当たりませんでした。"
+
+[[t]]
+vi = "HPV: tiêm vắc xin lúc nào, tầm soát ra sao"
+en = "HPV: when to vaccinate and how to screen"
+ja = "HPV：ワクチンの時期と検診"
+
+[[t]]
+vi = "HPV gây ra khoảng 95% ca ung thư cổ tử cung. Tiêm vắc xin sớm và tầm soát đều đặn giúp phòng được phần lớn; nam giới cũng có thể nhiễm và mắc bệnh do HPV."
+en = "HPV causes about 95% of cervical cancers. Early vaccination and regular screening can prevent most of them; men can catch HPV and fall ill from it too."
+ja = "子宮頸がんの約95%はHPVが原因です。早めのワクチン接種と定期的な検診で大部分を防げます。男性も感染し、HPVによる病気になることがあります。"
+
+[[t]]
+vi = "vắc xin HPV, tiêm HPV, ung thư cổ tử cung, xét nghiệm HPV"
+en = "HPV vaccine, cervical cancer, HPV test"
+ja = "HPVワクチン, 子宮頸がん, 子宮頸がん検診"
+
+[[t]]
+vi = "## HPV là gì"
+en = "## What HPV is"
+ja = "## HPVとは"
+
+[[t]]
+vi = "HPV là nhóm vi rút rất phổ biến, lây chủ yếu qua quan hệ tình dục. Khoảng 90% người nhiễm tự hết trong 1–2 năm. Khi vi rút tồn tại dai dẳng, tế bào có thể biến đổi và thường mất 15–20 năm mới thành ung thư. Người có hệ miễn dịch yếu có thể nhanh hơn, 5–10 năm."
+en = "HPV is a very common group of viruses, spread mainly through sex. About 90% of infected people clear it within 1–2 years. When it persists, cells may change, and it usually takes 15–20 years to become cancer. With a weak immune system it can be faster, 5–10 years."
+ja = "HPVはとてもありふれたウイルスで、主に性的な接触でうつります。感染した人の約90%は1～2年で自然に消えます。感染が続くと細胞が変化し、がんになるまで通常15～20年かかります。免疫が弱い人では5～10年と早まることがあります。"
+
+[[t]]
+vi = "HPV cũng gây ung thư hậu môn, dương vật và miệng họng. Theo WHO, năm 2019 HPV gây khoảng 620.000 ca ung thư ở nữ và 70.000 ca ở nam. Bao cao su giúp giảm nguy cơ lây nhưng không chặn hoàn toàn."
+en = "HPV also causes cancers of the anus, penis, mouth and throat. According to WHO, in 2019 it caused about 620,000 cancers in women and 70,000 in men. Condoms lower the risk but do not remove it."
+ja = "HPVは肛門、陰茎、口やのどのがんの原因にもなります。WHOによると、2019年にHPVによるがんは女性で約620,000例、男性で70,000例でした。コンドームは感染のリスクを下げますが、完全には防げません。"
+
+[[t]]
+vi = "## Tiêm vắc xin"
+en = "## Vaccination"
+ja = "## ワクチン接種"
+
+[[t]]
+vi = "- **Tốt nhất là trước khi có quan hệ tình dục.** WHO ưu tiên bé gái 9–14 tuổi, 1 hoặc 2 mũi; người suy giảm miễn dịch cần 2–3 mũi.\n- Một số nước tiêm cả cho bé trai.\n- Tiêm dịch vụ ở Việt Nam, theo báo VnExpress (2026): 9–15 tuổi tiêm 2 mũi cách nhau 6 tháng; trên 15 tuổi tiêm 3 mũi trong 6 tháng. Hãy hỏi cơ sở tiêm chủng về loại vắc xin và độ tuổi được tiêm."
+en = "- **Best before any sexual contact.** WHO gives priority to girls aged 9–14, with 1 or 2 doses; people with weak immunity need 2–3 doses.\n- Some countries vaccinate boys as well.\n- Paid vaccination in Vietnam, according to VnExpress (2026): ages 9–15 get 2 doses 6 months apart; over 15, 3 doses within 6 months. Ask the vaccination centre about the vaccine and the ages it covers."
+ja = "- **性的接触を経験する前が最適です。** WHOは9～14歳の女子を優先し、1回または2回の接種としています。免疫が弱い人は2～3回必要です。\n- 男子にも接種する国があります。\n- ベトナムの有料接種は、VnExpress（2026年）によると、9～15歳は6か月あけて2回、15歳を超える人は6か月以内に3回です。ワクチンの種類と対象年齢は接種施設に確認しましょう。"
+
+[[t]]
+vi = "## HPV trong tiêm chủng miễn phí ở Việt Nam"
+en = "## HPV in free vaccination in Vietnam"
+ja = "## ベトナムの無料接種とHPV"
+
+[[t]]
+vi = "Thông tư 13/2026/TT-BYT, hiệu lực từ 01/07/2026, đã đưa HPV vào danh mục bệnh phải tiêm chủng. Việc tiêm miễn phí được triển khai dần: kế hoạch 2026–2028 bắt đầu cho bé gái 11 tuổi ở Tuyên Quang, Quảng Ngãi, Đắk Lắk và Trà Vinh (nay là Vĩnh Long), dự kiến từ quý 3 năm 2026 theo VnExpress. Chúng tôi chưa xác minh được ngày bắt đầu thực tế; hãy hỏi trạm y tế nơi bạn ở. Xem thêm [lịch tiêm chủng](/huong-dan/tiem-chung-mo-rong)."
+en = "Circular 13/2026/TT-BYT, in force from 1 July 2026, put HPV on the list of compulsory vaccinations. Free doses come in step by step: the 2026–2028 plan starts with girls aged 11 in Tuyên Quang, Quảng Ngãi, Đắk Lắk and Trà Vinh (now part of Vĩnh Long), planned from quarter 3 of 2026 according to VnExpress. We could not confirm the actual start date; ask your local health station. See also the [vaccination schedule](/huong-dan/tiem-chung-mo-rong)."
+ja = "2026年7月1日施行の通達13/2026/TT-BYTにより、HPVが義務の予防接種のリストに入りました。無料接種は段階的に始まり、2026～2028年の計画ではTuyên Quang、Quảng Ngãi、Đắk Lắk、Trà Vinh（現在はVĩnh Longの一部）の11歳の女子から始めます。VnExpressによると2026年第3四半期からの予定です。実際の開始日は確認できていないので、地域の保健所に確認してください。[予防接種の日程](/huong-dan/tiem-chung-mo-rong)もご覧ください。"
+
+[[t]]
+vi = "## Tầm soát ung thư cổ tử cung"
+en = "## Cervical cancer screening"
+ja = "## 子宮頸がん検診"
+
+[[t]]
+vi = "- Phác đồ của Bệnh viện Từ Dũ, dựa trên tài liệu của Bộ Y tế: **từ 21 tuổi** đã có quan hệ tình dục thì làm phết tế bào; **từ 25 tuổi** có thể xét nghiệm HPV, âm tính thì làm lại sau 3 năm; **từ 30 tuổi** có thể làm cả hai, 3 năm một lần.\n- WHO khuyên phụ nữ **từ 30 tuổi** tầm soát mỗi 5–10 năm bằng xét nghiệm HPV; người sống chung với HIV bắt đầu từ 25 tuổi, mỗi 3–5 năm.\n- Theo WHO, **đã tiêm vắc xin vẫn cần tầm soát**.\n- Tổn thương tiền ung thư phát hiện sớm có thể điều trị trước khi thành ung thư."
+en = "- The protocol of Tu Du Hospital, based on Ministry of Health material: a Pap smear **from age 21** for women who have had sex; an HPV test is possible **from age 25**, repeated after 3 years if negative; **from age 30** both can be done together, every 3 years.\n- WHO advises women **from age 30** to be screened every 5–10 years with an HPV test; women living with HIV start at 25, every 3–5 years.\n- According to WHO, **screening is still needed after vaccination**.\n- Precancerous changes found early can be treated before they become cancer."
+ja = "- 保健省の資料に基づくトゥーズー病院の手順：性交経験のある**21歳から**細胞診、**25歳から**HPV検査ができ、陰性なら3年後に再検査。**30歳から**は両方を同時に3年ごとに受けられます。\n- WHOは**30歳から**5～10年ごとのHPV検査を勧めています。HIVとともに生きる女性は25歳から3～5年ごとです。\n- WHOによると、**接種後も検診が必要です**。\n- 前がん病変は早く見つければ、がんになる前に治療できます。"
+
+[[t]]
+vi = "- Ra máu âm đạo bất thường: giữa kỳ kinh, sau quan hệ hoặc sau mãn kinh.\n- Khí hư nhiều, có mùi hôi; đau lưng, đau chân hoặc đau vùng chậu kéo dài.\n- Từ 21 tuổi, đã có quan hệ tình dục mà chưa từng tầm soát: hỏi khi [khám sức khỏe định kỳ](/huong-dan/kham-suc-khoe-dinh-ky)."
+en = "- Unusual vaginal bleeding: between periods, after sex or after the menopause.\n- Heavier or foul-smelling discharge; lasting pain in the back, legs or pelvis.\n- Aged 21 or over, have had sex and never been screened: ask at your [regular health check](/huong-dan/kham-suc-khoe-dinh-ky)."
+ja = "- 不正出血：月経の間、性交後、閉経後の出血。\n- おりものが増えた、においが強い。腰、足、骨盤の痛みが続く。\n- 21歳以上で性交経験があり、検診を受けたことがない方：[定期健診](/huong-dan/kham-suc-khoe-dinh-ky)で相談しましょう。"

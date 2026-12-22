@@ -142,7 +142,7 @@ pub struct NavItem {
 }
 
 /// The top navigation, in order.
-pub const NAV: [NavItem; 7] = [
+pub const NAV: [NavItem; 8] = [
     NavItem {
         key: "dinh-duong",
         href: "/dinh-duong",
@@ -157,6 +157,11 @@ pub const NAV: [NavItem; 7] = [
         key: "theo-tuoi",
         href: "/theo-tuoi",
         label: "Theo độ tuổi",
+    },
+    NavItem {
+        key: "benh",
+        href: "/benh",
+        label: "Bệnh",
     },
     NavItem {
         key: "thuoc",
@@ -463,6 +468,7 @@ pub struct CompositionRow<'a> {
 struct FoodPage<'a> {
     page: Chrome<'a>,
     f: &'a Food,
+    dishes: Vec<&'a Dish>,
     group: &'static str,
     rows: Vec<CompositionRow<'a>>,
     refs: Vec<&'a Source>,
@@ -502,9 +508,164 @@ pub async fn food(s: Site, Path(slug): Path<String>) -> Response {
         FoodPage {
             page,
             f,
+            dishes: s.lib().dishes_with(&f.slug).collect(),
             group: f.group.label(),
             rows,
             refs: s.lib().sources_of(&f.refs),
+        }
+        .render(),
+        PAGE_CACHE,
+    )
+}
+
+// ---------------------------------------------------------------- dishes
+
+/// The facts of a dish as printed: an estimate, so no false precision.
+pub struct FactsView {
+    pub kcal: String,
+    pub protein: String,
+    pub fat: String,
+    pub carb: String,
+    pub fibre: String,
+    pub salt: String,
+}
+
+impl FactsView {
+    fn of(s: &Site, d: &Dish) -> Self {
+        let f = s.lib().dish_facts(d);
+        let n = |v: f64| s.lang.num(v);
+        Self {
+            kcal: n((f.kcal / 10.0).round() * 10.0),
+            protein: n(f.protein.round()),
+            fat: n(f.fat.round()),
+            carb: n(f.carb.round()),
+            fibre: n(f.fibre.round()),
+            salt: n((f.salt * 10.0).round() / 10.0),
+        }
+    }
+}
+
+pub struct DishRow<'a> {
+    pub dish: &'a Dish,
+    pub facts: FactsView,
+}
+
+pub struct DishGroupView<'a> {
+    pub label: &'static str,
+    pub items: Vec<DishRow<'a>>,
+}
+
+#[derive(Template)]
+#[template(path = "dishes.html")]
+struct DishesPage<'a> {
+    page: Chrome<'a>,
+    groups: Vec<DishGroupView<'a>>,
+}
+
+pub async fn dishes(s: Site) -> Response {
+    let groups = DishGroup::ALL
+        .iter()
+        .map(|&g| DishGroupView {
+            label: g.label(),
+            items: s
+                .lib()
+                .dishes
+                .iter()
+                .filter(|d| d.group == g)
+                .map(|dish| DishRow {
+                    dish,
+                    facts: FactsView::of(&s, dish),
+                })
+                .collect(),
+        })
+        .filter(|g| !g.items.is_empty())
+        .collect();
+    let page = chrome(
+        &s,
+        "Món ăn Việt bao nhiêu calo?",
+        "Calo, đạm và muối ước tính của một phần phở, bún, cơm, bánh mì và món ăn gia đình quen thuộc.",
+        "thuc-pham",
+        "/mon-an",
+    );
+    html(
+        StatusCode::OK,
+        DishesPage { page, groups }.render(),
+        PAGE_CACHE,
+    )
+}
+
+pub struct IngredientRow<'a> {
+    pub food: &'a Food,
+    pub label: &'a str,
+    pub grams: String,
+    pub kcal: String,
+}
+
+#[derive(Template)]
+#[template(path = "dish.html")]
+struct DishPage<'a> {
+    page: Chrome<'a>,
+    d: &'a Dish,
+    group: &'static str,
+    facts: FactsView,
+    top_energy: &'a str,
+    /// Empty when the portion has next to no salt.
+    top_salt: Option<&'a str>,
+    rows: Vec<IngredientRow<'a>>,
+    refs: Vec<&'a Source>,
+}
+
+pub async fn dish(s: Site, Path(slug): Path<String>) -> Response {
+    let lib = s.lib();
+    let Some(d) = lib.dish(&slug) else {
+        return missing(&s);
+    };
+    let top = |nutrient: &str| {
+        d.ingredients
+            .iter()
+            .max_by(|a, b| {
+                lib.ingredient_amount(a, nutrient)
+                    .total_cmp(&lib.ingredient_amount(b, nutrient))
+            })
+            .and_then(|i| lib.food(&i.food))
+            .map_or("", |f| f.name.as_str())
+    };
+    let rows = d
+        .ingredients
+        .iter()
+        .filter_map(|i| {
+            Some(IngredientRow {
+                food: lib.food(&i.food)?,
+                label: &i.label,
+                grams: s.lang.num(i.g),
+                kcal: s.lang.num(lib.ingredient_amount(i, "nang-luong").round()),
+            })
+        })
+        .collect();
+    let facts = FactsView::of(&s, d);
+    let title = lib.f("{0}: bao nhiêu calo?", &[&d.name]);
+    let about = lib.f(
+        "{0}, {1}: khoảng {2} kcal, {3} g đạm, {4} g muối. Ước tính từ nguyên liệu.",
+        &[
+            &d.name,
+            &d.serving,
+            &facts.kcal,
+            &facts.protein,
+            &facts.salt,
+        ],
+    );
+    let page = chrome(&s, title, about, "thuc-pham", format!("/mon-an/{}", d.slug));
+    html(
+        StatusCode::OK,
+        DishPage {
+            page,
+            d,
+            group: d.group.label(),
+            top_energy: top("nang-luong"),
+            top_salt: (lib.dish_facts(d).salt >= 0.5).then(|| top("natri")),
+            facts,
+            rows,
+            refs: lib.sources_of(&d.refs),
         }
         .render(),
         PAGE_CACHE,
@@ -785,6 +946,32 @@ pub async fn moh(s: Site) -> Response {
 }
 
 #[derive(Template)]
+#[template(path = "conditions.html")]
+struct ConditionsPage<'a> {
+    page: Chrome<'a>,
+    guides: Vec<&'a Guide>,
+}
+
+pub async fn conditions(s: Site) -> Response {
+    let page = chrome(
+        &s,
+        "Bệnh thường gặp: ăn gì, làm gì, khi nào đi khám",
+        "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết và tay chân miệng; phòng ngừa HPV.",
+        "benh",
+        "/benh",
+    );
+    html(
+        StatusCode::OK,
+        ConditionsPage {
+            page,
+            guides: s.lib().guides_in("benh").collect(),
+        }
+        .render(),
+        PAGE_CACHE,
+    )
+}
+
+#[derive(Template)]
 #[template(path = "guide.html")]
 struct GuidePage<'a> {
     page: Chrome<'a>,
@@ -796,10 +983,10 @@ pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
     let Some(g) = s.lib().guide(&slug) else {
         return missing(&s);
     };
-    let nav = if g.meta.section == "bo-y-te" {
-        "bo-y-te"
-    } else {
-        ""
+    let nav = match g.meta.section.as_str() {
+        "bo-y-te" => "bo-y-te",
+        "benh" => "benh",
+        _ => "",
     };
     let page = chrome(
         &s,
@@ -830,10 +1017,11 @@ struct SourcesPage<'a> {
 }
 
 /// Source ids start with the section that cites them.
-const SOURCE_GROUPS: [(&str, &str); 6] = [
+const SOURCE_GROUPS: [(&str, &str); 7] = [
     ("dd-", "Dinh dưỡng"),
     ("tp-", "Thực phẩm"),
     ("yt-", "Độ tuổi, tiêm chủng và hướng dẫn của Bộ Y tế"),
+    ("bn-", "Bệnh thường gặp"),
     ("th-", "Thuốc và thực phẩm chức năng"),
     ("vd-", "Kênh bác sĩ"),
     ("cc-", "Công cụ"),

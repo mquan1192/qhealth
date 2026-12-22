@@ -45,6 +45,8 @@
   <div class="tiles">
     <a class="tile t-nutri" href="{{ page.lang.base() }}/dinh-duong"><span class="tile-title">{{ page.t("Dinh dưỡng") }}</span><span class="tile-sub">{{ page.f("{0} chất", lib.nutrients.len()) }}</span></a>
     <a class="tile t-food" href="{{ page.lang.base() }}/thuc-pham"><span class="tile-title">{{ page.t("Thực phẩm") }}</span><span class="tile-sub">{{ page.f("{0} loại", lib.foods.len()) }}</span></a>
+    <a class="tile t-food" href="{{ page.lang.base() }}/mon-an"><span class="tile-title">{{ page.t("Món ăn") }}</span><span class="tile-sub">{{ page.f("Calo của {0} món", lib.dishes.len()) }}</span></a>
+    <a class="tile t-med" href="{{ page.lang.base() }}/benh"><span class="tile-title">{{ page.t("Bệnh thường gặp") }}</span><span class="tile-sub">{{ page.t("Ăn gì, khi nào đi khám") }}</span></a>
     <a class="tile t-age" href="{{ page.lang.base() }}/theo-tuoi"><span class="tile-title">{{ page.t("Theo độ tuổi") }}</span><span class="tile-sub">{{ page.f("{0} giai đoạn", stages.len()) }}</span></a>
     <a class="tile t-med" href="{{ page.lang.base() }}/thuoc"><span class="tile-title">{{ page.t("Thuốc") }}</span><span class="tile-sub">{{ page.f("{0} hoạt chất", lib.medicines.len()) }}</span></a>
     <a class="tile t-supp" href="{{ page.lang.base() }}/thuc-pham-chuc-nang"><span class="tile-title">{{ page.t("Thực phẩm chức năng") }}</span><span class="tile-sub">{{ page.f("{0} loại", lib.supplements.len()) }}</span></a>

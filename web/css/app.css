@@ -149,6 +149,7 @@ li + li { margin-top: .3rem; }
 .nav::-webkit-scrollbar { display: none; }
 @media (max-width: 52rem) { .nav { mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 2rem; } }
 .nav a { white-space: nowrap; color: var(--muted); text-decoration: none; padding: .45rem .8rem; border-radius: 999px; font-weight: 550; font-size: .95rem; display: flex; align-items: center; gap: .35rem; min-height: 2.5rem; }
+@media (min-width: 52rem) and (max-width: 76rem) { .nav { gap: 0; } .nav a { padding-inline: .5rem; font-size: .88rem; } }
 .nav a:hover { color: var(--ink); background: var(--surface-2); }
 .nav a[aria-current="page"] { color: var(--brand-ink); background: var(--brand); }
 .nav-vault { margin-left: auto; border: 1px solid var(--line); }
@@ -470,9 +471,11 @@ thead th.num { text-align: right; }
 .peek-more { font-weight: 650; }
 .home-tiles .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
 @media (min-width: 40rem) { .home-tiles .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 48rem) and (max-width: 59.99rem), (min-width: 80rem) { .home-tiles .tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .home .tile { display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; text-align: left; gap: .15rem; min-height: 6.25rem; padding: 1rem; background: var(--soft); border: 1px solid transparent; box-shadow: none; }
 .home .tile .tile-title { color: var(--tint); font-size: 1.02rem; line-height: 1.25; }
 .home .tile .tile-sub { color: var(--ink); font-size: .85rem; }
+@media (min-width: 48rem) and (max-width: 59.99rem), (min-width: 80rem) { .home .tile { padding-inline: .75rem; } .home .tile .tile-title { font-size: .97rem; } }
 @media (hover: hover) { .home .tile:hover { border-color: var(--tint); } }
 .home-bmi { display: flex; flex-direction: column; gap: .6rem; color: var(--ink); text-decoration: none; }
 .home-bmi .eyebrow { margin: 0; color: var(--link); }
@@ -499,3 +502,15 @@ thead th.num { text-align: right; }
 /* The home peek lists every action but shows only the first four that the
    filter leaves visible. */
 .peek-list > li:nth-child(n + 5 of :not([hidden])) { display: none; }
+
+/* ---------- dishes and conditions */
+.serving { font-weight: 400; font-size: .86rem; }
+.food-table .serving { display: block; }
+.dish-facts { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; }
+.dish-facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .75rem; margin: 0 0 1rem; }
+.dish-facts dt { color: var(--muted); font-size: .88rem; }
+.dish-facts dd { margin: 0; font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.dish-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+.condition blockquote { border-left-color: var(--c-med); background: var(--c-med-soft); }
+.condition blockquote > :last-child { margin-bottom: 0; }
+.condition :is(td, th) { min-width: 5.5rem; }

@@ -26,6 +26,8 @@
 | 🔎 **Hỏi như nói chuyện** | Gõ "rau nào nhiều sắt", "cao huyết áp" hay "40 tuổi cần khám gì", có dấu hoặc không dấu. |
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
+| 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
+| 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, mở bằng mã PIN 6 số, tự khóa lại. |
@@ -55,8 +57,8 @@ flowchart LR
 | Mục | Hiện tại (đo ngày 22/12/2026) |
 |---|---|
 | Giai đoạn | Đang dựng, chuẩn bị phát hành bản đầu tiên 0.1.0 |
-| Đã có | 38 chất dinh dưỡng, 60 thực phẩm, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 209 nguồn |
-| Chưa có | Bản phát hành; món ăn Việt theo khẩu phần; dùng khi mất mạng |
+| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 8 trang bệnh thường gặp, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 251 nguồn |
+| Chưa có | Bản phát hành; dùng khi mất mạng |
 
 Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).
 

@@ -266,3 +266,36 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 2.13
 cholesterol = 0.0
 nuoc = 73.23
+
+[[food]]
+slug = "dua-thom"
+name = "Dứa (thơm)"
+name_en = "Pineapple"
+aliases = ["dứa", "trái thơm", "khóm"]
+group = "fruit"
+summary = "Dứa có vị chua ngọt, nhiều vitamin C."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09266"]
+[food.per_100g]
+nang-luong = 50.0
+protein = 0.54
+lipid = 0.12
+glucid = 13.12
+chat-xo = 1.4
+duong = 9.85
+canxi = 13.0
+sat = 0.29
+magie = 12.0
+kali = 109.0
+natri = 1.0
+kem = 0.12
+vitamin-c = 47.8
+vitamin-b9 = 18.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 86.0

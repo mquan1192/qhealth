@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head t-med">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+<ul class="cards">
+{% for g in guides %}
+  <li><a class="card" href="{{ page.lang.base() }}/huong-dan/{{ g.meta.slug }}"><span class="card-title">{{ g.meta.title }}</span><span class="card-sub">{{ g.meta.summary }}</span></a></li>
+{% endfor %}
+</ul>
+<p class="muted">{{ page.t("Các trang này giúp bạn hiểu và chuẩn bị câu hỏi cho bác sĩ, không thay cho khám bệnh.") }}</p>
+{% endblock %}

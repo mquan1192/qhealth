@@ -14,3 +14,23 @@ ja = "データは米国の瓶詰め魚醤。ベトナムのヌクマムの塩�
 vi = "100 g nước mắm có 7.851 mg natri; nguồn ghi 1 thìa canh nước mắm nặng 18 g."
 en = "100 g of fish sauce has 7,851 mg of sodium; the source gives 18 g for 1 tablespoon."
 ja = "ヌクマム100 g中のナトリウムは7,851 mg。出典では大さじ1杯が18 g。"
+
+[[t]]
+vi = "Đường trắng chỉ cho năng lượng, gần như không có chất dinh dưỡng khác."
+en = "White sugar gives energy only, with almost no other nutrients."
+ja = "白砂糖はエネルギーだけで、ほかの栄養素はほとんどありません。"
+
+[[t]]
+vi = "Muối ăn không có calo; phần lớn natri trong bữa ăn đến từ muối và gia vị mặn."
+en = "Table salt has no calories; most of the sodium in a meal comes from salt and salty seasonings."
+ja = "食塩にカロリーはありません。食事のナトリウムの多くは塩と塩辛い調味料から来ます。"
+
+[[t]]
+vi = "Nước dùng ít calo nhưng có muối ngay cả khi chưa nêm thêm."
+en = "Stock is low in calories but holds salt even before more seasoning is added."
+ja = "スープはカロリーが低いものの、味付けを足す前から塩分を含みます。"
+
+[[t]]
+vi = "Số liệu cho nước dùng bò nấu tại nhà theo công thức Mỹ."
+en = "Figures are for home-made beef stock from a US recipe."
+ja = "数値は米国のレシピによる自家製牛だしのもの。"

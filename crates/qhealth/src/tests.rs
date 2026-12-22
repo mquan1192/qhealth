@@ -84,6 +84,8 @@ fn all_pages() -> Vec<String> {
         "/",
         "/dinh-duong",
         "/thuc-pham",
+        "/mon-an",
+        "/benh",
         "/theo-tuoi",
         "/thuoc",
         "/thuc-pham-chuc-nang",
@@ -110,6 +112,7 @@ fn all_pages() -> Vec<String> {
             .map(|n| format!("/dinh-duong/{}", n.slug)),
     );
     uris.extend(lib.foods.iter().map(|x| format!("/thuc-pham/{}", x.slug)));
+    uris.extend(lib.dishes.iter().map(|x| format!("/mon-an/{}", x.slug)));
     uris.extend(lib.stages.iter().map(|x| format!("/theo-tuoi/{}", x.slug)));
     uris.extend(lib.medicines.iter().map(|x| format!("/thuoc/{}", x.slug)));
     uris.extend(
@@ -578,7 +581,7 @@ fn readable(html: &str) -> Vec<String> {
 
 /// Vietnamese a translated page may hold: numbers of documents, people,
 /// newspapers, provinces and two seasonings, named beside their translation.
-const NAMES: [&str; 25] = [
+const NAMES: [&str; 26] = [
     "/QĐ-",
     "Nguyễn Thị Ngọc Hương",
     "Trần Văn Phúc",
@@ -587,6 +590,7 @@ const NAMES: [&str; 25] = [
     "Báo Nông nghiệp và Môi trường",
     "Báo Tiền Phong",
     "Báo Lào Cai",
+    "Dân trí",
     "Bắc Kạn",
     "Lạng Sơn",
     "Quảng Nam",

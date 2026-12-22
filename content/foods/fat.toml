@@ -98,3 +98,36 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 50.49
 cholesterol = 215.0
 nuoc = 17.94
+
+[[food]]
+slug = "nuoc-cot-dua"
+name = "Nước cốt dừa"
+name_en = "Coconut milk"
+aliases = ["cốt dừa"]
+group = "fat"
+summary = "Nước cốt dừa nhiều chất béo, phần lớn là chất béo bão hòa; khác với nước dừa."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12117"]
+[food.per_100g]
+nang-luong = 230.0
+protein = 2.29
+lipid = 23.84
+glucid = 5.54
+chat-xo = 2.2
+duong = 3.34
+canxi = 16.0
+sat = 1.64
+magie = 37.0
+kali = 263.0
+natri = 15.0
+kem = 0.67
+vitamin-c = 2.8
+vitamin-b9 = 16.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 21.14
+cholesterol = 0.0
+nuoc = 67.62

@@ -33,3 +33,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.18
 cholesterol = 0.0
 nuoc = 94.99
+
+[[food]]
+slug = "ca-phe"
+name = "Cà phê đen (không đường)"
+name_en = "Black coffee (no sugar)"
+aliases = ["cà phê", "cafe", "cà phê đen"]
+group = "drink"
+summary = "Cà phê đen gần như không có calo; calo đến từ đường và sữa cho thêm."
+notes = [
+  "Số liệu cho cà phê pha phin giấy kiểu Mỹ, loãng hơn cà phê phin Việt Nam.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-14209"]
+[food.per_100g]
+nang-luong = 1.0
+protein = 0.12
+lipid = 0.02
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 2.0
+sat = 0.01
+magie = 3.0
+kali = 49.0
+natri = 2.0
+kem = 0.02
+vitamin-c = 0.0
+vitamin-b9 = 2.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 99.39
