@@ -3,7 +3,7 @@ Updated: 2026-12-22 by Opus 5.6
 Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 
 ## Owner decisions
-- 2026-12-20 (answered): host `health.qhome.cloud`; Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
+- 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
 - 2026-12-20: Liquid Glass UI proposal approved and applied in PR #1.
 - 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
 

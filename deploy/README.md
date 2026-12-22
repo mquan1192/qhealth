@@ -1,7 +1,7 @@
 # Installing QHealth on a QHome web host
 
 This follows the QHome site contract. Site id `health`, host
-`health.qhome.cloud` behind Cloudflare Access, listening on
+`qhealth.qhome.cloud` behind Cloudflare Access, listening on
 `127.0.0.1:8095`. Nothing here is specific to one machine; the operator
 keeps the real files.
 
