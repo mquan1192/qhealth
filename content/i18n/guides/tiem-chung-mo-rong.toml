@@ -1,0 +1,200 @@
+# English and Japanese for content/guides/tiem-chung-mo-rong.md. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Lịch tiêm chủng mở rộng và các thay đổi 2025–2026"
+en = "National immunisation schedule and the 2025–2026 changes"
+ja = "国の予防接種の日程と2025～2026年の変更"
+
+[[t]]
+vi = "Lịch tiêm cho trẻ em và phụ nữ có thai trong Chương trình tiêm chủng mở rộng, cùng ba văn bản thay đổi trong hai năm 2025–2026: thêm Rota, phế cầu và HPV."
+en = "Vaccine schedule for children and pregnant women in the national Expanded Programme on Immunisation, and the three documents that changed it in 2025–2026: rotavirus, pneumococcal and HPV vaccines added."
+ja = "予防接種拡大計画の子どもと妊婦の接種日程と、2025～2026年に変更した3つの文書。ロタウイルス、肺炎球菌、HPVが加わりました。"
+
+[[t]]
+vi = "## Đọc trước: tình trạng văn bản (cập nhật 19/12/2026)"
+en = "## Read first: status of the documents (updated 19 December 2026)"
+ja = "## はじめに：文書の状況（2026年12月19日更新）"
+
+[[t]]
+vi = "Trong khoảng một năm, quy định về tiêm chủng thay đổi ba lần:"
+en = "In about one year, the immunisation rules changed three times:"
+ja = "約1年の間に、予防接種の規定は3回変わりました。"
+
+[[t]]
+vi = """
+| Văn bản | Ký ngày | Hiệu lực | Nội dung chính |
+|---|---|---|---|
+| Thông tư 10/2024/TT-BYT | 2024 | hết hiệu lực từ 15/02/2026 | lịch tiêm cũ |
+| Thông tư 52/2025/TT-BYT | 31/12/2025 | 15/02/2026 – 30/06/2026 | lịch tiêm theo tuổi, có Rota và phế cầu |
+| Thông tư 13/2026/TT-BYT | 16/05/2026 | từ 01/07/2026 | danh mục bệnh bắt buộc, có thêm HPV; lịch tiêm theo hướng dẫn chuyên môn của Cục Phòng bệnh |"""
+en = """
+| Document | Signed | In force | Main content |
+|---|---|---|---|
+| Circular 10/2024/TT-BYT | 2024 | lapsed from 15 February 2026 | old schedule |
+| Circular 52/2025/TT-BYT | 31 December 2025 | 15 February 2026 – 30 June 2026 | schedule by age, with rotavirus and pneumococcal |
+| Circular 13/2026/TT-BYT | 16 May 2026 | from 1 July 2026 | list of compulsory diseases, HPV added; schedule set by technical guidance from the Department of Disease Prevention |"""
+ja = """
+| 文書 | 署名日 | 施行 | 主な内容 |
+|---|---|---|---|
+| 通達10/2024/TT-BYT | 2024年 | 2026年2月15日に失効 | 古い日程 |
+| 通達52/2025/TT-BYT | 2025年12月31日 | 2026年2月15日～2026年6月30日 | 年齢別の日程、ロタウイルスと肺炎球菌を含む |
+| 通達13/2026/TT-BYT | 2026年5月16日 | 2026年7月1日から | 義務対象の病気のリスト、HPVを追加。日程は疾病予防局の技術指針による |"""
+
+[[t]]
+vi = "Luật Phòng bệnh 2025 (hiệu lực 01/07/2026) giao Bộ trưởng Bộ Y tế quy định danh mục bệnh phải tiêm chủng bắt buộc."
+en = "The Law on Disease Prevention 2025 (in force from 1 July 2026) lets the Minister of Health set the list of diseases with compulsory immunisation."
+ja = "2025年の疾病予防法（2026年7月1日施行）は、接種が義務の病気のリストを保健大臣が定めるとしています。"
+
+[[t]]
+vi = "**Điều chưa xác nhận:** Thông tư 13/2026 không in lịch tiêm theo tuổi mà giao cho hướng dẫn chuyên môn của Cục Phòng bệnh. Chúng tôi **chưa đọc được** hướng dẫn đó. Vì vậy bảng dưới đây là lịch theo Thông tư 52/2025, mốc tham chiếu gần nhất; lịch thực tế có thể đã được điều chỉnh. Hãy luôn theo lịch hẹn của trạm y tế xã, phường."
+en = "**Not confirmed:** Circular 13/2026 does not print a schedule by age; it leaves that to technical guidance from the Department of Disease Prevention. We have **not been able to read** that guidance. The table below is therefore the schedule in Circular 52/2025, the latest reference; the actual schedule may have been adjusted. Always follow the appointments of your commune or ward health station."
+ja = "**未確認の点：** 通達13/2026は年齢別の日程を載せず、疾病予防局の技術指針に委ねています。その指針は**まだ読めていません**。そのため下の表は、最も近い参考である通達52/2025の日程です。実際の日程は調整されている可能性があります。必ず地域の保健所の予約に従ってください。"
+
+[[t]]
+vi = "## Danh mục bệnh trong tiêm chủng mở rộng (từ 01/07/2026)"
+en = "## Diseases in the national programme (from 1 July 2026)"
+ja = "## 国の予防接種の対象疾患（2026年7月1日から）"
+
+[[t]]
+vi = "Theo Điều 3 Thông tư 13/2026/TT-BYT: viêm gan B, lao, bạch hầu, ho gà, uốn ván, bại liệt, bệnh do Hib (Haemophilus influenzae týp b), sởi, rubella, viêm não Nhật Bản, tiêu chảy do virus Rota, bệnh do phế cầu, bệnh do virus HPV, và bệnh khác theo quyết định của Bộ trưởng."
+en = "Under Article 3 of Circular 13/2026/TT-BYT: hepatitis B, tuberculosis, diphtheria, whooping cough, tetanus, polio, Hib disease (Haemophilus influenzae type b), measles, rubella, Japanese encephalitis, rotavirus diarrhoea, pneumococcal disease, HPV disease, and other diseases decided by the Minister."
+ja = "通達13/2026/TT-BYT第3条による：B型肝炎、結核、ジフテリア、百日せき、破傷風、ポリオ、Hib感染症（インフルエンザ菌b型）、はしか、風しん、日本脳炎、ロタウイルス下痢症、肺炎球菌感染症、HPV感染症、そのほか大臣が決める病気。"
+
+[[t]]
+vi = "Cúm **không** thuộc tiêm chủng mở rộng; cúm chỉ nằm trong danh mục tiêm chống dịch (Điều 4)."
+en = "Flu is **not** in the national programme; it is only on the epidemic-response list (Article 4)."
+ja = "インフルエンザは国の計画に**含まれず**、流行対策用のリスト（第4条）にあるだけです。"
+
+[[t]]
+vi = "## Lịch tiêm cho trẻ em (theo Thông tư 52/2025)"
+en = "## Schedule for children (Circular 52/2025)"
+ja = "## 子どもの接種日程（通達52/2025による）"
+
+[[t]]
+vi = """
+| Tuổi | Vắc xin |
+|---|---|
+| Trong 24 giờ sau sinh | Viêm gan B (mũi sơ sinh) |
+| Trong 1 tháng sau sinh | Lao (BCG); nếu lỡ, tiêm bù trước 12 tháng |
+| 2 tháng | Vắc xin phối hợp bạch hầu – ho gà – uốn ván – viêm gan B – Hib mũi 1; bại liệt uống lần 1; Rota liều 1; phế cầu mũi 1 |
+| 3 tháng | Vắc xin phối hợp mũi 2; bại liệt uống lần 2; Rota liều 2 (cách liều 1 ít nhất 1 tháng, xong trước 6 tháng tuổi) |
+| 4 tháng | Vắc xin phối hợp mũi 3; bại liệt uống lần 3; phế cầu mũi 2 (cách mũi 1 ít nhất 2 tháng) |
+| 5 tháng | Bại liệt tiêm (IPV) mũi 1 |
+| 9 tháng | Sởi (đơn); bại liệt tiêm (IPV) mũi 2 |
+| 12 tháng | Viêm não Nhật Bản mũi 1; mũi 2 sau 1–2 tuần; mũi 3 sau mũi 1 một năm |
+| 18 tháng | Sởi – rubella; nhắc bạch hầu – ho gà – uốn ván |
+| 7 tuổi | Nhắc bạch hầu – uốn ván giảm liều |"""
+en = """
+| Age | Vaccine |
+|---|---|
+| Within 24 hours of birth | Hepatitis B (birth dose) |
+| Within 1 month of birth | Tuberculosis (BCG); if missed, catch up before 12 months |
+| 2 months | Combined diphtheria – whooping cough – tetanus – hepatitis B – Hib, dose 1; oral polio, dose 1; rotavirus, dose 1; pneumococcal, dose 1 |
+| 3 months | Combined vaccine, dose 2; oral polio, dose 2; rotavirus, dose 2 (at least 1 month after dose 1, finished before 6 months of age) |
+| 4 months | Combined vaccine, dose 3; oral polio, dose 3; pneumococcal, dose 2 (at least 2 months after dose 1) |
+| 5 months | Injected polio (IPV), dose 1 |
+| 9 months | Measles (single); injected polio (IPV), dose 2 |
+| 12 months | Japanese encephalitis, dose 1; dose 2 after 1–2 weeks; dose 3 one year after dose 1 |
+| 18 months | Measles – rubella; diphtheria – whooping cough – tetanus booster |
+| 7 years | Reduced-dose diphtheria – tetanus booster |"""
+ja = """
+| 年齢 | ワクチン |
+|---|---|
+| 出生後24時間以内 | B型肝炎（出生時の1回） |
+| 出生後1か月以内 | 結核（BCG）。逃した場合は12か月までに接種 |
+| 2か月 | ジフテリア・百日せき・破傷風・B型肝炎・Hibの混合ワクチン1回目、経口ポリオ1回目、ロタウイルス1回目、肺炎球菌1回目 |
+| 3か月 | 混合ワクチン2回目、経口ポリオ2回目、ロタウイルス2回目（1回目から1か月以上あけ、生後6か月までに終える） |
+| 4か月 | 混合ワクチン3回目、経口ポリオ3回目、肺炎球菌2回目（1回目から2か月以上あける） |
+| 5か月 | 注射のポリオ（IPV）1回目 |
+| 9か月 | はしか（単独）、注射のポリオ（IPV）2回目 |
+| 12か月 | 日本脳炎1回目。2回目は1～2週間後、3回目は1回目の1年後 |
+| 18か月 | はしか・風しん、ジフテリア・百日せき・破傷風の追加接種 |
+| 7歳 | ジフテリア（減量）・破傷風の追加接種 |"""
+
+[[t]]
+vi = "Trẻ lỡ lịch được tiêm bù theo quy tắc riêng cho từng độ tuổi; trạm y tế sẽ tính lịch bù."
+en = "Children who miss a dose are caught up under separate rules for each age; the health station works out the catch-up schedule."
+ja = "接種を逃した子どもは、年齢ごとの別の規則で追いつき接種を受けます。日程は保健所が計算します。"
+
+[[t]]
+vi = "## Phụ nữ có thai"
+en = "## Pregnant women"
+ja = "## 妊娠中の女性"
+
+[[t]]
+vi = "Tiêm uốn ván theo tiền sử: số mũi tùy số mũi đã tiêm trước đây, mũi cuối cách ngày dự sinh ít nhất 2 tuần. WHO cũng khuyên phụ nữ có thai tiêm cúm hằng năm (vắc xin dịch vụ ở Việt Nam)."
+en = "Tetanus vaccine depends on your history: the number of doses depends on how many you have had before, and the last is at least 2 weeks before the due date. WHO also advises yearly flu vaccine for pregnant women (a paid vaccine in Vietnam)."
+ja = "破傷風ワクチンは接種歴によります。回数はこれまでの回数で決まり、最後の接種は予定日の2週間以上前です。WHOは妊婦に毎年のインフルエンザワクチンも勧めています（ベトナムでは有料）。"
+
+[[t]]
+vi = "## Phế cầu: triển khai dần theo tỉnh"
+en = "## Pneumococcal vaccine: extended province by province"
+ja = "## 肺炎球菌：省ごとに順次拡大"
+
+[[t]]
+vi = "Theo kế hoạch tiêm chủng mở rộng 2026–2028 (Quyết định 2780/QĐ-BYT, theo Báo Lào Cai):"
+en = "According to the 2026–2028 immunisation plan (Decision 2780/QĐ-BYT, as reported by Báo Lào Cai):"
+ja = "2026～2028年の予防接種計画（決定2780/QĐ-BYT、Báo Lào Caiの報道）によると："
+
+[[t]]
+vi = """
+- 2025: thí điểm ở 5 tỉnh (tên trước sáp nhập): Bắc Kạn, Lạng Sơn, Quảng Nam, Đắk Nông, Sóc Trăng.
+- Nửa đầu 2026: 10 tỉnh, thêm Lào Cai, Tuyên Quang, Cao Bằng, Sơn La, Quảng Ngãi.
+- 2027: 13 tỉnh, thêm Điện Biên, Phú Thọ, Nghệ An.
+- 2028: 16 tỉnh, thêm Đắk Lắk, Gia Lai, Lai Châu."""
+en = """
+- 2025: pilot in 5 provinces (names before the mergers): Bắc Kạn, Lạng Sơn, Quảng Nam, Đắk Nông, Sóc Trăng.
+- First half of 2026: 10 provinces, adding Lào Cai, Tuyên Quang, Cao Bằng, Sơn La, Quảng Ngãi.
+- 2027: 13 provinces, adding Điện Biên, Phú Thọ, Nghệ An.
+- 2028: 16 provinces, adding Đắk Lắk, Gia Lai, Lai Châu."""
+ja = """
+- 2025年：5省で試行（合併前の省名）：Bắc Kạn、Lạng Sơn、Quảng Nam、Đắk Nông、Sóc Trăng。
+- 2026年上半期：10省。Lào Cai、Tuyên Quang、Cao Bằng、Sơn La、Quảng Ngãiを追加。
+- 2027年：13省。Điện Biên、Phú Thọ、Nghệ Anを追加。
+- 2028年：16省。Đắk Lắk、Gia Lai、Lai Châuを追加。"""
+
+[[t]]
+vi = "Mục tiêu đến năm 2030: \"bảo đảm tỷ lệ tiêm chủng mở rộng đạt 95% với 14 loại vaccine\" (theo kế hoạch của Bộ Y tế, Báo Lào Cai đưa tin). Nếu tỉnh bạn chưa có phế cầu miễn phí, hỏi bác sĩ về tiêm dịch vụ."
+en = "Target for 2030: \"national immunisation coverage of 95% with 14 vaccines\" (Ministry of Health plan, reported by Báo Lào Cai). If your province does not have free pneumococcal vaccine yet, ask a doctor about paying for it."
+ja = "2030年までの目標：「14種類のワクチンで接種率95%を確保」（保健省の計画、Báo Lào Caiの報道）。お住まいの省で肺炎球菌の無料接種がまだなら、有料の接種について医師に聞きましょう。"
+
+[[t]]
+vi = "## HPV: mới vào danh mục bắt buộc"
+en = "## HPV: newly on the compulsory list"
+ja = "## HPV：新たに義務のリストへ"
+
+[[t]]
+vi = """
+- Từ 01/07/2026, bệnh do HPV nằm trong danh mục tiêm chủng bắt buộc (Thông tư 13/2026).
+- Kế hoạch 2026–2028: tiêm miễn phí cho **bé gái 11 tuổi** ở 4 tỉnh thí điểm Tuyên Quang, Quảng Ngãi, Đắk Lắk và Trà Vinh (nay là Vĩnh Long), khoảng 18.000 em mỗi năm.
+- **Chưa có** hướng dẫn chính thức toàn quốc về độ tuổi, giới và số mũi; chúng tôi sẽ cập nhật khi Cục Phòng bệnh công bố.
+- WHO khuyến nghị tiêm HPV cho bé gái 9–14 tuổi trước khi có quan hệ tình dục, 1 hoặc 2 liều."""
+en = """
+- From 1 July 2026, HPV disease is on the compulsory immunisation list (Circular 13/2026).
+- 2026–2028 plan: free vaccine for **girls aged 11** in 4 pilot provinces, Tuyên Quang, Quảng Ngãi, Đắk Lắk and Trà Vinh (now part of Vĩnh Long), about 18,000 girls a year.
+- There is **no** official nationwide guidance yet on age, sex and number of doses; we will update when the Department of Disease Prevention publishes it.
+- WHO recommends HPV vaccine for girls aged 9–14 before they become sexually active, 1 or 2 doses."""
+ja = """
+- 2026年7月1日から、HPV感染症は接種義務のリストに入っています（通達13/2026）。
+- 2026～2028年の計画：試行の4省、Tuyên Quang、Quảng Ngãi、Đắk Lắk、Trà Vinh（現在はVĩnh Longの一部）で**11歳の女子**に無料接種。年間約18,000人。
+- 年齢、性別、回数についての全国の公式な指針は**まだありません**。疾病予防局が公表したら更新します。
+- WHOは、9～14歳の女子が性交渉を経験する前に、HPVワクチンを1回または2回受けることを勧めています。"""
+
+[[t]]
+vi = "## Mẹo cho cha mẹ"
+en = "## Tips for parents"
+ja = "## 保護者へのヒント"
+
+[[t]]
+vi = """
+- Giữ sổ tiêm chủng (giấy hoặc điện tử) và mang theo mỗi lần đi tiêm, đi khám.
+- Hỏi trạm y tế ngày tiêm chủng hằng tháng của xã, phường.
+- Xem việc cần làm theo tuổi ở mục [Theo độ tuổi](/theo-tuoi/0-1-tuoi)."""
+en = """
+- Keep the vaccination record (paper or electronic) and bring it to every vaccination and visit.
+- Ask the health station for the monthly vaccination day in your commune or ward.
+- See what to do at each age under [By age](/theo-tuoi/0-1-tuoi)."""
+ja = """
+- 接種記録（紙または電子）を保管し、接種や受診のたびに持参しましょう。
+- 地域の毎月の接種日を保健所に確認しましょう。
+- 年齢ごとにすることは[年齢別](/theo-tuoi/0-1-tuoi)をご覧ください。"""

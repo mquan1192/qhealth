@@ -1,0 +1,276 @@
+# English and Japanese for content/medicines/ha-sot-giam-dau.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Paracetamol"
+en = "Paracetamol"
+ja = "パラセタモール（アセトアミノフェン）"
+
+[[t]]
+vi = "Hạ sốt, giảm đau"
+en = "Fever and pain"
+ja = "解熱・鎮痛"
+
+[[t]]
+vi = "Paracetamol đơn thành phần dạng uống và dạng đặt hậu môn có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 193). Dạng tiêm truyền chỉ dùng tại cơ sở y tế. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Single-ingredient paracetamol, by mouth or as a suppository, is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 193). The infusion is used only in health facilities. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "パラセタモール単剤の内服薬と坐薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（193行）。点滴は医療機関だけで使います。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc hạ sốt, giảm đau nhẹ đến vừa. Dùng đúng cách thì ít tác dụng phụ, nhưng quá liều gây tổn thương gan nặng, có thể tử vong. Nhiều thuốc cảm cúm có sẵn paracetamol, nên dễ uống trùng mà không biết."
+en = "A medicine for fever and mild to moderate pain. Used correctly it has few side effects, but an overdose causes severe liver damage and can kill. Many cold medicines already contain paracetamol, so it is easy to double up without knowing."
+ja = "熱を下げ、軽い痛みから中くらいの痛みを和らげる薬です。正しく使えば副作用は少ないですが、過量では重い肝障害を起こし、死亡することもあります。多くのかぜ薬に含まれるため、気づかずに重複しやすい薬です。"
+
+[[t]]
+vi = "Hạ sốt."
+en = "Lowers fever."
+ja = "熱を下げる。"
+
+[[t]]
+vi = "Giảm đau nhẹ đến vừa: đau đầu, đau răng, đau cơ, đau bụng kinh."
+en = "Eases mild to moderate pain: headache, toothache, muscle pain, period pain."
+ja = "軽い痛みから中くらいの痛みを和らげる：頭痛、歯痛、筋肉痛、生理痛。"
+
+[[t]]
+vi = "Quá liều gây tổn thương gan nặng, có thể tử vong. Quá liều thường xảy ra khi uống cùng lúc hai thuốc đều có paracetamol."
+en = "An overdose causes severe liver damage and can kill. It often happens when two medicines that both contain paracetamol are taken together."
+ja = "過量では重い肝障害を起こし、死亡することもある。パラセタモールを含む薬を2つ同時に飲んで過量になることが多い。"
+
+[[t]]
+vi = "Nhiều thuốc cảm, cúm, ho có chứa paracetamol. Đọc thành phần trên nhãn; tên có thể ghi là acetaminophen hoặc APAP."
+en = "Many cold, flu and cough medicines contain paracetamol. Read the ingredients on the label; it may be written as acetaminophen or APAP."
+ja = "多くのかぜ、インフルエンザ、せきの薬にパラセタモールが含まれる。表示の成分を読む。acetaminophen（アセトアミノフェン）やAPAPと書かれていることもある。"
+
+[[t]]
+vi = "Dấu hiệu quá liều: buồn nôn, nôn, chán ăn, đau bụng vùng trên, vàng da hoặc vàng mắt, vã mồ hôi, mệt lả. Nghi quá liều thì đến cơ sở y tế ngay, kể cả khi chưa có triệu chứng."
+en = "Signs of overdose: nausea, vomiting, loss of appetite, pain in the upper belly, yellow skin or eyes, sweating, exhaustion. If you suspect an overdose, go to a health facility at once, even with no symptoms yet."
+ja = "過量のサイン：吐き気、嘔吐、食欲不振、上腹部の痛み、皮膚や目が黄色くなる、冷や汗、ぐったりする。過量が疑われたら、症状がなくてもすぐ医療機関へ行く。"
+
+[[t]]
+vi = "Ngừng thuốc và đi khám ngay khi da đỏ, bong tróc, phồng rộp, nổi mẩn, hoặc sưng mặt, môi, họng, khó thở."
+en = "Stop the medicine and see a doctor at once if the skin turns red, peels or blisters, or if you have a rash, swelling of the face, lips or throat, or trouble breathing."
+ja = "皮膚が赤くなる、むける、水ぶくれができる、発疹が出る、顔・唇・のどが腫れる、息苦しいときは、薬をやめてすぐ受診する。"
+
+[[t]]
+vi = "Người đang hoặc đã từng bị bệnh gan: hỏi bác sĩ trước."
+en = "People who have or have had liver disease: ask a doctor first."
+ja = "肝臓病のある人、かかったことのある人：先に医師に相談する。"
+
+[[t]]
+vi = "Người uống rượu thường xuyên (từ 3 ly trở lên mỗi ngày): hỏi bác sĩ trước."
+en = "People who drink alcohol regularly (3 or more drinks a day): ask a doctor first."
+ja = "日ごろからお酒を飲む人（1日3杯以上）：先に医師に相談する。"
+
+[[t]]
+vi = "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi bác sĩ trước."
+en = "Women who are pregnant, planning pregnancy or breastfeeding: ask a doctor first."
+ja = "妊娠中、妊娠を考えている、または授乳中の女性：先に医師に相談する。"
+
+[[t]]
+vi = "Người bị phenylceton niệu (bệnh chuyển hoá bẩm sinh, phải tránh phenylalanin): một số viên nhai có chứa aspartam."
+en = "People with phenylketonuria (an inherited metabolic disease in which phenylalanine must be avoided): some chewable tablets contain aspartame."
+ja = "フェニルケトン尿症（フェニルアラニンを避ける必要がある先天性の代謝疾患）の人：一部のチュアブル錠にアスパルテームが含まれる。"
+
+[[t]]
+vi = "Thuốc cảm, cúm, ho có sẵn paracetamol: dùng cùng dễ quá liều."
+en = "Cold, flu and cough medicines that already contain paracetamol: easy to overdose if taken together."
+ja = "パラセタモールを含むかぜ、インフルエンザ、せきの薬：一緒に使うと過量になりやすい。"
+
+[[t]]
+vi = "Rượu: tăng nguy cơ hại gan."
+en = "Alcohol: raises the risk of liver damage."
+ja = "お酒：肝障害のリスクが高まる。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc và thực phẩm bảo vệ sức khỏe đang dùng."
+en = "Tell your doctor or pharmacist about every medicine and food supplement you take."
+ja = "使用中の薬と健康食品はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Ibuprofen"
+en = "Ibuprofen"
+ja = "イブプロフェン"
+
+[[t]]
+vi = "Dạng uống có hàm lượng trong giới hạn và dạng dùng ngoài có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 125); hàm lượng cao hơn giới hạn thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral forms within the strength limit and forms for the skin are on the non-prescription list attached to Circular 07/2017/TT-BYT (line 125); higher strengths are not. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "含量が上限以内の内服薬と外用薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（125行）。上限を超える含量のものは載っていません。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc chống viêm không steroid (NSAID): hạ sốt, giảm đau, giảm viêm. Có thể gây loét và chảy máu dạ dày, và làm tăng nguy cơ nhồi máu cơ tim, đột quỵ; nguy cơ cao hơn ở người lớn tuổi và khi dùng lâu."
+en = "A non-steroidal anti-inflammatory drug (NSAID): lowers fever, eases pain and inflammation. It can cause stomach ulcers and bleeding and raises the risk of heart attack and stroke; the risk is higher in older people and with long use."
+ja = "非ステロイド性抗炎症薬（NSAID）で、熱、痛み、炎症を抑えます。胃の潰瘍や出血を起こすことがあり、心筋梗塞や脳卒中のリスクを高めます。高齢の人や長く使う場合はリスクがより高くなります。"
+
+[[t]]
+vi = "Giảm đau nhẹ: đau đầu, đau răng, đau cơ, đau lưng, đau bụng kinh, đau nhức khi cảm."
+en = "Eases mild pain: headache, toothache, muscle pain, back pain, period pain, aches with a cold."
+ja = "軽い痛みを和らげる：頭痛、歯痛、筋肉痛、腰痛、生理痛、かぜの体の痛み。"
+
+[[t]]
+vi = "Theo đơn bác sĩ: giảm đau, sưng, cứng khớp trong thoái hoá khớp và viêm khớp dạng thấp."
+en = "On prescription: eases pain, swelling and stiffness in osteoarthritis and rheumatoid arthritis."
+ja = "医師の処方で：変形性関節症や関節リウマチの痛み、腫れ、こわばりを和らげる。"
+
+[[t]]
+vi = "Có thể gây loét, chảy máu hoặc thủng dạ dày, ruột mà không báo trước. Nguy cơ cao hơn khi dùng lâu, ở người lớn tuổi, người hút thuốc hoặc uống nhiều rượu."
+en = "Can cause ulcers, bleeding or holes in the stomach or bowel without warning. The risk is higher with long use, in older people, and in people who smoke or drink heavily."
+ja = "前触れなく胃や腸に潰瘍、出血、穴があくことがある。長く使う場合、高齢の人、たばこを吸う人、お酒を多く飲む人でリスクが高い。"
+
+[[t]]
+vi = "Ngừng thuốc và đi khám khi đau bụng, ợ nóng, nôn ra máu hoặc chất như bã cà phê, đi ngoài phân đen hoặc có máu."
+en = "Stop the medicine and see a doctor if you have stomach pain, heartburn, vomit blood or something like coffee grounds, or pass black or bloody stools."
+ja = "腹痛、胸やけ、血やコーヒーかすのようなものを吐く、黒い便や血の混じった便が出るときは、薬をやめて受診する。"
+
+[[t]]
+vi = "Có thể làm tăng nguy cơ nhồi máu cơ tim và đột quỵ. Đau ngực, khó thở, yếu nửa người, nói khó: gọi cấp cứu ngay."
+en = "May raise the risk of heart attack and stroke. Chest pain, trouble breathing, weakness on one side or trouble speaking: call emergency services at once."
+ja = "心筋梗塞や脳卒中のリスクを高めることがある。胸の痛み、息苦しさ、片側の手足の脱力、話しにくさがあれば、すぐ救急に連絡する。"
+
+[[t]]
+vi = "Không dùng ngay trước hoặc sau mổ bắc cầu động mạch vành."
+en = "Do not use right before or after coronary artery bypass surgery."
+ja = "冠動脈バイパス手術の直前・直後は使わない。"
+
+[[t]]
+vi = "Đau kéo dài quá 10 ngày hoặc sốt quá 3 ngày: đi khám."
+en = "Pain for more than 10 days or fever for more than 3 days: see a doctor."
+ja = "痛みが10日を超える、または熱が3日を超えて続く：受診する。"
+
+[[t]]
+vi = "Phụ nữ có thai từ khoảng tuần thứ 20 trở đi, trừ khi bác sĩ chỉ định."
+en = "Pregnant women from about week 20 on, unless a doctor prescribes it."
+ja = "妊娠20週ごろ以降の女性（医師の指示がある場合を除く）。"
+
+[[t]]
+vi = "Người vừa bị nhồi máu cơ tim, trừ khi bác sĩ chỉ định."
+en = "People who have just had a heart attack, unless a doctor prescribes it."
+ja = "心筋梗塞を起こしたばかりの人（医師の指示がある場合を除く）。"
+
+[[t]]
+vi = "Người bị suy tim, bệnh tim, bệnh gan, bệnh thận, lupus, rối loạn đông máu: hỏi bác sĩ trước."
+en = "People with heart failure, heart disease, liver disease, kidney disease, lupus or a bleeding disorder: ask a doctor first."
+ja = "心不全、心臓病、肝臓病、腎臓病、ループス、血液凝固の異常がある人：先に医師に相談する。"
+
+[[t]]
+vi = "Người từng bị loét hoặc chảy máu dạ dày."
+en = "People who have had a stomach ulcer or stomach bleeding."
+ja = "胃潰瘍や胃の出血を起こしたことのある人。"
+
+[[t]]
+vi = "Người bị hen, nhất là có polyp mũi, hoặc từng dị ứng với aspirin hay NSAID khác."
+en = "People with asthma, especially with nasal polyps, or who have been allergic to aspirin or another NSAID."
+ja = "ぜんそくのある人（特に鼻ポリープのある人）、アスピリンなどのNSAIDでアレルギーを起こしたことのある人。"
+
+[[t]]
+vi = "Người từ 75 tuổi: hỏi bác sĩ về lợi ích và nguy cơ."
+en = "People aged 75 and over: ask a doctor about benefits and risks."
+ja = "75歳以上の人：利益とリスクを医師に聞く。"
+
+[[t]]
+vi = "Aspirin và các NSAID khác (như naproxen): không dùng cùng nếu bác sĩ không chỉ định."
+en = "Aspirin and other NSAIDs (such as naproxen): do not take together unless a doctor says so."
+ja = "アスピリンやほかのNSAID（ナプロキセンなど）：医師の指示がなければ併用しない。"
+
+[[t]]
+vi = "Thuốc chống đông máu: tăng nguy cơ chảy máu."
+en = "Blood thinners: higher risk of bleeding."
+ja = "抗凝固薬：出血のリスクが高まる。"
+
+[[t]]
+vi = "Corticoid uống (như prednisolon): tăng nguy cơ hại dạ dày."
+en = "Oral corticosteroids (such as prednisolone): higher risk of stomach damage."
+ja = "内服のステロイド薬（プレドニゾロンなど）：胃を傷めるリスクが高まる。"
+
+[[t]]
+vi = "Một số thuốc chống trầm cảm (nhóm SSRI, SNRI)."
+en = "Some antidepressants (SSRIs, SNRIs)."
+ja = "一部の抗うつ薬（SSRI、SNRI）。"
+
+[[t]]
+vi = "Thuốc huyết áp nhóm chẹn thụ thể angiotensin như losartan: báo bác sĩ trước khi dùng cùng."
+en = "Blood pressure medicines of the angiotensin receptor blocker group, such as losartan: tell your doctor before taking both."
+ja = "ロサルタンなどのアンジオテンシン受容体拮抗薬（血圧の薬）：併用の前に医師に伝える。"
+
+[[t]]
+vi = "Rượu: uống nhiều làm tăng nguy cơ chảy máu dạ dày."
+en = "Alcohol: heavy drinking raises the risk of stomach bleeding."
+ja = "お酒：たくさん飲むと胃の出血のリスクが高まる。"
+
+[[t]]
+vi = "Acid acetylsalicylic (aspirin)"
+en = "Acetylsalicylic acid (aspirin)"
+ja = "アセチルサリチル酸（アスピリン）"
+
+[[t]]
+vi = "Có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 3) chỉ với chỉ định giảm đau, hạ sốt, chống viêm. Dùng aspirin để phòng nhồi máu cơ tim, đột quỵ là việc của bác sĩ. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "On the non-prescription list attached to Circular 07/2017/TT-BYT (line 3) only for pain, fever and inflammation. Using aspirin to prevent heart attack or stroke is a decision for a doctor. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "通達07/2017/TT-BYT付属の非処方薬リストに、鎮痛・解熱・抗炎症の目的に限って載っています（3行）。心筋梗塞や脳卒中の予防に使うかどうかは医師が判断します。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc nhóm salicylat: giảm đau, hạ sốt, chống viêm, và chống kết tập tiểu cầu (giúp máu khó đông). Không cho trẻ em và thiếu niên dùng khi chưa hỏi bác sĩ vì nguy cơ hội chứng Reye."
+en = "A salicylate: eases pain, lowers fever, reduces inflammation and stops platelets clumping (blood clots less easily). Do not give it to children or teenagers without asking a doctor, because of the risk of Reye's syndrome."
+ja = "サリチル酸系の薬で、痛み、熱、炎症を抑え、血小板が固まるのを防ぎます（血が固まりにくくなる）。ライ症候群のおそれがあるため、医師に相談せずに子どもや10代の人に使わないでください。"
+
+[[t]]
+vi = "Giảm đau nhẹ đến vừa, hạ sốt, giảm viêm."
+en = "Eases mild to moderate pain, lowers fever, reduces inflammation."
+ja = "軽い痛みから中くらいの痛み、熱、炎症を抑える。"
+
+[[t]]
+vi = "Theo chỉ định của bác sĩ: phòng nhồi máu cơ tim, đột quỵ ở người có nguy cơ và một số bệnh khác."
+en = "As a doctor directs: prevention of heart attack and stroke in people at risk, and some other conditions."
+ja = "医師の指示で：リスクのある人の心筋梗塞・脳卒中の予防と、一部のほかの病気。"
+
+[[t]]
+vi = "Trẻ em và thiếu niên dùng aspirin, nhất là khi đang mắc bệnh do virus như thuỷ đậu hoặc cúm, có thể bị hội chứng Reye (bệnh hiếm gặp, tổn thương não và gan nặng). Hỏi bác sĩ trước khi cho trẻ dùng."
+en = "Children and teenagers who take aspirin, especially during a viral illness such as chickenpox or flu, can get Reye's syndrome (rare, with severe brain and liver damage). Ask a doctor before giving it to a child."
+ja = "子どもや10代の人がアスピリンを使うと、特に水ぼうそうやインフルエンザなどのウイルス感染中は、ライ症候群（まれだが脳と肝臓に重い障害が出る病気）を起こすことがある。子どもに使う前に医師に相談する。"
+
+[[t]]
+vi = "Có thể gây chảy máu và loét dạ dày. Nôn ra máu hoặc chất như bã cà phê, phân đen hoặc có máu đỏ tươi: đi khám ngay."
+en = "Can cause stomach bleeding and ulcers. Vomiting blood or something like coffee grounds, or black stools or stools with bright red blood: see a doctor at once."
+ja = "胃の出血や潰瘍を起こすことがある。血やコーヒーかすのようなものを吐く、黒い便や鮮やかな赤い血の混じった便が出る：すぐ受診する。"
+
+[[t]]
+vi = "Người uống từ 3 ly rượu trở lên mỗi ngày: hỏi bác sĩ trước."
+en = "People who have 3 or more alcoholic drinks a day: ask a doctor first."
+ja = "1日3杯以上お酒を飲む人：先に医師に相談する。"
+
+[[t]]
+vi = "Trẻ em và thiếu niên: chỉ dùng khi bác sĩ chỉ định."
+en = "Children and teenagers: only when a doctor prescribes it."
+ja = "子どもと10代の人：医師の指示があるときだけ使う。"
+
+[[t]]
+vi = "Phụ nữ có thai từ khoảng tuần thứ 20 trở đi, phụ nữ định có thai hoặc đang cho con bú: hỏi bác sĩ."
+en = "Women from about week 20 of pregnancy, planning pregnancy or breastfeeding: ask a doctor."
+ja = "妊娠20週ごろ以降、妊娠を考えている、または授乳中の女性：医師に相談する。"
+
+[[t]]
+vi = "Người bị hen, hay ngạt hoặc chảy nước mũi, có polyp mũi: dễ bị phản ứng dị ứng."
+en = "People with asthma, a frequently blocked or runny nose, or nasal polyps: more prone to an allergic reaction."
+ja = "ぜんそく、鼻づまりや鼻水が多い人、鼻ポリープのある人：アレルギー反応が出やすい。"
+
+[[t]]
+vi = "Người vừa mổ răng hoặc cắt amidan trong 7 ngày qua, hoặc sắp phẫu thuật."
+en = "People who have had dental surgery or tonsils removed in the last 7 days, or are about to have surgery."
+ja = "過去7日以内に歯の手術や扁桃の摘出を受けた人、これから手術を受ける人。"
+
+[[t]]
+vi = "Người bị loét dạ dày, thiếu máu, rối loạn đông máu, bệnh gan hoặc thận: hỏi bác sĩ."
+en = "People with stomach ulcer, anaemia, a bleeding disorder, or liver or kidney disease: ask a doctor."
+ja = "胃潰瘍、貧血、血液凝固の異常、肝臓病、腎臓病のある人：医師に相談する。"
+
+[[t]]
+vi = "Người từng dị ứng với aspirin hoặc thuốc tương tự."
+en = "People who have been allergic to aspirin or similar medicines."
+ja = "アスピリンや似た薬でアレルギーを起こしたことのある人。"
+
+[[t]]
+vi = "Ibuprofen: người đang dùng aspirin hằng ngày để bảo vệ tim mạch không tự dùng thêm ibuprofen khi chưa hỏi bác sĩ."
+en = "Ibuprofen: people who take aspirin daily to protect the heart should not add ibuprofen on their own without asking a doctor."
+ja = "イブプロフェン：心臓や血管を守るために毎日アスピリンを飲んでいる人は、医師に相談せずに自己判断で加えない。"
+
+[[t]]
+vi = "Các thuốc khác, thực phẩm bảo vệ sức khỏe, thảo dược: báo bác sĩ vì có thể cần chỉnh thuốc."
+en = "Other medicines, food supplements and herbal products: tell your doctor, as medicines may need adjusting."
+ja = "ほかの薬、健康食品、ハーブ製品：薬の調整が必要なことがあるので医師に伝える。"

@@ -1,0 +1,473 @@
+# Display names and search aliases. The first entry is the display name.
+
+[nutrient.nang-luong]
+en = ["Energy", "calories", "kcal", "calorie"]
+ja = ["エネルギー", "カロリー"]
+
+[nutrient.protein]
+en = ["Protein", "proteins"]
+ja = ["たんぱく質", "タンパク質", "蛋白質", "プロテイン"]
+
+[nutrient.lipid]
+en = ["Fat", "fats", "lipid", "lipids", "oil"]
+ja = ["脂質", "脂肪", "油"]
+
+[nutrient.acid-beo-bao-hoa]
+en = ["Saturated fat", "saturated fatty acids"]
+ja = ["飽和脂肪酸", "飽和脂肪"]
+
+[nutrient.omega-3]
+en = ["Omega-3 fatty acids", "omega 3", "ALA", "DHA", "EPA", "fish oil"]
+ja = ["オメガ3脂肪酸", "オメガ3", "DHA", "EPA", "魚油"]
+
+[nutrient.cholesterol]
+en = ["Cholesterol", "blood fats", "LDL", "HDL"]
+ja = ["コレステロール", "血中脂質", "LDL", "HDL"]
+
+[nutrient.glucid]
+en = ["Carbohydrate", "carbs", "carbohydrates", "starch"]
+ja = ["炭水化物", "糖質", "でんぷん"]
+
+[nutrient.duong]
+en = ["Sugars", "sugar", "free sugars"]
+ja = ["糖類", "砂糖", "糖分", "遊離糖類"]
+
+[nutrient.chat-xo]
+en = ["Dietary fibre", "fiber", "fibre"]
+ja = ["食物繊維"]
+
+[nutrient.vitamin-a]
+en = ["Vitamin A", "retinol", "beta-carotene"]
+ja = ["ビタミンA", "レチノール", "ベータカロテン"]
+
+[nutrient.vitamin-d]
+en = ["Vitamin D", "vitamin D3", "cholecalciferol", "sunshine vitamin"]
+ja = ["ビタミンD", "ビタミンD3"]
+
+[nutrient.vitamin-e]
+en = ["Vitamin E", "tocopherol"]
+ja = ["ビタミンE", "トコフェロール"]
+
+[nutrient.vitamin-k]
+en = ["Vitamin K", "vitamin K1", "vitamin K2"]
+ja = ["ビタミンK", "ビタミンK1", "ビタミンK2"]
+
+[nutrient.vitamin-b1]
+en = ["Vitamin B1 (thiamin)", "thiamine", "B1"]
+ja = ["ビタミンB1（チアミン）", "チアミン", "B1"]
+
+[nutrient.vitamin-b2]
+en = ["Vitamin B2 (riboflavin)", "riboflavin", "B2"]
+ja = ["ビタミンB2（リボフラビン）", "リボフラビン", "B2"]
+
+[nutrient.vitamin-b3]
+en = ["Vitamin B3 (niacin)", "niacin", "nicotinamide", "B3"]
+ja = ["ビタミンB3（ナイアシン）", "ナイアシン", "B3"]
+
+[nutrient.vitamin-b5]
+en = ["Vitamin B5 (pantothenic acid)", "pantothenic acid", "B5"]
+ja = ["ビタミンB5（パントテン酸）", "パントテン酸", "B5"]
+
+[nutrient.vitamin-b6]
+en = ["Vitamin B6", "pyridoxine", "B6"]
+ja = ["ビタミンB6", "ピリドキシン", "B6"]
+
+[nutrient.vitamin-b7]
+en = ["Vitamin B7 (biotin)", "biotin", "B7"]
+ja = ["ビタミンB7（ビオチン）", "ビオチン", "B7"]
+
+[nutrient.vitamin-b9]
+en = ["Folate (vitamin B9)", "folic acid", "B9"]
+ja = ["葉酸（ビタミンB9）", "葉酸", "B9"]
+
+[nutrient.vitamin-b12]
+en = ["Vitamin B12", "cobalamin", "B12"]
+ja = ["ビタミンB12", "コバラミン", "B12"]
+
+[nutrient.vitamin-c]
+en = ["Vitamin C", "ascorbic acid"]
+ja = ["ビタミンC", "アスコルビン酸"]
+
+[nutrient.canxi]
+en = ["Calcium", "Ca"]
+ja = ["カルシウム"]
+
+[nutrient.phospho]
+en = ["Phosphorus", "phosphate"]
+ja = ["リン", "りん"]
+
+[nutrient.magie]
+en = ["Magnesium", "Mg"]
+ja = ["マグネシウム"]
+
+[nutrient.natri]
+en = ["Sodium (salt)", "salt", "Na"]
+ja = ["ナトリウム（塩）", "塩", "食塩", "塩分"]
+
+[nutrient.kali]
+en = ["Potassium", "K"]
+ja = ["カリウム"]
+
+[nutrient.sat]
+en = ["Iron", "Fe"]
+ja = ["鉄", "鉄分"]
+
+[nutrient.kem]
+en = ["Zinc", "Zn"]
+ja = ["亜鉛"]
+
+[nutrient.iod]
+en = ["Iodine", "iodised salt"]
+ja = ["ヨウ素", "ヨード"]
+
+[nutrient.selen]
+en = ["Selenium", "Se"]
+ja = ["セレン"]
+
+[nutrient.dong]
+en = ["Copper", "Cu"]
+ja = ["銅"]
+
+[nutrient.mangan]
+en = ["Manganese", "Mn"]
+ja = ["マンガン"]
+
+[nutrient.fluor]
+en = ["Fluoride", "fluorine"]
+ja = ["フッ素"]
+
+[nutrient.crom]
+en = ["Chromium", "Cr"]
+ja = ["クロム"]
+
+[nutrient.molybden]
+en = ["Molybdenum", "Mo"]
+ja = ["モリブデン"]
+
+[nutrient.choline]
+en = ["Choline"]
+ja = ["コリン"]
+
+[nutrient.nuoc]
+en = ["Water", "drinking water", "fluids"]
+ja = ["水", "水分", "飲み水"]
+
+[food.sua-bo-tuoi]
+en = ["Whole cow's milk", "milk", "fresh milk"]
+ja = ["牛乳（全乳）", "牛乳", "ミルク"]
+
+[food.sua-chua]
+en = ["Yogurt", "yoghurt"]
+ja = ["ヨーグルト"]
+
+[food.pho-mai]
+en = ["Cheese", "cheddar"]
+ja = ["チーズ"]
+
+[food.nuoc-dua]
+en = ["Coconut water"]
+ja = ["ココナッツウォーター"]
+
+[food.trung-ga]
+en = ["Chicken egg", "egg", "eggs"]
+ja = ["鶏卵", "卵", "たまご"]
+
+[food.trung-vit]
+en = ["Duck egg"]
+ja = ["アヒルの卵", "卵"]
+
+[food.dau-an]
+en = ["Cooking oil (soybean oil)", "vegetable oil", "soybean oil"]
+ja = ["食用油（大豆油）", "植物油", "大豆油"]
+
+[food.mo-lon]
+en = ["Lard", "pork fat"]
+ja = ["ラード", "豚の脂"]
+
+[food.bo]
+en = ["Butter"]
+ja = ["バター"]
+
+[food.ca-thu]
+en = ["Spanish mackerel", "mackerel", "fish"]
+ja = ["さわら", "サワラ", "魚"]
+
+[food.ca-hoi]
+en = ["Salmon", "fish"]
+ja = ["鮭", "サーモン", "サケ", "魚"]
+
+[food.ca-ro-phi]
+en = ["Tilapia", "fish"]
+ja = ["ティラピア", "魚"]
+
+[food.tom]
+en = ["Shrimp", "prawn", "prawns"]
+ja = ["えび", "エビ", "海老"]
+
+[food.ngao]
+en = ["Clams", "clam"]
+ja = ["はまぐり・あさり類", "あさり", "はまぐり", "貝"]
+
+[food.muc]
+en = ["Squid", "calamari"]
+ja = ["いか", "イカ"]
+
+[food.chuoi]
+en = ["Banana", "bananas"]
+ja = ["バナナ"]
+
+[food.cam]
+en = ["Orange", "oranges"]
+ja = ["オレンジ"]
+
+[food.du-du]
+en = ["Ripe papaya", "papaya"]
+ja = ["パパイヤ（熟したもの）", "パパイヤ", "パパイア"]
+
+[food.xoai]
+en = ["Ripe mango", "mango"]
+ja = ["マンゴー（熟したもの）", "マンゴー"]
+
+[food.dua-hau]
+en = ["Watermelon"]
+ja = ["すいか", "スイカ"]
+
+[food.buoi]
+en = ["Pomelo", "pummelo"]
+ja = ["文旦（ポメロ）", "文旦", "ポメロ", "ザボン"]
+
+[food.oi]
+en = ["Guava"]
+ja = ["グアバ"]
+
+[food.qua-bo]
+en = ["Avocado"]
+ja = ["アボカド"]
+
+[food.gao-te]
+en = ["White rice (cooked)", "rice", "steamed rice"]
+ja = ["白米（ご飯）", "ご飯", "米", "白米"]
+
+[food.gao-lut]
+en = ["Brown rice (cooked)", "brown rice"]
+ja = ["玄米（ご飯）", "玄米"]
+
+[food.banh-pho-bun]
+en = ["Pho and rice noodles (cooked)", "rice noodles", "pho", "bun"]
+ja = ["フォー・ブン（ゆでた米麺）", "フォー", "ブン", "米麺", "ビーフン"]
+
+[food.banh-mi]
+en = ["Bread (baguette)", "bread", "banh mi"]
+ja = ["パン（フランスパン）", "パン", "バインミー"]
+
+[food.ngo]
+en = ["Sweet corn", "corn", "maize"]
+ja = ["とうもろこし（スイートコーン）", "とうもろこし", "トウモロコシ"]
+
+[food.dau-phu]
+en = ["Tofu", "bean curd"]
+ja = ["豆腐"]
+
+[food.dau-xanh]
+en = ["Mung beans (dried)", "mung beans"]
+ja = ["緑豆（乾燥）", "緑豆"]
+
+[food.dau-nanh]
+en = ["Soybeans (dried)", "soya beans", "soybeans"]
+ja = ["大豆（乾燥）", "大豆"]
+
+[food.dau-den]
+en = ["Black beans (dried)", "black beans"]
+ja = ["黒豆（乾燥）", "黒豆"]
+
+[food.thit-lon-nac]
+en = ["Lean pork", "pork", "meat"]
+ja = ["豚肉（赤身）", "豚肉", "肉"]
+
+[food.thit-bo]
+en = ["Lean beef", "beef", "meat"]
+ja = ["牛肉（赤身）", "牛肉", "肉"]
+
+[food.thit-ga]
+en = ["Chicken", "chicken meat", "meat"]
+ja = ["鶏肉", "肉"]
+
+[food.gan-lon]
+en = ["Pork liver", "liver"]
+ja = ["豚レバー", "レバー"]
+
+[food.lac]
+en = ["Peanuts", "groundnuts", "peanut"]
+ja = ["落花生（ピーナッツ）", "ピーナッツ", "落花生"]
+
+[food.vung]
+en = ["Sesame seeds", "sesame"]
+ja = ["ごま", "ゴマ"]
+
+[food.hat-dieu]
+en = ["Cashew nuts", "cashews"]
+ja = ["カシューナッツ"]
+
+[food.oc-cho]
+en = ["Walnuts", "walnut"]
+ja = ["くるみ", "クルミ"]
+
+[food.nuoc-mam]
+en = ["Fish sauce", "nuoc mam"]
+ja = ["ヌクマム（魚醤）", "ヌクマム", "魚醤"]
+
+[food.khoai-lang]
+en = ["Sweet potato", "sweet potatoes"]
+ja = ["さつまいも", "サツマイモ"]
+
+[food.khoai-tay]
+en = ["Potato", "potatoes"]
+ja = ["じゃがいも", "ジャガイモ"]
+
+[food.san]
+en = ["Cassava", "yuca"]
+ja = ["キャッサバ"]
+
+[food.khoai-mon]
+en = ["Taro"]
+ja = ["タロいも", "タロイモ", "里芋"]
+
+[food.rau-muong]
+en = ["Water spinach", "morning glory"]
+ja = ["空芯菜"]
+
+[food.cai-xanh]
+en = ["Mustard greens"]
+ja = ["からし菜", "カラシナ"]
+
+[food.cai-bap]
+en = ["Cabbage"]
+ja = ["キャベツ"]
+
+[food.bong-cai-xanh]
+en = ["Broccoli"]
+ja = ["ブロッコリー"]
+
+[food.ca-rot]
+en = ["Carrot", "carrots"]
+ja = ["にんじん", "ニンジン", "人参"]
+
+[food.ca-chua]
+en = ["Tomato", "tomatoes"]
+ja = ["トマト"]
+
+[food.bi-do]
+en = ["Pumpkin", "squash"]
+ja = ["かぼちゃ", "カボチャ"]
+
+[food.mong-toi]
+en = ["Malabar spinach", "basella"]
+ja = ["つるむらさき"]
+
+[food.rau-den]
+en = ["Amaranth leaves", "amaranth"]
+ja = ["ひゆ菜（アマランサスの葉）", "ひゆ菜", "アマランサス"]
+
+[food.gia-do]
+en = ["Mung bean sprouts", "bean sprouts"]
+ja = ["緑豆もやし", "もやし"]
+
+[food.su-hao]
+en = ["Kohlrabi"]
+ja = ["コールラビ"]
+
+[food.dua-chuot]
+en = ["Cucumber", "cucumbers"]
+ja = ["きゅうり", "キュウリ"]
+
+[food.dau-cove]
+en = ["Green beans", "string beans"]
+ja = ["さやいんげん", "いんげん"]
+
+[food.bau]
+en = ["Calabash gourd", "bottle gourd"]
+ja = ["ひょうたん（食用）", "ユウガオ"]
+
+[food.toi]
+en = ["Garlic"]
+ja = ["にんにく", "ニンニク"]
+
+[supplement.probiotic]
+en = ["Probiotics", "probiotic", "good bacteria", "Lactobacillus", "Bifidobacterium"]
+ja = ["プロバイオティクス", "乳酸菌", "ビフィズス菌", "善玉菌"]
+
+[supplement.collagen]
+en = ["Collagen", "collagen peptides"]
+ja = ["コラーゲン"]
+
+[supplement.glucosamin]
+en = ["Glucosamine (and chondroitin)", "glucosamine", "chondroitin", "joint supplement"]
+ja = ["グルコサミン（とコンドロイチン）", "グルコサミン", "コンドロイチン"]
+
+[supplement.lutein]
+en = ["Lutein and zeaxanthin (eyes)", "lutein", "zeaxanthin", "AREDS2", "eye supplement"]
+ja = ["ルテイン・ゼアキサンチン（目）", "ルテイン", "ゼアキサンチン"]
+
+[supplement.ginkgo]
+en = ["Ginkgo biloba", "ginkgo"]
+ja = ["イチョウ葉", "ギンコ"]
+
+[supplement.nhan-sam]
+en = ["Ginseng", "Korean ginseng", "red ginseng", "Panax ginseng"]
+ja = ["高麗人参", "朝鮮人参", "紅参"]
+
+[supplement.dong-trung-ha-thao]
+en = ["Cordyceps"]
+ja = ["冬虫夏草"]
+
+[supplement.tao-spirulina]
+en = ["Spirulina", "blue-green algae"]
+ja = ["スピルリナ", "藍藻"]
+
+[supplement.melatonin]
+en = ["Melatonin", "sleep supplement"]
+ja = ["メラトニン"]
+
+[supplement.vitamin-tong-hop]
+en = ["Multivitamins", "multivitamin", "multiminerals"]
+ja = ["マルチビタミン", "総合ビタミン"]
+
+[supplement.vitamin-c]
+en = ["Vitamin C", "ascorbic acid"]
+ja = ["ビタミンC", "アスコルビン酸"]
+
+[supplement.vitamin-d]
+en = ["Vitamin D", "vitamin D3"]
+ja = ["ビタミンD", "ビタミンD3"]
+
+[supplement.canxi]
+en = ["Calcium", "calcium tablets"]
+ja = ["カルシウム", "カルシウム剤"]
+
+[supplement.sat]
+en = ["Iron", "iron tablets"]
+ja = ["鉄", "鉄剤", "鉄分"]
+
+[supplement.acid-folic]
+en = ["Folic acid", "folate", "vitamin B9"]
+ja = ["葉酸", "ビタミンB9"]
+
+[supplement.kem]
+en = ["Zinc"]
+ja = ["亜鉛"]
+
+[supplement.magie]
+en = ["Magnesium"]
+ja = ["マグネシウム"]
+
+[supplement.vitamin-b12]
+en = ["Vitamin B12", "cobalamin", "B12"]
+ja = ["ビタミンB12", "B12"]
+
+[supplement.vitamin-nhom-b]
+en = ["B vitamins", "B complex", "vitamin B6"]
+ja = ["ビタミンB群", "ビタミンB6"]
+
+[supplement.omega-3-dau-ca]
+en = ["Omega-3, fish oil", "fish oil", "omega 3", "DHA", "EPA"]
+ja = ["オメガ3・魚油", "魚油", "オメガ3", "DHA", "EPA"]

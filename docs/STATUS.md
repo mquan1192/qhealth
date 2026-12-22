@@ -27,6 +27,7 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | T-016 | QHome site contract (qhome-network contracts/site.md): pepper from `QHEALTH_VAULT_PEPPER` (EnvironmentFile /etc/qhome/health.env), paths /opt/health + /var/lib/health, hardened unit deploy/qhealth.service, deploy/README.md, release workflow (static musl, SHA256SUMS, Sigstore attestation, no secrets) | T2 | Opus 5.5 high | PR #1; then sites/health.yaml in qhome-network | VERIFIED 2026-12-20: 47 tests, musl build static (no NEEDED/INTERP), unlock with env pepper, systemd-analyze verify clean and exposure 1.5, RSS 7 MB idle / 29 MB after all pages / 92 MB peak during unlock. Release v0.1.0 waits for the merge of PR #1 |
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
 | T-017 | Search in everyday words (one server ranking, suggestions in every search box, empty-result page); foods ranked by nutrient; phone tables; medicine page safety first; sources grouped; Circular 32/2026 noted (news source, signed text not read) | T2 | Opus 5.6 | search.rs, search_questions.rs, web/ | in PR |
+| T-018 | English and Japanese: interface, all content, search (translated by Claude, not reviewed by a medical translator) | T2 | Opus 5.6 | content/i18n/, i18n.rs, words.rs, web/ | in PR |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
@@ -37,5 +38,6 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | 2026-12-19 | Videos: click-to-load youtube-nocookie, no thumbnails | No third-party request before a click; CSP stays tight | Allow i.ytimg.com in img-src |
 | 2026-12-19 | Food data from USDA FoodData Central (public domain) where VN table is not openly licensed | RQ-01 § 3 | Switch per food when VN data licence is clarified |
 | 2026-12-19 | Vietnamese UI only in P0 | Family audience | Add Fluent like qdash |
+| 2026-12-22 | English and Japanese at `/en/`, `/ja/`; replaces "Vietnamese UI only". Vietnamese stays the default and the original; every translated page says so | Owner request | Remove the two nested routers |
 | 2026-12-20 | BMI on the adult scale of QĐ 2892/QĐ-BYT (WHO for Asians: 18,5 / 23 / 25 / 30), rounded to one decimal before banding; under 18 sent to WHO BMI-for-age | Owner request; Vietnamese official scale | Change `BANDS` in bmi.rs |
 | 2026-12-20 | Liquid Glass only on floating layers (header, mobile tab bar), solid fallback for reduced transparency | q-design:liquid-glass rules; readability | Drop the `.lg` class |

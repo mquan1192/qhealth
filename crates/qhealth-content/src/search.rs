@@ -5,11 +5,13 @@
 //! than in the body and more for rare words. Words match whole. When the
 //! query has diacritics they count ("đau" is not "dầu"); without them any
 //! spelling matches. Filler words are skipped and everyday phrases are
-//! mapped to the words the pages use.
+//! mapped to the words the pages use. English and Japanese have their own
+//! way of cutting words and their own lists in [`words`].
 
 use std::collections::HashMap;
 
-use crate::text;
+use crate::i18n::Lang;
+use crate::{text, words};
 
 /// Weight of a word in the title, other names, summary and body.
 const WEIGHTS: [f32; 4] = [6.0, 5.0, 2.5, 1.0];
@@ -24,6 +26,63 @@ const MIN_SHARE: f32 = 0.55;
 const MIN_OF_BEST: f32 = 0.2;
 /// Added when the question names an age inside a life stage.
 const AGE_BOOST: f32 = 45.0;
+
+/// How one language cuts text into words and what it does with a question.
+struct Rules {
+    cut: fn(&str) -> Vec<text::Syllable>,
+    filler: Vec<text::Syllable>,
+    /// Longest first.
+    phrases: Vec<(Vec<text::Syllable>, Vec<text::Syllable>)>,
+    units: Vec<Vec<text::Syllable>>,
+    /// Words that say the question is about a child.
+    child: Vec<text::Syllable>,
+    age: fn(&[text::Syllable]) -> Option<f32>,
+}
+
+impl Rules {
+    fn of(lang: Lang) -> Self {
+        let make = |cut: fn(&str) -> Vec<text::Syllable>,
+                    filler: &str,
+                    phrases: &[(&str, &str)],
+                    units: &[&str],
+                    child: &str,
+                    age| {
+            let mut phrases: Vec<_> = phrases.iter().map(|(a, b)| (cut(a), cut(b))).collect();
+            phrases.sort_by_key(|(a, _)| std::cmp::Reverse(a.len()));
+            Self {
+                cut,
+                filler: cut(filler),
+                phrases,
+                units: units.iter().map(|u| cut(u)).collect(),
+                child: cut(child),
+                age,
+            }
+        };
+        match lang {
+            Lang::Vi => make(text::syllables, FILLER, &PHRASES, &UNITS, "trẻ nhi", age_in),
+            Lang::En => make(
+                words::english,
+                words::EN_FILLER,
+                &words::EN_PHRASES,
+                &[],
+                "child",
+                words::english_age,
+            ),
+            Lang::Ja => make(
+                words::japanese,
+                words::JA_FILLER,
+                &words::JA_PHRASES,
+                &[],
+                "子",
+                words::japanese_age,
+            ),
+        }
+    }
+
+    fn is_filler(&self, w: &text::Syllable, accented: bool) -> bool {
+        self.filler.iter().any(|f| same(w, f, accented))
+    }
+}
 
 /// Words that carry no topic in a question. Diacritics matter here too:
 /// "cần" is filler, "cân" is not.
@@ -75,6 +134,8 @@ const UNITS: [&str; 5] = [
 pub struct Page {
     pub title: String,
     pub names: String,
+    /// What the page's subject itself is called, for `not_for_children`.
+    pub called: String,
     pub summary: String,
     pub body: String,
     /// Ages in years this page is for: from, up to (not included).
@@ -87,6 +148,7 @@ pub struct Page {
 
 #[derive(Debug, Default)]
 pub struct Index {
+    lang: Lang,
     /// Words with their diacritics, then without: page and weight.
     exact: HashMap<String, Vec<(u32, f32)>>,
     folded: HashMap<String, Vec<(u32, f32)>>,
@@ -99,25 +161,28 @@ struct PageInfo {
     not_for_children: bool,
     prior: f32,
     title_len: usize,
-    /// Folded words of the title and other names.
-    names: Vec<String>,
+    /// Folded words of [`Page::called`].
+    called: Vec<String>,
 }
 
 /// One word or word pair of the query.
 struct Term {
     list: Vec<(u32, f32)>,
     weight: f32,
-    /// Single words decide whether a page covers the question.
-    single: bool,
+    /// Whole words decide whether a page covers the question.
+    word: bool,
 }
 
 impl Index {
-    pub fn build(pages: &[Page]) -> Self {
-        let mut idx = Self::default();
-        let units = UNITS.map(text::syllables);
+    pub fn build(pages: &[Page], lang: Lang) -> Self {
+        let mut idx = Self {
+            lang,
+            ..Self::default()
+        };
+        let rules = Rules::of(lang);
         for (n, p) in pages.iter().enumerate() {
             let fields = [&p.title, &p.names, &p.summary, &p.body]
-                .map(|s| join_units(text::syllables(s), &units, true));
+                .map(|s| join_units((rules.cut)(s), &rules.units, true));
             let mut exact: HashMap<String, [f32; 4]> = HashMap::new();
             let mut folded: HashMap<String, [f32; 4]> = HashMap::new();
             for (f, words) in fields.iter().enumerate() {
@@ -150,10 +215,9 @@ impl Index {
                 not_for_children: p.not_for_children,
                 prior: p.prior,
                 title_len: p.title.len(),
-                names: fields[..2]
-                    .iter()
-                    .flatten()
-                    .map(|w| w.folded.clone())
+                called: (rules.cut)(&p.called)
+                    .into_iter()
+                    .map(|w| w.folded)
                     .collect(),
             });
         }
@@ -162,21 +226,22 @@ impl Index {
 
     /// Page numbers, best first. `typing`: the last word may be unfinished.
     pub fn search(&self, query: &str, limit: usize, typing: bool) -> Vec<usize> {
-        let words = text::syllables(query);
+        let rules = Rules::of(self.lang);
+        let words = (rules.cut)(query);
         if words.is_empty() {
             return Vec::new();
         }
         let accented = words.iter().any(|w| w.accented());
         let words = join_units(
-            rewrite(words, typing),
-            &UNITS.map(text::syllables),
+            rewrite(words, &rules.phrases, typing),
+            &rules.units,
             accented,
         );
         let last = words.len() - 1;
-        let filler: Vec<bool> = words.iter().map(|w| is_filler(w, accented)).collect();
+        let filler: Vec<bool> = words.iter().map(|w| rules.is_filler(w, accented)).collect();
         // An unfinished last word is not judged as filler ("khoai la…").
         let keep_all = filler.iter().all(|f| *f);
-        let age = age_in(&words);
+        let age = (rules.age)(&words);
         let mut terms = Vec::new();
         for (i, w) in words.iter().enumerate() {
             let open = typing && i == last;
@@ -197,7 +262,9 @@ impl Index {
             terms.push(self.term(list, weight, true));
         }
         for i in 1..words.len() {
-            if filler[i - 1] && filler[i] {
+            // In Japanese the letters of a word stand apart, so every pair
+            // tells something and a pair without filler is part of a word.
+            if filler[i - 1] && filler[i] && self.lang != Lang::Ja {
                 continue;
             }
             let (a, b) = (&words[i - 1], &words[i]);
@@ -206,16 +273,17 @@ impl Index {
                 &pair(&a.folded, &b.folded),
                 accented,
             );
-            terms.push(self.term(list, PAIR, false));
+            let word = self.lang == Lang::Ja && !filler[i - 1] && !filler[i];
+            terms.push(self.term(list, PAIR, word));
         }
 
-        let full: f32 = terms.iter().filter(|t| t.single).map(|t| t.weight).sum();
+        let full: f32 = terms.iter().filter(|t| t.word).map(|t| t.weight).sum();
         let mut score = vec![0f32; self.pages.len()];
         let mut share = vec![0f32; self.pages.len()];
         for t in &terms {
             for &(p, w) in &t.list {
                 score[p as usize] += t.weight * w;
-                if t.single {
+                if t.word {
                     share[p as usize] += t.weight;
                 }
             }
@@ -223,7 +291,7 @@ impl Index {
         let child = age.is_some_and(|a| a < 18.0)
             || words
                 .iter()
-                .any(|w| w.exact == "tre3" || w.exact == "nhi" || (!accented && w.folded == "tre"));
+                .any(|w| rules.child.iter().any(|c| same(w, c, accented)));
         for (i, p) in self.pages.iter().enumerate() {
             score[i] *= p.prior;
             if let (Some(a), Some((from, to))) = (age, p.ages)
@@ -236,7 +304,7 @@ impl Index {
                 && p.not_for_children
                 && !words
                     .iter()
-                    .any(|w| p.names.contains(&w.folded) && w.folded.len() > 5)
+                    .any(|w| p.called.contains(&w.folded) && w.folded.len() > 5)
             {
                 score[i] = 0.0;
             }
@@ -289,24 +357,19 @@ impl Index {
     }
 
     /// Rare words weigh more; a word no page holds weighs most of all.
-    fn term(&self, list: Vec<(u32, f32)>, factor: f32, single: bool) -> Term {
+    fn term(&self, list: Vec<(u32, f32)>, factor: f32, word: bool) -> Term {
         let n = self.pages.len() as f32;
         let df = (list.len() as f32).max(0.5);
         Term {
             weight: factor * (1.0 + n / df).ln(),
             list,
-            single,
+            word,
         }
     }
 }
 
 fn pair(a: &str, b: &str) -> String {
     format!("{a} {b}")
-}
-
-fn is_filler(w: &text::Syllable, accented: bool) -> bool {
-    // `FILLER` is short; the query has at most a few dozen words.
-    text::syllables(FILLER).iter().any(|f| same(w, f, accented))
 }
 
 /// Makes one word of each run of words that is in `units`.
@@ -347,19 +410,18 @@ fn same(a: &text::Syllable, b: &text::Syllable, accented: bool) -> bool {
     }
 }
 
-/// Applies [`PHRASES`] once, left to right, longest phrase first. While
+/// Applies the phrases once, left to right, longest phrase first. While
 /// typing, the last word of a phrase may be unfinished ("cao huyết á").
-fn rewrite(words: Vec<text::Syllable>, typing: bool) -> Vec<text::Syllable> {
+fn rewrite(
+    words: Vec<text::Syllable>,
+    table: &[(Vec<text::Syllable>, Vec<text::Syllable>)],
+    typing: bool,
+) -> Vec<text::Syllable> {
     let accented = words.iter().any(|w| w.accented());
-    let mut table: Vec<_> = PHRASES
-        .iter()
-        .map(|(a, b)| (text::syllables(a), text::syllables(b)))
-        .collect();
-    table.sort_by_key(|(a, _)| std::cmp::Reverse(a.len()));
     let mut out = Vec::new();
     let mut i = 0;
     'words: while i < words.len() {
-        for (from, to) in &table {
+        for (from, to) in table {
             let Some(part) = words.get(i..i + from.len()) else {
                 continue;
             };
@@ -412,7 +474,7 @@ mod tests {
     #[test]
     fn phrases_need_the_same_diacritics() {
         let words = |s: &str| -> String {
-            let v = rewrite(text::syllables(s), false);
+            let v = rewrite(text::syllables(s), &Rules::of(Lang::Vi).phrases, false);
             v.iter()
                 .map(|w| w.folded.as_str())
                 .collect::<Vec<_>>()

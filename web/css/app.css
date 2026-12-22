@@ -103,6 +103,13 @@ li + li { margin-top: .3rem; }
 .muted { color: var(--muted); }
 .num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 
+/* ---------- English and Japanese */
+@media (max-width: 52rem) { :root:lang(en) .tabbar { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.4fr); } :root:lang(en) .tabbar .lg__item { font-size: .72rem; } }
+.hero-search button, .pick button { white-space: nowrap; }
+:root:lang(ja) { --font: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", Meiryo, sans-serif; }
+:lang(ja) :is(h1, h2, .lead) { word-break: auto-phrase; }
+:lang(ja) .home h1 { max-width: 24ch; }
+
 /* ---------- header */
 .site-head { position: sticky; top: .5rem; z-index: 30; padding-inline: .5rem; margin-top: .5rem; }
 .head-glass { width: min(100%, var(--wrap) + 2rem); margin-inline: auto; padding: 0 1rem; border-radius: var(--lg-radius); }
@@ -125,6 +132,12 @@ li + li { margin-top: .3rem; }
 .search button { position: absolute; right: .3rem; top: 50%; translate: 0 -50%; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 999px; background: transparent; color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 .theme-btn { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 999px; color: var(--ink); border: 1px solid var(--line); }
 .theme-btn:hover { background: var(--surface-2); }
+
+.langs { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.langs a { display: grid; place-items: center; min-width: 2.5rem; min-height: 2.5rem; padding-inline: .35rem; border-radius: 999px; color: var(--muted); font-size: .85rem; font-weight: 650; text-decoration: none; }
+.langs a:hover { background: var(--surface-2); color: var(--ink); }
+.langs a[aria-current] { background: var(--brand-soft); color: var(--link); }
+@media (max-width: 40rem) { .head-row { gap: .5rem; } }
 
 .instant { position: absolute; top: calc(100% + .35rem); left: 0; right: 0; z-index: 20; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: .35rem; max-height: 70vh; overflow: auto; }
 .instant a { display: flex; gap: .6rem; align-items: baseline; padding: .55rem .7rem; border-radius: var(--radius-s); color: var(--ink); text-decoration: none; }
@@ -351,7 +364,7 @@ thead th.num { text-align: right; }
 
 /* ---------- footer */
 .site-foot { border-top: 1px solid var(--line); background: var(--surface); padding-block: 1.5rem 2rem; font-size: .92rem; color: var(--muted); }
-.disclaimer { max-width: 62rem; }
+.disclaimer, .tr-note { max-width: 62rem; }
 .foot-links a { color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,132 @@
+# English and Japanese for content/guides/gioi-thieu.md. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Giới thiệu QHealth"
+en = "About QHealth"
+ja = "QHealthについて"
+
+[[t]]
+vi = "QHealth là trang kiến thức sức khỏe cho gia đình: dinh dưỡng, thực phẩm, việc cần làm theo tuổi, thuốc và thực phẩm chức năng, dựa trên nguồn của Bộ Y tế trước tiên."
+en = "QHealth is a health knowledge site for the family: nutrition, foods, what to do at each age, medicines and supplements, based first on sources from the Ministry of Health of Vietnam."
+ja = "QHealthは家族のための健康知識サイトです。栄養、食品、年齢ごとにすること、薬と健康食品を、まずベトナム保健省の情報に基づいて紹介します。"
+
+[[t]]
+vi = "## QHealth là gì"
+en = "## What QHealth is"
+ja = "## QHealthとは"
+
+[[t]]
+vi = "QHealth là trang kiến thức sức khỏe dành cho một gia đình Việt Nam, viết bằng tiếng Việt, dễ đọc trên điện thoại. Mục tiêu chính: biết **ở khoảng tuổi nào, cần làm gì** để hạn chế bệnh tật, và ăn uống thế nào cho hợp lý."
+en = "QHealth is a health knowledge site for a Vietnamese family, written in Vietnamese with English and Japanese translations, and easy to read on a phone. Main goal: to know **what to do at which age** to limit disease, and how to eat sensibly."
+ja = "QHealthは、あるベトナムの家族のための健康知識サイトです。ベトナム語で書かれ、英語と日本語の訳があり、スマートフォンでも読みやすくしています。主な目的は、病気を減らすために**何歳ごろに何をすればよいか**と、適切な食べ方を知ることです。"
+
+[[t]]
+vi = "Trang gồm:"
+en = "The site has:"
+ja = "サイトの内容："
+
+[[t]]
+vi = """
+- **Theo độ tuổi:** từ khi mang thai đến tuổi già, mỗi giai đoạn có danh sách việc nên làm: tiêm chủng, tầm soát, khám định kỳ, dinh dưỡng, vận động, giấc ngủ, thói quen, an toàn.
+- **Dinh dưỡng và thực phẩm:** các chất dinh dưỡng, nhu cầu khuyến nghị, thành phần của thực phẩm thường gặp.
+- **Bộ Y tế:** tóm tắt các văn bản và hướng dẫn chính thức: 10 lời khuyên dinh dưỡng, tháp dinh dưỡng, lịch tiêm chủng, khám sức khỏe định kỳ.
+- **Thuốc và thực phẩm chức năng:** thông tin chung, cảnh báo và mức bằng chứng.
+- **Video bác sĩ:** chỉ từ các kênh trong danh sách đã kiểm tra."""
+en = """
+- **By age:** from pregnancy to old age, each stage has a list of things to do: vaccines, screening, regular checks, nutrition, activity, sleep, habits, safety.
+- **Nutrition and foods:** the nutrients, recommended intakes, and what common foods contain.
+- **Ministry of Health:** summaries of official documents and guidance: 10 nutrition tips, the food pyramid, the vaccine schedule, regular health checks.
+- **Medicines and supplements:** general information, warnings and the level of evidence.
+- **Doctor videos:** only from channels on a checked list."""
+ja = """
+- **年齢別：** 妊娠中から高齢期まで、段階ごとにするとよいことのリスト。予防接種、検診、定期健診、栄養、運動、睡眠、習慣、安全。
+- **栄養と食品：** 栄養素、推奨量、よく食べる食品の成分。
+- **保健省：** 公式の文書と指針の要約。栄養の10の助言、食品ピラミッド、予防接種の日程、定期健診。
+- **薬と健康食品：** 一般的な情報、注意点、根拠の強さ。
+- **医師の動画：** 確認済みリストのチャンネルだけ。"""
+
+[[t]]
+vi = "## Chúng tôi chọn nguồn thế nào"
+en = "## How we choose sources"
+ja = "## 情報源の選び方"
+
+[[t]]
+vi = "Mỗi thông tin y tế trên QHealth đều ghi nguồn, và mỗi nguồn có đường dẫn, nơi ban hành, ngày ban hành và ngày chúng tôi đọc lại. Thứ tự ưu tiên:"
+en = "Every piece of medical information on QHealth names its source, and every source has a link, an issuer, an issue date and the date we last read it. Order of priority:"
+ja = "QHealthの医療情報にはすべて出典があり、各出典にはリンク、発行元、発行日、最後に読んだ日を付けています。優先順位は次のとおりです。"
+
+[[t]]
+vi = """
+1. **Bộ Y tế và văn bản pháp luật Việt Nam** (luật, nghị định, thông tư, quyết định).
+2. **Viện Dinh dưỡng Quốc gia** và các cơ quan y tế khác của Việt Nam.
+3. **Tổ chức Y tế Thế giới (WHO).**
+4. **Tổ chức chuyên môn uy tín khác** như Lực lượng Đặc nhiệm Dịch vụ Dự phòng Hoa Kỳ (USPSTF), Viện Y tế Quốc gia Hoa Kỳ (NIH), Bộ Nông nghiệp Hoa Kỳ (USDA), chỉ khi Việt Nam chưa có hướng dẫn. Khi dùng nguồn nước ngoài, chúng tôi ghi rõ, ví dụ "theo khuyến nghị của USPSTF (Hoa Kỳ)"."""
+en = """
+1. **The Ministry of Health and Vietnamese law** (laws, decrees, circulars, decisions).
+2. **The National Institute of Nutrition** and other Vietnamese health bodies.
+3. **The World Health Organization (WHO).**
+4. **Other reputable professional bodies** such as the US Preventive Services Task Force (USPSTF), the US National Institutes of Health (NIH) and the US Department of Agriculture (USDA), only where Vietnam has no guidance yet. When we use a foreign source we say so, for example "recommended by the USPSTF (United States)"."""
+ja = """
+1. **ベトナム保健省とベトナムの法令**（法律、政令、通達、決定）。
+2. **国立栄養研究所**と、ベトナムのほかの保健医療機関。
+3. **世界保健機関（WHO）。**
+4. **そのほかの信頼できる専門機関**。米国予防医学専門委員会（USPSTF）、米国国立衛生研究所（NIH）、米国農務省（USDA）など。ベトナムにまだ指針がない場合だけ使います。外国の情報源を使うときは、「USPSTF（米国）の推奨」のように明記します。"""
+
+[[t]]
+vi = "Khi các nguồn khác nhau, chúng tôi nói rõ sự khác nhau thay vì chọn ngầm một con số. Khi một con số chưa đối chiếu được với bản gốc, chúng tôi ghi \"đang xác minh\" và để trống, không đoán. Quy định thay đổi nhanh (riêng năm 2026 có luật mới về phòng bệnh và hai thông tư mới về tiêm chủng), nên mỗi trang có ngày rà soát."
+en = "When sources differ, we state the difference instead of silently picking a number. When a figure has not been checked against the original, we write \"being verified\" and leave it blank rather than guess. Rules change fast (2026 alone brought a new law on disease prevention and two new circulars on immunisation), so each page has a review date."
+ja = "情報源の間で違いがあるときは、黙って一つの数値を選ばず、違いを説明します。原文と照合できていない数値は「確認中」と書いて空欄にし、推測しません。規定は速く変わるため（2026年だけでも新しい疾病予防法と予防接種の新しい通達が2つ）、各ページに確認日を付けています。"
+
+[[t]]
+vi = "## Trang thuốc không ghi liều dùng"
+en = "## Medicine pages carry no dosage"
+ja = "## 薬のページに用量はありません"
+
+[[t]]
+vi = "Trang thuốc chỉ nêu nhóm thuốc, thuốc có cần kê đơn hay không, công dụng thường gặp, ai không được dùng, cảnh báo và tương tác. **Không có liều dùng.** Liều thuốc do bác sĩ kê, theo tờ hướng dẫn sử dụng trong hộp thuốc, và hợp với từng người."
+en = "Medicine pages only give the group, whether a prescription is needed, common uses, who must not take it, warnings and interactions. **They carry no dosage.** The dose is for a doctor to prescribe, according to the leaflet in the box, and to suit each person."
+ja = "薬のページには、薬の種類、処方が必要かどうか、主な用途、使ってはいけない人、注意点、相互作用だけを載せています。**用量は載せていません。** 用量は、箱の中の説明書に沿って、一人ひとりに合わせて医師が決めるものです。"
+
+[[t]]
+vi = "## Khu đơn thuốc của gia đình (khóa bằng mã PIN)"
+en = "## The family prescription area (locked with a PIN)"
+ja = "## 家族の処方箋エリア（PINでロック）"
+
+[[t]]
+vi = "QHealth có một khu riêng lưu đơn thuốc mẫu của gia đình, khóa bằng mã PIN 6 chữ số."
+en = "QHealth has a private area that keeps sample prescriptions of the family, locked with a 6-digit PIN."
+ja = "QHealthには、家族の処方箋の見本を保存する専用エリアがあり、6桁のPINでロックされています。"
+
+[[t]]
+vi = """
+- Dữ liệu đơn thuốc được **mã hóa và lưu trên máy chủ** của gia đình.
+- Dữ liệu này **không bao giờ** nằm trong kho mã nguồn công khai của QHealth; kho mã chỉ có một ví dụ giả để thử.
+- Sau 3 lần nhập sai PIN, khu này tạm khóa, và thời gian khóa tăng dần sau mỗi lần sai tiếp theo."""
+en = """
+- Prescription data is **encrypted and stored on the family's own server**.
+- This data is **never** in QHealth's public source code; the repository has only a fake example for testing.
+- After 3 wrong PINs the area locks for a while, and the lock gets longer after each further mistake."""
+ja = """
+- 処方箋のデータは**暗号化され、家族のサーバーに保存されます**。
+- このデータがQHealthの公開ソースコードに入ることは**決してありません**。リポジトリにあるのは、テスト用の架空の例だけです。
+- PINを3回間違えると一時的にロックされ、その後は間違えるたびにロック時間が長くなります。"""
+
+[[t]]
+vi = "Đơn thuốc trong khu này là đơn bác sĩ đã kê cho một người cụ thể. Đừng dùng đơn của người này cho người khác."
+en = "The prescriptions in this area were written by a doctor for one specific person. Do not use one person's prescription for another."
+ja = "このエリアの処方箋は、医師が特定の一人のために出したものです。ある人の処方箋をほかの人に使わないでください。"
+
+[[t]]
+vi = "## Lưu ý quan trọng"
+en = "## Important note"
+ja = "## 大切な注意"
+
+[[t]]
+vi = "QHealth cung cấp kiến thức chung để bạn hiểu và hỏi bác sĩ tốt hơn. QHealth **không thay thế** việc khám, chẩn đoán và điều trị của nhân viên y tế. Khi có dấu hiệu nặng hoặc cấp cứu, hãy gọi **115** hoặc đến cơ sở y tế gần nhất."
+en = "QHealth gives general knowledge to help you understand and ask your doctor better questions. QHealth **does not replace** examination, diagnosis and treatment by health workers. For severe signs or an emergency in Vietnam, call **115** or go to the nearest health facility."
+ja = "QHealthは、理解を深め、医師によりよく質問するための一般的な知識を提供します。医療従事者による診察、診断、治療の**代わりにはなりません**。重い症状や緊急のときは、ベトナムでは**115**に電話するか、最寄りの医療機関へ行ってください。"
+
+[[t]]
+vi = "Nếu bạn thấy một thông tin sai hoặc đã cũ, hãy báo cho chúng tôi kèm nguồn; chúng tôi sẽ kiểm tra và sửa."
+en = "If you find something wrong or out of date, please tell us, with a source; we will check and correct it."
+ja = "誤りや古い情報を見つけたら、出典を添えてお知らせください。確認して修正します。"

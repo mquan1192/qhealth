@@ -1,0 +1,158 @@
+# English and Japanese for content/guides/muoi-duong-chat-beo.md. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Muối, đường và chất béo: giới hạn mỗi ngày"
+en = "Salt, sugar and fat: daily limits"
+ja = "塩・糖・脂肪：1日の上限"
+
+[[t]]
+vi = "Người lớn nên ăn không quá 5 g muối mỗi ngày, đường tự do dưới 10% năng lượng và chất béo bão hòa không quá 10%. Trang này giải thích các con số và cách giảm trong bữa ăn Việt."
+en = "Adults should eat no more than 5 g of salt a day, free sugars under 10% of energy and saturated fat no more than 10%. This page explains the figures and how to cut down in Vietnamese meals."
+ja = "成人の塩は1日5 g以下、遊離糖類はエネルギーの10%未満、飽和脂肪は10%以下にしましょう。このページでは数値の意味と、ベトナムの食事での減らし方を説明します。"
+
+[[t]]
+vi = "## Các giới hạn chính"
+en = "## The main limits"
+ja = "## 主な上限"
+
+[[t]]
+vi = """
+| Chất | Giới hạn cho người lớn | Nguồn |
+|---|---|---|
+| Muối (tính mọi nguồn) | không quá 5 g/ngày | Nhu cầu dinh dưỡng khuyến nghị 2016 (Bộ Y tế); WHO: dưới 5 g, tức dưới 2 g natri |
+| Đường tự do | dưới 10% năng lượng, tốt hơn dưới 5% | Nhu cầu dinh dưỡng khuyến nghị 2016; WHO |
+| Tổng chất béo | 20–25% năng lượng | Nhu cầu dinh dưỡng khuyến nghị 2016 |
+| Chất béo bão hòa | không quá 10% năng lượng | Nhu cầu dinh dưỡng khuyến nghị 2016; WHO |
+| Chất béo chuyển hóa (trans) | không quá 1% năng lượng | WHO (chưa thấy con số riêng của Việt Nam) |
+| Rau và quả | ít nhất 400 g/ngày (từ 10 tuổi) | WHO |"""
+en = """
+| Nutrient | Limit for adults | Source |
+|---|---|---|
+| Salt (from all sources) | no more than 5 g/day | Recommended intakes 2016 (Ministry of Health); WHO: under 5 g, that is under 2 g of sodium |
+| Free sugars | under 10% of energy, better under 5% | Recommended intakes 2016; WHO |
+| Total fat | 20–25% of energy | Recommended intakes 2016 |
+| Saturated fat | no more than 10% of energy | Recommended intakes 2016; WHO |
+| Trans fat | no more than 1% of energy | WHO (we have found no Vietnamese figure) |
+| Vegetables and fruit | at least 400 g/day (from age 10) | WHO |"""
+ja = """
+| 成分 | 成人の上限 | 出典 |
+|---|---|---|
+| 塩（すべての摂取源） | 5 g/日以下 | 栄養推奨量2016年版（保健省）。WHO：5 g未満（ナトリウムで2 g未満） |
+| 遊離糖類 | エネルギーの10%未満、できれば5%未満 | 栄養推奨量2016年版、WHO |
+| 脂質の合計 | エネルギーの20～25% | 栄養推奨量2016年版 |
+| 飽和脂肪 | エネルギーの10%以下 | 栄養推奨量2016年版、WHO |
+| トランス脂肪 | エネルギーの1%以下 | WHO（ベトナム独自の数値は見つかっていません） |
+| 野菜と果物 | 400 g/日以上（10歳から） | WHO |"""
+
+[[t]]
+vi = "Theo WHO, \"đường tự do\" là đường do nhà sản xuất, người nấu hay người ăn cho thêm vào đồ ăn, nước uống, cộng với đường có sẵn trong mật ong, siro, nước ép và nước ép cô đặc. Đường tự nhiên trong quả tươi và sữa không tính. WHO quy đổi: 10% năng lượng ở mức 2.000 kcal là khoảng 50 g đường, tức khoảng 12 thìa cà phê."
+en = "According to WHO, \"free sugars\" are sugars added to food and drink by the manufacturer, the cook or the person eating, plus the sugars naturally present in honey, syrups, fruit juice and juice concentrate. The natural sugar in fresh fruit and milk does not count. WHO's conversion: 10% of energy at 2,000 kcal is about 50 g of sugar, or about 12 teaspoons."
+ja = "WHOによると「遊離糖類」とは、製造者、調理する人、食べる人が食べ物や飲み物に加える糖と、はちみつ、シロップ、果汁、濃縮果汁にもともと含まれる糖です。生の果物と牛乳の天然の糖は含みません。WHOの換算では、2,000 kcalのときエネルギーの10%は糖約50 g、小さじ約12杯です。"
+
+[[t]]
+vi = "WHO cho phép tổng chất béo đến 30% năng lượng; Việt Nam khuyến nghị thấp hơn, 20–25% cho người lớn. QHealth dùng con số của Việt Nam."
+en = "WHO allows total fat up to 30% of energy; Vietnam recommends less, 20–25% for adults. QHealth uses the Vietnamese figure."
+ja = "WHOは脂質の合計をエネルギーの30%まで認めていますが、ベトナムの推奨は成人20～25%と低めです。QHealthはベトナムの数値を使います。"
+
+[[t]]
+vi = "Trẻ em cần ít muối hơn người lớn; WHO tính theo nhu cầu năng lượng của trẻ."
+en = "Children need less salt than adults; WHO bases it on the child's energy needs."
+ja = "子どもに必要な塩は大人より少なく、WHOは子どものエネルギー必要量に応じて計算しています。"
+
+[[t]]
+vi = "## Muối: người Việt đang ăn bao nhiêu"
+en = "## Salt: how much do Vietnamese people eat"
+ja = "## 塩：ベトナム人はどれだけ食べているか"
+
+[[t]]
+vi = "Chiến lược quốc gia về dinh dưỡng 2021–2030 đặt mục tiêu hạ lượng muối trung bình của người 15–49 tuổi xuống **dưới 8 g/ngày vào năm 2025** và **dưới 7 g/ngày vào năm 2030**. Nghĩa là hiện nay nhiều người đang ăn cao hơn mức khuyến nghị 5 g."
+en = "The National Nutrition Strategy 2021–2030 aims to bring the average salt intake of people aged 15–49 down to **under 8 g/day by 2025** and **under 7 g/day by 2030**. In other words, many people now eat more than the recommended 5 g."
+ja = "国家栄養戦略2021～2030年は、15～49歳の平均の塩分摂取量を**2025年に8 g/日未満**、**2030年に7 g/日未満**へ下げる目標です。つまり現在、多くの人が推奨の5 gより多くとっています。"
+
+[[t]]
+vi = "Phần lớn muối đến từ gia vị. Theo bảng quy đổi trích từ Viện Dinh dưỡng, **5 g muối** tương đương:"
+en = "Most salt comes from seasonings. According to a conversion table quoted from the National Institute of Nutrition, **5 g of salt** equals:"
+ja = "塩の多くは調味料からきます。国立栄養研究所から引用された換算表では、**塩5 g**は次の量にあたります。"
+
+[[t]]
+vi = """
+- 8 g bột canh,
+- 11 g hạt nêm,
+- 25 g nước mắm,
+- 35 g xì dầu."""
+en = """
+- 8 g of seasoning powder,
+- 11 g of stock granules,
+- 25 g of fish sauce,
+- 35 g of soy sauce."""
+ja = """
+- 粉末スープの素（bột canh）8 g
+- 顆粒だし（hạt nêm）11 g
+- ヌクマム25 g
+- しょうゆ35 g"""
+
+[[t]]
+vi = "## Cách giảm muối"
+en = "## How to cut down on salt"
+ja = "## 塩の減らし方"
+
+[[t]]
+vi = """
+- Nêm nhạt khi nấu; đặt ít nước chấm ra bát chung, chấm thay vì rưới.
+- Hạn chế mì gói, xúc xích, giò chả, dưa cà muối, đồ ăn vặt mặn.
+- Uống ít nước canh, nước dùng phở, bún.
+- Đọc nhãn: chọn sản phẩm ít natri. Lời khuyên số 2 của Bộ Y tế (2024) nhắc đọc kỹ nhãn trước khi mua.
+- WHO khuyên dùng muối có i-ốt: giảm lượng muối nhưng vẫn chọn muối i-ốt."""
+en = """
+- Season lightly when cooking; put a little dipping sauce in a shared bowl, and dip instead of pouring.
+- Limit instant noodles, sausages, Vietnamese ham, salted pickles and salty snacks.
+- Drink less soup and less pho or noodle broth.
+- Read labels: choose products low in sodium. Tip 2 of the Ministry of Health (2024) reminds you to read the label carefully before buying.
+- WHO advises using iodised salt: eat less salt, but still choose the iodised kind."""
+ja = """
+- 調理は薄味にする。つけだれは共用の小皿に少しだけ出し、かけずにつける。
+- インスタント麺、ソーセージ、ベトナムハム、塩漬けの野菜、塩辛いスナックを控える。
+- スープや、フォーやブンの汁を飲む量を減らす。
+- 表示を読み、ナトリウムの少ない製品を選ぶ。保健省の助言2（2024年）も、買う前に表示をよく読むよう勧めている。
+- WHOはヨウ素添加塩を勧めている。塩の量は減らしつつ、ヨウ素添加塩を選ぶ。"""
+
+[[t]]
+vi = "## Cách giảm đường"
+en = "## How to cut down on sugar"
+ja = "## 糖の減らし方"
+
+[[t]]
+vi = """
+- Thay nước ngọt, trà sữa, nước tăng lực bằng nước lọc; Bộ Y tế khuyên hạn chế đồ uống có đường.
+- Ăn quả tươi thay vì uống nước ép đóng chai.
+- Pha cà phê, sữa chua, chè với ít đường hơn mỗi tuần một chút."""
+en = """
+- Replace soft drinks, milk tea and energy drinks with plain water; the Ministry of Health advises limiting sugary drinks.
+- Eat fresh fruit instead of drinking bottled juice.
+- Use a little less sugar each week in coffee, yogurt and sweet soups."""
+ja = """
+- 清涼飲料、ミルクティー、エナジードリンクを水に替える。保健省は甘い飲み物を控えるよう勧めている。
+- ボトル入りのジュースではなく、生の果物を食べる。
+- コーヒー、ヨーグルト、チェー（甘いデザート）の砂糖を毎週少しずつ減らす。"""
+
+[[t]]
+vi = "## Cách chọn chất béo"
+en = "## How to choose fats"
+ja = "## 脂肪の選び方"
+
+[[t]]
+vi = """
+- Dùng dầu thực vật thay mỡ động vật khi xào, rán.
+- Ăn ít đồ chiên ngập dầu, thức ăn nhanh (lời khuyên số 7 của Bộ Y tế).
+- Thay bớt thịt mỡ bằng cá, thịt nạc, đậu phụ, các loại hạt.
+- Ăn ít bánh nướng, đồ chiên và đồ ăn đóng gói sẵn: WHO cho biết chất béo chuyển hóa công nghiệp thường có trong các loại này."""
+en = """
+- Use vegetable oil instead of animal fat for stir-frying and frying.
+- Eat less deep-fried food and fast food (tip 7 of the Ministry of Health).
+- Replace some fatty meat with fish, lean meat, tofu, nuts and seeds.
+- Eat fewer baked goods, fried foods and packaged foods: WHO says industrial trans fat is often found in these."""
+ja = """
+- 炒め物や揚げ物には、動物の脂の代わりに植物油を使う。
+- 揚げ物やファストフードを減らす（保健省の助言7）。
+- 脂身の多い肉の一部を、魚、赤身の肉、豆腐、ナッツや種子に替える。
+- 焼き菓子、揚げ物、包装済みの加工食品を減らす。WHOによると、工業的なトランス脂肪はこうした食品によく含まれる。"""

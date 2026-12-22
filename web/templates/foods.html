@@ -1,39 +1,39 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-food">
-  <p class="eyebrow">Thực phẩm</p>
+  <p class="eyebrow">{{ page.t("Thực phẩm") }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
-<form class="pick" action="/thuc-pham" method="get">
-  <label for="chat">Xếp hạng theo chất</label>
+<form class="pick" action="{{ page.lang.base() }}/thuc-pham" method="get">
+  <label for="chat">{{ page.t("Xếp hạng theo chất") }}</label>
   <select id="chat" name="chat">
-    <option value="">Tất cả, theo nhóm</option>
+    <option value="">{{ page.t("Tất cả, theo nhóm") }}</option>
     {% for n in choices %}<option value="{{ n.slug }}"{% if self.picked(n) %} selected{% endif %}>{{ n.name }}</option>{% endfor %}
   </select>
-  <button type="submit">Xem</button>
+  <button type="submit">{{ page.t("Xem") }}</button>
 </form>
 {% if let Some(r) = rank %}
-<p class="muted">Từ nhiều đến ít, trong 100 g phần ăn được. Hạt khô và nước mắm đậm đặc hơn món đã nấu, nên hãy nhìn cả lượng ăn thật trong bữa. <a href="/dinh-duong/{{ r.n.slug }}">Mỗi ngày cần bao nhiêu {{ r.n.name|lower }}</a></p>
+<p class="muted">{{ page.t("Từ nhiều đến ít, trong 100 g phần ăn được. Hạt khô và nước mắm đậm đặc hơn món đã nấu, nên hãy nhìn cả lượng ăn thật trong bữa.") }} <a href="{{ page.lang.base() }}/dinh-duong/{{ r.n.slug }}">{{ page.f("Mỗi ngày cần bao nhiêu {0}", page.low(r.n.name)) }}</a></p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.title }}">
 <table class="food-table">
-  <thead><tr><th scope="col">Thực phẩm</th><th scope="col">Nhóm</th><th scope="col" class="num">{{ r.n.unit }}</th></tr></thead>
-  <tbody>{% for w in r.rows %}<tr><th scope="row"><a href="/thuc-pham/{{ w.food.slug }}">{{ w.food.name }}</a></th><td class="muted">{{ w.group }}</td><td class="num">{{ w.amount }}</td></tr>{% endfor %}</tbody>
+  <thead><tr><th scope="col">{{ page.t("Thực phẩm") }}</th><th scope="col">{{ page.t("Nhóm") }}</th><th scope="col" class="num">{{ r.n.unit }}</th></tr></thead>
+  <tbody>{% for w in r.rows %}<tr><th scope="row"><a href="{{ page.lang.base() }}/thuc-pham/{{ w.food.slug }}">{{ w.food.name }}</a></th><td class="muted">{{ page.t(w.group) }}</td><td class="num">{{ w.amount }}</td></tr>{% endfor %}</tbody>
 </table>
 </div>
 {% else %}
 {% for g in groups %}
 <section class="block" aria-labelledby="fg-{{ loop.index }}">
-  <h2 id="fg-{{ loop.index }}">{{ g.label }}</h2>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ g.label }}">
+  <h2 id="fg-{{ loop.index }}">{{ page.t(g.label) }}</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.t(g.label) }}">
   <table class="food-table">
-    <thead><tr><th scope="col">Thực phẩm</th><th scope="col" class="num">Năng lượng (kcal)</th><th scope="col" class="num">Đạm (g)</th></tr></thead>
-    <tbody>{% for r in g.items %}<tr><th scope="row"><a href="/thuc-pham/{{ r.food.slug }}">{{ r.food.name }}</a></th><td class="num">{{ r.energy }}</td><td class="num">{{ r.protein }}</td></tr>{% endfor %}</tbody>
+    <thead><tr><th scope="col">{{ page.t("Thực phẩm") }}</th><th scope="col" class="num">{{ page.t("Năng lượng (kcal)") }}</th><th scope="col" class="num">{{ page.t("Đạm (g)") }}</th></tr></thead>
+    <tbody>{% for r in g.items %}<tr><th scope="row"><a href="{{ page.lang.base() }}/thuc-pham/{{ r.food.slug }}">{{ r.food.name }}</a></th><td class="num">{{ r.energy }}</td><td class="num">{{ r.protein }}</td></tr>{% endfor %}</tbody>
   </table>
   </div>
 </section>
 {% else %}
-<p class="empty">Chưa có dữ liệu thực phẩm.</p>
+<p class="empty">{{ page.t("Chưa có dữ liệu thực phẩm.") }}</p>
 {% endfor %}
 {% endif %}
 {% endblock %}

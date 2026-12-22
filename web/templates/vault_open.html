@@ -2,37 +2,37 @@
 {% block content %}
 <header class="page-head vault-head">
   <div>
-    <p class="eyebrow">Khu vực riêng</p>
-    <h1>Đơn thuốc gia đình</h1>
-    <p class="muted">Tự khoá sau {{ idle }} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn.</p>
+    <p class="eyebrow">{{ page.t("Khu vực riêng") }}</p>
+    <h1>{{ page.t("Đơn thuốc gia đình") }}</h1>
+    <p class="muted">{{ page.f("Tự khoá sau {0} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn.", idle) }}</p>
   </div>
-  <form method="post" action="/don-thuoc/khoa"><button type="submit" class="btn-ghost">Khoá lại</button></form>
+  <form method="post" action="{{ page.lang.base() }}/don-thuoc/khoa"><button type="submit" class="btn-ghost">{{ page.t("Khoá lại") }}</button></form>
 </header>
 {% for mv in members %}
 <section class="block member" aria-labelledby="m-{{ mv.m.id }}">
-  <h2 id="m-{{ mv.m.id }}">{{ mv.m.name }}{% if let Some(y) = mv.m.birth_year %} <span class="muted">· sinh năm {{ y }}</span>{% endif %}</h2>
-  {% if !mv.m.notes.is_empty() %}<p class="callout warn">{{ mv.m.notes }}</p>{% endif %}
+  <h2 id="m-{{ mv.m.id }}">{{ mv.m.name }}{% if let Some(y) = mv.m.birth_year %} <span class="muted">· {{ page.f("sinh năm {0}", y) }}</span>{% endif %}</h2>
+  {% if !mv.m.notes.is_empty() %}<p class="callout warn"{{ page.vi_attr()|safe }}>{{ mv.m.notes }}</p>{% endif %}
   {% for p in mv.list %}
   <details class="rx">
-    <summary><time class="rx-date" datetime="{{ p.date }}">{{ self.day(p.date) }}</time> <span class="rx-title">{{ p.title }}</span></summary>
+    <summary><time class="rx-date" datetime="{{ p.date }}">{{ self.day(p.date) }}</time> <span class="rx-title"{{ page.vi_attr()|safe }}>{{ p.title }}</span></summary>
     <dl class="rx-meta">
-      {% if !p.diagnosis.is_empty() %}<dt>Chẩn đoán</dt><dd>{{ p.diagnosis }}</dd>{% endif %}
-      {% if !p.doctor.is_empty() %}<dt>Bác sĩ</dt><dd>{{ p.doctor }}{% if !p.place.is_empty() %}, {{ p.place }}{% endif %}</dd>{% endif %}
+      {% if !p.diagnosis.is_empty() %}<dt>{{ page.t("Chẩn đoán") }}</dt><dd{{ page.vi_attr()|safe }}>{{ p.diagnosis }}</dd>{% endif %}
+      {% if !p.doctor.is_empty() %}<dt>{{ page.t("Bác sĩ") }}</dt><dd{{ page.vi_attr()|safe }}>{{ p.doctor }}{% if !p.place.is_empty() %}, {{ p.place }}{% endif %}</dd>{% endif %}
     </dl>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Thuốc trong đơn">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.t("Thuốc trong đơn") }}">
     <table class="stack" role="table">
-      <thead><tr><th scope="col">Thuốc</th><th scope="col">Liều</th><th scope="col">Cách dùng</th><th scope="col">Thời gian</th><th scope="col">Ghi chú</th></tr></thead>
-      <tbody role="rowgroup">{% for it in p.items %}<tr role="row"><th scope="row" role="rowheader">{{ it.drug }}</th><td role="cell" data-label="Liều">{{ it.dose }}</td><td role="cell" data-label="Cách dùng">{{ it.schedule }}</td><td role="cell" data-label="Thời gian">{{ it.duration }}</td>{% if it.note.is_empty() %}<td role="cell"></td>{% else %}<td role="cell" data-label="Ghi chú">{{ it.note }}</td>{% endif %}</tr>{% endfor %}</tbody>
+      <thead><tr><th scope="col">{{ page.t("Thuốc") }}</th><th scope="col">{{ page.t("Liều") }}</th><th scope="col">{{ page.t("Cách dùng") }}</th><th scope="col">{{ page.t("Thời gian") }}</th><th scope="col">{{ page.t("Ghi chú") }}</th></tr></thead>
+      <tbody role="rowgroup">{% for it in p.items %}<tr role="row"><th scope="row" role="rowheader"{{ page.vi_attr()|safe }}>{{ it.drug }}</th><td role="cell" data-label="{{ page.t("Liều") }}"{{ page.vi_attr()|safe }}>{{ it.dose }}</td><td role="cell" data-label="{{ page.t("Cách dùng") }}"{{ page.vi_attr()|safe }}>{{ it.schedule }}</td><td role="cell" data-label="{{ page.t("Thời gian") }}"{{ page.vi_attr()|safe }}>{{ it.duration }}</td>{% if it.note.is_empty() %}<td role="cell"></td>{% else %}<td role="cell" data-label="{{ page.t("Ghi chú") }}"{{ page.vi_attr()|safe }}>{{ it.note }}</td>{% endif %}</tr>{% endfor %}</tbody>
     </table>
     </div>
-    {% if !p.notes.is_empty() %}<p>{{ p.notes }}</p>{% endif %}
-    {% if !p.tags.is_empty() %}<p class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+    {% if !p.notes.is_empty() %}<p{{ page.vi_attr()|safe }}>{{ p.notes }}</p>{% endif %}
+    {% if !p.tags.is_empty() %}<p class="tags">{% for t in p.tags %}<span{{ page.vi_attr()|safe }}>{{ t }}</span>{% endfor %}</p>{% endif %}
   </details>
   {% else %}
-  <p class="empty">Chưa có đơn nào.</p>
+  <p class="empty">{{ page.t("Chưa có đơn nào.") }}</p>
   {% endfor %}
 </section>
 {% else %}
-<p class="empty">Kho đơn thuốc trống.</p>
+<p class="empty">{{ page.t("Kho đơn thuốc trống.") }}</p>
 {% endfor %}
 {% endblock %}

@@ -2,25 +2,30 @@
 //! search, the theme toggle and click-to-load videos.
 
 use askama::Template;
-use axum::extract::{Path, Query, State};
+use axum::extract::{Path, Query};
+use axum::http::StatusCode;
 use axum::http::header::CACHE_CONTROL;
-use axum::http::{HeaderMap, StatusCode};
 use axum::response::{IntoResponse, Response};
 use qhealth_content::*;
 use serde::Deserialize;
 
-use crate::app::{Shared, html, theme_of};
+use crate::app::{Site, html};
 
 const PAGE_CACHE: &str = "public, max-age=300";
 
-/// What the layout needs on every page.
+/// What the layout needs on every page. Texts in the code and the templates
+/// are Vietnamese; `t`, `f`, `f2` and `h` give them in the page's language.
 pub struct Chrome<'a> {
+    lib: &'a Library,
+    pub lang: Lang,
     pub title: String,
     pub description: String,
     /// Which top navigation item is current (`dinh-duong`, `thuoc`…).
     pub nav: &'static str,
     pub theme: &'static str,
+    pub origin: &'a str,
     pub canonical: String,
+    /// The path without the language: `/thuoc`, never `/en/thuoc`.
     pub path: String,
     pub css: &'a str,
     pub js: &'a str,
@@ -29,10 +34,104 @@ pub struct Chrome<'a> {
     pub q: String,
 }
 
+/// One entry of the language switch.
+pub struct LangLink {
+    pub code: &'static str,
+    pub name: &'static str,
+    pub short: &'static str,
+    pub href: String,
+    pub current: bool,
+}
+
 impl Chrome<'_> {
     /// The top navigation, for the layout.
     pub fn nav_items(&self) -> &'static [NavItem] {
         &NAV
+    }
+
+    /// This page in every language. A missing page leads to the home pages.
+    pub fn langs(&self) -> Vec<LangLink> {
+        let path = if self.path == "/404" { "/" } else { &self.path };
+        Lang::ALL
+            .iter()
+            .map(|&l| LangLink {
+                code: l.code(),
+                name: l.name(),
+                short: match l {
+                    Lang::Vi => "VI",
+                    Lang::En => "EN",
+                    Lang::Ja => "日本",
+                },
+                href: format!("{}{path}", l.base()),
+                current: l == self.lang,
+            })
+            .collect()
+    }
+
+    /// The path of this page with its language.
+    pub fn here(&self) -> String {
+        format!("{}{}", self.lang.base(), self.path)
+    }
+
+    pub fn vi_path(&self) -> &str {
+        if self.path == "/404" { "/" } else { &self.path }
+    }
+
+    pub fn translated(&self) -> bool {
+        self.lang != Lang::Vi
+    }
+
+    pub fn t<'t>(&'t self, vi: &'t str) -> &'t str {
+        self.lib.t(vi)
+    }
+
+    pub fn f(&self, vi: &str, a: impl std::fmt::Display) -> String {
+        self.lib.f(vi, &[&a.to_string()])
+    }
+
+    pub fn f2(&self, vi: &str, a: impl std::fmt::Display, b: impl std::fmt::Display) -> String {
+        self.lib.f(vi, &[&a.to_string(), &b.to_string()])
+    }
+
+    /// A text with markup from the templates and `ui.toml`, never from a
+    /// visitor. Links in it are written for the Vietnamese site.
+    pub fn h(&self, vi: &str) -> String {
+        self.t(vi)
+            .replace("href='/", &format!("href='{}/", self.lang.base()))
+    }
+
+    /// A name inside a sentence.
+    pub fn low(&self, name: &str) -> String {
+        lower_first(name)
+    }
+
+    /// The language of the second name of an item: English on the
+    /// Vietnamese pages, Vietnamese on the others.
+    pub fn other(&self) -> &'static str {
+        if self.translated() { "vi" } else { "en" }
+    }
+
+    /// ` lang="vi"` for Vietnamese text on a translated page, so that screen
+    /// readers and browsers treat it right.
+    pub fn mark(&self, s: impl AsRef<str>) -> &'static str {
+        if is_vietnamese(s.as_ref()) {
+            self.vi_attr()
+        } else {
+            ""
+        }
+    }
+
+    pub fn vi_attr(&self) -> &'static str {
+        if self.translated() {
+            " lang=\"vi\""
+        } else {
+            ""
+        }
+    }
+
+    /// The decimal separator.
+    pub fn point(&self) -> &'static str {
+        if self.translated() { "." } else { "," }
     }
 }
 
@@ -81,49 +180,32 @@ pub const NAV: [NavItem; 7] = [
     },
 ];
 
+/// The layout for one page. `title` and `description` are texts of the
+/// interface in Vietnamese, or already in the page's language.
 pub fn chrome<'a>(
-    s: &'a Shared,
-    headers: &HeaderMap,
-    title: impl Into<String>,
-    description: impl Into<String>,
+    s: &'a Site,
+    title: impl AsRef<str>,
+    description: impl AsRef<str>,
     nav: &'static str,
     path: impl Into<String>,
 ) -> Chrome<'a> {
     let path = path.into();
+    let lib = s.lib();
     Chrome {
-        title: title.into(),
-        description: description.into(),
+        lib,
+        lang: s.lang,
+        title: lib.t(title.as_ref()).to_owned(),
+        description: lib.t(description.as_ref()).to_owned(),
         nav,
-        theme: theme_of(headers),
-        canonical: format!("{}{}", s.cfg.public_origin, path),
+        theme: s.theme(),
+        origin: &s.cfg.public_origin,
+        canonical: format!("{}{}{path}", s.cfg.public_origin, s.lang.base()),
         path,
         css: s.assets.url("css/app.css"),
         js: s.assets.url("js/app.js"),
         icon: s.assets.url("static/favicon.svg"),
         noindex: false,
         q: String::new(),
-    }
-}
-
-/// Vietnamese number format: decimal comma, dot for thousands, at most two
-/// decimals, no trailing zeros.
-pub fn vn_num(v: f64) -> String {
-    let rounded = (v * 100.0).round() / 100.0;
-    let int = rounded.trunc() as i64;
-    let frac = ((rounded.fract().abs()) * 100.0).round() as i64;
-    let digits = int.abs().to_string();
-    let mut grouped = String::new();
-    for (i, c) in digits.chars().enumerate() {
-        if i > 0 && (digits.len() - i).is_multiple_of(3) {
-            grouped.push('.');
-        }
-        grouped.push(c);
-    }
-    let sign = if rounded < 0.0 { "-" } else { "" };
-    match frac {
-        0 => format!("{sign}{grouped}"),
-        f if f % 10 == 0 => format!("{sign}{grouped},{}", f / 10),
-        f => format!("{sign}{grouped},{f:02}"),
     }
 }
 
@@ -137,10 +219,9 @@ struct HomePage<'a> {
     stages: &'a [Stage],
 }
 
-pub async fn home(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn home(s: Site) -> Response {
     let page = chrome(
         &s,
-        &headers,
         "QHealth: sổ tay sức khỏe gia đình",
         "Dinh dưỡng, thực phẩm, thuốc, thực phẩm chức năng và việc cần làm theo từng độ tuổi, có nguồn Bộ Y tế.",
         "",
@@ -150,8 +231,8 @@ pub async fn home(State(s): State<Shared>, headers: HeaderMap) -> Response {
         StatusCode::OK,
         HomePage {
             page,
-            lib: &s.lib,
-            stages: &s.lib.stages,
+            lib: s.lib(),
+            stages: &s.lib().stages,
         }
         .render(),
         PAGE_CACHE,
@@ -173,19 +254,18 @@ struct NutrientsPage<'a> {
     groups: Vec<NutrientGroupView<'a>>,
 }
 
-pub async fn nutrients(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn nutrients(s: Site) -> Response {
     let groups = NutrientGroup::ALL
         .iter()
         .map(|&g| NutrientGroupView {
             label: g.label(),
             key: g.key(),
-            items: s.lib.nutrients.iter().filter(|n| n.group == g).collect(),
+            items: s.lib().nutrients.iter().filter(|n| n.group == g).collect(),
         })
         .filter(|g| !g.items.is_empty())
         .collect();
     let page = chrome(
         &s,
-        &headers,
         "Các chất dinh dưỡng",
         "Năng lượng, đạm, béo, bột đường, chất xơ, vitamin và chất khoáng: vai trò, nhu cầu khuyến nghị, nguồn thực phẩm.",
         "dinh-duong",
@@ -224,23 +304,18 @@ impl NutrientPage<'_> {
     }
 }
 
-pub async fn nutrient(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let Some(n) = s.lib.nutrient(&slug) else {
-        return not_found(State(s.clone()), headers).await;
+pub async fn nutrient(s: Site, Path(slug): Path<String>) -> Response {
+    let Some(n) = s.lib().nutrient(&slug) else {
+        return missing(&s);
     };
     let rich = s
-        .lib
+        .lib()
         .foods_rich_in(&n.slug, 8)
         .into_iter()
-        .map(|(f, v)| (f, format!("{} {}", vn_num(v), n.unit)))
+        .map(|(f, v)| (f, format!("{} {}", s.lang.num(v), n.unit)))
         .collect();
     let page = chrome(
         &s,
-        &headers,
         n.name.clone(),
         n.summary.clone(),
         "dinh-duong",
@@ -251,9 +326,9 @@ pub async fn nutrient(
         n,
         group: n.group.label(),
         rich,
-        supplements: s.lib.supplements_for(&n.slug).collect(),
-        refs: s.lib.sources_of(&n.refs),
-        lib: &s.lib,
+        supplements: s.lib().supplements_for(&n.slug).collect(),
+        refs: s.lib().sources_of(&n.refs),
+        lib: s.lib(),
     };
     html(StatusCode::OK, p.render(), PAGE_CACHE)
 }
@@ -305,32 +380,28 @@ impl FoodsPage<'_> {
     }
 }
 
-fn per(f: &Food, key: &str) -> String {
+fn per(lang: Lang, f: &Food, key: &str) -> String {
     f.per_100g
         .get(key)
-        .map(|v| vn_num(*v))
+        .map(|v| lang.num(*v))
         .unwrap_or_else(|| "–".into())
 }
 
-pub async fn foods(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Query(q): Query<FoodsQuery>,
-) -> Response {
-    let choices: Vec<&Nutrient> = s.lib.ranked_nutrients().collect();
+pub async fn foods(s: Site, Query(q): Query<FoodsQuery>) -> Response {
+    let choices: Vec<&Nutrient> = s.lib().ranked_nutrients().collect();
     let rank = choices
         .iter()
         .find(|n| n.slug == q.chat)
         .map(|&n| RankView {
             n,
             rows: s
-                .lib
+                .lib()
                 .foods_rich_in(&n.slug, usize::MAX)
                 .into_iter()
                 .map(|(food, v)| RankRow {
                     food,
                     group: food.group.label(),
-                    amount: vn_num(v),
+                    amount: s.lang.num(v),
                 })
                 .collect(),
         });
@@ -339,14 +410,14 @@ pub async fn foods(
         .map(|&g| FoodGroupView {
             label: g.label(),
             items: s
-                .lib
+                .lib()
                 .foods
                 .iter()
                 .filter(|f| f.group == g)
                 .map(|f| FoodRow {
                     food: f,
-                    energy: per(f, "nang-luong"),
-                    protein: per(f, "protein"),
+                    energy: per(s.lang, f, "nang-luong"),
+                    protein: per(s.lang, f, "protein"),
                 })
                 .collect(),
         })
@@ -354,7 +425,7 @@ pub async fn foods(
         .collect();
     let (title, path) = match &rank {
         Some(r) => (
-            format!("Thực phẩm nhiều {}", lower_first(&r.n.name)),
+            s.lib().f("Thực phẩm nhiều {0}", &[&lower_first(&r.n.name)]),
             format!("/thuc-pham?chat={}", r.n.slug),
         ),
         None => (
@@ -364,7 +435,6 @@ pub async fn foods(
     };
     let page = chrome(
         &s,
-        &headers,
         title,
         "Thành phần dinh dưỡng trong 100 g phần ăn được của thực phẩm quen thuộc ở Việt Nam.",
         "thuc-pham",
@@ -398,34 +468,30 @@ struct FoodPage<'a> {
     refs: Vec<&'a Source>,
 }
 
-pub async fn food(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let Some(f) = s.lib.food(&slug) else {
-        return not_found(State(s.clone()), headers).await;
+pub async fn food(s: Site, Path(slug): Path<String>) -> Response {
+    let Some(f) = s.lib().food(&slug) else {
+        return missing(&s);
     };
     // Rows in the order of the nutrient list, not alphabetical.
     let rows = s
-        .lib
+        .lib()
         .nutrients
         .iter()
         .filter_map(|n| {
             f.per_100g.get(&n.slug).map(|v| CompositionRow {
                 nutrient: n,
-                value: vn_num(*v),
+                value: s.lang.num(*v),
             })
         })
         .collect();
     let summary = if f.summary.is_empty() {
-        format!("Thành phần dinh dưỡng của {} trong 100 g.", f.name)
+        s.lib()
+            .f("Thành phần dinh dưỡng của {0} trong 100 g.", &[&f.name])
     } else {
         f.summary.clone()
     };
     let page = chrome(
         &s,
-        &headers,
         f.name.clone(),
         summary,
         "thuc-pham",
@@ -438,7 +504,7 @@ pub async fn food(
             f,
             group: f.group.label(),
             rows,
-            refs: s.lib.sources_of(&f.refs),
+            refs: s.lib().sources_of(&f.refs),
         }
         .render(),
         PAGE_CACHE,
@@ -454,10 +520,9 @@ struct StagesPage<'a> {
     stages: &'a [Stage],
 }
 
-pub async fn stages(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn stages(s: Site) -> Response {
     let page = chrome(
         &s,
-        &headers,
         "Theo độ tuổi: cần làm gì để phòng bệnh",
         "Tiêm chủng, khám định kỳ, tầm soát, dinh dưỡng và vận động cho từng giai đoạn của đời người.",
         "theo-tuoi",
@@ -467,7 +532,7 @@ pub async fn stages(State(s): State<Shared>, headers: HeaderMap) -> Response {
         StatusCode::OK,
         StagesPage {
             page,
-            stages: &s.lib.stages,
+            stages: &s.lib().stages,
         }
         .render(),
         PAGE_CACHE,
@@ -490,19 +555,14 @@ impl<'a> StagePage<'a> {
     }
 }
 
-pub async fn stage(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let list = &s.lib.stages;
+pub async fn stage(s: Site, Path(slug): Path<String>) -> Response {
+    let list = &s.lib().stages;
     let Some(pos) = list.iter().position(|st| st.slug == slug) else {
-        return not_found(State(s.clone()), headers).await;
+        return missing(&s);
     };
     let st = &list[pos];
     let page = chrome(
         &s,
-        &headers,
         format!("{} ({})", st.name, st.ages),
         st.summary.clone(),
         "theo-tuoi",
@@ -513,7 +573,7 @@ pub async fn stage(
         st,
         prev: pos.checked_sub(1).and_then(|i| list.get(i)),
         next: list.get(pos + 1),
-        lib: &s.lib,
+        lib: s.lib(),
     };
     html(StatusCode::OK, p.render(), PAGE_CACHE)
 }
@@ -527,9 +587,9 @@ struct MedicinesPage<'a> {
     groups: Vec<(String, Vec<&'a Medicine>)>,
 }
 
-pub async fn medicines(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn medicines(s: Site) -> Response {
     let mut groups: Vec<(String, Vec<&Medicine>)> = Vec::new();
-    for m in &s.lib.medicines {
+    for m in &s.lib().medicines {
         match groups.iter_mut().find(|(g, _)| *g == m.group) {
             Some((_, list)) => list.push(m),
             None => groups.push((m.group.clone(), vec![m])),
@@ -537,7 +597,6 @@ pub async fn medicines(State(s): State<Shared>, headers: HeaderMap) -> Response 
     }
     let page = chrome(
         &s,
-        &headers,
         "Thuốc thường gặp trong gia đình",
         "Công dụng, lưu ý và nhóm thuốc kê đơn hay không kê đơn. Không thay cho chỉ định của bác sĩ.",
         "thuoc",
@@ -558,17 +617,12 @@ struct MedicinePage<'a> {
     refs: Vec<&'a Source>,
 }
 
-pub async fn medicine(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let Some(m) = s.lib.medicine(&slug) else {
-        return not_found(State(s.clone()), headers).await;
+pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
+    let Some(m) = s.lib().medicine(&slug) else {
+        return missing(&s);
     };
     let page = chrome(
         &s,
-        &headers,
         m.name.clone(),
         m.summary.clone(),
         "thuoc",
@@ -579,7 +633,7 @@ pub async fn medicine(
         MedicinePage {
             page,
             m,
-            refs: s.lib.sources_of(&m.refs),
+            refs: s.lib().sources_of(&m.refs),
         }
         .render(),
         PAGE_CACHE,
@@ -595,8 +649,8 @@ struct SupplementsPage<'a> {
     items: Vec<&'a Supplement>,
 }
 
-pub async fn supplements(State(s): State<Shared>, headers: HeaderMap) -> Response {
-    let mut items: Vec<&Supplement> = s.lib.supplements.iter().collect();
+pub async fn supplements(s: Site) -> Response {
+    let mut items: Vec<&Supplement> = s.lib().supplements.iter().collect();
     items.sort_by(|a, b| {
         a.evidence
             .cmp(&b.evidence)
@@ -604,7 +658,6 @@ pub async fn supplements(State(s): State<Shared>, headers: HeaderMap) -> Respons
     });
     let page = chrome(
         &s,
-        &headers,
         "Thực phẩm chức năng: cái nào có bằng chứng?",
         "Vitamin, khoáng chất và thực phẩm bảo vệ sức khỏe phổ biến, xếp theo mức bằng chứng khoa học.",
         "tpcn",
@@ -626,17 +679,12 @@ struct SupplementPage<'a> {
     refs: Vec<&'a Source>,
 }
 
-pub async fn supplement(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let Some(sp) = s.lib.supplement(&slug) else {
-        return not_found(State(s.clone()), headers).await;
+pub async fn supplement(s: Site, Path(slug): Path<String>) -> Response {
+    let Some(sp) = s.lib().supplement(&slug) else {
+        return missing(&s);
     };
     let page = chrome(
         &s,
-        &headers,
         sp.name.clone(),
         sp.summary.clone(),
         "tpcn",
@@ -647,8 +695,8 @@ pub async fn supplement(
         SupplementPage {
             page,
             sp,
-            nutrient: s.lib.nutrient(&sp.nutrient),
-            refs: s.lib.sources_of(&sp.refs),
+            nutrient: s.lib().nutrient(&sp.nutrient),
+            refs: s.lib().sources_of(&sp.refs),
         }
         .render(),
         PAGE_CACHE,
@@ -670,15 +718,15 @@ struct VideosPage<'a> {
     any_videos: bool,
 }
 
-pub async fn videos(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn videos(s: Site) -> Response {
     let mut channels: Vec<ChannelView> = s
-        .lib
+        .lib()
         .channels
         .iter()
         .map(|c| ChannelView {
             c,
             videos: s
-                .lib
+                .lib()
                 .shown_videos()
                 .filter(|v| v.channel == c.slug)
                 .collect(),
@@ -691,7 +739,6 @@ pub async fn videos(State(s): State<Shared>, headers: HeaderMap) -> Response {
     });
     let page = chrome(
         &s,
-        &headers,
         "Kênh sức khỏe được chọn",
         "Kênh YouTube của cơ quan y tế, bệnh viện và bác sĩ có danh tính rõ ràng, kèm mức độ tin cậy.",
         "bac-si",
@@ -718,10 +765,9 @@ struct MohPage<'a> {
     guides: Vec<&'a Guide>,
 }
 
-pub async fn moh(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn moh(s: Site) -> Response {
     let page = chrome(
         &s,
-        &headers,
         "Khuyến cáo của Bộ Y tế",
         "Tháp dinh dưỡng, lời khuyên dinh dưỡng hợp lý, giới hạn muối và đường, tiêm chủng và khám sức khỏe theo hướng dẫn chính thức.",
         "bo-y-te",
@@ -731,7 +777,7 @@ pub async fn moh(State(s): State<Shared>, headers: HeaderMap) -> Response {
         StatusCode::OK,
         MohPage {
             page,
-            guides: s.lib.guides_in("bo-y-te").collect(),
+            guides: s.lib().guides_in("bo-y-te").collect(),
         }
         .render(),
         PAGE_CACHE,
@@ -746,13 +792,9 @@ struct GuidePage<'a> {
     refs: Vec<&'a Source>,
 }
 
-pub async fn guide(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Path(slug): Path<String>,
-) -> Response {
-    let Some(g) = s.lib.guide(&slug) else {
-        return not_found(State(s.clone()), headers).await;
+pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
+    let Some(g) = s.lib().guide(&slug) else {
+        return missing(&s);
     };
     let nav = if g.meta.section == "bo-y-te" {
         "bo-y-te"
@@ -761,7 +803,6 @@ pub async fn guide(
     };
     let page = chrome(
         &s,
-        &headers,
         g.meta.title.clone(),
         g.meta.summary.clone(),
         nav,
@@ -772,7 +813,7 @@ pub async fn guide(
         GuidePage {
             page,
             g,
-            refs: s.lib.sources_of(&g.meta.refs),
+            refs: s.lib().sources_of(&g.meta.refs),
         }
         .render(),
         PAGE_CACHE,
@@ -798,8 +839,8 @@ const SOURCE_GROUPS: [(&str, &str); 6] = [
     ("cc-", "Công cụ"),
 ];
 
-pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
-    let mut sources: Vec<&Source> = s.lib.sources.iter().collect();
+pub async fn sources(s: Site) -> Response {
+    let mut sources: Vec<&Source> = s.lib().sources.iter().collect();
     sources.sort_by(|a, b| {
         a.publisher
             .cmp(&b.publisher)
@@ -815,7 +856,6 @@ pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
     groups.retain(|(_, list)| !list.is_empty());
     let page = chrome(
         &s,
-        &headers,
         "Nguồn tham khảo",
         "Mọi thông tin trên QHealth đều ghi nguồn. Đây là danh sách đầy đủ.",
         "",
@@ -889,11 +929,7 @@ fn vn_dot(v: f64) -> String {
     format!("{v:.1}")
 }
 
-pub async fn bmi(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Query(q): Query<BmiQuery>,
-) -> Response {
+pub async fn bmi(s: Site, Query(q): Query<BmiQuery>) -> Response {
     use crate::bmi;
     let clip = |v: String| v.chars().take(8).collect::<String>();
     let (cao, nang, vong) = (clip(q.cao), clip(q.nang), clip(q.vong));
@@ -912,11 +948,11 @@ pub async fn bmi(
                     let waist = bmi::parse(&vong)
                         .filter(|v| (bmi::WAIST_CM.0..=bmi::WAIST_CM.1).contains(v));
                     result = Some(BmiResult {
-                        value: vn_num(v),
+                        value: s.lang.num(v),
                         band: bmi::band(v),
                         pos: vn_dot(bmi::position(v)),
                         waist_over: limit.zip(waist).map(|(l, w)| w >= l),
-                        waist_limit: limit.map(vn_num).unwrap_or_default(),
+                        waist_limit: limit.map(|v| s.lang.num(v)).unwrap_or_default(),
                     });
                 }
                 Err(e) => error = e,
@@ -926,7 +962,6 @@ pub async fn bmi(
     }
     let page = chrome(
         &s,
-        &headers,
         "Tính chỉ số BMI",
         "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng Bộ Y tế dùng cho người châu Á.",
         "bmi",
@@ -938,8 +973,8 @@ pub async fn bmi(
         "cc-who-bmi-5-19".to_owned(),
         "cc-who-child-growth".to_owned(),
     ];
-    let refs = s.lib.sources_of(&ids);
-    let bands_json = serde_json::to_string(&bmi::BANDS).unwrap_or_default();
+    let refs = s.lib().sources_of(&ids);
+    let bands_json = serde_json::to_string(&bmi::bands(s.lib())).unwrap_or_default();
     // A result depends on the query: keep it out of shared caches.
     let cache = if result.is_some() || !error.is_empty() {
         "private, no-store"
@@ -998,20 +1033,15 @@ pub const TOPICS: [&str; 10] = [
     "Thực phẩm nhiều sắt",
 ];
 
-pub async fn search(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Query(q): Query<SearchQuery>,
-) -> Response {
+pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
-    let hits = s.lib.search(&query, 50);
+    let hits = s.lib().search(&query, 50);
     let mut page = chrome(
         &s,
-        &headers,
         if query.trim().is_empty() {
             "Tìm kiếm".to_owned()
         } else {
-            format!("Tìm: {}", query.trim())
+            s.lib().f("Tìm: {0}", &[query.trim()])
         },
         "Tìm chất dinh dưỡng, thực phẩm, thuốc, độ tuổi.",
         "",
@@ -1040,14 +1070,14 @@ struct Suggestion<'a> {
 
 /// Suggestions while typing. The ranking lives on the server only; the query
 /// is neither logged nor cached.
-pub async fn suggest(State(s): State<Shared>, Query(q): Query<SearchQuery>) -> Response {
+pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
     let list: Vec<Suggestion> = s
-        .lib
+        .lib()
         .suggest(&query, 8)
         .into_iter()
         .map(|e| Suggestion {
-            kind: e.kind,
+            kind: &e.kind,
             title: &e.title,
             url: &e.url,
         })
@@ -1063,27 +1093,16 @@ struct NotFoundPage<'a> {
     page: Chrome<'a>,
 }
 
-pub async fn not_found(State(s): State<Shared>, headers: HeaderMap) -> Response {
-    let mut page = chrome(&s, &headers, "Không tìm thấy trang", "", "", "/404");
+pub async fn not_found(s: Site) -> Response {
+    missing(&s)
+}
+
+pub fn missing(s: &Site) -> Response {
+    let mut page = chrome(s, "Không tìm thấy trang", "", "", "/404");
     page.noindex = true;
     html(
         StatusCode::NOT_FOUND,
         NotFoundPage { page }.render(),
         "no-store",
     )
-}
-
-#[cfg(test)]
-mod tests {
-    use super::vn_num;
-
-    #[test]
-    fn numbers() {
-        assert_eq!(vn_num(0.0), "0");
-        assert_eq!(vn_num(2200.0), "2.200");
-        assert_eq!(vn_num(1234567.5), "1.234.567,5");
-        assert_eq!(vn_num(0.25), "0,25");
-        assert_eq!(vn_num(3.104), "3,1");
-        assert_eq!(vn_num(-1.5), "-1,5");
-    }
 }

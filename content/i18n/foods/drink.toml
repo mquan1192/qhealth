@@ -1,0 +1,11 @@
+# English and Japanese for content/foods/drink.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Nước dừa tươi chủ yếu là nước, có kali, ít năng lượng."
+en = "Fresh coconut water is mostly water, with some potassium and little energy."
+ja = "生のココナッツウォーターはほとんどが水分で、カリウムを含み、エネルギーは少なめです。"
+
+[[t]]
+vi = "Số liệu cho nước lấy trực tiếp từ quả dừa; nước dừa đóng hộp có thể thêm đường."
+en = "Figures are for water straight from the coconut; packaged coconut water may have added sugar."
+ja = "数値は実から直接とった果汁のもの。市販品は砂糖が加えられていることがある。"

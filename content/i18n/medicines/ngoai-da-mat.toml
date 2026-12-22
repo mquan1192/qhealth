@@ -1,0 +1,291 @@
+# English and Japanese for content/medicines/ngoai-da-mat.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Povidon iod"
+en = "Povidone-iodine"
+ja = "ポビドンヨード"
+
+[[t]]
+vi = "Ngoài da và mắt"
+en = "Skin and eyes"
+ja = "皮膚・目"
+
+[[t]]
+vi = "Povidon iodin dùng ngoài, kể cả dung dịch súc miệng nồng độ thấp, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 206). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Povidone-iodine for external use, including low-strength mouthwash, is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 206). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "ポビドンヨードの外用薬（低濃度のうがい薬を含む）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（206行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc sát khuẩn chứa iod, dùng trên da lành hoặc tổn thương và niêm mạc. Dùng nhiều, trên diện rộng có thể làm cơ thể hấp thu iod và ảnh hưởng tuyến giáp."
+en = "An iodine antiseptic for healthy or damaged skin and mucous membranes. Heavy use over a large area can let the body absorb iodine and affect the thyroid."
+ja = "ヨウ素を含む消毒薬で、健康な皮膚、傷ついた皮膚、粘膜に使います。広い範囲にたくさん使うと、体がヨウ素を吸収し、甲状腺に影響することがあります。"
+
+[[t]]
+vi = "Sát khuẩn da trước khi tiêm, chích."
+en = "Disinfects the skin before an injection or needle prick."
+ja = "注射や針を刺す前の皮膚の消毒。"
+
+[[t]]
+vi = "Rửa và chăm sóc vết thương, vết bỏng nhỏ."
+en = "Cleaning and care of small wounds and burns."
+ja = "小さな傷ややけどの洗浄と手当て。"
+
+[[t]]
+vi = "Dùng thường xuyên có thể làm khô và kích ứng da; hiếm khi gây dị ứng."
+en = "Frequent use can dry and irritate the skin; allergy is rare."
+ja = "頻繁に使うと皮膚が乾燥し、刺激を受けることがある。アレルギーはまれ。"
+
+[[t]]
+vi = "Có thể gây rối loạn tuyến giáp ở người nhạy cảm."
+en = "Can disturb the thyroid in sensitive people."
+ja = "敏感な人では甲状腺の働きが乱れることがある。"
+
+[[t]]
+vi = "Thận trọng với vết thương rộng hoặc sâu vì iod hấp thu vào cơ thể nhiều hơn."
+en = "Take care with large or deep wounds, because more iodine is absorbed into the body."
+ja = "広い傷や深い傷ではヨウ素が体に多く吸収されるので注意する。"
+
+[[t]]
+vi = "Nếu dính vào mắt, rửa ngay bằng nước."
+en = "If it gets into the eyes, rinse with water at once."
+ja = "目に入ったら、すぐ水で洗う。"
+
+[[t]]
+vi = "Trẻ sinh non hoặc trẻ sơ sinh dưới 1.500 g: không dùng. Trẻ sơ sinh đủ tháng: thận trọng."
+en = "Premature babies or newborns under 1,500 g: do not use. Full-term newborns: take care."
+ja = "早産児や1,500 g未満の新生児：使わない。正期産の新生児：注意して使う。"
+
+[[t]]
+vi = "Phụ nữ có thai hoặc cho con bú: chỉ dùng khi thật cần, tránh dùng nhắc lại và trên diện rộng."
+en = "Pregnant or breastfeeding women: only when really needed; avoid repeated use and large areas."
+ja = "妊娠中または授乳中の女性：本当に必要なときだけ使い、繰り返しや広い範囲の使用は避ける。"
+
+[[t]]
+vi = "Người có bệnh tuyến giáp: hỏi bác sĩ."
+en = "People with thyroid disease: ask a doctor."
+ja = "甲状腺の病気のある人：医師に相談する。"
+
+[[t]]
+vi = "Không dùng cùng thuốc sát khuẩn khác vì có thể tương kỵ."
+en = "Do not use with other antiseptics, as they may be incompatible."
+ja = "ほかの消毒薬とは、配合が合わないことがあるので一緒に使わない。"
+
+[[t]]
+vi = "Không dùng cùng hợp chất chứa thuỷ ngân: nguy cơ hoại tử da."
+en = "Do not use with compounds that contain mercury: risk of skin necrosis."
+ja = "水銀を含む化合物と一緒に使わない：皮膚が壊死するおそれ。"
+
+[[t]]
+vi = "Natri clorid 0,9% (nước muối sinh lý)"
+en = "Sodium chloride 0.9% (saline)"
+ja = "塩化ナトリウム0.9%（生理食塩水）"
+
+[[t]]
+vi = "Natri clorid dạng tra mắt, tra mũi nồng độ 0,9% có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 173). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Sodium chloride 0.9% for the eyes and nose is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 173). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "目や鼻に使う0.9%塩化ナトリウムは、通達07/2017/TT-BYT付属の非処方薬リストに載っています（173行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Dung dịch muối loãng 0,9%, dùng để nhỏ, rửa mũi và mắt. Khi rửa mũi, nước dùng phải sạch: nước máy chưa xử lý có thể mang sinh vật gây nhiễm trùng nặng."
+en = "A weak 0.9% salt solution for drops and for rinsing the nose and eyes. Water for nose rinsing must be clean: untreated tap water can carry organisms that cause severe infection."
+ja = "0.9%の薄い食塩水で、鼻や目にさしたり洗ったりするのに使います。鼻を洗う水は清潔でなければなりません。処理していない水道水には、重い感染症を起こす生物がいることがあります。"
+
+[[t]]
+vi = "Nhỏ hoặc rửa mũi khi nghẹt mũi, sổ mũi."
+en = "Drops or rinse for a blocked or runny nose."
+ja = "鼻づまりや鼻水のときに鼻にさす、または鼻を洗う。"
+
+[[t]]
+vi = "Nhỏ hoặc rửa mắt."
+en = "Eye drops or eye rinse."
+ja = "目にさす、または目を洗う。"
+
+[[t]]
+vi = "Nếu tự pha nước rửa mũi, chỉ dùng nước cất, nước vô khuẩn, hoặc nước máy đã đun sôi 3–5 phút rồi để nguội đến ấm. Không dùng nước máy chưa xử lý."
+en = "If you mix your own nasal rinse, use only distilled water, sterile water, or tap water boiled for 3–5 minutes and cooled until lukewarm. Do not use untreated tap water."
+ja = "鼻を洗う液を自分で作るときは、蒸留水、滅菌水、または3～5分沸騰させてぬるくなるまで冷ました水道水だけを使う。処理していない水道水は使わない。"
+
+[[t]]
+vi = "Rửa sạch và làm khô dụng cụ rửa mũi sau mỗi lần dùng."
+en = "Wash and dry the rinsing device after every use."
+ja = "鼻洗浄の器具は使うたびに洗って乾かす。"
+
+[[t]]
+vi = "Trẻ nhỏ: hỏi bác sĩ nhi trước khi rửa mũi; trẻ rất nhỏ có thể không chịu được."
+en = "Young children: ask a paediatrician before rinsing the nose; very young children may not tolerate it."
+ja = "小さな子ども：鼻を洗う前に小児科医に相談する。とても小さい子は嫌がって耐えられないことがある。"
+
+[[t]]
+vi = "Triệu chứng không đỡ hoặc nặng hơn, nhất là kèm sốt, chảy máu mũi hoặc đau đầu khi rửa: đi khám."
+en = "Symptoms that do not improve or get worse, especially with fever, nosebleed or headache when rinsing: see a doctor."
+ja = "症状がよくならない、または悪くなるとき、特に洗うときに熱、鼻血、頭痛があるとき：受診する。"
+
+[[t]]
+vi = "Người suy giảm miễn dịch: hỏi bác sĩ trước khi rửa mũi."
+en = "People with a weakened immune system: ask a doctor before rinsing the nose."
+ja = "免疫が低下している人：鼻を洗う前に医師に相談する。"
+
+[[t]]
+vi = "Kháng sinh bôi da (mupirocin, acid fusidic)"
+en = "Skin antibiotics (mupirocin, fusidic acid)"
+ja = "皮膚に塗る抗菌薬（ムピロシン、フシジン酸）"
+
+[[t]]
+vi = "Mupirocin dùng ngoài có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 164); acid fusidic không có trong danh mục này. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Mupirocin for the skin is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 164); fusidic acid is not on it. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "ムピロシンの外用薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（164行）。フシジン酸は載っていません。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc mỡ, kem kháng sinh bôi lên da để trị nhiễm khuẩn ngoài da như chốc lở. Không có tác dụng với nấm hay virus. Như mọi kháng sinh, dùng không đúng làm vi khuẩn kháng thuốc."
+en = "Antibiotic ointments and creams for bacterial skin infections such as impetigo. They do nothing for fungi or viruses. As with every antibiotic, misuse makes bacteria resistant."
+ja = "とびひなど、細菌による皮膚感染症に塗る抗菌薬の軟膏やクリームです。真菌やウイルスには効きません。ほかの抗菌薬と同じく、誤った使い方は耐性菌を生みます。"
+
+[[t]]
+vi = "Chốc lở và một số nhiễm khuẩn da khác do vi khuẩn (mupirocin)."
+en = "Impetigo and some other bacterial skin infections (mupirocin)."
+ja = "とびひと、一部のほかの細菌性皮膚感染症（ムピロシン）。"
+
+[[t]]
+vi = "Chỉ bôi ngoài da. Không bôi vào mắt, tránh mũi và miệng, không nuốt."
+en = "For the skin only. Do not put in the eyes, keep away from the nose and mouth, do not swallow."
+ja = "皮膚だけに使う。目に入れない、鼻と口を避ける、飲み込まない。"
+
+[[t]]
+vi = "Không bôi lên vết bỏng nếu bác sĩ không chỉ định."
+en = "Do not put on burns unless a doctor says so."
+ja = "医師の指示がなければ、やけどに塗らない。"
+
+[[t]]
+vi = "Không có tác dụng với nhiễm nấm hoặc virus."
+en = "Does nothing for fungal or viral infections."
+ja = "真菌やウイルスの感染には効かない。"
+
+[[t]]
+vi = "Bỏng rát, ngứa, nổi mẩn nhiều hoặc kéo dài: báo bác sĩ. Hết đợt thuốc mà vẫn còn nhiễm trùng: đi khám."
+en = "Severe or lasting burning, itching or rash: tell your doctor. Still infected at the end of the course: see a doctor."
+ja = "ひどい、または長引くひりつき、かゆみ、発疹：医師に伝える。使い終わっても感染が残っている：受診する。"
+
+[[t]]
+vi = "Không bôi mỹ phẩm, kem dưỡng hay thuốc bôi khác lên chỗ đang bôi thuốc nếu bác sĩ không dặn."
+en = "Do not put cosmetics, moisturiser or other skin medicines on the treated area unless your doctor says so."
+ja = "医師の指示がなければ、薬を塗っている場所に化粧品、保湿クリーム、ほかの塗り薬を塗らない。"
+
+[[t]]
+vi = "Người dị ứng với mupirocin hoặc thành phần của thuốc."
+en = "People allergic to mupirocin or any ingredient."
+ja = "ムピロシンや薬の成分にアレルギーのある人。"
+
+[[t]]
+vi = "Phụ nữ có thai, định có thai hoặc cho con bú: hỏi bác sĩ, dược sĩ."
+en = "Women who are pregnant, planning pregnancy or breastfeeding: ask a doctor or pharmacist."
+ja = "妊娠中、妊娠を考えている、または授乳中の女性：医師か薬剤師に相談する。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc đang dùng, kể cả thuốc bôi."
+en = "Tell your doctor or pharmacist about every medicine you use, including skin medicines."
+ja = "塗り薬を含め、使用中の薬はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Hydrocortison bôi da"
+en = "Hydrocortisone for the skin"
+ja = "ヒドロコルチゾン（塗り薬）"
+
+[[t]]
+vi = "Hydrocortison dùng ngoài nồng độ thấp, đơn thành phần hoặc phối hợp với miconazol, econazol, tioconazol, neomycin, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 120); nồng độ cao hơn và các corticoid khác thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Low-strength hydrocortisone for the skin, alone or with miconazole, econazole, tioconazole or neomycin, is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 120); higher strengths and other corticosteroids are not. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "低濃度のヒドロコルチゾン外用薬（単剤、またはミコナゾール、エコナゾール、チオコナゾール、ネオマイシンとの配合剤）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（120行）。より高い濃度のものと、ほかのステロイド薬は載っていません。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Corticoid bôi da, làm giảm đỏ, sưng, ngứa trong một số bệnh da. Trẻ em dễ bị tác dụng phụ hơn."
+en = "A corticosteroid for the skin that eases redness, swelling and itching in some skin conditions. Children get side effects more easily."
+ja = "皮膚に塗るステロイド薬で、一部の皮膚病の赤み、腫れ、かゆみを和らげます。子どもは副作用が出やすくなります。"
+
+[[t]]
+vi = "Giảm đỏ, sưng, ngứa, khó chịu do một số bệnh ngoài da."
+en = "Eases redness, swelling, itching and discomfort from some skin conditions."
+ja = "一部の皮膚病による赤み、腫れ、かゆみ、不快感を和らげる。"
+
+[[t]]
+vi = "Chỉ dùng ngoài da; tránh mắt, miệng, không nuốt."
+en = "For the skin only; keep away from the eyes and mouth, do not swallow."
+ja = "皮膚だけに使う。目と口を避け、飲み込まない。"
+
+[[t]]
+vi = "Không băng kín chỗ bôi nếu bác sĩ không dặn. Ở vùng tã của trẻ, không mặc tã chật hoặc quần nhựa phủ lên."
+en = "Do not cover the treated area tightly unless your doctor says so. In a baby's nappy area, do not use tight nappies or plastic pants."
+ja = "医師の指示がなければ、塗った場所を密閉しない。赤ちゃんのおむつの部分では、きついおむつやビニールのパンツを着けない。"
+
+[[t]]
+vi = "Không dùng cho vùng da hoặc bệnh khác ngoài chỉ định."
+en = "Do not use on other areas or conditions than those it was meant for."
+ja = "指示された以外の場所や病気には使わない。"
+
+[[t]]
+vi = "Dùng sản phẩm không kê đơn 7 ngày không đỡ: ngừng và đi khám."
+en = "No improvement after 7 days with a non-prescription product: stop and see a doctor."
+ja = "市販の製品を7日使ってもよくならない：やめて受診する。"
+
+[[t]]
+vi = "Mẩn đỏ nặng, sưng đỏ hoặc dấu hiệu nhiễm trùng ở chỗ bôi: báo bác sĩ ngay."
+en = "Severe rash, red swelling or signs of infection where it was applied: tell your doctor at once."
+ja = "塗った場所のひどい発疹、赤い腫れ、感染のサイン：すぐ医師に伝える。"
+
+[[t]]
+vi = "Trẻ em: nguy cơ tác dụng phụ cao hơn, kể cả chậm lớn và chậm tăng cân; hỏi bác sĩ."
+en = "Children: higher risk of side effects, including slower growth and weight gain; ask a doctor."
+ja = "子ども：成長や体重増加の遅れを含め、副作用のリスクが高い。医師に相談する。"
+
+[[t]]
+vi = "Người bị tiểu đường hoặc hội chứng Cushing: hỏi trước."
+en = "People with diabetes or Cushing's syndrome: ask first."
+ja = "糖尿病やクッシング症候群のある人：先に相談する。"
+
+[[t]]
+vi = "Phụ nữ có thai, định có thai hoặc cho con bú: hỏi trước."
+en = "Women who are pregnant, planning a pregnancy or breastfeeding: ask first."
+ja = "妊娠中、妊娠を考えている、授乳中の女性：先に相談する。"
+
+[[t]]
+vi = "Thuốc nhỏ mắt (nhóm)"
+en = "Eye drops (group)"
+ja = "目薬（グループ）"
+
+[[t]]
+vi = "Natri clorid 0,9% tra mắt (dòng 173) và vitamin nhóm B, PP tra mắt (dòng 240) có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT; thuốc nhỏ mắt kháng sinh như cloramphenicol, tetracyclin và corticoid như dexamethason thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Sodium chloride 0.9% for the eyes (line 173) and vitamins B and PP for the eyes (line 240) are on the non-prescription list attached to Circular 07/2017/TT-BYT; antibiotic eye drops such as chloramphenicol and tetracycline and corticosteroids such as dexamethasone are not. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "目に使う0.9%塩化ナトリウム（173行）と、目に使うビタミンB群・PP（240行）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています。クロラムフェニコールやテトラサイクリンなどの抗菌目薬と、デキサメタゾンなどのステロイド薬は載っていません。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Đau mắt đỏ (viêm kết mạc) phần lớn do virus hoặc vi khuẩn, cũng có thể do dị ứng hay kích ứng. Kháng sinh nhỏ mắt chỉ dùng cho nhiễm khuẩn; phần lớn ca do virus tự khỏi không cần kháng sinh. Thuốc nhỏ mắt có kháng sinh hoặc corticoid cần bác sĩ khám và kê đơn."
+en = "Pink eye (conjunctivitis) is mostly caused by viruses or bacteria, and sometimes by allergy or irritation. Antibiotic eye drops are only for bacterial infection; most viral cases clear up without antibiotics. Eye drops with an antibiotic or corticosteroid need a doctor's examination and prescription."
+ja = "結膜炎（はやり目など）の多くはウイルスか細菌が原因で、アレルギーや刺激で起こることもあります。抗菌目薬は細菌感染にだけ使い、ウイルス性の多くは抗菌薬なしで治ります。抗菌薬やステロイドを含む目薬には、医師の診察と処方が必要です。"
+
+[[t]]
+vi = "Nước muối sinh lý: rửa, nhỏ mắt."
+en = "Saline: rinsing the eyes and eye drops."
+ja = "生理食塩水：目を洗う、目にさす。"
+
+[[t]]
+vi = "Theo đơn: kháng sinh nhỏ mắt cho viêm kết mạc do vi khuẩn; thuốc chống dị ứng nhỏ mắt cho viêm kết mạc dị ứng."
+en = "On prescription: antibiotic eye drops for bacterial conjunctivitis; anti-allergy eye drops for allergic conjunctivitis."
+ja = "処方で：細菌性結膜炎に抗菌目薬、アレルギー性結膜炎に抗アレルギー目薬。"
+
+[[t]]
+vi = "Đi khám khi: triệu chứng kéo dài quá 3–4 ngày, nhìn mờ, sợ ánh sáng, đau mắt nhiều hoặc tăng dần, mi mắt sưng đỏ, kèm đau đầu."
+en = "See a doctor if: symptoms last more than 3–4 days, vision is blurred, light hurts, eye pain is strong or growing, the eyelid is red and swollen, or there is a headache."
+ja = "次のときは受診する：症状が3～4日を超えて続く、目がかすむ、光がまぶしい、目の痛みが強い・強くなる、まぶたが赤く腫れる、頭痛を伴う。"
+
+[[t]]
+vi = "Trẻ sơ sinh bị nhiễm trùng mắt cần được điều trị ngay để giữ thị lực."
+en = "A newborn with an eye infection needs treatment at once to protect sight."
+ja = "新生児の目の感染症は、視力を守るためにすぐ治療が必要。"
+
+[[t]]
+vi = "Viêm kết mạc do virus lây rất nhanh: không dùng chung khăn, đồ trang điểm mắt; rửa tay thường xuyên, tránh đưa tay lên mắt; thay vỏ gối hằng ngày."
+en = "Viral conjunctivitis spreads very fast: do not share towels or eye make-up; wash hands often and keep them away from the eyes; change pillowcases every day."
+ja = "ウイルス性結膜炎はとてもうつりやすい：タオルやアイメイク用品を共用しない。こまめに手を洗い、目に触らない。枕カバーを毎日替える。"
+
+[[t]]
+vi = "Không tự dùng thuốc nhỏ mắt chứa kháng sinh hoặc corticoid khi chưa được khám."
+en = "Do not use eye drops that contain an antibiotic or corticosteroid on your own without an examination."
+ja = "診察を受けずに、抗菌薬やステロイドを含む目薬を自己判断で使わない。"

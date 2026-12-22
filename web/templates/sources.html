@@ -6,11 +6,11 @@
 </header>
 {% for (label, list) in groups %}
 <details class="more src-group">
-  <summary>{{ label }} <span class="muted">· {{ list.len() }} nguồn</span></summary>
+  <summary>{{ page.t(label) }} <span class="muted">· {{ page.f("{0} nguồn", list.len()) }}</span></summary>
   <ul class="src-list">
   {% for s in list %}
-    <li id="src-{{ s.id }}"><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a>
-      <span class="muted">{{ s.publisher }} · {{ s.kind.label() }}{% if !s.date.is_empty() %} · {{ s.date }}{% endif %} · đọc {{ s.accessed }}</span>
+    <li id="src-{{ s.id }}"><a href="{{ s.url }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a>
+      <span class="muted"><span{{ page.mark(s.publisher)|safe }}>{{ s.publisher }}</span> · {{ page.t(s.kind.label()) }}{% if !s.date.is_empty() %} · {{ s.date }}{% endif %} · {{ page.f("đọc {0}", s.accessed) }}</span>
       {% if !s.note.is_empty() %}<span class="muted">{{ s.note }}</span>{% endif %}</li>
   {% endfor %}
   </ul>

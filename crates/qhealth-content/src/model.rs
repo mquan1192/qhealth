@@ -165,14 +165,16 @@ pub struct Intake {
     /// The source of this row; falls back to the nutrient's first ref.
     #[serde(default)]
     pub r#ref: String,
+    /// Set on loading, see [`Intake::sex_of`].
+    #[serde(skip)]
+    pub sex: Option<Sex>,
 }
 
 impl Intake {
     /// The sex this row is for, read from how `who` starts: `Nam 20–29 tuổi`
     /// is for men; `Nữ …`, `Phụ nữ có thai` and `Bà mẹ cho con bú` are for
     /// women. `Nam, nữ …` and every other group is for everyone.
-    pub fn sex(&self) -> Option<Sex> {
-        let w = self.who.as_str();
+    pub fn sex_of(w: &str) -> Option<Sex> {
         if w.starts_with("Nam ") {
             Some(Sex::Nam)
         } else if w.starts_with("Nữ ") || w.starts_with("Phụ nữ") || w.starts_with("Bà mẹ")
@@ -200,10 +202,10 @@ impl Sex {
         }
     }
 
-    pub fn label(self) -> &'static str {
+    pub fn for_whom(self) -> &'static str {
         match self {
-            Self::Nam => "Nam",
-            Self::Nu => "Nữ",
+            Self::Nam => "Dành cho nam",
+            Self::Nu => "Dành cho nữ",
         }
     }
 
@@ -347,7 +349,7 @@ impl Stage {
 impl Nutrient {
     /// True when some intake row is for one sex only.
     pub fn intake_has_sex(&self) -> bool {
-        self.intake.iter().any(|i| i.sex().is_some())
+        self.intake.iter().any(|i| i.sex.is_some())
     }
 }
 

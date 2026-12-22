@@ -1,26 +1,26 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-doc">
-  <p class="eyebrow">Kênh bác sĩ</p>
+  <p class="eyebrow">{{ page.t("Kênh bác sĩ") }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
-<p class="callout">Video chỉ phát khi bạn bấm vào (chế độ không cookie của YouTube). Lời khuyên trong video là của người nói; với liều vitamin hay thuốc, hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trong mục <a href="/dinh-duong">Dinh dưỡng</a>.</p>
-{% if !any_videos %}<p class="callout">Video đang được xem và đối chiếu người đăng trước khi đưa lên. Trong lúc chờ, bạn có thể mở trực tiếp các kênh dưới đây.</p>{% endif %}
+<p class="callout">{{ page.h("Video chỉ phát khi bạn bấm vào (chế độ không cookie của YouTube). Lời khuyên trong video là của người nói; với liều vitamin hay thuốc, hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trong mục <a href='/dinh-duong'>Dinh dưỡng</a>.")|safe }}</p>
+{% if !any_videos %}<p class="callout">{{ page.t("Video đang được xem và đối chiếu người đăng trước khi đưa lên. Trong lúc chờ, bạn có thể mở trực tiếp các kênh dưới đây.") }}</p>{% endif %}
 {% for cv in channels %}{% if !cv.videos.is_empty() %}
 <section class="block channel" aria-labelledby="ch-{{ cv.c.slug }}">
   <div class="block-head">
-    <h2 id="ch-{{ cv.c.slug }}">{{ cv.c.name }}</h2>
-    <span class="badge tr-{{ cv.c.trust.key() }}">{{ cv.c.trust.label() }}</span>
+    <h2 id="ch-{{ cv.c.slug }}"{{ page.mark(cv.c.name)|safe }}>{{ cv.c.name }}</h2>
+    <span class="badge tr-{{ cv.c.trust.key() }}">{{ page.t(cv.c.trust.label()) }}</span>
   </div>
-  <p class="muted">{{ cv.c.who }} · <a href="{{ cv.c.url }}" rel="noopener" target="_blank">Mở kênh trên YouTube</a></p>
+  <p class="muted">{{ cv.c.who }} · <a href="{{ cv.c.url }}" rel="noopener" target="_blank">{{ page.t("Mở kênh trên YouTube") }}</a></p>
   {% if !cv.c.note.is_empty() %}<p class="callout{% if cv.c.trust.key() == "opinion" %} warn{% endif %}">{{ cv.c.note }}</p>{% endif %}
   <ul class="videos">
   {% for v in cv.videos %}
     <li id="v-{{ v.id }}" class="video">
-      <button type="button" class="play" data-yt="{{ v.id }}" aria-label="Phát video: {{ v.title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg></button>
+      <button type="button" class="play" data-yt="{{ v.id }}" aria-label="{{ page.f("Phát video: {0}", v.title) }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg></button>
       <div class="video-body">
-        <h3><a href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener" target="_blank">{{ v.title }}</a></h3>
+        <h3><a href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener" target="_blank"{{ page.mark(v.title)|safe }}>{{ v.title }}</a></h3>
         {% if !v.summary.is_empty() %}<p>{{ v.summary }}</p>{% endif %}
         <p class="tags">{% if !v.date.is_empty() %}<span>{{ v.date }}</span>{% endif %}{% for t in v.tags %}<span>{{ t }}</span>{% endfor %}</p>
       </div>
@@ -31,12 +31,12 @@
 {% endif %}{% endfor %}
 
 <section class="block" aria-labelledby="ch-list">
-  <h2 id="ch-list">Kênh được QHealth chọn</h2>
+  <h2 id="ch-list">{{ page.t("Kênh được QHealth chọn") }}</h2>
   <ul class="cards">
   {% for cv in channels %}
-    <li><a class="card" href="{{ cv.c.url }}" rel="noopener" target="_blank"><span class="card-title">{{ cv.c.name }}</span><span class="badge tr-{{ cv.c.trust.key() }}">{{ cv.c.trust.label() }}</span><span class="card-sub">{{ cv.c.who }}{% if !cv.c.note.is_empty() %}. {{ cv.c.note }}{% endif %}</span></a></li>
+    <li><a class="card" href="{{ cv.c.url }}" rel="noopener" target="_blank"><span class="card-title"{{ page.mark(cv.c.name)|safe }}>{{ cv.c.name }}</span><span class="badge tr-{{ cv.c.trust.key() }}">{{ page.t(cv.c.trust.label()) }}</span><span class="card-sub">{{ cv.c.who }}{% if !cv.c.note.is_empty() %}{{ page.t(". ") }}{{ cv.c.note }}{% endif %}</span></a></li>
   {% else %}
-    <li class="empty">Chưa có kênh nào trong danh sách.</li>
+    <li class="empty">{{ page.t("Chưa có kênh nào trong danh sách.") }}</li>
   {% endfor %}
   </ul>
 </section>

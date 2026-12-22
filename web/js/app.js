@@ -4,7 +4,10 @@
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
+// Every text comes from the page, in the page's language.
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
+
+const base = document.documentElement.dataset.base || "";
 
 // ---------------------------------------------------------------- search
 // The server ranks (one set of rules); this only asks and draws.
@@ -24,7 +27,7 @@ function setupSearch(form) {
     if (q.length < 2) { close(); return; }
     ask = new AbortController();
     try {
-      const r = await fetch(`/api/goi-y?q=${encodeURIComponent(q)}`, { credentials: "same-origin", signal: ask.signal });
+      const r = await fetch(`${base}/api/goi-y?q=${encodeURIComponent(q)}`, { credentials: "same-origin", signal: ask.signal });
       if (r.ok) render(await r.json());
     } catch { /* replaced by a newer question, or offline: Enter still works */ }
   };
@@ -36,7 +39,7 @@ function setupSearch(form) {
     if (!hits.length) {
       const p = document.createElement("p");
       p.className = "none";
-      p.textContent = "Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.";
+      p.textContent = box.dataset.none;
       box.append(p);
     }
     hits.forEach((e, i) => {
@@ -126,6 +129,7 @@ function setupBmi(box) {
   const form = box.querySelector("form");
   let bands;
   try { bands = JSON.parse(box.dataset.bands); } catch { return; }
+  const msg = box.dataset;
   const lo = Number(box.dataset.scaleLo), hi = Number(box.dataset.scaleHi);
   const $ = (sel) => box.querySelector(sel);
   const out = {
@@ -139,7 +143,7 @@ function setupBmi(box) {
     const v = Number(t);
     return Number.isFinite(v) ? v : null;
   };
-  const vn = (v) => (Number.isInteger(v) ? String(v) : v.toFixed(1).replace(".", ","));
+  const num = (v) => (Number.isInteger(v) ? String(v) : v.toFixed(1).replace(".", box.dataset.point));
   const show = (el, on) => { el.hidden = !on; };
 
   const update = () => {
@@ -148,9 +152,9 @@ function setupBmi(box) {
     let err = "";
     let b = null;
     if (!empty) {
-      if (h === null || w === null) err = "Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số.";
-      else if (h < 100 || h > 230) err = "Chiều cao cần trong khoảng 100–230 cm.";
-      else if (w < 25 || w > 300) err = "Cân nặng cần trong khoảng 25–300 kg.";
+      if (h === null || w === null) err = msg.msgNumber;
+      else if (h < 100 || h > 230) err = msg.msgHeight;
+      else if (w < 25 || w > 300) err = msg.msgWeight;
       else b = Math.round((w / ((h / 100) ** 2)) * 10) / 10;
     }
     out.error.textContent = err;
@@ -159,12 +163,12 @@ function setupBmi(box) {
       out.value.textContent = "–";
       show(out.band, false);
       out.marker.setAttribute("transform", "translate(-10 0)");
-      out.advice.textContent = "Nhập chiều cao và cân nặng để xem kết quả.";
+      out.advice.textContent = msg.msgEmpty;
       show(out.waist, false);
       return;
     }
     const band = [...bands].reverse().find((x) => b >= x.from) || bands[0];
-    out.value.textContent = vn(b);
+    out.value.textContent = num(b);
     out.band.textContent = band.label;
     out.band.dataset.key = band.key;
     show(out.band, true);

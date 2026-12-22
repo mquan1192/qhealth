@@ -1,0 +1,586 @@
+# English and Japanese for content/supplements/vitamin-khoang.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Viên phối hợp nhiều vitamin và chất khoáng, không có công thức chuẩn. Với người khoẻ mạnh ăn uống đủ, phần lớn nghiên cứu thấy ít hoặc không có tác dụng lên nguy cơ bệnh mạn tính hay tử vong. USPSTF (Hoa Kỳ, 2022) kết luận chưa đủ bằng chứng để khuyên hay không khuyên dùng vitamin tổng hợp để phòng bệnh tim mạch và ung thư."
+en = "Tablets that combine many vitamins and minerals, with no standard formula. In healthy people who eat enough, most studies found little or no effect on the risk of long-term disease or death. The USPSTF (United States, 2022) concluded that the evidence is not enough to recommend for or against multivitamins to prevent cardiovascular disease and cancer."
+ja = "多くのビタミンとミネラルを組み合わせた錠剤で、決まった配合はありません。十分に食べている健康な人では、慢性の病気や死亡のリスクへの効果はほとんどないか、ないとする研究が大半です。USPSTF（米国、2022年）は、心血管疾患とがんの予防にマルチビタミンを勧めるにも勧めないにも根拠が足りないと結論づけています。"
+
+[[t]]
+vi = "Phụ nữ có thể mang thai và phụ nữ có thai: loại dành cho thai kỳ giúp đủ acid folic, sắt, iod, vitamin D."
+en = "Women who may become pregnant and pregnant women: prenatal products help cover folic acid, iron, iodine and vitamin D."
+ja = "妊娠の可能性がある女性と妊娠中の女性：妊婦用の製品は葉酸、鉄、ヨウ素、ビタミンDを補うのに役立つ。"
+
+[[t]]
+vi = "Người ăn chay trường, người ăn rất ít hoặc kém ăn."
+en = "Vegans, and people who eat very little or poorly."
+ja = "完全菜食の人、食べる量がとても少ない人や食欲のない人。"
+
+[[t]]
+vi = "Người trên 50 tuổi có thể cần thêm vitamin B12 từ thực phẩm tăng cường hoặc viên bổ sung."
+en = "People over 50 may need extra vitamin B12 from fortified foods or supplements."
+ja = "50歳を超える人は、強化食品やサプリメントでビタミンB12を補う必要があることがある。"
+
+[[t]]
+vi = "Không thấy giảm bệnh tim mạch ở người khoẻ mạnh."
+en = "No reduction in cardiovascular disease seen in healthy people."
+ja = "健康な人で心血管疾患が減ることは確認されていない。"
+
+[[t]]
+vi = "Tác dụng phòng ung thư chưa rõ, các nghiên cứu cho kết quả trái ngược."
+en = "Effect on cancer prevention is unclear; studies conflict."
+ja = "がんの予防効果は不明で、研究の結果は食い違っている。"
+
+[[t]]
+vi = "Không thay được bữa ăn đa dạng, vì thực phẩm còn có chất xơ và nhiều chất có lợi khác."
+en = "Cannot replace a varied diet, because food also has fibre and many other useful substances."
+ja = "食品には食物繊維やほかの有益な成分も多いため、いろいろな食品をとる食事の代わりにはならない。"
+
+[[t]]
+vi = "Dùng cùng thực phẩm tăng cường hoặc viên bổ sung khác dễ vượt giới hạn tối đa (UL) của sắt, vitamin A, kẽm, niacin, acid folic."
+en = "Taken with fortified foods or other supplements, it is easy to go over the upper limit (UL) for iron, vitamin A, zinc, niacin and folic acid."
+ja = "強化食品やほかのサプリメントと一緒にとると、鉄、ビタミンA、亜鉛、ナイアシン、葉酸の上限量（UL）を超えやすい。"
+
+[[t]]
+vi = "Người hút thuốc hoặc đã từng hút thuốc: tránh loại có nhiều beta-caroten hoặc vitamin A vì có thể tăng nguy cơ ung thư phổi."
+en = "Current and former smokers: avoid products high in beta-carotene or vitamin A, which may raise the risk of lung cancer."
+ja = "たばこを吸う人、吸っていた人：肺がんのリスクを高めることがあるため、ベータカロテンやビタミンAの多い製品を避ける。"
+
+[[t]]
+vi = "Phụ nữ có thai: quá nhiều vitamin A có thể tăng nguy cơ dị tật thai."
+en = "Pregnant women: too much vitamin A can raise the risk of birth defects."
+ja = "妊娠中の女性：ビタミンAをとりすぎると、胎児の先天異常のリスクが高まることがある。"
+
+[[t]]
+vi = "Người đang dùng warfarin: hỏi bác sĩ trước khi dùng loại có vitamin K."
+en = "People on warfarin: ask a doctor before taking a product with vitamin K."
+ja = "ワルファリンを使っている人：ビタミンKを含む製品を使う前に医師に相談する。"
+
+[[t]]
+vi = "Ưu tiên bữa ăn đa dạng: rau, quả, ngũ cốc, đạm động vật và thực vật. Viên bổ sung chỉ hữu ích khi nhu cầu không thể đáp ứng bằng thức ăn, ví dụ khi mang thai. Hỏi nhân viên y tế trước khi chọn."
+en = "Put a varied diet first: vegetables, fruit, grains, animal and plant protein. Supplements are only useful when food cannot meet the need, for example in pregnancy. Ask a health worker before choosing one."
+ja = "まず、野菜、果物、穀類、動物性・植物性のたんぱく質をそろえた食事を優先しましょう。サプリメントが役立つのは、妊娠中など食事だけでは必要量を満たせないときだけです。選ぶ前に医療従事者に相談しましょう。"
+
+[[t]]
+vi = "Thiếu vitamin C hiếm gặp ở người ăn đủ rau quả. Uống đều đặn không làm giảm nguy cơ bị cảm ở phần lớn mọi người, chỉ có thể rút ngắn hoặc làm nhẹ cơn cảm một chút; bắt đầu uống khi đã có triệu chứng thì dường như không có tác dụng."
+en = "Vitamin C deficiency is rare in people who eat enough vegetables and fruit. Taking it regularly does not lower the risk of catching a cold for most people; it may only make a cold slightly shorter or milder. Starting after symptoms appear seems to have no effect."
+ja = "野菜と果物を十分に食べている人では、ビタミンC不足はまれです。毎日とっても、ほとんどの人ではかぜをひくリスクは下がらず、かぜが少し短く、または軽くなる程度です。症状が出てから始めても、効果はないようです。"
+
+[[t]]
+vi = "Người hút thuốc hoặc hít khói thuốc thụ động (nhu cầu cao hơn)."
+en = "People who smoke or breathe second-hand smoke (higher needs)."
+ja = "たばこを吸う人、受動喫煙のある人（必要量が多い）。"
+
+[[t]]
+vi = "Người ăn rất hạn chế, kém hấp thu nặng, một số bệnh ung thư, người chạy thận nhân tạo: theo bác sĩ."
+en = "People with a very limited diet, severe malabsorption, some cancers, or on haemodialysis: with a doctor's guidance."
+ja = "食事がとても限られる人、重い吸収不良、一部のがん、血液透析中の人：医師の指導のもとで。"
+
+[[t]]
+vi = "Người có nguy cơ cao thoái hoá điểm vàng giai đoạn muộn: dùng trong công thức phối hợp riêng theo bác sĩ mắt."
+en = "People at high risk of late macular degeneration: as part of a specific combined formula chosen by an eye doctor."
+ja = "後期の黄斑変性のリスクが高い人：眼科医の指示で専用の配合処方の一部として使う。"
+
+[[t]]
+vi = "Không phòng được cảm lạnh ở người bình thường."
+en = "Does not prevent colds in ordinary people."
+ja = "普通の人のかぜは予防できない。"
+
+[[t]]
+vi = "Viên bổ sung không cho thấy phòng được ung thư."
+en = "Supplements have not been shown to prevent cancer."
+ja = "サプリメントでがんを予防できるとは示されていない。"
+
+[[t]]
+vi = "Chưa rõ có giảm bệnh tim mạch hay đục thuỷ tinh thể."
+en = "Not clear whether it reduces cardiovascular disease or cataract."
+ja = "心血管疾患や白内障を減らすかは不明。"
+
+[[t]]
+vi = "Dùng liều cao có thể gây tiêu chảy, buồn nôn, đau quặn bụng."
+en = "High doses can cause diarrhoea, nausea and stomach cramps."
+ja = "高用量では下痢、吐き気、腹痛が起こることがある。"
+
+[[t]]
+vi = "Người bị bệnh ứ sắt (hemochromatosis) có thể nặng thêm."
+en = "Can worsen iron overload (haemochromatosis)."
+ja = "鉄過剰症（ヘモクロマトーシス）が悪化することがある。"
+
+[[t]]
+vi = "Đang hoá trị hoặc xạ trị: hỏi bác sĩ trước."
+en = "During chemotherapy or radiotherapy: ask a doctor first."
+ja = "抗がん剤治療や放射線治療中：先に医師に相談する。"
+
+[[t]]
+vi = "Cam, quýt, bưởi, ổi, ớt chuông, kiwi, bông cải xanh, dâu tây, cà chua. Nấu lâu và để lâu làm mất vitamin C; hấp ít mất hơn luộc lâu."
+en = "Oranges, mandarins, pomelo, guava, bell peppers, kiwi, broccoli, strawberries, tomatoes. Long cooking and storage destroy vitamin C; steaming loses less than long boiling."
+ja = "オレンジ、みかん、文旦、グアバ、パプリカ、キウイ、ブロッコリー、いちご、トマト。長い加熱や保存でビタミンCは失われます。長くゆでるより、蒸すほうが損失は少なくなります。"
+
+[[t]]
+vi = "Rõ lợi ích cho đúng đối tượng: trẻ bú mẹ cần bổ sung vitamin D theo khuyến nghị, và người được chẩn đoán thiếu vitamin D cần bổ sung theo bác sĩ. Với người không thiếu, các nghiên cứu lớn không cho thấy vitamin D phòng được ung thư, bệnh tim, trầm cảm hay tiểu đường."
+en = "Clear benefit for the right people: breastfed babies need vitamin D as recommended, and people diagnosed with vitamin D deficiency need it as their doctor advises. In people who are not deficient, large studies do not show that vitamin D prevents cancer, heart disease, depression or diabetes."
+ja = "適した人には明確な利益があります。母乳で育つ赤ちゃんは推奨に従って、ビタミンD不足と診断された人は医師の指示で補う必要があります。不足していない人では、大規模な研究で、がん、心臓病、うつ病、糖尿病の予防効果は示されていません。"
+
+[[t]]
+vi = "Trẻ bú mẹ (theo khuyến nghị của NIH ODS, Hoa Kỳ)."
+en = "Breastfed babies (recommended by the NIH ODS, United States)."
+ja = "母乳で育つ赤ちゃん（NIH ODS（米国）の推奨）。"
+
+[[t]]
+vi = "Người được bác sĩ chẩn đoán thiếu vitamin D."
+en = "People a doctor has diagnosed with vitamin D deficiency."
+ja = "医師にビタミンD不足と診断された人。"
+
+[[t]]
+vi = "Người có nguy cơ thiếu: người cao tuổi, ít ra nắng hoặc che kín da, da sẫm màu, béo phì, đã phẫu thuật giảm cân, bệnh gây kém hấp thu chất béo (Crohn, celiac, viêm loét đại tràng): hỏi bác sĩ."
+en = "People at risk of deficiency: older people, those who get little sun or cover their skin, have dark skin, obesity, have had weight-loss surgery, or have a disease that impairs fat absorption (Crohn's, coeliac, ulcerative colitis): ask a doctor."
+ja = "不足しやすい人：高齢の人、日光に当たることが少ない人や肌を覆う人、肌の色が濃い人、肥満の人、減量手術を受けた人、脂肪の吸収が悪くなる病気（クローン病、セリアック病、潰瘍性大腸炎）のある人：医師に相談する。"
+
+[[t]]
+vi = "Không giảm nguy cơ ung thư tuyến vú, đại trực tràng, phổi."
+en = "Does not lower the risk of breast, colorectal or lung cancer."
+ja = "乳がん、大腸がん、肺がんのリスクを下げない。"
+
+[[t]]
+vi = "Không giảm bệnh tim hay tử vong do tim mạch."
+en = "Does not reduce heart disease or cardiovascular death."
+ja = "心臓病や心血管疾患による死亡を減らさない。"
+
+[[t]]
+vi = "Không phòng hay giảm trầm cảm."
+en = "Does not prevent or ease depression."
+ja = "うつ病を予防・改善しない。"
+
+[[t]]
+vi = "Không cải thiện đường huyết và không ngăn tiền tiểu đường chuyển thành tiểu đường ở phần lớn người."
+en = "Does not improve blood sugar or stop prediabetes from becoming diabetes in most people."
+ja = "ほとんどの人で、血糖の改善や、糖尿病予備群から糖尿病への進行防止の効果はない。"
+
+[[t]]
+vi = "Phối hợp với canxi chỉ làm xương chắc hơn chút ít ở người cao tuổi; chưa rõ có giảm té ngã, gãy xương không."
+en = "Combined with calcium, it makes bones only slightly stronger in older people; not clear whether it reduces falls or fractures."
+ja = "カルシウムと一緒にとっても、高齢の人の骨がわずかに強くなる程度。転倒や骨折を減らすかは不明。"
+
+[[t]]
+vi = "Thừa vitamin D, thường do uống quá nhiều viên bổ sung, có thể gây hại nghiêm trọng. Giới hạn tối đa (UL) cho người lớn là 100 µg (4.000 IU) mỗi ngày từ mọi nguồn; trẻ nhỏ thấp hơn."
+en = "Too much vitamin D, usually from taking too many supplements, can cause serious harm. The upper limit (UL) for adults is 100 µg (4,000 IU) a day from all sources; it is lower for young children."
+ja = "ビタミンDのとりすぎは、多くはサプリメントの飲みすぎが原因で、深刻な害を起こすことがある。成人の上限量（UL）は、すべての摂取源を合わせて1日100 µg（4,000 IU）。小さな子どもはより低い。"
+
+[[t]]
+vi = "Tương tác: orlistat làm giảm hấp thu; corticoid như prednisolon làm giảm vitamin D; statin có thể kém tác dụng khi dùng vitamin D liều cao; lợi tiểu thiazid cùng vitamin D có thể làm tăng canxi máu."
+en = "Interactions: orlistat reduces absorption; corticosteroids such as prednisolone lower vitamin D; statins may work less well with high-dose vitamin D; thiazide diuretics with vitamin D can raise blood calcium."
+ja = "相互作用：オルリスタットは吸収を減らす。プレドニゾロンなどのステロイド薬はビタミンDを減らす。高用量のビタミンDでスタチンの効きが弱まることがある。サイアザイド系利尿薬とビタミンDの併用で血液中のカルシウムが上がることがある。"
+
+[[t]]
+vi = "Ít thực phẩm tự nhiên giàu vitamin D: cá béo (cá hồi, cá ngừ, cá thu), dầu gan cá, lòng đỏ trứng, gan, nấm được chiếu tia UV, và thực phẩm tăng cường như sữa."
+en = "Few natural foods are rich in vitamin D: oily fish (salmon, tuna, mackerel), fish liver oil, egg yolk, liver, mushrooms exposed to UV light, and fortified foods such as milk."
+ja = "ビタミンDの多い天然の食品は多くありません：脂ののった魚（鮭、まぐろ、さば類）、魚の肝油、卵黄、レバー、紫外線を当てたきのこ、牛乳などの強化食品。"
+
+[[t]]
+vi = "Canxi cần cho xương và răng. Viên canxi, có hoặc không kèm vitamin D, làm tăng mật độ xương ở người cao tuổi trong một số nghiên cứu nhưng không phải tất cả; chưa rõ có phòng được gãy xương không. Lấy canxi từ thức ăn là chính."
+en = "Calcium is needed for bones and teeth. Calcium tablets, with or without vitamin D, raise bone density in older people in some but not all studies; it is not clear whether they prevent fractures. Get calcium mainly from food."
+ja = "カルシウムは骨と歯に必要です。カルシウム剤は、ビタミンDの有無にかかわらず、一部の研究で高齢の人の骨密度を高めましたが、すべての研究ではありません。骨折を防ぐかは不明です。カルシウムは主に食事からとりましょう。"
+
+[[t]]
+vi = "Người ăn uống không đủ canxi: phụ nữ sau mãn kinh, người không uống sữa (bất dung nạp lactose, dị ứng sữa, ăn chay trường)."
+en = "People who do not get enough calcium from food: women after menopause, people who do not drink milk (lactose intolerance, milk allergy, vegan)."
+ja = "食事のカルシウムが足りない人：閉経後の女性、牛乳を飲まない人（乳糖不耐症、牛乳アレルギー、完全菜食）。"
+
+[[t]]
+vi = "Người được bác sĩ chỉ định trong điều trị loãng xương."
+en = "People whose doctor prescribes it as part of osteoporosis treatment."
+ja = "骨粗しょう症の治療で医師から指示された人。"
+
+[[t]]
+vi = "Chưa rõ có giảm gãy xương ở người khoẻ mạnh."
+en = "Not clear whether it reduces fractures in healthy people."
+ja = "健康な人の骨折を減らすかは不明。"
+
+[[t]]
+vi = "Kết quả về ung thư đại trực tràng và bệnh tim còn trái ngược."
+en = "Results on colorectal cancer and heart disease conflict."
+ja = "大腸がんと心臓病についての結果は食い違っている。"
+
+[[t]]
+vi = "Có thể gây đầy hơi, chướng bụng, táo bón."
+en = "Can cause gas, bloating and constipation."
+ja = "おなかのガス、張り、便秘が起こることがある。"
+
+[[t]]
+vi = "Giới hạn tối đa (UL) từ mọi nguồn: 2.500 mg/ngày cho người 19–50 tuổi, 2.000 mg/ngày từ 51 tuổi."
+en = "Upper limit (UL) from all sources: 2,500 mg/day for people aged 19–50, 2,000 mg/day from age 51."
+ja = "すべての摂取源を合わせた上限量（UL）：19～50歳は2,500 mg/日、51歳以上は2,000 mg/日。"
+
+[[t]]
+vi = "Tương tác với levothyroxin (thuốc tuyến giáp), kháng sinh nhóm quinolon, lithium và dolutegravir (thuốc HIV). Hỏi dược sĩ về khoảng cách giữa các thuốc."
+en = "Interacts with levothyroxine (a thyroid medicine), quinolone antibiotics, lithium and dolutegravir (an HIV medicine). Ask a pharmacist how far apart to take them."
+ja = "レボチロキシン（甲状腺の薬）、キノロン系抗菌薬、リチウム、ドルテグラビル（HIVの薬）と相互作用がある。間隔を薬剤師に聞く。"
+
+[[t]]
+vi = "Canxi cacbonat hấp thu tốt nhất khi uống cùng bữa ăn; canxi citrat hấp thu được cả khi đói."
+en = "Calcium carbonate is best absorbed with a meal; calcium citrate is absorbed on an empty stomach too."
+ja = "炭酸カルシウムは食事と一緒にとると最もよく吸収される。クエン酸カルシウムは空腹時でも吸収される。"
+
+[[t]]
+vi = "Sữa, sữa chua, phô mai; cá nhỏ ăn cả xương (cá mòi, cá hộp có xương); một số loại đậu phụ; cải xoăn, bông cải xanh, cải thìa; sữa đậu nành tăng cường canxi."
+en = "Milk, yogurt, cheese; small fish eaten with the bones (sardines, canned fish with bones); some kinds of tofu; kale, broccoli, bok choy; calcium-fortified soya milk."
+ja = "牛乳、ヨーグルト、チーズ。骨ごと食べる小魚（いわし、骨入りの魚の缶詰）。一部の豆腐。ケール、ブロッコリー、チンゲン菜。カルシウム強化の豆乳。"
+
+[[t]]
+vi = "Rõ lợi ích cho đúng đối tượng: WHO khuyến nghị phụ nữ có thai uống sắt và acid folic hằng ngày để phòng thiếu máu ở mẹ, nhẹ cân và sinh non. Người được chẩn đoán thiếu máu thiếu sắt bổ sung theo bác sĩ. Người không thiếu sắt không nên tự uống."
+en = "Clear benefit for the right people: WHO recommends that pregnant women take iron and folic acid daily to prevent anaemia in the mother, low birth weight and preterm birth. People diagnosed with iron-deficiency anaemia take it as their doctor advises. People who are not short of iron should not take it on their own."
+ja = "適した人には明確な利益があります。WHOは、母親の貧血、低出生体重、早産を防ぐため、妊娠中の女性に鉄と葉酸を毎日とるよう勧めています。鉄欠乏性貧血と診断された人は医師の指示で補います。鉄が不足していない人は自己判断で飲まないほうがよいでしょう。"
+
+[[t]]
+vi = "Phụ nữ có thai: sắt kèm acid folic hằng ngày theo khuyến nghị của WHO và nhân viên y tế."
+en = "Pregnant women: iron with folic acid every day, as recommended by WHO and your health worker."
+ja = "妊娠中の女性：WHOと医療従事者の勧めに従い、鉄と葉酸を毎日。"
+
+[[t]]
+vi = "Người được chẩn đoán thiếu sắt hoặc thiếu máu thiếu sắt."
+en = "People diagnosed with iron deficiency or iron-deficiency anaemia."
+ja = "鉄欠乏または鉄欠乏性貧血と診断された人。"
+
+[[t]]
+vi = "Nhóm hay thiếu sắt: trẻ nhỏ, phụ nữ dưới 50 tuổi, người mất máu, người ăn chay không ăn thịt cá, người bệnh tiêu hoá kém hấp thu: hỏi nhân viên y tế."
+en = "Groups often short of iron: young children, women under 50, people who have lost blood, vegetarians who eat no meat or fish, people with a gut disease that impairs absorption: ask a health worker."
+ja = "鉄が不足しやすい人：小さな子ども、50歳未満の女性、出血のあった人、肉や魚を食べない菜食の人、消化器の病気で吸収が悪い人：医療従事者に相談する。"
+
+[[t]]
+vi = "Không cải thiện thiếu máu do bệnh mạn tính."
+en = "Does not improve anaemia caused by long-term disease."
+ja = "慢性の病気による貧血は改善しない。"
+
+[[t]]
+vi = "Không có lợi cho người đủ sắt."
+en = "No benefit for people with enough iron."
+ja = "鉄が足りている人には利益がない。"
+
+[[t]]
+vi = "Ngộ độc sắt do trẻ uống nhầm là nguyên nhân hàng đầu gây tử vong do ngộ độc ở trẻ dưới 6 tuổi: cất xa tầm tay trẻ."
+en = "Iron poisoning from children swallowing tablets by mistake is a leading cause of fatal poisoning in children under 6: keep them out of reach."
+ja = "子どもの誤飲による鉄中毒は、6歳未満の子どもの中毒死の主な原因の一つ：手の届かない所に置く。"
+
+[[t]]
+vi = "Liều cao, nhất là khi đói, có thể gây đau dạ dày, buồn nôn, nôn, táo bón, tiêu chảy."
+en = "High doses, especially on an empty stomach, can cause stomach pain, nausea, vomiting, constipation and diarrhoea."
+ja = "高用量、特に空腹時では、胃の痛み、吐き気、嘔吐、便秘、下痢が起こることがある。"
+
+[[t]]
+vi = "Giới hạn tối đa (UL) từ mọi nguồn: 45 mg/ngày cho người lớn, 40 mg/ngày cho trẻ đến 13 tuổi, trừ khi bác sĩ chỉ định điều trị."
+en = "Upper limit (UL) from all sources: 45 mg/day for adults, 40 mg/day for children up to 13, unless a doctor prescribes treatment."
+ja = "すべての摂取源を合わせた上限量（UL）：成人45 mg/日、13歳までの子ども40 mg/日（医師の治療指示がある場合を除く）。"
+
+[[t]]
+vi = "Người bị bệnh ứ sắt (hemochromatosis) không dùng viên sắt và vitamin C."
+en = "People with iron overload (haemochromatosis) must not take iron tablets or vitamin C."
+ja = "鉄過剰症（ヘモクロマトーシス）の人は、鉄剤とビタミンCを使わない。"
+
+[[t]]
+vi = "Tương tác: làm giảm tác dụng levothyroxin và levodopa; thuốc ức chế bơm proton như omeprazol làm giảm hấp thu sắt; thuốc kháng acid nên uống cách xa."
+en = "Interactions: makes levothyroxine and levodopa work less well; proton pump inhibitors such as omeprazole reduce iron absorption; take antacids well apart from iron."
+ja = "相互作用：レボチロキシンとレボドパの効きを弱める。オメプラゾールなどのプロトンポンプ阻害薬は鉄の吸収を減らす。制酸薬とは時間をあけて飲む。"
+
+[[t]]
+vi = "Thịt nạc, hải sản, thịt gia cầm (sắt dễ hấp thu); đậu đỗ, rau lá xanh đậm, các loại hạt. Ăn kèm rau quả giàu vitamin C hoặc kèm thịt cá giúp hấp thu sắt từ thực vật tốt hơn."
+en = "Lean meat, seafood, poultry (iron that is easy to absorb); beans, dark green leafy vegetables, nuts and seeds. Eating them with vegetables and fruit rich in vitamin C, or with meat or fish, helps absorb iron from plants."
+ja = "赤身の肉、魚介、鶏肉（吸収されやすい鉄）。豆、濃い緑の葉物野菜、ナッツや種子。ビタミンCの多い野菜や果物、または肉や魚と一緒に食べると、植物の鉄がよりよく吸収されます。"
+
+[[t]]
+vi = "Rõ lợi ích cho đúng đối tượng: uống acid folic trước khi mang thai và trong những tuần đầu thai kỳ giúp phòng dị tật ống thần kinh (dị tật não và cột sống) ở thai nhi. WHO khuyên bắt đầu càng sớm càng tốt, tốt nhất là trước khi thụ thai."
+en = "Clear benefit for the right people: folic acid before pregnancy and in its first weeks helps prevent neural tube defects (defects of the brain and spine) in the baby. WHO advises starting as early as possible, ideally before conception."
+ja = "適した人には明確な利益があります。妊娠前と妊娠の最初の数週間に葉酸をとると、赤ちゃんの神経管閉鎖障害（脳と脊髄の先天異常）を防ぐのに役立ちます。WHOは、できるだけ早く、できれば妊娠する前から始めるよう勧めています。"
+
+[[t]]
+vi = "Phụ nữ và thiếu nữ có thể mang thai: 400 µg acid folic mỗi ngày từ viên bổ sung hoặc thực phẩm tăng cường theo NIH ODS; USPSTF khuyến nghị 400–800 µg mỗi ngày cho người dự định hoặc có thể mang thai."
+en = "Women and girls who may become pregnant: 400 µg of folic acid a day from supplements or fortified foods according to the NIH ODS; the USPSTF recommends 400–800 µg a day for people who plan to or could become pregnant."
+ja = "妊娠の可能性がある女性：NIH ODSによると、サプリメントか強化食品から1日400 µgの葉酸。USPSTFは、妊娠を考えている、または可能性がある人に1日400～800 µgを勧めている。"
+
+[[t]]
+vi = "Phụ nữ có thai: acid folic kèm sắt hằng ngày theo WHO."
+en = "Pregnant women: folic acid with iron every day, according to WHO."
+ja = "妊娠中の女性：WHOに従い、葉酸と鉄を毎日。"
+
+[[t]]
+vi = "Người nghiện rượu, người bệnh kém hấp thu (celiac, viêm ruột): theo bác sĩ."
+en = "People with alcohol dependence or a disease that impairs absorption (coeliac, inflammatory bowel disease): with a doctor's guidance."
+ja = "アルコール依存症の人、吸収が悪くなる病気（セリアック病、炎症性腸疾患）のある人：医師の指導のもとで。"
+
+[[t]]
+vi = "USPSTF (2022) chưa đủ bằng chứng để khuyên người lớn không mang thai dùng các vitamin đơn lẻ để phòng bệnh tim mạch và ung thư."
+en = "The USPSTF (2022) found not enough evidence to advise non-pregnant adults to take single vitamins to prevent cardiovascular disease and cancer."
+ja = "USPSTF（2022年）は、妊娠していない成人に、心血管疾患とがんの予防として単独のビタミンを勧めるだけの根拠は足りないとしている。"
+
+[[t]]
+vi = "Liều cao có thể che lấp thiếu vitamin B12: thiếu máu được sửa nhưng tổn thương thần kinh vẫn tiến triển."
+en = "High doses can hide a vitamin B12 deficiency: the anaemia is corrected but nerve damage goes on."
+ja = "高用量ではビタミンB12不足が隠れることがある：貧血は治っても、神経の障害は進む。"
+
+[[t]]
+vi = "Giới hạn tối đa (UL) của acid folic từ viên bổ sung và thực phẩm tăng cường: 1.000 µg/ngày cho người lớn."
+en = "Upper limit (UL) for folic acid from supplements and fortified foods: 1,000 µg/day for adults."
+ja = "サプリメントと強化食品からの葉酸の上限量（UL）：成人1,000 µg/日。"
+
+[[t]]
+vi = "Tương tác: methotrexat; thuốc chống động kinh (phenytoin, carbamazepin, valproat); sulfasalazin. Báo bác sĩ."
+en = "Interactions: methotrexate; epilepsy medicines (phenytoin, carbamazepine, valproate); sulfasalazine. Tell your doctor."
+ja = "相互作用：メトトレキサート、抗てんかん薬（フェニトイン、カルバマゼピン、バルプロ酸）、スルファサラジン。医師に伝える。"
+
+[[t]]
+vi = "Rau lá xanh đậm, măng tây, cải Brussels, cam, các loại đậu, hạt, gan. Phụ nữ có thể mang thai được khuyên dùng thêm acid folic từ viên bổ sung hoặc thực phẩm tăng cường, ngoài folate trong bữa ăn."
+en = "Dark green leafy vegetables, asparagus, Brussels sprouts, oranges, beans, nuts, liver. Women who may become pregnant are advised to take folic acid from supplements or fortified foods on top of the folate in meals."
+ja = "濃い緑の葉物野菜、アスパラガス、芽キャベツ、オレンジ、豆類、ナッツ、レバー。妊娠の可能性がある女性は、食事の葉酸に加えて、サプリメントか強化食品で葉酸をとるよう勧められています。"
+
+[[t]]
+vi = "Kẽm rút ngắn thời gian tiêu chảy ở trẻ em ở các nước thu nhập thấp; WHO và UNICEF khuyến nghị dùng kẽm kèm ORS khi trẻ tiêu chảy. Với cảm lạnh, kết quả không thống nhất và bằng chứng có độ tin cậy thấp."
+en = "Zinc shortens diarrhoea in children in low-income countries; WHO and UNICEF recommend zinc with ORS when a child has diarrhoea. For colds, results are inconsistent and the evidence is of low certainty."
+ja = "亜鉛は、低所得国の子どもの下痢の期間を短くします。WHOとUNICEFは、子どもの下痢のときに亜鉛をORSと一緒に使うよう勧めています。かぜについては結果が一致せず、根拠の確実性は低いものです。"
+
+[[t]]
+vi = "Trẻ bị tiêu chảy: dùng kẽm 10–14 ngày kèm ORS theo hướng dẫn của nhân viên y tế; tác dụng có thể ít ở trẻ đủ dinh dưỡng."
+en = "Children with diarrhoea: zinc for 10–14 days with ORS as a health worker directs; the effect may be small in well-nourished children."
+ja = "下痢の子ども：医療従事者の指導に従い、亜鉛を10～14日間ORSと一緒に使う。栄養状態のよい子どもでは効果が小さいことがある。"
+
+[[t]]
+vi = "Nhóm dễ thiếu kẽm: người ăn chay, phụ nữ có thai và cho con bú, trẻ bú mẹ hoàn toàn sau 6 tháng, người bệnh viêm ruột hoặc đã phẫu thuật dạ dày ruột, người nghiện rượu."
+en = "Groups prone to zinc deficiency: vegetarians, pregnant and breastfeeding women, babies exclusively breastfed after 6 months, people with inflammatory bowel disease or gut surgery, people with alcohol dependence."
+ja = "亜鉛が不足しやすい人：菜食の人、妊娠中・授乳中の女性、6か月を過ぎても母乳だけの赤ちゃん、炎症性腸疾患のある人や胃腸の手術を受けた人、アルコール依存症の人。"
+
+[[t]]
+vi = "Người thoái hoá điểm vàng mức trung bình: kẽm nằm trong công thức AREDS theo chỉ định bác sĩ mắt."
+en = "People with intermediate macular degeneration: zinc is part of the AREDS formula, as an eye doctor prescribes."
+ja = "中期の黄斑変性の人：亜鉛はAREDS処方の成分。眼科医の指示で使う。"
+
+[[t]]
+vi = "Không rõ phòng được cảm lạnh; có thể rút ngắn cơn cảm khi dùng sớm, bằng chứng độ tin cậy thấp."
+en = "Not clear whether it prevents colds; may shorten one if started early, with low-certainty evidence."
+ja = "かぜを予防するかは不明。早く使い始めるとかぜが短くなることがあるが、根拠の確実性は低い。"
+
+[[t]]
+vi = "Dùng nhiều có thể gây buồn nôn, chóng mặt, đau đầu, nôn, chán ăn."
+en = "Large amounts can cause nausea, dizziness, headache, vomiting and loss of appetite."
+ja = "多くとると、吐き気、めまい、頭痛、嘔吐、食欲不振が起こることがある。"
+
+[[t]]
+vi = "Dùng lâu liều cao làm giảm hấp thu đồng, giảm miễn dịch. Giới hạn tối đa (UL) cho người lớn: 40 mg/ngày."
+en = "High doses over a long time reduce copper absorption and weaken immunity. Upper limit (UL) for adults: 40 mg/day."
+ja = "高用量を長く続けると、銅の吸収が減り、免疫が低下する。成人の上限量（UL）：40 mg/日。"
+
+[[t]]
+vi = "Tương tác: làm giảm hấp thu kháng sinh nhóm quinolon và tetracyclin, và penicilamin; lợi tiểu thiazid làm mất kẽm qua nước tiểu."
+en = "Interactions: reduces the absorption of quinolone and tetracycline antibiotics and of penicillamine; thiazide diuretics increase zinc loss in urine."
+ja = "相互作用：キノロン系・テトラサイクリン系抗菌薬とペニシラミンの吸収を減らす。サイアザイド系利尿薬は尿への亜鉛の排出を増やす。"
+
+[[t]]
+vi = "Hàu, hải sản có vỏ, thịt đỏ, thịt gia cầm, đậu đỗ, các loại hạt, ngũ cốc nguyên hạt."
+en = "Oysters, shellfish, red meat, poultry, beans, nuts, whole grains."
+ja = "かき、貝・甲殻類、赤身の肉、鶏肉、豆、ナッツ、全粒穀物。"
+
+[[t]]
+vi = "Magie có nhiều trong thức ăn. Viên bổ sung có thể làm huyết áp giảm nhẹ và giảm nhẹ tần suất đau nửa đầu trong vài nghiên cứu nhỏ; các tác dụng khác còn đang được nghiên cứu."
+en = "Food contains plenty of magnesium. In a few small studies, supplements lowered blood pressure slightly and made migraine slightly less frequent; other effects are still being studied."
+ja = "マグネシウムは食品に多く含まれます。いくつかの小規模な研究では、サプリメントで血圧がわずかに下がり、片頭痛の回数がわずかに減りました。ほかの効果は研究中です。"
+
+[[t]]
+vi = "Người dễ thiếu magie: bệnh tiêu hoá (Crohn, celiac), tiểu đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ."
+en = "People prone to magnesium deficiency: those with gut disease (Crohn's, coeliac), type 2 diabetes, long-term alcohol dependence, older people: ask a doctor."
+ja = "マグネシウムが不足しやすい人：消化器の病気（クローン病、セリアック病）、2型糖尿病、長年のアルコール依存症のある人、高齢の人：医師に相談する。"
+
+[[t]]
+vi = "Đau nửa đầu: chỉ dùng khi có bác sĩ theo dõi."
+en = "Migraine: only under a doctor's supervision."
+ja = "片頭痛：医師の管理のもとでだけ使う。"
+
+[[t]]
+vi = "Chưa rõ viên bổ sung có giúp người đã bị tiểu đường."
+en = "Not clear whether supplements help people who already have diabetes."
+ja = "すでに糖尿病のある人にサプリメントが役立つかは不明。"
+
+[[t]]
+vi = "Tác dụng lên mật độ xương cần thêm nghiên cứu."
+en = "Effect on bone density needs more research."
+ja = "骨密度への効果は、さらに研究が必要。"
+
+[[t]]
+vi = "Liều cao từ viên bổ sung hay thuốc gây tiêu chảy, buồn nôn, đau quặn bụng; rất cao có thể gây loạn nhịp tim, ngừng tim."
+en = "High doses from supplements or medicines cause diarrhoea, nausea and stomach cramps; very high doses can cause an irregular heartbeat and cardiac arrest."
+ja = "サプリメントや薬からの高用量では、下痢、吐き気、腹痛が起こる。非常に多いと、不整脈や心停止を起こすことがある。"
+
+[[t]]
+vi = "Giới hạn tối đa (UL) từ viên bổ sung và thuốc: 350 mg/ngày cho người từ 9 tuổi."
+en = "Upper limit (UL) from supplements and medicines: 350 mg/day from age 9."
+ja = "サプリメントと薬からの上限量（UL）：9歳以上は350 mg/日。"
+
+[[t]]
+vi = "Tương tác: giảm hấp thu thuốc loãng xương nhóm bisphosphonat và một số kháng sinh nếu uống gần nhau; thuốc lợi tiểu và thuốc dạ dày dùng lâu làm thay đổi magie máu."
+en = "Interactions: reduces the absorption of bisphosphonate osteoporosis medicines and some antibiotics if taken close together; long-term diuretics and stomach medicines change blood magnesium."
+ja = "相互作用：近い時間に飲むと、骨粗しょう症のビスホスホネート薬と一部の抗菌薬の吸収を減らす。利尿薬や胃薬を長く使うと、血液中のマグネシウムが変化する。"
+
+[[t]]
+vi = "Đậu đỗ, các loại hạt, ngũ cốc nguyên hạt, rau lá xanh như rau bina, sữa và sữa chua."
+en = "Beans, nuts and seeds, whole grains, green leafy vegetables such as spinach, milk and yogurt."
+ja = "豆、ナッツや種子、全粒穀物、ほうれん草などの緑の葉物野菜、牛乳、ヨーグルト。"
+
+[[t]]
+vi = "B12 chỉ có tự nhiên trong thức ăn nguồn động vật. Người ăn chay trường, người cao tuổi kém hấp thu và người dùng lâu một số thuốc dễ thiếu. Với người đã đủ B12, viên bổ sung không làm tăng năng lượng hay sức bền."
+en = "B12 occurs naturally only in food from animals. Vegans, older people who absorb it poorly and people on some long-term medicines are prone to deficiency. If you already have enough B12, supplements do not add energy or endurance."
+ja = "B12は、天然では動物性の食品だけに含まれます。完全菜食の人、吸収が低下した高齢の人、一部の薬を長く使う人は不足しやすくなります。すでに足りている人では、サプリメントで元気や持久力が増すことはありません。"
+
+[[t]]
+vi = "Người ăn chay trường hoặc ăn chay lâu ngày; phụ nữ ăn chay đang mang thai hoặc cho con bú."
+en = "Vegans and long-term vegetarians; vegetarian women who are pregnant or breastfeeding."
+ja = "完全菜食や長年の菜食の人、妊娠中・授乳中の菜食の女性。"
+
+[[t]]
+vi = "Người trên 50 tuổi: nên có B12 từ thực phẩm tăng cường hoặc viên bổ sung vì hấp thu từ thức ăn giảm."
+en = "People over 50: should get B12 from fortified foods or supplements because absorption from food falls."
+ja = "50歳を超える人：食品からの吸収が落ちるため、強化食品かサプリメントでB12をとるとよい。"
+
+[[t]]
+vi = "Người thiếu máu ác tính, viêm teo dạ dày, đã phẫu thuật dạ dày ruột, bệnh celiac hoặc Crohn: điều trị theo bác sĩ."
+en = "People with pernicious anaemia, atrophic gastritis, gut surgery, coeliac or Crohn's disease: treatment as a doctor directs."
+ja = "悪性貧血、萎縮性胃炎、セリアック病、クローン病のある人、胃腸の手術を受けた人：医師の指示で治療する。"
+
+[[t]]
+vi = "Không giảm bệnh tim, đột quỵ dù làm giảm homocystein."
+en = "Does not reduce heart disease or stroke, although it lowers homocysteine."
+ja = "ホモシステインは下げるが、心臓病や脳卒中は減らさない。"
+
+[[t]]
+vi = "Không thấy cải thiện trí nhớ ở phần lớn người cao tuổi."
+en = "No memory improvement seen in most older people."
+ja = "ほとんどの高齢の人で、記憶力の改善は見られない。"
+
+[[t]]
+vi = "Không tăng năng lượng, sức bền ở người đã đủ B12."
+en = "Does not increase energy or endurance in people with enough B12."
+ja = "B12が足りている人の元気や持久力を増やさない。"
+
+[[t]]
+vi = "Chưa ghi nhận tác hại kể cả liều cao; chưa đặt giới hạn tối đa (UL)."
+en = "No harm recorded even at high doses; no upper limit (UL) has been set."
+ja = "高用量でも害は確認されておらず、上限量（UL）は設定されていない。"
+
+[[t]]
+vi = "Metformin và thuốc giảm tiết acid dạ dày (omeprazol, lansoprazol, cimetidin) dùng lâu có thể làm giảm B12: hỏi bác sĩ về xét nghiệm."
+en = "Long-term metformin and medicines that reduce stomach acid (omeprazole, lansoprazole, cimetidine) can lower B12: ask a doctor about testing."
+ja = "メトホルミンと胃酸を減らす薬（オメプラゾール、ランソプラゾール、シメチジン）を長く使うと、B12が減ることがある：検査について医師に聞く。"
+
+[[t]]
+vi = "Cá, thịt, gia cầm, trứng, sữa; nghêu, hàu, gan bò rất giàu B12. Thực vật không có B12 trừ khi được tăng cường."
+en = "Fish, meat, poultry, eggs, milk; clams, oysters and beef liver are very rich in B12. Plants have no B12 unless fortified."
+ja = "魚、肉、鶏肉、卵、牛乳。はまぐり・あさり類、かき、牛レバーにはB12がとても多く含まれます。植物性の食品には、強化されていない限りB12はありません。"
+
+[[t]]
+vi = "Viên phối hợp nhiều vitamin nhóm B. Thiếu thì cần bổ sung, nhưng ở người ăn uống đủ, vitamin B không cho thấy giảm bệnh tim, đột quỵ hay cải thiện trí nhớ. Dùng lâu vitamin B6 liều cao có thể gây tổn thương thần kinh."
+en = "Tablets that combine several B vitamins. A deficiency needs treating, but in people who eat enough, B vitamins have not been shown to reduce heart disease or stroke or to improve memory. High-dose vitamin B6 over a long time can damage nerves."
+ja = "複数のビタミンB群を組み合わせた錠剤です。不足していれば補う必要がありますが、十分に食べている人では、心臓病や脳卒中を減らす、記憶力をよくするという効果は示されていません。高用量のビタミンB6を長く使うと、神経を傷めることがあります。"
+
+[[t]]
+vi = "Người được chẩn đoán thiếu một vitamin nhóm B cụ thể: theo bác sĩ."
+en = "People diagnosed with a deficiency of a specific B vitamin: as a doctor directs."
+ja = "特定のビタミンB群の不足と診断された人：医師の指示に従う。"
+
+[[t]]
+vi = "Nhóm dễ thiếu B6: bệnh thận, bệnh tự miễn, viêm ruột, nghiện rượu."
+en = "Groups prone to B6 deficiency: kidney disease, autoimmune disease, inflammatory bowel disease, alcohol dependence."
+ja = "B6が不足しやすい人：腎臓病、自己免疫疾患、炎症性腸疾患、アルコール依存症のある人。"
+
+[[t]]
+vi = "Buồn nôn khi mang thai: vitamin B6 có thể được dùng dưới sự theo dõi của bác sĩ."
+en = "Nausea in pregnancy: vitamin B6 may be used under a doctor's supervision."
+ja = "つわりの吐き気：医師の管理のもとでビタミンB6を使うことがある。"
+
+[[t]]
+vi = "B6 và B12 làm giảm homocystein nhưng không giảm bệnh tim, đột quỵ."
+en = "B6 and B12 lower homocysteine but do not reduce heart disease or stroke."
+ja = "B6とB12はホモシステインを下げるが、心臓病や脳卒中は減らさない。"
+
+[[t]]
+vi = "Không cải thiện trí nhớ hay tâm trạng ở người khoẻ hoặc người sa sút trí tuệ."
+en = "Does not improve memory or mood in healthy people or people with dementia."
+ja = "健康な人や認知症の人の記憶力や気分を改善しない。"
+
+[[t]]
+vi = "Không phòng được ung thư."
+en = "Does not prevent cancer."
+ja = "がんを予防しない。"
+
+[[t]]
+vi = "Dùng vitamin B6 liều cao kéo dài từ một năm trở lên có thể gây tổn thương thần kinh nặng, mất kiểm soát cử động; thường hết khi ngừng."
+en = "High-dose vitamin B6 for a year or more can cause severe nerve damage and loss of control of movement; it usually goes away after stopping."
+ja = "高用量のビタミンB6を1年以上続けると、重い神経障害が起こり、体の動きを制御できなくなることがある。通常は、やめると治まる。"
+
+[[t]]
+vi = "Giới hạn tối đa (UL) của B6 cho người lớn ở Hoa Kỳ là 100 mg/ngày từ mọi nguồn; năm 2023 Cơ quan An toàn Thực phẩm châu Âu đặt mức thấp hơn, 12 mg/ngày."
+en = "The upper limit (UL) of B6 for adults in the United States is 100 mg/day from all sources; in 2023 the European Food Safety Authority set a lower level, 12 mg/day."
+ja = "米国の成人のB6の上限量（UL）は、すべての摂取源を合わせて100 mg/日。2023年、欧州食品安全機関はより低い12 mg/日を設定した。"
+
+[[t]]
+vi = "Tương tác của B6: một số thuốc chống động kinh, theophyllin, cycloserin."
+en = "B6 interactions: some epilepsy medicines, theophylline, cycloserine."
+ja = "B6の相互作用：一部の抗てんかん薬、テオフィリン、サイクロセリン。"
+
+[[t]]
+vi = "Thịt, cá, trứng, sữa, đậu đỗ, ngũ cốc nguyên hạt, rau xanh cung cấp đủ các vitamin nhóm B cho phần lớn người ăn uống đa dạng."
+en = "Meat, fish, eggs, milk, beans, whole grains and green vegetables give most people who eat a varied diet enough B vitamins."
+ja = "肉、魚、卵、牛乳、豆、全粒穀物、緑の野菜から、いろいろな食品を食べるほとんどの人は十分なビタミンB群をとれます。"
+
+[[t]]
+vi = "Tổng quan Cochrane 2020 (86 thử nghiệm, 162.796 người): omega-3 chuỗi dài gần như không thay đổi tử vong chung và biến cố tim mạch (bằng chứng độ tin cậy cao), có thể giảm nhẹ biến cố mạch vành (độ tin cậy thấp), và làm giảm triglycerid khoảng 15%."
+en = "Cochrane review 2020 (86 trials, 162,796 people): long-chain omega-3 makes almost no difference to overall deaths and cardiovascular events (high-certainty evidence), may slightly reduce coronary events (low certainty), and lowers triglycerides by about 15%."
+ja = "コクランの2020年のレビュー（86試験、162,796人）では、長鎖オメガ3は全死亡と心血管イベントをほとんど変えず（確実性の高い根拠）、冠動脈イベントをわずかに減らす可能性があり（確実性は低い）、中性脂肪を約15%下げます。"
+
+[[t]]
+vi = "Người có triglycerid máu cao: theo bác sĩ."
+en = "People with high blood triglycerides: with a doctor's guidance."
+ja = "血液中の中性脂肪が高い人：医師の指導のもとで。"
+
+[[t]]
+vi = "Người đã có bệnh tim: Hiệp hội Tim Hoa Kỳ gợi ý ưu tiên lấy từ thức ăn, viên bổ sung là lựa chọn khi có bác sĩ hướng dẫn."
+en = "People who already have heart disease: the American Heart Association suggests getting it from food first; supplements are an option under a doctor's guidance."
+ja = "すでに心臓病のある人：米国心臓協会は、まず食品からとることを勧めている。サプリメントは医師の指導があるときの選択肢。"
+
+[[t]]
+vi = "Phụ nữ có thai, cho con bú ăn chay: có thể cần DHA, EPA; hỏi nhân viên y tế."
+en = "Vegetarian women who are pregnant or breastfeeding: may need DHA and EPA; ask a health worker."
+ja = "妊娠中・授乳中の菜食の女性：DHAとEPAが必要なことがある。医療従事者に相談する。"
+
+[[t]]
+vi = "Không giảm tử vong chung hay biến cố tim mạch nói chung."
+en = "Does not reduce overall deaths or cardiovascular events in general."
+ja = "全死亡や心血管イベント全体を減らさない。"
+
+[[t]]
+vi = "Không giảm nguy cơ ung thư chung trong thử nghiệm lớn."
+en = "Did not lower the overall risk of cancer in a large trial."
+ja = "大規模な試験で、がん全体のリスクは下がらなかった。"
+
+[[t]]
+vi = "Không làm chậm thoái hoá điểm vàng đã có; khô mắt không cải thiện hơn giả dược trong thử nghiệm lớn."
+en = "Does not slow existing macular degeneration; dry eye improved no more than with placebo in a large trial."
+ja = "すでにある黄斑変性の進行を遅らせない。大規模な試験で、ドライアイの改善はプラセボと変わらなかった。"
+
+[[t]]
+vi = "Tác dụng lên trí nhớ, sa sút trí tuệ chưa thống nhất."
+en = "Effects on memory and dementia are inconsistent."
+ja = "記憶力や認知症への効果は一致していない。"
+
+[[t]]
+vi = "Tác dụng phụ nhẹ: vị tanh, hôi miệng, ợ nóng, buồn nôn, khó chịu bụng, tiêu chảy, đau đầu."
+en = "Mild side effects: fishy taste, bad breath, heartburn, nausea, stomach discomfort, diarrhoea, headache."
+ja = "軽い副作用：生臭い味、口臭、胸やけ、吐き気、おなかの不快感、下痢、頭痛。"
+
+[[t]]
+vi = "Liều cao có thể gây chảy máu khi dùng cùng warfarin hoặc thuốc chống đông khác."
+en = "High doses can cause bleeding when taken with warfarin or other blood thinners."
+ja = "高用量では、ワルファリンなどの抗凝固薬と一緒に使うと出血することがある。"
+
+[[t]]
+vi = "FDA Hoa Kỳ khuyên không quá 5 g EPA và DHA mỗi ngày từ viên bổ sung."
+en = "The US FDA advises no more than 5 g of EPA and DHA a day from supplements."
+ja = "米国FDAは、サプリメントからのEPAとDHAを1日5 g以下にするよう勧めている。"
+
+[[t]]
+vi = "Cá béo (cá hồi, cá thu, cá trích, cá mòi, cá ngừ); hạt lanh, hạt chia, óc chó; dầu đậu nành, dầu hạt cải. Phụ nữ có thai nên chọn cá ít thủy ngân."
+en = "Oily fish (salmon, mackerel, herring, sardines, tuna); flaxseed, chia seeds, walnuts; soybean oil, rapeseed oil. Pregnant women should choose fish low in mercury."
+ja = "脂ののった魚（鮭、さば類、にしん、いわし、まぐろ）。亜麻仁、チアシード、くるみ。大豆油、なたね油。妊娠中の女性は水銀の少ない魚を選びましょう。"

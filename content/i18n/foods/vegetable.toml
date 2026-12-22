@@ -1,0 +1,146 @@
+# English and Japanese for content/foods/vegetable.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Rau muống cho vitamin C, tiền vitamin A, sắt và chất xơ với rất ít năng lượng."
+en = "Water spinach gives vitamin C, provitamin A, iron and fibre for very little energy."
+ja = "空芯菜はごくわずかなエネルギーで、ビタミンC、プロビタミンA、鉄、食物繊維がとれます。"
+
+[[t]]
+vi = "Số liệu cho rau sống. Theo cùng nguồn, rau muống luộc để ráo còn 16 mg vitamin C trong 100 g, so với 55 mg khi sống."
+en = "Figures are for the raw vegetable. In the same source, boiled and drained water spinach has 16 mg of vitamin C in 100 g, against 55 mg raw."
+ja = "数値は生のもの。同じ出典では、ゆでて水を切ると100 g中のビタミンCは16 mg、生では55 mg。"
+
+[[t]]
+vi = "Cải xanh giàu vitamin C, canxi và chất xơ."
+en = "Mustard greens are rich in vitamin C, calcium and fibre."
+ja = "からし菜はビタミンC、カルシウム、食物繊維が豊富です。"
+
+[[t]]
+vi = "Số liệu cho lá cải sống."
+en = "Figures are for raw leaves."
+ja = "数値は生の葉のもの。"
+
+[[t]]
+vi = "Cải bắp cho vitamin C và chất xơ, ít năng lượng."
+en = "Cabbage gives vitamin C and fibre with little energy."
+ja = "キャベツはビタミンCと食物繊維を含み、エネルギーは少なめです。"
+
+[[t]]
+vi = "Số liệu cho bắp cải sống."
+en = "Figures are for raw cabbage."
+ja = "数値は生のキャベツのもの。"
+
+[[t]]
+vi = "Bông cải xanh giàu vitamin C và folate."
+en = "Broccoli is rich in vitamin C and folate."
+ja = "ブロッコリーはビタミンCと葉酸が豊富です。"
+
+[[t]]
+vi = "Số liệu cho bông cải sống."
+en = "Figures are for raw florets."
+ja = "数値は生の花蕾のもの。"
+
+[[t]]
+vi = "Cà rốt là nguồn tiền vitamin A (beta-caroten) rất tốt."
+en = "Carrots are a very good source of provitamin A (beta-carotene)."
+ja = "にんじんはプロビタミンA（β-カロテン）のとてもよい供給源です。"
+
+[[t]]
+vi = "Số liệu cho cà rốt sống."
+en = "Figures are for raw carrots."
+ja = "数値は生のにんじんのもの。"
+
+[[t]]
+vi = "Cà chua cho vitamin C và kali với rất ít năng lượng."
+en = "Tomatoes give vitamin C and potassium for very little energy."
+ja = "トマトはごくわずかなエネルギーで、ビタミンCとカリウムがとれます。"
+
+[[t]]
+vi = "Số liệu cho cà chua đỏ chín, trung bình cả năm."
+en = "Figures are for ripe red tomatoes, a year-round average."
+ja = "数値は熟した赤いトマトの年間平均。"
+
+[[t]]
+vi = "Bí đỏ giàu tiền vitamin A và kali, ít năng lượng."
+en = "Pumpkin is rich in provitamin A and potassium, with little energy."
+ja = "かぼちゃはプロビタミンAとカリウムが豊富で、エネルギーは少なめです。"
+
+[[t]]
+vi = "Số liệu cho phần thịt quả sống."
+en = "Figures are for raw flesh."
+ja = "数値は生の果肉のもの。"
+
+[[t]]
+vi = "Mồng tơi giàu vitamin C, canxi, folate và tiền vitamin A."
+en = "Malabar spinach is rich in vitamin C, calcium, folate and provitamin A."
+ja = "つるむらさきはビタミンC、カルシウム、葉酸、プロビタミンAが豊富です。"
+
+[[t]]
+vi = "Số liệu cho lá sống; nguồn không ghi chất xơ cho loại rau này."
+en = "Figures are for raw leaves; the source gives no fibre for this vegetable."
+ja = "数値は生の葉のもの。出典には食物繊維の値がない。"
+
+[[t]]
+vi = "Rau dền rất giàu canxi, sắt và kali so với các loại rau khác."
+en = "Amaranth leaves are very rich in calcium, iron and potassium compared with other greens."
+ja = "ひゆ菜はほかの野菜と比べてカルシウム、鉄、カリウムがとても豊富です。"
+
+[[t]]
+vi = "Số liệu cho lá sống; nguồn không ghi chất xơ. Theo cùng nguồn, rau dền luộc để ráo vẫn giữ gần hết canxi và sắt (209 mg và 2,26 mg trong 100 g)."
+en = "Figures are for raw leaves; the source gives no fibre. In the same source, boiled and drained amaranth keeps nearly all its calcium and iron (209 mg and 2.26 mg in 100 g)."
+ja = "数値は生の葉のもの。出典には食物繊維の値がない。同じ出典では、ゆでて水を切ってもカルシウムと鉄はほぼ残る（100 g中209 mgと2.26 mg）。"
+
+[[t]]
+vi = "Giá đỗ cho vitamin C, folate và một ít đạm với rất ít năng lượng."
+en = "Mung bean sprouts give vitamin C, folate and a little protein for very little energy."
+ja = "もやしはごくわずかなエネルギーで、ビタミンC、葉酸、少量のたんぱく質がとれます。"
+
+[[t]]
+vi = "Số liệu cho giá sống. Theo cùng nguồn, giá luộc để ráo còn 29 µg folate DFE trong 100 g, so với 61 µg khi sống. Giá ăn sống cần rửa thật sạch."
+en = "Figures are for raw sprouts. In the same source, boiled and drained sprouts have 29 µg of folate DFE in 100 g, against 61 µg raw. Wash sprouts very well if you eat them raw."
+ja = "数値は生のもやしのもの。同じ出典では、ゆでて水を切ると100 g中の葉酸は29 µg DFE、生では61 µg。生で食べるときは十分に洗う。"
+
+[[t]]
+vi = "Su hào cho vitamin C và chất xơ, ít năng lượng."
+en = "Kohlrabi gives vitamin C and fibre with little energy."
+ja = "コールラビはビタミンCと食物繊維を含み、エネルギーは少なめです。"
+
+[[t]]
+vi = "Số liệu cho củ sống đã gọt vỏ."
+en = "Figures are for raw peeled kohlrabi."
+ja = "数値は皮をむいた生のコールラビのもの。"
+
+[[t]]
+vi = "Dưa chuột chủ yếu là nước, rất ít năng lượng, hợp để ăn kèm."
+en = "Cucumber is mostly water, with very little energy; good as a side."
+ja = "きゅうりはほとんどが水分でエネルギーがごく少なく、付け合わせに向いています。"
+
+[[t]]
+vi = "Số liệu cho quả sống cả vỏ."
+en = "Figures are for raw cucumber with its skin."
+ja = "数値は皮つきの生のきゅうりのもの。"
+
+[[t]]
+vi = "Đậu cô ve cho chất xơ, vitamin C và folate."
+en = "Green beans give fibre, vitamin C and folate."
+ja = "さやいんげんは食物繊維、ビタミンC、葉酸を含みます。"
+
+[[t]]
+vi = "Số liệu cho quả đậu non còn sống."
+en = "Figures are for raw young pods."
+ja = "数値は生の若いさやのもの。"
+
+[[t]]
+vi = "Bầu chủ yếu là nước, rất ít năng lượng, hợp nấu canh."
+en = "Calabash gourd is mostly water, with very little energy; good in soups."
+ja = "ひょうたん（食用）はほとんどが水分でエネルギーがごく少なく、汁物に向いています。"
+
+[[t]]
+vi = "Tỏi dùng làm gia vị với lượng nhỏ nên góp ít chất dinh dưỡng trong bữa ăn."
+en = "Garlic is used as a seasoning in small amounts, so it adds few nutrients to a meal."
+ja = "にんにくは少量を薬味に使うため、食事の栄養素への寄与はわずかです。"
+
+[[t]]
+vi = "Số liệu cho tép tỏi sống; mỗi bữa thường chỉ dùng vài gam."
+en = "Figures are for raw cloves; a meal usually uses only a few grams."
+ja = "数値は生のにんにくのもの。1食に使うのは通常数グラム。"

@@ -1,0 +1,2651 @@
+# English and Japanese for content/nutrients/all.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Năng lượng là \"nhiên liệu\" cơ thể lấy từ chất bột đường, chất béo và chất đạm trong bữa ăn. Nhu cầu mỗi người khác nhau theo tuổi, giới và mức lao động; ăn thừa lâu ngày gây thừa cân, ăn thiếu gây sụt cân và suy dinh dưỡng."
+en = "Energy is the \"fuel\" the body gets from the carbohydrate, fat and protein in meals. Needs differ by age, sex and level of physical work; eating too much over time leads to overweight, eating too little leads to weight loss and undernutrition."
+ja = "エネルギーは、食事の炭水化物・脂質・たんぱく質から体が得る「燃料」です。必要量は年齢、性別、労働の強さによって異なります。長く食べ過ぎれば過体重に、足りなければ体重減少や低栄養につながります。"
+
+[[t]]
+vi = "Giữ cho tim đập, phổi thở, thân nhiệt ổn định ngay cả khi nằm nghỉ."
+en = "Keeps the heart beating, the lungs breathing and body temperature stable, even at rest."
+ja = "安静時も含め、心臓の拍動、呼吸、体温を保つ。"
+
+[[t]]
+vi = "Cung cấp sức cho lao động, học tập, vận động."
+en = "Provides strength for work, study and exercise."
+ja = "仕事、勉強、運動の力になる。"
+
+[[t]]
+vi = "Giúp trẻ lớn lên và giúp phụ nữ có thai nuôi thai, bà mẹ tạo sữa."
+en = "Helps children grow, supports the baby during pregnancy and helps mothers make milk."
+ja = "子どもの成長、妊娠中の胎児の発育、母乳づくりを支える。"
+
+[[t]]
+vi = "Cơm, bún, phở, bánh mì, ngô, khoai (chất bột đường)."
+en = "Rice, rice noodles, pho, bread, maize, sweet potatoes and other tubers (carbohydrate)."
+ja = "ご飯、ブン、フォー、パン、とうもろこし、いも類（炭水化物）。"
+
+[[t]]
+vi = "Dầu ăn, mỡ, lạc, vừng (chất béo cho nhiều năng lượng nhất trên mỗi gam)."
+en = "Cooking oil, lard, peanuts, sesame (fat gives the most energy per gram)."
+ja = "食用油、ラード、落花生、ごま（脂質は1グラムあたりのエネルギーが最も多い）。"
+
+[[t]]
+vi = "Thịt, cá, trứng, đậu phụ, sữa (chất đạm)."
+en = "Meat, fish, eggs, tofu, milk (protein)."
+ja = "肉、魚、卵、豆腐、牛乳（たんぱく質）。"
+
+[[t]]
+vi = "Sụt cân, mệt mỏi, giảm sức lao động."
+en = "Weight loss, tiredness, reduced ability to work."
+ja = "体重減少、疲労、作業能力の低下。"
+
+[[t]]
+vi = "Ở trẻ em: chậm lớn, suy dinh dưỡng thấp còi."
+en = "In children: slow growth, stunting."
+ja = "子ども：発育の遅れ、低身長を伴う低栄養。"
+
+[[t]]
+vi = "Năng lượng thừa được tích thành mỡ, lâu ngày gây thừa cân, béo phì."
+en = "Extra energy is stored as fat and over time leads to overweight and obesity."
+ja = "余ったエネルギーは脂肪としてたまり、長く続くと過体重や肥満になる。"
+
+[[t]]
+vi = "Thừa cân làm tăng nguy cơ tiểu đường týp 2, tăng huyết áp, bệnh tim mạch."
+en = "Overweight raises the risk of type 2 diabetes, high blood pressure and cardiovascular disease."
+ja = "過体重は2型糖尿病、高血圧、心血管疾患のリスクを高める。"
+
+[[t]]
+vi = "Theo dõi cân nặng và vòng eo là cách đơn giản nhất để biết mình ăn đủ, thiếu hay thừa năng lượng."
+en = "Watching your weight and waist is the simplest way to know whether you eat enough, too little or too much energy."
+ja = "体重と腹囲を見守ることが、エネルギーの過不足を知るいちばん簡単な方法です。"
+
+[[t]]
+vi = "Ưu tiên luộc, hấp, nấu canh; bớt chiên rán để giảm năng lượng từ dầu mỡ."
+en = "Favour boiling, steaming and soups; fry less to cut the energy from fat."
+ja = "ゆでる、蒸す、汁物を中心にし、揚げ物や炒め物を減らして油のエネルギーを抑える。"
+
+[[t]]
+vi = "Đồ uống có đường, trà sữa, nước ngọt cho nhiều năng lượng mà ít chất dinh dưỡng khác."
+en = "Sugary drinks, milk tea and soft drinks give a lot of energy but few other nutrients."
+ja = "砂糖入り飲料、ミルクティー、清涼飲料はエネルギーが多く、ほかの栄養素はわずか。"
+
+[[t]]
+vi = "Trẻ 1–2 tuổi"
+en = "Children aged 1–2"
+ja = "子ども 1～2歳"
+
+[[t]]
+vi = "1.000 kcal (trai); 930 kcal (gái)"
+en = "1,000 kcal (boys); 930 kcal (girls)"
+ja = "1,000 kcal（男児）、930 kcal（女児）"
+
+[[t]]
+vi = "Nam 20–29 tuổi"
+en = "Men aged 20–29"
+ja = "男性 20～29歳"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 2.570 kcal, lao động nặng 2.940 kcal."
+en = "Light activity. Moderate activity 2,570 kcal, heavy activity 2,940 kcal."
+ja = "軽い活動の場合。中くらいの活動は2,570 kcal、重い活動は2,940 kcal。"
+
+[[t]]
+vi = "Nữ 20–29 tuổi"
+en = "Women aged 20–29"
+ja = "女性 20～29歳"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 2.050 kcal, lao động nặng 2.340 kcal."
+en = "Light activity. Moderate activity 2,050 kcal, heavy activity 2,340 kcal."
+ja = "軽い活動の場合。中くらいの活動は2,050 kcal、重い活動は2,340 kcal。"
+
+[[t]]
+vi = "Nam 30–49 tuổi"
+en = "Men aged 30–49"
+ja = "男性 30～49歳"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 2.350 kcal, lao động nặng 2.680 kcal."
+en = "Light activity. Moderate activity 2,350 kcal, heavy activity 2,680 kcal."
+ja = "軽い活動の場合。中くらいの活動は2,350 kcal、重い活動は2,680 kcal。"
+
+[[t]]
+vi = "Nữ 30–49 tuổi"
+en = "Women aged 30–49"
+ja = "女性 30～49歳"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 2.010 kcal, lao động nặng 2.300 kcal."
+en = "Light activity. Moderate activity 2,010 kcal, heavy activity 2,300 kcal."
+ja = "軽い活動の場合。中くらいの活動は2,010 kcal、重い活動は2,300 kcal。"
+
+[[t]]
+vi = "Nam từ 70 tuổi"
+en = "Men aged 70 and over"
+ja = "男性 70歳以上"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 2.190 kcal, lao động nặng 2.520 kcal."
+en = "Light activity. Moderate activity 2,190 kcal, heavy activity 2,520 kcal."
+ja = "軽い活動の場合。中くらいの活動は2,190 kcal、重い活動は2,520 kcal。"
+
+[[t]]
+vi = "Nữ từ 70 tuổi"
+en = "Women aged 70 and over"
+ja = "女性 70歳以上"
+
+[[t]]
+vi = "Lao động nhẹ. Lao động vừa 1.820 kcal, lao động nặng 2.090 kcal."
+en = "Light activity. Moderate activity 1,820 kcal, heavy activity 2,090 kcal."
+ja = "軽い活動の場合。中くらいの活動は1,820 kcal、重い活動は2,090 kcal。"
+
+[[t]]
+vi = "Phụ nữ có thai"
+en = "Pregnant women"
+ja = "妊娠中の女性"
+
+[[t]]
+vi = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi, lần lượt cho 3 tháng đầu, 3 tháng giữa, 3 tháng cuối."
+en = "Added to the needs of women of the same age, for the first, second and third trimester in turn."
+ja = "同年齢の女性の必要量に加える量。順に妊娠初期、中期、後期。"
+
+[[t]]
+vi = "Bà mẹ cho con bú"
+en = "Breastfeeding women"
+ja = "授乳中の女性"
+
+[[t]]
+vi = "Cộng thêm vào nhu cầu của phụ nữ cùng tuổi."
+en = "Added to the needs of women of the same age."
+ja = "同年齢の女性の必要量に加える量。"
+
+[[t]]
+vi = "Chất đạm là nguyên liệu xây dựng cơ bắp, máu, da và men tiêu hóa. Nên ăn cả đạm động vật (thịt, cá, trứng, sữa) và đạm thực vật (đậu, đỗ, đậu phụ)."
+en = "Protein is the raw material for muscle, blood, skin and digestive enzymes. Eat both animal protein (meat, fish, eggs, milk) and plant protein (beans, peas, tofu)."
+ja = "たんぱく質は筋肉、血液、皮膚、消化酵素の材料です。動物性（肉、魚、卵、牛乳）と植物性（豆類、豆腐）の両方をとりましょう。"
+
+[[t]]
+vi = "Xây dựng và sửa chữa cơ, xương, da, tóc, máu."
+en = "Builds and repairs muscle, bone, skin, hair and blood."
+ja = "筋肉、骨、皮膚、髪、血液をつくり、修復する。"
+
+[[t]]
+vi = "Tạo men tiêu hóa, hormone và kháng thể chống nhiễm trùng."
+en = "Makes digestive enzymes, hormones and antibodies against infection."
+ja = "消化酵素、ホルモン、感染を防ぐ抗体をつくる。"
+
+[[t]]
+vi = "Giúp trẻ tăng chiều cao và cân nặng."
+en = "Helps children gain height and weight."
+ja = "子どもの身長と体重の増加を助ける。"
+
+[[t]]
+vi = "Cá, tôm, cua, thịt lợn, thịt gà, thịt bò, trứng."
+en = "Fish, shrimp, crab, pork, chicken, beef, eggs."
+ja = "魚、えび、かに、豚肉、鶏肉、牛肉、卵。"
+
+[[t]]
+vi = "Sữa, sữa chua."
+en = "Milk, yogurt."
+ja = "牛乳、ヨーグルト。"
+
+[[t]]
+vi = "Đậu phụ, đậu nành, đậu xanh, đậu đen, lạc, vừng."
+en = "Tofu, soybeans, mung beans, black beans, peanuts, sesame."
+ja = "豆腐、大豆、緑豆、黒豆、落花生、ごま。"
+
+[[t]]
+vi = "Trẻ chậm lớn, thấp còi, dễ ốm."
+en = "Children grow slowly, are stunted and fall ill easily."
+ja = "子どもの発育が遅れ、低身長になり、病気にかかりやすくなる。"
+
+[[t]]
+vi = "Người lớn teo cơ, mệt mỏi, vết thương lâu lành; người cao tuổi dễ yếu cơ, dễ ngã."
+en = "Adults lose muscle, feel tired and heal slowly; older people become weak and fall more easily."
+ja = "大人は筋肉が減り、疲れやすく、傷が治りにくくなる。高齢者は筋力が落ちて転びやすくなる。"
+
+[[t]]
+vi = "Ăn quá nhiều thịt đỏ và thịt chế biến sẵn kéo theo nhiều chất béo bão hòa và muối."
+en = "Too much red and processed meat brings a lot of saturated fat and salt with it."
+ja = "赤身肉や加工肉の食べ過ぎは、飽和脂肪酸と塩分のとり過ぎも招く。"
+
+[[t]]
+vi = "Người bệnh thận cần theo chỉ định của bác sĩ về lượng đạm."
+en = "People with kidney disease should follow their doctor's advice on protein."
+ja = "腎臓病の人は、たんぱく質の量について医師の指示に従う。"
+
+[[t]]
+vi = "Thay một phần thịt bằng cá và đậu phụ trong tuần: vừa đủ đạm vừa ít mỡ."
+en = "Replace some of the week's meat with fish and tofu: enough protein, less fat."
+ja = "週のうち何回か肉を魚や豆腐に替えると、たんぱく質を保ちながら脂質を減らせる。"
+
+[[t]]
+vi = "Bữa sáng có trứng, sữa hoặc đậu giúp no lâu hơn."
+en = "A breakfast with eggs, milk or beans keeps you full for longer."
+ja = "朝食に卵、牛乳、豆を加えると腹持ちがよい。"
+
+[[t]]
+vi = "Người cao tuổi nên có món giàu đạm trong mỗi bữa chính (cá, trứng, đậu phụ mềm) để giữ cơ."
+en = "Older people should have a protein-rich dish at every main meal (fish, eggs, soft tofu) to keep their muscle."
+ja = "高齢者は筋肉を保つため、毎回の主な食事にたんぱく質の多い料理（魚、卵、やわらかい豆腐）を。"
+
+[[t]]
+vi = "20 g (trai); 19 g (gái)"
+en = "20 g (boys); 19 g (girls)"
+ja = "20 g（男児）、19 g（女児）"
+
+[[t]]
+vi = "Cộng thêm, lần lượt cho 3 tháng đầu, 3 tháng giữa, 3 tháng cuối."
+en = "Added, for the first, second and third trimester in turn."
+ja = "加える量。順に妊娠初期、中期、後期。"
+
+[[t]]
+vi = "+19 g (6 tháng đầu); +13 g (6–12 tháng)"
+en = "+19 g (first 6 months); +13 g (6–12 months)"
+ja = "+19 g（最初の6か月）；+13 g（6～12か月）"
+
+[[t]]
+vi = "Chất béo cho nhiều năng lượng nhất và giúp hấp thu các vitamin A, D, E, K. Người trưởng thành Việt Nam được khuyến nghị lấy 20–25% năng lượng từ chất béo, ưu tiên dầu thực vật và mỡ cá."
+en = "Fat gives the most energy and helps the body absorb vitamins A, D, E and K. Adults in Vietnam are advised to get 20–25% of their energy from fat, with vegetable oils and fish fat first."
+ja = "脂質は最もエネルギーが多く、ビタミンA、D、E、Kの吸収を助けます。ベトナムの成人には、エネルギーの20～25％を脂質からとり、植物油と魚の脂を優先することが勧められています。"
+
+[[t]]
+vi = "Nguồn năng lượng đậm đặc và năng lượng dự trữ."
+en = "A dense source of energy and an energy store."
+ja = "高密度のエネルギー源であり、エネルギーの蓄えにもなる。"
+
+[[t]]
+vi = "Giúp hấp thu vitamin tan trong dầu (A, D, E, K)."
+en = "Helps absorb the fat-soluble vitamins (A, D, E, K)."
+ja = "脂溶性ビタミン（A、D、E、K）の吸収を助ける。"
+
+[[t]]
+vi = "Là thành phần của màng tế bào và não bộ."
+en = "Part of cell membranes and the brain."
+ja = "細胞膜と脳の成分になる。"
+
+[[t]]
+vi = "Dầu đậu nành, dầu lạc, dầu vừng, dầu ô liu."
+en = "Soybean, peanut, sesame and olive oil."
+ja = "大豆油、落花生油、ごま油、オリーブ油。"
+
+[[t]]
+vi = "Lạc, vừng, hạt điều, cá béo (cá thu, cá trích, cá hồi)."
+en = "Peanuts, sesame, cashews, oily fish (mackerel, herring, salmon)."
+ja = "落花生、ごま、カシューナッツ、脂の多い魚（さわら・さば類、にしん、さけ）。"
+
+[[t]]
+vi = "Mỡ lợn, da gà, thịt mỡ, bơ, sữa nguyên kem (nhiều chất béo bão hòa)."
+en = "Lard, chicken skin, fatty meat, butter, whole milk (high in saturated fat)."
+ja = "ラード、鶏皮、脂身、バター、全脂牛乳（飽和脂肪酸が多い）。"
+
+[[t]]
+vi = "Trẻ nhỏ ăn quá ít dầu mỡ dễ thiếu năng lượng và thiếu vitamin tan trong dầu."
+en = "Young children who get too little fat can lack energy and fat-soluble vitamins."
+ja = "脂質が少なすぎる幼児は、エネルギーと脂溶性ビタミンが不足しやすい。"
+
+[[t]]
+vi = "Thừa năng lượng, tăng cân."
+en = "Too much energy, weight gain."
+ja = "エネルギーのとり過ぎ、体重増加。"
+
+[[t]]
+vi = "Ăn nhiều chất béo bão hòa và chất béo chuyển hóa làm tăng nguy cơ bệnh tim mạch."
+en = "A lot of saturated and trans fat raises the risk of cardiovascular disease."
+ja = "飽和脂肪酸とトランス脂肪酸のとり過ぎは心血管疾患のリスクを高める。"
+
+[[t]]
+vi = "Đong dầu bằng thìa khi nấu thay vì rót thẳng từ chai."
+en = "Measure oil with a spoon when cooking instead of pouring from the bottle."
+ja = "調理油は瓶から直接注がず、さじで量る。"
+
+[[t]]
+vi = "Chiên rán nhiều lần bằng một chảo dầu cũ là thói quen nên bỏ."
+en = "Stop frying again and again in the same old oil."
+ja = "古い油で何度も揚げる習慣はやめる。"
+
+[[t]]
+vi = "Trẻ nhỏ nên có thêm một ít dầu ăn hoặc mỡ trong bát bột, bát cháo."
+en = "Add a little oil or fat to a young child's porridge."
+ja = "幼児のおかゆには油脂を少し加える。"
+
+[[t]]
+vi = "33–44 g (trai); 31–41 g (gái)"
+en = "33–44 g (boys); 31–41 g (girls)"
+ja = "33～44 g（男児）、31～41 g（女児）"
+
+[[t]]
+vi = "30–40% năng lượng khẩu phần."
+en = "30–40% of dietary energy."
+ja = "食事エネルギーの30～40％。"
+
+[[t]]
+vi = "20–25% năng lượng khẩu phần."
+en = "20–25% of dietary energy."
+ja = "食事エネルギーの20～25％。"
+
+[[t]]
+vi = "Cộng thêm, lần lượt cho 3 tháng đầu, giữa, cuối. Có thể tới 25–30% năng lượng."
+en = "Added, for the first, second and third trimester in turn. Can go up to 25–30% of energy."
+ja = "加える量。順に妊娠初期、中期、後期。エネルギーの25～30％まで可。"
+
+[[t]]
+vi = "Cộng thêm. Có thể tới 25–30% năng lượng."
+en = "Added. Can go up to 25–30% of energy."
+ja = "加える量。エネルギーの25～30％まで可。"
+
+[[t]]
+vi = "Acid béo bão hòa có nhiều trong mỡ động vật, bơ, dầu dừa, dầu cọ. Ăn nhiều làm tăng cholesterol xấu (LDL), nên giữ dưới 10% năng lượng mỗi ngày."
+en = "Saturated fatty acids are plentiful in animal fat, butter, coconut oil and palm oil. Eating a lot raises \"bad\" (LDL) cholesterol, so keep them under 10% of daily energy."
+ja = "飽和脂肪酸は動物の脂、バター、ココナッツ油、パーム油に多く含まれます。とり過ぎると悪玉（LDL）コレステロールが上がるため、1日のエネルギーの10％未満に抑えましょう。"
+
+[[t]]
+vi = "Là một nguồn năng lượng như các chất béo khác."
+en = "A source of energy like other fats."
+ja = "ほかの脂質と同じくエネルギー源になる。"
+
+[[t]]
+vi = "Mỡ lợn, da gà, thịt ba chỉ, xúc xích, lạp xưởng."
+en = "Lard, chicken skin, pork belly, sausages, Chinese sausage."
+ja = "ラード、鶏皮、豚ばら肉、ソーセージ、腸詰め。"
+
+[[t]]
+vi = "Bơ, phô mai, sữa nguyên kem, kem."
+en = "Butter, cheese, whole milk, cream."
+ja = "バター、チーズ、全脂牛乳、クリーム。"
+
+[[t]]
+vi = "Dầu dừa, dầu cọ, nước cốt dừa, bánh quy, đồ chiên công nghiệp."
+en = "Coconut oil, palm oil, coconut milk, biscuits, industrially fried food."
+ja = "ココナッツ油、パーム油、ココナッツミルク、ビスケット、工業的な揚げ物。"
+
+[[t]]
+vi = "Làm tăng LDL-cholesterol trong máu, góp phần gây xơ vữa động mạch và bệnh mạch vành."
+en = "Raises LDL cholesterol in the blood, which contributes to atherosclerosis and coronary heart disease."
+ja = "血中のLDLコレステロールを上げ、動脈硬化と冠動脈疾患の一因になる。"
+
+[[t]]
+vi = "Lọc bỏ da và mỡ của thịt trước khi nấu."
+en = "Remove skin and fat from meat before cooking."
+ja = "調理の前に肉の皮と脂を取り除く。"
+
+[[t]]
+vi = "Thay một phần mỡ lợn bằng dầu đậu nành, dầu lạc hoặc dầu vừng."
+en = "Replace some lard with soybean, peanut or sesame oil."
+ja = "ラードの一部を大豆油、落花生油、ごま油に替える。"
+
+[[t]]
+vi = "Dùng nước cốt dừa cho món chè, món kho ở mức vừa phải."
+en = "Go easy on coconut milk in sweet soups and braised dishes."
+ja = "チェーや煮込みに使うココナッツミルクはほどほどに。"
+
+[[t]]
+vi = "Người trưởng thành"
+en = "Adults"
+ja = "成人"
+
+[[t]]
+vi = "Không quá 10% năng lượng"
+en = "No more than 10% of energy"
+ja = "エネルギーの10％以下"
+
+[[t]]
+vi = "Người lớn (WHO)"
+en = "Adults (WHO)"
+ja = "成人（WHO）"
+
+[[t]]
+vi = "WHO cũng khuyên chất béo chuyển hóa không quá 1% năng lượng."
+en = "WHO also advises no more than 1% of energy from trans fat."
+ja = "WHOはトランス脂肪酸をエネルギーの1％以下にすることも勧めている。"
+
+[[t]]
+vi = "Omega-3 là nhóm chất béo không no mà cơ thể không tự tạo đủ, phải lấy từ thức ăn. Có hai nguồn: thực vật (ALA trong dầu đậu nành, hạt) và cá biển (EPA, DHA)."
+en = "Omega-3s are unsaturated fats that the body cannot make enough of, so they must come from food. There are two sources: plants (ALA in soybean oil and seeds) and sea fish (EPA, DHA)."
+ja = "オメガ3は体内で十分につくれない不飽和脂肪酸で、食事からとる必要があります。供給源は植物（大豆油や種実のALA）と海の魚（EPA、DHA）の二つです。"
+
+[[t]]
+vi = "Là thành phần của màng tế bào, đặc biệt ở não và võng mạc mắt."
+en = "Part of cell membranes, especially in the brain and the retina."
+ja = "細胞膜の成分で、特に脳と網膜に多い。"
+
+[[t]]
+vi = "Là một phần của chế độ ăn tốt cho tim mạch khi thay cho chất béo bão hòa."
+en = "Part of a heart-healthy diet when they replace saturated fat."
+ja = "飽和脂肪酸の代わりにとれば、心血管によい食事の一部になる。"
+
+[[t]]
+vi = "Cá thu, cá trích, cá nục, cá hồi, cá mòi."
+en = "Mackerel, herring, scad, salmon, sardines."
+ja = "さわら・さば類、にしん、むろあじ、さけ、いわし。"
+
+[[t]]
+vi = "Dầu đậu nành, dầu hạt cải, hạt lanh, hạt óc chó."
+en = "Soybean oil, canola oil, flaxseed, walnuts."
+ja = "大豆油、なたね油、亜麻仁、くるみ。"
+
+[[t]]
+vi = "Thiếu nặng hiếm gặp khi chế độ ăn có dầu thực vật và cá."
+en = "Severe deficiency is rare when the diet includes vegetable oil and fish."
+ja = "植物油と魚を食べていれば、重い欠乏はまれ。"
+
+[[t]]
+vi = "Viên dầu cá liều cao có thể làm tăng nguy cơ chảy máu ở người đang dùng thuốc chống đông; hỏi bác sĩ trước khi dùng."
+en = "High-dose fish oil may raise the risk of bleeding in people on anticoagulants; ask a doctor first."
+ja = "高用量の魚油サプリメントは、抗凝固薬を使う人の出血リスクを高める可能性がある。使う前に医師に相談する。"
+
+[[t]]
+vi = "Ăn cá 2–3 bữa mỗi tuần; cá nục, cá thu kho hoặc hấp đều tốt và rẻ."
+en = "Eat fish at 2–3 meals a week; braised or steamed scad and mackerel are good and cheap."
+ja = "魚は週2～3食。むろあじやさわら・さば類の煮付けや蒸し物は、体によく手頃。"
+
+[[t]]
+vi = "Dầu đậu nành là nguồn ALA sẵn có trong bếp Việt."
+en = "Soybean oil is a source of ALA already in most Vietnamese kitchens."
+ja = "大豆油は、ベトナムの台所にあるALAの身近な供給源。"
+
+[[t]]
+vi = "Trẻ 1–3 tuổi"
+en = "Children aged 1–3"
+ja = "子ども 1～3歳"
+
+[[t]]
+vi = "Acid alpha-linolenic (ALA)."
+en = "Alpha-linolenic acid (ALA)."
+ja = "α-リノレン酸（ALA）。"
+
+[[t]]
+vi = "Acid alpha-linolenic (ALA), các nhóm 20–29, 30–49 và từ 70 tuổi."
+en = "Alpha-linolenic acid (ALA), age groups 20–29, 30–49 and 70 and over."
+ja = "α-リノレン酸（ALA）。20～29歳、30～49歳、70歳以上の各群。"
+
+[[t]]
+vi = "Phụ nữ có thai, bà mẹ cho con bú"
+en = "Pregnant and breastfeeding women"
+ja = "妊娠中・授乳中の女性"
+
+[[t]]
+vi = "Cholesterol là một chất béo cơ thể tự tạo đủ dùng; ngoài ra nó có trong thức ăn nguồn động vật như lòng đỏ trứng, thịt, phô mai. Điều quan trọng hơn cho mỡ máu là hạn chế chất béo bão hòa."
+en = "Cholesterol is a fat the body makes enough of by itself; it is also in animal foods such as egg yolk, meat and cheese. For blood lipids, limiting saturated fat matters more."
+ja = "コレステロールは体内で十分につくられる脂質で、卵黄、肉、チーズなど動物性食品にも含まれます。血中脂質のためには、飽和脂肪酸を控えることのほうが重要です。"
+
+[[t]]
+vi = "Tham gia cấu tạo màng tế bào."
+en = "Part of the structure of cell membranes."
+ja = "細胞膜の構成に加わる。"
+
+[[t]]
+vi = "Là nguyên liệu tạo một số hormone, vitamin D và mật."
+en = "Raw material for some hormones, vitamin D and bile."
+ja = "一部のホルモン、ビタミンD、胆汁の材料になる。"
+
+[[t]]
+vi = "Lòng đỏ trứng, phủ tạng (gan, lòng, óc), tôm, mực."
+en = "Egg yolk, offal (liver, intestines, brain), shrimp, squid."
+ja = "卵黄、内臓（レバー、腸、脳）、えび、いか。"
+
+[[t]]
+vi = "Thịt, phô mai, bơ."
+en = "Meat, cheese, butter."
+ja = "肉、チーズ、バター。"
+
+[[t]]
+vi = "LDL-cholesterol cao trong máu làm đọng mảng bám ở thành động mạch, dẫn tới bệnh mạch vành."
+en = "High LDL cholesterol in the blood builds plaque in artery walls and leads to coronary heart disease."
+ja = "血中LDLコレステロールが高いと動脈の壁にプラークがたまり、冠動脈疾患につながる。"
+
+[[t]]
+vi = "Không cần kiêng hẳn trứng; người có mỡ máu cao nên hỏi bác sĩ về lượng phù hợp."
+en = "No need to give up eggs completely; people with high blood lipids should ask a doctor how much suits them."
+ja = "卵を完全に断つ必要はない。血中脂質が高い人は適量を医師に相談する。"
+
+[[t]]
+vi = "Giảm mỡ động vật, đồ chiên rán và thịt chế biến sẵn có tác dụng lớn hơn với mỡ máu."
+en = "Cutting animal fat, fried food and processed meat does more for blood lipids."
+ja = "動物の脂、揚げ物、加工肉を減らすほうが血中脂質への効果は大きい。"
+
+[[t]]
+vi = "Thử mỡ máu khi đi khám sức khỏe định kỳ theo chỉ định của bác sĩ."
+en = "Have your blood lipids tested at regular health checks as your doctor advises."
+ja = "定期健診の際に、医師の指示に従って血中脂質を調べる。"
+
+[[t]]
+vi = "Chất bột đường là nguồn năng lượng chính trong bữa ăn Việt, từ cơm, bún, phở, khoai. Người trưởng thành nên lấy khoảng 55–65% năng lượng từ nhóm này, ưu tiên ngũ cốc nguyên hạt, khoai củ và đậu."
+en = "Carbohydrate is the main source of energy in Vietnamese meals: rice, noodles, pho, tubers. Adults should get about 55–65% of their energy from it, choosing whole grains, tubers and beans first."
+ja = "炭水化物はご飯、ブン、フォー、いもなど、ベトナムの食事の主なエネルギー源です。成人はエネルギーの約55～65％をここからとり、全粒穀物、いも、豆を優先しましょう。"
+
+[[t]]
+vi = "Nguồn năng lượng chính, đặc biệt cho não và cơ."
+en = "The main source of energy, especially for the brain and muscles."
+ja = "主なエネルギー源。特に脳と筋肉に必要。"
+
+[[t]]
+vi = "Ngũ cốc nguyên hạt, khoai, đậu còn mang theo chất xơ, vitamin nhóm B và khoáng chất."
+en = "Whole grains, tubers and beans also bring fibre, B vitamins and minerals."
+ja = "全粒穀物、いも、豆は食物繊維、ビタミンB群、ミネラルも含む。"
+
+[[t]]
+vi = "Gạo, gạo lứt, bún, phở, miến, bánh mì, ngô."
+en = "Rice, brown rice, rice noodles, pho, glass noodles, bread, maize."
+ja = "米、玄米、ブン、フォー、春雨、パン、とうもろこし。"
+
+[[t]]
+vi = "Khoai lang, khoai sọ, sắn."
+en = "Sweet potatoes, taro, cassava."
+ja = "さつまいも、さといも、キャッサバ。"
+
+[[t]]
+vi = "Đậu xanh, đậu đỏ, đậu đen; trái cây."
+en = "Mung beans, red beans, black beans; fruit."
+ja = "緑豆、小豆、黒豆、果物。"
+
+[[t]]
+vi = "Ăn quá ít chất bột đường làm mệt mỏi, cơ thể phải đốt đạm để lấy năng lượng."
+en = "Too little carbohydrate causes tiredness, and the body burns protein for energy."
+ja = "炭水化物が少なすぎると疲れやすく、体はたんぱく質を燃やしてエネルギーにする。"
+
+[[t]]
+vi = "Ăn quá nhiều cơm trắng, bánh ngọt, đồ uống có đường gây tăng cân và tăng đường huyết."
+en = "Too much white rice, cakes and sugary drinks causes weight gain and raises blood sugar."
+ja = "白米、菓子、砂糖入り飲料のとり過ぎは、体重と血糖値を上げる。"
+
+[[t]]
+vi = "Trộn gạo lứt hoặc khoai lang với cơm trắng vài bữa mỗi tuần."
+en = "Mix brown rice or sweet potato into white rice for a few meals each week."
+ja = "週に何食か、白米に玄米やさつまいもを混ぜる。"
+
+[[t]]
+vi = "Ăn rau trước, cơm sau giúp bữa ăn no lâu và đường huyết lên chậm hơn."
+en = "Eating vegetables first and rice after keeps you full longer and slows the rise in blood sugar."
+ja = "野菜を先に、ご飯を後に食べると、腹持ちがよく血糖値の上昇もゆるやかになる。"
+
+[[t]]
+vi = "Người tiểu đường nên chia đều lượng cơm giữa các bữa theo hướng dẫn của bác sĩ."
+en = "People with diabetes should spread rice evenly over their meals as their doctor advises."
+ja = "糖尿病の人は、医師の指導に従ってご飯の量を各食に均等に分ける。"
+
+[[t]]
+vi = "140–150 g (trai); 135–145 g (gái)"
+en = "140–150 g (boys); 135–145 g (girls)"
+ja = "140～150 g（男児）、135～145 g（女児）"
+
+[[t]]
+vi = "Cộng thêm, lần lượt cho 3 tháng đầu, giữa, cuối."
+en = "Added, for the first, second and third trimester in turn."
+ja = "加える量。順に妊娠初期、中期、後期。"
+
+[[t]]
+vi = "Đường tự do là đường được thêm vào thức ăn, đồ uống, cùng đường có sẵn trong mật ong và nước ép. Nên giữ dưới 10% năng lượng mỗi ngày, tốt hơn nữa là dưới 5%."
+en = "Free sugars are sugars added to food and drinks, plus those naturally in honey and fruit juice. Keep them under 10% of daily energy; under 5% is better still."
+ja = "遊離糖類とは、食品や飲料に加えられた糖と、はちみつや果汁に含まれる糖のことです。1日のエネルギーの10％未満に、できれば5％未満に抑えましょう。"
+
+[[t]]
+vi = "Cho năng lượng nhanh, nhưng không mang theo chất dinh dưỡng khác."
+en = "Gives quick energy but brings no other nutrients."
+ja = "すばやくエネルギーになるが、ほかの栄養素は含まない。"
+
+[[t]]
+vi = "Nước ngọt, trà sữa, cà phê sữa, nước tăng lực."
+en = "Soft drinks, milk tea, coffee with condensed milk, energy drinks."
+ja = "清涼飲料、ミルクティー、練乳入りコーヒー、エナジードリンク。"
+
+[[t]]
+vi = "Bánh kẹo, chè, kem, sữa có đường."
+en = "Sweets, cakes, sweet soups, ice cream, sweetened milk."
+ja = "菓子、チェー、アイスクリーム、加糖乳。"
+
+[[t]]
+vi = "Mật ong, nước ép trái cây, nước mía."
+en = "Honey, fruit juice, sugarcane juice."
+ja = "はちみつ、果汁、さとうきびジュース。"
+
+[[t]]
+vi = "Tăng cân, béo phì và sâu răng."
+en = "Weight gain, obesity and tooth decay."
+ja = "体重増加、肥満、むし歯。"
+
+[[t]]
+vi = "Làm khó kiểm soát đường huyết ở người tiểu đường."
+en = "Makes blood sugar harder to control in people with diabetes."
+ja = "糖尿病の人の血糖管理を難しくする。"
+
+[[t]]
+vi = "Gọi đồ uống ít đường hoặc không đường; giảm dần để quen vị."
+en = "Order drinks with less or no sugar; cut down step by step to get used to the taste."
+ja = "飲み物は砂糖少なめか無糖で。少しずつ減らして味に慣れる。"
+
+[[t]]
+vi = "Ăn trái cây nguyên quả thay cho nước ép."
+en = "Eat whole fruit instead of juice."
+ja = "果汁の代わりに果物をそのまま食べる。"
+
+[[t]]
+vi = "Đọc nhãn: đường có thể mang tên khác như siro ngô, mạch nha, sucrose."
+en = "Read labels: sugar can go by other names, such as corn syrup, malt syrup or sucrose."
+ja = "表示を読む。糖はコーンシロップ、水あめ、ショ糖など別の名前で書かれていることがある。"
+
+[[t]]
+vi = "Mọi người"
+en = "Everyone"
+ja = "すべての人"
+
+[[t]]
+vi = "Dưới 10% năng lượng"
+en = "Under 10% of energy"
+ja = "エネルギーの10％未満"
+
+[[t]]
+vi = "Đường tự do (đơn và đôi). Tốt hơn nữa là dưới 5%."
+en = "Free sugars (mono- and disaccharides). Under 5% is better still."
+ja = "遊離糖類（単糖類と二糖類）。できれば5％未満。"
+
+[[t]]
+vi = "Người lớn ăn 2.000 kcal/ngày (WHO)"
+en = "Adults eating 2,000 kcal/day (WHO)"
+ja = "1日2,000 kcalの成人（WHO）"
+
+[[t]]
+vi = "Khoảng 50 g"
+en = "About 50 g"
+ja = "約50 g"
+
+[[t]]
+vi = "WHO quy đổi mức 10% năng lượng thành khoảng 50 g, tức 12 thìa cà phê."
+en = "WHO converts 10% of energy to about 50 g, or 12 teaspoons."
+ja = "WHOはエネルギーの10％を約50 g、小さじ12杯分と換算している。"
+
+[[t]]
+vi = "Chất xơ là phần của rau, quả, đậu và ngũ cốc mà ruột không tiêu hóa hết. Nó giúp đi ngoài đều, no lâu và có lợi cho mỡ máu, đường huyết."
+en = "Fibre is the part of vegetables, fruit, beans and grains that the gut does not fully digest. It keeps bowels regular, keeps you full and is good for blood lipids and blood sugar."
+ja = "食物繊維は、野菜、果物、豆、穀物のうち腸で完全には消化されない部分です。便通を整え、腹持ちをよくし、血中脂質と血糖によい働きをします。"
+
+[[t]]
+vi = "Giúp nhu động ruột đều, phòng táo bón."
+en = "Keeps bowel movements regular and prevents constipation."
+ja = "腸の動きを整え、便秘を防ぐ。"
+
+[[t]]
+vi = "Làm no lâu, hỗ trợ giữ cân nặng."
+en = "Keeps you full longer and helps you keep a healthy weight."
+ja = "腹持ちをよくし、体重の維持を助ける。"
+
+[[t]]
+vi = "Làm đường huyết lên chậm hơn sau bữa ăn."
+en = "Slows the rise in blood sugar after meals."
+ja = "食後の血糖値の上昇をゆるやかにする。"
+
+[[t]]
+vi = "Rau muống, rau ngót, rau cải, mồng tơi, bắp cải, đậu đũa."
+en = "Water spinach, katuk leaves, mustard greens, Malabar spinach, cabbage, yardlong beans."
+ja = "空芯菜、アマメシバ、からし菜、つるむらさき、キャベツ、ささげ。"
+
+[[t]]
+vi = "Ổi, cam, bưởi, chuối, thanh long."
+en = "Guava, oranges, pomelo, bananas, dragon fruit."
+ja = "グアバ、オレンジ、文旦、バナナ、ドラゴンフルーツ。"
+
+[[t]]
+vi = "Gạo lứt, ngô, khoai lang, đậu đỗ các loại."
+en = "Brown rice, maize, sweet potatoes, beans of all kinds."
+ja = "玄米、とうもろこし、さつまいも、豆類。"
+
+[[t]]
+vi = "Táo bón, trĩ; khẩu phần ít rau quả thường đi kèm thiếu vitamin và khoáng chất."
+en = "Constipation, haemorrhoids; a diet low in vegetables and fruit often also lacks vitamins and minerals."
+ja = "便秘、痔。野菜と果物が少ない食事は、ビタミンやミネラルも不足しがち。"
+
+[[t]]
+vi = "Tăng chất xơ quá nhanh có thể gây đầy bụng; nên tăng dần và uống đủ nước."
+en = "Adding fibre too fast can cause bloating; increase it slowly and drink enough water."
+ja = "急に増やすとおなかが張ることがある。少しずつ増やし、水分を十分にとる。"
+
+[[t]]
+vi = "Mỗi bữa có một đĩa rau hoặc bát canh rau."
+en = "Have a plate of vegetables or a bowl of vegetable soup at every meal."
+ja = "毎食、野菜を一皿か野菜の汁物を一杯。"
+
+[[t]]
+vi = "Ăn cả vỏ với quả có vỏ ăn được (ổi, táo) sau khi rửa sạch."
+en = "Eat edible skins (guava, apple) after washing them well."
+ja = "皮ごと食べられる果物（グアバ、りんご）はよく洗って皮も食べる。"
+
+[[t]]
+vi = "Thay một phần cơm trắng bằng gạo lứt, khoai lang hoặc ngô."
+en = "Replace some white rice with brown rice, sweet potato or maize."
+ja = "白米の一部を玄米、さつまいも、とうもろこしに替える。"
+
+[[t]]
+vi = "Nam 20–29 và 30–49 tuổi"
+en = "Men 20–29 and 30–49"
+ja = "男性 20～29歳、30～49歳"
+
+[[t]]
+vi = "Nữ 20–29 và 30–49 tuổi"
+en = "Women 20–29 and 30–49"
+ja = "女性 20～29歳、30～49歳"
+
+[[t]]
+vi = "Người trưởng thành, mức tối thiểu"
+en = "Adults, minimum level"
+ja = "成人、最低量"
+
+[[t]]
+vi = "Phần lời của cùng cuốn sách nêu mức tối thiểu này; bảng cho mức cao hơn ở trên."
+en = "The text of the same book gives this minimum; its table gives the higher levels above."
+ja = "同じ書籍の本文がこの最低量を示しており、表では上のより多い量を示している。"
+
+[[t]]
+vi = "Từ 10 tuổi trở lên (WHO)"
+en = "10 years and over (WHO)"
+ja = "10歳以上（WHO）"
+
+[[t]]
+vi = "Ít nhất 25 g"
+en = "At least 25 g"
+ja = "25 g以上"
+
+[[t]]
+vi = "Chất xơ tự nhiên trong thức ăn."
+en = "Fibre naturally present in food."
+ja = "食品に自然に含まれる食物繊維。"
+
+[[t]]
+vi = "Vitamin A giúp mắt nhìn trong bóng tối, giữ da và niêm mạc khỏe và chống nhiễm trùng. Có hai dạng: retinol trong gan, trứng, sữa và beta-caroten trong rau quả màu xanh đậm, vàng, cam."
+en = "Vitamin A helps you see in the dark, keeps skin and mucous membranes healthy and fights infection. It has two forms: retinol in liver, eggs and milk, and beta-carotene in dark green, yellow and orange vegetables and fruit."
+ja = "ビタミンAは暗い所で見る力を助け、皮膚と粘膜を健康に保ち、感染を防ぎます。レバー、卵、牛乳に含まれるレチノールと、濃い緑・黄・橙色の野菜や果物に含まれるβ-カロテンの二つの形があります。"
+
+[[t]]
+vi = "Giúp mắt thích nghi với bóng tối."
+en = "Helps the eyes adapt to the dark."
+ja = "目が暗さに慣れるのを助ける。"
+
+[[t]]
+vi = "Giữ da, niêm mạc mắt, đường hô hấp và ruột lành lặn."
+en = "Keeps the skin and the lining of the eyes, airways and gut intact."
+ja = "皮膚と、目・気道・腸の粘膜を健全に保つ。"
+
+[[t]]
+vi = "Hỗ trợ miễn dịch và sự lớn của trẻ."
+en = "Supports immunity and children's growth."
+ja = "免疫と子どもの成長を支える。"
+
+[[t]]
+vi = "Gan gà, gan lợn, lòng đỏ trứng, sữa (vitamin A có sẵn)."
+en = "Chicken and pork liver, egg yolk, milk (preformed vitamin A)."
+ja = "鶏レバー、豚レバー、卵黄、牛乳（そのまま使えるビタミンA）。"
+
+[[t]]
+vi = "Rau ngót, rau muống, rau dền, cải xanh, cà rốt, bí đỏ (beta-caroten)."
+en = "Katuk leaves, water spinach, amaranth, mustard greens, carrots, pumpkin (beta-carotene)."
+ja = "アマメシバ、空芯菜、ひゆ菜、からし菜、にんじん、かぼちゃ（β-カロテン）。"
+
+[[t]]
+vi = "Xoài chín, đu đủ chín, gấc."
+en = "Ripe mango, ripe papaya, gac fruit."
+ja = "熟したマンゴー、熟したパパイヤ、ガック。"
+
+[[t]]
+vi = "Quáng gà (nhìn kém lúc chập tối) là dấu hiệu sớm; nặng có thể gây khô mắt, tổn thương giác mạc và mù."
+en = "Night blindness (poor sight at dusk) is an early sign; severe deficiency can cause dry eyes, corneal damage and blindness."
+ja = "夜盲（夕暮れに見えにくい）が早期のサイン。重くなると目の乾燥、角膜の損傷、失明を起こすことがある。"
+
+[[t]]
+vi = "Trẻ dễ mắc tiêu chảy, nhiễm khuẩn hô hấp."
+en = "Children more easily get diarrhoea and respiratory infections."
+ja = "子どもが下痢や呼吸器感染症にかかりやすくなる。"
+
+[[t]]
+vi = "Uống vitamin A liều cao: đau đầu, buồn nôn, nhìn mờ, tổn thương gan."
+en = "High-dose vitamin A supplements: headache, nausea, blurred vision, liver damage."
+ja = "高用量のビタミンA剤：頭痛、吐き気、かすみ目、肝障害。"
+
+[[t]]
+vi = "Dùng quá mức khi mang thai có thể gây dị tật thai nhi."
+en = "Too much during pregnancy can cause birth defects."
+ja = "妊娠中のとり過ぎは胎児の先天異常を起こすことがある。"
+
+[[t]]
+vi = "Beta-caroten từ rau quả không gây ngộ độc vitamin A."
+en = "Beta-carotene from vegetables and fruit does not cause vitamin A poisoning."
+ja = "野菜や果物のβ-カロテンでビタミンA中毒になることはない。"
+
+[[t]]
+vi = "Vitamin A dạng có sẵn (retinol, từ thuốc bổ và thức ăn động vật): 3.000 µg/ngày cho người lớn, 600 µg/ngày cho trẻ 1–3 tuổi. Đây là mức của Hoa Kỳ (NIH); không áp dụng cho beta-caroten trong rau quả."
+en = "Preformed vitamin A (retinol, from supplements and animal foods): 3,000 µg/day for adults, 600 µg/day for children 1–3. These are United States levels (NIH); they do not apply to beta-carotene in vegetables and fruit."
+ja = "そのまま使えるビタミンA（サプリメントと動物性食品のレチノール）：成人3,000 µg/日、1～3歳の子ども600 µg/日。米国（NIH）の値で、野菜や果物のβ-カロテンには当てはまらない。"
+
+[[t]]
+vi = "Xào rau, bí đỏ, cà rốt với một ít dầu giúp hấp thu beta-caroten tốt hơn."
+en = "Cooking greens, pumpkin and carrots with a little oil helps absorb beta-carotene."
+ja = "青菜、かぼちゃ、にんじんは少量の油で炒めるとβ-カロテンの吸収がよくなる。"
+
+[[t]]
+vi = "Gan rất giàu vitamin A; ăn một bữa nhỏ mỗi tuần là đủ, không cần ăn hằng ngày."
+en = "Liver is very rich in vitamin A; one small serving a week is enough, there is no need to eat it daily."
+ja = "レバーはビタミンAがとても多い。週に1回少量で足り、毎日食べる必要はない。"
+
+[[t]]
+vi = "Phụ nữ có thai không tự uống vitamin A liều cao."
+en = "Pregnant women should not take high-dose vitamin A on their own."
+ja = "妊娠中は自己判断で高用量のビタミンAを飲まない。"
+
+[[t]]
+vi = "400 µg (trai); 350 µg (gái)"
+en = "400 µg (boys); 350 µg (girls)"
+ja = "400 µg（男児）、350 µg（女児）"
+
+[[t]]
+vi = "+0 µg (3 tháng đầu và giữa); +80 µg (3 tháng cuối)"
+en = "+0 µg (first and second trimester); +80 µg (third trimester)"
+ja = "+0 µg（妊娠初期・中期）；+80 µg（妊娠後期）"
+
+[[t]]
+vi = "Vitamin D giúp cơ thể hấp thu canxi để xương và răng chắc. Da tự tạo vitamin D khi gặp nắng; thức ăn giàu vitamin D gồm cá béo, lòng đỏ trứng và sữa bổ sung."
+en = "Vitamin D helps the body absorb calcium for strong bones and teeth. Skin makes vitamin D in sunlight; foods rich in it include oily fish, egg yolk and fortified milk."
+ja = "ビタミンDはカルシウムの吸収を助け、骨と歯を丈夫にします。皮膚は日光に当たるとビタミンDをつくります。多い食品は脂の多い魚、卵黄、強化牛乳です。"
+
+[[t]]
+vi = "Giúp ruột hấp thu canxi và phospho."
+en = "Helps the gut absorb calcium and phosphorus."
+ja = "腸でのカルシウムとリンの吸収を助ける。"
+
+[[t]]
+vi = "Giữ xương chắc, phòng còi xương ở trẻ và loãng xương ở người lớn."
+en = "Keeps bones strong; prevents rickets in children and osteoporosis in adults."
+ja = "骨を丈夫に保ち、子どものくる病と大人の骨粗しょう症を防ぐ。"
+
+[[t]]
+vi = "Cá béo: cá hồi, cá thu, cá trích, cá mòi."
+en = "Oily fish: salmon, mackerel, herring, sardines."
+ja = "脂の多い魚：さけ、さわら・さば類、にしん、いわし。"
+
+[[t]]
+vi = "Lòng đỏ trứng, gan."
+en = "Egg yolk, liver."
+ja = "卵黄、レバー。"
+
+[[t]]
+vi = "Sữa và thực phẩm có bổ sung vitamin D."
+en = "Milk and foods with added vitamin D."
+ja = "ビタミンDを加えた牛乳や食品。"
+
+[[t]]
+vi = "Ánh nắng trên da."
+en = "Sunlight on the skin."
+ja = "皮膚に当たる日光。"
+
+[[t]]
+vi = "Trẻ em: còi xương, chậm mọc răng, chân cong."
+en = "Children: rickets, late teething, bowed legs."
+ja = "子ども：くる病、歯の生え遅れ、足の湾曲。"
+
+[[t]]
+vi = "Người lớn: nhuyễn xương, đau xương, tăng nguy cơ loãng xương."
+en = "Adults: soft bones, bone pain, higher risk of osteoporosis."
+ja = "大人：骨軟化症、骨の痛み、骨粗しょう症リスクの上昇。"
+
+[[t]]
+vi = "Chỉ xảy ra khi uống thuốc liều cao: tăng canxi máu, chán ăn, sụt cân, rối loạn nhịp tim, tổn thương thận."
+en = "Only from high-dose supplements: high blood calcium, poor appetite, weight loss, irregular heartbeat, kidney damage."
+ja = "高用量の製剤を飲んだ場合のみ：高カルシウム血症、食欲不振、体重減少、不整脈、腎障害。"
+
+[[t]]
+vi = "100 µg/ngày (4.000 IU) cho người lớn; 63 µg/ngày (2.500 IU) cho trẻ 1–3 tuổi. Đây là mức của Hoa Kỳ (NIH)."
+en = "100 µg/day (4,000 IU) for adults; 63 µg/day (2,500 IU) for children 1–3. These are United States levels (NIH)."
+ja = "成人100 µg/日（4,000 IU）、1～3歳の子ども63 µg/日（2,500 IU）。米国（NIH）の値。"
+
+[[t]]
+vi = "Cho trẻ chơi ngoài trời mỗi ngày; người cao tuổi nên đi bộ ngoài trời."
+en = "Let children play outdoors every day; older people should walk outdoors."
+ja = "子どもは毎日外遊びを。高齢者は屋外を歩く。"
+
+[[t]]
+vi = "Ăn cá béo 2 lần mỗi tuần."
+en = "Eat oily fish 2 times a week."
+ja = "脂の多い魚を週2回食べる。"
+
+[[t]]
+vi = "Chỉ uống vitamin D liều cao khi bác sĩ chỉ định."
+en = "Take high-dose vitamin D only when a doctor prescribes it."
+ja = "高用量のビタミンDは医師の指示があるときだけ飲む。"
+
+[[t]]
+vi = "Nam, nữ 20–29 tuổi"
+en = "Men and women aged 20–29"
+ja = "男女 20～29歳"
+
+[[t]]
+vi = "Nam, nữ 30–49 tuổi"
+en = "Men and women aged 30–49"
+ja = "男女 30～49歳"
+
+[[t]]
+vi = "Nam, nữ 50–69 tuổi"
+en = "Men and women aged 50–69"
+ja = "男女 50～69歳"
+
+[[t]]
+vi = "Nam, nữ từ 70 tuổi"
+en = "Men and women aged 70 and over"
+ja = "男女 70歳以上"
+
+[[t]]
+vi = "Vitamin E là chất chống oxy hóa tan trong dầu, giúp bảo vệ tế bào. Có nhiều trong dầu thực vật, lạc, vừng, hạt hướng dương và rau lá xanh."
+en = "Vitamin E is a fat-soluble antioxidant that helps protect cells. It is plentiful in vegetable oils, peanuts, sesame, sunflower seeds and leafy greens."
+ja = "ビタミンEは細胞を守る脂溶性の抗酸化物質です。植物油、落花生、ごま、ひまわりの種、緑の葉物野菜に多く含まれます。"
+
+[[t]]
+vi = "Chống oxy hóa, bảo vệ màng tế bào."
+en = "Antioxidant; protects cell membranes."
+ja = "抗酸化作用で細胞膜を守る。"
+
+[[t]]
+vi = "Hỗ trợ miễn dịch."
+en = "Supports immunity."
+ja = "免疫を支える。"
+
+[[t]]
+vi = "Dầu hướng dương, dầu đậu nành, dầu ngô."
+en = "Sunflower, soybean and corn oil."
+ja = "ひまわり油、大豆油、コーン油。"
+
+[[t]]
+vi = "Lạc, vừng, hạt hướng dương, hạnh nhân."
+en = "Peanuts, sesame, sunflower seeds, almonds."
+ja = "落花生、ごま、ひまわりの種、アーモンド。"
+
+[[t]]
+vi = "Rau lá xanh như rau bina, súp lơ xanh."
+en = "Leafy greens such as spinach and broccoli."
+ja = "ほうれんそう、ブロッコリーなどの緑の野菜。"
+
+[[t]]
+vi = "Hiếm gặp; thường chỉ ở người kém hấp thu chất béo."
+en = "Rare; usually only in people who absorb fat poorly."
+ja = "まれ。多くは脂質の吸収が悪い人に限られる。"
+
+[[t]]
+vi = "Viên vitamin E liều cao có thể tăng nguy cơ chảy máu, nhất là ở người dùng thuốc chống đông như warfarin."
+en = "High-dose vitamin E may raise the risk of bleeding, especially with anticoagulants such as warfarin."
+ja = "高用量のビタミンE剤は出血リスクを高める可能性があり、特にワルファリンなどの抗凝固薬を使う人は注意。"
+
+[[t]]
+vi = "1.000 mg/ngày vitamin E dạng thuốc bổ cho người lớn (mức của Hoa Kỳ, NIH)."
+en = "1,000 mg/day of supplemental vitamin E for adults (United States level, NIH)."
+ja = "サプリメントのビタミンEとして成人1,000 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Một nắm nhỏ lạc rang hoặc vừng rắc lên món ăn đã cho thêm vitamin E."
+en = "A small handful of roasted peanuts, or sesame sprinkled on food, adds vitamin E."
+ja = "炒った落花生をひとつかみ、または料理にごまを振るだけでビタミンEが補える。"
+
+[[t]]
+vi = "Người đang dùng thuốc chống đông hỏi bác sĩ trước khi uống vitamin E."
+en = "If you take an anticoagulant, ask a doctor before taking vitamin E."
+ja = "抗凝固薬を使う人は、ビタミンEを飲む前に医師に相談する。"
+
+[[t]]
+vi = "Vitamin K cần cho máu đông bình thường và cho xương. Rau lá xanh đậm là nguồn chính."
+en = "Vitamin K is needed for normal blood clotting and for bones. Dark leafy greens are the main source."
+ja = "ビタミンKは正常な血液凝固と骨に必要です。主な供給源は濃い緑の葉物野菜です。"
+
+[[t]]
+vi = "Giúp tạo các yếu tố đông máu."
+en = "Helps make clotting factors."
+ja = "血液凝固因子をつくるのを助ける。"
+
+[[t]]
+vi = "Tham gia chuyển hóa xương."
+en = "Takes part in bone metabolism."
+ja = "骨の代謝に関わる。"
+
+[[t]]
+vi = "Rau lá xanh đậm: rau cải, rau ngót, rau muống, rau bina, súp lơ xanh."
+en = "Dark leafy greens: mustard greens, katuk leaves, water spinach, spinach, broccoli."
+ja = "濃い緑の野菜：からし菜、アマメシバ、空芯菜、ほうれんそう、ブロッコリー。"
+
+[[t]]
+vi = "Dầu đậu nành."
+en = "Soybean oil."
+ja = "大豆油。"
+
+[[t]]
+vi = "Đậu nành lên men (natto) rất giàu vitamin K2."
+en = "Fermented soybeans (natto) are very rich in vitamin K2."
+ja = "納豆はビタミンK2がとても多い。"
+
+[[t]]
+vi = "Chảy máu kéo dài, dễ bầm tím."
+en = "Prolonged bleeding, easy bruising."
+ja = "出血が止まりにくい、あざができやすい。"
+
+[[t]]
+vi = "Trẻ sơ sinh có nguy cơ xuất huyết do thiếu vitamin K, vì vậy thường được tiêm vitamin K sau sinh."
+en = "Newborns are at risk of vitamin K deficiency bleeding, so they are usually given a vitamin K injection after birth."
+ja = "新生児はビタミンK欠乏性出血の恐れがあるため、通常は出生後にビタミンKの注射を受ける。"
+
+[[t]]
+vi = "Không thấy tác hại từ vitamin K trong thức ăn hay thuốc bổ; Hoa Kỳ không đặt mức tối đa."
+en = "No harm has been seen from vitamin K in food or supplements; the United States sets no upper limit."
+ja = "食品やサプリメントのビタミンKによる害は確認されておらず、米国は上限を定めていない。"
+
+[[t]]
+vi = "Người đang uống warfarin: giữ lượng rau xanh mỗi ngày đều đặn, không đột ngột ăn rất nhiều hay bỏ hẳn, và báo bác sĩ khi đổi chế độ ăn."
+en = "On warfarin: keep your daily amount of greens steady, do not suddenly eat a lot or stop altogether, and tell your doctor when your diet changes."
+ja = "ワルファリンを飲んでいる人は、毎日の青菜の量を一定に保ち、急に大量に食べたりやめたりせず、食事を変えるときは医師に伝える。"
+
+[[t]]
+vi = "Nam, nữ 20–29 và 30–49 tuổi"
+en = "Men and women aged 20–29 and 30–49"
+ja = "男女 20～29歳、30～49歳"
+
+[[t]]
+vi = "Vitamin B1 giúp cơ thể chuyển chất bột đường thành năng lượng và giữ thần kinh khỏe. Gạo xát quá trắng mất nhiều B1; thịt lợn, ngũ cốc nguyên hạt và đậu là nguồn tốt."
+en = "Vitamin B1 helps the body turn carbohydrate into energy and keeps nerves healthy. Heavily polished rice loses much of its B1; pork, whole grains and beans are good sources."
+ja = "ビタミンB1は炭水化物をエネルギーに変え、神経を健康に保ちます。精米しすぎた米はB1の多くを失います。豚肉、全粒穀物、豆がよい供給源です。"
+
+[[t]]
+vi = "Giúp chuyển hóa glucid, chất béo và chất đạm thành năng lượng."
+en = "Helps turn carbohydrate, fat and protein into energy."
+ja = "炭水化物、脂質、たんぱく質をエネルギーに変えるのを助ける。"
+
+[[t]]
+vi = "Cần cho hoạt động của thần kinh và tim."
+en = "Needed for nerves and the heart to work."
+ja = "神経と心臓の働きに必要。"
+
+[[t]]
+vi = "Thịt lợn nạc, cá."
+en = "Lean pork, fish."
+ja = "豚の赤身肉、魚。"
+
+[[t]]
+vi = "Gạo lứt, gạo không xát quá kỹ, ngô."
+en = "Brown rice, lightly polished rice, maize."
+ja = "玄米、精米しすぎない米、とうもろこし。"
+
+[[t]]
+vi = "Đậu xanh, đậu đen, lạc, vừng."
+en = "Mung beans, black beans, peanuts, sesame."
+ja = "緑豆、黒豆、落花生、ごま。"
+
+[[t]]
+vi = "Bệnh tê phù (beriberi): tê bì chân tay, yếu cơ, có thể suy tim."
+en = "Beriberi: numb hands and feet, weak muscles, possibly heart failure."
+ja = "脚気：手足のしびれ、筋力低下、心不全を起こすこともある。"
+
+[[t]]
+vi = "Người nghiện rượu dễ thiếu B1 và có thể bị tổn thương não (hội chứng Wernicke)."
+en = "People with alcohol dependence easily lack B1 and may suffer brain damage (Wernicke syndrome)."
+ja = "アルコール依存の人はB1が不足しやすく、脳の障害（ウェルニッケ脳症）を起こすことがある。"
+
+[[t]]
+vi = "Không thấy tác hại khi ăn nhiều; Hoa Kỳ không đặt mức tối đa."
+en = "No harm seen from high intakes; the United States sets no upper limit."
+ja = "多くとっても害は確認されておらず、米国は上限を定めていない。"
+
+[[t]]
+vi = "Vo gạo nhẹ tay, không vo kỹ nhiều lần để đỡ mất vitamin nhóm B."
+en = "Rinse rice gently, not many times, to keep its B vitamins."
+ja = "米はやさしく、何度も研ぎすぎずに洗い、ビタミンB群を残す。"
+
+[[t]]
+vi = "Trộn gạo lứt hoặc đậu vào cơm vài bữa mỗi tuần."
+en = "Mix brown rice or beans into rice for a few meals each week."
+ja = "週に何食か、ご飯に玄米や豆を混ぜる。"
+
+[[t]]
+vi = "Người uống nhiều rượu bia nên được bác sĩ kiểm tra tình trạng dinh dưỡng."
+en = "People who drink a lot of alcohol should have a doctor check their nutrition."
+ja = "お酒を多く飲む人は、医師に栄養状態を調べてもらう。"
+
+[[t]]
+vi = "Vitamin B2 tham gia tạo năng lượng trong tế bào và giữ da, niêm mạc khỏe. Có nhiều trong sữa, trứng, gan và thịt."
+en = "Vitamin B2 takes part in making energy in cells and keeps skin and mucous membranes healthy. It is plentiful in milk, eggs, liver and meat."
+ja = "ビタミンB2は細胞でのエネルギーづくりに関わり、皮膚と粘膜を健康に保ちます。牛乳、卵、レバー、肉に多く含まれます。"
+
+[[t]]
+vi = "Là thành phần của các coenzym tạo năng lượng."
+en = "Part of coenzymes that make energy."
+ja = "エネルギーをつくる補酵素の成分。"
+
+[[t]]
+vi = "Giúp chuyển hóa các vitamin B khác (niacin, B6)."
+en = "Helps the body use other B vitamins (niacin, B6)."
+ja = "ほかのビタミンB（ナイアシン、B6）の代謝を助ける。"
+
+[[t]]
+vi = "Sữa, sữa chua, trứng."
+en = "Milk, yogurt, eggs."
+ja = "牛乳、ヨーグルト、卵。"
+
+[[t]]
+vi = "Gan, thận (cật), thịt nạc."
+en = "Liver, kidney, lean meat."
+ja = "レバー、腎臓（まめ）、赤身肉。"
+
+[[t]]
+vi = "Rau lá xanh, nấm."
+en = "Leafy greens, mushrooms."
+ja = "緑の葉物野菜、きのこ。"
+
+[[t]]
+vi = "Nứt khóe miệng, viêm môi, lưỡi đỏ, đau họng."
+en = "Cracked corners of the mouth, inflamed lips, red tongue, sore throat."
+ja = "口角の亀裂、唇の炎症、赤い舌、のどの痛み。"
+
+[[t]]
+vi = "Mắt đỏ ngứa, viêm da."
+en = "Red, itchy eyes; inflamed skin."
+ja = "目の充血とかゆみ、皮膚炎。"
+
+[[t]]
+vi = "Một ly sữa hoặc hũ sữa chua mỗi ngày giúp đủ B2."
+en = "A glass of milk or a pot of yogurt a day helps you get enough B2."
+ja = "1日に牛乳一杯かヨーグルト一個でB2を補いやすい。"
+
+[[t]]
+vi = "Vitamin B2 dễ hỏng dưới ánh sáng: cất sữa nơi tối, mát."
+en = "Light destroys vitamin B2: keep milk somewhere dark and cool."
+ja = "ビタミンB2は光に弱い。牛乳は暗く涼しい所に置く。"
+
+[[t]]
+vi = "0,6 mg (trai); 0,5 mg (gái)"
+en = "0.6 mg (boys); 0.5 mg (girls)"
+ja = "0.6 mg（男児）、0.5 mg（女児）"
+
+[[t]]
+vi = "Niacin giúp tế bào tạo năng lượng và giữ da, ruột, thần kinh khỏe. Thịt, cá, lạc và ngũ cốc là nguồn chính."
+en = "Niacin helps cells make energy and keeps the skin, gut and nerves healthy. Meat, fish, peanuts and grains are the main sources."
+ja = "ナイアシンは細胞のエネルギーづくりを助け、皮膚、腸、神経を健康に保ちます。主な供給源は肉、魚、落花生、穀物です。"
+
+[[t]]
+vi = "Là thành phần của các coenzym chuyển hóa năng lượng."
+en = "Part of coenzymes for energy metabolism."
+ja = "エネルギー代謝の補酵素の成分。"
+
+[[t]]
+vi = "Giữ da, đường tiêu hóa và thần kinh hoạt động bình thường."
+en = "Keeps the skin, digestive tract and nerves working normally."
+ja = "皮膚、消化管、神経の正常な働きを保つ。"
+
+[[t]]
+vi = "Thịt gà, thịt lợn, thịt bò, gan."
+en = "Chicken, pork, beef, liver."
+ja = "鶏肉、豚肉、牛肉、レバー。"
+
+[[t]]
+vi = "Cá ngừ, cá thu."
+en = "Tuna, mackerel."
+ja = "まぐろ、さわら・さば類。"
+
+[[t]]
+vi = "Lạc, nấm, gạo lứt."
+en = "Peanuts, mushrooms, brown rice."
+ja = "落花生、きのこ、玄米。"
+
+[[t]]
+vi = "Bệnh pellagra: viêm da vùng hở nắng, lưỡi đỏ, tiêu chảy, rối loạn tâm thần."
+en = "Pellagra: inflamed skin where the sun reaches, red tongue, diarrhoea, mental disturbance."
+ja = "ペラグラ：日光の当たる部分の皮膚炎、赤い舌、下痢、精神症状。"
+
+[[t]]
+vi = "Thuốc bổ niacin liều cao gây bừng đỏ mặt, ngứa; liều rất cao lâu ngày có thể hại gan."
+en = "High-dose niacin supplements cause flushing and itching; very high doses over time can harm the liver."
+ja = "高用量のナイアシン剤は顔のほてりやかゆみを起こす。非常に多い量を長く続けると肝臓を傷めることがある。"
+
+[[t]]
+vi = "Niacin có sẵn trong thức ăn không gây tác hại."
+en = "Niacin naturally in food does no harm."
+ja = "食品に自然に含まれるナイアシンは害にならない。"
+
+[[t]]
+vi = "Niacin từ thuốc bổ và thực phẩm bổ sung: 35 mg/ngày cho người lớn, 10 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "Niacin from supplements and fortified food: 35 mg/day for adults, 10 mg/day for children 1–3 (United States levels, NIH)."
+ja = "サプリメントと強化食品のナイアシン：成人35 mg/日、1～3歳の子ども10 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Bữa ăn có thịt hoặc cá và một ít lạc thường đã đủ niacin."
+en = "A meal with meat or fish and some peanuts usually has enough niacin."
+ja = "肉か魚に落花生を少し添えた食事なら、たいていナイアシンは足りる。"
+
+[[t]]
+vi = "Không tự dùng niacin liều cao để hạ mỡ máu; việc này cần bác sĩ theo dõi."
+en = "Do not take high-dose niacin on your own to lower blood lipids; a doctor must supervise this."
+ja = "血中脂質を下げる目的で高用量のナイアシンを自己判断で使わない。医師の管理が必要。"
+
+[[t]]
+vi = "Nam 20–29, 30–49 và từ 70 tuổi"
+en = "Men aged 20–29, 30–49 and from 70"
+ja = "男性 20～29歳、30～49歳、70歳以上"
+
+[[t]]
+vi = "Nữ 20–29, 30–49 và từ 70 tuổi"
+en = "Women aged 20–29, 30–49 and from 70"
+ja = "女性 20～29歳、30～49歳、70歳以上"
+
+[[t]]
+vi = "Vitamin B5 cần để tạo coenzym A, chất giúp chuyển hóa chất béo và tạo năng lượng. Có trong hầu hết thức ăn nên thiếu rất hiếm."
+en = "Vitamin B5 is needed to make coenzyme A, which helps process fat and make energy. It is in almost all foods, so deficiency is very rare."
+ja = "ビタミンB5は、脂質の代謝とエネルギーづくりを助ける補酵素Aをつくるのに必要です。ほとんどの食品に含まれるため、欠乏はごくまれです。"
+
+[[t]]
+vi = "Tạo coenzym A, tham gia tổng hợp và phân giải chất béo."
+en = "Makes coenzyme A, which builds and breaks down fat."
+ja = "補酵素Aをつくり、脂質の合成と分解に関わる。"
+
+[[t]]
+vi = "Tham gia chuyển hóa năng lượng."
+en = "Takes part in energy metabolism."
+ja = "エネルギー代謝に関わる。"
+
+[[t]]
+vi = "Thịt bò, thịt gà, gan."
+en = "Beef, chicken, liver."
+ja = "牛肉、鶏肉、レバー。"
+
+[[t]]
+vi = "Ngũ cốc nguyên hạt, nấm, một số loại rau."
+en = "Whole grains, mushrooms, some vegetables."
+ja = "全粒穀物、きのこ、一部の野菜。"
+
+[[t]]
+vi = "Hiếm gặp, chỉ khi suy dinh dưỡng nặng: tê, nóng rát bàn tay bàn chân, mệt mỏi, mất ngủ."
+en = "Rare, only in severe undernutrition: numb, burning hands and feet, tiredness, poor sleep."
+ja = "まれで、重い低栄養のときのみ：手足のしびれと灼熱感、疲労、不眠。"
+
+[[t]]
+vi = "Liều thuốc bổ rất cao có thể gây tiêu chảy nhẹ; Hoa Kỳ không đặt mức tối đa."
+en = "Very high supplement doses can cause mild diarrhoea; the United States sets no upper limit."
+ja = "サプリメントの量が非常に多いと軽い下痢を起こすことがある。米国は上限を定めていない。"
+
+[[t]]
+vi = "Bữa ăn đa dạng thịt, cá, ngũ cốc và rau đã đủ B5; không cần thuốc bổ riêng."
+en = "A varied diet of meat, fish, grains and vegetables has enough B5; no separate supplement is needed."
+ja = "肉、魚、穀物、野菜をいろいろ食べればB5は足り、専用のサプリメントは不要。"
+
+[[t]]
+vi = "Nam, nữ 20–29, 30–49 và từ 70 tuổi"
+en = "Men and women aged 20–29, 30–49 and from 70"
+ja = "男女 20～29歳、30～49歳、70歳以上"
+
+[[t]]
+vi = "Vitamin B6 tham gia chuyển hóa chất đạm, tạo máu và chất dẫn truyền thần kinh. Người cao tuổi cần nhiều hơn người trẻ."
+en = "Vitamin B6 takes part in protein metabolism and in making blood and neurotransmitters. Older people need more than younger ones."
+ja = "ビタミンB6はたんぱく質の代謝、血液と神経伝達物質の生成に関わります。高齢者は若い人より多く必要です。"
+
+[[t]]
+vi = "Tham gia chuyển hóa acid amin (chất đạm)."
+en = "Takes part in amino acid (protein) metabolism."
+ja = "アミノ酸（たんぱく質）の代謝に関わる。"
+
+[[t]]
+vi = "Giúp tạo hồng cầu và chất dẫn truyền thần kinh."
+en = "Helps make red blood cells and neurotransmitters."
+ja = "赤血球と神経伝達物質をつくるのを助ける。"
+
+[[t]]
+vi = "Cá, thịt gà, thịt lợn, gan."
+en = "Fish, chicken, pork, liver."
+ja = "魚、鶏肉、豚肉、レバー。"
+
+[[t]]
+vi = "Khoai tây, khoai lang, chuối."
+en = "Potatoes, sweet potatoes, bananas."
+ja = "じゃがいも、さつまいも、バナナ。"
+
+[[t]]
+vi = "Đậu đỗ, lạc."
+en = "Beans, peanuts."
+ja = "豆類、落花生。"
+
+[[t]]
+vi = "Thiếu máu, viêm da, nứt khóe miệng, lưỡi viêm."
+en = "Anaemia, inflamed skin, cracked corners of the mouth, inflamed tongue."
+ja = "貧血、皮膚炎、口角の亀裂、舌の炎症。"
+
+[[t]]
+vi = "Mệt mỏi, dễ cáu, giảm miễn dịch."
+en = "Tiredness, irritability, weaker immunity."
+ja = "疲労、いらいら、免疫力の低下。"
+
+[[t]]
+vi = "Uống B6 liều cao kéo dài có thể gây tổn thương thần kinh: tê bì, mất thăng bằng."
+en = "High-dose B6 over a long time can damage nerves: numbness, loss of balance."
+ja = "高用量のB6を長く飲むと神経障害（しびれ、ふらつき）を起こすことがある。"
+
+[[t]]
+vi = "100 mg/ngày cho người lớn, 30 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "100 mg/day for adults, 30 mg/day for children 1–3 (United States levels, NIH)."
+ja = "成人100 mg/日、1～3歳の子ども30 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Cá, thịt gà và chuối là nguồn B6 dễ tìm hằng ngày."
+en = "Fish, chicken and bananas are easy everyday sources of B6."
+ja = "魚、鶏肉、バナナは毎日とりやすいB6の供給源。"
+
+[[t]]
+vi = "Cẩn thận khi uống nhiều loại thuốc bổ cùng lúc: B6 có thể bị cộng dồn."
+en = "Take care when using several supplements at once: the B6 can add up."
+ja = "複数のサプリメントを同時に飲むとB6が重複することがあるので注意。"
+
+[[t]]
+vi = "Biotin tham gia chuyển hóa chất béo, chất bột đường và chất đạm. Thiếu biotin rất hiếm; điều cần lưu ý là biotin liều cao có thể làm sai kết quả xét nghiệm máu."
+en = "Biotin takes part in the metabolism of fat, carbohydrate and protein. Deficiency is very rare; what matters is that high-dose biotin can make blood tests wrong."
+ja = "ビオチンは脂質、炭水化物、たんぱく質の代謝に関わります。欠乏はごくまれです。注意したいのは、高用量のビオチンが血液検査の結果を狂わせることがある点です。"
+
+[[t]]
+vi = "Là coenzym của nhiều phản ứng chuyển hóa năng lượng."
+en = "A coenzyme in many energy reactions."
+ja = "多くのエネルギー代謝反応の補酵素。"
+
+[[t]]
+vi = "Gan, trứng (đã nấu chín), cá hồi, thịt lợn."
+en = "Liver, eggs (cooked), salmon, pork."
+ja = "レバー、卵（加熱したもの）、さけ、豚肉。"
+
+[[t]]
+vi = "Hạt hướng dương, khoai lang."
+en = "Sunflower seeds, sweet potatoes."
+ja = "ひまわりの種、さつまいも。"
+
+[[t]]
+vi = "Hiếm gặp: tóc mỏng, rụng tóc, móng giòn, phát ban đỏ quanh mắt, mũi, miệng."
+en = "Rare: thinning hair, hair loss, brittle nails, red rash around the eyes, nose and mouth."
+ja = "まれ：髪が薄くなる、抜け毛、もろい爪、目・鼻・口の周りの赤い発疹。"
+
+[[t]]
+vi = "Lòng trắng trứng sống chứa chất cản hấp thu biotin; nấu chín thì hết."
+en = "Raw egg white contains a substance that blocks biotin; cooking removes the problem."
+ja = "生の卵白にはビオチンの吸収を妨げる物質があるが、加熱すればなくなる。"
+
+[[t]]
+vi = "Chưa thấy độc tính; Hoa Kỳ không đặt mức tối đa."
+en = "No toxicity seen; the United States sets no upper limit."
+ja = "毒性は確認されておらず、米国は上限を定めていない。"
+
+[[t]]
+vi = "Thuốc bổ biotin liều cao có thể làm sai kết quả một số xét nghiệm (tuyến giáp, men tim)."
+en = "High-dose biotin supplements can make some tests wrong (thyroid, heart enzymes)."
+ja = "高用量のビオチン剤は一部の検査（甲状腺、心筋マーカー）の結果を狂わせることがある。"
+
+[[t]]
+vi = "Nếu đang uống viên biotin (thường có trong thuốc bổ tóc, móng), hãy báo bác sĩ trước khi xét nghiệm máu."
+en = "If you take biotin (often in hair and nail supplements), tell your doctor before a blood test."
+ja = "ビオチン（髪や爪のサプリメントに多い）を飲んでいるなら、血液検査の前に医師に伝える。"
+
+[[t]]
+vi = "Ăn trứng đã nấu chín, không ăn lòng trắng sống."
+en = "Eat eggs cooked, not raw egg white."
+ja = "卵は加熱して食べ、生の卵白は食べない。"
+
+[[t]]
+vi = "Giá trị của Hoa Kỳ (NIH), Việt Nam chưa có hoặc chưa đối chiếu được"
+en = "United States value (NIH); Vietnam has none or we could not check it yet"
+ja = "米国（NIH）の値。ベトナムの値はないか、まだ確認できていない"
+
+[[t]]
+vi = "Nam, nữ từ 19 tuổi"
+en = "Men and women aged 19 and over"
+ja = "男女 19歳以上"
+
+[[t]]
+vi = "Folat cần cho tạo máu và cho ống thần kinh của thai nhi phát triển bình thường. Phụ nữ có thai cần nhiều hơn, và Bộ Y tế khuyên bổ sung sắt – acid folic theo hướng dẫn của nhân viên y tế."
+en = "Folate is needed to make blood and for the baby's neural tube to develop normally. Pregnant women need more, and the Ministry of Health advises iron and folic acid supplements as directed by health workers."
+ja = "葉酸は血液をつくり、胎児の神経管が正常に育つために必要です。妊婦はより多く必要で、保健省は医療従事者の指導のもとで鉄と葉酸を補うことを勧めています。"
+
+[[t]]
+vi = "Cần cho phân chia tế bào và tạo hồng cầu."
+en = "Needed for cell division and making red blood cells."
+ja = "細胞分裂と赤血球づくりに必要。"
+
+[[t]]
+vi = "Giúp phòng dị tật ống thần kinh ở thai nhi khi người mẹ đủ folat trước và đầu thai kỳ."
+en = "Helps prevent neural tube defects in the baby when the mother has enough folate before and early in pregnancy."
+ja = "妊娠前と妊娠初期に母親の葉酸が足りていれば、胎児の神経管閉鎖障害の予防に役立つ。"
+
+[[t]]
+vi = "Rau lá xanh đậm: rau ngót, rau muống, cải bó xôi, súp lơ xanh."
+en = "Dark leafy greens: katuk leaves, water spinach, spinach, broccoli."
+ja = "濃い緑の野菜：アマメシバ、空芯菜、ほうれんそう、ブロッコリー。"
+
+[[t]]
+vi = "Đậu xanh, đậu đen, đậu nành."
+en = "Mung beans, black beans, soybeans."
+ja = "緑豆、黒豆、大豆。"
+
+[[t]]
+vi = "Gan, trứng, cam, bưởi."
+en = "Liver, eggs, oranges, pomelo."
+ja = "レバー、卵、オレンジ、文旦。"
+
+[[t]]
+vi = "Thiếu máu hồng cầu to: mệt, da xanh."
+en = "Anaemia with large red cells: tiredness, pale skin."
+ja = "大球性貧血：疲労、顔色が悪い。"
+
+[[t]]
+vi = "Thiếu ở người mẹ làm tăng nguy cơ dị tật ống thần kinh của thai."
+en = "Deficiency in the mother raises the risk of neural tube defects in the baby."
+ja = "母親の不足は胎児の神経管閉鎖障害のリスクを高める。"
+
+[[t]]
+vi = "Acid folic liều cao từ thuốc có thể che lấp thiếu vitamin B12, làm chậm phát hiện tổn thương thần kinh."
+en = "High-dose folic acid can hide vitamin B12 deficiency and delay the discovery of nerve damage."
+ja = "高用量の葉酸剤はビタミンB12欠乏を隠し、神経障害の発見を遅らせることがある。"
+
+[[t]]
+vi = "Acid folic từ thuốc bổ và thực phẩm bổ sung: 1.000 µg/ngày cho người lớn, 300 µg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH). Không có mức tối đa cho folat trong thức ăn."
+en = "Folic acid from supplements and fortified food: 1,000 µg/day for adults, 300 µg/day for children 1–3 (United States levels, NIH). There is no upper limit for folate in food."
+ja = "サプリメントと強化食品の葉酸：成人1,000 µg/日、1～3歳の子ども300 µg/日（米国NIHの値）。食品中の葉酸には上限がない。"
+
+[[t]]
+vi = "Phụ nữ định có thai nên đi khám trước khi mang thai để được tư vấn bổ sung acid folic."
+en = "Women planning a pregnancy should see a doctor beforehand for advice on folic acid."
+ja = "妊娠を考えている女性は、妊娠前に受診して葉酸の補い方を相談する。"
+
+[[t]]
+vi = "Rau lá xanh nên nấu vừa chín tới; nấu lâu làm mất folat."
+en = "Cook greens until just done; long cooking destroys folate."
+ja = "青菜はさっと加熱する。長く煮ると葉酸が失われる。"
+
+[[t]]
+vi = "Vitamin B12 cần cho tạo máu và giữ thần kinh khỏe. Chỉ có tự nhiên trong thức ăn nguồn động vật, nên người ăn chay trường và người cao tuổi dễ thiếu."
+en = "Vitamin B12 is needed to make blood and keep nerves healthy. It occurs naturally only in animal foods, so strict vegetarians and older people easily lack it."
+ja = "ビタミンB12は血液をつくり、神経を健康に保つために必要です。自然には動物性食品にしか含まれないため、完全菜食の人と高齢者は不足しがちです。"
+
+[[t]]
+vi = "Cần cho tạo hồng cầu và tổng hợp ADN."
+en = "Needed to make red blood cells and DNA."
+ja = "赤血球とDNAをつくるのに必要。"
+
+[[t]]
+vi = "Giữ lớp vỏ bọc dây thần kinh."
+en = "Maintains the sheath around nerves."
+ja = "神経を包むさやを保つ。"
+
+[[t]]
+vi = "Cá, nghêu, sò, thịt, gan."
+en = "Fish, clams, shellfish, meat, liver."
+ja = "魚、あさり類、貝、肉、レバー。"
+
+[[t]]
+vi = "Trứng, sữa, sữa chua."
+en = "Eggs, milk, yogurt."
+ja = "卵、牛乳、ヨーグルト。"
+
+[[t]]
+vi = "Thực vật không có B12 tự nhiên, trừ thực phẩm được bổ sung."
+en = "Plants have no natural B12, except fortified foods."
+ja = "植物には自然のB12がない（強化食品を除く）。"
+
+[[t]]
+vi = "Thiếu máu, mệt mỏi, da xanh, lưỡi viêm."
+en = "Anaemia, tiredness, pale skin, inflamed tongue."
+ja = "貧血、疲労、顔色の悪さ、舌の炎症。"
+
+[[t]]
+vi = "Tê bì tay chân, giảm trí nhớ; tổn thương thần kinh có thể xảy ra trước khi thiếu máu."
+en = "Numb hands and feet, poor memory; nerve damage can come before anaemia."
+ja = "手足のしびれ、記憶力の低下。神経障害は貧血より先に現れることがある。"
+
+[[t]]
+vi = "Nhóm dễ thiếu: người cao tuổi, người ăn chay trường, người đã mổ dạ dày, người dùng metformin hoặc thuốc giảm acid dạ dày lâu ngày."
+en = "At risk: older people, strict vegetarians, people who have had stomach surgery, and long-term users of metformin or acid-reducing medicines."
+ja = "不足しやすい人：高齢者、完全菜食の人、胃の手術を受けた人、メトホルミンや胃酸を抑える薬を長く使う人。"
+
+[[t]]
+vi = "Độc tính thấp; Hoa Kỳ không đặt mức tối đa."
+en = "Low toxicity; the United States sets no upper limit."
+ja = "毒性は低く、米国は上限を定めていない。"
+
+[[t]]
+vi = "Người ăn chay trường nên hỏi bác sĩ về nguồn B12 bổ sung."
+en = "Strict vegetarians should ask a doctor about a source of B12."
+ja = "完全菜食の人は、B12の補い方を医師に相談する。"
+
+[[t]]
+vi = "Người dùng metformin lâu năm nên hỏi bác sĩ có cần kiểm tra B12 không."
+en = "People who have taken metformin for years should ask a doctor whether to check B12."
+ja = "メトホルミンを長年使う人は、B12の検査が必要か医師に聞く。"
+
+[[t]]
+vi = "Vitamin C giúp lành vết thương, chống oxy hóa và tăng hấp thu sắt từ thực vật. Rau quả tươi như ổi, cam, bưởi, rau cải là nguồn dồi dào."
+en = "Vitamin C helps wounds heal, is an antioxidant and improves absorption of iron from plants. Fresh fruit and vegetables such as guava, oranges, pomelo and mustard greens are rich in it."
+ja = "ビタミンCは傷の治りを助け、抗酸化作用があり、植物の鉄の吸収を高めます。グアバ、オレンジ、文旦、からし菜など新鮮な野菜と果物に豊富です。"
+
+[[t]]
+vi = "Cần để tạo collagen cho da, lợi, mạch máu và vết thương."
+en = "Needed to make collagen for skin, gums, blood vessels and wounds."
+ja = "皮膚、歯ぐき、血管、傷の修復に必要なコラーゲンをつくる。"
+
+[[t]]
+vi = "Giúp hấp thu sắt từ thức ăn thực vật."
+en = "Helps absorb iron from plant foods."
+ja = "植物性食品の鉄の吸収を助ける。"
+
+[[t]]
+vi = "Chống oxy hóa, hỗ trợ miễn dịch."
+en = "Antioxidant; supports immunity."
+ja = "抗酸化作用があり、免疫を支える。"
+
+[[t]]
+vi = "Ổi, bưởi, cam, quýt, đu đủ, xoài, dứa."
+en = "Guava, pomelo, oranges, mandarins, papaya, mango, pineapple."
+ja = "グアバ、文旦、オレンジ、みかん、パパイヤ、マンゴー、パイナップル。"
+
+[[t]]
+vi = "Rau cải, súp lơ xanh, rau ngót, ớt chuông, cà chua."
+en = "Mustard greens, broccoli, katuk leaves, bell peppers, tomatoes."
+ja = "からし菜、ブロッコリー、アマメシバ、パプリカ、トマト。"
+
+[[t]]
+vi = "Mệt mỏi, viêm và chảy máu lợi."
+en = "Tiredness, inflamed and bleeding gums."
+ja = "疲労、歯ぐきの炎症と出血。"
+
+[[t]]
+vi = "Thiếu nặng (bệnh scorbut): chấm xuất huyết dưới da, đau khớp, vết thương lâu lành."
+en = "Severe deficiency (scurvy): bleeding spots under the skin, joint pain, slow healing."
+ja = "重い欠乏（壊血病）：皮下の点状出血、関節痛、傷の治りの遅れ。"
+
+[[t]]
+vi = "Liều thuốc cao có thể gây tiêu chảy, buồn nôn, đau bụng."
+en = "High supplement doses can cause diarrhoea, nausea and stomach pain."
+ja = "高用量の製剤は下痢、吐き気、腹痛を起こすことがある。"
+
+[[t]]
+vi = "2.000 mg/ngày cho người lớn, 400 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "2,000 mg/day for adults, 400 mg/day for children 1–3 (United States levels, NIH)."
+ja = "成人2,000 mg/日、1～3歳の子ども400 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Một quả ổi hoặc vài múi bưởi mỗi ngày đã giúp đủ vitamin C."
+en = "One guava or a few pomelo segments a day goes a long way to enough vitamin C."
+ja = "グアバ一個か文旦を数房、毎日食べればビタミンCを補える。"
+
+[[t]]
+vi = "Vitamin C mất nhiều khi nấu lâu: rau nên nấu chín tới, ăn ngay."
+en = "Long cooking destroys much vitamin C: cook vegetables until just done and eat them straight away."
+ja = "ビタミンCは長く煮ると多く失われる。野菜はさっと加熱してすぐ食べる。"
+
+[[t]]
+vi = "Ăn trái cây sau bữa có rau, đậu giúp hấp thu sắt tốt hơn."
+en = "Fruit after a meal with vegetables and beans helps absorb iron."
+ja = "野菜や豆の食事の後に果物を食べると鉄の吸収がよくなる。"
+
+[[t]]
+vi = "Người hút thuốc lá cần thêm vitamin C (theo NIH, thêm 35 mg/ngày)."
+en = "Smokers need more vitamin C (35 mg/day more, according to NIH)."
+ja = "喫煙者はより多くのビタミンCが必要（NIHによれば1日35 mg多く）。"
+
+[[t]]
+vi = "Canxi là khoáng chất chính của xương và răng, còn cần cho cơ, thần kinh và đông máu. Sữa, tôm cua nhỏ ăn cả vỏ, cá nhỏ ăn cả xương và đậu phụ là nguồn tốt."
+en = "Calcium is the main mineral of bones and teeth, and muscles, nerves and blood clotting need it too. Milk, small shrimp and crab eaten with the shell, small fish eaten with the bones, and tofu are good sources."
+ja = "カルシウムは骨と歯の主なミネラルで、筋肉、神経、血液凝固にも必要です。牛乳、殻ごと食べる小えびやかに、骨ごと食べる小魚、豆腐がよい供給源です。"
+
+[[t]]
+vi = "Tạo và giữ xương, răng chắc khỏe."
+en = "Builds and keeps strong bones and teeth."
+ja = "丈夫な骨と歯をつくり、保つ。"
+
+[[t]]
+vi = "Cần cho co cơ, dẫn truyền thần kinh, đông máu."
+en = "Needed for muscle contraction, nerve signals and blood clotting."
+ja = "筋肉の収縮、神経の伝達、血液凝固に必要。"
+
+[[t]]
+vi = "Sữa, sữa chua, phô mai."
+en = "Milk, yogurt, cheese."
+ja = "牛乳、ヨーグルト、チーズ。"
+
+[[t]]
+vi = "Tôm, tép, cua đồng, cá nhỏ ăn cả xương, cá hộp còn xương."
+en = "Shrimp, small shrimp, rice-field crab, small fish eaten with bones, canned fish with bones."
+ja = "えび、小えび、田がに、骨ごと食べる小魚、骨入りの魚缶詰。"
+
+[[t]]
+vi = "Đậu phụ, vừng, rau cải xanh, súp lơ xanh."
+en = "Tofu, sesame, mustard greens, broccoli."
+ja = "豆腐、ごま、からし菜、ブロッコリー。"
+
+[[t]]
+vi = "Trẻ em: còi xương, chậm lớn."
+en = "Children: rickets, slow growth."
+ja = "子ども：くる病、発育の遅れ。"
+
+[[t]]
+vi = "Người lớn: xương yếu, loãng xương, dễ gãy xương khi ngã."
+en = "Adults: weak bones, osteoporosis, fractures after a fall."
+ja = "大人：骨が弱くなる、骨粗しょう症、転倒による骨折。"
+
+[[t]]
+vi = "Thường do uống viên canxi: táo bón, đầy hơi; canxi máu quá cao gây buồn nôn, mệt, rối loạn nhịp tim."
+en = "Usually from calcium tablets: constipation, bloating; very high blood calcium causes nausea, tiredness and irregular heartbeat."
+ja = "多くはカルシウム剤による：便秘、おなかの張り。血中カルシウムが高すぎると吐き気、疲労、不整脈を起こす。"
+
+[[t]]
+vi = "2.500 mg/ngày cho người 20–49 tuổi, phụ nữ có thai và cho con bú; 2.000 mg/ngày từ 50 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+en = "2,500 mg/day for ages 20–49, pregnancy and breastfeeding; 2,000 mg/day from age 50 (Ministry of Health and National Institute of Nutrition, 2016)."
+ja = "20～49歳、妊娠中、授乳中は2,500 mg/日、50歳以上は2,000 mg/日（保健省・国立栄養研究所、2016年）。"
+
+[[t]]
+vi = "Canh cua, tép rang, cá kho nhừ ăn cả xương là món giàu canxi của bếp Việt."
+en = "Crab soup, toasted small shrimp and fish braised soft enough to eat the bones are calcium-rich Vietnamese dishes."
+ja = "かにのスープ、炒った小えび、骨まで食べられるほど煮込んだ魚は、カルシウムの多いベトナム料理。"
+
+[[t]]
+vi = "Rau bina (cải bó xôi) có nhiều canxi nhưng hấp thu kém; rau cải xanh tốt hơn."
+en = "Spinach has a lot of calcium but it is poorly absorbed; mustard greens are better."
+ja = "ほうれんそうはカルシウムが多いが吸収されにくい。からし菜のほうがよい。"
+
+[[t]]
+vi = "Kết hợp vận động ngoài trời để có vitamin D giúp hấp thu canxi."
+en = "Being active outdoors gives you vitamin D, which helps absorb calcium."
+ja = "屋外で体を動かすとビタミンDが得られ、カルシウムの吸収を助ける。"
+
+[[t]]
+vi = "Nữ 50–69 tuổi"
+en = "Women aged 50–69"
+ja = "女性 50～69歳"
+
+[[t]]
+vi = "Phospho cùng canxi tạo nên xương, răng và có trong mọi tế bào để dự trữ năng lượng. Hầu hết chế độ ăn đã đủ; người bệnh thận lại cần hạn chế."
+en = "Phosphorus builds bones and teeth together with calcium and stores energy in every cell. Most diets have enough; people with kidney disease need to limit it."
+ja = "リンはカルシウムとともに骨と歯をつくり、すべての細胞でエネルギーを蓄えます。ほとんどの食事で足りますが、腎臓病の人は逆に制限が必要です。"
+
+[[t]]
+vi = "Cùng canxi tạo xương và răng."
+en = "Builds bones and teeth together with calcium."
+ja = "カルシウムとともに骨と歯をつくる。"
+
+[[t]]
+vi = "Là thành phần của ADN, màng tế bào và phân tử năng lượng ATP."
+en = "Part of DNA, cell membranes and the energy molecule ATP."
+ja = "DNA、細胞膜、エネルギー分子ATPの成分。"
+
+[[t]]
+vi = "Sữa, thịt, cá, trứng."
+en = "Milk, meat, fish, eggs."
+ja = "牛乳、肉、魚、卵。"
+
+[[t]]
+vi = "Đậu đỗ, ngũ cốc, lạc."
+en = "Beans, grains, peanuts."
+ja = "豆類、穀物、落花生。"
+
+[[t]]
+vi = "Phụ gia phosphat trong thực phẩm chế biến sẵn, nước ngọt có ga."
+en = "Phosphate additives in processed food and fizzy drinks."
+ja = "加工食品や炭酸飲料のリン酸塩添加物。"
+
+[[t]]
+vi = "Hiếm khi do ăn thiếu; thường do bệnh: chán ăn, yếu cơ, đau xương."
+en = "Rarely from diet; usually from illness: poor appetite, weak muscles, bone pain."
+ja = "食事不足によるものはまれで、多くは病気による：食欲不振、筋力低下、骨の痛み。"
+
+[[t]]
+vi = "Người bệnh thận mạn thải phospho kém, phospho máu cao gây hại xương và tim mạch."
+en = "In chronic kidney disease the body removes phosphorus poorly, and high blood phosphorus harms bones, heart and vessels."
+ja = "慢性腎臓病ではリンを十分に排出できず、血中リンが高いと骨と心血管を傷める。"
+
+[[t]]
+vi = "3.000 mg/ngày cho người trưởng thành; 3.500 mg/ngày khi có thai; 4.000 mg/ngày khi cho con bú (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+en = "3,000 mg/day for adults; 3,500 mg/day in pregnancy; 4,000 mg/day when breastfeeding (Ministry of Health and National Institute of Nutrition, 2016)."
+ja = "成人3,000 mg/日、妊娠中3,500 mg/日、授乳中4,000 mg/日（保健省・国立栄養研究所、2016年）。"
+
+[[t]]
+vi = "Người bệnh thận mạn nên hỏi bác sĩ về đồ ăn chế biến sẵn và nước ngọt có ga vì chứa phụ gia phosphat."
+en = "People with chronic kidney disease should ask a doctor about processed food and fizzy drinks, which contain phosphate additives."
+ja = "慢性腎臓病の人は、リン酸塩添加物を含む加工食品や炭酸飲料について医師に相談する。"
+
+[[t]]
+vi = "Magie tham gia hàng trăm phản ứng trong cơ thể, cần cho cơ, thần kinh, nhịp tim và xương. Rau lá xanh, đậu, hạt và ngũ cốc nguyên hạt là nguồn tốt."
+en = "Magnesium takes part in hundreds of reactions in the body and is needed for muscles, nerves, heartbeat and bones. Leafy greens, beans, nuts and whole grains are good sources."
+ja = "マグネシウムは体内の数百の反応に関わり、筋肉、神経、心拍、骨に必要です。緑の葉物野菜、豆、種実、全粒穀物がよい供給源です。"
+
+[[t]]
+vi = "Cần cho co cơ, dẫn truyền thần kinh và nhịp tim đều."
+en = "Needed for muscle contraction, nerve signals and a steady heartbeat."
+ja = "筋肉の収縮、神経の伝達、規則正しい心拍に必要。"
+
+[[t]]
+vi = "Tham gia tạo xương và chuyển hóa năng lượng."
+en = "Takes part in building bone and in energy metabolism."
+ja = "骨づくりとエネルギー代謝に関わる。"
+
+[[t]]
+vi = "Rau lá xanh đậm, rau dền, rau ngót."
+en = "Dark leafy greens, amaranth, katuk leaves."
+ja = "濃い緑の葉物野菜、ひゆ菜、アマメシバ。"
+
+[[t]]
+vi = "Đậu đen, đậu nành, đậu phụ, lạc, vừng, hạt điều."
+en = "Black beans, soybeans, tofu, peanuts, sesame, cashews."
+ja = "黒豆、大豆、豆腐、落花生、ごま、カシューナッツ。"
+
+[[t]]
+vi = "Gạo lứt, ngô, chuối."
+en = "Brown rice, maize, bananas."
+ja = "玄米、とうもろこし、バナナ。"
+
+[[t]]
+vi = "Chán ăn, buồn nôn, mệt, yếu cơ."
+en = "Poor appetite, nausea, tiredness, weak muscles."
+ja = "食欲不振、吐き気、疲労、筋力低下。"
+
+[[t]]
+vi = "Thiếu nặng: tê, chuột rút, co giật, rối loạn nhịp tim."
+en = "Severe deficiency: numbness, cramps, seizures, irregular heartbeat."
+ja = "重い欠乏：しびれ、こむら返り、けいれん、不整脈。"
+
+[[t]]
+vi = "Thuốc hoặc viên magie liều cao gây tiêu chảy, đau bụng; người suy thận dễ bị ngộ độc magie."
+en = "High-dose magnesium medicines or tablets cause diarrhoea and stomach pain; people with kidney failure are easily poisoned by magnesium."
+ja = "高用量のマグネシウム製剤は下痢や腹痛を起こす。腎不全の人はマグネシウム中毒になりやすい。"
+
+[[t]]
+vi = "Magie từ thuốc bổ và thuốc: 350 mg/ngày cho người lớn, 65 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH). Không tính magie trong thức ăn."
+en = "Magnesium from supplements and medicines: 350 mg/day for adults, 65 mg/day for children 1–3 (United States levels, NIH). Magnesium in food is not counted."
+ja = "サプリメントと薬のマグネシウム：成人350 mg/日、1～3歳の子ども65 mg/日（米国NIHの値）。食品中のマグネシウムは含めない。"
+
+[[t]]
+vi = "Thêm một nắm lạc, vừng hoặc đậu vào bữa ăn giúp tăng magie."
+en = "A handful of peanuts, sesame or beans with a meal adds magnesium."
+ja = "食事に落花生、ごま、豆をひとつかみ加えるとマグネシウムが増える。"
+
+[[t]]
+vi = "Người bệnh thận không tự uống viên magie."
+en = "People with kidney disease should not take magnesium tablets on their own."
+ja = "腎臓病の人は自己判断でマグネシウム剤を飲まない。"
+
+[[t]]
+vi = "Không cần thêm so với phụ nữ cùng tuổi."
+en = "Nothing extra needed compared with women of the same age."
+ja = "同年齢の女性と比べて追加は不要。"
+
+[[t]]
+vi = "Natri chủ yếu đến từ muối ăn, nước mắm, bột canh, mì chính và đồ chế biến sẵn. Người Việt thường ăn mặn; ăn ít muối là một cách hiệu quả để phòng tăng huyết áp, đột quỵ."
+en = "Sodium comes mainly from salt, fish sauce, seasoning powder, MSG and processed food. Vietnamese people often eat salty food; eating less salt is an effective way to prevent high blood pressure and stroke."
+ja = "ナトリウムは主に食塩、ヌクマム、粉末スープの素、うま味調味料、加工食品からとられます。ベトナム人の食事は塩辛いことが多く、減塩は高血圧と脳卒中を防ぐ効果的な方法です。"
+
+[[t]]
+vi = "Giữ cân bằng nước và huyết áp."
+en = "Keeps the balance of water and blood pressure."
+ja = "水分バランスと血圧を保つ。"
+
+[[t]]
+vi = "Cần cho dẫn truyền thần kinh và co cơ."
+en = "Needed for nerve signals and muscle contraction."
+ja = "神経の伝達と筋肉の収縮に必要。"
+
+[[t]]
+vi = "Muối, nước mắm, xì dầu, bột canh, hạt nêm, mì chính."
+en = "Salt, fish sauce, soy sauce, seasoning powder, stock granules, MSG."
+ja = "食塩、ヌクマム、しょうゆ、粉末スープの素、顆粒だし、うま味調味料。"
+
+[[t]]
+vi = "Dưa muối, cà muối, mắm, giò chả, xúc xích, mì ăn liền."
+en = "Pickled greens and aubergines, fermented fish pastes, Vietnamese ham, sausages, instant noodles."
+ja = "青菜やなすの漬物、発酵魚介ペースト、ベトナムハム、ソーセージ、即席めん。"
+
+[[t]]
+vi = "Thiếu do ăn uống rất hiếm; thường gặp khi nôn, tiêu chảy nặng hay đổ nhiều mồ hôi."
+en = "Rarely from diet; usually after vomiting, severe diarrhoea or heavy sweating."
+ja = "食事による不足はごくまれで、多くは嘔吐、ひどい下痢、大量の汗のときに起こる。"
+
+[[t]]
+vi = "Ăn mặn lâu ngày gây tăng huyết áp, tăng nguy cơ đột quỵ, bệnh tim và bệnh thận."
+en = "Salty eating over the years raises blood pressure and the risk of stroke, heart disease and kidney disease."
+ja = "塩分の多い食事を長く続けると血圧が上がり、脳卒中、心臓病、腎臓病のリスクが高まる。"
+
+[[t]]
+vi = "Nêm nhạt dần, không chấm thêm nước mắm khi món đã đậm."
+en = "Season a little less each time, and do not dip in more fish sauce when a dish is already salty."
+ja = "少しずつ薄味にし、すでに味の濃い料理にヌクマムを足さない。"
+
+[[t]]
+vi = "Không để lọ muối, bát nước mắm sẵn trên mâm."
+en = "Do not leave salt or fish sauce on the table."
+ja = "食卓に塩やヌクマムを置いたままにしない。"
+
+[[t]]
+vi = "Hạn chế dưa cà muối, mì ăn liền; khi ăn mì bỏ bớt gói gia vị."
+en = "Limit pickles and instant noodles; when you eat instant noodles, use only part of the seasoning."
+ja = "漬物と即席めんを控え、食べるときはスープの素を減らす。"
+
+[[t]]
+vi = "Dùng muối iod hoặc bột canh iod cho đủ iod."
+en = "Use iodised salt or iodised seasoning powder to get enough iodine."
+ja = "ヨウ素添加塩やヨウ素添加の粉末スープの素で、ヨウ素を十分にとる。"
+
+[[t]]
+vi = "Không quá 5 g muối"
+en = "No more than 5 g of salt"
+ja = "食塩5 g以下"
+
+[[t]]
+vi = "Tính cả muối trong nước mắm, xì dầu, bột canh và các gia vị mặn khác."
+en = "Counts the salt in fish sauce, soy sauce, seasoning powder and other salty condiments."
+ja = "ヌクマム、しょうゆ、粉末スープの素など、ほかの塩辛い調味料の塩分も含む。"
+
+[[t]]
+vi = "Dưới 2.000 mg natri (dưới 5 g muối)"
+en = "Under 2,000 mg sodium (under 5 g salt)"
+ja = "ナトリウム2,000 mg未満（食塩5 g未満）"
+
+[[t]]
+vi = "Dưới 5 g muối (2.000 mg natri)"
+en = "Under 5 g salt (2,000 mg sodium)"
+ja = "食塩5 g未満（ナトリウム2,000 mg）"
+
+[[t]]
+vi = "Kali giúp giữ nhịp tim, co cơ và cân bằng tác hại của natri lên huyết áp. Rau, quả, khoai và đậu là nguồn chính."
+en = "Potassium keeps the heartbeat and muscles working and offsets the effect of sodium on blood pressure. Vegetables, fruit, tubers and beans are the main sources."
+ja = "カリウムは心拍と筋肉の収縮を保ち、ナトリウムが血圧に与える影響を打ち消します。主な供給源は野菜、果物、いも、豆です。"
+
+[[t]]
+vi = "Cần cho nhịp tim, co cơ và dẫn truyền thần kinh."
+en = "Needed for the heartbeat, muscle contraction and nerve signals."
+ja = "心拍、筋肉の収縮、神経の伝達に必要。"
+
+[[t]]
+vi = "Giúp hạ bớt tác động làm tăng huyết áp của muối."
+en = "Reduces the effect of salt on blood pressure."
+ja = "塩分が血圧を上げる作用を和らげる。"
+
+[[t]]
+vi = "Chuối, cam, đu đủ, dừa (nước dừa)."
+en = "Bananas, oranges, papaya, coconut (coconut water)."
+ja = "バナナ、オレンジ、パパイヤ、ココナッツ（ココナッツウォーター）。"
+
+[[t]]
+vi = "Khoai tây, khoai lang, rau lá xanh, cà chua."
+en = "Potatoes, sweet potatoes, leafy greens, tomatoes."
+ja = "じゃがいも、さつまいも、緑の葉物野菜、トマト。"
+
+[[t]]
+vi = "Đậu nành, đậu đỗ, cá, thịt, sữa."
+en = "Soybeans, beans, fish, meat, milk."
+ja = "大豆、豆類、魚、肉、牛乳。"
+
+[[t]]
+vi = "Ăn ít kali làm tăng huyết áp và nguy cơ sỏi thận."
+en = "Low potassium raises blood pressure and the risk of kidney stones."
+ja = "カリウムが少ないと血圧と腎結石のリスクが上がる。"
+
+[[t]]
+vi = "Người bệnh thận mạn, người dùng một số thuốc huyết áp hoặc thuốc lợi tiểu giữ kali có thể bị tăng kali máu nguy hiểm."
+en = "People with chronic kidney disease, or on some blood pressure medicines or potassium-sparing diuretics, can develop dangerously high potassium."
+ja = "慢性腎臓病の人、一部の降圧薬やカリウム保持性利尿薬を使う人は、危険な高カリウム血症になることがある。"
+
+[[t]]
+vi = "Ăn rau quả mỗi bữa là cách đơn giản nhất để đủ kali."
+en = "Vegetables and fruit at every meal are the simplest way to get enough potassium."
+ja = "毎食、野菜と果物を食べるのが、カリウムを足りさせるいちばん簡単な方法。"
+
+[[t]]
+vi = "Người bệnh thận hoặc đang dùng thuốc huyết áp hỏi bác sĩ trước khi dùng muối thay thế có kali."
+en = "If you have kidney disease or take blood pressure medicine, ask a doctor before using a potassium salt substitute."
+ja = "腎臓病の人や血圧の薬を飲んでいる人は、カリウム入りの減塩塩を使う前に医師に相談する。"
+
+[[t]]
+vi = "Nam 19–50 tuổi"
+en = "Men aged 19–50"
+ja = "男性 19～50歳"
+
+[[t]]
+vi = "Nữ 19–50 tuổi"
+en = "Women aged 19–50"
+ja = "女性 19～50歳"
+
+[[t]]
+vi = "Mức đủ dùng; mục tiêu trên 3.510 mg/ngày."
+en = "Adequate level; the goal is above 3,510 mg/day."
+ja = "目安量。目標は3,510 mg/日超。"
+
+[[t]]
+vi = "Ít nhất 3.510 mg"
+en = "At least 3,510 mg"
+ja = "3,510 mg以上"
+
+[[t]]
+vi = "Sắt cần để tạo hemoglobin chở oxy trong máu. Phụ nữ tuổi sinh đẻ, phụ nữ có thai và trẻ nhỏ dễ thiếu sắt; nhu cầu phụ thuộc vào mức hấp thu của khẩu phần."
+en = "Iron is needed to make haemoglobin, which carries oxygen in the blood. Women of childbearing age, pregnant women and young children easily lack iron; needs depend on how well the diet is absorbed."
+ja = "鉄は血液で酸素を運ぶヘモグロビンをつくるのに必要です。出産可能年齢の女性、妊婦、幼児は不足しやすく、必要量は食事からの吸収率によって変わります。"
+
+[[t]]
+vi = "Tạo hemoglobin trong hồng cầu để chở oxy."
+en = "Makes haemoglobin in red blood cells to carry oxygen."
+ja = "酸素を運ぶ赤血球のヘモグロビンをつくる。"
+
+[[t]]
+vi = "Cần cho phát triển trí não của trẻ và sức làm việc của người lớn."
+en = "Needed for children's brain development and adults' capacity to work."
+ja = "子どもの脳の発達と、大人の働く力に必要。"
+
+[[t]]
+vi = "Thịt bò, thịt lợn nạc, gan, tiết (sắt dễ hấp thu)."
+en = "Beef, lean pork, liver, blood (easily absorbed iron)."
+ja = "牛肉、豚の赤身肉、レバー、血の加工品（吸収されやすい鉄）。"
+
+[[t]]
+vi = "Cá, trứng, nghêu, sò."
+en = "Fish, eggs, clams, shellfish."
+ja = "魚、卵、あさり類、貝。"
+
+[[t]]
+vi = "Đậu đỗ, rau lá xanh đậm, mộc nhĩ (sắt khó hấp thu hơn)."
+en = "Beans, dark leafy greens, wood ear mushrooms (iron that is harder to absorb)."
+ja = "豆類、濃い緑の葉物野菜、きくらげ（吸収されにくい鉄）。"
+
+[[t]]
+vi = "Thiếu máu: da xanh, mệt, chóng mặt, khó tập trung."
+en = "Anaemia: pale skin, tiredness, dizziness, poor concentration."
+ja = "貧血：顔色の悪さ、疲労、めまい、集中しにくい。"
+
+[[t]]
+vi = "Trẻ chậm phát triển; phụ nữ có thai thiếu máu tăng nguy cơ sinh non, con nhẹ cân."
+en = "Slow development in children; in pregnancy, anaemia raises the risk of preterm birth and low birth weight."
+ja = "子どもの発達の遅れ。妊婦の貧血は早産と低出生体重のリスクを高める。"
+
+[[t]]
+vi = "Uống quá nhiều viên sắt gây đau bụng, táo bón, buồn nôn."
+en = "Too many iron tablets cause stomach pain, constipation and nausea."
+ja = "鉄剤の飲み過ぎは腹痛、便秘、吐き気を起こす。"
+
+[[t]]
+vi = "Trẻ nhỏ uống nhầm viên sắt của người lớn có thể ngộ độc nặng."
+en = "Young children who swallow an adult's iron tablets can be severely poisoned."
+ja = "幼児が大人の鉄剤を誤って飲むと重い中毒になることがある。"
+
+[[t]]
+vi = "45 mg sắt nguyên tố/ngày cho người lớn, 40 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "45 mg of elemental iron/day for adults, 40 mg/day for children 1–3 (United States levels, NIH)."
+ja = "鉄元素として成人45 mg/日、1～3歳の子ども40 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Ăn kèm rau quả giàu vitamin C (ổi, cam, cà chua) với bữa có đậu, rau để hấp thu sắt tốt hơn."
+en = "Eat fruit and vegetables rich in vitamin C (guava, orange, tomato) with beans and greens to absorb iron better."
+ja = "豆や青菜の食事にビタミンCの多い野菜や果物（グアバ、オレンジ、トマト）を添えると鉄の吸収がよくなる。"
+
+[[t]]
+vi = "Một ít thịt hoặc cá trong bữa cũng giúp hấp thu sắt từ rau, đậu."
+en = "A little meat or fish in the meal also helps absorb iron from vegetables and beans."
+ja = "少量の肉や魚も、野菜や豆の鉄の吸収を助ける。"
+
+[[t]]
+vi = "Uống viên canxi và viên sắt cách nhau vài giờ."
+en = "Take calcium and iron tablets a few hours apart."
+ja = "カルシウム剤と鉄剤は数時間あけて飲む。"
+
+[[t]]
+vi = "Cất viên sắt xa tầm tay trẻ em."
+en = "Keep iron tablets out of children's reach."
+ja = "鉄剤は子どもの手の届かない所に置く。"
+
+[[t]]
+vi = "5,4 mg (trai); 5,1 mg (gái)"
+en = "5.4 mg (boys); 5.1 mg (girls)"
+ja = "5.4 mg（男児）、5.1 mg（女児）"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 3,6 mg (trai), 3,5 mg (gái)."
+en = "Diet with 10% absorption. With 15% absorption: 3.6 mg (boys); 3.5 mg (girls)."
+ja = "吸収率10%の食事の場合。吸収率15%では3.6 mg（男児）、3.5 mg（女児）。"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 7,9 mg."
+en = "Diet with 10% absorption. With 15% absorption: 7.9 mg."
+ja = "吸収率10%の食事の場合。吸収率15%では7.9 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 17,4 mg."
+en = "Diet with 10% absorption. With 15% absorption: 17.4 mg."
+ja = "吸収率10%の食事の場合。吸収率15%では17.4 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 7,3 mg."
+en = "Diet with 10% absorption. With 15% absorption: 7.3 mg."
+ja = "吸収率10%の食事の場合。吸収率15%では7.3 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 6,3 mg."
+en = "Diet with 10% absorption. With 15% absorption: 6.3 mg."
+ja = "吸収率10%の食事の場合。吸収率15%では6.3 mg。"
+
+[[t]]
+vi = "Cộng thêm, khẩu phần hấp thu 10% (+10 mg nếu hấp thu 15%). Cần viên sắt theo hướng dẫn của nhân viên y tế."
+en = "Added, diet with 10% absorption (+10 mg at 15% absorption). Iron tablets are needed as directed by health workers."
+ja = "加える量。吸収率10％の食事の場合（15％なら+10 mg）。医療従事者の指導による鉄剤が必要。"
+
+[[t]]
+vi = "Bà mẹ cho con bú, chưa có kinh lại"
+en = "Breastfeeding, periods not yet back"
+ja = "授乳中、月経再開前"
+
+[[t]]
+vi = "Khẩu phần hấp thu 10%. Hấp thu 15%: 8,9 mg."
+en = "Diet with 10% absorption. With 15% absorption: 8.9 mg."
+ja = "吸収率10%の食事の場合。吸収率15%では8.9 mg。"
+
+[[t]]
+vi = "Bà mẹ cho con bú, đã có kinh lại"
+en = "Breastfeeding, periods back"
+ja = "授乳中、月経再開後"
+
+[[t]]
+vi = "Kẽm cần cho miễn dịch, sự lớn của trẻ, vị giác và lành vết thương. Hải sản và thịt cho kẽm dễ hấp thu; khẩu phần nhiều ngũ cốc, ít thịt cá thì hấp thu kém hơn."
+en = "Zinc is needed for immunity, children's growth, taste and wound healing. Seafood and meat give zinc that is easy to absorb; a diet with much grain and little meat or fish is absorbed less well."
+ja = "亜鉛は免疫、子どもの成長、味覚、傷の治癒に必要です。魚介と肉の亜鉛は吸収されやすく、穀物が多く肉や魚が少ない食事では吸収が悪くなります。"
+
+[[t]]
+vi = "Hỗ trợ miễn dịch, giảm nguy cơ nhiễm trùng."
+en = "Supports immunity and lowers the risk of infection."
+ja = "免疫を支え、感染のリスクを下げる。"
+
+[[t]]
+vi = "Cần cho sự lớn và phát triển của trẻ."
+en = "Needed for children to grow and develop."
+ja = "子どもの成長と発達に必要。"
+
+[[t]]
+vi = "Giúp lành vết thương và giữ vị giác."
+en = "Helps wounds heal and keeps the sense of taste."
+ja = "傷の治りを助け、味覚を保つ。"
+
+[[t]]
+vi = "Hàu, sò, hến, tôm, cua."
+en = "Oysters, clams, mussels, shrimp, crab."
+ja = "かき、貝類、しじみ類、えび、かに。"
+
+[[t]]
+vi = "Thịt bò, thịt lợn, gan, trứng."
+en = "Beef, pork, liver, eggs."
+ja = "牛肉、豚肉、レバー、卵。"
+
+[[t]]
+vi = "Đậu đỗ, lạc, vừng, hạt bí."
+en = "Beans, peanuts, sesame, pumpkin seeds."
+ja = "豆類、落花生、ごま、かぼちゃの種。"
+
+[[t]]
+vi = "Trẻ chậm lớn, biếng ăn, hay tiêu chảy, dễ nhiễm trùng."
+en = "Children grow slowly, eat poorly, often have diarrhoea and catch infections easily."
+ja = "子どもの発育の遅れ、食欲不振、下痢を繰り返す、感染しやすい。"
+
+[[t]]
+vi = "Rụng tóc, giảm vị giác, vết thương lâu lành."
+en = "Hair loss, weaker taste, slow healing."
+ja = "抜け毛、味覚の低下、傷の治りの遅れ。"
+
+[[t]]
+vi = "Uống viên kẽm liều cao gây buồn nôn, đau đầu; dùng lâu ngày làm thiếu đồng."
+en = "High-dose zinc causes nausea and headache; long use leads to copper deficiency."
+ja = "高用量の亜鉛剤は吐き気や頭痛を起こし、長く続けると銅が不足する。"
+
+[[t]]
+vi = "40 mg/ngày cho người lớn, 7 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "40 mg/day for adults, 7 mg/day for children 1–3 (United States levels, NIH)."
+ja = "成人40 mg/日、1～3歳の子ども7 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Cháo hàu, canh hến, thịt bò xào là món giàu kẽm."
+en = "Oyster porridge, clam soup and stir-fried beef are rich in zinc."
+ja = "かきのおかゆ、しじみ類のスープ、牛肉炒めは亜鉛が多い。"
+
+[[t]]
+vi = "Cho trẻ ăn dặm đủ thịt, cá, trứng xay nhuyễn để có kẽm."
+en = "Give babies on solids enough finely minced meat, fish and egg for zinc."
+ja = "離乳食では、細かくした肉、魚、卵を十分に与えて亜鉛を補う。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 8,3 mg; hấp thu tốt: 2,4 mg."
+en = "Diet with moderate absorption. Poor absorption: 8.3 mg; good absorption: 2.4 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は8.3 mg、高い食事は2.4 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 20 mg; hấp thu tốt: 6,0 mg."
+en = "Diet with moderate absorption. Poor absorption: 20 mg; good absorption: 6.0 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は20 mg、高い食事は6.0 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 16,0 mg; hấp thu tốt: 4,8 mg."
+en = "Diet with moderate absorption. Poor absorption: 16.0 mg; good absorption: 4.8 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は16.0 mg、高い食事は4.8 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 18 mg; hấp thu tốt: 5,4 mg."
+en = "Diet with moderate absorption. Poor absorption: 18 mg; good absorption: 5.4 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は18 mg、高い食事は5.4 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 14,0 mg; hấp thu tốt: 4,2 mg."
+en = "Diet with moderate absorption. Poor absorption: 14.0 mg; good absorption: 4.2 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は14.0 mg、高い食事は4.2 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa, cả 3 giai đoạn. Hấp thu kém: 20,0 mg; hấp thu tốt: 6,0 mg."
+en = "Diet with moderate absorption, all 3 stages. Poor absorption: 20.0 mg; good absorption: 6.0 mg."
+ja = "吸収率が中程度の食事、3期とも。吸収が悪い場合20.0 mg、よい場合6.0 mg。"
+
+[[t]]
+vi = "Khẩu phần hấp thu vừa. Hấp thu kém: 22,0 mg; hấp thu tốt: 6,6 mg."
+en = "Diet with moderate absorption. Poor absorption: 22.0 mg; good absorption: 6.6 mg."
+ja = "吸収率が中くらいの食事の場合。吸収率が低い食事は22.0 mg、高い食事は6.6 mg。"
+
+[[t]]
+vi = "Iod cần để tuyến giáp tạo hormone điều hòa chuyển hóa và phát triển não của thai nhi, trẻ nhỏ. Dùng muối iod hoặc bột canh iod là cách đơn giản nhất để đủ iod."
+en = "The thyroid needs iodine to make the hormones that control metabolism and the brain development of babies and young children. Iodised salt or seasoning powder is the simplest way to get enough."
+ja = "ヨウ素は、代謝を調節し胎児と幼児の脳を発達させる甲状腺ホルモンをつくるのに必要です。ヨウ素添加塩やヨウ素添加の粉末スープの素を使うのがいちばん簡単な補い方です。"
+
+[[t]]
+vi = "Là thành phần của hormone tuyến giáp."
+en = "Part of thyroid hormones."
+ja = "甲状腺ホルモンの成分。"
+
+[[t]]
+vi = "Cần cho phát triển não và xương của thai nhi và trẻ nhỏ."
+en = "Needed for the brain and bones of babies in the womb and young children."
+ja = "胎児と幼児の脳と骨の発達に必要。"
+
+[[t]]
+vi = "Muối iod, bột canh iod, nước mắm có iod."
+en = "Iodised salt, iodised seasoning powder, iodised fish sauce."
+ja = "ヨウ素添加塩、ヨウ素添加の粉末スープの素、ヨウ素添加ヌクマム。"
+
+[[t]]
+vi = "Rong biển, cá biển, tôm, trứng, sữa."
+en = "Seaweed, sea fish, shrimp, eggs, milk."
+ja = "海藻、海の魚、えび、卵、牛乳。"
+
+[[t]]
+vi = "Bướu cổ, suy giáp."
+en = "Goitre, underactive thyroid."
+ja = "甲状腺腫、甲状腺機能低下症。"
+
+[[t]]
+vi = "Thiếu khi mang thai có thể gây sảy thai, thai chết lưu, trẻ chậm phát triển trí tuệ."
+en = "Deficiency in pregnancy can cause miscarriage, stillbirth and intellectual disability in the child."
+ja = "妊娠中の不足は流産、死産、子どもの知的発達の遅れを起こすことがある。"
+
+[[t]]
+vi = "Quá nhiều iod cũng có thể gây bướu cổ, rối loạn chức năng tuyến giáp, nhất là ở người có bệnh tuyến giáp."
+en = "Too much iodine can also cause goitre and thyroid disorders, especially in people with thyroid disease."
+ja = "ヨウ素のとり過ぎも甲状腺腫や甲状腺機能の異常を起こすことがあり、特に甲状腺の病気がある人は注意。"
+
+[[t]]
+vi = "1.100 µg/ngày cho người trưởng thành, phụ nữ có thai và cho con bú; 250 µg/ngày cho trẻ 1–2 tuổi; 350 µg/ngày cho trẻ 3–5 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+en = "1,100 µg/day for adults, pregnancy and breastfeeding; 250 µg/day for children 1–2; 350 µg/day for children 3–5 (Ministry of Health and National Institute of Nutrition, 2016)."
+ja = "成人、妊娠中、授乳中は1,100 µg/日、1～2歳は250 µg/日、3～5歳は350 µg/日（保健省・国立栄養研究所、2016年）。"
+
+[[t]]
+vi = "Mua muối, bột canh có ghi iod trên bao bì; đậy kín, để nơi khô mát."
+en = "Buy salt and seasoning powder labelled as iodised; keep them closed, dry and cool."
+ja = "包装にヨウ素の表示がある塩や粉末スープの素を買い、密閉して涼しく乾いた所に置く。"
+
+[[t]]
+vi = "Cho muối iod vào cuối khi nấu thay vì rang muối lâu."
+en = "Add iodised salt at the end of cooking instead of roasting it for long."
+ja = "ヨウ素添加塩は長く炒らず、調理の最後に加える。"
+
+[[t]]
+vi = "Giảm muối vẫn đủ iod nếu muối bạn dùng là muối iod."
+en = "You can cut salt and still get enough iodine if the salt you use is iodised."
+ja = "使う塩がヨウ素添加塩なら、減塩してもヨウ素は足りる。"
+
+[[t]]
+vi = "Người trưởng thành 20–69 tuổi"
+en = "Adults 20–69"
+ja = "成人 20～69歳"
+
+[[t]]
+vi = "Từ 70 tuổi"
+en = "70 and over"
+ja = "70歳以上"
+
+[[t]]
+vi = "Selen là thành phần của nhiều enzym chống oxy hóa và tham gia chuyển hóa hormone tuyến giáp. Hải sản, thịt, trứng và ngũ cốc cung cấp selen; thuốc bổ liều cao có thể gây ngộ độc."
+en = "Selenium is part of many antioxidant enzymes and takes part in thyroid hormone metabolism. Seafood, meat, eggs and grains supply it; high-dose supplements can be toxic."
+ja = "セレンは多くの抗酸化酵素の成分で、甲状腺ホルモンの代謝に関わります。魚介、肉、卵、穀物に含まれます。高用量のサプリメントは中毒を起こすことがあります。"
+
+[[t]]
+vi = "Chống oxy hóa, bảo vệ tế bào."
+en = "Antioxidant; protects cells."
+ja = "抗酸化作用で細胞を守る。"
+
+[[t]]
+vi = "Tham gia chuyển hóa hormone tuyến giáp và miễn dịch."
+en = "Takes part in thyroid hormone metabolism and immunity."
+ja = "甲状腺ホルモンの代謝と免疫に関わる。"
+
+[[t]]
+vi = "Cá biển, tôm, cua, thịt, gan, trứng."
+en = "Sea fish, shrimp, crab, meat, liver, eggs."
+ja = "海の魚、えび、かに、肉、レバー、卵。"
+
+[[t]]
+vi = "Ngũ cốc, sữa; hàm lượng trong thực vật phụ thuộc vào đất trồng."
+en = "Grains, milk; the amount in plants depends on the soil."
+ja = "穀物、牛乳。植物中の量は土壌によって変わる。"
+
+[[t]]
+vi = "Hiếm gặp; ở vùng đất nghèo selen có liên quan tới bệnh cơ tim (bệnh Keshan) và bệnh xương khớp."
+en = "Rare; in areas with selenium-poor soil it is linked to heart muscle disease (Keshan disease) and bone and joint disease."
+ja = "まれ。セレンの少ない土地では心筋の病気（克山病）や骨関節の病気との関連がある。"
+
+[[t]]
+vi = "Ngộ độc selen: hơi thở mùi tỏi, vị kim loại, rụng tóc, móng giòn, mệt mỏi."
+en = "Selenium poisoning: garlic breath, metallic taste, hair loss, brittle nails, tiredness."
+ja = "セレン中毒：にんにく臭の息、金属の味、抜け毛、もろい爪、疲労。"
+
+[[t]]
+vi = "Nam 20–29 tuổi 420 µg, 30–49 tuổi 460 µg, từ 70 tuổi 400 µg; nữ 20–29 tuổi 330 µg, 30–49 tuổi 350 µg, từ 70 tuổi 330 µg; phụ nữ có thai và cho con bú 400 µg; trẻ 1–2 tuổi 80 µg (trai), 70 µg (gái) mỗi ngày (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+en = "Men 20–29: 420 µg, 30–49: 460 µg, 70 and over: 400 µg; women 20–29: 330 µg, 30–49: 350 µg, 70 and over: 330 µg; pregnancy and breastfeeding 400 µg; children 1–2: 80 µg (boys), 70 µg (girls) a day (Ministry of Health and National Institute of Nutrition, 2016)."
+ja = "1日あたり、男性20～29歳420 µg、30～49歳460 µg、70歳以上400 µg。女性20～29歳330 µg、30～49歳350 µg、70歳以上330 µg。妊娠中・授乳中400 µg。1～2歳は男児80 µg、女児70 µg（保健省・国立栄養研究所、2016年）。"
+
+[[t]]
+vi = "Bữa ăn có cá, trứng và ngũ cốc thường đã đủ selen; không cần viên selen nếu bác sĩ không chỉ định."
+en = "Meals with fish, eggs and grains usually have enough selenium; no tablets are needed unless a doctor prescribes them."
+ja = "魚、卵、穀物のある食事ならたいていセレンは足りる。医師の指示がなければセレン剤は不要。"
+
+[[t]]
+vi = "Lần lượt cho 3 tháng đầu, giữa, cuối."
+en = "For the first, second and third trimester in turn."
+ja = "順に妊娠初期、中期、後期。"
+
+[[t]]
+vi = "35 µg (6 tháng đầu); 42 µg (6–12 tháng)"
+en = "35 µg (first 6 months); 42 µg (6–12 months)"
+ja = "35 µg（最初の6か月）；42 µg（6～12か月）"
+
+[[t]]
+vi = "Đồng là thành phần của nhiều enzym, cần cho tạo máu, chuyển hóa sắt, mô liên kết và thần kinh. Hải sản có vỏ, gan, hạt và ngũ cốc nguyên hạt là nguồn tốt."
+en = "Copper is part of many enzymes and is needed for blood, iron metabolism, connective tissue and nerves. Shellfish, liver, nuts and whole grains are good sources."
+ja = "銅は多くの酵素の成分で、血液づくり、鉄の代謝、結合組織、神経に必要です。貝や甲殻類、レバー、種実、全粒穀物がよい供給源です。"
+
+[[t]]
+vi = "Giúp chuyển hóa sắt và tạo hồng cầu."
+en = "Helps the body use iron and make red blood cells."
+ja = "鉄の代謝と赤血球づくりを助ける。"
+
+[[t]]
+vi = "Cần cho mô liên kết, xương và thần kinh."
+en = "Needed for connective tissue, bones and nerves."
+ja = "結合組織、骨、神経に必要。"
+
+[[t]]
+vi = "Là thành phần của enzym chống oxy hóa."
+en = "Part of antioxidant enzymes."
+ja = "抗酸化酵素の成分。"
+
+[[t]]
+vi = "Hàu, sò, cua, gan."
+en = "Oysters, clams, crab, liver."
+ja = "かき、貝、かに、レバー。"
+
+[[t]]
+vi = "Lạc, vừng, hạt điều, hạt hướng dương."
+en = "Peanuts, sesame, cashews, sunflower seeds."
+ja = "落花生、ごま、カシューナッツ、ひまわりの種。"
+
+[[t]]
+vi = "Ngũ cốc nguyên hạt, đậu đỗ, ca cao."
+en = "Whole grains, beans, cocoa."
+ja = "全粒穀物、豆類、ココア。"
+
+[[t]]
+vi = "Ít gặp: thiếu máu, giảm bạch cầu, loãng xương, rối loạn thần kinh."
+en = "Uncommon: anaemia, low white blood cells, osteoporosis, nerve problems."
+ja = "まれ：貧血、白血球の減少、骨粗しょう症、神経障害。"
+
+[[t]]
+vi = "Có thể xảy ra khi uống kẽm liều cao lâu ngày."
+en = "Can follow long use of high-dose zinc."
+ja = "高用量の亜鉛を長く飲んだときに起こることがある。"
+
+[[t]]
+vi = "Thừa đồng lâu ngày gây đau bụng, buồn nôn, tổn thương gan; người bệnh Wilson có nguy cơ cao."
+en = "Long-term excess causes stomach pain, nausea and liver damage; people with Wilson disease are at high risk."
+ja = "長期のとり過ぎは腹痛、吐き気、肝障害を起こす。ウィルソン病の人はリスクが高い。"
+
+[[t]]
+vi = "10.000 µg (10 mg)/ngày cho người trưởng thành, phụ nữ có thai và cho con bú; 1.000 µg (1 mg)/ngày cho trẻ 1–2 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
+en = "10,000 µg (10 mg)/day for adults, pregnancy and breastfeeding; 1,000 µg (1 mg)/day for children 1–2 (Ministry of Health and National Institute of Nutrition, 2016)."
+ja = "成人、妊娠中、授乳中は10,000 µg（10 mg）/日、1～2歳は1,000 µg（1 mg）/日（保健省・国立栄養研究所、2016年）。"
+
+[[t]]
+vi = "Chế độ ăn đa dạng có hải sản, hạt và ngũ cốc đã đủ đồng."
+en = "A varied diet with seafood, nuts and grains has enough copper."
+ja = "魚介、種実、穀物のある多様な食事で銅は足りる。"
+
+[[t]]
+vi = "Mangan là vi chất tham gia nhiều enzym chuyển hóa và tạo xương. Ngũ cốc, chè, rau và hạt cung cấp đủ cho hầu hết mọi người."
+en = "Manganese is a trace element in many enzymes for metabolism and bone building. Grains, tea, vegetables and nuts give nearly everyone enough."
+ja = "マンガンは代謝や骨づくりの多くの酵素に関わる微量元素です。穀物、茶、野菜、種実で、ほとんどの人が足りています。"
+
+[[t]]
+vi = "Là thành phần hoặc chất hoạt hóa của nhiều enzym."
+en = "Part of, or activator of, many enzymes."
+ja = "多くの酵素の成分または活性化因子。"
+
+[[t]]
+vi = "Tham gia tạo xương và chuyển hóa chất bột đường, chất béo."
+en = "Takes part in bone building and in carbohydrate and fat metabolism."
+ja = "骨づくりと、炭水化物・脂質の代謝に関わる。"
+
+[[t]]
+vi = "Gạo lứt, ngũ cốc nguyên hạt."
+en = "Brown rice, whole grains."
+ja = "玄米、全粒穀物。"
+
+[[t]]
+vi = "Chè (trà), rau lá xanh."
+en = "Tea, leafy greens."
+ja = "茶、緑の葉物野菜。"
+
+[[t]]
+vi = "Các loại hạt, trai, hến, hàu."
+en = "Nuts, mussels, clams, oysters."
+ja = "種実類、貝類、かき。"
+
+[[t]]
+vi = "Rất hiếm; dấu hiệu chưa được xác định rõ."
+en = "Very rare; signs are not well defined."
+ja = "ごくまれで、症状ははっきり分かっていない。"
+
+[[t]]
+vi = "Ngộ độc chủ yếu do hít bụi mangan (hàn, khai mỏ) hoặc nước giếng nhiễm mangan: run tay, co cứng cơ, rối loạn vận động giống Parkinson."
+en = "Poisoning comes mainly from breathing manganese dust (welding, mining) or from contaminated well water: trembling hands, stiff muscles, movement problems like Parkinson's."
+ja = "中毒は主にマンガン粉じんの吸入（溶接、鉱山）や汚染された井戸水による：手の震え、筋肉のこわばり、パーキンソン病に似た運動障害。"
+
+[[t]]
+vi = "11 mg/ngày cho người lớn, 2 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "11 mg/day for adults, 2 mg/day for children 1–3 (United States levels, NIH)."
+ja = "成人11 mg/日、1～3歳の子ども2 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Nhà dùng nước giếng khoan nên xét nghiệm nước, vì nước có thể nhiễm mangan, sắt."
+en = "Homes with a drilled well should have the water tested, because it may contain manganese and iron."
+ja = "井戸水を使う家庭は、マンガンや鉄が含まれることがあるため水質検査を受ける。"
+
+[[t]]
+vi = "Nam từ 19 tuổi"
+en = "Men aged 19 and over"
+ja = "男性 19歳以上"
+
+[[t]]
+vi = "Nữ từ 19 tuổi"
+en = "Women aged 19 and over"
+ja = "女性 19歳以上"
+
+[[t]]
+vi = "Fluor giúp men răng cứng hơn và giảm sâu răng. Nguồn chính là kem đánh răng có fluor, nước, chè; dùng quá nhiều khi còn nhỏ gây đốm men răng."
+en = "Fluoride hardens tooth enamel and reduces tooth decay. The main sources are fluoride toothpaste, water and tea; too much in early childhood causes spots on the enamel."
+ja = "フッ素は歯のエナメル質を硬くし、むし歯を減らします。主な供給源はフッ素入り歯みがき、水、茶です。幼いころのとり過ぎは歯に斑点を残します。"
+
+[[t]]
+vi = "Làm men răng chắc hơn, giảm sâu răng."
+en = "Makes enamel stronger and reduces tooth decay."
+ja = "エナメル質を強くし、むし歯を減らす。"
+
+[[t]]
+vi = "Kem đánh răng có fluor (bôi lên răng, không phải ăn)."
+en = "Fluoride toothpaste (on the teeth, not to swallow)."
+ja = "フッ素入り歯みがき（歯に塗るもので、飲み込まない）。"
+
+[[t]]
+vi = "Nước uống có fluor, chè (trà), cá biển."
+en = "Fluoridated water, tea, sea fish."
+ja = "フッ素入りの飲み水、茶、海の魚。"
+
+[[t]]
+vi = "Ít fluor làm tăng nguy cơ sâu răng."
+en = "Too little fluoride raises the risk of tooth decay."
+ja = "フッ素が少ないとむし歯のリスクが上がる。"
+
+[[t]]
+vi = "Trẻ dùng quá nhiều fluor lâu ngày khi răng đang hình thành có thể bị nhiễm fluor răng (vệt trắng hoặc nâu trên men răng)."
+en = "Children who get too much for a long time while their teeth are forming can develop dental fluorosis (white or brown streaks on the enamel)."
+ja = "歯がつくられる時期に長くとり過ぎた子どもは、歯のフッ素症（エナメル質の白や茶色の筋）になることがある。"
+
+[[t]]
+vi = "Thừa rất nhiều kéo dài gây nhiễm fluor xương: đau, cứng khớp."
+en = "Very large amounts for a long time cause skeletal fluorosis: pain, stiff joints."
+ja = "非常に多い量が長く続くと骨のフッ素症（痛み、関節のこわばり）を起こす。"
+
+[[t]]
+vi = "10 mg/ngày cho người lớn, 1,3 mg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "10 mg/day for adults, 1.3 mg/day for children 1–3 (United States levels, NIH)."
+ja = "成人10 mg/日、1～3歳の子ども1.3 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Trẻ nhỏ chỉ dùng lượng kem đánh răng rất nhỏ và được người lớn trông để không nuốt."
+en = "Young children should use only a tiny amount of toothpaste, with an adult watching so they do not swallow it."
+ja = "幼児の歯みがきはごく少量にし、飲み込まないよう大人が見守る。"
+
+[[t]]
+vi = "Đánh răng hai lần mỗi ngày với kem có fluor."
+en = "Brush your teeth twice a day with fluoride toothpaste."
+ja = "フッ素入り歯みがきで1日に二回みがく。"
+
+[[t]]
+vi = "Crom là vi chất có trong thịt, ngũ cốc, rau quả và gia vị, được cho là tham gia chuyển hóa đường. Người khỏe mạnh ăn uống bình thường hầu như không thiếu."
+en = "Chromium is a trace element in meat, grains, vegetables, fruit and spices, thought to take part in sugar metabolism. Healthy people who eat normally hardly ever lack it."
+ja = "クロムは肉、穀物、野菜、果物、香辛料に含まれる微量元素で、糖の代謝に関わると考えられています。普通に食べている健康な人が不足することはほぼありません。"
+
+[[t]]
+vi = "Được cho là hỗ trợ tác dụng của insulin trong chuyển hóa đường; bằng chứng còn hạn chế."
+en = "Thought to support insulin in sugar metabolism; the evidence is limited."
+ja = "糖代謝でインスリンの働きを助けると考えられているが、根拠は限られる。"
+
+[[t]]
+vi = "Thịt, ngũ cốc nguyên hạt."
+en = "Meat, whole grains."
+ja = "肉、全粒穀物。"
+
+[[t]]
+vi = "Rau, quả, các loại hạt, gia vị."
+en = "Vegetables, fruit, nuts, spices."
+ja = "野菜、果物、種実、香辛料。"
+
+[[t]]
+vi = "Chưa ghi nhận thiếu crom ở người khỏe mạnh."
+en = "No chromium deficiency has been recorded in healthy people."
+ja = "健康な人のクロム欠乏は報告されていない。"
+
+[[t]]
+vi = "Viên crom đã có báo cáo gây hại gan, thận, hạ đường huyết khi dùng cùng insulin hoặc metformin."
+en = "Chromium tablets have been reported to harm the liver and kidneys, and to cause low blood sugar together with insulin or metformin."
+ja = "クロム剤では肝臓や腎臓の障害、インスリンやメトホルミンとの併用による低血糖が報告されている。"
+
+[[t]]
+vi = "Người tiểu đường không tự dùng viên crom; hỏi bác sĩ vì có thể gây hạ đường huyết khi dùng cùng thuốc."
+en = "People with diabetes should not take chromium on their own; ask a doctor, because with medicines it can cause low blood sugar."
+ja = "糖尿病の人は自己判断でクロム剤を使わず、医師に相談する。薬と併用すると低血糖を起こすことがある。"
+
+[[t]]
+vi = "Nam từ 51 tuổi"
+en = "Men aged 51 and over"
+ja = "男性 51歳以上"
+
+[[t]]
+vi = "Nữ từ 51 tuổi"
+en = "Women aged 51 and over"
+ja = "女性 51歳以上"
+
+[[t]]
+vi = "Molybden là vi chất giúp một số enzym phân giải chất đạm và chất độc. Đậu đỗ, ngũ cốc và gan cung cấp đủ; thiếu do ăn uống chưa được ghi nhận."
+en = "Molybdenum is a trace element that helps some enzymes break down protein and toxins. Beans, grains and liver supply enough; deficiency from diet has not been recorded."
+ja = "モリブデンは、たんぱく質や有害物質を分解する酵素を助ける微量元素です。豆、穀物、レバーで足り、食事による欠乏は報告されていません。"
+
+[[t]]
+vi = "Là đồng yếu tố của các enzym chuyển hóa acid amin chứa lưu huỳnh và purin."
+en = "A cofactor of enzymes that process sulphur amino acids and purines."
+ja = "含硫アミノ酸とプリンを代謝する酵素の補因子。"
+
+[[t]]
+vi = "Đậu đỗ các loại (đậu nành, đậu đen, đậu trắng)."
+en = "Beans of all kinds (soybeans, black beans, white beans)."
+ja = "豆類（大豆、黒豆、白いんげん豆）。"
+
+[[t]]
+vi = "Gan, ngũ cốc nguyên hạt, các loại hạt, sữa, sữa chua, rau lá."
+en = "Liver, whole grains, nuts, milk, yogurt, leafy vegetables."
+ja = "レバー、全粒穀物、種実、牛乳、ヨーグルト、葉物野菜。"
+
+[[t]]
+vi = "Chưa ghi nhận thiếu do ăn uống; chỉ gặp trong một bệnh di truyền hiếm."
+en = "None recorded from diet; seen only in a rare genetic disease."
+ja = "食事による欠乏の報告はなく、まれな遺伝性疾患でのみ見られる。"
+
+[[t]]
+vi = "Hiếm; ở vùng phơi nhiễm rất cao có báo cáo đau khớp, triệu chứng giống gút."
+en = "Rare; joint pain and gout-like symptoms are reported where exposure is very high."
+ja = "まれ。曝露が非常に多い地域で関節痛や痛風に似た症状の報告がある。"
+
+[[t]]
+vi = "2.000 µg/ngày cho người lớn, 300 µg/ngày cho trẻ 1–3 tuổi (mức của Hoa Kỳ, NIH)."
+en = "2,000 µg/day for adults, 300 µg/day for children 1–3 (United States levels, NIH)."
+ja = "成人2,000 µg/日、1～3歳の子ども300 µg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Bữa ăn có đậu đỗ và ngũ cốc là đủ; không cần thuốc bổ riêng."
+en = "Meals with beans and grains are enough; no separate supplement is needed."
+ja = "豆と穀物のある食事で足り、専用のサプリメントは不要。"
+
+[[t]]
+vi = "Cholin cần cho màng tế bào, gan và phát triển não của thai nhi. Trứng, gan, thịt, cá và đậu nành là nguồn tốt; phụ nữ có thai và cho con bú cần nhiều hơn."
+en = "Choline is needed for cell membranes, the liver and the baby's brain development. Eggs, liver, meat, fish and soybeans are good sources; pregnant and breastfeeding women need more."
+ja = "コリンは細胞膜、肝臓、胎児の脳の発達に必要です。卵、レバー、肉、魚、大豆がよい供給源で、妊娠中と授乳中はより多く必要です。"
+
+[[t]]
+vi = "Là thành phần của màng tế bào."
+en = "Part of cell membranes."
+ja = "細胞膜の成分。"
+
+[[t]]
+vi = "Cần cho chức năng gan và tạo chất dẫn truyền thần kinh."
+en = "Needed for the liver to work and to make neurotransmitters."
+ja = "肝臓の働きと神経伝達物質の生成に必要。"
+
+[[t]]
+vi = "Quan trọng cho phát triển não của thai nhi."
+en = "Important for the baby's brain development."
+ja = "胎児の脳の発達に重要。"
+
+[[t]]
+vi = "Trứng, gan bò, gan gà."
+en = "Eggs, beef liver, chicken liver."
+ja = "卵、牛レバー、鶏レバー。"
+
+[[t]]
+vi = "Thịt, cá, sữa."
+en = "Meat, fish, milk."
+ja = "肉、魚、牛乳。"
+
+[[t]]
+vi = "Đậu nành, đậu đỗ, súp lơ, các loại hạt."
+en = "Soybeans, beans, cauliflower, nuts."
+ja = "大豆、豆類、カリフラワー、種実。"
+
+[[t]]
+vi = "Tổn thương cơ, tổn thương gan, gan nhiễm mỡ."
+en = "Muscle damage, liver damage, fatty liver."
+ja = "筋肉の障害、肝障害、脂肪肝。"
+
+[[t]]
+vi = "Liều thuốc bổ rất cao: mùi cơ thể tanh như cá, nôn, vã mồ hôi, tụt huyết áp, hại gan."
+en = "Very high supplement doses: fishy body odour, vomiting, sweating, low blood pressure, liver damage."
+ja = "サプリメントの量が非常に多い場合：魚のような体臭、嘔吐、発汗、低血圧、肝障害。"
+
+[[t]]
+vi = "3.500 mg/ngày cho người lớn, 1.000 mg/ngày cho trẻ 1–8 tuổi (mức của Hoa Kỳ, NIH)."
+en = "3,500 mg/day for adults, 1,000 mg/day for children 1–8 (United States levels, NIH)."
+ja = "成人3,500 mg/日、1～8歳の子ども1,000 mg/日（米国NIHの値）。"
+
+[[t]]
+vi = "Một quả trứng mỗi ngày là nguồn cholin dễ có cho phụ nữ có thai và cho con bú."
+en = "One egg a day is an easy source of choline in pregnancy and breastfeeding."
+ja = "1日に卵一個は、妊娠中と授乳中の手軽なコリン源。"
+
+[[t]]
+vi = "Nước chiếm phần lớn cơ thể, giúp điều hòa thân nhiệt, vận chuyển chất dinh dưỡng và thải chất cặn. Người trưởng thành cần trung bình khoảng 2.500 ml mỗi ngày, lấy từ nước uống và thức ăn."
+en = "Water makes up most of the body; it controls temperature, carries nutrients and removes waste. Adults need about 2,500 ml a day on average, from drinks and food."
+ja = "水は体の大部分を占め、体温を調節し、栄養素を運び、老廃物を出します。成人は飲み物と食べ物を合わせて1日平均約2,500 mlが必要です。"
+
+[[t]]
+vi = "Điều hòa thân nhiệt qua mồ hôi."
+en = "Controls body temperature through sweat."
+ja = "汗で体温を調節する。"
+
+[[t]]
+vi = "Vận chuyển chất dinh dưỡng, thải chất cặn qua nước tiểu."
+en = "Carries nutrients and removes waste in urine."
+ja = "栄養素を運び、老廃物を尿に出す。"
+
+[[t]]
+vi = "Giúp tiêu hóa và phòng táo bón."
+en = "Helps digestion and prevents constipation."
+ja = "消化を助け、便秘を防ぐ。"
+
+[[t]]
+vi = "Nước lọc, nước đun sôi để nguội."
+en = "Filtered water, boiled and cooled water."
+ja = "ろ過水、湯冷まし。"
+
+[[t]]
+vi = "Canh, súp, sữa, trái cây và rau nhiều nước."
+en = "Soups, milk, juicy fruit and vegetables."
+ja = "汁物、スープ、牛乳、水分の多い果物と野菜。"
+
+[[t]]
+vi = "Khát, khô miệng, nước tiểu sẫm màu, mệt, chóng mặt, táo bón."
+en = "Thirst, dry mouth, dark urine, tiredness, dizziness, constipation."
+ja = "のどの渇き、口の乾き、濃い色の尿、疲労、めまい、便秘。"
+
+[[t]]
+vi = "Trẻ nhỏ và người cao tuổi dễ mất nước khi trời nóng, sốt hoặc tiêu chảy."
+en = "Young children and older people dehydrate easily in hot weather, fever or diarrhoea."
+ja = "幼児と高齢者は、暑いとき、発熱や下痢のときに脱水になりやすい。"
+
+[[t]]
+vi = "Người suy tim, suy thận cần uống theo lượng bác sĩ dặn."
+en = "People with heart or kidney failure should drink the amount their doctor sets."
+ja = "心不全や腎不全の人は、医師に指示された量を飲む。"
+
+[[t]]
+vi = "Uống rải rác trong ngày, không đợi khát mới uống."
+en = "Drink through the day; do not wait until you are thirsty."
+ja = "のどが渇くのを待たず、1日を通してこまめに飲む。"
+
+[[t]]
+vi = "Người cao tuổi ít thấy khát: đặt cốc nước ở chỗ dễ thấy và uống theo giờ."
+en = "Older people feel less thirst: keep a glass of water in sight and drink at set times."
+ja = "高齢者は渇きを感じにくい。水を目につく所に置き、時間を決めて飲む。"
+
+[[t]]
+vi = "Hạn chế đồ uống có đường thay cho nước lọc."
+en = "Do not replace plain water with sugary drinks."
+ja = "水の代わりに砂糖入り飲料を飲まない。"
+
+[[t]]
+vi = "Trung bình 2.500 ml (2.200–2.700 ml)"
+en = "2,500 ml on average (2,200–2,700 ml)"
+ja = "平均2,500 ml（2,200～2,700 ml）"
+
+[[t]]
+vi = "Tổng nhu cầu nước mỗi ngày theo bảng của tài liệu."
+en = "Total daily water needs according to the document's table."
+ja = "資料の表による1日の水の総必要量。"
+
+[[t]]
+vi = "2.500–3.000 ml"
+en = "2,500–3,000 ml"
+ja = "2,500～3,000 ml"
+
+[[t]]
+vi = "Tài liệu ghi 2,5–3 lít nước uống mỗi ngày, khoảng 12–15 cốc."
+en = "The document gives 2.5–3 litres of drinking water a day, about 12–15 glasses."
+ja = "資料では飲み水を1日2.5～3リットル、約12～15杯としている。"

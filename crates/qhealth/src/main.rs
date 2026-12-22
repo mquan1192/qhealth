@@ -56,9 +56,10 @@ fn main() -> ExitCode {
 }
 
 fn check() -> Result<(), String> {
-    let lib = Library::load().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
+    let [lib, _, _] =
+        Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
     println!(
-        "content ok: {} sources, {} nutrients, {} foods, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides",
+        "content ok: {} sources, {} nutrients, {} foods, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
         lib.sources.len(),
         lib.nutrients.len(),
         lib.foods.len(),
@@ -74,7 +75,7 @@ fn check() -> Result<(), String> {
 
 /// Builds the shared state: content, config, assets and the vault runtime.
 pub fn state(cfg: Config) -> Result<app::Shared, String> {
-    let lib = Library::load().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
+    let libs = Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
     let vault = match &cfg.vault {
         Some(v) => Some(
             vault_web::VaultRuntime::new(v.clone(), cfg.secure_cookies)
@@ -83,7 +84,7 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
         None => None,
     };
     Ok(Arc::new(AppState {
-        lib,
+        libs,
         cfg,
         assets: assets::Assets::new(),
         vault,

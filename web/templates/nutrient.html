@@ -1,62 +1,62 @@
 {% extends "base.html" %}
 {% block content %}
-<nav class="crumbs" aria-label="Đường dẫn"><a href="/dinh-duong">Dinh dưỡng</a> › <span>{{ group }}</span></nav>
+<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/dinh-duong">{{ page.t("Dinh dưỡng") }}</a> › <span>{{ page.t(group) }}</span></nav>
 <article class="article">
 <header class="page-head t-nutri">
-  <p class="eyebrow">{{ group }}{% if !n.name_en.is_empty() && n.name_en != n.name %} · {{ n.name_en }}{% endif %}</p>
+  <p class="eyebrow">{{ page.t(group) }}{% if !n.name_en.is_empty() && n.name_en != n.name %} · <span lang="{{ page.other() }}">{{ n.name_en }}</span>{% endif %}</p>
   <h1>{{ n.name }}</h1>
   <p class="lead">{{ n.summary }}</p>
-  {% if !n.aliases.is_empty() %}<p class="muted">Tên khác: {{ n.aliases|join(", ") }}</p>{% endif %}
+  {% if !n.aliases.is_empty() && !page.translated() %}<p class="muted">{{ page.t("Tên khác:") }} {{ n.aliases|join(", ") }}</p>{% endif %}
 </header>
 
 <div class="grid-2">
 {% if !n.roles.is_empty() %}
-<section class="panel"><h2>Vai trò</h2><ul>{% for r in n.roles %}<li>{{ r }}</li>{% endfor %}</ul></section>
+<section class="panel"><h2>{{ page.t("Vai trò") }}</h2><ul>{% for r in n.roles %}<li>{{ r }}</li>{% endfor %}</ul></section>
 {% endif %}
 {% if !n.food_sources.is_empty() %}
-<section class="panel"><h2>Có nhiều trong</h2><ul>{% for r in n.food_sources %}<li>{{ r }}</li>{% endfor %}</ul></section>
+<section class="panel"><h2>{{ page.t("Có nhiều trong") }}</h2><ul>{% for r in n.food_sources %}<li>{{ r }}</li>{% endfor %}</ul></section>
 {% endif %}
 </div>
 
 {% if !n.intake.is_empty() %}
 <section class="block">
-  <h2>Nhu cầu khuyến nghị mỗi ngày</h2>
+  <h2>{{ page.t("Nhu cầu khuyến nghị mỗi ngày") }}</h2>
   {% if n.intake_has_sex() %}{% include "partials/sex_filter.html" %}{% endif %}
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng nhu cầu khuyến nghị">
+  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.t("Bảng nhu cầu khuyến nghị") }}">
   <table class="stack" role="table">
-    <thead><tr><th scope="col">Đối tượng</th><th scope="col">Lượng</th><th scope="col">Ghi chú</th><th scope="col">Nguồn</th></tr></thead>
+    <thead><tr><th scope="col">{{ page.t("Đối tượng") }}</th><th scope="col">{{ page.t("Lượng") }}</th><th scope="col">{{ page.t("Ghi chú") }}</th><th scope="col">{{ page.t("Nguồn") }}</th></tr></thead>
     <tbody role="rowgroup">
-    {% for i in n.intake %}<tr role="row"{% if let Some(s) = i.sex() %} data-sex="{{ s.key() }}"{% endif %}><th scope="row" role="rowheader">{% let sex = i.sex() %}{% include "partials/sex_mark.html" %}{{ i.who }}</th><td role="cell" class="num lead-cell">{{ i.amount }}</td><td role="cell">{{ i.note }}</td><td role="cell" class="muted" data-label="Nguồn">{{ self.intake_ref(i) }}</td></tr>{% endfor %}
+    {% for i in n.intake %}<tr role="row"{% if let Some(s) = i.sex %} data-sex="{{ s.key() }}"{% endif %}><th scope="row" role="rowheader">{% let sex = i.sex %}{% include "partials/sex_mark.html" %}{{ i.who }}</th><td role="cell" class="num lead-cell">{{ i.amount }}</td><td role="cell">{{ i.note }}</td><td role="cell" class="muted" data-label="{{ page.t("Nguồn") }}"{{ page.mark(self.intake_ref(i))|safe }}>{{ self.intake_ref(i) }}</td></tr>{% endfor %}
     </tbody>
   </table>
   </div>
-  {% if !n.upper_limit.is_empty() %}<p class="callout warn"><strong>Giới hạn trên:</strong> {{ n.upper_limit }}</p>{% endif %}
+  {% if !n.upper_limit.is_empty() %}<p class="callout warn"><strong>{{ page.t("Giới hạn trên:") }}</strong> {{ n.upper_limit }}</p>{% endif %}
 </section>
 {% endif %}
 
 <div class="grid-2">
 {% if !n.deficiency.is_empty() %}
-<section class="panel"><h2>Khi thiếu</h2><ul>{% for r in n.deficiency %}<li>{{ r }}</li>{% endfor %}</ul></section>
+<section class="panel"><h2>{{ page.t("Khi thiếu") }}</h2><ul>{% for r in n.deficiency %}<li>{{ r }}</li>{% endfor %}</ul></section>
 {% endif %}
 {% if !n.excess.is_empty() %}
-<section class="panel"><h2>Khi thừa</h2><ul>{% for r in n.excess %}<li>{{ r }}</li>{% endfor %}</ul></section>
+<section class="panel"><h2>{{ page.t("Khi thừa") }}</h2><ul>{% for r in n.excess %}<li>{{ r }}</li>{% endfor %}</ul></section>
 {% endif %}
 </div>
 
 {% if !rich.is_empty() %}
 <section class="block">
-  <h2>Thực phẩm giàu {{ n.name|lower }} trong QHealth</h2>
-  <ol class="rank">{% for (f, v) in rich %}<li><a href="/thuc-pham/{{ f.slug }}">{{ f.name }}</a><span class="num">{{ v }} / 100 g</span></li>{% endfor %}</ol>
-  <p><a href="/thuc-pham?chat={{ n.slug }}">Xếp hạng tất cả thực phẩm theo {{ n.name|lower }}</a></p>
+  <h2>{{ page.f("Thực phẩm giàu {0} trong QHealth", page.low(n.name)) }}</h2>
+  <ol class="rank">{% for (f, v) in rich %}<li><a href="{{ page.lang.base() }}/thuc-pham/{{ f.slug }}">{{ f.name }}</a><span class="num">{{ v }} / 100 g</span></li>{% endfor %}</ol>
+  <p><a href="{{ page.lang.base() }}/thuc-pham?chat={{ n.slug }}">{{ page.f("Xếp hạng tất cả thực phẩm theo {0}", page.low(n.name)) }}</a></p>
 </section>
 {% endif %}
 
 {% if !n.tips.is_empty() %}
-<section class="block"><h2>Mẹo trong bữa ăn</h2><ul class="checks">{% for t in n.tips %}<li>{{ t }}</li>{% endfor %}</ul></section>
+<section class="block"><h2>{{ page.t("Mẹo trong bữa ăn") }}</h2><ul class="checks">{% for t in n.tips %}<li>{{ t }}</li>{% endfor %}</ul></section>
 {% endif %}
 
 {% if !supplements.is_empty() %}
-<section class="block"><h2>Dạng bổ sung</h2><ul class="cards">{% for sp in supplements %}<li><a class="card" href="/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ sp.evidence.label() }}</span></a></li>{% endfor %}</ul></section>
+<section class="block"><h2>{{ page.t("Dạng bổ sung") }}</h2><ul class="cards">{% for sp in supplements %}<li><a class="card" href="{{ page.lang.base() }}/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ page.t(sp.evidence.label()) }}</span></a></li>{% endfor %}</ul></section>
 {% endif %}
 
 {% include "partials/refs.html" %}

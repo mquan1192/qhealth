@@ -1,0 +1,81 @@
+# English and Japanese for content/foods/fruit.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Chuối cho năng lượng nhanh, kali và chất xơ."
+en = "Bananas give quick energy, potassium and fibre."
+ja = "バナナはすばやくエネルギーになり、カリウムと食物繊維を含みます。"
+
+[[t]]
+vi = "Số liệu cho phần thịt quả chín đã bóc vỏ."
+en = "Figures are for ripe, peeled fruit."
+ja = "数値は皮をむいた熟した果肉のもの。"
+
+[[t]]
+vi = "Cam giàu vitamin C và có chất xơ khi ăn cả múi."
+en = "Oranges are rich in vitamin C, and have fibre when you eat the whole segments."
+ja = "オレンジはビタミンCが豊富で、房ごと食べれば食物繊維もとれます。"
+
+[[t]]
+vi = "Số liệu cho múi cam tươi, trung bình các giống thương mại."
+en = "Figures are for fresh segments, an average of commercial varieties."
+ja = "数値は生の房で、市販品種の平均。"
+
+[[t]]
+vi = "Đu đủ chín giàu vitamin C và có tiền vitamin A."
+en = "Ripe papaya is rich in vitamin C and has provitamin A."
+ja = "熟したパパイヤはビタミンCが豊富で、プロビタミンAも含みます。"
+
+[[t]]
+vi = "Số liệu cho thịt quả chín."
+en = "Figures are for ripe flesh."
+ja = "数値は熟した果肉のもの。"
+
+[[t]]
+vi = "Xoài chín cho vitamin C và tiền vitamin A, nhưng khá nhiều đường."
+en = "Ripe mango gives vitamin C and provitamin A, but quite a lot of sugar."
+ja = "熟したマンゴーはビタミンCとプロビタミンAを含みますが、糖はやや多めです。"
+
+[[t]]
+vi = "Số liệu cho thịt quả chín; 100 g có 13,66 g đường."
+en = "Figures are for ripe flesh; 100 g has 13.66 g of sugar."
+ja = "数値は熟した果肉のもの。100 g中の糖は13.66 g。"
+
+[[t]]
+vi = "Dưa hấu chủ yếu là nước, ít năng lượng, giúp giải khát."
+en = "Watermelon is mostly water, low in energy and refreshing."
+ja = "すいかはほとんどが水分でエネルギーが少なく、のどの渇きを癒やします。"
+
+[[t]]
+vi = "Số liệu cho phần ruột quả."
+en = "Figures are for the flesh."
+ja = "数値は果肉のもの。"
+
+[[t]]
+vi = "Bưởi giàu vitamin C và kali, ít năng lượng."
+en = "Pomelo is rich in vitamin C and potassium and low in energy."
+ja = "文旦はビタミンCとカリウムが豊富で、エネルギーは少なめです。"
+
+[[t]]
+vi = "Số liệu cho múi bưởi; nguồn không ghi folate và đường cho quả này."
+en = "Figures are for the segments; the source gives no folate or sugar for this fruit."
+ja = "数値は房のもの。出典には葉酸と糖の値がない。"
+
+[[t]]
+vi = "Ổi là một trong những quả nhiều vitamin C nhất, kèm nhiều chất xơ."
+en = "Guava is one of the fruits richest in vitamin C, with plenty of fibre."
+ja = "グアバはビタミンCが最も多い果物の一つで、食物繊維も豊富です。"
+
+[[t]]
+vi = "Số liệu cho quả ổi thường, ăn cả vỏ; 100 g có 228,3 mg vitamin C."
+en = "Figures are for common guava eaten with its skin; 100 g has 228.3 mg of vitamin C."
+ja = "数値は一般的なグアバを皮ごと食べた場合。100 g中のビタミンCは228.3 mg。"
+
+[[t]]
+vi = "Quả bơ nhiều chất béo không bão hòa, chất xơ, kali và folate."
+en = "Avocado is high in unsaturated fat, fibre, potassium and folate."
+ja = "アボカドは不飽和脂肪酸、食物繊維、カリウム、葉酸が豊富です。"
+
+[[t]]
+vi = "Số liệu cho thịt quả, trung bình các giống thương mại; 160 kcal trong 100 g, cao nhất trong các loại quả ở trang này."
+en = "Figures are for the flesh, an average of commercial varieties; 160 kcal in 100 g, the highest of the fruits here."
+ja = "数値は果肉で、市販品種の平均。100 g中160 kcalで、このサイトの果物では最も高い。"

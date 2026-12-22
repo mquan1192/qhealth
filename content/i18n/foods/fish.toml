@@ -1,0 +1,61 @@
+# English and Japanese for content/foods/fish.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Cá thu cho đạm, vitamin D và vitamin B12."
+en = "Mackerel gives protein, vitamin D and vitamin B12."
+ja = "さわらはたんぱく質、ビタミンD、ビタミンB12を含みます。"
+
+[[t]]
+vi = "Bản ghi là cá thu Tây Ban Nha (Spanish mackerel) sống; cá thu bán ở Việt Nam có thể là loài khác."
+en = "The record is raw Spanish mackerel; the fish sold as mackerel in Vietnam may be another species."
+ja = "データは生のスパニッシュマッケレル（さわらの仲間）。ベトナムで売られているものは別の種の場合がある。"
+
+[[t]]
+vi = "Cá hồi cho đạm, nhiều chất béo của cá và vitamin D."
+en = "Salmon gives protein, plenty of fish fat and vitamin D."
+ja = "さけはたんぱく質、豊富な魚の脂、ビタミンDを含みます。"
+
+[[t]]
+vi = "Số liệu cho cá hồi Đại Tây Dương nuôi, còn sống."
+en = "Figures are for raw farmed Atlantic salmon."
+ja = "数値は養殖アトランティックサーモン（生）のもの。"
+
+[[t]]
+vi = "Cá rô phi là nguồn đạm ít béo, có vitamin B12 và vitamin D."
+en = "Tilapia is a low-fat source of protein with vitamin B12 and vitamin D."
+ja = "ティラピアは脂質の少ないたんぱく源で、ビタミンB12とビタミンDを含みます。"
+
+[[t]]
+vi = "Số liệu cho phi lê cá sống."
+en = "Figures are for raw fillet."
+ja = "数値は生の切り身のもの。"
+
+[[t]]
+vi = "Tôm giàu đạm, ít béo, có canxi và vitamin B12."
+en = "Shrimp is rich in protein and low in fat, with calcium and vitamin B12."
+ja = "えびはたんぱく質が多く脂質が少なく、カルシウムとビタミンB12を含みます。"
+
+[[t]]
+vi = "Bản ghi là tôm sống nhiều loài, có thể đã qua cấp đông; 100 g có 566 mg natri."
+en = "The record is raw shrimp of several species, possibly frozen before; 100 g has 566 mg of sodium."
+ja = "データは数種の生えびで、冷凍を経ている場合がある。100 g中のナトリウムは566 mg。"
+
+[[t]]
+vi = "Ngao giàu đạm và rất nhiều vitamin B12."
+en = "Clams are rich in protein and very high in vitamin B12."
+ja = "はまぐり・あさり類はたんぱく質が豊富で、ビタミンB12がとても多い食品です。"
+
+[[t]]
+vi = "Số liệu cho thịt ngao sống; luôn nấu chín ngao trước khi ăn."
+en = "Figures are for raw clam meat; always cook clams before eating."
+ja = "数値は生のむき身のもの。必ず加熱して食べる。"
+
+[[t]]
+vi = "Mực cho đạm và kẽm, ít béo nhưng nhiều cholesterol."
+en = "Squid gives protein and zinc; it is low in fat but high in cholesterol."
+ja = "いかはたんぱく質と亜鉛を含み、脂質は少ないもののコレステロールは多めです。"
+
+[[t]]
+vi = "Số liệu cho mực sống."
+en = "Figures are for raw squid."
+ja = "数値は生のいかのもの。"

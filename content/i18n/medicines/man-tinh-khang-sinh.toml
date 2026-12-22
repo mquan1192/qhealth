@@ -1,0 +1,381 @@
+# English and Japanese for content/medicines/man-tinh-khang-sinh.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Amlodipin"
+en = "Amlodipine"
+ja = "アムロジピン"
+
+[[t]]
+vi = "Bệnh mạn tính (tham khảo)"
+en = "Long-term conditions (for reference)"
+ja = "慢性の病気（参考）"
+
+[[t]]
+vi = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (phần danh mục này hết hiệu lực từ 01/07/2025); ở Việt Nam là thuốc bán theo đơn."
+en = "Not on the non-prescription list attached to Circular 07/2017/TT-BYT (that part of the list lapsed on 1 July 2025); in Vietnam it is a prescription medicine."
+ja = "通達07/2017/TT-BYT付属の非処方薬リストには載っていません（リストのこの部分は2025年7月1日に失効）。ベトナムでは処方薬です。"
+
+[[t]]
+vi = "Thuốc chẹn kênh canxi, làm giãn mạch máu để tim đỡ phải gắng sức. Dùng cho tăng huyết áp và một số loại đau thắt ngực. Trang này chỉ giúp bạn hiểu thuốc; việc dùng, ngừng hay đổi thuốc do bác sĩ quyết định."
+en = "A calcium channel blocker that widens blood vessels so the heart does not have to work as hard. Used for high blood pressure and some types of angina. This page only helps you understand the medicine; starting, stopping or changing it is for a doctor to decide."
+ja = "カルシウム拮抗薬で、血管を広げて心臓の負担を軽くします。高血圧と一部の狭心症に使います。このページは薬を理解するためのものです。使う、やめる、変えるの判断は医師がします。"
+
+[[t]]
+vi = "Tăng huyết áp."
+en = "High blood pressure."
+ja = "高血圧。"
+
+[[t]]
+vi = "Một số loại đau thắt ngực và bệnh mạch vành: dùng đều đặn giúp kiểm soát cơn đau, nhưng không cắt được cơn đau đang xảy ra."
+en = "Some types of angina and coronary artery disease: regular use helps control attacks but does not stop one that is happening."
+ja = "一部の狭心症と冠動脈疾患：続けて使うと発作を抑えるのに役立つが、起きている発作は止められない。"
+
+[[t]]
+vi = "Tác dụng phụ hay gặp: phù tay, chân, mắt cá; chóng mặt; buồn ngủ; mệt; buồn nôn; đau bụng; đỏ bừng mặt."
+en = "Common side effects: swelling of the hands, feet and ankles; dizziness; drowsiness; tiredness; nausea; stomach pain; flushing."
+ja = "よくある副作用：手・足・足首のむくみ、めまい、眠気、だるさ、吐き気、腹痛、顔のほてり。"
+
+[[t]]
+vi = "Đau ngực nhiều hơn hoặc thường hơn, tim đập nhanh hoặc không đều, ngất: đi khám ngay."
+en = "Chest pain that is worse or more frequent, a fast or irregular heartbeat, fainting: see a doctor at once."
+ja = "胸の痛みが強くなる・増える、脈が速い・乱れる、気を失う：すぐ受診する。"
+
+[[t]]
+vi = "Bác sĩ thường khuyên ăn ít muối, ít chất béo, giữ cân nặng hợp lý, vận động khoảng 30 phút hầu hết các ngày, không hút thuốc, uống rượu điều độ, và đo huyết áp định kỳ."
+en = "Doctors usually advise less salt and fat, a healthy weight, about 30 minutes of activity on most days, no smoking, moderate alcohol and regular blood pressure checks."
+ja = "医師は通常、塩分と脂肪を控える、適正体重を保つ、ほぼ毎日約30分体を動かす、たばこを吸わない、お酒はほどほどにする、血圧を定期的に測ることを勧める。"
+
+[[t]]
+vi = "Người bị suy tim, bệnh tim hoặc bệnh gan: báo bác sĩ."
+en = "People with heart failure, heart disease or liver disease: tell your doctor."
+ja = "心不全、心臓病、肝臓病のある人：医師に伝える。"
+
+[[t]]
+vi = "Phụ nữ có thai, định có thai hoặc đang cho con bú: báo bác sĩ."
+en = "Women who are pregnant, planning pregnancy or breastfeeding: tell your doctor."
+ja = "妊娠中、妊娠を考えている、または授乳中の女性：医師に伝える。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng vì có thể cần chỉnh liều."
+en = "Tell your doctor or pharmacist about every medicine, vitamin and herbal product you take, as the dose may need adjusting."
+ja = "用量の調整が必要なことがあるので、使用中の薬、ビタミン、ハーブ製品はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Metformin"
+en = "Metformin"
+ja = "メトホルミン"
+
+[[t]]
+vi = "Thuốc nhóm biguanid điều trị tiểu đường típ 2: giảm lượng đường gan tạo ra và giúp cơ thể đáp ứng insulin tốt hơn. Không dùng cho tiểu đường típ 1. Trang này chỉ giúp bạn hiểu thuốc."
+en = "A biguanide for type 2 diabetes: it lowers the sugar made by the liver and helps the body respond better to insulin. Not for type 1 diabetes. This page only helps you understand the medicine."
+ja = "2型糖尿病に使うビグアナイド系の薬です。肝臓が作る糖を減らし、インスリンの効きをよくします。1型糖尿病には使いません。このページは薬を理解するためのものです。"
+
+[[t]]
+vi = "Hạ đường huyết ở người tiểu đường típ 2, cùng với ăn uống và vận động hợp lý."
+en = "Lowers blood sugar in people with type 2 diabetes, together with sensible eating and activity."
+ja = "2型糖尿病の人の血糖を、食事と運動とともに下げる。"
+
+[[t]]
+vi = "Nhiễm toan lactic: biến chứng hiếm nhưng nguy hiểm. Mệt lả, buồn nôn, nôn, đau bụng, tim đập nhanh hoặc chậm, khó thở, chóng mặt, đau cơ, người lạnh: ngừng thuốc và gọi bác sĩ ngay."
+en = "Lactic acidosis: a rare but dangerous complication. Exhaustion, nausea, vomiting, stomach pain, a fast or slow heartbeat, trouble breathing, dizziness, muscle pain, feeling cold: stop the medicine and call a doctor at once."
+ja = "乳酸アシドーシス：まれだが危険な合併症。ぐったりする、吐き気、嘔吐、腹痛、脈が速い・遅い、息苦しい、めまい、筋肉痛、体が冷たい：薬をやめてすぐ医師に連絡する。"
+
+[[t]]
+vi = "Trước khi chụp X-quang hoặc chụp chiếu có tiêm thuốc cản quang, trước phẫu thuật hay nhổ răng: báo bác sĩ là đang dùng metformin."
+en = "Before an X-ray or scan with injected contrast, surgery or a tooth extraction: tell the doctor you take metformin."
+ja = "造影剤を注射するX線・画像検査、手術、抜歯の前：メトホルミンを使っていると医師に伝える。"
+
+[[t]]
+vi = "Uống rượu thường xuyên hoặc uống nhiều một lúc làm tăng nguy cơ nhiễm toan lactic và hạ đường huyết."
+en = "Drinking alcohol often, or a lot at once, raises the risk of lactic acidosis and low blood sugar."
+ja = "お酒を日常的に飲む、または一度に多く飲むと、乳酸アシドーシスと低血糖のリスクが高まる。"
+
+[[t]]
+vi = "Dùng lâu có thể làm giảm vitamin B12 trong máu."
+en = "Long use can lower vitamin B12 in the blood."
+ja = "長く使うと血液中のビタミンB12が減ることがある。"
+
+[[t]]
+vi = "Người bị bệnh thận: bác sĩ thường không cho dùng; cần xét nghiệm chức năng thận trước và trong khi dùng."
+en = "People with kidney disease: doctors usually do not prescribe it; kidney function must be tested before and during use."
+ja = "腎臓病のある人：通常は処方されない。使う前と使用中に腎機能の検査が必要。"
+
+[[t]]
+vi = "Người trên 65 tuổi, người từng nhồi máu cơ tim, đột quỵ, nhiễm toan ceton, bệnh tim, bệnh gan, nhiễm trùng nặng, tiêu chảy, nôn hoặc sốt nặng: báo bác sĩ."
+en = "People over 65, or who have had a heart attack, stroke, ketoacidosis, heart disease, liver disease, a severe infection, or severe diarrhoea, vomiting or fever: tell your doctor."
+ja = "65歳を超える人、心筋梗塞、脳卒中、ケトアシドーシス、心臓病、肝臓病、重い感染症、ひどい下痢・嘔吐・発熱のある（あった）人：医師に伝える。"
+
+[[t]]
+vi = "Một số thuốc làm tăng nguy cơ nhiễm toan lactic: báo bác sĩ, dược sĩ mọi thuốc đang dùng."
+en = "Some medicines raise the risk of lactic acidosis: tell your doctor or pharmacist about every medicine you take."
+ja = "乳酸アシドーシスのリスクを高める薬がある：使用中の薬はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Rượu."
+en = "Alcohol."
+ja = "お酒。"
+
+[[t]]
+vi = "Atorvastatin"
+en = "Atorvastatin"
+ja = "アトルバスタチン"
+
+[[t]]
+vi = "Thuốc nhóm statin, làm giảm lượng cholesterol cơ thể tự tạo ra. Giúp giảm nguy cơ nhồi máu cơ tim và đột quỵ. Trang này chỉ giúp bạn hiểu thuốc."
+en = "A statin that lowers the amount of cholesterol the body makes. It helps reduce the risk of heart attack and stroke. This page only helps you understand the medicine."
+ja = "体が作るコレステロールを減らすスタチン系の薬です。心筋梗塞と脳卒中のリスクを下げるのに役立ちます。このページは薬を理解するためのものです。"
+
+[[t]]
+vi = "Giảm cholesterol máu."
+en = "Lowers blood cholesterol."
+ja = "血液中のコレステロールを下げる。"
+
+[[t]]
+vi = "Giảm nguy cơ nhồi máu cơ tim và đột quỵ ở người có nguy cơ."
+en = "Lowers the risk of heart attack and stroke in people at risk."
+ja = "リスクのある人の心筋梗塞と脳卒中のリスクを下げる。"
+
+[[t]]
+vi = "Đau, mỏi hoặc yếu cơ, nhất là kèm sốt hoặc mệt như cúm: báo bác sĩ ngay."
+en = "Muscle pain, soreness or weakness, especially with fever or flu-like tiredness: tell your doctor at once."
+ja = "筋肉の痛み、だるさ、脱力、特に発熱やインフルエンザのようなだるさを伴うとき：すぐ医師に伝える。"
+
+[[t]]
+vi = "Bác sĩ sẽ cho xét nghiệm chức năng gan; có thể ngừng thuốc nếu gan có vấn đề."
+en = "Your doctor will order liver function tests and may stop the medicine if there is a liver problem."
+ja = "医師が肝機能検査を行い、肝臓に問題があれば中止することがある。"
+
+[[t]]
+vi = "Có thể gây hại cho thai nhi: có thai thì ngừng thuốc và báo bác sĩ ngay. Không cho con bú khi đang dùng."
+en = "Can harm an unborn baby: if you become pregnant, stop the medicine and tell your doctor at once. Do not breastfeed while taking it."
+ja = "胎児に害を与えることがある：妊娠したら薬をやめ、すぐ医師に伝える。使用中は授乳しない。"
+
+[[t]]
+vi = "Vẫn cần ăn ít chất béo, ít cholesterol và vận động theo lời khuyên của bác sĩ."
+en = "You still need to eat less fat and cholesterol and stay active as your doctor advises."
+ja = "薬を使っていても、医師の助言に従って脂肪とコレステロールを控え、体を動かす必要がある。"
+
+[[t]]
+vi = "Người bị bệnh gan hoặc xét nghiệm gợi ý bệnh gan: bác sĩ thường không cho dùng."
+en = "People with liver disease or tests that suggest it: doctors usually do not prescribe it."
+ja = "肝臓病のある人、検査で肝臓病が疑われる人：通常は処方されない。"
+
+[[t]]
+vi = "Phụ nữ có thai hoặc đang cho con bú."
+en = "Pregnant or breastfeeding women."
+ja = "妊娠中または授乳中の女性。"
+
+[[t]]
+vi = "Người từ 65 tuổi, uống trên 2 ly rượu mỗi ngày, từng bị bệnh cơ, có bệnh tuyến giáp, bệnh thận, động kinh, huyết áp thấp: báo bác sĩ."
+en = "People aged 65 and over, who have more than 2 alcoholic drinks a day, have had muscle disease, or have thyroid disease, kidney disease, epilepsy or low blood pressure: tell your doctor."
+ja = "65歳以上の人、1日2杯を超えてお酒を飲む人、筋肉の病気にかかったことのある人、甲状腺の病気、腎臓病、てんかん、低血圧のある人：医師に伝える。"
+
+[[t]]
+vi = "Bưởi chùm (grapefruit) và nước ép bưởi chùm: hỏi bác sĩ."
+en = "Grapefruit and grapefruit juice: ask your doctor."
+ja = "グレープフルーツとそのジュース：医師に聞く。"
+
+[[t]]
+vi = "Cimetidin, niacin (vitamin B3) liều cao: không tự dùng thêm khi chưa hỏi bác sĩ."
+en = "Cimetidine, high-dose niacin (vitamin B3): do not add on your own without asking a doctor."
+ja = "シメチジン、高用量のナイアシン（ビタミンB3）：医師に相談せずに自己判断で加えない。"
+
+[[t]]
+vi = "Vitamin D liều cao có thể làm statin kém tác dụng."
+en = "High-dose vitamin D may make statins work less well."
+ja = "高用量のビタミンDでスタチンの効きが弱まることがある。"
+
+[[t]]
+vi = "Losartan"
+en = "Losartan"
+ja = "ロサルタン"
+
+[[t]]
+vi = "Thuốc chẹn thụ thể angiotensin II, làm mạch máu bớt co lại. Dùng cho tăng huyết áp và bệnh thận ở người tiểu đường típ 2 có tăng huyết áp. Không được dùng khi có thai. Trang này chỉ giúp bạn hiểu thuốc."
+en = "An angiotensin II receptor blocker that keeps blood vessels from narrowing. Used for high blood pressure and for kidney disease in people with type 2 diabetes and high blood pressure. Must not be used in pregnancy. This page only helps you understand the medicine."
+ja = "アンジオテンシンII受容体拮抗薬で、血管が縮むのを抑えます。高血圧と、高血圧のある2型糖尿病の人の腎臓病に使います。妊娠中は使えません。このページは薬を理解するためのものです。"
+
+[[t]]
+vi = "Bệnh thận ở người tiểu đường típ 2 có tăng huyết áp."
+en = "Kidney disease in people with type 2 diabetes and high blood pressure."
+ja = "高血圧のある2型糖尿病の人の腎臓病。"
+
+[[t]]
+vi = "Giảm nguy cơ đột quỵ ở một số người tăng huyết áp có dày thất trái."
+en = "Lowers the risk of stroke in some people with high blood pressure and a thickened left ventricle."
+ja = "左室肥大のある高血圧の人の一部で、脳卒中のリスクを下げる。"
+
+[[t]]
+vi = "Dùng trong 6 tháng cuối thai kỳ có thể gây tử vong hoặc tổn thương nặng cho thai nhi. Có thai thì ngừng thuốc và báo bác sĩ ngay."
+en = "Use in the last 6 months of pregnancy can kill or severely harm the baby. If you become pregnant, stop the medicine and tell your doctor at once."
+ja = "妊娠の最後の6か月に使うと、胎児が死亡したり重い障害を受けたりすることがある。妊娠したら薬をやめ、すぐ医師に伝える。"
+
+[[t]]
+vi = "Có thể chóng mặt, choáng khi đứng dậy nhanh, nhất là những ngày đầu. Nôn, tiêu chảy, uống ít nước, ra nhiều mồ hôi cũng làm tụt huyết áp."
+en = "You may feel dizzy or faint when you stand up quickly, especially in the first days. Vomiting, diarrhoea, drinking too little and heavy sweating also lower blood pressure."
+ja = "急に立ち上がるとめまいやふらつきが出ることがあり、特に使い始めの数日に多い。嘔吐、下痢、水分不足、大量の汗でも血圧が下がる。"
+
+[[t]]
+vi = "Phụ nữ có thai."
+en = "Pregnant women."
+ja = "妊娠中の女性。"
+
+[[t]]
+vi = "Người tiểu đường đang dùng aliskiren: bác sĩ thường không cho dùng cùng."
+en = "People with diabetes who take aliskiren: doctors usually do not prescribe both."
+ja = "アリスキレンを使っている糖尿病の人：通常は併用しない。"
+
+[[t]]
+vi = "Người bị suy tim, bệnh thận, bệnh gan: báo bác sĩ."
+en = "People with heart failure, kidney disease or liver disease: tell your doctor."
+ja = "心不全、腎臓病、肝臓病のある人：医師に伝える。"
+
+[[t]]
+vi = "Viên bổ sung kali và muối ăn thay thế có chứa kali: không dùng nếu bác sĩ không đồng ý."
+en = "Potassium supplements and salt substitutes that contain potassium: do not use unless your doctor agrees."
+ja = "カリウムのサプリメントと、カリウムを含む減塩用の代替塩：医師の了承がなければ使わない。"
+
+[[t]]
+vi = "Aspirin và thuốc chống viêm không steroid như ibuprofen, naproxen."
+en = "Aspirin and non-steroidal anti-inflammatory drugs such as ibuprofen and naproxen."
+ja = "アスピリンと、イブプロフェンやナプロキセンなどの非ステロイド性抗炎症薬。"
+
+[[t]]
+vi = "Amoxicilin"
+en = "Amoxicillin"
+ja = "アモキシシリン"
+
+[[t]]
+vi = "Kháng sinh"
+en = "Antibiotics"
+ja = "抗菌薬"
+
+[[t]]
+vi = "Kháng sinh nhóm penicilin, diệt vi khuẩn. Không tự mua, không tự dùng kháng sinh: Bộ Y tế khuyến cáo chỉ dùng kháng sinh theo đơn của nhân viên y tế được phép kê đơn. Kháng sinh không có tác dụng với cảm lạnh, cúm và các bệnh do virus; dùng sai làm vi khuẩn kháng thuốc."
+en = "A penicillin antibiotic that kills bacteria. Do not buy or take antibiotics on your own: the Ministry of Health advises using them only on the prescription of a health worker licensed to prescribe. Antibiotics do nothing for colds, flu and other viral illnesses; misuse makes bacteria resistant."
+ja = "細菌を殺すペニシリン系の抗菌薬です。抗菌薬を自分で買ったり、自己判断で使ったりしないでください。保健省は、処方の資格を持つ医療従事者の処方があるときだけ使うよう勧めています。かぜ、インフルエンザなどのウイルスの病気には効かず、誤った使い方は耐性菌を生みます。"
+
+[[t]]
+vi = "Theo đơn bác sĩ: nhiễm khuẩn như viêm phổi, nhiễm khuẩn da, nhiễm khuẩn đường tiết niệu."
+en = "On prescription: bacterial infections such as pneumonia, skin infections, urinary tract infections."
+ja = "医師の処方で：肺炎、皮膚感染症、尿路感染症などの細菌感染症。"
+
+[[t]]
+vi = "Theo đơn bác sĩ: phối hợp thuốc khác để diệt vi khuẩn H. pylori ở dạ dày."
+en = "On prescription: combined with other medicines to clear H. pylori bacteria from the stomach."
+ja = "医師の処方で：ほかの薬と組み合わせて、胃のピロリ菌（H. pylori）を除菌する。"
+
+[[t]]
+vi = "Kháng sinh không chữa được cảm lạnh, cúm hay bệnh do virus khác."
+en = "Antibiotics do not cure colds, flu or other viral illnesses."
+ja = "抗菌薬は、かぜ、インフルエンザなどのウイルスの病気を治せない。"
+
+[[t]]
+vi = "Dùng kháng sinh khi không cần làm tăng nguy cơ bị nhiễm khuẩn kháng thuốc về sau."
+en = "Taking antibiotics when they are not needed raises the risk of a resistant infection later."
+ja = "必要のないときに抗菌薬を使うと、後で耐性菌に感染するリスクが高まる。"
+
+[[t]]
+vi = "Dùng đúng và đủ đợt theo đơn, kể cả khi đã thấy khoẻ; ngừng sớm hoặc bỏ liều có thể làm nhiễm khuẩn chưa được trị hết và vi khuẩn kháng thuốc."
+en = "Take the full course exactly as prescribed, even when you feel well; stopping early or skipping doses can leave the infection untreated and make bacteria resistant."
+ja = "元気になったと感じても、処方どおりに最後まで飲む。早くやめたり飲み忘れたりすると、感染が治りきらず、耐性菌が生じることがある。"
+
+[[t]]
+vi = "Không bao giờ chia sẻ kháng sinh cho người khác hay dùng kháng sinh còn thừa."
+en = "Never share antibiotics or use leftover ones."
+ja = "抗菌薬を人に分けたり、残った薬を使ったりしない。"
+
+[[t]]
+vi = "Ngừng thuốc và đi khám ngay khi nổi mẩn, mày đay, phồng rộp hoặc bong da, khó thở, khó nuốt, sưng mặt họng."
+en = "Stop the medicine and see a doctor at once if you have a rash, hives, blistering or peeling skin, trouble breathing or swallowing, or swelling of the face or throat."
+ja = "発疹、じんましん、皮膚の水ぶくれやむけ、息苦しさ、飲み込みにくさ、顔やのどの腫れが出たら、薬をやめてすぐ受診する。"
+
+[[t]]
+vi = "Tiêu chảy nặng, có khi xuất hiện đến 2 tháng hoặc lâu hơn sau đợt thuốc: báo bác sĩ."
+en = "Severe diarrhoea, which may appear up to 2 months or more after the course: tell your doctor."
+ja = "ひどい下痢（服用後2か月、またはそれ以上たって出ることもある）：医師に伝える。"
+
+[[t]]
+vi = "Người từng dị ứng với thuốc này hoặc thuốc khác: báo bác sĩ triệu chứng dị ứng đã gặp."
+en = "People who have been allergic to this or another medicine: tell your doctor what the reaction was."
+ja = "この薬やほかの薬でアレルギーを起こしたことのある人：どんな症状だったかを医師に伝える。"
+
+[[t]]
+vi = "Người bị bạch cầu đơn nhân nhiễm khuẩn (mononucleosis), bệnh thận, bệnh gan, hen, mày đay: báo bác sĩ."
+en = "People with infectious mononucleosis, kidney disease, liver disease, asthma or hives: tell your doctor."
+ja = "伝染性単核球症、腎臓病、肝臓病、ぜんそく、じんましんのある人：医師に伝える。"
+
+[[t]]
+vi = "Thuốc tránh thai nội tiết có thể kém tác dụng: dùng thêm biện pháp tránh thai khác."
+en = "Hormonal contraceptives may work less well: use another method as well."
+ja = "ホルモン避妊薬の効果が弱まることがある：ほかの避妊法も併用する。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe, thảo dược đang dùng."
+en = "Tell your doctor or pharmacist about every medicine, food supplement and herbal product you take."
+ja = "使用中の薬、健康食品、ハーブ製品はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Prednisolon"
+en = "Prednisolone"
+ja = "プレドニゾロン"
+
+[[t]]
+vi = "Corticoid"
+en = "Corticosteroids"
+ja = "ステロイド薬"
+
+[[t]]
+vi = "Corticoid dạng uống: giảm sưng viêm và thay đổi cách hệ miễn dịch hoạt động. Dùng cho nhiều bệnh theo chỉ định của bác sĩ. Không tự mua, tự dùng corticoid, và không tự ngừng đột ngột khi đang dùng."
+en = "An oral corticosteroid: it reduces swelling and inflammation and changes how the immune system works. Used for many diseases as a doctor directs. Do not buy or take corticosteroids on your own, and do not stop suddenly while taking them."
+ja = "内服のステロイド薬で、腫れと炎症を抑え、免疫の働きを変えます。医師の指示で多くの病気に使います。自分で買ったり自己判断で使ったりせず、使用中に急にやめないでください。"
+
+[[t]]
+vi = "Theo đơn bác sĩ: dị ứng nặng, một số bệnh khớp, bệnh da, mắt, phổi, thận, tiêu hoá, máu, thần kinh và một số tình trạng khác."
+en = "On prescription: severe allergy, some joint diseases, diseases of the skin, eyes, lungs, kidneys, gut, blood and nerves, and some other conditions."
+ja = "医師の処方で：重いアレルギー、一部の関節の病気、皮膚・目・肺・腎臓・消化器・血液・神経の病気と、一部のほかの状態。"
+
+[[t]]
+vi = "Không ngừng thuốc đột ngột: có thể gây mệt lả, yếu, buồn nôn, sụt cân. Bác sĩ sẽ giảm dần."
+en = "Do not stop suddenly: this can cause exhaustion, weakness, nausea and weight loss. Your doctor will reduce it step by step."
+ja = "急にやめない：強いだるさ、脱力、吐き気、体重減少が起こることがある。医師が少しずつ減らす。"
+
+[[t]]
+vi = "Làm giảm sức chống nhiễm trùng và che lấp triệu chứng nhiễm trùng. Báo bác sĩ nếu tiếp xúc người bị thuỷ đậu hoặc sởi."
+en = "Lowers resistance to infection and hides its signs. Tell your doctor if you have been near someone with chickenpox or measles."
+ja = "感染への抵抗力を下げ、感染の症状を隠す。水ぼうそうやはしかの人と接触したら医師に伝える。"
+
+[[t]]
+vi = "Không tiêm vắc xin khi chưa hỏi bác sĩ."
+en = "Do not have a vaccine without asking your doctor."
+ja = "医師に相談せずにワクチンを受けない。"
+
+[[t]]
+vi = "Có thể làm tăng đường huyết, tăng nguy cơ loãng xương, làm chậm lớn ở trẻ em."
+en = "Can raise blood sugar, raise the risk of osteoporosis and slow growth in children."
+ja = "血糖が上がる、骨粗しょう症のリスクが高まる、子どもの成長が遅れることがある。"
+
+[[t]]
+vi = "Có thể gây thay đổi tâm trạng nặng, trầm cảm; có vấn đề về mắt hoặc nhìn mờ thì báo bác sĩ."
+en = "Can cause severe mood changes and depression; tell your doctor about eye problems or blurred vision."
+ja = "ひどい気分の変化やうつが出ることがある。目の異常やかすみがあれば医師に伝える。"
+
+[[t]]
+vi = "Người bị nhiễm nấm (trừ nấm da, móng), nhiễm trùng mắt, đục thuỷ tinh thể, glôcôm: báo bác sĩ."
+en = "People with a fungal infection (other than of the skin or nails), an eye infection, cataract or glaucoma: tell your doctor."
+ja = "真菌感染症（皮膚・爪を除く）、目の感染症、白内障、緑内障のある人：医師に伝える。"
+
+[[t]]
+vi = "Người bị tiểu đường, tăng huyết áp, suy tim, loãng xương, lao, loét dạ dày, bệnh gan, thận, tuyến giáp, trầm cảm: báo bác sĩ."
+en = "People with diabetes, high blood pressure, heart failure, osteoporosis, tuberculosis, stomach ulcer, liver, kidney or thyroid disease, or depression: tell your doctor."
+ja = "糖尿病、高血圧、心不全、骨粗しょう症、結核、胃潰瘍、肝臓・腎臓・甲状腺の病気、うつ病のある人：医師に伝える。"
+
+[[t]]
+vi = "Aspirin và thuốc chống viêm không steroid như ibuprofen, naproxen: không tự dùng thêm."
+en = "Aspirin and non-steroidal anti-inflammatory drugs such as ibuprofen and naproxen: do not add them on your own."
+ja = "アスピリンと、イブプロフェンやナプロキセンなどの非ステロイド性抗炎症薬：自己判断で加えない。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe đang dùng."
+en = "Tell your doctor or pharmacist about every medicine and food supplement you are taking."
+ja = "使っている薬と健康食品はすべて医師か薬剤師に伝える。"

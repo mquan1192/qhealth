@@ -1,0 +1,21 @@
+# English and Japanese for content/foods/egg.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Trứng gà cho đạm chất lượng cao, vitamin A, D và B12."
+en = "Chicken eggs give high-quality protein and vitamins A, D and B12."
+ja = "鶏卵は良質なたんぱく質と、ビタミンA、D、B12を含みます。"
+
+[[t]]
+vi = "Số liệu cho trứng tươi cả lòng trắng và lòng đỏ, chưa nấu."
+en = "Figures are for fresh whole egg, white and yolk, uncooked."
+ja = "数値は生の全卵（卵白と卵黄）のもの。"
+
+[[t]]
+vi = "Trứng vịt cho đạm, vitamin B12 và folate, nhưng nhiều cholesterol hơn trứng gà."
+en = "Duck eggs give protein, vitamin B12 and folate, but more cholesterol than chicken eggs."
+ja = "あひるの卵はたんぱく質、ビタミンB12、葉酸を含みますが、コレステロールは鶏卵より多めです。"
+
+[[t]]
+vi = "Số liệu cho trứng vịt tươi chưa nấu; 100 g có 884 mg cholesterol, so với 372 mg ở trứng gà (cùng nguồn)."
+en = "Figures are for fresh uncooked duck egg; 100 g has 884 mg of cholesterol, against 372 mg in chicken egg (same source)."
+ja = "数値は生のあひるの卵のもの。100 g中のコレステロールは884 mgで、鶏卵は372 mg（同じ出典）。"

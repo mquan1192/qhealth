@@ -6,12 +6,15 @@
 
 #![forbid(unsafe_code)]
 
+pub mod i18n;
 pub mod model;
 mod search;
 pub mod text;
+mod words;
 
 use std::collections::{BTreeMap, HashMap, HashSet};
 
+pub use i18n::{Lang, is_vietnamese};
 pub use model::*;
 
 include!(concat!(env!("OUT_DIR"), "/files.rs"));
@@ -19,6 +22,9 @@ include!(concat!(env!("OUT_DIR"), "/files.rs"));
 /// Every piece of content, indexed.
 #[derive(Debug, Default)]
 pub struct Library {
+    pub lang: Lang,
+    /// Interface texts by their Vietnamese; empty in the Vietnamese library.
+    words: HashMap<String, String>,
     pub sources: Vec<Source>,
     pub nutrients: Vec<Nutrient>,
     pub foods: Vec<Food>,
@@ -37,16 +43,25 @@ pub struct Library {
 #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize)]
 pub struct Entry {
     /// Section label shown in results (`Vitamin`, `Thực phẩm`).
-    pub kind: &'static str,
+    pub kind: String,
     pub title: String,
     pub url: String,
     pub summary: String,
 }
 
 impl Library {
-    /// Loads the embedded files.
+    /// Loads the embedded files, in Vietnamese.
     pub fn load() -> Result<Self, Vec<String>> {
         Self::from_files(FILES.iter().copied())
+    }
+
+    /// The library in every language, in the order of [`Lang::ALL`].
+    pub fn load_all() -> Result<[Self; 3], Vec<String>> {
+        let vi = Self::load()?;
+        let cat = i18n::Catalog::from_files(FILES)?;
+        let en = vi.localized(Lang::En, &cat)?;
+        let ja = vi.localized(Lang::Ja, &cat)?;
+        Ok([vi, en, ja])
     }
 
     /// Loads from (path, text) pairs; used by [`Self::load`] and tests.
@@ -56,6 +71,10 @@ impl Library {
         let mut lib = Self::default();
         let mut errors = Vec::new();
         for (path, text) in files {
+            // Translations are read by `i18n::Catalog`.
+            if path.starts_with("i18n/") {
+                continue;
+            }
             if path.ends_with(".toml") {
                 match toml::from_str::<FileDoc>(text) {
                     Ok(doc) => {
@@ -79,6 +98,9 @@ impl Library {
         }
         if !errors.is_empty() {
             return Err(errors);
+        }
+        for i in lib.nutrients.iter_mut().flat_map(|n| &mut n.intake) {
+            i.sex = Intake::sex_of(&i.who);
         }
         lib.stages
             .sort_by(|a, b| a.from_years.total_cmp(&b.from_years));
@@ -365,11 +387,12 @@ impl Library {
     fn build_index(&mut self) {
         let mut entries = Vec::new();
         let mut pages = Vec::new();
-        let mut push = |kind: &'static str, url: String, summary: &str, page: search::Page| {
+        let base = self.lang.base();
+        let mut push = |kind: &str, url: String, summary: &str, page: search::Page| {
             entries.push(Entry {
-                kind,
+                kind: self.t(kind).to_owned(),
                 title: page.title.clone(),
-                url,
+                url: format!("{base}{url}"),
                 summary: summary.to_owned(),
             });
             pages.push(page);
@@ -390,26 +413,27 @@ impl Library {
         }
         for f in &self.foods {
             let mut names = f.aliases.clone();
-            names.extend([f.name_en.clone(), f.group.label().to_owned()]);
+            names.extend([f.name_en.clone(), self.t(f.group.label()).to_owned()]);
             let mut p = page(&f.name, names, &f.summary);
             p.body = format!(
-                "{} calo kcal năng lượng thành phần dinh dưỡng",
-                f.notes.join(" ")
+                "{} {}",
+                f.notes.join(" "),
+                self.t("calo kcal năng lượng thành phần dinh dưỡng")
             );
             push("Thực phẩm", format!("/thuc-pham/{}", f.slug), &f.summary, p);
         }
         let ranked: Vec<(String, &Nutrient)> = self
             .ranked_nutrients()
-            .map(|n| (format!("Thực phẩm nhiều {}", lower_first(&n.name)), n))
+            .map(|n| (self.f("Thực phẩm nhiều {0}", &[&lower_first(&n.name)]), n))
             .collect();
         for (title, n) in &ranked {
             let mut p = page(title, n.aliases.clone(), "");
             // "thực phẩm giàu sắt", "rau nào nhiều sắt", "quả nhiều kali".
-            p.body = "giàu rau quả thịt cá món ăn".to_owned();
+            p.body = self.t("giàu rau quả thịt cá món ăn").to_owned();
             push(
                 "Xếp hạng",
                 format!("/thuc-pham?chat={}", n.slug),
-                "Xếp hạng thực phẩm theo lượng trong 100 g phần ăn được.",
+                self.t("Xếp hạng thực phẩm theo lượng trong 100 g phần ăn được."),
                 p,
             );
         }
@@ -422,7 +446,13 @@ impl Library {
             let mut p = page(&titles[i], Vec::new(), &s.summary);
             for a in &s.actions {
                 p.summary = format!("{} {}", p.summary, a.title);
-                p.body = format!("{} {} {} {}", p.body, a.kind.label(), a.detail, a.when);
+                p.body = format!(
+                    "{} {} {} {}",
+                    p.body,
+                    self.t(a.kind.label()),
+                    a.detail,
+                    a.when
+                );
             }
             let to = self.stages.get(i + 1).map_or(200.0, |n| n.from_years);
             p.ages = (s.from_years >= 0.0).then_some((s.from_years, to));
@@ -440,6 +470,9 @@ impl Library {
             // Only what it is for: a warning that names a group of people or
             // an illness must not make the medicine look like the answer.
             p.body = m.uses.join(" ");
+            p.called = [&m.name, &m.name_en, &m.aliases.join(", ")]
+                .map(String::as_str)
+                .join(", ");
             p.not_for_children = m.not_for_children;
             push("Thuốc", format!("/thuoc/{}", m.slug), &m.summary, p);
         }
@@ -477,8 +510,12 @@ impl Library {
         push(
             "Công cụ",
             "/bmi".to_owned(),
-            BMI,
-            page("Tính chỉ số BMI", vec![words.to_owned()], BMI),
+            self.t(BMI),
+            page(
+                self.t("Tính chỉ số BMI"),
+                vec![self.t(words).to_owned()],
+                self.t(BMI),
+            ),
         );
         for v in self.shown_videos() {
             push(
@@ -488,7 +525,7 @@ impl Library {
                 page(&v.title, v.tags.clone(), &v.summary),
             );
         }
-        let index = search::Index::build(&pages);
+        let index = search::Index::build(&pages, self.lang);
         self.index = index;
         self.entries = entries;
     }
@@ -500,6 +537,7 @@ fn page(title: &str, names: Vec<String>, summary: &str) -> search::Page {
         // A comma between names keeps them readable; pairs across names are
         // harmless.
         names: names.join(", "),
+        called: String::new(),
         summary: summary.to_owned(),
         body: String::new(),
         ages: None,

@@ -14,16 +14,16 @@ use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
 use askama::Template;
 use axum::Form;
-use axum::extract::State;
 use axum::http::header::{LOCATION, SET_COOKIE};
 use axum::http::{HeaderMap, HeaderValue, StatusCode};
 use axum::response::{IntoResponse, Response};
+use qhealth_content::{Lang, Library};
 use qhealth_vault::{
     Envelope, Error, Guard, Member, Pepper, Prescription, VaultData, Verdict, check_pin,
 };
 use serde::Deserialize;
 
-use crate::app::{Shared, cookie, html};
+use crate::app::{Shared, Site, cookie, html};
 use crate::config::VaultConfig;
 use crate::pages::{Chrome, chrome};
 
@@ -152,8 +152,8 @@ fn now_secs() -> u64 {
 }
 
 /// Accepts a form post only when the browser says it comes from this site.
-fn same_origin(s: &Shared, headers: &HeaderMap) -> bool {
-    let header = |n: &str| headers.get(n).and_then(|v| v.to_str().ok());
+fn same_origin(s: &Site) -> bool {
+    let header = |n: &str| s.headers.get(n).and_then(|v| v.to_str().ok());
     match header("sec-fetch-site") {
         Some("same-origin") => true,
         Some(_) => false,
@@ -161,14 +161,22 @@ fn same_origin(s: &Shared, headers: &HeaderMap) -> bool {
     }
 }
 
-fn wait_text(secs: u64) -> String {
-    if secs < 60 {
-        format!("{secs} giây")
+fn wait_text(lib: &Library, secs: u64) -> String {
+    let (text, n) = if secs < 60 {
+        ("{0} giây", secs)
     } else if secs < 3600 {
-        format!("{} phút", secs.div_ceil(60))
+        ("{0} phút", secs.div_ceil(60))
     } else {
-        format!("{} giờ", secs.div_ceil(3600))
-    }
+        ("{0} giờ", secs.div_ceil(3600))
+    };
+    lib.f(text, &[&n.to_string()])
+}
+
+fn locked_text(lib: &Library, secs: u64) -> String {
+    lib.f(
+        "Tạm khoá do nhập sai nhiều lần. Thử lại sau {0}.",
+        &[&wait_text(lib, secs)],
+    )
 }
 
 // ---------------------------------------------------------------- pages
@@ -197,14 +205,13 @@ struct OpenPage<'a> {
 
 impl OpenPage<'_> {
     fn day(&self, d: &str) -> String {
-        vn_date(d)
+        date(self.page.lang, d)
     }
 }
 
-fn vault_chrome<'a>(s: &'a Shared, headers: &HeaderMap) -> Chrome<'a> {
+fn vault_chrome(s: &Site) -> Chrome<'_> {
     let mut page = chrome(
         s,
-        headers,
         "Đơn thuốc gia đình",
         "Khu vực riêng, cần mã PIN.",
         "",
@@ -214,19 +221,13 @@ fn vault_chrome<'a>(s: &'a Shared, headers: &HeaderMap) -> Chrome<'a> {
     page
 }
 
-fn locked_page(
-    s: &Shared,
-    headers: &HeaderMap,
-    status: StatusCode,
-    message: String,
-    locked: bool,
-) -> Response {
+fn locked_page(s: &Site, status: StatusCode, message: String, locked: bool) -> Response {
     let mut res = html(
         status,
         LockedPage {
-            page: vault_chrome(s, headers),
+            page: vault_chrome(s),
             configured: s.vault.is_some(),
-            message,
+            message: s.lib().t(&message).to_owned(),
             locked,
         }
         .render(),
@@ -239,11 +240,11 @@ fn locked_page(
     res
 }
 
-pub async fn show(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn show(s: Site) -> Response {
     let Some(v) = &s.vault else {
-        return locked_page(&s, &headers, StatusCode::OK, String::new(), false);
+        return locked_page(&s, StatusCode::OK, String::new(), false);
     };
-    if let Some(data) = v.session(&headers) {
+    if let Some(data) = v.session(&s.headers) {
         let members = data
             .members
             .iter()
@@ -253,7 +254,7 @@ pub async fn show(State(s): State<Shared>, headers: HeaderMap) -> Response {
             })
             .collect();
         let body = OpenPage {
-            page: vault_chrome(&s, &headers),
+            page: vault_chrome(&s),
             members,
             idle: v.cfg.idle_minutes,
         }
@@ -270,17 +271,8 @@ pub async fn show(State(s): State<Shared>, headers: HeaderMap) -> Response {
         Err(_) => Verdict::Locked(0),
     };
     match verdict {
-        Verdict::Locked(secs) => locked_page(
-            &s,
-            &headers,
-            StatusCode::OK,
-            format!(
-                "Tạm khoá do nhập sai nhiều lần. Thử lại sau {}.",
-                wait_text(secs)
-            ),
-            true,
-        ),
-        Verdict::Allowed => locked_page(&s, &headers, StatusCode::OK, String::new(), false),
+        Verdict::Locked(secs) => locked_page(&s, StatusCode::OK, locked_text(s.lib(), secs), true),
+        Verdict::Allowed => locked_page(&s, StatusCode::OK, String::new(), false),
     }
 }
 
@@ -290,22 +282,17 @@ pub struct PinForm {
     pin: String,
 }
 
-pub async fn unlock(
-    State(s): State<Shared>,
-    headers: HeaderMap,
-    Form(form): Form<PinForm>,
-) -> Response {
-    if !same_origin(&s, &headers) {
-        return forbidden();
+pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
+    if !same_origin(&s) {
+        return forbidden(s.lib());
     }
     let Some(v) = &s.vault else {
-        return locked_page(&s, &headers, StatusCode::NOT_FOUND, String::new(), false);
+        return locked_page(&s, StatusCode::NOT_FOUND, String::new(), false);
     };
     let pin = form.pin.trim().to_owned();
     if check_pin(&pin).is_err() {
         return locked_page(
             &s,
-            &headers,
             StatusCode::BAD_REQUEST,
             "Mã PIN gồm đúng 6 chữ số.".into(),
             false,
@@ -316,7 +303,6 @@ pub async fn unlock(
     let Ok(permit) = v.attempt.clone().try_lock_owned() else {
         return locked_page(
             &s,
-            &headers,
             StatusCode::TOO_MANY_REQUESTS,
             "Đang kiểm tra một mã khác. Thử lại sau vài giây.".into(),
             false,
@@ -324,7 +310,7 @@ pub async fn unlock(
     };
     // The attempt runs in its own task: if the visitor disconnects, it still
     // finishes and is still counted.
-    let task = tokio::spawn(attempt(s.clone(), pin, permit));
+    let task = tokio::spawn(attempt(s.shared(), pin, permit));
     let outcome = match task.await {
         Ok(o) => o,
         Err(_) => Outcome::Error("Lỗi máy chủ. Thử lại.".into()),
@@ -334,15 +320,13 @@ pub async fn unlock(
             let Some(id) = v.start(data) else {
                 return locked_page(
                     &s,
-                    &headers,
                     StatusCode::INTERNAL_SERVER_ERROR,
                     "Không tạo được phiên. Thử lại.".into(),
                     false,
                 );
             };
             let mut res = StatusCode::SEE_OTHER.into_response();
-            res.headers_mut()
-                .insert(LOCATION, HeaderValue::from_static("/don-thuoc"));
+            res.headers_mut().insert(LOCATION, home(s.lang));
             res.headers_mut()
                 .insert(SET_COOKIE, v.set_cookie(&id, v.cfg.max_minutes * 60));
             res.headers_mut()
@@ -351,37 +335,31 @@ pub async fn unlock(
         }
         Outcome::Locked(secs) => locked_page(
             &s,
-            &headers,
             StatusCode::TOO_MANY_REQUESTS,
-            format!(
-                "Tạm khoá do nhập sai nhiều lần. Thử lại sau {}.",
-                wait_text(secs)
-            ),
+            locked_text(s.lib(), secs),
             true,
         ),
         Outcome::Wrong(Verdict::Locked(secs), _) => locked_page(
             &s,
-            &headers,
             StatusCode::UNAUTHORIZED,
-            format!("Sai mã PIN. Tạm khoá {}.", wait_text(secs)),
+            s.lib()
+                .f("Sai mã PIN. Tạm khoá {0}.", &[&wait_text(s.lib(), secs)]),
             true,
         ),
         Outcome::Wrong(Verdict::Allowed, failures) => {
             let left = qhealth_vault::guard::FREE_FAILURES.saturating_sub(failures);
             locked_page(
                 &s,
-                &headers,
                 StatusCode::UNAUTHORIZED,
-                format!("Sai mã PIN. Còn {left} lần thử trước khi bị tạm khoá."),
+                s.lib().f(
+                    "Sai mã PIN. Còn {0} lần thử trước khi bị tạm khoá.",
+                    &[&left.to_string()],
+                ),
                 false,
             )
         }
-        Outcome::Unavailable(msg) => {
-            locked_page(&s, &headers, StatusCode::SERVICE_UNAVAILABLE, msg, true)
-        }
-        Outcome::Error(msg) => {
-            locked_page(&s, &headers, StatusCode::INTERNAL_SERVER_ERROR, msg, false)
-        }
+        Outcome::Unavailable(msg) => locked_page(&s, StatusCode::SERVICE_UNAVAILABLE, msg, true),
+        Outcome::Error(msg) => locked_page(&s, StatusCode::INTERNAL_SERVER_ERROR, msg, false),
     }
 }
 
@@ -465,33 +443,45 @@ async fn attempt(s: Shared, pin: String, _permit: tokio::sync::OwnedMutexGuard<(
     }
 }
 
-fn forbidden() -> Response {
+/// The vault page in the visitor's language.
+fn home(lang: Lang) -> HeaderValue {
+    HeaderValue::from_static(match lang {
+        Lang::Vi => "/don-thuoc",
+        Lang::En => "/en/don-thuoc",
+        Lang::Ja => "/ja/don-thuoc",
+    })
+}
+
+fn forbidden(lib: &Library) -> Response {
     (
         StatusCode::FORBIDDEN,
         [("cache-control", NO_STORE)],
-        "Yêu cầu không hợp lệ.",
+        lib.t("Yêu cầu không hợp lệ.").to_owned(),
     )
         .into_response()
 }
 
-pub async fn lock(State(s): State<Shared>, headers: HeaderMap) -> Response {
-    if !same_origin(&s, &headers) {
-        return forbidden();
+pub async fn lock(s: Site) -> Response {
+    if !same_origin(&s) {
+        return forbidden(s.lib());
     }
     let mut res = StatusCode::SEE_OTHER.into_response();
-    res.headers_mut()
-        .insert(LOCATION, HeaderValue::from_static("/don-thuoc"));
+    res.headers_mut().insert(LOCATION, home(s.lang));
     res.headers_mut()
         .insert("cache-control", HeaderValue::from_static(NO_STORE));
     if let Some(v) = &s.vault {
-        v.end(&headers);
+        v.end(&s.headers);
         res.headers_mut().insert(SET_COOKIE, v.set_cookie("", 0));
     }
     res
 }
 
-/// `2026-09-12` → `12/09/2026`; anything else stays as it is.
-fn vn_date(d: &str) -> String {
+/// `2026-09-12` → `12/09/2026` in Vietnamese; the other languages keep the
+/// international form, which nobody can misread.
+fn date(lang: Lang, d: &str) -> String {
+    if lang != Lang::Vi {
+        return d.to_owned();
+    }
     match d.split('-').collect::<Vec<_>>()[..] {
         [y, m, day] if y.len() == 4 => format!("{day}/{m}/{y}"),
         _ => d.to_owned(),

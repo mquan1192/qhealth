@@ -23,6 +23,8 @@ config/example/      qhealth.toml, vault-sample.toml (fake data)
 
 ## Routes (Vietnamese slugs)
 
+Every page is also at `/en/…` and `/ja/…` with the same slug. The address alone decides the language: no cookie, no redirect by browser language. At start-up `Library::load_all` builds one library with its own search index per language; a missing or stale translation stops the build in tests and in `qhealth check`.
+
 `/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/thuoc[/<slug>]` · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
 
 ## Search

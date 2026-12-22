@@ -1,0 +1,36 @@
+# English and Japanese for content/foods/dairy.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Sữa bò tươi là nguồn canxi và đạm dễ dùng cho mọi lứa tuổi."
+en = "Fresh cow's milk is an easy source of calcium and protein for all ages."
+ja = "牛乳は、どの年齢でもとりやすいカルシウムとたんぱく質の供給源です。"
+
+[[t]]
+vi = "Bản ghi là sữa nguyên kem 3,25% béo, không bổ sung vitamin A, D; sữa có bổ sung sẽ ghi trên nhãn."
+en = "The record is whole milk with 3.25% fat, without added vitamins A and D; fortified milk says so on the label."
+ja = "データは乳脂肪3.25％の全脂牛乳で、ビタミンA・Dは無添加。強化牛乳は表示に記載がある。"
+
+[[t]]
+vi = "Folate (vitamin B9) tính theo µg DFE."
+en = "Folate (vitamin B9) is given in µg DFE."
+ja = "葉酸（ビタミンB9）はµg DFEで表示。"
+
+[[t]]
+vi = "Sữa chua cho canxi và đạm tương tự sữa tươi."
+en = "Yogurt gives calcium and protein much like milk."
+ja = "ヨーグルトのカルシウムとたんぱく質は牛乳とほぼ同じです。"
+
+[[t]]
+vi = "Bản ghi là sữa chua không đường làm từ sữa nguyên kem; sữa chua có đường có thêm đường."
+en = "The record is unsweetened whole-milk yogurt; sweetened yogurt has added sugar."
+ja = "データは全脂牛乳の無糖ヨーグルト。加糖のものは砂糖が加わる。"
+
+[[t]]
+vi = "Phô mai rất giàu canxi và đạm, nhưng nhiều béo bão hòa và muối."
+en = "Cheese is very rich in calcium and protein, but high in saturated fat and salt."
+ja = "チーズはカルシウムとたんぱく質がとても多い一方、飽和脂肪酸と塩分も多めです。"
+
+[[t]]
+vi = "Bản ghi là phô mai cheddar; phô mai miếng tam giác cho trẻ là phô mai chế biến, thành phần khác."
+en = "The record is cheddar; the triangle cheese sold for children is processed cheese with a different composition."
+ja = "データはチェダーチーズ。子ども向けの三角チーズはプロセスチーズで、成分が異なる。"

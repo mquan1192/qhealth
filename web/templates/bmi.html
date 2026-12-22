@@ -1,61 +1,61 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-tool">
-  <p class="eyebrow">Công cụ</p>
+  <p class="eyebrow">{{ page.t("Công cụ") }}</p>
   <h1>{{ page.title }}</h1>
-  <p class="lead">Dành cho người từ 18 tuổi. Kết quả tính ngay trong trình duyệt; QHealth không lưu số đo của bạn.</p>
+  <p class="lead">{{ page.t("Dành cho người từ 18 tuổi. Kết quả tính ngay trong trình duyệt; QHealth không lưu số đo của bạn.") }}</p>
 </header>
 
-<div class="bmi" data-bmi data-bands="{{ bands_json }}" data-scale-lo="15" data-scale-hi="35" data-waist-nam="{{ waist_men }}" data-waist-nu="{{ waist_women }}">
-  <form class="bmi-form" action="/bmi" method="get" novalidate>
+<div class="bmi" data-bmi data-point="{{ page.point() }}" data-msg-empty="{{ page.t("Nhập chiều cao và cân nặng để xem kết quả.") }}" data-msg-number="{{ page.t("Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số.") }}" data-msg-height="{{ page.t("Chiều cao cần trong khoảng 100–230 cm.") }}" data-msg-weight="{{ page.t("Cân nặng cần trong khoảng 25–300 kg.") }}" data-bands="{{ bands_json }}" data-scale-lo="15" data-scale-hi="35" data-waist-nam="{{ waist_men }}" data-waist-nu="{{ waist_women }}">
+  <form class="bmi-form" action="{{ page.lang.base() }}/bmi" method="get" novalidate>
     <div class="field">
-      <label for="cao">Chiều cao (cm)</label>
-      <input id="cao" name="cao" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ cao }}" placeholder="Ví dụ: 165" required>
+      <label for="cao">{{ page.t("Chiều cao (cm)") }}</label>
+      <input id="cao" name="cao" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ cao }}" placeholder="{{ page.t("Ví dụ: 165") }}" required>
     </div>
     <div class="field">
-      <label for="nang">Cân nặng (kg)</label>
-      <input id="nang" name="nang" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ nang }}" placeholder="Ví dụ: 60" required>
+      <label for="nang">{{ page.t("Cân nặng (kg)") }}</label>
+      <input id="nang" name="nang" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ nang }}" placeholder="{{ page.t("Ví dụ: 60") }}" required>
     </div>
     <fieldset class="field sex">
-      <legend>Giới tính <span class="muted">(để xét vòng bụng, không bắt buộc)</span></legend>
-      <label><input type="radio" name="gioi" value="nam"{% if gioi == "nam" %} checked{% endif %}> Nam</label>
-      <label><input type="radio" name="gioi" value="nu"{% if gioi == "nu" %} checked{% endif %}> Nữ</label>
+      <legend>{{ page.t("Giới tính") }} <span class="muted">{{ page.t("(để xét vòng bụng, không bắt buộc)") }}</span></legend>
+      <label><input type="radio" name="gioi" value="nam"{% if gioi == "nam" %} checked{% endif %}> {{ page.t("Nam") }}</label>
+      <label><input type="radio" name="gioi" value="nu"{% if gioi == "nu" %} checked{% endif %}> {{ page.t("Nữ") }}</label>
     </fieldset>
     <div class="field">
-      <label for="vong">Vòng bụng (cm) <span class="muted">không bắt buộc</span></label>
-      <input id="vong" name="vong" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ vong }}" placeholder="Đo ngang giữa xương sườn cuối và mào chậu">
+      <label for="vong">{{ page.t("Vòng bụng (cm)") }} <span class="muted">{{ page.t("không bắt buộc") }}</span></label>
+      <input id="vong" name="vong" type="text" inputmode="decimal" autocomplete="off" maxlength="8" value="{{ vong }}" placeholder="{{ page.t("Đo ngang giữa xương sườn cuối và mào chậu") }}">
     </div>
-    <button type="submit">Tính BMI</button>
+    <button type="submit">{{ page.t("Tính BMI") }}</button>
   </form>
 
   <section class="bmi-result card-solid" aria-live="polite" aria-labelledby="bmi-h">
-    <h2 id="bmi-h" class="sr">Kết quả</h2>
-    <p class="bmi-error" data-bmi-error{% if error.is_empty() %} hidden{% endif %}>{{ error }}</p>
+    <h2 id="bmi-h" class="sr">{{ page.t("Kết quả") }}</h2>
+    <p class="bmi-error" data-bmi-error{% if error.is_empty() %} hidden{% endif %}>{{ page.t(error) }}</p>
     <div class="bmi-top">
       <p class="bmi-value"><span data-bmi-value>{% match result %}{% when Some with (r) %}{{ r.value }}{% when None %}–{% endmatch %}</span> <span class="unit">kg/m²</span></p>
-      <p class="bmi-band" data-bmi-band{% match result %}{% when Some with (r) %} data-key="{{ r.band.key }}">{{ r.band.label }}{% when None %} hidden>{% endmatch %}</p>
+      <p class="bmi-band" data-bmi-band{% match result %}{% when Some with (r) %} data-key="{{ r.band.key }}">{{ page.t(r.band.label) }}{% when None %} hidden>{% endmatch %}</p>
     </div>
-    <svg class="bmi-scale" viewBox="0 0 100 16" preserveAspectRatio="none" role="img" aria-label="Thang BMI từ 15 đến 35: thiếu cân dưới 18,5; bình thường 18,5 đến 22,9; thừa cân 23 đến 24,9; béo phì độ I 25 đến 29,9; béo phì độ II từ 30">
+    <svg class="bmi-scale" viewBox="0 0 100 16" preserveAspectRatio="none" role="img" aria-label="{{ page.t("Thang BMI từ 15 đến 35: thiếu cân dưới 18,5; bình thường 18,5 đến 22,9; thừa cân 23 đến 24,9; béo phì độ I 25 đến 29,9; béo phì độ II từ 30") }}">
       {% for b in bands %}<rect class="seg-{{ b.key }}" x="{{ self.band_x(loop.index0) }}" y="7" width="{{ self.band_w(loop.index0) }}" height="6"/>{% endfor %}
       <polygon data-bmi-marker class="marker" points="-2,0 2,0 0,5" transform="translate({% match result %}{% when Some with (r) %}{{ r.pos }}{% when None %}-10{% endmatch %} 0)"/>
     </svg>
     <ol class="bmi-legend" aria-hidden="true">
-      <li>15</li><li>18,5</li><li>23</li><li>25</li><li>30</li>
+      <li>15</li><li>18{{ page.point() }}5</li><li>23</li><li>25</li><li>30</li>
     </ol>
-    <p class="bmi-advice" data-bmi-advice>{% match result %}{% when Some with (r) %}{{ r.band.advice }}{% when None %}Nhập chiều cao và cân nặng để xem kết quả.{% endmatch %}</p>
-    <p class="bmi-waist callout warn" data-bmi-waist{% match result %}{% when Some with (r) %}{% if r.waist_over != Some(true) %} hidden{% endif %}{% when None %} hidden{% endmatch %}>Vòng bụng từ <span data-bmi-waist-limit>{% match result %}{% when Some with (r) %}{{ r.waist_limit }}{% when None %}{% endmatch %}</span> cm trở lên: theo Bộ Y tế đây là béo phì dạng nam (mỡ tập trung ở bụng). Nên trao đổi với bác sĩ.</p>
+    <p class="bmi-advice" data-bmi-advice>{% match result %}{% when Some with (r) %}{{ page.t(r.band.advice) }}{% when None %}{{ page.t("Nhập chiều cao và cân nặng để xem kết quả.") }}{% endmatch %}</p>
+    <p class="bmi-waist callout warn" data-bmi-waist{% match result %}{% when Some with (r) %}{% if r.waist_over != Some(true) %} hidden{% endif %}{% when None %} hidden{% endmatch %}>{{ page.t("Vòng bụng từ") }} <span data-bmi-waist-limit>{% match result %}{% when Some with (r) %}{{ r.waist_limit }}{% when None %}{% endmatch %}</span> {{ page.t("cm trở lên: theo Bộ Y tế đây là béo phì dạng nam (mỡ tập trung ở bụng). Nên trao đổi với bác sĩ.") }}</p>
   </section>
 </div>
 
 <section class="block">
-  <h2>Đọc kết quả thế nào</h2>
+  <h2>{{ page.t("Đọc kết quả thế nào") }}</h2>
   <ul class="checks">
-    <li>BMI = cân nặng (kg) chia bình phương chiều cao (m). Ngưỡng trên là của Bộ Y tế, theo tiêu chuẩn WHO áp dụng cho người châu Á.</li>
-    <li>Vòng bụng từ 90 cm ở nam, từ 80 cm ở nữ là béo phì dạng nam theo Bộ Y tế.</li>
-    <li>Trẻ em và thanh thiếu niên dưới 18 tuổi không dùng thang này: BMI được so với bảng theo tuổi và giới của WHO (chuẩn cho trẻ dưới 5 tuổi và tham chiếu 5–19 tuổi). Hãy hỏi bác sĩ nhi hoặc trạm y tế.</li>
-    <li>Kết quả chỉ để tham khảo, không thay cho khám bác sĩ.</li>
+    <li>{{ page.t("BMI = cân nặng (kg) chia bình phương chiều cao (m). Ngưỡng trên là của Bộ Y tế, theo tiêu chuẩn WHO áp dụng cho người châu Á.") }}</li>
+    <li>{{ page.t("Vòng bụng từ 90 cm ở nam, từ 80 cm ở nữ là béo phì dạng nam theo Bộ Y tế.") }}</li>
+    <li>{{ page.t("Trẻ em và thanh thiếu niên dưới 18 tuổi không dùng thang này: BMI được so với bảng theo tuổi và giới của WHO (chuẩn cho trẻ dưới 5 tuổi và tham chiếu 5–19 tuổi). Hãy hỏi bác sĩ nhi hoặc trạm y tế.") }}</li>
+    <li>{{ page.t("Kết quả chỉ để tham khảo, không thay cho khám bác sĩ.") }}</li>
   </ul>
-  <p><a href="/theo-tuoi">Xem việc nên làm theo độ tuổi</a> · <a href="/dinh-duong/nang-luong">Nhu cầu năng lượng</a></p>
+  <p><a href="{{ page.lang.base() }}/theo-tuoi">{{ page.t("Xem việc nên làm theo độ tuổi") }}</a> · <a href="{{ page.lang.base() }}/dinh-duong/nang-luong">{{ page.t("Nhu cầu năng lượng") }}</a></p>
 </section>
 {% include "partials/refs.html" %}
 {% endblock %}
