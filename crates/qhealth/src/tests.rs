@@ -740,3 +740,19 @@ async fn vault_speaks_the_language_of_the_page() {
     assert_eq!(status, StatusCode::SEE_OTHER);
     assert_eq!(headers.get(header::LOCATION).unwrap(), "/ja/don-thuoc");
 }
+
+#[tokio::test]
+async fn the_footer_shows_the_version_of_the_build() {
+    let f = fixture("version", false);
+    for (uri, label) in [
+        ("/", "Phiên bản"),
+        ("/don-thuoc", "Phiên bản"),
+        ("/khong-co-trang-nay", "Phiên bản"),
+        ("/en/", "Version"),
+        ("/ja/", "バージョン"),
+    ] {
+        let (_, _, body) = get(&f.app, uri).await;
+        let want = format!("{label} {}</span>", env!("CARGO_PKG_VERSION"));
+        assert!(body.contains(&want), "{uri} lacks {want}");
+    }
+}

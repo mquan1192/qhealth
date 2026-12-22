@@ -23,7 +23,7 @@ only with both the PIN and the pepper.
 
 ```sh
 useradd --system --home-dir /var/lib/health --shell /usr/sbin/nologin health
-tag=v0.1.0
+tag=v0.1.1
 mkdir -p /opt/health/releases/$tag
 sha256sum -c SHA256SUMS                       # next to the downloaded archive
 gh attestation verify qhealth-x86_64-linux.tar.gz --repo mquan1192/qhealth   # optional

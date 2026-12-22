@@ -48,7 +48,7 @@
   <div class="wrap">
     {% if page.translated() %}<p class="tr-note">{{ page.t("Bản dịch từ tiếng Việt. Nếu có chỗ khác nhau, bản tiếng Việt là bản gốc.") }} <a href="{{ page.vi_path() }}" lang="vi" hreflang="vi">Xem bản tiếng Việt</a></p>{% endif %}
     <p class="disclaimer">{{ page.h("<strong>Lưu ý:</strong> Thông tin trên QHealth chỉ nhằm tham khảo và phổ biến kiến thức sức khỏe, không phải lời khuyên y khoa, chẩn đoán hay hướng dẫn điều trị cho bất kỳ ai. Không tự ý dùng, ngừng hoặc đổi liều thuốc theo nội dung trang này; hãy hỏi bác sĩ, dược sĩ và đọc kỹ tờ hướng dẫn sử dụng. Khẩn cấp: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
-    <p class="foot-links"><a href="{{ page.lang.base() }}/nguon">{{ page.t("Nguồn tham khảo") }}</a> · <a href="{{ page.lang.base() }}/huong-dan/gioi-thieu">{{ page.t("Giới thiệu và cách dùng") }}</a> · <a href="https://github.com/mquan1192/qhealth">{{ page.t("Mã nguồn") }}</a></p>
+    <p class="foot-links"><a href="{{ page.lang.base() }}/nguon">{{ page.t("Nguồn tham khảo") }}</a> · <a href="{{ page.lang.base() }}/huong-dan/gioi-thieu">{{ page.t("Giới thiệu và cách dùng") }}</a> · <a href="https://github.com/mquan1192/qhealth">{{ page.t("Mã nguồn") }}</a> · <span class="foot-version">{{ page.t("Phiên bản") }} {{ page.version() }}</span></p>
   </div>
 </footer>
 <nav class="tabbar lg" aria-label="{{ page.t("Điều hướng nhanh") }}">

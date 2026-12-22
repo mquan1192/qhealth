@@ -49,6 +49,11 @@ impl Chrome<'_> {
         &NAV
     }
 
+    /// The version of this build (workspace `Cargo.toml`), for the footer.
+    pub fn version(&self) -> &'static str {
+        env!("CARGO_PKG_VERSION")
+    }
+
     /// This page in every language. A missing page leads to the home pages.
     pub fn langs(&self) -> Vec<LangLink> {
         let path = if self.path == "/404" { "/" } else { &self.path };
