@@ -90,8 +90,11 @@ impl Pepper {
     /// Reads 64 hex digits. Also accepts the line of an environment file,
     /// `QHEALTH_VAULT_PEPPER=<hex>`, so the operator keeps one copy.
     pub fn parse(text: &str) -> Result<Self, Error> {
-        let text = text.trim();
-        let text = text.strip_prefix(concat!(env_var!(), "=")).unwrap_or(text);
+        // An environment file may hold other variables too.
+        let text = text
+            .lines()
+            .find_map(|l| l.trim().strip_prefix(concat!(env_var!(), "=")))
+            .unwrap_or(text);
         let bytes = hex::decode(text.trim())
             .ok_or_else(|| Error::Pepper("not hex".into()))?
             .try_into()
@@ -281,6 +284,8 @@ mod tests {
         let line = p.to_env_line();
         assert!(line.starts_with("QHEALTH_VAULT_PEPPER="));
         assert_eq!(Pepper::parse(&line).unwrap().0, p.0);
+        let shared = format!("OTHER_VAR=abcd\n{line}THIRD=x\n");
+        assert_eq!(Pepper::parse(&shared).unwrap().0, p.0);
         assert!(Pepper::parse("OTHER_VAR=abcd").is_err());
     }
 

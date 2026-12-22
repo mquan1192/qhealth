@@ -1,8 +1,8 @@
 # Installing QHealth on a QHome web host
 
 This follows the QHome site contract. Site id `health`, host
-`qhealth.qhome.cloud` behind Cloudflare Access, listening on
-`127.0.0.1:8095`. Nothing here is specific to one machine; the operator
+`qhealth.qhome.cloud`, public since 2026-12-22 except `/don-thuoc` (see
+"Cloudflare Access"), listening on `127.0.0.1:8095`. Nothing here is specific to one machine; the operator
 keeps the real files.
 
 ## Layout
@@ -12,7 +12,7 @@ keeps the real files.
 | `/opt/health/releases/<tag>/` | an unpacked release archive | root, read-only |
 | `/opt/health/current` | symlink to the running release | root |
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
-| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret | root, 0600 |
+| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc` | root, 0600 |
 | `/var/lib/health/vault.qhv` | the sealed prescription vault | health, 0600 |
 | `/var/lib/health/vault-guard.json` | failure counter, written by the server | health, 0600 |
 
@@ -42,6 +42,40 @@ curl -fsS http://127.0.0.1:8095/healthz      # ok
 ```
 
 The vault file is read on every unlock, so replacing it needs no restart.
+
+## The password of the medicine pages
+
+`/thuoc` and its search results stay closed until a password is set, and ask
+for it afterwards. To set or change it, as root (the text is not shown and
+does not land in the shell history):
+
+```sh
+f=/etc/qhome/health.env
+[ -e "$f" ] || install -m 0600 -o root -g root /dev/null "$f"
+read -rsp 'Password: ' p; echo
+sed -i '/^QHEALTH_MEDICINE_PASSWORD=/d' "$f"
+printf 'QHEALTH_MEDICINE_PASSWORD=%s\n' "$p" >> "$f"; unset p
+systemctl restart qhealth
+```
+
+Use letters and digits. A restart asks every visitor again. This is a light
+lock for passers-by, not a protection for private data: use another number
+than the PIN of the vault.
+
+## Cloudflare Access
+
+The site is public; only the prescription vault stays behind Access. One
+self-hosted application with these three destinations (each covers the paths
+below it):
+
+- `qhealth.qhome.cloud/don-thuoc`
+- `qhealth.qhome.cloud/en/don-thuoc`
+- `qhealth.qhome.cloud/ja/don-thuoc`
+
+They hold every route of the vault in `crates/qhealth/src/app.rs`: `GET
+/don-thuoc` (the only one that shows prescriptions), `POST
+/don-thuoc/mo-khoa`, `POST /don-thuoc/khoa`. No JSON endpoint returns vault
+data. Create the application before the host name goes public.
 
 ## Upgrade and roll back
 

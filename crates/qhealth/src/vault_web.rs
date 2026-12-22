@@ -152,7 +152,7 @@ fn now_secs() -> u64 {
 }
 
 /// Accepts a form post only when the browser says it comes from this site.
-fn same_origin(s: &Site) -> bool {
+pub fn same_origin(s: &Site) -> bool {
     let header = |n: &str| s.headers.get(n).and_then(|v| v.to_str().ok());
     match header("sec-fetch-site") {
         Some("same-origin") => true,
@@ -172,7 +172,7 @@ fn wait_text(lib: &Library, secs: u64) -> String {
     lib.f(text, &[&n.to_string()])
 }
 
-fn locked_text(lib: &Library, secs: u64) -> String {
+pub fn locked_text(lib: &Library, secs: u64) -> String {
     lib.f(
         "Tạm khoá do nhập sai nhiều lần. Thử lại sau {0}.",
         &[&wait_text(lib, secs)],
@@ -452,7 +452,7 @@ fn home(lang: Lang) -> HeaderValue {
     })
 }
 
-fn forbidden(lib: &Library) -> Response {
+pub fn forbidden(lib: &Library) -> Response {
     (
         StatusCode::FORBIDDEN,
         [("cache-control", NO_STORE)],

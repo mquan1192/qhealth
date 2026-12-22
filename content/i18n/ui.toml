@@ -793,6 +793,56 @@ en = "A private area for the family. Enter the 6-digit PIN to open it."
 ja = "家族専用の場所です。6桁のPINを入力して開いてください。"
 
 [[t]]
+vi = "Tra cứu thuốc đang khoá"
+en = "Medicines are locked"
+ja = "薬の検索はロック中です"
+
+[[t]]
+vi = "Mục thuốc cần mật khẩu để xem."
+en = "The medicine section needs a password."
+ja = "薬のページを見るにはパスワードが必要です。"
+
+[[t]]
+vi = "Tra cứu thuốc"
+en = "Medicines"
+ja = "薬の検索"
+
+[[t]]
+vi = "Mục này tạm khoá. Nhập mật khẩu để xem."
+en = "This section is locked for now. Enter the password to see it."
+ja = "このページは現在ロックされています。見るにはパスワードを入力してください。"
+
+[[t]]
+vi = "Mật khẩu"
+en = "Password"
+ja = "パスワード"
+
+[[t]]
+vi = "Mục này đang khoá."
+en = "This section is locked."
+ja = "このページはロックされています。"
+
+[[t]]
+vi = "Cần thông tin về thuốc ngay? Hỏi bác sĩ, dược sĩ hoặc đọc tờ hướng dẫn trong hộp thuốc. Khẩn cấp: gọi <strong>115</strong>."
+en = "Need to know about a medicine now? Ask a doctor or pharmacist, or read the leaflet in the box. In an emergency in Vietnam, call <strong>115</strong>."
+ja = "今すぐ薬の情報が必要なときは、医師や薬剤師に聞くか、箱の中の説明書を読んでください。緊急のときは（ベトナムでは）<strong>115</strong>に電話してください。"
+
+[[t]]
+vi = "Sai mật khẩu. Thử lại."
+en = "Wrong password. Try again."
+ja = "パスワードが違います。もう一度入力してください。"
+
+[[t]]
+vi = "Tên thuốc: cần mật khẩu để xem"
+en = "Medicine names: password needed"
+ja = "薬の名前：パスワードが必要です"
+
+[[t]]
+vi = "Có kết quả trong mục thuốc. Nhập mật khẩu để xem."
+en = "There are results in the medicine section. Enter the password to see them."
+ja = "薬のページに結果があります。見るにはパスワードを入力してください。"
+
+[[t]]
 vi = "Mã PIN"
 en = "PIN"
 ja = "PIN"

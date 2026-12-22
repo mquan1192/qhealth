@@ -20,6 +20,7 @@ mod assets;
 mod bmi;
 mod cli;
 mod config;
+mod gate;
 mod pages;
 mod vault_web;
 
@@ -84,16 +85,18 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
         ),
         None => None,
     };
+    let gate = gate::Gate::new(cfg.medicine_password.clone(), cfg.secure_cookies)?;
     Ok(Arc::new(AppState {
         libs,
         cfg,
         assets: assets::Assets::new(),
         vault,
+        gate,
     }))
 }
 
 fn serve(args: &[String]) -> Result<(), String> {
-    let cfg = match args {
+    let mut cfg = match args {
         [] => Config::local(),
         [flag, path] if flag == "--config" => {
             let text = std::fs::read_to_string(path).map_err(|e| format!("{path}: {e}"))?;
@@ -101,6 +104,7 @@ fn serve(args: &[String]) -> Result<(), String> {
         }
         _ => return Err("usage: qhealth serve [--config FILE]".into()),
     };
+    cfg.medicine_password = std::env::var(gate::ENV).ok();
     let listen = cfg.listen;
     let state = state(cfg)?;
     let rt = tokio::runtime::Builder::new_multi_thread()

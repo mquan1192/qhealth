@@ -10,6 +10,7 @@ use qhealth_content::*;
 use serde::Deserialize;
 
 use crate::app::{Site, html};
+use crate::gate;
 
 const PAGE_CACHE: &str = "public, max-age=300";
 
@@ -753,7 +754,17 @@ struct MedicinesPage<'a> {
     groups: Vec<(String, Vec<&'a Medicine>)>,
 }
 
-pub async fn medicines(s: Site) -> Response {
+#[derive(Deserialize)]
+pub struct MedicinesQuery {
+    /// Where to go after the password, e.g. back to a search.
+    #[serde(default)]
+    ve: String,
+}
+
+pub async fn medicines(s: Site, Query(q): Query<MedicinesQuery>) -> Response {
+    if !s.gate.open(&s.headers) {
+        return gate::ask(&s, StatusCode::OK, "", &q.ve);
+    }
     let mut groups: Vec<(String, Vec<&Medicine>)> = Vec::new();
     for m in &s.lib().medicines {
         match groups.iter_mut().find(|(g, _)| *g == m.group) {
@@ -768,11 +779,11 @@ pub async fn medicines(s: Site) -> Response {
         "thuoc",
         "/thuoc",
     );
-    html(
+    gate::noindex(html(
         StatusCode::OK,
         MedicinesPage { page, groups }.render(),
-        PAGE_CACHE,
-    )
+        gate::CACHE,
+    ))
 }
 
 #[derive(Template)]
@@ -784,6 +795,10 @@ struct MedicinePage<'a> {
 }
 
 pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
+    if !s.gate.open(&s.headers) {
+        let back = format!("{}/thuoc/{slug}", s.lang.base());
+        return gate::ask(&s, StatusCode::OK, "", &back);
+    }
     let Some(m) = s.lib().medicine(&slug) else {
         return missing(&s);
     };
@@ -794,7 +809,7 @@ pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
         "thuoc",
         format!("/thuoc/{}", m.slug),
     );
-    html(
+    gate::noindex(html(
         StatusCode::OK,
         MedicinePage {
             page,
@@ -802,8 +817,8 @@ pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
             refs: s.lib().sources_of(&m.refs),
         }
         .render(),
-        PAGE_CACHE,
-    )
+        gate::CACHE,
+    ))
 }
 
 // ---------------------------------------------------------------- supplements
@@ -1210,6 +1225,8 @@ pub struct SearchQuery {
 struct SearchPage<'a> {
     page: Chrome<'a>,
     hits: Vec<&'a Entry>,
+    /// Medicines match, but this visitor has not given the password.
+    locked: bool,
     topics: &'static [&'static str],
 }
 
@@ -1230,7 +1247,8 @@ pub const TOPICS: [&str; 10] = [
 
 pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
-    let hits = s.lib().search(&query, 50);
+    let mut hits = s.lib().search(&query, 50);
+    let locked = hide_medicines(&s, &mut hits);
     let mut page = chrome(
         &s,
         if query.trim().is_empty() {
@@ -1249,11 +1267,28 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
         SearchPage {
             page,
             hits,
+            locked,
             topics: &TOPICS,
         }
         .render(),
-        "no-cache",
+        "private, no-cache",
     )
+}
+
+/// Whether a search result is a medicine page.
+fn is_medicine(e: &Entry) -> bool {
+    e.url.contains("/thuoc/")
+}
+
+/// Takes the medicines out of search results for a visitor without the
+/// password; true when there were any.
+fn hide_medicines(s: &Site, hits: &mut Vec<&Entry>) -> bool {
+    if s.gate.open(&s.headers) {
+        return false;
+    }
+    let all = hits.len();
+    hits.retain(|e| !is_medicine(e));
+    hits.len() < all
 }
 
 #[derive(serde::Serialize)]
@@ -1267,16 +1302,28 @@ struct Suggestion<'a> {
 /// is neither logged nor cached.
 pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
-    let list: Vec<Suggestion> = s
-        .lib()
-        .suggest(&query, 8)
+    // Enough to fill the list again when medicines are hidden.
+    let mut hits = s.lib().suggest(&query, 40);
+    let few = hits.len().min(8);
+    let locked = hits[..few].iter().any(|e| is_medicine(e)) && !s.gate.open(&s.headers);
+    hide_medicines(&s, &mut hits);
+    let door = format!("{}/thuoc", s.lang.base());
+    let mut list: Vec<Suggestion> = hits
         .into_iter()
+        .take(if locked { 7 } else { 8 })
         .map(|e| Suggestion {
             kind: &e.kind,
             title: &e.title,
             url: &e.url,
         })
         .collect();
+    if locked {
+        list.push(Suggestion {
+            kind: s.lib().t("Thuốc"),
+            title: s.lib().t("Tên thuốc: cần mật khẩu để xem"),
+            url: &door,
+        });
+    }
     ([(CACHE_CONTROL, "no-store")], axum::Json(list)).into_response()
 }
 

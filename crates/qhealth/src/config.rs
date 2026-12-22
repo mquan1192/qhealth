@@ -6,7 +6,7 @@ use std::path::PathBuf;
 
 use serde::Deserialize;
 
-#[derive(Debug, Clone, Deserialize)]
+#[derive(Clone, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Config {
     /// Address to listen on. Behind a reverse proxy: a loopback address.
@@ -22,6 +22,10 @@ pub struct Config {
     /// The prescription vault. Absent: `/don-thuoc` says it is not set up.
     #[serde(default)]
     pub vault: Option<VaultConfig>,
+    /// The password of the medicine pages. Never in the file: `serve` reads it
+    /// from the environment ([`crate::gate::ENV`]).
+    #[serde(skip)]
+    pub medicine_password: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -89,6 +93,7 @@ impl Config {
             public_origin: "http://127.0.0.1:8095".into(),
             secure_cookies: false,
             vault: None,
+            medicine_password: None,
         }
     }
 }

@@ -7,6 +7,7 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 - 2026-12-20: Liquid Glass UI proposal approved and applied in PR #1.
 - 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
 - 2026-12-22: approved the content plan from the search-demand survey: dishes with calories, then diet by condition, dengue and hand-foot-mouth, HPV; later flu and measles, weight loss, everyday questions, myth checks.
+- 2026-12-22: the site is public; the medicine section asks for a password for now (light lock, the owner enters it on the server); `/don-thuoc` stays behind Cloudflare Access; tag v0.1.1 and deploy through QHome-Network.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -34,6 +35,7 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 | T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | in PR |
 | T-022 | Version of the build in the footer of every page (from the workspace `Cargo.toml`), in three languages; version 0.1.1 | T3 | Opus 5.6 | pages.rs, base.html, ui.toml | VERIFIED: fmt, clippy, 76 tests, check, footer in a browser at 390 and 1440 px, light and dark |
 | T-023 | Favicon from the new QHealth logo (gold magnifier Q, green cross, deep blue tile), with the script that draws the whole set | T3 | Opus 5.6 | tools/logo/, web/static/favicon.svg | in PR; VERIFIED: clippy, tests, check, favicon served by the running site and viewed at 16 and 32 px |
+| T-024 | Password in front of the medicine pages, search results and suggestions, in three languages; HSTS; vault paths for Cloudflare Access | T2 | Opus 5.6 | gate.rs, medicine_locked.html, pages.rs, deploy/README.md | in PR; VERIFIED: fmt, clippy, tests, check, browser at 390 and 1440 px, light and dark |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

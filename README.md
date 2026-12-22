@@ -28,7 +28,7 @@
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
-| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. |
+| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, mở bằng mã PIN 6 số, tự khóa lại. |
 
@@ -88,6 +88,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | Kiểm sống | `/healthz` trả `ok` |
 | Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
 | Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
+| Đặt, đổi mật khẩu mục thuốc | `QHEALTH_MEDICINE_PASSWORD` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
 | Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
 
 ## 📁 Cấu trúc
@@ -125,6 +126,7 @@ cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn 
 - Bản tiếng Anh và tiếng Nhật do Claude dịch, chưa có người có chuyên môn y khoa đọc lại. Tiếng Việt là bản gốc.
 - Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
+- Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
 - Người cố tình nhập sai PIN nhiều lần có thể làm khu đơn thuốc bị khóa tạm thời.
 
 ## 📄 Giấy phép

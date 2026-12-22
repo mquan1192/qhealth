@@ -25,7 +25,7 @@ config/example/      qhealth.toml, vault-sample.toml (fake data)
 
 Every page is also at `/en/…` and `/ja/…` with the same slug. The address alone decides the language: no cookie, no redirect by browser language. At start-up `Library::load_all` builds one library with its own search index per language; a missing or stale translation stops the build in tests and in `qhealth check`.
 
-`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/thuoc[/<slug>]` · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
+`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/thuoc[/<slug>]` (password), `/thuoc/mo-khoa` (POST) · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
 
 ## Search
 
@@ -36,11 +36,13 @@ One ranking, on the server (`crates/qhealth-content/src/search.rs`): whole words
 - CSP: `default-src 'self'`, `script-src 'self'`, `style-src 'self'`, `img-src 'self' data:`, `frame-src https://www.youtube-nocookie.com`, `frame-ancestors 'none'`, `form-action 'self'`, `base-uri 'none'`, `object-src 'none'`. Plus `nosniff`, `Referrer-Policy`, `X-Frame-Options: DENY`, `COOP`, `Permissions-Policy`.
 - Markdown raw HTML is escaped; templates escape by default; the only `|safe` is rendered guide Markdown.
 - Theme cookie `qh_theme` (no tracking). Vault: see [04-VAULT](04-VAULT.md).
+- Medicine pages (`gate.rs`): a light lock, because the site is public. Password from `QHEALTH_MEDICINE_PASSWORD`, closed when it is not set; one random key per process in a cookie for 30 days; 10 wrong passwords in 10 minutes for the whole site close the form until the window ends. Search and suggestions hide medicines and say that there are some. The texts themselves are in this public repository.
+- HSTS when `public_origin` is `https://`.
 - Videos: no request to YouTube until the visitor clicks; then the `youtube-nocookie.com` player.
 
 ## Assets and caching
 
-CSS/JS/images are embedded with content-hashed names (`app.<16 hex>.css`, `immutable`, one year); fixed names one day; pages `max-age=300`; search and vault pages `no-cache` / `no-store`. Responses are compressed (br, gzip) by `tower-http`.
+CSS/JS/images are embedded with content-hashed names (`app.<16 hex>.css`, `immutable`, one year); fixed names one day; pages `max-age=300`; search, medicine and vault pages `private`, `no-cache` / `no-store`. Responses are compressed (br, gzip) by `tower-http`.
 
 ## Crates (all MIT or Apache-2.0; `deny.toml` enforces licences)
 
