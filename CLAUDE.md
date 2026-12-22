@@ -1,6 +1,6 @@
 # qhealth: rules for every agent
 
-QHealth is the family health knowledge site of QHome (proposed host `https://health.qhome.cloud/`): one Rust binary that serves nutrition, foods, life-stage prevention, medicines, supplements, doctor videos and a PIN-locked prescription vault. Read [docs/brief/00-PROMPT.md](docs/brief/00-PROMPT.md), the brief (01 → 05) and `docs/STATUS.md` first.
+QHealth is the family health knowledge site of QHome (proposed host `https://qhealth.qhome.cloud/`): one Rust binary that serves nutrition, foods, life-stage prevention, medicines, supplements, doctor videos and a PIN-locked prescription vault. Read [docs/brief/00-PROMPT.md](docs/brief/00-PROMPT.md), the brief (01 → 05) and `docs/STATUS.md` first.
 
 ## Non-negotiable
 

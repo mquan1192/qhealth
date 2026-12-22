@@ -12,7 +12,7 @@ pub struct Config {
     /// Address to listen on. Behind a reverse proxy: a loopback address.
     #[serde(default = "default_listen")]
     pub listen: SocketAddr,
-    /// Public origin, e.g. `https://health.qhome.cloud`. Used for canonical
+    /// Public origin, e.g. `https://qhealth.qhome.cloud`. Used for canonical
     /// links and to check the `Origin` of vault form posts.
     pub public_origin: String,
     /// Send cookies with `Secure` (default true; false only for plain-http

@@ -2,7 +2,7 @@
 # Sample configuration. Public values only; real paths are the operator's.
 
 listen = "127.0.0.1:8095"
-public_origin = "https://health.qhome.cloud"
+public_origin = "https://qhealth.qhome.cloud"
 secure_cookies = true
 
 [vault]
