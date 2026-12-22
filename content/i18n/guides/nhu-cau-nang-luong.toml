@@ -184,3 +184,8 @@ ja = """
 - 年齢の行と、性別・活動量の列を選びます。どの段階か分からないときは医療従事者に聞き、自己判断で表より大きく減らさないでください。
 - 具体的な料理に置き換えるには、[食品ピラミッド](/huong-dan/thap-dinh-duong)のページの「食品の単位」の換算をご覧ください。
 - QHealthは、見つけられた中で最新の2016年版を使っています。年齢区分や数値の違う古い表もあります。違う数値を見たら、文書の年を確認しましょう。"""
+
+[[t]]
+vi = "mỗi ngày, một ngày cần bao nhiêu calo, calo theo tuổi"
+en = "how many calories a day, daily calories, calories by age"
+ja = "1日 カロリー, 1日に必要なカロリー, 年齢別カロリー"

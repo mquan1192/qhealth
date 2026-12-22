@@ -38,6 +38,7 @@ slug = "ibuprofen"
 name = "Ibuprofen"
 name_en = "Ibuprofen"
 aliases = ["Advil", "Motrin"]
+second_choice = true
 group = "Hạ sốt, giảm đau"
 status = "mixed"
 status_note = "Dạng uống có hàm lượng trong giới hạn và dạng dùng ngoài có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 125); hàm lượng cao hơn giới hạn thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."

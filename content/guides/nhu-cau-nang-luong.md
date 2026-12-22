@@ -2,6 +2,7 @@
 slug = "nhu-cau-nang-luong"
 title = "Nhu cầu năng lượng và chất đạm theo tuổi"
 summary = "Bảng năng lượng (kcal/ngày) và chất đạm (g/ngày) khuyến nghị cho người Việt Nam theo tuổi, giới và mức hoạt động, theo sách của Bộ Y tế – Viện Dinh dưỡng năm 2016."
+keywords = "mỗi ngày, một ngày cần bao nhiêu calo, calo theo tuổi"
 section = "bo-y-te"
 order = 4
 reviewed = "2026-12-19"

@@ -57,7 +57,7 @@ foods drink drinking use using help helps about if any some more most rich high 
 each old year month age aged medicine drug pill disease not no too per so as by during while tell give \
 their his her he she they them make people person s source contain treat treatment cure";
 
-pub const EN_PHRASES: [(&str, &str); 35] = [
+pub const EN_PHRASES: [(&str, &str); 34] = [
     ("hypertension", "blood pressure"),
     ("clean a wound", "wound"),
     ("high cholesterol", "cholesterol"),
@@ -86,8 +86,7 @@ pub const EN_PHRASES: [(&str, &str); 35] = [
     ("weaning", "complementary foods"),
     ("solids", "complementary foods"),
     ("solid food", "complementary foods"),
-    ("weight loss", "overweight"),
-    ("lose weight", "overweight"),
+    ("lose weight", "weight loss"),
     ("fat person", "obesity"),
     ("can t sleep", "insomnia sleep"),
     ("cannot sleep", "insomnia sleep"),

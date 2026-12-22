@@ -19,7 +19,7 @@ calories in an egg | /thuc-pham/trung-ga /thuc-pham/trung-vit
 sweet potato calories | /thuc-pham/khoai-lang
 what should pregnant women eat | /theo-tuoi/mang-thai
 vaccines for babies | /huong-dan/tiem-chung-mo-rong /theo-tuoi/0-1-tuoi /theo-tuoi/1-5-tuoi
-constipation | /dinh-duong/chat-xo
+constipation | /dinh-duong/chat-xo /huong-dan/cau-hoi-hang-ngay
 insomnia | /thuc-pham-chuc-nang/melatonin
 how much water should I drink a day | /dinh-duong/nuoc
 how much salt per day | /dinh-duong/natri /huong-dan/muoi-duong-chat-beo
@@ -37,6 +37,16 @@ hand foot and mouth disease | /huong-dan/tay-chan-mieng
 what to eat with gout | /huong-dan/gut-nen-an-gi
 fatty liver diet | /huong-dan/gan-nhiem-mo-nen-an-gi
 diabetes diet | /huong-dan/tieu-duong-nen-an-gi
+flu symptoms | /huong-dan/cum-mua
+antibiotics for flu | /huong-dan/cum-mua
+dengue symptoms | /huong-dan/sot-xuat-huyet
+measles rash | /huong-dan/soi
+how to lose weight | /huong-dan/giam-can-an-toan
+weight loss injection | /huong-dan/giam-can-an-toan
+how many eggs a day | /huong-dan/cau-hoi-hang-ngay /thuc-pham/trung-ga
+insomnia | /huong-dan/cau-hoi-hang-ngay /thuc-pham-chuc-nang/melatonin
+do vaccines cause autism | /huong-dan/kiem-chung-loi-don
+detox | /huong-dan/kiem-chung-loi-don
 cervical cancer | /huong-dan/hpv-va-ung-thu-co-tu-cung
 ";
 
@@ -89,6 +99,11 @@ const JA: &str = "
 デング熱 | /huong-dan/sot-xuat-huyet
 手足口病 | /huong-dan/tay-chan-mieng
 痛風 食事 | /huong-dan/gut-nen-an-gi
+インフルエンザ | /huong-dan/cum-mua
+はしか | /huong-dan/soi
+減量 薬 | /huong-dan/giam-can-an-toan
+卵 1日何個 | /huong-dan/cau-hoi-hang-ngay /thuc-pham/trung-ga
+ワクチン 自閉症 | /huong-dan/kiem-chung-loi-don
 脂肪肝 | /huong-dan/gan-nhiem-mo-nen-an-gi
 糖尿病の食事 | /huong-dan/tieu-duong-nen-an-gi
 子宮頸がん | /huong-dan/hpv-va-ung-thu-co-tu-cung

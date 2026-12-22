@@ -4,7 +4,7 @@ title = "HPV: tiêm vắc xin lúc nào, tầm soát ra sao"
 summary = "HPV gây ra khoảng 95% ca ung thư cổ tử cung. Tiêm vắc xin sớm và tầm soát đều đặn giúp phòng được phần lớn; nam giới cũng có thể nhiễm và mắc bệnh do HPV."
 keywords = "vắc xin HPV, tiêm HPV, ung thư cổ tử cung, xét nghiệm HPV"
 section = "benh"
-order = 8
+order = 9
 reviewed = "2026-12-22"
 refs = ["yt-tu-du-co-tu-cung", "bn-who-co-tu-cung", "yt-who-hpv", "yt-tt13-2026-tiem-chung", "yt-ke-hoach-tcmr-2026-2028", "bn-vnexpress-hpv-2026"]
 +++

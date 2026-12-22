@@ -29,8 +29,9 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
 | T-017 | Search in everyday words (one server ranking, suggestions in every search box, empty-result page); foods ranked by nutrient; phone tables; medicine page safety first; sources grouped; Circular 32/2026 noted (news source, signed text not read) | T2 | Opus 5.6 | search.rs, search_questions.rs, web/ | done (PR #2) |
 | T-018 | English and Japanese: interface, all content, search (translated by Claude, not reviewed by a medical translator) | T2 | Opus 5.6 | content/i18n/, i18n.rs, words.rs, web/ | done (PR #2) |
-| T-019 | 30 Vietnamese dishes with estimated energy, protein and salt, computed from ingredients (21 foods added from SR28); page `/mon-an` | T2 | Opus 5.6 | content/dishes/, content/foods/, pages.rs | in PR |
-| T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | in PR |
+| T-019 | 30 Vietnamese dishes with estimated energy, protein and salt, computed from ingredients (21 foods added from SR28); page `/mon-an` | T2 | Opus 5.6 | content/dishes/, content/foods/, pages.rs | done (PR #4) |
+| T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | done (PR #4) |
+| T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | in PR |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
@@ -47,3 +48,6 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | 2026-12-22 | Dish figures are the sum of assumed raw ingredient weights, shown rounded and labelled as estimates; the assumed grams are on the page | No openly usable Vietnamese dish table was found; beef pho lands inside the published 350–400 kcal (test) | Replace the grams, or add measured values to the model |
 | 2026-12-22 | Known search noise, not fixed: "đau thần kinh tọa" (not covered) returns copper and magnesium, because three of its four words are on those pages | The 0.55 share in search.rs lets it through; raising it would lose everyday questions | Tune `MIN_SHARE` with more questions |
 | 2026-12-22 | Condition pages are found by title, summary and keywords, not body text | They name symptoms and medicines and pushed paracetamol below ibuprofen for a child's fever | Index the body again in `build_index` |
+| 2026-12-22 | Ibuprofen is marked `second_choice` and ranks below paracetamol | A fever in Vietnam may be dengue, where ibuprofen is dangerous | Remove the flag in ha-sot-giam-dau.toml |
+| 2026-12-22 | "Đậu phụ xốt cà chua" is spelled with "xốt"; "sốt" is kept for fever | A search for fever found the tofu dish | Rename in dishes.toml |
+| 2026-12-22 | In Japanese, two whole katakana words side by side do not count as one more word | "バインミー カロリー" found nothing | `word` in search.rs |

@@ -950,13 +950,14 @@ pub async fn moh(s: Site) -> Response {
 struct ConditionsPage<'a> {
     page: Chrome<'a>,
     guides: Vec<&'a Guide>,
+    questions: Vec<&'a Guide>,
 }
 
 pub async fn conditions(s: Site) -> Response {
     let page = chrome(
         &s,
         "Bệnh thường gặp: ăn gì, làm gì, khi nào đi khám",
-        "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết và tay chân miệng; phòng ngừa HPV.",
+        "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; giảm cân an toàn; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng, cúm và sởi; phòng ngừa HPV.",
         "benh",
         "/benh",
     );
@@ -965,6 +966,7 @@ pub async fn conditions(s: Site) -> Response {
         ConditionsPage {
             page,
             guides: s.lib().guides_in("benh").collect(),
+            questions: s.lib().guides_in("hoi-dap").collect(),
         }
         .render(),
         PAGE_CACHE,
@@ -985,7 +987,7 @@ pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
     };
     let nav = match g.meta.section.as_str() {
         "bo-y-te" => "bo-y-te",
-        "benh" => "benh",
+        "benh" | "hoi-dap" => "benh",
         _ => "",
     };
     let page = chrome(

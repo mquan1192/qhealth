@@ -9,5 +9,11 @@
   <li><a class="card" href="{{ page.lang.base() }}/huong-dan/{{ g.meta.slug }}"><span class="card-title">{{ g.meta.title }}</span><span class="card-sub">{{ g.meta.summary }}</span></a></li>
 {% endfor %}
 </ul>
+<h2>{{ page.t("Hỏi đáp và lời đồn") }}</h2>
+<ul class="cards">
+{% for g in questions %}
+  <li><a class="card" href="{{ page.lang.base() }}/huong-dan/{{ g.meta.slug }}"><span class="card-title">{{ g.meta.title }}</span><span class="card-sub">{{ g.meta.summary }}</span></a></li>
+{% endfor %}
+</ul>
 <p class="muted">{{ page.t("Các trang này giúp bạn hiểu và chuẩn bị câu hỏi cho bác sĩ, không thay cho khám bệnh.") }}</p>
 {% endblock %}

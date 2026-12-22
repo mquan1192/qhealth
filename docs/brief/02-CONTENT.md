@@ -14,7 +14,7 @@ All content lives in `content/` as TOML (structured items) or Markdown with TOML
 | `content/medicines/*.toml` | `[[medicine]]` | `/thuoc/<slug>` |
 | `content/supplements/*.toml` | `[[supplement]]` | `/thuc-pham-chuc-nang/<slug>` |
 | `content/videos.toml` | `[[channel]]` (allow-list) and `[[video]]` | `/bac-si` |
-| `content/guides/*.md` | `+++` TOML front matter (`slug`, `title`, `summary`, `section`, `order`, `reviewed`, `refs`) then Markdown | `/huong-dan/<slug>`; section `bo-y-te` is listed on `/bo-y-te`, section `benh` (one condition per page, optional `keywords` for search) on `/benh` |
+| `content/guides/*.md` | `+++` TOML front matter (`slug`, `title`, `summary`, `section`, `order`, `reviewed`, `refs`) then Markdown | `/huong-dan/<slug>`; section `bo-y-te` is listed on `/bo-y-te`, sections `benh` (one condition per page) and `hoi-dap` (everyday questions, health claims) on `/benh`; optional `keywords` for search |
 
 Slugs: lower-case ASCII without diacritics, digits and `-` (`vitamin-b12`, `rau-muong`, `tu-50-den-64-tuoi`).
 
