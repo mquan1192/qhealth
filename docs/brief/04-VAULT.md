@@ -12,7 +12,7 @@ Goal: the family's sample prescriptions, readable from any device after entering
 | Session theft | 256-bit random session id in memory only; cookie `__Host-qh_vault`, `HttpOnly`, `Secure`, `SameSite=Strict`; idle 10 min, max 30 min; "Khoá lại" ends it. |
 | Cross-site form posts | `Sec-Fetch-Site: same-origin` or a matching `Origin` required on POST. |
 | Caching and indexing | `Cache-Control: no-store`, `X-Robots-Tag: noindex`, `robots.txt` disallows `/don-thuoc`. |
-| Lock-out by a guesser (denial of service) | Accepted trade-off; the operator runs `qhealth vault reset-guard`. PROPOSED: put `/don-thuoc` behind Cloudflare Access (operator side) so strangers never reach the form. |
+| Lock-out by a guesser (denial of service) | Accepted trade-off; the operator runs `qhealth vault reset-guard`. `/don-thuoc`, `/en/don-thuoc` and `/ja/don-thuoc` go behind Cloudflare Access (operator side, owner decision 2026-12-20) so strangers never reach the form; see deploy/README.md. |
 
 ## Operator workflow (on a trusted machine)
 

@@ -9,8 +9,10 @@
     <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
   </form>
 </header>
+{% if locked %}<p class="callout"><a href="{{ page.lang.base() }}/thuoc?ve={{ page.lang.base() }}/tim-kiem%3Fq%3D{{ page.q.trim()|urlencode|urlencode }}">{{ page.t("Có kết quả trong mục thuốc. Nhập mật khẩu để xem.") }}</a></p>{% endif %}
 {% if page.q.trim().is_empty() %}
 <p class="muted">{{ page.t("Gõ câu hỏi như bạn vẫn nói, ví dụ “thiếu sắt ăn gì”. Không cần gõ dấu.") }}</p>
+{% else if hits.is_empty() && locked %}
 {% else if hits.is_empty() %}
 <p role="status"><strong>{{ page.f("Chưa có trang nào về “{0}”.", page.q.trim()) }}</strong></p>
 <p class="muted">{{ page.h("Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
@@ -22,7 +24,7 @@
 {% endfor %}
 </ul>
 {% endif %}
-{% if hits.is_empty() %}
+{% if hits.is_empty() && !locked %}
 <section class="block" aria-labelledby="topics-h">
   <h2 id="topics-h">{{ page.t("Chủ đề hay tìm") }}</h2>
   <ul class="topics">

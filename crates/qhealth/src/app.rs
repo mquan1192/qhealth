@@ -17,6 +17,7 @@ use tower_http::compression::CompressionLayer;
 
 use crate::assets::Assets;
 use crate::config::Config;
+use crate::gate::{self, Gate};
 use crate::vault_web::VaultRuntime;
 use crate::{pages, vault_web};
 
@@ -32,6 +33,7 @@ pub struct AppState {
     pub cfg: Config,
     pub assets: Assets,
     pub vault: Option<VaultRuntime>,
+    pub gate: Gate,
 }
 
 pub type Shared = Arc<AppState>;
@@ -103,6 +105,7 @@ fn site() -> Router<Shared> {
         .route("/theo-tuoi/{slug}", get(pages::stage))
         .route("/thuoc", get(pages::medicines))
         .route("/thuoc/{slug}", get(pages::medicine))
+        .route("/thuoc/mo-khoa", post(gate::unlock))
         .route("/thuc-pham-chuc-nang", get(pages::supplements))
         .route("/thuc-pham-chuc-nang/{slug}", get(pages::supplement))
         .route("/bac-si", get(pages::videos))
@@ -118,6 +121,7 @@ fn site() -> Router<Shared> {
 }
 
 pub fn router(state: Shared) -> Router {
+    let https = state.cfg.public_origin.starts_with("https://");
     Router::new()
         .route("/", get(pages::home))
         .route("/en/", get(pages::home))
@@ -136,11 +140,13 @@ pub fn router(state: Shared) -> Router {
         .route("/{name}", get(fixed_file))
         .fallback(pages::not_found)
         .layer(CompressionLayer::new())
-        .layer(middleware::from_fn(security_headers))
+        .layer(middleware::from_fn(move |req, next| {
+            security_headers(https, req, next)
+        }))
         .with_state(state)
 }
 
-async fn security_headers(req: Request, next: Next) -> Response {
+async fn security_headers(https: bool, req: Request, next: Next) -> Response {
     let mut res = next.run(req).await;
     let h = res.headers_mut();
     let set = |h: &mut HeaderMap, name: &'static str, value: &'static str| {
@@ -148,6 +154,9 @@ async fn security_headers(req: Request, next: Next) -> Response {
             .or_insert(HeaderValue::from_static(value));
     };
     set(h, "content-security-policy", CSP);
+    if https {
+        set(h, "strict-transport-security", "max-age=31536000");
+    }
     set(h, "x-content-type-options", "nosniff");
     set(h, "referrer-policy", "strict-origin-when-cross-origin");
     set(h, "x-frame-options", "DENY");
