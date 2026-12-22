@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-22 by Opus 5.6
-Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
+Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the operator installs it.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -32,6 +32,7 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | T-019 | 30 Vietnamese dishes with estimated energy, protein and salt, computed from ingredients (21 foods added from SR28); page `/mon-an` | T2 | Opus 5.6 | content/dishes/, content/foods/, pages.rs | done (PR #4) |
 | T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | done (PR #4) |
 | T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | in PR |
+| T-022 | Version of the build in the footer of every page (from the workspace `Cargo.toml`), in three languages; version 0.1.1 | T3 | Opus 5.6 | pages.rs, base.html, ui.toml | VERIFIED: fmt, clippy, 76 tests, check, footer in a browser at 390 and 1440 px, light and dark |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

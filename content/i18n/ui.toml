@@ -88,6 +88,11 @@ en = "Source code"
 ja = "ソースコード"
 
 [[t]]
+vi = "Phiên bản"
+en = "Version"
+ja = "バージョン"
+
+[[t]]
 vi = "Điều hướng nhanh"
 en = "Quick navigation"
 ja = "クイックメニュー"
