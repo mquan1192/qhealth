@@ -23,7 +23,7 @@ trứng bao nhiêu calo | /thuc-pham/trung-ga /thuc-pham/trung-vit
 khoai lang bao nhiêu calo | /thuc-pham/khoai-lang
 bà bầu nên ăn gì | /theo-tuoi/mang-thai
 lịch tiêm chủng cho bé | /huong-dan/tiem-chung-mo-rong /theo-tuoi/0-1-tuoi /theo-tuoi/1-5-tuoi
-táo bón | /dinh-duong/chat-xo
+táo bón | /dinh-duong/chat-xo /huong-dan/cau-hoi-hang-ngay
 cá | /thuc-pham/ca-thu /thuc-pham/ca-hoi /thuc-pham/ca-ro-phi
 mất ngủ | /thuc-pham-chuc-nang/melatonin
 uống nước bao nhiêu | /dinh-duong/nuoc
@@ -71,6 +71,20 @@ tay chan mieng | /huong-dan/tay-chan-mieng
 bé bị tay chân miệng | /huong-dan/tay-chan-mieng
 hpv | /huong-dan/hpv-va-ung-thu-co-tu-cung
 hạ đường huyết phải làm gì | /huong-dan/tieu-duong-nen-an-gi
+cúm a có nguy hiểm không | /huong-dan/cum-mua
+bệnh sởi | /huong-dan/soi
+triệu chứng cúm | /huong-dan/cum-mua
+kháng sinh chữa cúm | /huong-dan/cum-mua
+đậu sốt cà chua | /mon-an/dau-sot-ca-chua
+trẻ bị sởi có được tắm không | /huong-dan/soi /huong-dan/kiem-chung-loi-don
+làm sao để giảm cân | /huong-dan/giam-can-an-toan
+thuốc giảm cân ozempic | /huong-dan/giam-can-an-toan
+mỗi ngày ăn mấy quả trứng | /huong-dan/cau-hoi-hang-ngay /thuc-pham/trung-ga
+trẻ sốt bao nhiêu độ thì uống thuốc | /huong-dan/cau-hoi-hang-ngay /thuoc/paracetamol
+trào ngược dạ dày nên ăn gì | /huong-dan/cau-hoi-hang-ngay
+bị mất ngủ | /huong-dan/cau-hoi-hang-ngay /thuc-pham-chuc-nang/melatonin
+uống chanh muối | /huong-dan/kiem-chung-loi-don
+thải độc cơ thể | /huong-dan/kiem-chung-loi-don
 ";
 
 /// Written before the ranking was coded and not used to tune it.

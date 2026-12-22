@@ -475,6 +475,10 @@ pub struct Medicine {
     /// not offer it for a question about a child.
     #[serde(default)]
     pub not_for_children: bool,
+    /// Listed below medicines with the same use that are safer to try first
+    /// (ibuprofen after paracetamol: a fever here may be dengue).
+    #[serde(default)]
+    pub second_choice: bool,
     /// Belongs in a family medicine cabinet.
     #[serde(default)]
     pub cabinet: bool,

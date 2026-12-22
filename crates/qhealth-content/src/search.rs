@@ -273,7 +273,12 @@ impl Index {
                 &pair(&a.folded, &b.folded),
                 accented,
             );
-            let word = self.lang == Lang::Ja && !filler[i - 1] && !filler[i];
+            // Two whole katakana words side by side are not one longer word.
+            let letter = |w: &str| w.chars().count() == 1;
+            let word = self.lang == Lang::Ja
+                && !filler[i - 1]
+                && !filler[i]
+                && (letter(&a.exact) || letter(&b.exact));
             terms.push(self.term(list, PAIR, word));
         }
 

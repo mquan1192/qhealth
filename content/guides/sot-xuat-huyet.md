@@ -2,9 +2,9 @@
 slug = "sot-xuat-huyet"
 title = "Sốt xuất huyết: dấu hiệu nguy hiểm và chăm sóc tại nhà"
 summary = "Sốt xuất huyết dễ trở nặng vào ngày 3–6, đúng lúc sốt bắt đầu giảm. Trang này ghi các dấu hiệu phải đến viện ngay và cách chăm sóc tại nhà theo hướng dẫn mới nhất của Bộ Y tế."
-keywords = "dengue, muỗi vằn, sốt xuất huyết ngày thứ mấy nguy hiểm"
+keywords = "triệu chứng, dengue, muỗi vằn, sốt xuất huyết ngày thứ mấy nguy hiểm"
 section = "benh"
-order = 6
+order = 7
 reviewed = "2026-12-22"
 refs = ["bn-qd3848-sot-xuat-huyet", "bn-skds-sxh-2026"]
 +++

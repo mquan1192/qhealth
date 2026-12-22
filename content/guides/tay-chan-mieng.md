@@ -2,9 +2,9 @@
 slug = "tay-chan-mieng"
 title = "Tay chân miệng ở trẻ: dấu hiệu nguy hiểm và chăm sóc"
 summary = "Trẻ bị tay chân miệng thường hồi phục hoàn toàn nếu không có biến chứng, nhưng một số ít trở nặng rất nhanh, thường trong ngày 2–5. Giật mình là dấu hiệu quan trọng cần để ý."
-keywords = "chân tay miệng, giật mình, loét miệng, trẻ nổi phỏng nước"
+keywords = "triệu chứng, chân tay miệng, giật mình, loét miệng, trẻ nổi phỏng nước"
 section = "benh"
-order = 7
+order = 8
 reviewed = "2026-12-22"
 refs = ["bn-qd292-tay-chan-mieng"]
 +++

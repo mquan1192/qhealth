@@ -555,6 +555,9 @@ impl Library {
                 .map(String::as_str)
                 .join(", ");
             p.not_for_children = m.not_for_children;
+            if m.second_choice {
+                p.prior = 0.75;
+            }
             push("Thuốc", format!("/thuoc/{}", m.slug), &m.summary, p);
         }
         for s in &self.supplements {
@@ -580,16 +583,16 @@ impl Library {
                 &g.meta.summary,
             );
             // The introduction names every section; it answers no question.
-            // A condition page names symptoms and medicines that other pages
-            // are about: it is found by its title, summary and keywords.
-            if !matches!(g.meta.section.as_str(), "gioi-thieu" | "benh") {
+            // A condition or question page names symptoms and medicines that
+            // other pages are about: it is found by its title, summary and keywords.
+            if !matches!(g.meta.section.as_str(), "gioi-thieu" | "benh" | "hoi-dap") {
                 p.body.clone_from(&g.body);
             }
             push(
-                if g.meta.section == "benh" {
-                    "Bệnh thường gặp"
-                } else {
-                    "Hướng dẫn"
+                match g.meta.section.as_str() {
+                    "benh" => "Bệnh thường gặp",
+                    "hoi-dap" => "Hỏi đáp",
+                    _ => "Hướng dẫn",
                 },
                 format!("/huong-dan/{}", g.meta.slug),
                 &g.meta.summary,

@@ -36,10 +36,10 @@
 
 | Bài toán | Cách làm | Kết quả đo được | Mã nguồn |
 |---|---|---|---|
-| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 148/148 câu thử (Việt 68, Anh 40, Nhật 40) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
+| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 211/211 câu thử (Việt 100, Anh 58, Nhật 53) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
 | 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
 | 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
-| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 204 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
+| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 240 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
 | ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 18,8 KB (HTML, CSS, JS đã nén gzip); máy chủ trả trong 0,16 ms (p95) | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
 | 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
 
@@ -57,7 +57,7 @@ flowchart LR
 | Mục | Hiện tại (đo ngày 22/12/2026) |
 |---|---|
 | Giai đoạn | Đang dựng, chuẩn bị phát hành bản đầu tiên 0.1.0 |
-| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 8 trang bệnh thường gặp, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 251 nguồn |
+| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 282 nguồn |
 | Chưa có | Bản phát hành; dùng khi mất mạng |
 
 Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).

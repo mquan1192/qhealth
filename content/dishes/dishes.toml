@@ -493,12 +493,12 @@ refs = ["tp-usda-sr28"]
 
 [[dish]]
 slug = "dau-sot-ca-chua"
-name = "Đậu phụ sốt cà chua"
+name = "Đậu phụ xốt cà chua"
 name_en = "Tofu in tomato sauce"
-aliases = ["đậu sốt cà chua", "đậu hũ sốt cà"]
+aliases = ["đậu xốt cà chua", "đậu hũ xốt cà"]
 group = "savoury"
 serving = "1 phần một người"
-summary = "Đậu phụ là nguồn đạm thực vật; đậu rán trước khi sốt sẽ thấm thêm dầu."
+summary = "Đậu phụ là nguồn đạm thực vật; đậu rán trước khi xốt sẽ thấm thêm dầu."
 ingredients = [
   { food = "dau-phu", g = 150.0 },
   { food = "ca-chua", g = 100.0 },

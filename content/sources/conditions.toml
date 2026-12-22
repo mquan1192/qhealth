@@ -1,4 +1,4 @@
-# Sources of the condition pages (content/guides, section "benh").
+# Sources of the condition and question pages (content/guides, sections "benh" and "hoi-dap").
 
 [[source]]
 id = "bn-niddk-ha-duong-huyet"
@@ -163,5 +163,286 @@ title = "Sắp tiêm vaccine HPV miễn phí cho bé gái vùng khó khăn"
 publisher = "Báo VnExpress"
 url = "https://vnexpress.net/sap-tiem-vaccine-hpv-mien-phi-cho-be-gai-vung-kho-khan-5081667.html"
 date = "2026-06-03"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-qd1840-cum-mua"
+title = "Quyết định 1840/QĐ-BYT 2025 về việc ban hành tài liệu chuyên môn Hướng dẫn chẩn đoán và điều trị cúm mùa"
+publisher = "Bộ Y tế; bản đăng của LuatVietnam"
+url = "https://luatvietnam.vn/y-te/quyet-dinh-1840-qd-byt-2025-ban-hanh-huong-dan-chan-doan-va-dieu-tri-cum-mua-402389-d1.html"
+date = "2025-06-03"
+accessed = "2026-12-22"
+kind = "official"
+note = "Thay Quyết định 2078/QĐ-BYT ngày 23/06/2011."
+
+[[source]]
+id = "bn-cdc-cum-dau-hieu"
+title = "Signs and Symptoms of Flu"
+publisher = "Centers for Disease Control and Prevention (CDC)"
+url = "https://www.cdc.gov/flu/signs-symptoms/index.html"
+date = "2024-08-26"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-cdc-cum-cham-soc"
+title = "Flu: What To Do If You Get Sick"
+publisher = "Centers for Disease Control and Prevention (CDC)"
+url = "https://www.cdc.gov/flu/takingcare/index.html"
+date = "2024-08-30"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-qd1019-soi"
+title = "Quyết định 1019/QĐ-BYT về việc ban hành tài liệu chuyên môn Hướng dẫn chẩn đoán và điều trị bệnh Sởi"
+publisher = "Bộ Y tế; bản đăng của VNRAS"
+url = "https://vnras.com/cong-van-so-1019-qd-byt-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-soi/"
+date = "2025-03-26"
+accessed = "2026-12-22"
+kind = "official"
+note = "Thay Quyết định 1327/QĐ-BYT ngày 18/04/2014. Trang đăng lại ghi nhầm là \"Công văn\"."
+
+[[source]]
+id = "bn-who-soi"
+title = "Measles (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/measles"
+date = "2026-11-27"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-vnexpress-tam-soi"
+title = "Trẻ bị sởi có nên tắm không?"
+publisher = "Báo VnExpress; bác sĩ Thân Thị Thùy Linh, Bệnh viện Đa khoa Tâm Anh Hà Nội trả lời"
+url = "https://vnexpress.net/tre-bi-soi-co-nen-tam-khong-4870314.html"
+date = "2025-04-05"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-who-glp1"
+title = "WHO issues global guideline on the use of GLP-1 medicines in treating obesity"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity"
+date = "2025-12-01"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-mp-semaglutide"
+title = "Semaglutide Injection: MedlinePlus Drug Information"
+publisher = "MedlinePlus, National Library of Medicine (NIH)"
+url = "https://medlineplus.gov/druginfo/meds/a618008.html"
+date = "2026-05-15"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-sggp-but-tiem"
+title = "Cảnh báo về loại bút tiêm giảm cân"
+publisher = "Báo Sài Gòn Giải Phóng"
+url = "https://www.sggp.org.vn/canh-bao-ve-loai-but-tiem-giam-can-post857566.html"
+date = "2026-06-16"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-baolaocai-but-tiem"
+title = "Sử dụng bút tiêm giảm cân: Đừng để \"tiền mất, tật mang\""
+publisher = "Báo Lào Cai (theo Hà Nội Mới)"
+url = "https://baolaocai.vn/su-dung-but-tiem-giam-can-dung-de-tien-mat-tat-mang-post409146.html"
+date = "2025-03-13"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-vnexpress-trung"
+title = "Ăn trứng mỗi ngày tốt hay xấu?"
+publisher = "Báo VnExpress; bác sĩ Viện Dinh dưỡng Quốc gia trả lời"
+url = "https://vnexpress.net/an-trung-moi-ngay-tot-hay-xau-5108587.html"
+date = "2026-08-13"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-tuoitre-trung"
+title = "Có nên ăn trứng mỗi ngày?"
+publisher = "Báo Tuổi Trẻ"
+url = "https://tuoitre.vn/co-nen-an-trung-moi-ngay-20251215113113286.htm"
+date = "2025-12-15"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-tamanh-sot-tre"
+title = "Trẻ sốt bao nhiêu độ thì uống hạ sốt để đảm bảo an toàn?"
+publisher = "Bệnh viện Đa khoa Tâm Anh"
+url = "https://tamanhhospital.vn/tre-sot-bao-nhieu-do-thi-uong-ha-sot/"
+date = "2026-09-18"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-rch-sot-tre"
+title = "Fever in children (Vietnamese) – Sốt ở trẻ em"
+publisher = "The Royal Children's Hospital Melbourne"
+url = "https://www.rch.org.au/kidsinfo/translated-fact-sheets/Vietnamese/Fever_in_children_(Vietnamese)_%E2%80%93_S%E1%BB%91t_%E1%BB%9F_tr%E1%BA%BB_em/"
+date = "2025-09"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-nhlbi-mat-ngu"
+title = "Insomnia: Treatment"
+publisher = "National Heart, Lung, and Blood Institute (NHLBI, NIH)"
+url = "https://www.nhlbi.nih.gov/health/insomnia/treatment"
+date = "2022-03-24"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-nhlbi-mat-ngu-chan-doan"
+title = "Insomnia: Diagnosis"
+publisher = "National Heart, Lung, and Blood Institute (NHLBI, NIH)"
+url = "https://www.nhlbi.nih.gov/health/insomnia/diagnosis"
+date = "2022-03-24"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-tao-bon"
+title = "Eating, Diet, & Nutrition for Constipation"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/eating-diet-nutrition"
+date = "2018-05"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-trao-nguoc"
+title = "Eating, Diet, & Nutrition for GER & GERD"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition"
+date = "2020-07"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-tao-bon-dau-hieu"
+title = "Symptoms & Causes of Constipation"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes"
+date = "2018-05"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-trao-nguoc-dau-hieu"
+title = "Symptoms & Causes of GER & GERD"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes"
+date = "2020-07"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-who-an-dam"
+title = "Infant and young child feeding (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
+date = "2026-08-04"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-vtc-chanh-muoi"
+title = "Bác sĩ cảnh báo hiểm họa từ trào lưu uống chanh muối hột chữa bách bệnh"
+publisher = "Báo VTC News"
+url = "https://vtcnews.vn/bac-si-canh-bao-hiem-hoa-tu-trao-luu-uong-chanh-muoi-hot-chua-bach-benh-ar983626.html"
+date = "2025-10-28"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-vietnamnet-chanh-muoi"
+title = "Uống muối - chanh trị bách bệnh: Bác sĩ không cứu nổi nếu cứ làm theo lời đồn"
+publisher = "Báo VietNamNet"
+url = "https://vietnamnet.vn/muoi-hot-chanh-tri-bach-benh-bac-si-khong-cuu-noi-neu-cu-lam-theo-loi-don-2447119.html"
+date = "2025-10-01"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-nccih-detox"
+title = "\"Detoxes\" and \"Cleanses\": What You Need To Know"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know"
+date = "2025-03"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-nccih-dau-nanh"
+title = "Soy: Usefulness and Safety"
+publisher = "National Center for Complementary and Integrative Health (NCCIH, NIH)"
+url = "https://www.nccih.nih.gov/health/soy"
+date = "2025-04"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-nci-loi-don"
+title = "Common Cancer Myths and Misconceptions"
+publisher = "National Cancer Institute (NCI, NIH)"
+url = "https://www.cancer.gov/about-cancer/causes-prevention/risk/myths"
+date = "2024-07-24"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-who-vac-xin-tu-ky"
+title = "WHO expert group’s new analysis reaffirms there is no link between vaccines and autism"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism"
+date = "2025-12-11"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-nhandan-phenformin"
+title = "Ngộ độc thuốc nam trộn thuốc chữa đái tháo đường đã bị cấm sử dụng"
+publisher = "Báo Nhân Dân"
+url = "https://nhandan.vn/ngo-doc-thuoc-nam-tron-thuoc-chua-dai-thao-duong-da-bi-cam-su-dung-post737685.html"
+date = "2023-02-07"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-vneconomy-bo-thuoc"
+title = "Bỏ thuốc đái tháo đường bác sĩ kê: Tự đẩy mình vào nguy hiểm"
+publisher = "Tạp chí VnEconomy"
+url = "https://vneconomy.vn/bo-thuoc-dai-thao-duong-bac-si-ke-tu-day-minh-vao-nguy-hiem.htm"
+date = "2026-03-23"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-vdd-mi-chinh"
+title = "Is MSG safe for consumer health?"
+publisher = "Viện Dinh dưỡng Quốc gia"
+url = "https://viendinhduong.vn/en/professional-activities/genaral-knowledge-of-food-safety/67ee4378dc2192fbac0ec142"
+date = "2012-02-25"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-vov-muoi-iod"
+title = "Thực hư chuyện bỏ ăn muối iod, kem đánh răng chứa fluor để sống khỏe hơn?"
+publisher = "Báo VOV"
+url = "https://vov.vn/suc-khoe/thuc-hu-chuyen-bo-an-muoi-iod-kem-danh-rang-chua-fluor-de-song-khoe-hon-post1308574.vov"
+date = "2026-06-23"
 accessed = "2026-12-22"
 kind = "news"

@@ -1,4 +1,4 @@
-# English and Japanese for the condition pages (content/guides, section "benh"). The key is one block of the page.
+# English and Japanese for the condition and question pages (content/guides, sections "benh" and "hoi-dap"). The key is one block of the page.
 
 [[t]]
 vi = "Tiểu đường nên ăn gì, hạn chế gì"
@@ -12,7 +12,7 @@ ja = "2型糖尿病でもご飯や果物は食べられます。大切なのは�
 
 [[t]]
 vi = "hạ đường huyết, đường huyết cao, kiêng gì, HbA1c"
-en = "low blood sugar, high blood sugar, hypoglycemia, HbA1c, avoid"
+en = "diabetes diet, type 2 diabetes, low blood sugar, high blood sugar, hypoglycemia, HbA1c, avoid"
 ja = "低血糖, 血糖値, 高血糖, HbA1c, 食べてはいけないもの"
 
 [[t]]
@@ -346,9 +346,9 @@ en = "Dengue tends to turn severe on days 3–6, just as the fever goes down. Th
 ja = "デング熱は熱が下がり始める3～6日目に重くなりやすい病気です。すぐに病院へ行くべきサインと自宅でのケアを、保健省の最新の指針に沿ってまとめました。"
 
 [[t]]
-vi = "dengue, muỗi vằn, sốt xuất huyết ngày thứ mấy nguy hiểm"
-en = "dengue fever, dengue hemorrhagic fever, mosquito"
-ja = "デング, 蚊, デング出血熱"
+vi = "triệu chứng, dengue, muỗi vằn, sốt xuất huyết ngày thứ mấy nguy hiểm"
+en = "dengue fever symptoms, dengue hemorrhagic fever, mosquito"
+ja = "デング 症状, 蚊, デング出血熱"
 
 [[t]]
 vi = "> **Đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - Hết sốt hoặc bớt sốt mà lại **thấy khó chịu hơn**\n> - **Đau bụng nhiều**, nôn nhiều, không ăn uống được\n> - **Chảy máu** mũi, miệng hoặc âm đạo bất thường\n> - **Tay chân lạnh, ẩm**; mệt lả, bứt rứt\n> - **Không đi tiểu hơn 6 giờ**\n> - Lú lẫn, vật vã hoặc li bì"
@@ -421,9 +421,9 @@ en = "Children with hand, foot and mouth disease usually recover fully when ther
 ja = "手足口病は合併症がなければ多くは完全に回復しますが、まれに急速に重くなり、多くは2～5日目に起こります。「びくっとする」動きは注意すべき大切なサインです。"
 
 [[t]]
-vi = "chân tay miệng, giật mình, loét miệng, trẻ nổi phỏng nước"
-en = "HFMD, hand foot mouth, mouth sores, blisters in children"
-ja = "手足口病, 口内炎, 水ぶくれ"
+vi = "triệu chứng, chân tay miệng, giật mình, loét miệng, trẻ nổi phỏng nước"
+en = "HFMD symptoms, hand foot mouth, mouth sores, blisters in children"
+ja = "手足口病 症状, 口内炎, 水ぶくれ"
 
 [[t]]
 vi = "> **Đưa trẻ đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - **Giật mình**, nhất là lúc thiu thiu ngủ\n> - Sốt trên 39°C, hoặc sốt quá 48 giờ\n> - Nôn nhiều\n> - Lừ đừ hoặc quấy khóc, kích thích khác thường\n> - Bỏ bú, bỏ ăn hoặc ăn quá ít\n> - Thở nhanh, khó thở\n> - Da nổi vân tím; hôn mê, co giật"
@@ -524,3 +524,463 @@ ja = "- 保健省の資料に基づくトゥーズー病院の手順：性交経
 vi = "- Ra máu âm đạo bất thường: giữa kỳ kinh, sau quan hệ hoặc sau mãn kinh.\n- Khí hư nhiều, có mùi hôi; đau lưng, đau chân hoặc đau vùng chậu kéo dài.\n- Từ 21 tuổi, đã có quan hệ tình dục mà chưa từng tầm soát: hỏi khi [khám sức khỏe định kỳ](/huong-dan/kham-suc-khoe-dinh-ky)."
 en = "- Unusual vaginal bleeding: between periods, after sex or after the menopause.\n- Heavier or foul-smelling discharge; lasting pain in the back, legs or pelvis.\n- Aged 21 or over, have had sex and never been screened: ask at your [regular health check](/huong-dan/kham-suc-khoe-dinh-ky)."
 ja = "- 不正出血：月経の間、性交後、閉経後の出血。\n- おりものが増えた、においが強い。腰、足、骨盤の痛みが続く。\n- 21歳以上で性交経験があり、検診を受けたことがない方：[定期健診](/huong-dan/kham-suc-khoe-dinh-ky)で相談しましょう。"
+
+[[t]]
+vi = "Cúm mùa: dấu hiệu nguy hiểm, chăm sóc và tiêm phòng"
+en = "Seasonal flu: danger signs, care and vaccination"
+ja = "インフルエンザ：危険なサイン、ケア、予防接種"
+
+[[t]]
+vi = "Phần lớn người bị cúm tự khỏi trong khoảng 1 tuần, nhưng trẻ nhỏ, người cao tuổi, phụ nữ có thai và người có bệnh nền dễ trở nặng. Trang này ghi dấu hiệu cần đi viện ngay, cách chăm sóc tại nhà và ai nên tiêm phòng."
+en = "Most people with flu recover in about 1 week, but young children, older people, pregnant women and people with chronic illness can become seriously ill. This page lists the signs that need hospital care at once, how to care for someone at home and who should be vaccinated."
+ja = "インフルエンザの多くは約1週間で治りますが、小さな子ども、高齢者、妊婦、持病のある人は重くなりやすい病気です。すぐに病院へ行くべきサイン、自宅でのケア、予防接種を受けたい人をまとめました。"
+
+[[t]]
+vi = "triệu chứng cúm, kháng sinh chữa cúm, cúm A, cúm B, cảm cúm, vắc xin cúm, tiêm cúm, cảm lạnh, Tamiflu"
+en = "flu symptoms, antibiotics for flu, influenza, flu shot, cold, Tamiflu"
+ja = "インフルエンザ 症状, インフルエンザ 抗生物質, 風邪, かぜ, 予防接種, タミフル"
+
+[[t]]
+vi = "> **Đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - **Khó thở, thở nhanh**, thở gắng sức, lõm ngực khi thở, môi hoặc mặt tím\n> - **Đau hoặc tức ngực, đau bụng** kéo dài; chóng mặt kéo dài\n> - Lú lẫn, lơ mơ, khó đánh thức; **co giật**\n> - **Không đi tiểu**; trẻ không tiểu trong 8 giờ, khô miệng, khóc không có nước mắt\n> - Đau cơ dữ dội, yếu nhiều, đứng không vững\n> - Sốt hoặc ho đã đỡ rồi **trở lại hoặc nặng hơn**; bệnh nền nặng lên\n> - **Trẻ dưới 12 tuần tuổi có sốt**; trẻ sốt trên 40°C không hạ dù đã dùng thuốc"
+en = "> **Go to hospital at once, or call 115, for any of these signs:**\n>\n> - **Difficult or fast breathing**, struggling to breathe, ribs pulling in, bluish lips or face\n> - **Lasting pain or pressure in the chest or belly**; lasting dizziness\n> - Confusion, not alert, hard to wake; **seizures**\n> - **Not urinating**; in a child, no urine for 8 hours, dry mouth, no tears when crying\n> - Severe muscle pain, great weakness, unsteadiness\n> - Fever or cough that improves, then **returns or gets worse**; a chronic illness getting worse\n> - **Any fever in a baby under 12 weeks**; a child with fever above 40°C that medicine does not bring down"
+ja = "> **次のサインが一つでもあれば、すぐに病院へ行くか115（ベトナムの救急）に電話してください：**\n>\n> - **息苦しい、呼吸が速い**、苦しそうに息をする、息を吸うと胸がへこむ、唇や顔が青紫色\n> - **胸や腹の痛み**や圧迫感が続く、めまいが続く\n> - 混乱、ぼんやりする、起こしても反応が鈍い、**けいれん**\n> - **尿が出ない**。子どもでは8時間尿が出ない、口が乾く、泣いても涙が出ない\n> - 激しい筋肉痛、強い脱力、ふらつき\n> - 熱やせきがいったん良くなった後に**ぶり返す、悪化する**。持病が悪くなる\n> - **生後12週未満の赤ちゃんの発熱**。子どもの40°Cを超える熱が薬でも下がらない"
+
+[[t]]
+vi = "Danh sách này gộp dấu hiệu nặng trong hướng dẫn của Bộ Y tế (2025) và của Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC). Danh sách không đầy đủ mọi trường hợp: thấy lo thì cứ đi khám."
+en = "This list combines the severe signs in the Ministry of Health guidance (2025) and those of the US Centers for Disease Control and Prevention (CDC). It does not cover every case: if you are worried, see a doctor."
+ja = "この一覧は、保健省の指針（2025年）と米国疾病対策センター（CDC）の重症サインを合わせたものです。すべての場合を網羅してはいません。心配なときは受診してください。"
+
+[[t]]
+vi = "## Cúm hay cảm lạnh"
+en = "## Flu or a cold"
+ja = "## インフルエンザか、かぜか"
+
+[[t]]
+vi = "| | Cảm lạnh | Cúm |\n|---|---|---|\n| Bắt đầu | từ từ | đột ngột |\n| Sốt | hiếm | thường gặp, kéo dài 3–4 ngày |\n| Đau người | nhẹ | thường gặp, hay đau nhiều |\n| Đau đầu | hiếm | thường gặp |\n| Hắt hơi, nghẹt mũi, đau họng | thường gặp | đôi khi |"
+en = "| | Cold | Flu |\n|---|---|---|\n| Onset | gradual | sudden |\n| Fever | rare | common, lasts 3–4 days |\n| Body aches | slight | common, often severe |\n| Headache | rare | common |\n| Sneezing, stuffy nose, sore throat | common | sometimes |"
+ja = "| | かぜ | インフルエンザ |\n|---|---|---|\n| 始まり方 | 少しずつ | 突然 |\n| 熱 | まれ | 多い、3～4日続く |\n| 体の痛み | 軽い | 多い、強いことが多い |\n| 頭痛 | まれ | 多い |\n| くしゃみ、鼻づまり、のどの痛み | 多い | ときどき |"
+
+[[t]]
+vi = "Bảng theo CDC. Không phải ai bị cúm cũng sốt. Triệu chứng thường xuất hiện 1–4 ngày sau khi nhiễm; ho có thể kéo dài 2 tuần hoặc hơn."
+en = "The table follows the CDC. Not everyone with flu has a fever. Symptoms usually start 1–4 days after infection; the cough can last 2 weeks or more."
+ja = "表はCDCによります。インフルエンザでも熱が出ない人がいます。症状は多くの場合、感染の1～4日後に始まり、せきは2週間以上続くことがあります。"
+
+[[t]]
+vi = "## Ai dễ trở nặng"
+en = "## Who is at higher risk"
+ja = "## 重くなりやすい人"
+
+[[t]]
+vi = "- Trẻ dưới 5 tuổi, nhất là dưới 2 tuổi; người trên 65 tuổi.\n- Phụ nữ có thai, đặc biệt 3 tháng cuối, và mới sinh trong 2 tuần.\n- Người có bệnh tim, phổi, thận, xơ gan, [tiểu đường](/huong-dan/tieu-duong-nen-an-gi) hoặc suy giảm miễn dịch."
+en = "- Children under 5, above all under 2; people over 65.\n- Pregnant women, especially in the last 3 months, and those who gave birth within the past 2 weeks.\n- People with heart, lung or kidney disease, cirrhosis, [diabetes](/huong-dan/tieu-duong-nen-an-gi) or weak immunity."
+ja = "- 5歳未満、特に2歳未満の子ども。65歳を超える人。\n- 妊婦、特に最後の3か月の人と、産後2週間以内の人。\n- 心臓、肺、腎臓の病気、肝硬変、[糖尿病](/huong-dan/tieu-duong-nen-an-gi)のある人、免疫が弱い人。"
+
+[[t]]
+vi = "Nếu bạn thuộc nhóm này, hãy **đi khám sớm**. Thuốc kháng vi rút cúm là thuốc bác sĩ kê, nên dùng càng sớm càng tốt và có ích nhất trong 2 ngày đầu; quá 2 ngày vẫn nên đi khám. Bộ Y tế khuyên dùng cho người bị cúm nặng hoặc có nguy cơ trở nặng, không phải cho mọi người."
+en = "If you are in one of these groups, **see a doctor early**. Flu antivirals are prescribed by a doctor, should start as early as possible and help most within the first 2 days; after 2 days, still see a doctor. The Ministry of Health advises them for people with severe flu or at risk of it, not for everyone."
+ja = "これに当てはまる方は**早めに受診**してください。抗インフルエンザ薬は医師が処方する薬で、できるだけ早く始めるのがよく、最初の2日以内が最も効果的です。2日を過ぎていても受診してください。保健省は、重症の人や重くなるおそれのある人に勧めており、全員に勧めているわけではありません。"
+
+[[t]]
+vi = "- Nghỉ ngơi, uống đủ nước, ăn đủ chất.\n- Hạ sốt, giảm đau bằng [paracetamol](/thuoc/paracetamol) theo hướng dẫn của bác sĩ hoặc tờ thuốc.\n- **Không dùng [aspirin](/thuoc/aspirin)** để hạ sốt, nhất là cho trẻ em và thiếu niên, vì nguy cơ hội chứng Reye.\n- **Kháng sinh không chữa được cúm.** Bộ Y tế không khuyến cáo dùng kháng sinh cho người bị cúm nhẹ.\n- Ở nhà cho đến khi đã đỡ và hết sốt ít nhất 24 giờ mà không cần thuốc hạ sốt (theo CDC)."
+en = "- Rest, drink enough and eat well.\n- For fever and pain, use [paracetamol](/thuoc/paracetamol) as the doctor or the leaflet says.\n- **Do not use [aspirin](/thuoc/aspirin)** for the fever, above all in children and teenagers, because of the risk of Reye syndrome.\n- **Antibiotics do not cure flu.** The Ministry of Health does not recommend them for mild flu.\n- Stay home until you feel better and have had no fever for at least 24 hours without fever medicine (CDC)."
+ja = "- 休養し、水分と栄養を十分にとる。\n- 熱や痛みには、医師または説明書の指示どおりに[パラセタモール](/thuoc/paracetamol)を使う。\n- 解熱に**[アスピリン](/thuoc/aspirin)を使わない**。特に子どもと10代では、ライ症候群のおそれがあります。\n- **抗生物質ではインフルエンザは治りません。** 保健省は軽症の人への使用を勧めていません。\n- 症状が良くなり、解熱薬なしで熱のない状態が24時間以上続くまで家で過ごす（CDCによる）。"
+
+[[t]]
+vi = "## Tiêm phòng"
+en = "## Vaccination"
+ja = "## 予防接種"
+
+[[t]]
+vi = "WHO khuyên **tiêm mỗi năm** cho phụ nữ có thai, trẻ từ 6 tháng đến 5 tuổi, người trên 65 tuổi, người có bệnh mạn tính và nhân viên y tế. Ở Việt Nam, cúm không nằm trong tiêm chủng mở rộng nên thường phải tiêm dịch vụ. Xem [lịch tiêm chủng](/huong-dan/tiem-chung-mo-rong)."
+en = "WHO advises a vaccine **every year** for pregnant women, children aged 6 months to 5 years, people over 65, people with chronic illness and health workers. In Vietnam flu is not part of the free national programme, so it is usually a paid vaccine. See the [vaccination schedule](/huong-dan/tiem-chung-mo-rong)."
+ja = "WHOは、妊婦、生後6か月～5歳の子ども、65歳を超える人、慢性の病気がある人、医療従事者に**毎年の接種**を勧めています。ベトナムでは無料の定期接種に含まれないため、多くは有料です。[予防接種の日程](/huong-dan/tiem-chung-mo-rong)もご覧ください。"
+
+[[t]]
+vi = "Che miệng khi ho, hắt hơi; rửa tay bằng xà phòng; đeo khẩu trang và hạn chế gần người dễ trở nặng khi bạn đang bệnh."
+en = "Cover your mouth when you cough or sneeze, wash your hands with soap, and while you are ill wear a mask and keep away from people at higher risk."
+ja = "せきやくしゃみのときは口をおおい、石けんで手を洗いましょう。病気の間はマスクをつけ、重くなりやすい人に近づかないようにします。"
+
+[[t]]
+vi = "Sởi: nhận biết, dấu hiệu nguy hiểm và chăm sóc"
+en = "Measles: signs, danger signs and care"
+ja = "はしか（麻しん）：見分け方、危険なサイン、ケア"
+
+[[t]]
+vi = "Sởi lây rất dễ và có thể gây viêm phổi, viêm não. Hai mũi vắc xin là cách phòng tốt nhất. Trẻ bị sởi không cần kiêng nước, và cần được khám lại đều theo hẹn."
+en = "Measles spreads very easily and can cause pneumonia and encephalitis. Two doses of vaccine are the best protection. A child with measles does not need to avoid water, and should go to every follow-up visit."
+ja = "はしかは非常にうつりやすく、肺炎や脳炎を起こすことがあります。2回のワクチン接種が最もよい予防です。はしかの子どもが水を避ける必要はなく、予約どおり再診を受けましょう。"
+
+[[t]]
+vi = "triệu chứng sởi, bệnh sởi, phát ban, sởi có được tắm không, kiêng nước, kiêng gió, vắc xin sởi"
+en = "measles symptoms, rash, measles vaccine"
+ja = "はしか 症状, 麻しん, 麻疹, 発疹"
+
+[[t]]
+vi = "> **Đưa đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**\n>\n> - **Thở nhanh**, khó thở, tím tái\n> - Không ăn uống được hoặc bỏ bú; **nôn tất cả mọi thứ**\n> - **Lơ mơ, li bì**, co giật\n> - Sốt cao không đáp ứng với thuốc hạ sốt\n> - Tiêu chảy và có dấu hiệu mất nước"
+en = "> **Go to hospital at once, or call 115, for any of these signs:**\n>\n> - **Fast** or difficult **breathing**, bluish skin\n> - Cannot eat or drink, or refuses to feed; **vomits everything**\n> - **Drowsy, hard to wake**, seizures\n> - High fever that medicine does not bring down\n> - Diarrhoea with signs of dehydration"
+ja = "> **次のサインが一つでもあれば、すぐに病院へ行くか115（ベトナムの救急）に電話してください：**\n>\n> - **呼吸が速い**、息苦しい、皮膚や唇が青紫色\n> - 飲食できない、母乳やミルクを飲まない、**すべて吐いてしまう**\n> - **ぼんやりする、起こしても反応が鈍い**、けいれん\n> - 解熱薬が効かない高い熱\n> - 下痢があり、脱水のサインがある"
+
+[[t]]
+vi = "| Giai đoạn | Thời gian | Điều cần biết |\n|---|---|---|\n| Ủ bệnh | 7–21 ngày, trung bình 10 ngày | chưa có triệu chứng |\n| Khởi phát | 2–4 ngày | sốt cao, ho, chảy mũi, mắt đỏ; có thể có hạt trắng nhỏ trong miệng (hạt Koplik) |\n| Phát ban | 2–5 ngày | ban từ sau tai, gáy, trán, mặt lan xuống thân và tay chân |\n| Hồi phục | sau đó | ban lặn dần theo thứ tự đã mọc; ho có thể kéo dài 1–2 tuần |"
+en = "| Phase | Time | What to know |\n|---|---|---|\n| Incubation | 7–21 days, 10 on average | no symptoms yet |\n| Onset | 2–4 days | high fever, cough, runny nose, red eyes; perhaps small white spots in the mouth (Koplik spots) |\n| Rash | 2–5 days | from behind the ears, the nape, forehead and face down to the trunk, arms and legs |\n| Recovery | afterwards | the rash fades in the order it came; the cough may last 1–2 weeks |"
+ja = "| 時期 | 日数 | 知っておきたいこと |\n|---|---|---|\n| 潜伏期 | 7～21日、平均10日 | まだ症状がない |\n| 初期 | 2～4日 | 高熱、せき、鼻水、目の充血。口の中に小さな白い斑点（コプリック斑）が出ることがある |\n| 発疹期 | 2～5日 | 発疹が耳の後ろ、うなじ、額、顔から胴体、手足へ広がる |\n| 回復期 | その後 | 出た順に発疹が消える。せきは1～2週間続くことがある |"
+
+[[t]]
+vi = "Bảng theo hướng dẫn của Bộ Y tế (2025). Biến chứng gồm viêm phổi, viêm não, viêm tai giữa, tiêu chảy và loét giác mạc có thể gây mù. Dễ trở nặng nhất là trẻ dưới 12 tháng, người chưa tiêm đủ, phụ nữ có thai, người suy dinh dưỡng, thiếu vitamin A hoặc suy giảm miễn dịch."
+en = "The table follows the Ministry of Health guidance (2025). Complications include pneumonia, encephalitis, ear infection, diarrhoea and corneal ulcers that can cause blindness. Most at risk are babies under 12 months, people not fully vaccinated, pregnant women, and people who are malnourished, short of vitamin A or have weak immunity."
+ja = "表は保健省の指針（2025年）によります。合併症には肺炎、脳炎、中耳炎、下痢、失明につながる角膜潰瘍があります。特に重くなりやすいのは、生後12か月未満の赤ちゃん、接種が完了していない人、妊婦、栄養不良やビタミンA不足の人、免疫が弱い人です。"
+
+[[t]]
+vi = "Bộ Y tế cho phép điều trị ngoại trú khi sởi **không có biến chứng**, tức là sau khi đã được khám."
+en = "The Ministry of Health allows care at home for measles **without complications**, that is, after a doctor has examined the person."
+ja = "保健省は、**合併症のない**はしかの自宅療養を認めています。つまり、診察を受けた後の場合です。"
+
+[[t]]
+vi = "- **Khám lại mỗi 2–3 ngày** cho đến khi hết sốt; có dấu hiệu nặng thì đi ngay.\n- Ăn đủ chất, món mềm, dễ tiêu; trẻ còn bú thì tiếp tục cho bú; uống đủ nước.\n- Vệ sinh da, mắt, mũi, miệng mỗi ngày.\n- Hạ sốt bằng [paracetamol](/thuoc/paracetamol) theo hướng dẫn của bác sĩ. Không cho trẻ dùng [aspirin](/thuoc/aspirin).\n- **Vitamin A**: Bộ Y tế và WHO khuyên cho trẻ bị sởi uống. Để bác sĩ cho uống, **không tự mua** vì quá liều có hại.\n- Không tự dùng corticoid hay kháng sinh. Bác sĩ dùng kháng sinh khi có biến chứng do vi khuẩn như viêm phổi, viêm tai."
+en = "- **See the doctor again every 2–3 days** until the fever is gone; go at once if a danger sign appears.\n- Eat well, with soft food that is easy to digest; keep breastfeeding; drink enough.\n- Keep the skin, eyes, nose and mouth clean every day.\n- For fever, use [paracetamol](/thuoc/paracetamol) as the doctor advises. Do not give a child [aspirin](/thuoc/aspirin).\n- **Vitamin A**: the Ministry of Health and WHO advise it for children with measles. Let the doctor give it; **do not buy it yourself**, as too much is harmful.\n- Do not take corticosteroids or antibiotics on your own. Doctors use antibiotics for bacterial complications such as pneumonia or ear infection."
+ja = "- 熱が下がるまで**2～3日ごとに再診**。危険なサインが出たらすぐに受診します。\n- やわらかく消化のよいものを十分に食べ、授乳は続け、水分をしっかりとる。\n- 皮膚、目、鼻、口を毎日清潔に保つ。\n- 熱には医師の指示どおりに[パラセタモール](/thuoc/paracetamol)を使う。子どもに[アスピリン](/thuoc/aspirin)は使わない。\n- **ビタミンA**：保健省とWHOは、はしかの子どもへの投与を勧めています。とりすぎは有害なので、**自分で買わず**医師に任せましょう。\n- 自己判断でステロイドや抗生物質を使わない。抗生物質は、肺炎や中耳炎など細菌による合併症のときに医師が使います。"
+
+[[t]]
+vi = "## Có phải kiêng nước, kiêng gió không"
+en = "## Must a child avoid water and wind"
+ja = "## 水や風を避けるべきか"
+
+[[t]]
+vi = "**Không cần kiêng nước.** Theo bác sĩ nhi Bệnh viện Tâm Anh, trẻ bị sởi vẫn nên được tắm nhanh dưới 5–10 phút bằng nước ấm 37–38°C, ở nơi kín gió. Khi trẻ sốt trên 39°C, co giật, rất mệt, nghi viêm phổi hoặc da bị loét, có mủ thì không tắm toàn thân; có thể lau người bằng khăn ấm."
+en = "**There is no need to avoid water.** According to a paediatrician at Tam Anh Hospital, a child with measles should still have a quick bath, under 5–10 minutes, in warm water of 37–38°C, away from draughts. Skip the full bath when the fever is above 39°C, or the child has had a seizure, is very unwell, may have pneumonia, or has skin sores or pus; wipe with a warm towel instead."
+ja = "**水を避ける必要はありません。** タムアイン病院の小児科医によると、はしかの子どもも、すきま風のない場所で37～38°Cのぬるま湯に5～10分以内でさっと入れてかまいません。39°Cを超える熱、けいれん、ぐったりしている、肺炎の疑い、皮膚のただれや膿があるときは全身の入浴を控え、温かいタオルで拭きます。"
+
+[[t]]
+vi = "- Trong tiêm chủng mở rộng: **mũi sởi lúc 9 tháng** và **mũi sởi – rubella lúc 18 tháng**. Xem [lịch tiêm chủng](/huong-dan/tiem-chung-mo-rong).\n- Còn thiếu mũi thì tiêm bù; WHO khuyên mỗi trẻ tiêm đủ 2 mũi.\n- **Vừa tiếp xúc với người bị sởi:** gọi cơ sở y tế ngay. Với người **khỏe mạnh** trên 9 tháng, không mang thai, chưa tiêm đủ, vắc xin tiêm trong 72 giờ có thể còn kịp.\n- Phụ nữ có thai, trẻ dưới 9 tháng có bệnh nền nặng hoặc người suy giảm miễn dịch đã tiếp xúc: **đi khám ngay trong ngày**, vì cách dự phòng khác (globulin miễn dịch) chỉ dùng trong 3–6 ngày đầu và do bác sĩ quyết định. Trẻ dưới 9 tháng khỏe mạnh: hỏi bác sĩ ngay."
+en = "- In the national programme: **measles at 9 months** and **measles–rubella at 18 months**. See the [vaccination schedule](/huong-dan/tiem-chung-mo-rong).\n- Catch up on any missing dose; WHO advises 2 doses for every child.\n- **Just been in contact with measles:** call a health facility at once. For a **healthy** person over 9 months who is not pregnant and not fully vaccinated, a vaccine within 72 hours may still help.\n- Pregnant women, babies under 9 months with a serious illness and people with weak immunity who were exposed: **see a doctor the same day**. The other protection (immunoglobulin) is used only in the first 3–6 days, and the doctor decides. For a healthy baby under 9 months, ask a doctor at once."
+ja = "- 定期接種では**9か月に麻しん**、**18か月に麻しん・風しん**を接種します。[予防接種の日程](/huong-dan/tiem-chung-mo-rong)をご覧ください。\n- 足りない回は追加で接種します。WHOはすべての子どもに2回の接種を勧めています。\n- **はしかの人と接触したとき：** すぐに医療機関に連絡を。9か月を超える**健康な人**で、妊娠しておらず、接種が完了していない場合は、72時間以内のワクチンが間に合うことがあります。\n- 接触した妊婦、重い持病のある9か月未満の赤ちゃん、免疫が弱い人は、**その日のうちに受診**してください。別の予防法（免疫グロブリン）は最初の3～6日以内に限られ、医師が判断します。健康な9か月未満の赤ちゃんは、すぐに医師に相談してください。"
+
+[[t]]
+vi = "Người bệnh lây cho người khác từ 4 ngày trước đến 4 ngày sau khi phát ban. Hãy cho nằm phòng riêng, đeo khẩu trang và **nghỉ học, nghỉ làm ít nhất 4 ngày sau khi phát ban**. Báo trước cho nơi khám để tránh lây trong phòng chờ."
+en = "A person can infect others from 4 days before to 4 days after the rash appears. Keep them in a separate room, with a mask, and **home from school or work for at least 4 days after the rash starts**. Tell the clinic before you go, so that others in the waiting room are not infected."
+ja = "発疹の4日前から4日後まで人にうつります。別の部屋で過ごし、マスクをつけ、**発疹が出てから少なくとも4日間は登校や出勤を休み**ましょう。待合室でうつさないよう、受診前に医療機関へ伝えてください。"
+
+[[t]]
+vi = "Giảm cân an toàn và thuốc giảm cân"
+en = "Safe weight loss and weight-loss medicines"
+ja = "安全な減量と肥満症の薬"
+
+[[t]]
+vi = "Giảm khoảng 2–3 kg mỗi tháng là mức Bộ Y tế đưa ra. Ăn bớt năng lượng là chính, vận động giúp giữ kết quả. Thuốc giảm cân chỉ dùng khi bác sĩ kê, không mua trên mạng."
+en = "The Ministry of Health aims for about 2–3 kg a month. Eating less energy does most of the work and exercise helps keep the result. Use weight-loss medicine only when a doctor prescribes it, never from the internet."
+ja = "保健省の目安は月に約2～3 kgの減量です。中心は食事のエネルギーを減らすことで、運動は結果を保つのに役立ちます。肥満症の薬は医師が処方したときだけ使い、ネットで買わないでください。"
+
+[[t]]
+vi = "giảm cân, giảm béo, béo phì, giảm mỡ bụng, thuốc giảm cân, bút tiêm giảm cân, Ozempic, Wegovy, Saxenda, semaglutide, liraglutide, GLP-1"
+en = "lose weight, obesity, diet pills, weight loss injection, Ozempic, Wegovy, Saxenda, semaglutide, liraglutide, GLP-1"
+ja = "減量, ダイエット, 痩せる, 肥満, やせ薬, オゼンピック, ウゴービ, GLP-1"
+
+[[t]]
+vi = "> **Đang tiêm hoặc uống thuốc giảm cân mà đau bụng dữ dội kéo dài, có thể lan ra lưng, khó thở, sưng mặt hoặc họng, ngất:** gọi **115** hoặc đến bệnh viện ngay và mang theo thuốc.\n>\n> **Gọi bác sĩ ngay** nếu nhìn mờ hoặc thay đổi thị lực, tiểu ít, vàng da hoặc vàng mắt, sốt kèm đau bụng trên, tim đập nhanh, nôn hoặc tiêu chảy nặng, nổi cục ở cổ, khàn tiếng hoặc nuốt khó."
+en = "> **On a weight-loss medicine with severe lasting belly pain that may spread to the back, trouble breathing, a swollen face or throat, or fainting:** call **115** or go to hospital at once and take the medicine with you.\n>\n> **Call a doctor at once** for blurred or changed vision, passing little urine, yellow skin or eyes, fever with upper belly pain, a racing heartbeat, severe vomiting or diarrhoea, a lump in the neck, hoarseness or trouble swallowing."
+ja = "> **肥満症の薬を使っていて、背中に広がることもある激しい腹痛が続く、息苦しい、顔やのどが腫れる、気を失うとき：** すぐに**115**（ベトナムの救急）に電話するか、薬を持って病院へ。\n>\n> **すぐに医師に連絡：** 目がかすむ、見え方が変わる、尿が少ない、皮膚や目が黄色い、上腹部の痛みと発熱、動悸、ひどい嘔吐や下痢、首のしこり、声のかすれ、飲み込みにくい。"
+
+[[t]]
+vi = "## Bạn có cần giảm cân không"
+en = "## Do you need to lose weight"
+ja = "## 減量が必要ですか"
+
+[[t]]
+vi = "Tính [chỉ số BMI](/bmi) trước. Với người châu Á, hướng dẫn của Bộ Y tế coi BMI từ 23 là thừa cân và từ 25 là béo phì. Phụ nữ có thai, trẻ em, người cao tuổi và người đang có bệnh nên hỏi bác sĩ trước khi giảm cân."
+en = "Check your [BMI](/bmi) first. For Asians, the Ministry of Health guidance counts a BMI of 23 or more as overweight and 25 or more as obesity. Pregnant women, children, older people and people who are ill should ask a doctor before losing weight."
+ja = "まず[BMI](/bmi)を確かめましょう。アジア人について、保健省の指針はBMI 23以上を過体重、25以上を肥満としています。妊婦、子ども、高齢者、病気のある方は、減量の前に医師に相談してください。"
+
+[[t]]
+vi = "## Mục tiêu hợp lý"
+en = "## A sensible goal"
+ja = "## 無理のない目標"
+
+[[t]]
+vi = "- Giảm **từ từ, khoảng 2–3 kg mỗi tháng**.\n- Giảm **5–10%** cân nặng trong 6 tháng đã là kết quả tốt; hướng dẫn có chỗ ghi 5–15%.\n- Ví dụ, người nặng 70 kg giảm 5% là 3,5 kg.\n- Sau đó là giai đoạn **giữ cân**, cũng quan trọng như lúc giảm."
+en = "- Lose weight **gradually, about 2–3 kg a month**.\n- Losing **5–10%** of body weight in 6 months is already a good result; the guidance also gives 5–15% in one place.\n- For example, 5% for a person of 70 kg is 3.5 kg.\n- Then comes the phase of **keeping the weight off**, which matters just as much."
+ja = "- **月に約2～3 kg、ゆっくり**減らす。\n- 6か月で体重の**5～10%**減れば十分よい結果です。指針には5～15%と書かれた箇所もあります。\n- 例えば体重70 kgの人の5%は3.5 kgです。\n- その後の**体重を保つ時期**も、減らす時期と同じくらい大切です。"
+
+[[t]]
+vi = "## Ăn thế nào"
+en = "## How to eat"
+ja = "## 食べ方"
+
+[[t]]
+vi = "- **Bớt tổng năng lượng ăn vào** là yếu tố chính. Xem [calo của món ăn Việt](/mon-an).\n- Ăn 3 bữa là đủ, hạn chế ăn vặt.\n- Bớt nước ngọt, bánh kẹo, đồ rán, thịt mỡ; không uống rượu bia.\n- Đủ đạm (15–20% năng lượng) và 20–30 g [chất xơ](/dinh-duong/chat-xo) mỗi ngày; muối dưới 5 g."
+en = "- **Eating less energy in total** is the main factor. See the [calories of Vietnamese dishes](/mon-an).\n- Eat 3 meals and limit snacks.\n- Cut down on soft drinks, sweets, fried food and fatty meat; avoid alcohol.\n- Get enough protein (15–20% of energy) and 20–30 g of [fibre](/dinh-duong/chat-xo) a day; keep salt below 5 g."
+ja = "- **食べる総エネルギーを減らす**ことが中心です。[ベトナム料理のカロリー](/mon-an)をご覧ください。\n- 食事は3食で十分。間食は控えめに。\n- 清涼飲料、菓子、揚げ物、脂身を減らし、お酒は飲まない。\n- たんぱく質（エネルギーの15～20%）と1日20～30 gの[食物繊維](/dinh-duong/chat-xo)を十分に。塩分は5 g未満。"
+
+[[t]]
+vi = "Chế độ cắt giảm quá mức hoặc \"thải độc\" thường không giúp giảm cân lâu dài, và cân nặng hay tăng lại khi ăn bình thường. Xem [kiểm chứng lời đồn](/huong-dan/kiem-chung-loi-don)."
+en = "Severe diets and \"detox\" plans usually do not bring lasting weight loss, and the weight tends to return with normal eating. See [health claims checked](/huong-dan/kiem-chung-loi-don)."
+ja = "極端な食事制限や「デトックス」は長続きする減量につながりにくく、ふつうの食事に戻すと体重も戻りがちです。[健康のうわさを確かめる](/huong-dan/kiem-chung-loi-don)もご覧ください。"
+
+[[t]]
+vi = "Bộ Y tế khuyên vận động 30–40 phút mỗi ngày, ít nhất 5 ngày mỗi tuần, tổng cộng từ 150 phút mỗi tuần; thêm bài tập cơ lớn 2–4 lần mỗi tuần. Nếu lâu nay ít vận động, hãy tăng dần."
+en = "The Ministry of Health advises 30–40 minutes of exercise a day, at least 5 days a week, 150 minutes or more in total, plus training of the large muscles 2–4 times a week. If you have not been active for a while, build up slowly."
+ja = "保健省は1日30～40分、週5日以上、合計で週150分以上の運動と、大きな筋肉のトレーニングを週2～4回勧めています。しばらく運動していない方は、少しずつ増やしましょう。"
+
+[[t]]
+vi = "## Thuốc giảm cân, bút tiêm GLP-1"
+en = "## Weight-loss medicines and GLP-1 pens"
+ja = "## 肥満症の薬とGLP-1注射"
+
+[[t]]
+vi = "- **Khi nào bác sĩ cân nhắc thuốc:** BMI từ 25 và đã thay đổi lối sống 3 tháng mà chưa giảm được 5% cân nặng (Bộ Y tế, 2022). Từng thuốc có thể có ngưỡng cao hơn: liraglutide ở Việt Nam dùng cho BMI từ 30, hoặc từ 27 kèm bệnh liên quan (theo báo Sài Gòn Giải Phóng, 2026).\n- **Thuốc được nêu tên cho béo phì ở Việt Nam:** orlistat và liraglutide, theo hướng dẫn 2022. Một bài báo năm 2025 ghi semaglutide chưa được phép lưu hành; chúng tôi **chưa tra được danh mục cấp phép hiện hành**, nên hãy hỏi bác sĩ.\n- **WHO (2025)** chỉ khuyến nghị có điều kiện việc dùng thuốc GLP-1 lâu dài cho người lớn béo phì, **không gồm phụ nữ có thai**, vì dữ liệu dài hạn còn ít và giá cao. Thuốc phải đi cùng ăn uống và vận động.\n- **Tác dụng phụ hay gặp:** buồn nôn, nôn, tiêu chảy, táo bón, đau bụng.\n- **Không dùng thuốc giảm cân khi đang có thai, cho con bú hoặc chuẩn bị có thai** (Bộ Y tế). Với semaglutide, bác sĩ thường cho ngừng 2 tháng trước khi định có thai; nếu phát hiện có thai khi đang dùng, gọi bác sĩ ngay.\n- **Báo bác sĩ trước khi dùng** nếu bạn hoặc người nhà từng bị u hay ung thư tuyến giáp, nếu bạn từng bị viêm tụy hoặc bệnh mắt do tiểu đường. Sắp phẫu thuật, kể cả mổ răng, cũng phải báo là đang dùng thuốc."
+en = "- **When a doctor considers medicine:** BMI of 25 or more, and 3 months of lifestyle change without losing 5% of body weight (Ministry of Health, 2022). Each medicine may have a higher threshold: in Vietnam liraglutide is for a BMI of 30 or more, or 27 or more with a related illness (Sai Gon Giai Phong, 2026).\n- **Medicines named for obesity in Vietnam:** orlistat and liraglutide, in the 2022 guidance. An article from 2025 said semaglutide was not yet licensed; we **could not check the current list of licences**, so ask your doctor.\n- **WHO (2025)** gives only a conditional recommendation for long-term GLP-1 medicines in adults with obesity, **not in pregnant women**, because long-term data are limited and the cost is high. The medicine goes together with diet and exercise.\n- **Common side effects:** nausea, vomiting, diarrhoea, constipation, belly pain.\n- **Do not use weight-loss medicine while pregnant, breastfeeding or preparing for pregnancy** (Ministry of Health). With semaglutide, doctors usually stop it 2 months before a planned pregnancy; if you find you are pregnant while using it, call your doctor at once.\n- **Tell the doctor before using it** if you or a relative has had a thyroid tumour or thyroid cancer, or if you have had pancreatitis or diabetic eye disease. Before any surgery, including dental surgery, say that you are using it."
+ja = "- **医師が薬を検討するとき：** BMI 25以上で、生活習慣を3か月改めても体重が5%減らない場合（保健省、2022年）。薬によっては基準がさらに高く、ベトナムのリラグルチドはBMI 30以上、または関連する病気があり27以上が対象です（Sai Gon Giai Phong紙、2026年）。\n- **ベトナムで肥満症の薬として名前が挙がっているもの：** 2022年の指針ではオルリスタットとリラグルチド。2025年の記事はセマグルチドがまだ許可されていないとしていますが、**現在の許可一覧は確認できていない**ので、医師に聞いてください。\n- **WHO（2025年）**は、肥満の成人へのGLP-1薬の長期使用を条件付きで勧めるにとどめ、**妊婦は対象外**としています。長期のデータが少なく、費用が高いためです。薬は食事と運動とあわせて使います。\n- **よくある副作用：** 吐き気、嘔吐、下痢、便秘、腹痛。\n- **妊娠中、授乳中、妊娠の準備中は肥満症の薬を使わないでください**（保健省）。セマグルチドは通常、妊娠を予定する2か月前に医師の指示で中止します。使用中に妊娠が分かったら、すぐに医師に連絡してください。\n- 本人や家族に甲状腺の腫瘍やがんがあった方、膵炎や糖尿病による目の病気にかかったことのある方は、**使う前に医師に伝えてください**。歯科を含む手術の前にも、薬を使っていることを伝えましょう。"
+
+[[t]]
+vi = "> **Không mua bút tiêm giảm cân trên mạng xã hội.** Hàng trôi nổi có thể là giả, và thuốc cần giữ lạnh nghiêm ngặt. WHO cũng cảnh báo hàng giả và hàng kém chất lượng đang lan rộng."
+en = "> **Do not buy weight-loss pens on social media.** Such goods may be fake, and the medicine must be kept strictly cold. WHO also warns that falsified and substandard products are spreading."
+ja = "> **SNSで減量用の注射を買わないでください。** 出所の分からない品は偽物のおそれがあり、薬は厳しい冷蔵管理が必要です。WHOも偽造品や品質の悪い製品が広がっていると警告しています。"
+
+[[t]]
+vi = "- Bạn thừa cân hoặc béo phì, nhất là khi kèm [tăng huyết áp](/huong-dan/tang-huyet-ap-nen-an-gi), [tiểu đường](/huong-dan/tieu-duong-nen-an-gi), [mỡ máu cao](/huong-dan/mo-mau-nen-an-gi).\n- Sụt cân mà không rõ lý do: đi khám sớm, đừng coi là tin vui.\n- Hay ăn vô độ, tự gây nôn, hoặc quá lo lắng về cân nặng: hãy nói với bác sĩ hoặc người bạn tin cậy."
+en = "- You are overweight or have obesity, above all with [high blood pressure](/huong-dan/tang-huyet-ap-nen-an-gi), [diabetes](/huong-dan/tieu-duong-nen-an-gi) or [high blood fats](/huong-dan/mo-mau-nen-an-gi).\n- Losing weight without knowing why: see a doctor soon rather than welcoming it.\n- Frequent binge eating, making yourself vomit, or great worry about your weight: talk to a doctor or someone you trust."
+ja = "- 過体重や肥満がある。特に[高血圧](/huong-dan/tang-huyet-ap-nen-an-gi)、[糖尿病](/huong-dan/tieu-duong-nen-an-gi)、[脂質異常症](/huong-dan/mo-mau-nen-an-gi)を伴う。\n- 理由が分からないのに体重が減る：喜ばずに早めに受診しましょう。\n- 過食をくり返す、自分で吐く、体重のことがとても不安：医師や信頼できる人に話してください。"
+
+[[t]]
+vi = "Câu hỏi hằng ngày về ăn, ngủ, tiêu hóa"
+en = "Everyday questions about eating, sleep and digestion"
+ja = "毎日の疑問：食事、睡眠、お腹の調子"
+
+[[t]]
+vi = "Mỗi ngày uống bao nhiêu nước, ăn mấy quả trứng, trẻ sốt bao nhiêu độ thì uống thuốc, táo bón, trào ngược, mất ngủ nên làm gì. Mỗi câu có trả lời ngắn và nguồn."
+en = "How much water a day, how many eggs, when a child's temperature needs treating, and what to do about constipation, reflux and poor sleep. Each has a short answer and its source."
+ja = "1日の水の量、卵の数、子どもの熱は何度で解熱薬を使うか、便秘、胃食道逆流、不眠のときにどうするか。短い答えと出典をまとめました。"
+
+[[t]]
+vi = "ăn mấy quả trứng, trẻ sốt bao nhiêu độ, mất ngủ, khó ngủ, táo bón, trào ngược dạ dày, đau dạ dày, ợ nóng, ăn dặm"
+en = "how many eggs, insomnia, sleep, constipation, acid reflux, heartburn, solid food for babies"
+ja = "卵は何個, 不眠, 眠れない, 便秘, 胃食道逆流, 胸やけ, 離乳食"
+
+[[t]]
+vi = "## Mỗi ngày uống bao nhiêu nước"
+en = "## How much water a day"
+ja = "## 1日に水をどのくらい飲む？"
+
+[[t]]
+vi = "Người trưởng thành cần **khoảng 2.200–2.700 ml mỗi ngày**, tính cả nước trong thức ăn và nước cơ thể tự tạo ra, theo tài liệu của Bộ Y tế; phần uống vào trong bảng này là 1.100–1.400 ml. Bà mẹ cho con bú cần uống 2,5–3 lít. Trời nóng, vận động, sốt hoặc tiêu chảy thì cần nhiều hơn. Người suy tim, suy thận uống theo lượng bác sĩ dặn. Xem trang [Nước](/dinh-duong/nuoc)."
+en = "Adults need **about 2,200–2,700 ml a day**, including the water in food and the water the body makes, according to Ministry of Health material; the part taken by drinking in this table is 1,100–1,400 ml. Breastfeeding mothers need to drink 2.5–3 litres. Hot weather, exercise, fever or diarrhoea raise the need. With heart or kidney failure, follow the amount your doctor sets. See [Water](/dinh-duong/nuoc)."
+ja = "保健省の資料によると、成人に必要なのは、食べ物の水分と体内で作られる水も含めて**1日約2,200～2,700 ml**です。この表で飲む分は1,100～1,400 mlです。授乳中の方は2.5～3リットルを飲む必要があります。暑いとき、運動、発熱、下痢ではもっと必要です。心不全や腎不全の方は医師の指示量に従ってください。[水](/dinh-duong/nuoc)のページもご覧ください。"
+
+[[t]]
+vi = "## Mỗi ngày ăn mấy quả trứng"
+en = "## How many eggs a day"
+ja = "## 卵は1日何個まで？"
+
+[[t]]
+vi = "Theo bác sĩ Viện Dinh dưỡng Quốc gia, **người khỏe mạnh có thể ăn tối đa 1 quả mỗi ngày**, trẻ em cũng vậy. Người bị [gan nhiễm mỡ](/huong-dan/gan-nhiem-mo-nen-an-gi) chỉ nên ăn 2–3 quả mỗi tuần. Người bị tiểu đường, bệnh tim mạch hoặc mỡ máu cao cũng thường được khuyên 2–3 quả mỗi tuần; hãy hỏi bác sĩ của bạn."
+en = "According to doctors at the National Institute of Nutrition, **a healthy person can eat at most 1 egg a day**, and so can a child. With [fatty liver](/huong-dan/gan-nhiem-mo-nen-an-gi), keep to 2–3 a week. People with diabetes, heart disease or high cholesterol are often advised 2–3 a week as well; ask your doctor."
+ja = "国立栄養研究所の医師によると、**健康な人は1日1個まで**、子どもも同じです。[脂肪肝](/huong-dan/gan-nhiem-mo-nen-an-gi)の方は週2～3個に。糖尿病、心血管の病気、高コレステロールの方も週2～3個を勧められることが多いので、医師に相談しましょう。"
+
+[[t]]
+vi = "## Trẻ sốt bao nhiêu độ thì uống thuốc hạ sốt"
+en = "## At what temperature does a child need fever medicine"
+ja = "## 子どもの熱は何度で解熱薬を使う？"
+
+[[t]]
+vi = "- Các bệnh viện ở Việt Nam thường khuyên cân nhắc thuốc **từ 38,5°C**. Dưới mức đó, trẻ vẫn chơi, vẫn bú thì theo dõi và cho uống đủ nước.\n- Bệnh viện Nhi Hoàng gia Melbourne (Úc) nhìn vào sự khó chịu hơn là con số: trẻ thoải mái và uống tốt thì không nhất thiết phải hạ sốt.\n- Dùng [paracetamol](/thuoc/paracetamol) đúng theo tờ thuốc hoặc bác sĩ. **Không dùng [aspirin](/thuoc/aspirin)** cho trẻ, không tự phối hợp nhiều thuốc.\n- Không lau bằng cồn hoặc nước lạnh, không ủ quá kín, không ép ăn."
+en = "- Hospitals in Vietnam usually advise considering medicine **from 38.5°C**. Below that, if the child still plays and feeds, watch and offer plenty to drink.\n- The Royal Children's Hospital Melbourne (Australia) looks at discomfort rather than the number: a child who is comfortable and drinking well does not have to be given medicine.\n- Use [paracetamol](/thuoc/paracetamol) exactly as the leaflet or doctor says. **Do not give a child [aspirin](/thuoc/aspirin)**, and do not combine medicines on your own.\n- Do not rub with alcohol or cold water, do not overdress, do not force food."
+ja = "- ベトナムの病院は**38.5°Cから**薬を検討するよう勧めることが多いです。それより低く、遊んだり飲んだりできていれば、水分を与えて様子を見ます。\n- メルボルン王立小児病院（オーストラリア）は数字よりつらさを重視し、楽そうで水分がとれていれば無理に下げなくてよいとしています。\n- [パラセタモール](/thuoc/paracetamol)を説明書か医師の指示どおりに。**子どもに[アスピリン](/thuoc/aspirin)は使わず**、自己判断で薬を組み合わせないこと。\n- アルコールや冷たい水で拭かない、着せすぎない、無理に食べさせない。"
+
+[[t]]
+vi = "> **Trẻ dưới 3 tháng tuổi sốt từ 38°C: đưa đến bệnh viện ngay, không tự cho uống thuốc.** Ở mọi tuổi, đến bệnh viện hoặc gọi **115** nếu trẻ co giật, li bì khó đánh thức, khó thở, tím tái, bỏ bú hoặc không uống được, nôn không giữ được nước, cứng cổ, sợ ánh sáng, đau đầu liên tục, phát ban ấn vào không mất, hoặc trẻ suy giảm miễn dịch bị sốt. Sốt 2 ngày không đỡ thì đi khám."
+en = "> **A baby under 3 months with a fever of 38°C or more: go to hospital at once and do not give medicine on your own.** At any age, go to hospital or call **115** if the child has a seizure, is hard to wake, has trouble breathing, turns bluish, cannot feed or drink, cannot keep fluids down, has a stiff neck, is bothered by light, has a constant headache, has a rash that does not fade when pressed, or has weak immunity and a fever. If there is no improvement after 2 days, see a doctor."
+ja = "> **生後3か月未満で38°C以上の熱：すぐに病院へ。自己判断で薬を与えないでください。** 何歳でも、けいれん、起こしても反応が鈍い、息苦しい、唇や顔が青紫色、飲めない、吐いて水分がとれない、首が硬い、光をまぶしがる、頭痛が続く、押しても消えない発疹、免疫が弱い子の発熱があれば、病院へ行くか**115**（ベトナムの救急）に電話を。2日たっても良くならないときは受診しましょう。"
+
+[[t]]
+vi = "## Mất ngủ thì làm gì"
+en = "## What to do about poor sleep"
+ja = "## 眠れないときは？"
+
+[[t]]
+vi = "Người lớn nên ngủ **từ 7 giờ mỗi đêm** (theo hội giấc ngủ Hoa Kỳ). Viện Tim, Phổi và Máu Hoa Kỳ khuyên:"
+en = "Adults should sleep **7 hours or more a night** (US sleep societies). The US National Heart, Lung, and Blood Institute advises:"
+ja = "成人は**1晩7時間以上**の睡眠が勧められています（米国の睡眠学会）。米国国立心肺血液研究所の勧めは次のとおりです。"
+
+[[t]]
+vi = "- Đi ngủ và thức dậy cùng giờ mỗi ngày, cả cuối tuần.\n- Phòng ngủ mát, tối, yên; không xem điện thoại, tivi trên giường.\n- Gần giờ ngủ tránh cà phê, thuốc lá, rượu bia và ăn khuya; hạn chế ngủ trưa.\n- Mất ngủ từ 3 đêm mỗi tuần, kéo dài từ 3 tháng, hoặc ảnh hưởng sinh hoạt: đi khám. Không tự mua thuốc ngủ."
+en = "- Go to bed and get up at the same time every day, weekends too.\n- Keep the bedroom cool, dark and quiet; no phone or TV in bed.\n- Near bedtime avoid coffee, tobacco, alcohol and late meals; limit naps.\n- Poor sleep on 3 or more nights a week for 3 months or longer, or that affects your day: see a doctor. Do not buy sleeping pills on your own."
+ja = "- 週末も含め、毎日同じ時刻に寝起きする。\n- 寝室は涼しく、暗く、静かに。ベッドでスマホやテレビを見ない。\n- 寝る前はコーヒー、たばこ、お酒、遅い食事を避け、昼寝は控えめに。\n- 週3晩以上の不眠が3か月以上続く、または生活に支障がある：受診しましょう。睡眠薬を自分で買わないでください。"
+
+[[t]]
+vi = "## Táo bón nên ăn gì"
+en = "## What to eat for constipation"
+ja = "## 便秘のときは何を食べる？"
+
+[[t]]
+vi = "Tăng dần [chất xơ](/dinh-duong/chat-xo) từ rau, quả, đậu đỗ, ngũ cốc nguyên hạt và các loại hạt; uống đủ nước để chất xơ phát huy tác dụng; bớt đồ ăn nhanh, đồ chế biến sẵn và bữa nhiều thịt ít rau. Xem [thực phẩm nhiều chất xơ](/thuc-pham?chat=chat-xo). Có máu trong phân, đau bụng liên tục, **không xì hơi được, nôn, sốt** hoặc sụt cân: đi khám ngay. Táo bón kéo dài cũng nên đi khám."
+en = "Add [fibre](/dinh-duong/chat-xo) little by little from vegetables, fruit, beans, whole grains and nuts; drink enough so that the fibre works; cut down on fast food, processed food and meals of much meat and few vegetables. See [foods high in fibre](/thuc-pham?chat=chat-xo). With blood in the stool, constant belly pain, **being unable to pass gas, vomiting, fever** or weight loss, see a doctor at once. See one for lasting constipation too."
+ja = "野菜、果物、豆、全粒穀物、ナッツから[食物繊維](/dinh-duong/chat-xo)を少しずつ増やし、食物繊維が働くよう水分を十分にとります。ファストフード、加工食品、肉が多く野菜の少ない食事は減らしましょう。[食物繊維の多い食品](/thuc-pham?chat=chat-xo)もご覧ください。便に血が混じる、腹痛が続く、**おならが出ない、嘔吐、発熱**、体重減少があれば、すぐに受診を。長引く便秘も受診しましょう。"
+
+[[t]]
+vi = "## Trào ngược dạ dày nên ăn gì"
+en = "## What to eat with acid reflux"
+ja = "## 胃食道逆流のときの食事は？"
+
+[[t]]
+vi = "- Ăn xong **ít nhất 3 giờ** mới nằm.\n- Để ý món làm bạn khó chịu. Hay gặp: đồ chua, cà chua, đồ cay, nhiều dầu mỡ, sô-cô-la, bạc hà, cà phê, rượu bia.\n- Thừa cân thì giảm cân có thể giúp đỡ hơn. Xem [giảm cân an toàn](/huong-dan/giam-can-an-toan).\n- Nuốt nghẹn, nôn ra máu, phân đen, sụt cân: đi khám ngay. **Đau ngực** thì gọi **115**, đừng tự cho là trào ngược."
+en = "- Finish eating **at least 3 hours** before lying down.\n- Notice which foods bother you. Common ones: citrus and other sour food, tomatoes, spicy or fatty food, chocolate, mint, coffee and alcohol.\n- If you are overweight, losing weight may help. See [safe weight loss](/huong-dan/giam-can-an-toan).\n- Trouble swallowing, vomiting blood, black stools, weight loss: see a doctor at once. For **chest pain** call **115**; do not assume it is reflux."
+ja = "- 食べてから横になるまで**3時間以上**あける。\n- 自分に合わない食品に気をつける。多いのは酸っぱいもの、トマト、辛いもの、脂の多いもの、チョコレート、ミント、コーヒー、お酒。\n- 過体重の方は減量で楽になることがあります。[安全な減量](/huong-dan/giam-can-an-toan)をご覧ください。\n- 飲み込みにくい、血を吐く、黒い便、体重減少：すぐに受診を。**胸の痛み**は逆流と決めつけず**115**に電話してください。"
+
+[[t]]
+vi = "## Khi nào cho trẻ ăn dặm"
+en = "## When to start solid food"
+ja = "## 離乳食はいつから？"
+
+[[t]]
+vi = "Khi trẻ **tròn 6 tháng**, bắt đầu ít một rồi tăng dần và vẫn tiếp tục cho bú. WHO khuyên 2–3 bữa mỗi ngày lúc 6–8 tháng, 3–4 bữa lúc 9–23 tháng, thêm 1–2 bữa phụ nếu cần. Xem [việc cần làm lúc 0–1 tuổi](/theo-tuoi/0-1-tuoi)."
+en = "At **6 months**, start with small amounts, increase slowly and keep breastfeeding. WHO advises 2–3 meals a day at 6–8 months and 3–4 at 9–23 months, with 1–2 snacks if needed. See [what to do at age 0–1](/theo-tuoi/0-1-tuoi)."
+ja = "**6か月**になったら少量から始めて少しずつ増やし、授乳も続けます。WHOの目安は6～8か月で1日2～3回、9～23か月で3～4回、必要なら間食を1～2回です。[0～1歳にすること](/theo-tuoi/0-1-tuoi)もご覧ください。"
+
+[[t]]
+vi = "## Mỗi tuần vận động bao nhiêu là đủ"
+en = "## How much exercise a week is enough"
+ja = "## 運動は週にどのくらい？"
+
+[[t]]
+vi = "WHO khuyên người lớn vận động vừa **150–300 phút mỗi tuần**, hoặc vận động mạnh 75–150 phút, thêm bài tập cơ ít nhất 2 ngày. Đi bộ nhanh 30 phút mỗi ngày, 5 ngày mỗi tuần là đạt mức tối thiểu."
+en = "WHO advises adults **150–300 minutes a week** of moderate activity, or 75–150 minutes of vigorous activity, plus muscle training on at least 2 days. A brisk walk of 30 minutes a day, 5 days a week, reaches the minimum."
+ja = "WHOは成人に、中くらいの運動を**週150～300分**、または激しい運動を75～150分と、週2日以上の筋力トレーニングを勧めています。1日30分の速歩を週5日で最低限に届きます。"
+
+[[t]]
+vi = "Kiểm chứng lời đồn sức khỏe"
+en = "Health claims checked"
+ja = "健康のうわさを確かめる"
+
+[[t]]
+vi = "Chanh muối chữa bách bệnh, thải độc, ăn đường nuôi ung thư, vắc xin gây tự kỷ, thuốc nam chữa khỏi tiểu đường: đúng hay sai? Mỗi lời đồn có trả lời ngắn và nguồn."
+en = "Lemon and salt cure everything, detox, sugar feeds cancer, vaccines cause autism, herbs cure diabetes: true or false? Each claim has a short answer and its source."
+ja = "レモンと塩が万病に効く、デトックス、砂糖ががんを育てる、ワクチンで自閉症になる、生薬で糖尿病が治る。本当でしょうか。短い答えと出典をまとめました。"
+
+[[t]]
+vi = "lời đồn, tin giả, kháng sinh chữa cảm, chanh muối, thải độc, detox, nhịn ăn, vắc xin tự kỷ, thuốc nam, mì chính, bột ngọt, đậu nành ung thư, muối i-ốt"
+en = "myth, fake news, antibiotics for a cold, lemon salt, detox, fasting, cleanse, vaccines autism, herbal cure, MSG, soy cancer, iodised salt"
+ja = "うわさ, デマ, 風邪 抗生物質, デトックス, 断食, ワクチン 自閉症, 予防接種 自閉症, 生薬, うま味調味料, 大豆"
+
+[[t]]
+vi = "> **Đừng tự ngừng thuốc bác sĩ kê** vì một bài đăng hay lời khuyên trên mạng. Nếu phân vân, hãy hỏi bác sĩ hoặc dược sĩ trước."
+en = "> **Do not stop medicine your doctor prescribed** because of a post or advice online. If in doubt, ask your doctor or pharmacist first."
+ja = "> ネットの投稿や助言を理由に、**医師の処方薬を自分の判断でやめないでください**。迷ったら、まず医師か薬剤師に聞きましょう。"
+
+[[t]]
+vi = "## \"Uống chanh muối chữa bách bệnh\""
+en = "## \"Lemon and salt cure everything\""
+ja = "## 「レモンと塩で万病が治る」"
+
+[[t]]
+vi = "**Sai.** Theo bác sĩ Bệnh viện Bạch Mai, ở người khỏe mạnh, không loại nước uống nào làm thay đổi được độ pH của máu, vốn luôn ổn định ở 7,35–7,45. Uống nhiều muối làm tăng huyết áp, hại thận; uống quá chua có thể gây trào ngược, mòn men răng. Nguy hiểm nhất là bỏ thuốc để uống chanh muối: người tăng huyết áp có thể bị huyết áp tăng đột ngột. Dùng chanh ít và điều độ thì được."
+en = "**False.** According to a doctor at Bach Mai Hospital, in a healthy person no drink can change the pH of the blood, which stays steady at 7.35–7.45. A lot of salt raises blood pressure and harms the kidneys; very sour drinks can cause reflux and wear down tooth enamel. The greatest danger is giving up medicine for lemon and salt: in someone with high blood pressure it can shoot up suddenly. Small, moderate amounts of lemon are fine."
+ja = "**誤りです。** バックマイ病院の医師によると、健康な人では血液のpHは常に7.35～7.45に保たれ、飲み物で変えることはできません。塩のとりすぎは血圧を上げ、腎臓を傷めます。酸っぱすぎる飲み物は逆流や歯のエナメル質の摩耗を招くことがあります。最も危険なのは、薬をやめてレモンと塩に頼ることです。高血圧の人では血圧が急に上がるおそれがあります。レモンは少量をほどほどになら問題ありません。"
+
+[[t]]
+vi = "## \"Phải thải độc, nhịn ăn để sạch gan, sạch ruột\""
+en = "## \"You need a detox or a fast to clean the liver and gut\""
+ja = "## 「デトックスや断食で肝臓や腸をきれいにすべき」"
+
+[[t]]
+vi = "**Chưa có bằng chứng.** Viện Y tế Quốc gia Hoa Kỳ cho biết chỉ có ít nghiên cứu, chất lượng thấp. Chế độ này có thể gây đau đầu, ngất, mất nước, rối loạn điện giải; vài sản phẩm chứa chất giấu nhãn. Cân nặng giảm được thường tăng lại. Xem [gan nhiễm mỡ nên ăn gì](/huong-dan/gan-nhiem-mo-nen-an-gi)."
+en = "**No good evidence.** The US National Institutes of Health say there are only a few studies, of low quality. Such plans can cause headaches, fainting, dehydration and electrolyte problems, and some products held hidden ingredients. The weight lost usually comes back. See [what to eat with fatty liver](/huong-dan/gan-nhiem-mo-nen-an-gi)."
+ja = "**根拠がありません。** 米国国立衛生研究所によると、研究は少なく質も低いものです。頭痛、失神、脱水、電解質の異常を起こすことがあり、表示のない成分を含む製品もありました。減った体重は戻りがちです。[脂肪肝の食事](/huong-dan/gan-nhiem-mo-nen-an-gi)もご覧ください。"
+
+[[t]]
+vi = "## \"Ăn đường nuôi ung thư, nhịn ăn để bỏ đói khối u\""
+en = "## \"Sugar feeds cancer, so fast to starve the tumour\""
+ja = "## 「砂糖ががんを育てる、断食で兵糧攻めにできる」"
+
+[[t]]
+vi = "**Sai.** Theo Viện Ung thư Quốc gia Hoa Kỳ, chưa có nghiên cứu nào cho thấy ăn đường làm ung thư nặng hơn, hay ngừng ăn đường làm khối u nhỏ lại. Người đang điều trị cần đủ dinh dưỡng, nên đừng tự nhịn ăn. Dù vậy, ăn nhiều đường dễ thừa cân, và thừa cân làm tăng nguy cơ một số ung thư."
+en = "**False.** According to the US National Cancer Institute, no study has shown that eating sugar makes cancer worse, or that giving it up shrinks a tumour. People in treatment need good nutrition, so do not fast on your own. Even so, a lot of sugar can lead to excess weight, which raises the risk of some cancers."
+ja = "**誤りです。** 米国国立がん研究所によると、砂糖を食べるとがんが悪化する、やめると腫瘍が小さくなると示した研究はありません。治療中は十分な栄養が必要なので、自己判断で断食しないでください。ただし砂糖のとりすぎは過体重につながり、過体重は一部のがんのリスクを高めます。"
+
+[[t]]
+vi = "## \"Đụng dao kéo là ung thư lan ra\""
+en = "## \"Surgery or a biopsy makes cancer spread\""
+ja = "## 「手術や生検でがんが広がる」"
+
+[[t]]
+vi = "**Sai.** Viện Ung thư Quốc gia Hoa Kỳ cho biết khả năng phẫu thuật làm ung thư lan là **cực kỳ thấp**, và bác sĩ có nhiều bước để ngăn việc đó khi sinh thiết hoặc mổ. Trì hoãn điều trị mới là điều đáng lo. Cũng chưa có loại thảo dược nào được chứng minh chữa được ung thư. Một số thảo dược còn có thể gây hại khi đang hóa trị, xạ trị: hãy báo bác sĩ mọi thứ bạn đang dùng."
+en = "**False.** The US National Cancer Institute says the chance that surgery spreads cancer is **extremely low**, and surgeons take many steps to prevent it during a biopsy or operation. Delaying treatment is the real worry. No herbal product has been shown to cure cancer either. Some can be harmful during chemotherapy or radiotherapy: tell your doctor everything you take."
+ja = "**誤りです。** 米国国立がん研究所によると、手術でがんが広がる可能性は**極めて低く**、生検や手術では防ぐための手順がいくつもとられます。心配なのは治療が遅れることです。がんを治すと証明された生薬もありません。化学療法や放射線治療の間に害になる生薬もあるので、使っているものはすべて医師に伝えてください。"
+
+[[t]]
+vi = "## \"Vắc xin gây tự kỷ\""
+en = "## \"Vaccines cause autism\""
+ja = "## 「ワクチンで自閉症になる」"
+
+[[t]]
+vi = "**Sai.** Năm 2025, nhóm chuyên gia của WHO xem lại 31 nghiên cứu và khẳng định **không có mối liên hệ nhân quả**, kể cả với vắc xin có thiomersal hay nhôm. Bỏ tiêm khiến trẻ dễ mắc [sởi](/huong-dan/soi) và các bệnh nguy hiểm khác."
+en = "**False.** In 2025 a WHO expert group reviewed 31 studies and confirmed that there is **no causal link**, including for vaccines with thiomersal or aluminium. Skipping vaccines leaves a child open to [measles](/huong-dan/soi) and other dangerous diseases."
+ja = "**誤りです。** 2025年、WHOの専門家グループは31件の研究を検討し、チメロサールやアルミニウムを含むワクチンも含めて**因果関係はない**と確認しました。接種しないと、[はしか](/huong-dan/soi)などの危険な病気にかかりやすくなります。"
+
+[[t]]
+vi = "## \"Bị cúm, cảm thì uống kháng sinh cho mau khỏi\""
+en = "## \"Take antibiotics to get over flu or a cold faster\""
+ja = "## 「かぜやインフルエンザは抗生物質で早く治る」"
+
+[[t]]
+vi = "**Sai.** Cúm và cảm lạnh do vi rút, còn kháng sinh chỉ diệt vi khuẩn. Bộ Y tế không khuyến cáo kháng sinh cho người bị cúm nhẹ, và chỉ dùng kháng sinh khi bác sĩ kê đơn. Xem [cúm mùa](/huong-dan/cum-mua)."
+en = "**False.** Flu and colds come from viruses, while antibiotics act only on bacteria. The Ministry of Health does not recommend antibiotics for mild flu, and they should be used only on prescription. See [seasonal flu](/huong-dan/cum-mua)."
+ja = "**誤りです。** インフルエンザやかぜの原因はウイルスで、抗生物質は細菌にしか効きません。保健省は軽いインフルエンザに抗生物質を勧めておらず、使うのは医師の処方があるときだけです。[インフルエンザ](/huong-dan/cum-mua)もご覧ください。"
+
+[[t]]
+vi = "## \"Thuốc nam gia truyền chữa khỏi hẳn tiểu đường\""
+en = "## \"A family herbal remedy cures diabetes for good\""
+ja = "## 「家伝の生薬で糖尿病が完治する」"
+
+[[t]]
+vi = "**Sai.** Bác sĩ Bệnh viện Nội tiết Trung ương cho biết thế giới chưa có cách chữa khỏi hoàn toàn tiểu đường. Nhiều \"thuốc gia truyền\" bị phát hiện trộn phenformin, chất đã bị cấm vì có thể gây chết người. Bỏ thuốc đang dùng có thể dẫn đến hôn mê. Xem [tiểu đường nên ăn gì](/huong-dan/tieu-duong-nen-an-gi)."
+en = "**False.** A doctor at the National Hospital of Endocrinology says there is still no complete cure for diabetes anywhere in the world. Many \"family remedies\" were found to be mixed with phenformin, a banned substance that can kill. Stopping your medicine can lead to a coma. See [what to eat with diabetes](/huong-dan/tieu-duong-nen-an-gi)."
+ja = "**誤りです。** 国立内分泌病院の医師によると、糖尿病を完全に治す方法は世界にまだありません。「家伝の薬」の多くから、命にかかわるため禁止されたフェンホルミンが見つかっています。薬をやめると昏睡に陥ることがあります。[糖尿病の食事](/huong-dan/tieu-duong-nen-an-gi)もご覧ください。"
+
+[[t]]
+vi = "## \"Trẻ bị sởi phải kiêng nước, kiêng tắm\""
+en = "## \"A child with measles must avoid water and baths\""
+ja = "## 「はしかの子どもは水も入浴も避けるべき」"
+
+[[t]]
+vi = "**Sai.** Trẻ bị sởi cần được giữ da, mắt, miệng sạch và có thể tắm nhanh bằng nước ấm, nơi kín gió, khi không sốt quá cao. Xem [sởi](/huong-dan/soi)."
+en = "**False.** A child with measles needs clean skin, eyes and mouth, and can have a quick warm bath away from draughts when the fever is not too high. See [measles](/huong-dan/soi)."
+ja = "**誤りです。** はしかの子どもは皮膚、目、口を清潔に保つ必要があり、熱が高すぎなければ、すきま風のない場所でさっとぬるま湯に入れます。[はしか](/huong-dan/soi)もご覧ください。"
+
+[[t]]
+vi = "## \"Ăn đậu nành dễ bị ung thư tuyến vú\""
+en = "## \"Soy causes breast cancer\""
+ja = "## 「大豆を食べると乳がんになる」"
+
+[[t]]
+vi = "**Sai.** Theo Viện Y tế Quốc gia Hoa Kỳ, phụ nữ châu Á ăn nhiều đậu nành trong bữa ăn lại có nguy cơ **thấp hơn**, dù đây chỉ là mối liên quan quan sát được. Điều này nói về đậu phụ, sữa đậu nành, không phải viên uống. Người đang điều trị ung thư nên hỏi bác sĩ."
+en = "**False.** According to the US National Institutes of Health, Asian women who eat more soy food have a **lower** risk, although this is only an observed association. It concerns tofu and soy milk, not supplements. People in treatment for cancer should ask their doctor."
+ja = "**誤りです。** 米国国立衛生研究所によると、食事で大豆を多くとるアジア人女性はむしろリスクが**低い**とされます。ただし観察された関連にすぎません。これは豆腐や豆乳の話で、サプリメントは別です。がんの治療中の方は医師に相談しましょう。"
+
+[[t]]
+vi = "## \"Mì chính là chất độc\""
+en = "## \"MSG is poison\""
+ja = "## 「うま味調味料は毒」"
+
+[[t]]
+vi = "**Sai.** Viện Dinh dưỡng Quốc gia và cơ quan thực phẩm Hoa Kỳ coi mì chính là an toàn khi dùng vừa phải; Bộ Y tế cho phép dùng trong thực phẩm. Mì chính vẫn chứa natri, nên hãy tính chung với [muối](/dinh-duong/natri)."
+en = "**False.** The National Institute of Nutrition and the US food agency consider MSG safe in normal amounts, and the Ministry of Health allows it in food. It still holds sodium, so count it together with [salt](/dinh-duong/natri)."
+ja = "**誤りです。** 国立栄養研究所と米国の食品当局は、適量なら安全としており、保健省も食品への使用を認めています。ただしナトリウムを含むので、[塩分](/dinh-duong/natri)と合わせて考えましょう。"
+
+[[t]]
+vi = "## \"Bỏ muối i-ốt, bỏ kem đánh răng có fluor cho lành\""
+en = "## \"Giving up iodised salt and fluoride toothpaste is healthier\""
+ja = "## 「ヨウ素入りの塩やフッ素入り歯みがきはやめたほうがよい」"
+
+[[t]]
+vi = "**Sai.** Theo báo VOV, bỏ muối i-ốt làm tăng nguy cơ thiếu [i-ốt](/dinh-duong/iod), và bỏ kem đánh răng có fluor có thể làm tăng nguy cơ sâu răng. Bác sĩ Bệnh viện Bạch Mai cho biết muối biển chỉ có thể chứa một lượng rất nhỏ khoáng chất khác, không tốt cho sức khỏe hơn muối tinh."
+en = "**False.** According to VOV news, giving up iodised salt raises the risk of [iodine](/dinh-duong/iod) deficiency, and giving up fluoride toothpaste may raise the risk of tooth decay. A doctor at Bach Mai Hospital says sea salt may hold only tiny amounts of other minerals and is no healthier than refined salt."
+ja = "**誤りです。** VOVの報道によると、ヨウ素入りの塩をやめると[ヨウ素](/dinh-duong/iod)不足のリスクが高まり、フッ素入り歯みがきをやめると虫歯のリスクが高まるおそれがあります。バックマイ病院の医師は、海塩に含まれるほかのミネラルはごくわずかで、精製塩より健康によいわけではないと話しています。"
+
+[[t]]
+vi = "## Tự kiểm tra một lời đồn"
+en = "## Checking a claim yourself"
+ja = "## うわさを自分で確かめるには"
+
+[[t]]
+vi = "- Hứa chữa khỏi nhiều bệnh cùng lúc, \"không tác dụng phụ\", hoặc bán kèm sản phẩm: hãy nghi ngờ.\n- Ai nói, ở đâu, có nguồn chính thức không? Tìm lại trên trang của Bộ Y tế, Viện Dinh dưỡng hoặc WHO.\n- Khuyên bỏ thuốc hoặc hoãn đi khám là dấu hiệu nguy hiểm."
+en = "- It promises to cure many illnesses at once, has \"no side effects\", or comes with something to buy: be suspicious.\n- Who says so, where, and is there an official source? Look it up at the Ministry of Health, the National Institute of Nutrition or WHO.\n- Advice to stop medicine or put off seeing a doctor is a danger sign."
+ja = "- 一度に多くの病気が治る、「副作用なし」、商品の販売がついてくる：疑いましょう。\n- 誰がどこで言っているか、公式の出典はあるか。保健省、国立栄養研究所、WHOのサイトで調べましょう。\n- 薬をやめる、受診を先延ばしにするよう勧めるのは危険なサインです。"

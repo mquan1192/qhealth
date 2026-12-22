@@ -1638,9 +1638,9 @@ en = "Common conditions: what to eat, what to do, when to see a doctor"
 ja = "よくある病気：食事、対処、受診の目安"
 
 [[t]]
-vi = "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết và tay chân miệng; phòng ngừa HPV."
-en = "Eating with diabetes, high blood pressure, high cholesterol, fatty liver and gout; danger signs of dengue and hand, foot and mouth disease; preventing HPV."
-ja = "糖尿病、高血圧、脂質異常症、脂肪肝、痛風の食事。デング熱と手足口病の危険なサイン。HPVの予防。"
+vi = "Ăn uống khi bị tiểu đường, tăng huyết áp, mỡ máu, gan nhiễm mỡ, gút; giảm cân an toàn; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng, cúm và sởi; phòng ngừa HPV."
+en = "Eating with diabetes, high blood pressure, high cholesterol, fatty liver and gout; safe weight loss; danger signs of dengue, hand, foot and mouth disease, flu and measles; preventing HPV."
+ja = "糖尿病、高血圧、脂質異常症、脂肪肝、痛風の食事。安全な減量。デング熱、手足口病、インフルエンザ、はしかの危険なサイン。HPVの予防。"
 
 [[t]]
 vi = "Các trang này giúp bạn hiểu và chuẩn bị câu hỏi cho bác sĩ, không thay cho khám bệnh."
@@ -1656,3 +1656,13 @@ ja = "カロリー kcal エネルギー 料理 一人前"
 vi = "Bệnh"
 en = "Conditions"
 ja = "病気"
+
+[[t]]
+vi = "Hỏi đáp và lời đồn"
+en = "Questions and claims"
+ja = "質問とうわさ"
+
+[[t]]
+vi = "Hỏi đáp"
+en = "Questions"
+ja = "質問"
