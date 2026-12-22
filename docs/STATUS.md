@@ -33,6 +33,7 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 | T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | done (PR #4) |
 | T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | in PR |
 | T-022 | Version of the build in the footer of every page (from the workspace `Cargo.toml`), in three languages; version 0.1.1 | T3 | Opus 5.6 | pages.rs, base.html, ui.toml | VERIFIED: fmt, clippy, 76 tests, check, footer in a browser at 390 and 1440 px, light and dark |
+| T-023 | Favicon from the new QHealth logo (gold magnifier Q, green cross, deep blue tile), with the script that draws the whole set | T3 | Opus 5.6 | tools/logo/, web/static/favicon.svg | in PR; VERIFIED: clippy, tests, check, favicon served by the running site and viewed at 16 and 32 px |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
