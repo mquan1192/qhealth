@@ -1,27 +1,130 @@
-# QHealth
+<div align="center">
 
-Sổ tay sức khỏe gia đình: chất dinh dưỡng, thực phẩm, việc cần làm theo từng độ tuổi, thuốc và thực phẩm chức năng thường gặp, lời khuyên từ bác sĩ, và khu vực đơn thuốc riêng mở bằng mã PIN 6 số. Mọi thông tin đều ghi nguồn, ưu tiên Bộ Y tế và Viện Dinh dưỡng Quốc gia.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3b2e,55:0f6b52,100:2563a8&height=190&section=header&text=QHealth&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=S%E1%BB%95%20tay%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20gia%20%C4%91%C3%ACnh%20%C2%B7%20m%E1%BB%8Di%20%C4%91i%E1%BB%81u%20%C4%91%E1%BB%81u%20c%C3%B3%20ngu%E1%BB%93n&descSize=18&descAlignY=58" width="100%" alt="QHealth · sổ tay sức khỏe gia đình, mọi điều đều có nguồn" />
 
-> Thông tin trên QHealth chỉ nhằm tham khảo, không thay thế chẩn đoán, chỉ định hay đơn thuốc của bác sĩ.
+**QHealth** là web giúp cả nhà tra dinh dưỡng, thực phẩm, việc cần làm theo tuổi, thuốc và thực phẩm chức năng, kèm nguồn. Có ba thứ tiếng Việt, Anh, Nhật. Viết bằng Rust, chạy trên máy chủ gia đình bằng một file duy nhất.
 
-## Chạy thử
+[![Rust](https://img.shields.io/badge/Rust-axum-8a1c12?style=for-the-badge&logo=rust&logoColor=white)](#-kỹ-thuật-nổi-bật)
+[![CI](https://img.shields.io/github/actions/workflow/status/mquan1192/qhealth/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/mquan1192/qhealth/actions/workflows/ci.yml)
+[![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-```sh
-cargo run -p qhealth -- serve          # http://127.0.0.1:8095
-cargo run -p qhealth -- check          # kiểm tra toàn bộ nội dung
-cargo test --workspace
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở trang Paracetamol rồi đổi sang tiếng Nhật" />
+
+<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước.</sub>
+
+</div>
+
+> [!IMPORTANT]
+> Thông tin trên QHealth chỉ để tham khảo, không thay thế chẩn đoán, chỉ định hay đơn thuốc của bác sĩ.
+>
+> Repo này công khai: **không bao giờ** đưa đơn thuốc thật, tệp vault hay khóa pepper vào đây.
+
+## ✨ Dùng để làm gì
+
+| | |
+|---|---|
+| 🔎 **Hỏi như nói chuyện** | Gõ "rau nào nhiều sắt", "cao huyết áp" hay "40 tuổi cần khám gì", có dấu hoặc không dấu. |
+| 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
+| 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
+| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. |
+| ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
+| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, mở bằng mã PIN 6 số, tự khóa lại. |
+
+## 🧠 Kỹ thuật nổi bật
+
+| Bài toán | Cách làm | Kết quả đo được | Mã nguồn |
+|---|---|---|---|
+| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 148/148 câu thử (Việt 68, Anh 40, Nhật 40) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
+| 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
+| 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
+| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 204 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
+| ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 18,8 KB (HTML, CSS, JS đã nén gzip); máy chủ trả trong 0,16 ms (p95) | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
+| 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
+
+<sub>Đo ngày 22/12/2026, bản build release 0.1.0, trên máy ảo 4 nhân, gọi ngay trong máy nên chưa tính đường mạng. ¹ Câu hỏi và đáp án do Claude soạn, chưa phải câu hỏi thật của người dùng.</sub>
+
+```mermaid
+flowchart LR
+    C["📚 content/<br/>TOML, Markdown, nguồn"] -->|"qhealth check<br/>rồi biên dịch"| S["🦀 qhealth<br/>một file chạy"]
+    V["🔒 Tệp đơn thuốc<br/>đã mã hóa, ngoài repo"] -->|"PIN + khóa máy chủ"| S
+    S -->|"HTML dựng sẵn"| B["📱 Trình duyệt<br/>Việt · Anh · Nhật"]
 ```
 
-Cấu hình mẫu: [`config/example/qhealth.toml`](config/example/qhealth.toml). Khu vực đơn thuốc: [`docs/brief/04-VAULT.md`](docs/brief/04-VAULT.md).
+## 🚦 Trạng thái
 
-## Cấu trúc
+| Mục | Hiện tại (đo ngày 22/12/2026) |
+|---|---|
+| Giai đoạn | Đang dựng, chuẩn bị phát hành bản đầu tiên 0.1.0 |
+| Đã có | 38 chất dinh dưỡng, 60 thực phẩm, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 209 nguồn |
+| Chưa có | Bản phát hành; món ăn Việt theo khẩu phần; dùng khi mất mạng |
 
-- `crates/qhealth`: server (Axum), trang, lệnh `vault`.
-- `crates/qhealth-content`: mô hình nội dung, kiểm tra, tìm kiếm không dấu.
-- `crates/qhealth-vault`: mã hoá kho đơn thuốc, bộ đếm chống dò PIN.
-- `content/`: nội dung (TOML, Markdown) kèm nguồn. Quy tắc: [`docs/brief/02-CONTENT.md`](docs/brief/02-CONTENT.md).
-- `web/`: template, CSS, JS.
+Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).
 
-Repository này là public: **không bao giờ** đưa đơn thuốc thật, tệp vault hay khoá pepper vào đây.
+## 📸 Ảnh
 
-Giấy phép mã nguồn: Apache-2.0.
+| | |
+|---|---|
+| <img src="docs/anh/trang-chu-sang.webp" alt="Trang chủ giao diện sáng trên máy bàn" /><br/>Trang chủ, giao diện sáng | <img src="docs/anh/trang-chu-toi.webp" alt="Trang chủ giao diện tối trên máy bàn" /><br/>Trang chủ, giao diện tối |
+| <img src="docs/anh/thuc-pham.webp" alt="Bảng thực phẩm xếp theo lượng sắt" /><br/>Thực phẩm xếp theo lượng sắt | <img src="docs/anh/don-thuoc.webp" alt="Khu đơn thuốc đã mở, dữ liệu giả" /><br/>Khu đơn thuốc sau khi nhập PIN, dữ liệu giả |
+
+## 🚀 Chạy thử
+
+Cần [rustup](https://rustup.rs/); phiên bản trình biên dịch đã ghim trong [`rust-toolchain.toml`](rust-toolchain.toml).
+
+```sh
+cargo run -p qhealth -- serve   # mở http://127.0.0.1:8095 thấy trang chủ là đạt
+```
+
+Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`](docs/brief/04-VAULT.md), dùng dữ liệu giả trong [`vault-sample.toml`](config/example/vault-sample.toml).
+
+## 🛠️ Vận hành
+
+| Việc | Lệnh hoặc nơi xem |
+|---|---|
+| Cài, cập nhật, quay lại bản cũ | [`deploy/README.md`](deploy/README.md) |
+| Log | `journalctl -u qhealth` |
+| Kiểm sống | `/healthz` trả `ok` |
+| Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
+| Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
+| Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
+
+## 📁 Cấu trúc
+
+| Đường dẫn | Là gì |
+|---|---|
+| `crates/qhealth` | Máy chủ, các trang, dòng lệnh |
+| `crates/qhealth-content` | Mô hình nội dung, kiểm tra, tìm kiếm, bản dịch |
+| `crates/qhealth-vault` | Mã hóa đơn thuốc, chống dò PIN |
+| `content/` | Nội dung kèm nguồn; bản dịch ở `content/i18n/` |
+| `web/` | Khung trang, CSS, JavaScript |
+| `docs/` | Mục tiêu, kiến trúc, nghiên cứu, kết quả rà soát |
+
+## ✅ Kiểm trước khi merge
+
+```sh
+cargo fmt --all --check
+cargo clippy --workspace --all-targets --locked -- -D warnings
+cargo test --workspace --locked
+cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn bộ nội dung
+```
+
+## 📚 Tài liệu
+
+| Bạn cần | Xem |
+|---|---|
+| Mục tiêu và nguyên tắc | [`docs/brief/01-VISION.md`](docs/brief/01-VISION.md) |
+| Quy tắc nội dung và nguồn | [`docs/brief/02-CONTENT.md`](docs/brief/02-CONTENT.md) |
+| Kiến trúc | [`docs/brief/03-ARCHITECTURE.md`](docs/brief/03-ARCHITECTURE.md) |
+| Bảo mật khu đơn thuốc | [`docs/brief/04-VAULT.md`](docs/brief/04-VAULT.md) |
+| Quy tắc cho Claude | [`CLAUDE.md`](CLAUDE.md) |
+
+## ⚠️ Giới hạn
+
+- Bản tiếng Anh và tiếng Nhật do Claude dịch, chưa có người có chuyên môn y khoa đọc lại. Tiếng Việt là bản gốc.
+- Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
+- Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
+- Người cố tình nhập sai PIN nhiều lần có thể làm khu đơn thuốc bị khóa tạm thời.
+
+## 📄 Giấy phép
+
+Mã nguồn: Apache-2.0, xem [LICENSE](LICENSE).
