@@ -31,7 +31,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc và thực phẩm bảo vệ sức khỏe đang dùng.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-mp-acetaminophen", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-acetaminophen", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "ibuprofen"
@@ -71,7 +71,7 @@ interactions = [
   "Rượu: uống nhiều làm tăng nguy cơ chảy máu dạ dày.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-mp-ibuprofen", "th-mp-losartan", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-ibuprofen", "th-mp-losartan", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "aspirin"
@@ -103,5 +103,6 @@ interactions = [
   "Ibuprofen: người đang dùng aspirin hằng ngày để bảo vệ tim mạch không tự dùng thêm ibuprofen khi chưa hỏi bác sĩ.",
   "Các thuốc khác, thực phẩm bảo vệ sức khỏe, thảo dược: báo bác sĩ vì có thể cần chỉnh thuốc.",
 ]
+not_for_children = true
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-aspirin", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-aspirin", "th-tt12-2025", "th-tt32-2026-thanhtra"]

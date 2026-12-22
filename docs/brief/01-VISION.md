@@ -1,6 +1,6 @@
 # 01. Vision and quality bar
 
-**One sentence:** a calm, trustworthy family health notebook in Vietnamese, where every fact has a source and every page loads instantly on a phone.
+**One sentence:** a calm, trustworthy family health notebook in Vietnamese, with English and Japanese translations, where every fact has a source and every page loads instantly on a phone.
 
 ## Who uses it
 

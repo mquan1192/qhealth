@@ -1,0 +1,31 @@
+# English and Japanese for content/foods/fat.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Dầu đậu nành cho nhiều năng lượng, phần lớn là chất béo không bão hòa."
+en = "Soybean oil gives a lot of energy, mostly as unsaturated fat."
+ja = "大豆油はエネルギーが多く、その大部分は不飽和脂肪酸です。"
+
+[[t]]
+vi = "Bản ghi là dầu đậu nành tinh luyện; nguồn ghi 1 thìa canh dầu nặng 13,6 g."
+en = "The record is refined soybean oil; the source gives 13.6 g for 1 tablespoon."
+ja = "データは精製大豆油。出典では大さじ1杯が13.6 g。"
+
+[[t]]
+vi = "Mỡ lợn cho nhiều năng lượng nhưng có nhiều chất béo bão hòa và cholesterol."
+en = "Lard gives a lot of energy but is high in saturated fat and cholesterol."
+ja = "ラードはエネルギーが多く、飽和脂肪酸とコレステロールも多く含みます。"
+
+[[t]]
+vi = "Bản ghi là mỡ lợn đã rán, lọc."
+en = "The record is rendered, strained lard."
+ja = "データは溶かしてこしたラード。"
+
+[[t]]
+vi = "Bơ làm từ chất béo sữa, giàu vitamin A nhưng rất nhiều chất béo bão hòa."
+en = "Butter is made from milk fat; it is rich in vitamin A but very high in saturated fat."
+ja = "バターは乳脂肪からつくられ、ビタミンAが豊富ですが、飽和脂肪酸がとても多い食品です。"
+
+[[t]]
+vi = "Bản ghi là bơ không muối. Không nhầm với quả bơ (xem trang quả bơ)."
+en = "The record is unsalted butter. In Vietnamese, avocado has the same name (see the avocado page)."
+ja = "データは無塩バター。ベトナム語ではアボカドも同じ名前なので注意（アボカドのページを参照）。"

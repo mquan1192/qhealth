@@ -1,0 +1,16 @@
+# English and Japanese for content/foods/other.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Nước mắm là gia vị rất mặn; nên dùng ít để giảm muối."
+en = "Fish sauce is a very salty seasoning; use little to cut your salt."
+ja = "ヌクマム（魚醤）はとても塩辛い調味料です。減塩のために少量にしましょう。"
+
+[[t]]
+vi = "Bản ghi là nước mắm đóng chai theo dữ liệu Mỹ; độ mặn nước mắm Việt Nam khác nhau theo loại và độ đạm."
+en = "The record is bottled fish sauce from US data; Vietnamese fish sauce varies in salt by type and protein grade."
+ja = "データは米国の瓶詰め魚醤。ベトナムのヌクマムの塩分は種類や窒素度によって異なる。"
+
+[[t]]
+vi = "100 g nước mắm có 7.851 mg natri; nguồn ghi 1 thìa canh nước mắm nặng 18 g."
+en = "100 g of fish sauce has 7,851 mg of sodium; the source gives 18 g for 1 tablespoon."
+ja = "ヌクマム100 g中のナトリウムは7,851 mg。出典では大さじ1杯が18 g。"

@@ -1,0 +1,41 @@
+# English and Japanese for content/foods/nut.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Lạc cho đạm, chất béo không bão hòa, magie và folate."
+en = "Peanuts give protein, unsaturated fat, magnesium and folate."
+ja = "落花生はたんぱく質、不飽和脂肪酸、マグネシウム、葉酸を含みます。"
+
+[[t]]
+vi = "Số liệu cho lạc nhân sống."
+en = "Figures are for raw kernels."
+ja = "数値は生の実のもの。"
+
+[[t]]
+vi = "Vừng cả vỏ rất giàu canxi, sắt và magie, dùng với lượng nhỏ."
+en = "Whole sesame seeds are very rich in calcium, iron and magnesium, and are eaten in small amounts."
+ja = "皮つきのごまはカルシウム、鉄、マグネシウムがとても豊富で、少量ずつ使います。"
+
+[[t]]
+vi = "Số liệu cho hạt vừng nguyên vỏ đã phơi khô; mỗi lần thường chỉ rắc vài gam."
+en = "Figures are for whole dried seeds; a serving is usually only a few grams."
+ja = "数値は乾燥した皮つきごまのもの。1回に使うのは通常数グラム。"
+
+[[t]]
+vi = "Hạt điều cho chất béo không bão hòa, magie, kẽm và đạm."
+en = "Cashews give unsaturated fat, magnesium, zinc and protein."
+ja = "カシューナッツは不飽和脂肪酸、マグネシウム、亜鉛、たんぱく質を含みます。"
+
+[[t]]
+vi = "Số liệu cho nhân điều sống (đã bóc vỏ cứng); hạt điều rang muối có thêm natri."
+en = "Figures are for raw kernels (hard shell removed); salted roasted cashews have added sodium."
+ja = "数値は殻を除いた生の実のもの。塩味のローストはナトリウムが加わる。"
+
+[[t]]
+vi = "Óc chó nhiều chất béo không bão hòa, magie và folate."
+en = "Walnuts are high in unsaturated fat, magnesium and folate."
+ja = "くるみは不飽和脂肪酸、マグネシウム、葉酸が豊富です。"
+
+[[t]]
+vi = "Số liệu cho nhân óc chó Anh (English walnut); nguồn dạng rút gọn không tách riêng omega-3."
+en = "Figures are for English walnut kernels; the short form of the source does not list omega-3 separately."
+ja = "数値はペルシャグルミの実のもの。出典の簡略版はオメガ3を分けて示していない。"

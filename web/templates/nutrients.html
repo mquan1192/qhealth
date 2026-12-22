@@ -1,20 +1,20 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-nutri">
-  <p class="eyebrow">Dinh dưỡng</p>
+  <p class="eyebrow">{{ page.t("Dinh dưỡng") }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
 {% for g in groups %}
 <section class="block" aria-labelledby="g-{{ g.key }}">
-  <h2 id="g-{{ g.key }}">{{ g.label }}</h2>
+  <h2 id="g-{{ g.key }}">{{ page.t(g.label) }}</h2>
   <ul class="cards">
   {% for n in g.items %}
-    <li><a class="card" href="/dinh-duong/{{ n.slug }}"><span class="card-title">{{ n.name }}</span>{% if !n.name_en.is_empty() && n.name_en != n.name %}<span class="card-meta">{{ n.name_en }}</span>{% endif %}<span class="card-sub">{{ n.summary }}</span></a></li>
+    <li><a class="card" href="{{ page.lang.base() }}/dinh-duong/{{ n.slug }}"><span class="card-title">{{ n.name }}</span>{% if !n.name_en.is_empty() && n.name_en != n.name %}<span class="card-meta" lang="{{ page.other() }}">{{ n.name_en }}</span>{% endif %}<span class="card-sub">{{ n.summary }}</span></a></li>
   {% endfor %}
   </ul>
 </section>
 {% else %}
-<p class="empty">Chưa có dữ liệu chất dinh dưỡng.</p>
+<p class="empty">{{ page.t("Chưa có dữ liệu chất dinh dưỡng.") }}</p>
 {% endfor %}
 {% endblock %}

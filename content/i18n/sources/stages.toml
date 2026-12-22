@@ -1,0 +1,101 @@
+# English and Japanese for content/sources/stages.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Hiệu lực từ 01/07/2026 (Điều 45). Điều 27: khám sức khỏe định kỳ hoặc khám sàng lọc miễn phí ít nhất mỗi năm một lần. Điều 44: bảo hiểm y tế chi trả 100% chi phí khám này. Điều 34–37: dinh dưỡng trong phòng bệnh."
+en = "In force from 1 July 2026 (Article 45). Article 27: a free regular health check or screening at least once a year. Article 44: health insurance pays 100% of the cost of these checks. Articles 34–37: nutrition in disease prevention."
+ja = "2026年7月1日施行（第45条）。第27条：年1回以上の無料の定期健診またはスクリーニング。第44条：この健診の費用の100%を健康保険が負担。第34～37条：疾病予防における栄養。"
+
+[[t]]
+vi = "Hiệu lực 15/02/2026, thay Thông tư 10/2024/TT-BYT. Bị Thông tư 13/2026/TT-BYT thay thế từ 01/07/2026. Lịch theo tuổi trong văn bản này là mốc tham chiếu cho đến khi Cục Phòng bệnh công bố hướng dẫn chuyên môn mới."
+en = "In force on 15 February 2026, replacing Circular 10/2024/TT-BYT. Replaced by Circular 13/2026/TT-BYT from 1 July 2026. Its schedule by age is the reference until the Department of Disease Prevention publishes new technical guidance."
+ja = "2026年2月15日施行、通達10/2024/TT-BYTに代わるもの。2026年7月1日から通達13/2026/TT-BYTに置き換えられました。疾病予防局が新しい技術指針を公表するまで、この文書の年齢別日程を参考にします。"
+
+[[t]]
+vi = "Hiệu lực 01/07/2026; thay Thông tư 52/2025/TT-BYT và một số thông tư cũ. Danh mục bệnh tiêm chủng mở rộng bắt buộc gồm cả tiêu chảy do Rota, phế cầu, HPV. Lịch tiêm theo hướng dẫn chuyên môn của Cục Phòng bệnh (chưa đọc được)."
+en = "In force on 1 July 2026; replaces Circular 52/2025/TT-BYT and some older circulars. The compulsory immunisation list includes rotavirus diarrhoea, pneumococcal disease and HPV. The schedule follows technical guidance from the Department of Disease Prevention (which we have not been able to read)."
+ja = "2026年7月1日施行。通達52/2025/TT-BYTと一部の古い通達に代わるもの。義務の予防接種のリストにはロタウイルス下痢症、肺炎球菌感染症、HPVも含まれます。日程は疾病予防局の技術指針によります（まだ読めていません）。"
+
+[[t]]
+vi = "Số hiệu 12/2026/TT-BYT và ngày ban hành 15/05/2026 theo bản trên Thư Viện Pháp Luật; bản đăng trên Cổng Thông tin điện tử Chính phủ (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) để trống số hiệu và ngày ký. Hiệu lực 01/07/2026 (Điều 4)."
+en = "The number 12/2026/TT-BYT and the date 15 May 2026 come from the copy on Thư Viện Pháp Luật; the copy on the Government Portal (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf) leaves the number and date blank. In force on 1 July 2026 (Article 4)."
+ja = "番号12/2026/TT-BYTと公布日2026年5月15日は、Thư Viện Pháp Luật掲載の版によります。政府ポータル掲載の版（https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/12-byt.pdf）では番号と日付が空欄です。2026年7月1日施行（第4条）。"
+
+[[t]]
+vi = "Điều 3: khám sức khỏe định kỳ người cao tuổi ít nhất một lần một năm. Hiệu lực pháp lý hiện nay sau các thay đổi 2025–2026 chưa được kiểm tra."
+en = "Article 3: a regular health check for older people at least once a year. Its current legal force after the 2025–2026 changes has not been checked."
+ja = "第3条：高齢者の定期健診を年1回以上。2025～2026年の改正後の現在の効力は確認していません。"
+
+[[t]]
+vi = "Điều 9: kiểm tra sức khỏe đầu năm học; theo dõi thị lực, cong vẹo cột sống, bệnh răng miệng trong năm học."
+en = "Article 9: health check at the start of the school year; eyesight, spinal curvature and dental disease followed during the year."
+ja = "第9条：学年初めの健康診断。学年中は視力、脊柱側弯、歯と口の病気を観察。"
+
+[[t]]
+vi = "Mục 1.2: xét nghiệm cho người BMI ≥ 23 có thêm yếu tố nguy cơ và mọi người từ 45 tuổi; nếu bình thường, lặp lại trong vòng 1–3 năm."
+en = "Section 1.2: testing for people with BMI ≥ 23 plus a risk factor and for everyone from age 45; if normal, repeat within 1–3 years."
+ja = "1.2節：BMI 23以上（≥ 23）で危険因子のある人と、45歳以上のすべての人に検査。正常なら1～3年以内に再検査。"
+
+[[t]]
+vi = "Mục 3, tầm soát: người viêm gan B, C mạn hoặc xơ gan không do virus mỗi 6 tháng; xơ gan do virus B, C mỗi 3 tháng; siêu âm bụng kèm AFP, AFP-L3, PIVKA-II."
+en = "Section 3, screening: people with chronic hepatitis B or C, or cirrhosis not caused by a virus, every 6 months; cirrhosis from hepatitis B or C every 3 months; abdominal ultrasound with AFP, AFP-L3, PIVKA-II."
+ja = "3節、スクリーニング：慢性B型・C型肝炎、ウイルス以外が原因の肝硬変の人は6か月ごと、B型・C型による肝硬変は3か月ごと。腹部超音波とAFP、AFP-L3、PIVKA-II。"
+
+[[t]]
+vi = "Trích khoản 3 Điều 10 Luật 36/2024/QH15: trẻ dưới 10 tuổi và cao dưới 1,35 m; áp dụng từ 01/01/2026."
+en = "Quotes clause 3, Article 10 of Law 36/2024/QH15: children under 10 and shorter than 1.35 m; applies from 1 January 2026."
+ja = "法律36/2024/QH15第10条第3項の引用：10歳未満で身長1.35 m未満の子ども。2026年1月1日から適用。"
+
+[[t]]
+vi = "Ban hành kèm Quyết định 2615/QĐ-BYT ngày 16/6/2016. Bản PDF do bên thứ ba đăng lại; số liệu đã đối chiếu với bản thứ hai (yt-rni-2016-ban-2)."
+en = "Issued with Decision 2615/QĐ-BYT of 16 June 2016. The PDF is reposted by a third party; the figures were checked against a second copy (yt-rni-2016-ban-2)."
+ja = "2016年6月16日の決定2615/QĐ-BYTで公布。PDFは第三者が再掲載したもので、数値は2つ目の版（yt-rni-2016-ban-2）と照合しました。"
+
+[[t]]
+vi = "Ban hành kèm Quyết định 3594/QĐ-BYT ngày 29/11/2024."
+en = "Issued with Decision 3594/QĐ-BYT of 29 November 2024."
+ja = "2024年11月29日の決定3594/QĐ-BYTで公布。"
+
+[[t]]
+vi = "Lớp văn bản của PDF bị xáo trộn; chỉ dùng các con số gắn rõ với nhóm thực phẩm."
+en = "The text layer of the PDF is scrambled; we use only figures clearly tied to a food group."
+ja = "PDFの文字データの順序が乱れているため、食品群との対応が明らかな数値だけを使用。"
+
+[[t]]
+vi = "Nguồn thứ cấp; chỉ dùng cho định nghĩa đơn vị ăn, có đối chiếu với tháp của Viện Dinh dưỡng."
+en = "Secondary source; used only for the definition of a serving, checked against the institute's pyramid."
+ja = "二次資料。食品の単位の定義だけに使用し、国立栄養研究所のピラミッドと照合。"
+
+[[t]]
+vi = "Nguồn thứ cấp; chỉ dùng cho lượng nước 8–12 đơn vị (200 ml)."
+en = "Secondary source; used only for the amount of water, 8–12 units (200 ml)."
+ja = "二次資料。水の量、8～12単位（200 ml）だけに使用。"
+
+[[t]]
+vi = "Phụ lục của một quyết định; số quyết định để trống trong bản đọc. Chủ biên: Cục Quản lý Khám, chữa bệnh."
+en = "Appendix to a decision; the decision number is blank in the copy we read. Lead editor: the Medical Services Administration."
+ja = "ある決定の付録で、読んだ版では決定番号が空欄。編集責任：診療管理局。"
+
+[[t]]
+vi = "Đưa tin công văn của Bộ Y tế ngày 12/5/2026; công văn chưa đọc trực tiếp."
+en = "Reports the Ministry of Health's letter of 12 May 2026; we have not read the letter itself."
+ja = "保健省の2026年5月12日付の公文書を報じた記事。公文書そのものは読んでいません。"
+
+[[t]]
+vi = "Quyết định 1675/QĐ-BYT ngày 10/6/2026 thay Quyết định 1284/QĐ-BYT ngày 7/5/2026."
+en = "Decision 1675/QĐ-BYT of 10 June 2026 replaces Decision 1284/QĐ-BYT of 7 May 2026."
+ja = "2026年6月10日の決定1675/QĐ-BYTが、2026年5月7日の決定1284/QĐ-BYTに代わります。"
+
+[[t]]
+vi = "Số hiệu văn bản của Bộ Y tế không có trong bài."
+en = "The article does not give the number of the Ministry of Health document."
+ja = "記事には保健省の文書番号の記載がありません。"
+
+[[t]]
+vi = "Cẩm nang của Cục Phòng bệnh; số và ngày văn bản chưa xác minh."
+en = "Handbook of the Department of Disease Prevention; document number and date not verified."
+ja = "疾病予防局の手引き。文書番号と日付は未確認。"
+
+[[t]]
+vi = "Chương trình của Hà Nội, không phải quy định toàn quốc."
+en = "A Hanoi programme, not a nationwide rule."
+ja = "ハノイ市のプログラムで、全国の規定ではありません。"

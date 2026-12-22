@@ -1,16 +1,16 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-supp">
-  <p class="eyebrow">Thực phẩm chức năng</p>
+  <p class="eyebrow">{{ page.t("Thực phẩm chức năng") }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
-<p class="callout warn">Thực phẩm bảo vệ sức khỏe <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>. Người đang dùng thuốc, phụ nữ có thai và trẻ em nên hỏi bác sĩ trước khi dùng.</p>
+<p class="callout warn">{{ page.h("Thực phẩm bảo vệ sức khỏe <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>. Người đang dùng thuốc, phụ nữ có thai và trẻ em nên hỏi bác sĩ trước khi dùng.")|safe }}</p>
 <ul class="cards">
 {% for sp in items %}
-  <li><a class="card" href="/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ sp.evidence.label() }}</span><span class="card-sub">{{ sp.summary }}</span></a></li>
+  <li><a class="card" href="{{ page.lang.base() }}/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ page.t(sp.evidence.label()) }}</span><span class="card-sub">{{ sp.summary }}</span></a></li>
 {% else %}
-  <li class="empty">Chưa có dữ liệu.</li>
+  <li class="empty">{{ page.t("Chưa có dữ liệu.") }}</li>
 {% endfor %}
 </ul>
 {% endblock %}

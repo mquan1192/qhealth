@@ -1,0 +1,41 @@
+# English and Japanese for content/foods/meat.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Thịt lợn nạc là nguồn đạm, kẽm và vitamin B12."
+en = "Lean pork is a source of protein, zinc and vitamin B12."
+ja = "豚の赤身肉はたんぱく質、亜鉛、ビタミンB12の供給源です。"
+
+[[t]]
+vi = "Số liệu cho thịt nạc đùi sống đã lọc bỏ mỡ."
+en = "Figures are for raw lean leg meat, fat trimmed."
+ja = "数値は脂を除いた生のもも赤身肉のもの。"
+
+[[t]]
+vi = "Thịt bò nạc giàu đạm, sắt, kẽm và vitamin B12."
+en = "Lean beef is rich in protein, iron, zinc and vitamin B12."
+ja = "牛の赤身肉はたんぱく質、鉄、亜鉛、ビタミンB12が豊富です。"
+
+[[t]]
+vi = "Số liệu cho thịt bò nạc phần đùi (top round) sống, lọc hết mỡ."
+en = "Figures are for raw lean beef (top round), all fat trimmed."
+ja = "数値は脂をすべて除いた生のもも肉（トップラウンド）のもの。"
+
+[[t]]
+vi = "Thịt gà bỏ da là nguồn đạm ít chất béo."
+en = "Skinless chicken is a low-fat source of protein."
+ja = "皮なしの鶏肉は脂質の少ないたんぱく源です。"
+
+[[t]]
+vi = "Số liệu cho thịt gà công nghiệp sống, chỉ phần thịt, không da."
+en = "Figures are for raw farmed chicken, meat only, no skin."
+ja = "数値は養鶏の生の肉のみ、皮なしのもの。"
+
+[[t]]
+vi = "Gan lợn rất giàu sắt, vitamin A và vitamin B12, nhưng cũng nhiều cholesterol."
+en = "Pork liver is very rich in iron, vitamin A and vitamin B12, but also high in cholesterol."
+ja = "豚レバーは鉄、ビタミンA、ビタミンB12がとても豊富ですが、コレステロールも多めです。"
+
+[[t]]
+vi = "Số liệu cho gan sống. 100 g gan có 6.502 µg vitamin A (RAE), vượt xa nhu cầu một ngày: xem mức tối đa ở trang vitamin A trước khi ăn thường xuyên."
+en = "Figures are for raw liver. 100 g has 6,502 µg of vitamin A (RAE), far above a day's needs: see the upper limit on the vitamin A page before eating it often."
+ja = "数値は生のレバーのもの。100 g中のビタミンAは6,502 µg（RAE）で、1日の必要量を大きく超える。よく食べる前にビタミンAのページの上限を確認する。"

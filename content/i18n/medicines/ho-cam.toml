@@ -1,0 +1,126 @@
+# English and Japanese for content/medicines/ho-cam.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Dextromethorphan"
+en = "Dextromethorphan"
+ja = "デキストロメトルファン"
+
+[[t]]
+vi = "Ho, cảm"
+en = "Cough and cold"
+ja = "せき・かぜ"
+
+[[t]]
+vi = "Không có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký, và chúng tôi chưa đối chiếu nhãn sản phẩm hay hồ sơ đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Not on the non-prescription list attached to Circular 07/2017/TT-BYT. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration, and we have not checked product labels or registration files. Check the label or ask a pharmacist."
+ja = "通達07/2017/TT-BYT付属の非処方薬リストには載っていません。リストのこの部分は2025年7月1日に失効しました。現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。当サイトは製品の表示や登録書類をまだ確認していません。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc giảm ho, tác động lên trung tâm ho ở não. Chỉ làm dịu cơn ho, không chữa nguyên nhân và không giúp khỏi bệnh nhanh hơn. Có trong nhiều thuốc ho cảm phối hợp."
+en = "A cough suppressant that acts on the cough centre in the brain. It only calms the cough; it does not treat the cause or speed recovery. It is in many combination cough and cold medicines."
+ja = "脳のせき中枢に働くせき止めです。せきを鎮めるだけで、原因を治したり回復を早めたりはしません。多くの配合せき・かぜ薬に含まれます。"
+
+[[t]]
+vi = "Giảm tạm thời ho khan do cảm lạnh, cúm hoặc bệnh khác."
+en = "Temporary relief of a dry cough from a cold, flu or another illness."
+ja = "かぜ、インフルエンザなどによる乾いたせきを一時的に和らげる。"
+
+[[t]]
+vi = "Không cho trẻ dưới 4 tuổi dùng; trẻ 4 đến 11 tuổi cần thận trọng. Không dùng thuốc của người lớn cho trẻ."
+en = "Do not give to children under 4; take care in children aged 4 to 11. Never give adult medicines to children."
+ja = "4歳未満の子どもには使わない。4～11歳の子どもは注意が必要。大人用の薬を子どもに使わない。"
+
+[[t]]
+vi = "Nhiều thuốc ho cảm có cùng hoạt chất: dùng hai thuốc cùng lúc có thể quá liều."
+en = "Many cough and cold medicines share this ingredient: taking two at once can be an overdose."
+ja = "多くのせき・かぜ薬に同じ有効成分が含まれる。2つを同時に使うと過量になることがある。"
+
+[[t]]
+vi = "Ho kéo dài quá 7 ngày, hết rồi lại ho, hoặc ho kèm sốt, phát ban, đau đầu: ngừng thuốc và đi khám."
+en = "A cough that lasts more than 7 days, comes back, or comes with fever, rash or headache: stop the medicine and see a doctor."
+ja = "せきが7日を超えて続く、治ってもまた出る、または熱・発疹・頭痛を伴う：薬をやめて受診する。"
+
+[[t]]
+vi = "Dùng lượng lớn có thể gây ảo giác, co giật, khó thở, hôn mê, thậm chí tử vong."
+en = "Large amounts can cause hallucinations, seizures, trouble breathing, coma and even death."
+ja = "大量に使うと、幻覚、けいれん、呼吸困難、昏睡、さらには死亡につながることがある。"
+
+[[t]]
+vi = "Người đang dùng hoặc mới ngừng thuốc ức chế MAO (một nhóm thuốc chống trầm cảm, chống Parkinson) trong 2 tuần qua."
+en = "People who take, or stopped within the last 2 weeks, an MAO inhibitor (a group of medicines for depression and Parkinson's disease)."
+ja = "MAO阻害薬（うつ病やパーキンソン病の薬の一群）を使っている人、またはやめて2週間以内の人。"
+
+[[t]]
+vi = "Người ho nhiều đờm, người hút thuốc, người bị hen, khí phế thũng, viêm phế quản mạn: hỏi bác sĩ."
+en = "People who cough up a lot of phlegm, smokers, and people with asthma, emphysema or chronic bronchitis: ask a doctor."
+ja = "たんの多いせきの人、たばこを吸う人、ぜんそく、肺気腫、慢性気管支炎のある人：医師に相談する。"
+
+[[t]]
+vi = "Thuốc ức chế MAO (như selegilin, phenelzin): không dùng cùng."
+en = "MAO inhibitors (such as selegiline, phenelzine): do not take together."
+ja = "MAO阻害薬（セレギリン、フェネルジンなど）：併用しない。"
+
+[[t]]
+vi = "Thuốc ho cảm phối hợp có cùng hoạt chất."
+en = "Combination cough and cold medicines with the same active ingredient."
+ja = "同じ有効成分を含む配合せき・かぜ薬。"
+
+[[t]]
+vi = "Acetylcystein"
+en = "Acetylcysteine"
+ja = "アセチルシステイン"
+
+[[t]]
+vi = "Acetylcystein dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 1). Dạng tiêm truyền dùng tại bệnh viện. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral acetylcysteine is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 1). The infusion is used in hospital. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "アセチルシステインの内服薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（1行）。点滴は病院で使います。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc làm loãng đờm (cắt các liên kết trong chất nhầy). Dạng tiêm truyền còn là thuốc giải độc khi quá liều paracetamol, dùng tại bệnh viện."
+en = "A medicine that thins phlegm (it breaks bonds in mucus). The infusion is also the antidote for paracetamol overdose, used in hospital."
+ja = "たんを薄める薬です（粘液の結合を切る）。点滴はパラセタモール過量の解毒薬として病院で使われます。"
+
+[[t]]
+vi = "Làm loãng đờm đặc, dễ khạc khi có rối loạn tiết dịch phế quản."
+en = "Thins thick phlegm so it is easier to cough up in disorders of bronchial secretion."
+ja = "気管支の分泌に異常があるとき、濃いたんを薄めて出しやすくする。"
+
+[[t]]
+vi = "Tại bệnh viện: tiêm truyền để bảo vệ gan khi quá liều paracetamol; càng sớm càng tốt."
+en = "In hospital: an infusion to protect the liver after a paracetamol overdose; the sooner the better."
+ja = "病院で：パラセタモール過量のとき、肝臓を守るために点滴する。早いほどよい。"
+
+[[t]]
+vi = "Có thể gây co thắt phế quản (khó thở, khò khè) hoặc phản ứng da nặng: ngừng thuốc và đi khám."
+en = "Can cause bronchospasm (trouble breathing, wheezing) or a severe skin reaction: stop the medicine and see a doctor."
+ja = "気管支のけいれん（息苦しさ、ぜいぜいする）や重い皮膚反応が出ることがある。薬をやめて受診する。"
+
+[[t]]
+vi = "Người khó khạc đờm có thể bị ứ đọng đờm nhiều hơn: hỏi bác sĩ."
+en = "People who have trouble coughing up phlegm may have more of it build up: ask a doctor."
+ja = "たんを出す力が弱い人は、かえってたんがたまることがある。医師に相談する。"
+
+[[t]]
+vi = "Trẻ dưới 2 tuổi: chống chỉ định với dạng làm loãng đờm (theo VIDAL, Pháp)."
+en = "Children under 2: phlegm-thinning forms are contraindicated (according to VIDAL, France)."
+ja = "2歳未満の子ども：たんを薄める目的の製剤は禁忌（VIDAL（フランス）による）。"
+
+[[t]]
+vi = "Người bị hen hoặc khó thở: hỏi bác sĩ trước."
+en = "People with asthma or trouble breathing: ask a doctor first."
+ja = "ぜんそくや息苦しさのある人：先に医師に相談する。"
+
+[[t]]
+vi = "Người đang hoặc từng bị loét dạ dày tá tràng."
+en = "People who have or have had a stomach or duodenal ulcer."
+ja = "胃・十二指腸潰瘍のある人、かかったことのある人。"
+
+[[t]]
+vi = "Phụ nữ có thai hoặc cho con bú: hỏi bác sĩ."
+en = "Pregnant or breastfeeding women: ask a doctor."
+ja = "妊娠中または授乳中の女性：医師に相談する。"
+
+[[t]]
+vi = "Thuốc kháng acid, chất hấp phụ đường tiêu hoá và một số thuốc khác có thể làm giảm hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc."
+en = "Antacids, adsorbents for the gut and some other medicines can reduce the absorption of medicines taken at the same time: ask a pharmacist how far apart to take them."
+ja = "制酸薬、消化管の吸着薬などは、同時に飲んだ薬の吸収を減らすことがある。間隔を薬剤師に聞く。"

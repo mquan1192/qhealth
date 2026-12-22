@@ -1,0 +1,421 @@
+# English and Japanese for content/supplements/thao-duoc-khac.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Vi sinh vật sống uống vào với mong muốn có lợi cho sức khỏe. Có bằng chứng ở mức trung bình rằng một số chủng giảm tiêu chảy khi dùng kháng sinh, nhưng tác dụng khác nhau theo từng chủng và chưa rõ loại nào, lượng bao nhiêu, ai được lợi."
+en = "Live microorganisms swallowed in the hope of a health benefit. There is moderate evidence that some strains reduce diarrhoea during antibiotic use, but the effect differs by strain and it is not clear which kind, how much, or who benefits."
+ja = "健康によい効果を期待して口からとる生きた微生物です。一部の菌株が抗菌薬使用時の下痢を減らすという中程度の根拠がありますが、効果は菌株によって違い、どの種類をどれだけ、誰に役立つのかは分かっていません。"
+
+[[t]]
+vi = "Người đang dùng kháng sinh: có thể giảm nguy cơ tiêu chảy do kháng sinh và nhiễm Clostridioides difficile (bằng chứng mức trung bình; chưa thấy lợi ở người cao tuổi)."
+en = "People taking antibiotics: may lower the risk of antibiotic-related diarrhoea and Clostridioides difficile infection (moderate evidence; no benefit seen in older people)."
+ja = "抗菌薬を使っている人：抗菌薬による下痢とClostridioides difficile感染のリスクを下げる可能性がある（中程度の根拠。高齢の人では効果が確認されていない）。"
+
+[[t]]
+vi = "Trẻ bú mẹ hoàn toàn bị khóc dạ dày (colic): một chủng Lactobacillus reuteri cụ thể có kết quả trong một số nghiên cứu."
+en = "Exclusively breastfed babies with colic: one specific strain of Lactobacillus reuteri showed results in some studies."
+ja = "母乳だけで育つ乳児のコリック（激しい夜泣き）：Lactobacillus reuteriの特定の1株が、一部の研究で効果を示した。"
+
+[[t]]
+vi = "Hội chứng ruột kích thích: có thể giúp giảm triệu chứng chung và đau bụng, chưa kết luận chắc."
+en = "Irritable bowel syndrome: may ease overall symptoms and stomach pain; not firmly established."
+ja = "過敏性腸症候群：全体の症状や腹痛を和らげる可能性があるが、はっきりした結論は出ていない。"
+
+[[t]]
+vi = "Chưa rõ hoặc không có lợi với bệnh Crohn, hen, mụn trứng cá, nhiễm khuẩn tiết niệu, sâu răng."
+en = "Unclear or no benefit for Crohn's disease, asthma, acne, urinary tract infection, tooth decay."
+ja = "クローン病、ぜんそく、にきび、尿路感染症、むし歯には、効果が不明か、ない。"
+
+[[t]]
+vi = "Tác dụng của một chủng không áp dụng được cho chủng khác."
+en = "The effect of one strain does not apply to another."
+ja = "ある菌株の効果は、別の菌株には当てはまらない。"
+
+[[t]]
+vi = "Người bệnh nặng hoặc suy giảm miễn dịch có nguy cơ cao hơn: hỏi bác sĩ."
+en = "People who are severely ill or have a weakened immune system are at higher risk: ask a doctor."
+ja = "重い病気の人や免疫が低下している人はリスクが高い：医師に相談する。"
+
+[[t]]
+vi = "Chưa có khuyến nghị dùng men vi sinh thường xuyên cho người khoẻ. Hỏi bác sĩ khi rối loạn tiêu hoá kéo dài."
+en = "There is no recommendation for healthy people to take probiotics regularly. See a doctor if digestive problems last."
+ja = "健康な人がプロバイオティクスを日常的にとることを勧める推奨はありません。胃腸の不調が続くときは医師に相談しましょう。"
+
+[[t]]
+vi = "Collagen là protein chính của da, xương, gân. Một số thử nghiệm thấy da đàn hồi hơn hoặc giảm đau khớp, nhưng theo Đại học Harvard, gần như mọi nghiên cứu đều do ngành công nghiệp liên quan tài trợ hoặc có tác giả liên quan, nên khó đánh giá hiệu quả thật."
+en = "Collagen is the main protein of skin, bones and tendons. Some trials found more elastic skin or less joint pain, but according to Harvard University nearly all the studies were funded by related industries or had authors linked to them, so the real effect is hard to judge."
+ja = "コラーゲンは皮膚、骨、腱の主なたんぱく質です。肌の弾力が増した、関節の痛みが減ったという試験もありますが、ハーバード大学によると、ほぼすべての研究が関連業界の資金によるか、業界と関係のある著者によるもので、本当の効果は判断しにくい状況です。"
+
+[[t]]
+vi = "Chưa xác định được nhóm người chắc chắn có lợi."
+en = "No group has been shown to benefit for certain."
+ja = "確実に効果があると分かっている人は、まだ特定されていない。"
+
+[[t]]
+vi = "Chưa chứng minh được làm đẹp da, chống lão hoá một cách độc lập."
+en = "Not independently proven to improve skin or slow ageing."
+ja = "美肌や老化防止の効果は、独立した研究では証明されていない。"
+
+[[t]]
+vi = "Chưa có bằng chứng rõ cho xương và cơ."
+en = "No clear evidence for bones and muscles."
+ja = "骨と筋肉への明確な根拠はない。"
+
+[[t]]
+vi = "Có rất ít nghiên cứu cho thấy ăn collagen trực tiếp có lợi cho da hay khớp."
+en = "Very few studies show that eating collagen directly benefits the skin or joints."
+ja = "コラーゲンを食べることが直接、肌や関節に役立つと示した研究はごく少ない。"
+
+[[t]]
+vi = "Có lo ngại về kim loại nặng trong sản phẩm collagen."
+en = "There are concerns about heavy metals in collagen products."
+ja = "コラーゲン製品に含まれる重金属が心配されている。"
+
+[[t]]
+vi = "Ở Hoa Kỳ, FDA không đánh giá an toàn và hiệu quả của thực phẩm bổ sung trước khi bán."
+en = "In the United States, the FDA does not assess the safety and effectiveness of dietary supplements before they are sold."
+ja = "米国では、FDAは販売前にサプリメントの安全性と効果を審査しない。"
+
+[[t]]
+vi = "Cơ thể tự tạo collagen từ đạm trong cá, thịt, trứng, sữa, đậu đỗ, đậu nành, cùng với vitamin C (cam, ổi, ớt chuông, rau xanh) và kẽm (hải sản, đậu, hạt)."
+en = "The body makes its own collagen from the protein in fish, meat, eggs, milk, beans and soya, together with vitamin C (oranges, guava, bell peppers, green vegetables) and zinc (seafood, beans, nuts)."
+ja = "体は、魚、肉、卵、牛乳、豆、大豆のたんぱく質と、ビタミンC（オレンジ、グアバ、パプリカ、緑の野菜）、亜鉛（魚介、豆、ナッツ）から、自分でコラーゲンを作ります。"
+
+[[t]]
+vi = "Hay dùng cho thoái hoá khớp gối. Kết quả nghiên cứu về giảm đau không thống nhất, và các hướng dẫn chuyên môn trái ngược nhau: hai hội chuyên khoa lớn (ACR/AF, OARSI, 2019) khuyên không dùng, một số hội khác cho là có thể giúp. Với khớp háng, không thấy lợi."
+en = "Often used for knee osteoarthritis. Results on pain relief are inconsistent and professional guidelines disagree: two major societies (ACR/AF, OARSI, 2019) advise against it, while some others say it may help. No benefit was seen for the hip."
+ja = "変形性膝関節症によく使われます。痛みへの効果は研究によって一致せず、専門学会の指針も分かれています。2つの主要な学会（ACR/AF、OARSI、2019年）は使わないよう勧め、役立つかもしれないとする学会もあります。股関節には効果が見られませんでした。"
+
+[[t]]
+vi = "Người thoái hoá khớp gối mức nhẹ đến vừa: có thể thử khi đã bàn với bác sĩ; hiệu quả khác nhau theo sản phẩm."
+en = "People with mild to moderate knee osteoarthritis: may be tried after talking to a doctor; the effect differs by product."
+ja = "軽度から中等度の変形性膝関節症の人：医師と相談したうえで試すことはできる。効果は製品によって違う。"
+
+[[t]]
+vi = "Không thấy hiệu quả với thoái hoá khớp háng."
+en = "No effect seen in hip osteoarthritis."
+ja = "変形性股関節症には効果が見られない。"
+
+[[t]]
+vi = "Chưa thống nhất về việc làm chậm hẹp khe khớp gối."
+en = "No agreement on whether it slows narrowing of the knee joint space."
+ja = "膝の関節の隙間が狭くなるのを遅らせるかどうかは、見解が一致していない。"
+
+[[t]]
+vi = "Glucosamin có thể làm tăng đường huyết ở một số người: người tiểu đường hỏi bác sĩ."
+en = "Glucosamine may raise blood sugar in some people: people with diabetes should ask a doctor."
+ja = "グルコサミンで血糖が上がる人がいる：糖尿病の人は医師に相談する。"
+
+[[t]]
+vi = "Có thể tăng nguy cơ chảy máu khi dùng cùng warfarin."
+en = "May raise the risk of bleeding when taken with warfarin."
+ja = "ワルファリンと一緒に使うと、出血のリスクが高まることがある。"
+
+[[t]]
+vi = "Chưa đủ nghiên cứu về an toàn khi mang thai, cho con bú."
+en = "Not enough research on safety in pregnancy and breastfeeding."
+ja = "妊娠中・授乳中の安全性については研究が足りない。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế cụ thể. Hỏi bác sĩ về cách chăm sóc khớp."
+en = "No specific food replaces it. Ask a doctor how to look after your joints."
+ja = "代わりになる特定の食品はありません。関節のケアは医師に相談しましょう。"
+
+[[t]]
+vi = "Lutein và zeaxanthin nằm trong công thức AREDS2 (cùng vitamin C, vitamin E, kẽm, đồng). Theo Viện Mắt Quốc gia Hoa Kỳ, công thức này có thể làm chậm thoái hoá điểm vàng tuổi già từ mức trung bình sang giai đoạn muộn. Lợi ích là của cả công thức, cho đúng nhóm bệnh nhân, không phải của lutein dùng riêng."
+en = "Lutein and zeaxanthin are part of the AREDS2 formula (with vitamin C, vitamin E, zinc and copper). According to the US National Eye Institute, this formula can slow age-related macular degeneration from the intermediate to the late stage. The benefit belongs to the whole formula, in the right patients, not to lutein alone."
+ja = "ルテインとゼアキサンチンはAREDS2処方（ビタミンC、ビタミンE、亜鉛、銅とともに）に含まれます。米国国立眼研究所によると、この処方は加齢黄斑変性が中期から後期へ進むのを遅らせることがあります。効果は処方全体を適切な患者が使った場合のもので、ルテイン単独の効果ではありません。"
+
+[[t]]
+vi = "Người thoái hoá điểm vàng tuổi già mức trung bình ở một hoặc hai mắt."
+en = "People with intermediate age-related macular degeneration in one or both eyes."
+ja = "片目または両目に中期の加齢黄斑変性がある人。"
+
+[[t]]
+vi = "Người đã thoái hoá điểm vàng giai đoạn muộn ở một mắt: có thể làm chậm tiến triển ở mắt còn lại."
+en = "People with late macular degeneration in one eye: may slow it in the other eye."
+ja = "片目が後期の黄斑変性の人：もう一方の目の進行を遅らせることがある。"
+
+[[t]]
+vi = "Không ngăn được thoái hoá điểm vàng giai đoạn sớm tiến triển thành mức trung bình."
+en = "Does not stop early macular degeneration from becoming intermediate."
+ja = "初期の黄斑変性が中期へ進むのは防げない。"
+
+[[t]]
+vi = "Có lẽ không giúp người đã thoái hoá điểm vàng giai đoạn muộn ở cả hai mắt."
+en = "Probably does not help people with late macular degeneration in both eyes."
+ja = "両目がすでに後期の黄斑変性の人には、おそらく役立たない。"
+
+[[t]]
+vi = "Công thức AREDS không ngăn được việc mắc thoái hoá điểm vàng hay đục thuỷ tinh thể."
+en = "The AREDS formula does not prevent macular degeneration or cataract."
+ja = "AREDS処方は、黄斑変性や白内障の発症を防がない。"
+
+[[t]]
+vi = "Hỏi bác sĩ mắt trước khi dùng: các thành phần có thể ảnh hưởng tiêu hoá và tác dụng của thuốc khác."
+en = "Ask an eye doctor before use: the ingredients can affect digestion and the action of other medicines."
+ja = "使う前に眼科医に相談する：成分が消化やほかの薬の作用に影響することがある。"
+
+[[t]]
+vi = "Người đang hoặc đã hút thuốc chọn công thức không có beta-caroten, vì beta-caroten có thể tăng nguy cơ ung thư phổi ở nhóm này."
+en = "Current and former smokers should choose a formula without beta-carotene, which may raise the risk of lung cancer in this group."
+ja = "たばこを吸う人、吸っていた人は、ベータカロテンを含まない処方を選ぶ。ベータカロテンはこの人たちの肺がんリスクを高めることがある。"
+
+[[t]]
+vi = "Thoái hoá điểm vàng giai đoạn sớm: khám mắt có nhỏ giãn đồng tử ít nhất mỗi năm một lần."
+en = "Early macular degeneration: have a dilated eye exam at least once a year."
+ja = "初期の黄斑変性：散瞳検査を少なくとも年1回受ける。"
+
+[[t]]
+vi = "Theo Viện Mắt Quốc gia Hoa Kỳ, không thể có đúng hỗn hợp này chỉ từ thức ăn hay vitamin tổng hợp thông thường."
+en = "According to the US National Eye Institute, this exact mix cannot be had from food or an ordinary multivitamin alone."
+ja = "米国国立眼研究所によると、この組み合わせを食品や普通のマルチビタミンだけでとることはできません。"
+
+[[t]]
+vi = "Chiết xuất lá bạch quả hay được quảng cáo cho trí nhớ và tuần hoàn não. Theo NCCIH (Hoa Kỳ), chưa có bằng chứng chắc chắn rằng bạch quả có ích cho bất kỳ bệnh nào. Thử nghiệm GEM trên hơn 3.000 người từ 75 tuổi không thấy giảm sa sút trí tuệ."
+en = "Ginkgo leaf extract is often advertised for memory and blood flow to the brain. According to NCCIH (United States), there is no conclusive evidence that ginkgo helps any condition. The GEM trial in more than 3,000 people aged 75 and over found no reduction in dementia."
+ja = "イチョウ葉エキスは、記憶力や脳の血流によいとよく宣伝されます。NCCIH（米国）によると、イチョウがいずれかの病気に役立つという確かな根拠はありません。75歳以上の3,000人を超える人を対象としたGEM試験では、認知症は減りませんでした。"
+
+[[t]]
+vi = "Không giảm nguy cơ sa sút trí tuệ hay bệnh Alzheimer."
+en = "Does not lower the risk of dementia or Alzheimer's disease."
+ja = "認知症やアルツハイマー病のリスクを下げない。"
+
+[[t]]
+vi = "Chưa chắc cải thiện trí nhớ ở người khoẻ."
+en = "Not certain to improve memory in healthy people."
+ja = "健康な人の記憶力をよくするかは、はっきりしない。"
+
+[[t]]
+vi = "Không có lợi cho ù tai, bệnh tim, tăng huyết áp, đa xơ cứng."
+en = "No benefit for tinnitus, heart disease, high blood pressure or multiple sclerosis."
+ja = "耳鳴り、心臓病、高血圧、多発性硬化症には効果がない。"
+
+[[t]]
+vi = "Tăng nguy cơ chảy máu khi dùng cùng thuốc chống đông như warfarin."
+en = "Higher risk of bleeding when taken with blood thinners such as warfarin."
+ja = "ワルファリンなどの抗凝固薬と一緒に使うと、出血のリスクが高まる。"
+
+[[t]]
+vi = "Có thai: có thể không an toàn, có thể gây chuyển dạ sớm hoặc chảy máu nhiều khi sinh. Cho con bú: chưa rõ."
+en = "Pregnancy: may not be safe; can cause early labour or heavy bleeding at birth. Breastfeeding: unknown."
+ja = "妊娠中：安全でないおそれがあり、早い陣痛や出産時の大量出血を起こすことがある。授乳中：不明。"
+
+[[t]]
+vi = "Hạt bạch quả tươi độc; hạt rang hoặc dùng nguyên cây đã gây tác dụng phụ nặng."
+en = "Raw ginkgo seeds are poisonous; roasted seeds and the whole plant have caused serious side effects."
+ja = "生のぎんなんは有毒。炒ったぎんなんや植物全体の使用でも、重い副作用が起きている。"
+
+[[t]]
+vi = "Tác dụng phụ hay gặp: chóng mặt, rối loạn tiêu hoá, đau đầu."
+en = "Common side effects: dizziness, digestive upset, headache."
+ja = "よくある副作用：めまい、胃腸の不調、頭痛。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế. Khi thấy trí nhớ giảm, hãy đi khám."
+en = "No food replaces it. If you notice memory loss, see a doctor."
+ja = "代わりになる食品はありません。記憶力の低下に気づいたら受診しましょう。"
+
+[[t]]
+vi = "Rễ nhân sâm được quảng cáo cho sức khoẻ, trí nhớ, chống mệt mỏi. Các nghiên cứu phần lớn nhỏ và ngắn (dưới 3 tháng), kết quả không thống nhất. Có thể làm hạ đường huyết và ảnh hưởng đông máu."
+en = "Ginseng root is advertised for health, memory and fighting tiredness. Most studies are small and short (under 3 months) with inconsistent results. It can lower blood sugar and affect blood clotting."
+ja = "高麗人参の根は、健康、記憶力、疲労回復によいと宣伝されます。研究の多くは小規模で短く（3か月未満）、結果は一致していません。血糖を下げたり、血液の固まり方に影響したりすることがあります。"
+
+[[t]]
+vi = "Chưa xác định được nhóm người chắc chắn có lợi; một số nghiên cứu nhỏ gợi ý tác dụng nhẹ với mệt mỏi chung và chức năng tình dục nam."
+en = "No group has been shown to benefit for certain; some small studies suggest a mild effect on general tiredness and male sexual function."
+ja = "確実に効果があると分かっている人は特定されていない。全般的な疲れや男性の性機能に軽い効果を示唆する小規模な研究がある。"
+
+[[t]]
+vi = "Không cải thiện thành tích thể thao trong phần lớn nghiên cứu."
+en = "Did not improve sports performance in most studies."
+ja = "ほとんどの研究で、運動能力は向上しなかった。"
+
+[[t]]
+vi = "Chưa rõ tác dụng kiểm soát đường huyết ở người tiểu đường."
+en = "Effect on blood sugar control in people with diabetes is unclear."
+ja = "糖尿病の人の血糖管理への効果は不明。"
+
+[[t]]
+vi = "Chưa đủ bằng chứng cho chống lão hoá, hen, lo âu."
+en = "Not enough evidence for ageing, asthma or anxiety."
+ja = "老化防止、ぜんそく、不安への根拠は足りない。"
+
+[[t]]
+vi = "Chưa rõ tác dụng phòng cảm cúm."
+en = "Effect on preventing colds and flu is unclear."
+ja = "かぜやインフルエンザの予防効果は不明。"
+
+[[t]]
+vi = "Dùng ngắn hạn (đến 6 tháng) có vẻ dung nạp được ở phần lớn người lớn; dùng lâu dài chưa rõ."
+en = "Short-term use (up to 6 months) seems to be tolerated by most adults; long-term use is unknown."
+ja = "短期間（6か月まで）なら、ほとんどの大人に大きな問題はないようだ。長期の使用については不明。"
+
+[[t]]
+vi = "Không nên dùng cho trẻ nhỏ, trẻ em, phụ nữ có thai và cho con bú (theo một số chuyên gia)."
+en = "Not advised for babies, children, or pregnant or breastfeeding women (according to some experts)."
+ja = "乳幼児、子ども、妊娠中・授乳中の女性には勧められない（一部の専門家による）。"
+
+[[t]]
+vi = "Hay gây mất ngủ; hiếm khi phát ban nặng, tổn thương gan, dị ứng nặng."
+en = "Often causes insomnia; rarely severe rash, liver damage or severe allergy."
+ja = "不眠が起こりやすい。まれに重い発疹、肝障害、重いアレルギーが出る。"
+
+[[t]]
+vi = "Có thể làm hạ đường huyết: người tiểu đường hỏi bác sĩ."
+en = "Can lower blood sugar: people with diabetes should ask a doctor."
+ja = "血糖が下がることがある：糖尿病の人は医師に相談する。"
+
+[[t]]
+vi = "Có thể làm bệnh tự miễn nặng thêm và ảnh hưởng đông máu; có thể tương tác với thuốc."
+en = "Can worsen autoimmune disease and affect blood clotting; may interact with medicines."
+ja = "自己免疫疾患を悪化させ、血液の固まり方に影響することがある。薬と相互作用することもある。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế. Mệt mỏi kéo dài nên đi khám để tìm nguyên nhân."
+en = "No food replaces it. If tiredness lasts, see a doctor to find the cause."
+ja = "代わりになる食品はありません。疲れが続くときは、原因を調べるために受診しましょう。"
+
+[[t]]
+vi = "Phức hợp nấm ký sinh trên ấu trùng sâu bướm, dùng trong y học cổ truyền Trung Quốc. Phần lớn tác dụng được nêu chỉ thấy trong phòng thí nghiệm và trên động vật; nghiên cứu trên người cho kết quả lẫn lộn."
+en = "A fungus that grows on caterpillar larvae, used in traditional Chinese medicine. Most claimed effects have been seen only in the laboratory and in animals; studies in people give mixed results."
+ja = "昆虫の幼虫に寄生するきのこで、中国の伝統医学で使われます。うたわれる効果の多くは実験室や動物でしか見られず、人での研究結果はまちまちです。"
+
+[[t]]
+vi = "Chưa đủ bằng chứng cho người ghép thận và chạy thận."
+en = "Not enough evidence for people with a kidney transplant or on dialysis."
+ja = "腎移植を受けた人や透析中の人への根拠は足りない。"
+
+[[t]]
+vi = "Kết quả không thống nhất về sức bền khi tập luyện ở người khoẻ."
+en = "Inconsistent results on exercise endurance in healthy people."
+ja = "健康な人の運動持久力への結果は一致していない。"
+
+[[t]]
+vi = "Các tác dụng chống ung thư, tăng miễn dịch mới thấy trong phòng thí nghiệm, trên động vật."
+en = "Anti-cancer and immune-boosting effects have been seen only in the laboratory and in animals."
+ja = "抗がん作用や免疫を高める作用は、実験室と動物でしか見られていない。"
+
+[[t]]
+vi = "Có thể tăng nguy cơ chảy máu khi dùng cùng thuốc chống đông, chống kết tập tiểu cầu như warfarin."
+en = "May raise the risk of bleeding when taken with blood thinners such as warfarin or with antiplatelet medicines."
+ja = "ワルファリンなどの抗凝固薬や抗血小板薬と一緒に使うと、出血のリスクが高まることがある。"
+
+[[t]]
+vi = "Có thể làm hạ đường huyết: người dùng insulin hoặc thuốc hạ đường huyết hỏi bác sĩ."
+en = "Can lower blood sugar: people on insulin or diabetes medicines should ask a doctor."
+ja = "血糖が下がることがある：インスリンや血糖を下げる薬を使っている人は医師に相談する。"
+
+[[t]]
+vi = "Người bị ung thư dòng tuỷ không nên dùng (dựa trên dữ liệu trên động vật)."
+en = "People with myeloid blood cancer should not use it (based on animal data)."
+ja = "骨髄系の血液がんのある人は使わないほうがよい（動物のデータに基づく）。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế. Đông trùng hạ thảo không thay được thuốc điều trị."
+en = "No food replaces it. Cordyceps does not replace medical treatment."
+ja = "代わりになる食品はありません。冬虫夏草は治療薬の代わりにはなりません。"
+
+[[t]]
+vi = "Spirulina là một loại tảo lam (vi khuẩn lam). Bằng chứng trên người còn ít: vài nghiên cứu nhỏ gợi ý cải thiện mỡ máu hoặc cân nặng, cần nghiên cứu lớn hơn. Sản phẩm tảo lam có thể nhiễm độc tố microcystin gây hại gan."
+en = "Spirulina is a blue-green alga (a cyanobacterium). Evidence in people is still limited: a few small studies suggest better blood fats or weight, and larger ones are needed. Blue-green algae products can be contaminated with microcystins, toxins that harm the liver."
+ja = "スピルリナは藍藻（シアノバクテリア）の一種です。人での根拠はまだ少なく、血中脂質や体重の改善を示唆する小規模な研究がいくつかあるだけで、より大きな研究が必要です。藍藻の製品は、肝臓を傷める毒素ミクロシスチンに汚染されていることがあります。"
+
+[[t]]
+vi = "Không có bằng chứng giảm cảm giác thèm ăn, giảm mệt mỏi hay cải thiện tăng động giảm chú ý."
+en = "No evidence that it reduces appetite or tiredness or improves attention deficit hyperactivity disorder."
+ja = "食欲や疲れを抑える、注意欠如・多動症を改善するという根拠はない。"
+
+[[t]]
+vi = "Các tác dụng phòng chống ung thư, chống virus mới thấy trong phòng thí nghiệm và trên động vật."
+en = "Anti-cancer and antiviral effects have been seen only in the laboratory and in animals."
+ja = "がんの予防や抗ウイルスの作用は、実験室と動物でしか見られていない。"
+
+[[t]]
+vi = "Sản phẩm tảo lam có thể nhiễm độc tố vi khuẩn lam như microcystin, gây hại gan, thận; ở Hoa Kỳ đã có các đợt thu hồi."
+en = "Blue-green algae products can be contaminated with cyanobacterial toxins such as microcystins, which harm the liver and kidneys; there have been recalls in the United States."
+ja = "藍藻の製品は、肝臓や腎臓を傷めるミクロシスチンなどの毒素に汚染されていることがある。米国では回収が行われたことがある。"
+
+[[t]]
+vi = "Đã có báo cáo sốc phản vệ và một số ca tác dụng phụ nặng hiếm gặp."
+en = "Anaphylaxis and a few rare, severe side effects have been reported."
+ja = "アナフィラキシーと、まれで重い副作用が数例報告されている。"
+
+[[t]]
+vi = "Có thể làm tăng nồng độ một số thuốc trong máu: báo bác sĩ thuốc đang dùng."
+en = "Can raise the level of some medicines in the blood: tell your doctor what you take."
+ja = "一部の薬の血中濃度を上げることがある：使用中の薬を医師に伝える。"
+
+[[t]]
+vi = "Phụ nữ có thai, cho con bú, người có bệnh mạn tính hỏi bác sĩ trước; hỏi bác sĩ nhi trước khi cho trẻ dùng."
+en = "Pregnant or breastfeeding women and people with long-term conditions should ask a doctor first; ask a paediatrician before giving it to a child."
+ja = "妊娠中・授乳中の女性、慢性の病気のある人は先に医師に相談する。子どもに与える前は小児科医に相談する。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế cụ thể; bữa ăn đa dạng vẫn là nền tảng."
+en = "No specific food replaces it; a varied diet is still the foundation."
+ja = "代わりになる特定の食品はありません。いろいろな食品をとる食事が基本です。"
+
+[[t]]
+vi = "Melatonin là hormone cơ thể tiết ra theo nhịp ngày đêm. Viên melatonin có thể giảm triệu chứng lệch múi giờ (jet lag) và giúp người bị rối loạn giờ ngủ thức đến muộn ngủ sớm hơn. Với mất ngủ mạn tính, chưa đủ bằng chứng mạnh; liệu pháp nhận thức hành vi được khuyên dùng trước. Ở Hoa Kỳ melatonin là thực phẩm bổ sung, còn ở một số nước khác là thuốc kê đơn; chúng tôi chưa xác minh tình trạng pháp lý ở Việt Nam."
+en = "Melatonin is a hormone the body releases in a day-night rhythm. Tablets can ease jet lag and help people whose sleep timing runs late to fall asleep earlier. For long-term insomnia the evidence is not strong enough; cognitive behavioural therapy is advised first. In the United States melatonin is a dietary supplement, while in some other countries it is a prescription medicine; we have not verified its legal status in Vietnam."
+ja = "メラトニンは、体が昼夜のリズムに合わせて出すホルモンです。錠剤は時差ぼけの症状を和らげ、睡眠時間帯が遅れている人が早く眠るのを助けることがあります。慢性の不眠については強い根拠が足りず、認知行動療法が先に勧められます。米国ではサプリメントですが、処方薬とされる国もあります。ベトナムでの法的な扱いは、当サイトではまだ確認していません。"
+
+[[t]]
+vi = "Người bị lệch múi giờ sau chuyến bay dài."
+en = "People with jet lag after a long flight."
+ja = "長距離のフライトで時差ぼけになった人。"
+
+[[t]]
+vi = "Người bị rối loạn giờ ngủ thức đến muộn: theo bác sĩ."
+en = "People whose sleep timing runs late: with a doctor's guidance."
+ja = "睡眠時間帯が遅れている人：医師の指導のもとで。"
+
+[[t]]
+vi = "Một số trẻ có rối loạn giấc ngủ: chỉ dùng khi bác sĩ chỉ định."
+en = "Some children with sleep disorders: only when a doctor prescribes it."
+ja = "睡眠障害のある一部の子ども：医師の指示があるときだけ使う。"
+
+[[t]]
+vi = "Chưa đủ bằng chứng mạnh cho mất ngủ mạn tính."
+en = "No strong evidence for long-term insomnia."
+ja = "慢性の不眠への強い根拠は足りない。"
+
+[[t]]
+vi = "Kết quả với người làm ca đêm còn nhỏ hoặc chưa rõ."
+en = "Results in night-shift workers are small or unclear."
+ja = "夜勤の人への効果は小さいか、不明。"
+
+[[t]]
+vi = "An toàn khi dùng lâu dài chưa rõ."
+en = "Safety of long-term use is unknown."
+ja = "長期使用の安全性は不明。"
+
+[[t]]
+vi = "Tác dụng phụ thường nhẹ: đau đầu, chóng mặt, buồn nôn, buồn ngủ ban ngày (nhất là ở người cao tuổi)."
+en = "Side effects are usually mild: headache, dizziness, nausea, daytime sleepiness (mostly in older people)."
+ja = "副作用は通常軽い：頭痛、めまい、吐き気、日中の眠気（特に高齢の人）。"
+
+[[t]]
+vi = "Không dùng cho người cao tuổi bị sa sút trí tuệ (theo Hội Y học Giấc ngủ Hoa Kỳ)."
+en = "Not for older people with dementia (according to the American Academy of Sleep Medicine)."
+ja = "認知症のある高齢の人には使わない（米国睡眠医学会による）。"
+
+[[t]]
+vi = "Người bị động kinh hoặc dùng thuốc chống đông cần bác sĩ theo dõi; melatonin có thể tương tác với warfarin, thuốc chống động kinh, thuốc an thần nhóm benzodiazepin."
+en = "People with epilepsy or on blood thinners need a doctor's supervision; melatonin can interact with warfarin, epilepsy medicines and benzodiazepine sedatives."
+ja = "てんかんのある人、抗凝固薬を使っている人は医師の管理が必要。メラトニンはワルファリン、抗てんかん薬、ベンゾジアゼピン系の鎮静薬と相互作用することがある。"
+
+[[t]]
+vi = "Hàm lượng thực tế trong nhiều sản phẩm khác xa nhãn; kẹo dẻo melatonin dễ bị trẻ ăn nhầm: cất xa tầm tay trẻ."
+en = "The real content of many products differs greatly from the label; children easily mistake melatonin gummies for sweets: keep them out of reach."
+ja = "多くの製品で、実際の含量が表示と大きく違う。メラトニンのグミは子どもがお菓子と間違えやすい：手の届かない所に置く。"
+
+[[t]]
+vi = "Phụ nữ có thai, cho con bú: ít nghiên cứu về an toàn."
+en = "Pregnant or breastfeeding women: little research on safety."
+ja = "妊娠中・授乳中の女性：安全性の研究は少ない。"
+
+[[t]]
+vi = "Không có thực phẩm thay thế cụ thể. Mất ngủ kéo dài nên đi khám; liệu pháp nhận thức hành vi cho mất ngủ được khuyên dùng trước thuốc."
+en = "No specific food replaces it. If insomnia lasts, see a doctor; cognitive behavioural therapy for insomnia is advised before medicines."
+ja = "代わりになる特定の食品はありません。不眠が続くときは受診しましょう。薬より先に、不眠の認知行動療法が勧められます。"

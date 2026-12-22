@@ -1,0 +1,1476 @@
+# English and Japanese for content/life-stages.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Mang thai"
+en = "Pregnancy"
+ja = "妊娠中"
+
+[[t]]
+vi = "Trong thai kỳ"
+en = "During pregnancy"
+ja = "妊娠期間"
+
+[[t]]
+vi = "Chín tháng mang thai là lúc chăm sóc cho cả mẹ và con: khám thai đều, ăn uống hợp lý và tiêm phòng đúng lịch. Nhiều bệnh bẩm sinh và bệnh lây từ mẹ sang con có thể phát hiện hoặc phòng được trong giai đoạn này."
+en = "Nine months of pregnancy are the time to care for both mother and baby: regular antenatal visits, sensible eating and vaccines on time. Many birth conditions and infections passed from mother to child can be found or prevented in this stage."
+ja = "妊娠中は母子の両方を守る時期です。定期的に健診を受け、バランスよく食べ、予定どおりに予防接種を受けましょう。多くの先天性疾患や母子感染は、この時期に発見または予防できます。"
+
+[[t]]
+vi = "Khám thai sớm và đều đặn"
+en = "Start antenatal visits early and keep them regular"
+ja = "妊婦健診を早く始め、定期的に受ける"
+
+[[t]]
+vi = "WHO khuyến nghị ít nhất 8 lần tiếp xúc với nhân viên y tế trong thai kỳ, lần đầu trong 12 tuần đầu. Hỏi cơ sở y tế nơi bạn khám về lịch cụ thể."
+en = "WHO recommends at least 8 contacts with health workers during pregnancy, the first within the first 12 weeks. Ask your clinic for the exact schedule."
+ja = "WHOは妊娠中に少なくとも8回、初回は12週までに医療従事者の診察を受けることを勧めています。具体的な日程は受診先に確認しましょう。"
+
+[[t]]
+vi = "Lần đầu trước 12 tuần; ít nhất 8 lần trong thai kỳ"
+en = "First before 12 weeks; at least 8 times in pregnancy"
+ja = "初回は12週まで、妊娠中に8回以上"
+
+[[t]]
+vi = "Làm sàng lọc trước sinh theo danh mục của Bộ Y tế"
+en = "Have prenatal screening on the Ministry of Health's list"
+ja = "保健省のリストにある出生前スクリーニングを受ける"
+
+[[t]]
+vi = "Từ 01/07/2026, Bộ Y tế quy định danh mục bệnh bẩm sinh cần sàng lọc trước sinh, như tan máu bẩm sinh (thalassemia), hội chứng Down (thể ba nhiễm sắc thể 21), thể ba 18, thể ba 13 và nhiều dị tật hình thái của thai. Bác sĩ sản khoa sẽ chọn xét nghiệm, siêu âm và thời điểm phù hợp."
+en = "From 1 July 2026, the Ministry of Health sets the list of conditions for prenatal screening, such as thalassaemia, Down syndrome (trisomy 21), trisomy 18, trisomy 13 and many structural anomalies. The obstetrician chooses the tests, scans and timing."
+ja = "2026年7月1日から、保健省が出生前スクリーニングの対象疾患を定めています。サラセミア、ダウン症候群（21トリソミー）、18トリソミー、13トリソミー、さまざまな形態異常などです。検査、超音波、時期は産科医が選びます。"
+
+[[t]]
+vi = "Theo chỉ định trong các lần khám thai"
+en = "As directed at antenatal visits"
+ja = "妊婦健診での指示に従う"
+
+[[t]]
+vi = "Xét nghiệm viêm gan B khi mang thai"
+en = "Test for hepatitis B in pregnancy"
+ja = "妊娠中にB型肝炎の検査を受ける"
+
+[[t]]
+vi = "Phụ nữ có thai thuộc nhóm được xét nghiệm viêm gan B theo hướng dẫn năm 2026 của Bộ Y tế; WHO cũng khuyến nghị xét nghiệm cho mọi phụ nữ có thai. Biết sớm giúp bác sĩ phòng lây cho bé ngay khi sinh."
+en = "Pregnant women are among those to be tested for hepatitis B in the Ministry of Health's 2026 guideline; WHO also recommends testing all pregnant women. Knowing early lets the doctor protect the baby right at birth."
+ja = "保健省の2026年の指針では、妊婦はB型肝炎検査の対象です。WHOもすべての妊婦に検査を勧めています。早く分かれば、出生直後から赤ちゃんへの感染を防ぐ対応ができます。"
+
+[[t]]
+vi = "Mỗi lần mang thai"
+en = "Every pregnancy"
+ja = "妊娠のたびに"
+
+[[t]]
+vi = "Tiêm phòng uốn ván theo tiền sử tiêm"
+en = "Have tetanus vaccine according to your past doses"
+ja = "接種歴に応じて破傷風ワクチンを受ける"
+
+[[t]]
+vi = "Lịch tiêm chủng mở rộng có vắc xin uốn ván cho phụ nữ có thai; số mũi tùy bạn đã tiêm trước đây bao nhiêu mũi, và mũi cuối phải cách ngày dự sinh ít nhất 2 tuần. Mang theo sổ tiêm chủng khi đi khám."
+en = "The national immunisation programme includes tetanus vaccine for pregnant women; the number of doses depends on how many you have had, and the last must be at least 2 weeks before the due date. Bring your vaccination record to the visit."
+ja = "国の予防接種拡大計画には妊婦の破傷風ワクチンが含まれます。回数はこれまでの接種歴により、最後の接種は予定日の2週間以上前に済ませます。受診時に接種記録を持参しましょう。"
+
+[[t]]
+vi = "Mỗi lần mang thai, theo hướng dẫn của trạm y tế"
+en = "Every pregnancy, as the commune health station advises"
+ja = "妊娠のたびに、地域の保健所の案内に従う"
+
+[[t]]
+vi = "Hỏi bác sĩ về tiêm vắc xin cúm"
+en = "Ask your doctor about flu vaccine"
+ja = "インフルエンザワクチンについて医師に聞く"
+
+[[t]]
+vi = "WHO khuyến nghị phụ nữ có thai tiêm vắc xin cúm mỗi năm. Ở Việt Nam, vắc xin cúm chỉ nằm trong danh mục tiêm chống dịch, không thuộc tiêm chủng mở rộng, nên thường phải tiêm dịch vụ."
+en = "WHO recommends yearly flu vaccine for pregnant women. In Vietnam, flu vaccine is only on the epidemic-response list, not in the national programme, so you usually have to pay for it."
+ja = "WHOは妊婦に毎年のインフルエンザワクチンを勧めています。ベトナムでは流行対策用のリストにあるだけで国の定期接種には含まれず、通常は自費です。"
+
+[[t]]
+vi = "Mỗi mùa cúm"
+en = "Every flu season"
+ja = "インフルエンザの季節ごと"
+
+[[t]]
+vi = "Ăn thêm năng lượng và chất đạm theo từng quý thai kỳ"
+en = "Add energy and protein in each trimester"
+ja = "妊娠の時期に応じてエネルギーとたんぱく質を増やす"
+
+[[t]]
+vi = "Theo nhu cầu khuyến nghị của Bộ Y tế (2016), phụ nữ có thai cần thêm khoảng 50 kcal/ngày ở 3 tháng đầu, 250 kcal ở 3 tháng giữa và 450 kcal ở 3 tháng cuối; chất đạm thêm 1 g, 10 g và 31 g mỗi ngày. Ăn đủ, cân đối và đa dạng các loại thực phẩm."
+en = "The Ministry of Health's recommended intakes (2016) add about 50 kcal/day in the first trimester, 250 kcal in the second and 450 kcal in the third; protein goes up by 1 g, 10 g and 31 g a day. Eat enough, balanced and varied food."
+ja = "保健省の推奨量（2016年）では、妊婦は1日あたり初期に約50 kcal、中期に250 kcal、後期に450 kcalを加えます。たんぱく質は1 g、10 g、31 gを加えます。いろいろな食品を十分にバランスよく食べましょう。"
+
+[[t]]
+vi = "Hằng ngày trong thai kỳ"
+en = "Every day of pregnancy"
+ja = "妊娠中は毎日"
+
+[[t]]
+vi = "Bổ sung sắt và axit folic theo hướng dẫn"
+en = "Take iron and folic acid as directed"
+ja = "指導に従って鉄と葉酸を補う"
+
+[[t]]
+vi = "Lời khuyên số 5 của Bộ Y tế (2024): phụ nữ có thai và cho con bú ăn uống hợp lý, bổ sung sắt và axit folic hoặc đa vi chất theo hướng dẫn của nhân viên y tế. Đừng tự mua liều cao."
+en = "Advice no. 5 of the Ministry of Health (2024): pregnant and breastfeeding women should eat well and take iron and folic acid or multiple micronutrients as directed by health workers. Do not buy high doses on your own."
+ja = "保健省の助言5（2024年）：妊娠中と授乳中の女性は適切に食べ、医療従事者の指導に従って鉄と葉酸、または複合微量栄養素を補います。自己判断で高用量を買わないでください。"
+
+[[t]]
+vi = "Hằng ngày, theo chỉ dẫn"
+en = "Every day, as directed"
+ja = "毎日、指示に従う"
+
+[[t]]
+vi = "Vận động vừa sức ít nhất 150 phút mỗi tuần"
+en = "Be moderately active for at least 150 minutes a week"
+ja = "週150分以上、無理のない運動をする"
+
+[[t]]
+vi = "WHO khuyến nghị phụ nữ có thai và sau sinh, nếu không có chống chỉ định, vận động cường độ vừa (đi bộ nhanh, bơi) ít nhất 150 phút mỗi tuần, kết hợp bài tập tăng sức cơ. Hỏi bác sĩ nếu thai kỳ có nguy cơ."
+en = "WHO recommends that women who are pregnant or have given birth, if nothing rules it out, do moderate activity (brisk walking, swimming) for at least 150 minutes a week, with muscle-strengthening exercise. Ask your doctor if the pregnancy is at risk."
+ja = "WHOは、禁忌がなければ妊娠中と産後の女性に、中等度の運動（速歩、水泳）を週150分以上と筋力トレーニングを勧めています。リスクのある妊娠では医師に相談しましょう。"
+
+[[t]]
+vi = "Hằng tuần"
+en = "Every week"
+ja = "毎週"
+
+[[t]]
+vi = "Để ý tâm trạng trong và sau thai kỳ"
+en = "Watch your mood during and after pregnancy"
+ja = "妊娠中と産後の気分に気を配る"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm và lo âu cho cả người đang mang thai và sau sinh; Việt Nam chưa có quy định riêng mà chúng tôi tìm được. Nếu buồn chán, lo lắng kéo dài, hãy nói với bác sĩ."
+en = "USPSTF (United States) recommends screening for depression and anxiety, including in pregnancy and after birth; we found no separate rule in Vietnam. If sadness or worry lasts, tell your doctor."
+ja = "USPSTF（米国）は、妊娠中と産後を含めてうつと不安のスクリーニングを勧めています。ベトナム独自の規定は見つかりませんでした。気分の落ち込みや不安が続くときは医師に話しましょう。"
+
+[[t]]
+vi = "Trong thai kỳ và sau sinh"
+en = "During pregnancy and after birth"
+ja = "妊娠中と産後"
+
+[[t]]
+vi = "Sơ sinh và nhũ nhi"
+en = "Newborns and infants"
+ja = "新生児・乳児"
+
+[[t]]
+vi = "0–1 tuổi"
+en = "0–1 year"
+ja = "0～1歳"
+
+[[t]]
+vi = "Năm đầu đời là năm tiêm chủng dày nhất và là lúc sữa mẹ quan trọng nhất. Sàng lọc sơ sinh và khám định kỳ giúp phát hiện sớm bệnh bẩm sinh khi còn chữa được."
+en = "The first year has the most vaccines and is when breast milk matters most. Newborn screening and regular checks find birth conditions early, while they can still be treated."
+ja = "生後1年目は予防接種が最も多く、母乳が最も大切な時期です。新生児スクリーニングと定期健診で、治療できるうちに先天性疾患を見つけられます。"
+
+[[t]]
+vi = "Tiêm viêm gan B trong 24 giờ đầu và BCG trong tháng đầu"
+en = "Hepatitis B vaccine in the first 24 hours and BCG in the first month"
+ja = "24時間以内にB型肝炎、1か月以内にBCGを接種する"
+
+[[t]]
+vi = "Mũi viêm gan B sơ sinh tiêm trong vòng 24 giờ sau sinh; cơ sở có phòng sinh phải tiêm mũi này. Vắc xin lao (BCG) tiêm trong vòng 1 tháng sau sinh, nếu lỡ thì tiêm bù trước 12 tháng."
+en = "The birth dose of hepatitis B is given within 24 hours of birth; places with a delivery room must give it. Tuberculosis vaccine (BCG) is given within 1 month of birth, or caught up before 12 months."
+ja = "出生時のB型肝炎ワクチンは24時間以内に接種し、分娩室のある施設には接種の義務があります。結核ワクチン（BCG）は生後1か月以内に、逃した場合は12か月までに接種します。"
+
+[[t]]
+vi = "Trong 24 giờ và trong tháng đầu"
+en = "Within 24 hours and in the first month"
+ja = "24時間以内と生後1か月以内"
+
+[[t]]
+vi = "Tiêm đủ 3 mũi vắc xin phối hợp lúc 2, 3, 4 tháng"
+en = "All 3 doses of the combined vaccine at 2, 3 and 4 months"
+ja = "2、3、4か月に混合ワクチンを3回接種する"
+
+[[t]]
+vi = "Vắc xin phối hợp phòng bạch hầu, ho gà, uốn ván, viêm gan B và Hib tiêm 3 mũi bắt đầu từ 2 tháng, các mũi cách nhau ít nhất 1 tháng; cùng lịch có vắc xin bại liệt uống. Vắc xin bại liệt tiêm (IPV) lúc 5 và 9 tháng."
+en = "The combined vaccine against diphtheria, whooping cough, tetanus, hepatitis B and Hib is given in 3 doses from 2 months, at least 1 month apart, along with oral polio vaccine. Injected polio vaccine (IPV) is given at 5 and 9 months."
+ja = "ジフテリア、百日せき、破傷風、B型肝炎、Hibの混合ワクチンを、2か月から1か月以上あけて3回接種します。同じ日程で経口ポリオワクチンも受けます。注射のポリオワクチン（IPV）は5か月と9か月です。"
+
+[[t]]
+vi = "2, 3, 4 tháng; IPV lúc 5 và 9 tháng"
+en = "2, 3, 4 months; IPV at 5 and 9 months"
+ja = "2、3、4か月、IPVは5か月と9か月"
+
+[[t]]
+vi = "Uống vắc xin Rota và tiêm phế cầu nếu địa phương đã triển khai"
+en = "Rotavirus and pneumococcal vaccines where they are available"
+ja = "実施地域ではロタと肺炎球菌のワクチンを受ける"
+
+[[t]]
+vi = "Vắc xin Rota (phòng tiêu chảy) uống liều 1 lúc 2 tháng, liều 2 cách ít nhất 1 tháng và phải xong trước 6 tháng tuổi. Phế cầu tiêm mũi 1 lúc 2 tháng, mũi 2 cách ít nhất 2 tháng; vắc xin phế cầu đang được mở rộng dần theo tỉnh (10 tỉnh trong nửa đầu năm 2026), hãy hỏi trạm y tế."
+en = "Rotavirus vaccine (against diarrhoea) is given by mouth: dose 1 at 2 months, dose 2 at least 1 month later, finished before 6 months of age. Pneumococcal vaccine: dose 1 at 2 months, dose 2 at least 2 months later. It is being extended province by province (10 provinces in the first half of 2026); ask the commune health station."
+ja = "ロタウイルスワクチン（下痢の予防）は飲むワクチンで、1回目は2か月、2回目は1か月以上あけ、生後6か月までに終えます。肺炎球菌は1回目が2か月、2回目は2か月以上あけます。肺炎球菌ワクチンは省ごとに広げている段階で（2026年上半期は10省）、地域の保健所に確認しましょう。"
+
+[[t]]
+vi = "Từ 2 tháng tuổi"
+en = "From 2 months"
+ja = "生後2か月から"
+
+[[t]]
+vi = "Tiêm sởi lúc 9 tháng"
+en = "Measles vaccine at 9 months"
+ja = "9か月で麻しんワクチンを受ける"
+
+[[t]]
+vi = "Mũi sởi đơn tiêm lúc 9 tháng tuổi trong chương trình tiêm chủng mở rộng; mũi sởi – rubella nhắc lại lúc 18 tháng."
+en = "A single measles vaccine is given at 9 months in the national programme; measles–rubella follows at 18 months."
+ja = "国の計画では9か月に麻しん単独ワクチン、18か月に麻しん・風しんワクチンを接種します。"
+
+[[t]]
+vi = "9 tháng"
+en = "9 months"
+ja = "9か月"
+
+[[t]]
+vi = "Làm sàng lọc sơ sinh"
+en = "Have newborn screening done"
+ja = "新生児スクリーニングを受ける"
+
+[[t]]
+vi = "Danh mục sàng lọc sơ sinh của Bộ Y tế (hiệu lực 01/07/2026) gồm nghe kém, tim bẩm sinh và các bệnh xét nghiệm bằng giọt máu gót chân như suy giáp bẩm sinh, tăng sản thượng thận bẩm sinh, thiếu men G6PD. Hỏi nơi sinh về thời điểm lấy mẫu."
+en = "The Ministry of Health's newborn screening list (in force from 1 July 2026) covers hearing loss, congenital heart disease and conditions tested with a drop of heel blood, such as congenital hypothyroidism, congenital adrenal hyperplasia and G6PD deficiency. Ask the maternity unit when the sample is taken."
+ja = "保健省の新生児スクリーニング（2026年7月1日施行）は、難聴、先天性心疾患、そして先天性甲状腺機能低下症、先天性副腎過形成、G6PD欠損症など、かかとの血液で調べる病気が対象です。採血の時期は出産施設に確認しましょう。"
+
+[[t]]
+vi = "Những ngày đầu sau sinh"
+en = "The first days after birth"
+ja = "生後数日"
+
+[[t]]
+vi = "Cho bú mẹ trong giờ đầu và bú mẹ hoàn toàn 6 tháng"
+en = "Breastfeed in the first hour, and only breast milk for 6 months"
+ja = "生後1時間以内に授乳を始め、6か月は母乳だけで育てる"
+
+[[t]]
+vi = "Lời khuyên số 6 của Bộ Y tế (2024): cho trẻ bú mẹ trong vòng một giờ đầu sau sinh, chỉ bú mẹ trong 6 tháng đầu, sau đó ăn bổ sung hợp lý và tiếp tục bú mẹ đến 24 tháng tuổi hoặc lâu hơn."
+en = "Advice no. 6 of the Ministry of Health (2024): breastfeed within one hour of birth, give only breast milk for the first 6 months, then add suitable foods and keep breastfeeding until 24 months or longer."
+ja = "保健省の助言6（2024年）：生後1時間以内に授乳を始め、最初の6か月は母乳だけを与え、その後は適切な補完食を加えて24か月以上まで授乳を続けます。"
+
+[[t]]
+vi = "Từ lúc sinh đến 6 tháng, rồi ăn dặm"
+en = "From birth to 6 months, then with solid foods"
+ja = "出生から6か月まで、その後は離乳食とともに"
+
+[[t]]
+vi = "Khám sức khỏe định kỳ cho bé"
+en = "Regular health checks for your baby"
+ja = "赤ちゃんの定期健診を受ける"
+
+[[t]]
+vi = "Theo Quyết định 1675/QĐ-BYT (2026), trẻ dưới 6 tuổi được khám định kỳ ít nhất mỗi năm một lần: dấu hiệu sinh tồn, dinh dưỡng, phát triển tâm thần – vận động, tình trạng tiêm chủng, khám toàn thân và sàng lọc nguy cơ tự kỷ."
+en = "Under Decision 1675/QĐ-BYT (2026), children under 6 have a check at least once a year: vital signs, nutrition, mental and motor development, vaccines, a full examination and screening for autism risk."
+ja = "決定1675/QĐ-BYT（2026年）により、6歳未満の子どもは年1回以上の健診を受けます。内容はバイタルサイン、栄養、精神・運動発達、予防接種の状況、全身の診察、自閉症リスクのスクリーニングです。"
+
+[[t]]
+vi = "Ít nhất mỗi năm một lần"
+en = "At least once a year"
+ja = "年1回以上"
+
+[[t]]
+vi = "Cho bé chơi trên sàn và nằm sấp mỗi ngày"
+en = "Floor play and tummy time every day"
+ja = "毎日、床遊びとうつぶせの時間をとる"
+
+[[t]]
+vi = "WHO và cẩm nang của Bộ Y tế: trẻ dưới 1 tuổi nên vận động nhiều lần trong ngày, trẻ chưa bò được nằm sấp ít nhất 30 phút khi thức. Không để bé ngồi xe đẩy, ghế ăn quá 1 giờ liền; không cho xem màn hình."
+en = "WHO and the Ministry of Health handbook: babies under 1 should move several times a day, and those not yet crawling should have at least 30 minutes of tummy time while awake. No more than 1 hour at a time in a pushchair or high chair; no screens."
+ja = "WHOと保健省の手引き：1歳未満は1日に何度も体を動かし、はいはい前の子は起きている間に30分以上うつぶせになります。ベビーカーや食事椅子に続けて座らせるのは1時間まで、画面は見せません。"
+
+[[t]]
+vi = "Hằng ngày"
+en = "Every day"
+ja = "毎日"
+
+[[t]]
+vi = "Cho bé ngủ đủ giấc"
+en = "Let your baby sleep enough"
+ja = "赤ちゃんを十分に眠らせる"
+
+[[t]]
+vi = "Theo WHO, trẻ 0–3 tháng cần 14–17 giờ và trẻ 4–11 tháng cần 12–16 giờ ngủ mỗi ngày, kể cả giấc ngủ ngắn ban ngày."
+en = "According to WHO, babies aged 0–3 months need 14–17 hours and 4–11 months 12–16 hours of sleep a day, naps included."
+ja = "WHOによれば、昼寝を含めて0～3か月は14～17時間、4～11か月は12～16時間の睡眠が必要です。"
+
+[[t]]
+vi = "Mỗi 24 giờ"
+en = "Every 24 hours"
+ja = "24時間ごと"
+
+[[t]]
+vi = "Trẻ nhỏ"
+en = "Young children"
+ja = "幼児"
+
+[[t]]
+vi = "1–5 tuổi"
+en = "1–5 years"
+ja = "1～5歳"
+
+[[t]]
+vi = "Trẻ 1–5 tuổi hoàn tất các mũi tiêm cơ bản và hình thành thói quen ăn, ngủ, chơi. Vận động nhiều, ít màn hình và khám định kỳ mỗi năm giúp trẻ lớn khỏe."
+en = "Children aged 1–5 finish their basic vaccines and form habits of eating, sleeping and playing. Plenty of movement, little screen time and a check every year help them grow strong."
+ja = "1～5歳は基本の予防接種を終え、食事、睡眠、遊びの習慣ができる時期です。よく動き、画面を減らし、毎年健診を受けることが健やかな成長につながります。"
+
+[[t]]
+vi = "Tiêm viêm não Nhật Bản từ 1 tuổi"
+en = "Japanese encephalitis vaccine from age 1"
+ja = "1歳から日本脳炎ワクチンを受ける"
+
+[[t]]
+vi = "Viêm não Nhật Bản tiêm mũi 1 lúc 1 tuổi, mũi 2 cách 1–2 tuần, mũi 3 cách mũi 1 một năm."
+en = "Japanese encephalitis: dose 1 at age 1, dose 2 after 1–2 weeks, dose 3 one year after dose 1."
+ja = "日本脳炎ワクチンは1回目を1歳、2回目を1～2週間後、3回目を1回目の一年後に接種します。"
+
+[[t]]
+vi = "12 tháng, rồi nhắc theo lịch"
+en = "12 months, then as scheduled"
+ja = "12か月、その後は予定どおり"
+
+[[t]]
+vi = "Tiêm nhắc sởi – rubella và bạch hầu – ho gà – uốn ván lúc 18 tháng"
+en = "Measles–rubella and diphtheria–whooping cough–tetanus boosters at 18 months"
+ja = "18か月に麻しん・風しんと三種混合の追加接種を受ける"
+
+[[t]]
+vi = "Lúc 18 tháng, trẻ tiêm vắc xin sởi – rubella và mũi nhắc bạch hầu – ho gà – uốn ván. Kiểm tra sổ tiêm để tiêm bù mũi còn thiếu."
+en = "At 18 months, children get the measles–rubella vaccine and a diphtheria–whooping cough–tetanus booster. Check the vaccination record and catch up on missed doses."
+ja = "18か月に麻しん・風しんワクチンと、ジフテリア・百日せき・破傷風の追加接種を受けます。接種記録を確認し、足りない分を補いましょう。"
+
+[[t]]
+vi = "18 tháng"
+en = "18 months"
+ja = "18か月"
+
+[[t]]
+vi = "Khám định kỳ mỗi năm và khi vào trường mầm non"
+en = "A check every year and on starting nursery school"
+ja = "毎年と入園時に健診を受ける"
+
+[[t]]
+vi = "Trẻ dưới 6 tuổi được khám định kỳ ít nhất mỗi năm một lần (Quyết định 1675/QĐ-BYT). Ở trường, trẻ từ 36 tháng được đo chiều cao, cân nặng, huyết áp, mạch và thị lực đầu năm học."
+en = "Children under 6 have a check at least once a year (Decision 1675/QĐ-BYT). At nursery school, children from 36 months have height, weight, blood pressure, pulse and eyesight measured at the start of the school year."
+ja = "6歳未満は年1回以上の健診を受けます（決定1675/QĐ-BYT）。園では36か月以上の子どもについて、年度初めに身長、体重、血圧、脈拍、視力を測ります。"
+
+[[t]]
+vi = "Ít nhất mỗi năm; đầu mỗi năm học"
+en = "At least every year; start of each school year"
+ja = "年1回以上と毎年度の初め"
+
+[[t]]
+vi = "Kiểm tra mắt ít nhất một lần từ 3 đến 5 tuổi"
+en = "Have eyes checked at least once between 3 and 5"
+ja = "3～5歳の間に一度は目の検査を受ける"
+
+[[t]]
+vi = "Việt Nam đo thị lực ở trường từ 36 tháng. USPSTF (Hoa Kỳ) khuyến nghị kiểm tra thị lực ít nhất một lần cho trẻ 3–5 tuổi."
+en = "In Vietnam, eyesight is measured at nursery school from 36 months. USPSTF (United States) recommends vision screening at least once at ages 3–5."
+ja = "ベトナムでは36か月から園で視力を測ります。USPSTF（米国）は3～5歳に少なくとも一度の視力スクリーニングを勧めています。"
+
+[[t]]
+vi = "Ít nhất một lần lúc 3–5 tuổi"
+en = "At least once at 3–5 years"
+ja = "3～5歳に一度以上"
+
+[[t]]
+vi = "Cho trẻ ăn đủ bữa, đủ nhóm và tiếp tục bú mẹ đến 2 tuổi"
+en = "Give enough meals from all food groups, and keep breastfeeding to age 2"
+ja = "いろいろな食品を十分に与え、2歳まで授乳を続ける"
+
+[[t]]
+vi = "Nhu cầu năng lượng khuyến nghị: trẻ 1–2 tuổi khoảng 1.000 kcal (trai) và 930 kcal (gái), trẻ 3–5 tuổi 1.320 và 1.230 kcal mỗi ngày. WHO khuyên trẻ 2–5 tuổi ăn ít nhất 250 g rau quả mỗi ngày."
+en = "Recommended energy: about 1,000 kcal (boys) and 930 kcal (girls) at ages 1–2, and 1,320 and 1,230 kcal a day at ages 3–5. WHO advises at least 250 g of vegetables and fruit a day at ages 2–5."
+ja = "推奨エネルギー量は、1～2歳で男児約1,000 kcal、女児930 kcal、3～5歳で1日1,320 kcalと1,230 kcalです。WHOは2～5歳に1日250 g以上の野菜と果物を勧めています。"
+
+[[t]]
+vi = "Hạn chế đồ ngọt, nước ngọt và đồ ăn mặn"
+en = "Limit sweets, soft drinks and salty food"
+ja = "甘い物、清涼飲料、塩辛い物を控える"
+
+[[t]]
+vi = "Bộ Y tế khuyên hạn chế thức ăn nhiều muối, nhiều đường và đồ uống có đường. WHO lưu ý trẻ em cần ít muối hơn người lớn và nên hạn chế đường tự do suốt đời."
+en = "The Ministry of Health advises limiting food high in salt or sugar and sugary drinks. WHO notes that children need less salt than adults and should limit free sugars throughout life."
+ja = "保健省は塩分や糖分の多い食品と砂糖入り飲料を控えるよう勧めています。WHOは、子どもに必要な塩分は大人より少なく、遊離糖類は生涯を通じて控えるべきだとしています。"
+
+[[t]]
+vi = "Cho trẻ chạy nhảy ít nhất 3 giờ mỗi ngày"
+en = "Let children run and play for at least 3 hours a day"
+ja = "1日3時間以上、体を動かして遊ばせる"
+
+[[t]]
+vi = "Theo WHO và cẩm nang của Bộ Y tế, trẻ 1–4 tuổi vận động ít nhất 180 phút mỗi ngày; từ 3 tuổi, trong đó có ít nhất 60 phút vận động vừa đến mạnh. Màn hình: không cho trẻ 1 tuổi xem, trẻ 2–4 tuổi không quá 1 giờ mỗi ngày."
+en = "According to WHO and the Ministry of Health handbook, children aged 1–4 should be active for at least 180 minutes a day; from age 3, at least 60 minutes of that should be moderate to vigorous. Screens: none at age 1, no more than 1 hour a day at ages 2–4."
+ja = "WHOと保健省の手引きでは、1～4歳は1日180分以上体を動かし、3歳からはそのうち60分以上を中～高強度にします。画面は1歳では見せず、2～4歳は1日1時間までです。"
+
+[[t]]
+vi = "Giữ giờ ngủ đều cho trẻ"
+en = "Keep regular sleep times"
+ja = "決まった時間に眠らせる"
+
+[[t]]
+vi = "WHO khuyến nghị trẻ 1–2 tuổi ngủ 11–14 giờ, trẻ 3–4 tuổi ngủ 10–13 giờ mỗi ngày, kể cả giấc trưa, với giờ ngủ và giờ dậy đều đặn. AASM (Hoa Kỳ) cũng đưa ra 10–13 giờ cho trẻ 3–5 tuổi."
+en = "WHO recommends 11–14 hours of sleep a day at ages 1–2 and 10–13 hours at ages 3–4, naps included, with regular bed and wake times. AASM (United States) also gives 10–13 hours at ages 3–5."
+ja = "WHOは昼寝を含めて1～2歳に11～14時間、3～4歳に10～13時間の睡眠と、規則正しい就寝・起床を勧めています。AASM（米国）も3～5歳に10～13時間としています。"
+
+[[t]]
+vi = "Chải răng cho trẻ hai lần mỗi ngày bằng kem có fluor"
+en = "Brush children's teeth twice a day with fluoride toothpaste"
+ja = "フッ素入り歯みがきで1日二回歯をみがく"
+
+[[t]]
+vi = "WHO khuyến khích chải răng hai lần mỗi ngày với kem đánh răng có fluor (1.000–1.500 ppm) và ăn ít đường tự do để phòng sâu răng. Răng miệng cũng được khám trong lần khám định kỳ cho trẻ dưới 6 tuổi."
+en = "WHO encourages brushing twice a day with fluoride toothpaste (1,000–1,500 ppm) and eating little free sugar to prevent tooth decay. Teeth and mouth are also checked at the regular visits for children under 6."
+ja = "WHOはむし歯予防のため、フッ素入り歯みがき（1,000～1,500 ppm）で1日二回みがき、遊離糖類を控えることを勧めています。6歳未満の定期健診でも口の中を診ます。"
+
+[[t]]
+vi = "Sáng và tối"
+en = "Morning and evening"
+ja = "朝と夜"
+
+[[t]]
+vi = "Không cho trẻ ngồi cùng hàng ghế với tài xế ô tô"
+en = "Do not let a child sit in the same row as the driver"
+ja = "子どもを運転手と同じ列に座らせない"
+
+[[t]]
+vi = "Từ 01/01/2026, Luật Trật tự, an toàn giao thông đường bộ yêu cầu trẻ dưới 10 tuổi và cao dưới 1,35 m không ngồi cùng hàng ghế với người lái (trừ xe chỉ có một hàng ghế) và phải dùng thiết bị an toàn phù hợp."
+en = "From 1 January 2026, the Law on Road Traffic Order and Safety requires that children under 10 and shorter than 1.35 m do not sit in the same row as the driver (unless the car has only one row) and that a suitable safety device is used."
+ja = "2026年1月1日から道路交通秩序安全法により、10歳未満で身長1.35 m未満の子どもは運転手と同じ列に座れず（座席が一列だけの車を除く）、適切な安全装置の使用が必要です。"
+
+[[t]]
+vi = "Mỗi lần đi ô tô"
+en = "Every car trip"
+ja = "車に乗るたびに"
+
+[[t]]
+vi = "Tuổi tiểu học"
+en = "Primary school age"
+ja = "小学生"
+
+[[t]]
+vi = "6–11 tuổi"
+en = "6–11 years"
+ja = "6～11歳"
+
+[[t]]
+vi = "Ở tuổi đi học, mắt, răng, cân nặng và thói quen vận động cần được theo dõi mỗi năm. Đây cũng là lúc tiêm nhắc và, với bé gái, chuẩn bị tiêm phòng HPV."
+en = "At school age, eyes, teeth, weight and activity habits need watching every year. It is also the time for booster vaccines and, for girls, for getting ready for HPV vaccine."
+ja = "学齢期は、目、歯、体重、運動習慣を毎年見守る必要があります。追加接種の時期でもあり、女の子はHPVワクチンの準備も始めます。"
+
+[[t]]
+vi = "Tiêm nhắc bạch hầu – uốn ván lúc 7 tuổi"
+en = "Diphtheria–tetanus booster at age 7"
+ja = "7歳でジフテリア・破傷風の追加接種を受ける"
+
+[[t]]
+vi = "Lịch tiêm chủng mở rộng có mũi nhắc bạch hầu – uốn ván giảm liều lúc 7 tuổi."
+en = "The national programme has a reduced-dose diphtheria–tetanus booster at age 7."
+ja = "国の計画では7歳に、減量したジフテリア・破傷風の追加接種があります。"
+
+[[t]]
+vi = "7 tuổi"
+en = "7 years"
+ja = "7歳"
+
+[[t]]
+vi = "Theo dõi lịch tiêm HPV cho bé gái"
+en = "Follow the HPV vaccine schedule for girls"
+ja = "女の子のHPVワクチンの日程を確認する"
+
+[[t]]
+vi = "Từ 01/07/2026, bệnh do HPV nằm trong danh mục tiêm chủng bắt buộc. Kế hoạch của Bộ Y tế thí điểm tiêm miễn phí cho bé gái 11 tuổi tại Tuyên Quang, Quảng Ngãi, Đắk Lắk và Trà Vinh (nay là Vĩnh Long) giai đoạn 2026–2028; độ tuổi và số mũi toàn quốc đang chờ hướng dẫn. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, 1 hoặc 2 liều."
+en = "From 1 July 2026, disease caused by HPV is on the compulsory vaccination list. The Ministry of Health plans a free pilot for girls aged 11 in Tuyen Quang, Quang Ngai, Dak Lak and Tra Vinh (now Vinh Long) in 2026–2028; the nationwide age and number of doses await guidance. WHO recommends vaccinating girls aged 9–14 with 1 or 2 doses."
+ja = "2026年7月1日から、HPVによる病気は義務接種の対象に入りました。保健省は2026～2028年に、トゥエンクアン、クアンガイ、ダクラク、チャビン（現ビンロン）で11歳の女子に無料接種を試行する計画です。全国での年齢と回数は指針を待っています。WHOは9～14歳の女子に1回または2回の接種を勧めています。"
+
+[[t]]
+vi = "Bé gái 11 tuổi (thí điểm); WHO: 9–14 tuổi"
+en = "Girls aged 11 (pilot); WHO: ages 9–14"
+ja = "11歳の女子（試行）、WHOは9～14歳"
+
+[[t]]
+vi = "Khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+en = "A health check every year (free, being phased in)"
+ja = "毎年健診を受ける（無料化を段階的に実施）"
+
+[[t]]
+vi = "Theo Luật Phòng bệnh và hướng dẫn của Bộ Y tế (2026), người từ 6 đến dưới 18 tuổi được khám lâm sàng đầy đủ các chuyên khoa ít nhất mỗi năm một lần; xét nghiệm chỉ làm khi bác sĩ chỉ định. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+en = "Under the Law on Disease Prevention and Ministry of Health guidance (2026), people from 6 to under 18 have a full clinical examination at least once a year; tests are done only when the doctor orders them. Free checks are being phased in by priority group; ask your commune health station."
+ja = "疾病予防法と保健省の指針（2026年）により、6歳以上18歳未満は年1回以上、全診療科の診察を受けます。検査は医師が指示した場合のみです。無料健診は優先グループから段階的に始まるため、地域の保健所に確認しましょう。"
+
+[[t]]
+vi = "Đo thị lực đầu năm học và khám mắt khi nhìn kém"
+en = "Eyesight test at the start of the year, and an eye exam if sight is poor"
+ja = "年度初めに視力を測り、見えにくければ眼科を受診する"
+
+[[t]]
+vi = "Trường học đo chiều cao, cân nặng, huyết áp, mạch, thị lực đầu năm và theo dõi giảm thị lực, cong vẹo cột sống, bệnh răng miệng. Học viện Nhãn khoa Hoa Kỳ (AAO) khuyên kiểm tra thị lực trẻ đi học khoảng 1–2 năm một lần."
+en = "Schools measure height, weight, blood pressure, pulse and eyesight at the start of the year and watch for falling eyesight, spine curvature and dental disease. The American Academy of Ophthalmology (AAO) advises checking schoolchildren's vision about every 1–2 years."
+ja = "学校は年度初めに身長、体重、血圧、脈拍、視力を測り、視力低下、背骨の曲がり、歯の病気を見守ります。米国眼科学会（AAO）は学齢期に約1～2年ごとの視力検査を勧めています。"
+
+[[t]]
+vi = "Đầu mỗi năm học"
+en = "Start of each school year"
+ja = "毎年度の初め"
+
+[[t]]
+vi = "Ăn đủ ba bữa, có bữa sáng, nhiều rau quả"
+en = "Three full meals, breakfast included, with plenty of vegetables and fruit"
+ja = "朝食を含む三食と、たっぷりの野菜と果物"
+
+[[t]]
+vi = "Nhu cầu năng lượng (hoạt động vừa) của trẻ 6–7 tuổi là 1.570 kcal (trai) và 1.460 kcal (gái), trẻ 10–11 tuổi là 2.150 và 1.980 kcal. WHO khuyên trẻ 6–9 tuổi ăn ít nhất 350 g rau quả mỗi ngày, từ 10 tuổi ít nhất 400 g."
+en = "Energy needs (moderate activity) are 1,570 kcal (boys) and 1,460 kcal (girls) at ages 6–7, and 2,150 and 1,980 kcal at ages 10–11. WHO advises at least 350 g of vegetables and fruit a day at ages 6–9 and at least 400 g from age 10."
+ja = "必要エネルギー量（中等度の活動）は、6～7歳で男児1,570 kcal、女児1,460 kcal、10～11歳で2,150 kcalと1,980 kcalです。WHOは野菜と果物を6～9歳に1日350 g以上、10歳からは400 g以上勧めています。"
+
+[[t]]
+vi = "Hạn chế nước ngọt, đồ chiên rán và thức ăn nhanh"
+en = "Limit soft drinks, fried food and fast food"
+ja = "清涼飲料、揚げ物、ファストフードを控える"
+
+[[t]]
+vi = "Lời khuyên số 7 của Bộ Y tế: hạn chế đồ chiên rán, thức ăn nhanh nhiều dầu mỡ, thức ăn nhiều muối, nhiều đường, đồ uống có đường. Đường tự do nên dưới 10% năng lượng, tốt hơn dưới 5%."
+en = "Advice no. 7 of the Ministry of Health: limit fried food, fatty fast food, food high in salt or sugar, and sugary drinks. Free sugars should be under 10% of energy, better still under 5%."
+ja = "保健省の助言7：揚げ物、脂っこいファストフード、塩分や糖分の多い食品、砂糖入り飲料を控えます。遊離糖類はエネルギーの10％未満、できれば5％未満にします。"
+
+[[t]]
+vi = "Vận động ít nhất 60 phút mỗi ngày"
+en = "Be active for at least 60 minutes a day"
+ja = "1日60分以上体を動かす"
+
+[[t]]
+vi = "WHO và Bộ Y tế: trẻ 5–17 tuổi vận động vừa đến mạnh trung bình ít nhất 60 phút mỗi ngày; ít nhất 3 ngày mỗi tuần có hoạt động mạnh và bài tập cho cơ, xương. Hạn chế thời gian ngồi xem màn hình để giải trí."
+en = "WHO and the Ministry of Health: ages 5–17 should average at least 60 minutes of moderate to vigorous activity a day, with vigorous activity and exercise for muscles and bones on at least 3 days a week. Limit time sitting at a screen for fun."
+ja = "WHOと保健省：5～17歳は1日平均60分以上の中～高強度の運動をし、週3日以上は強い運動と筋肉・骨を鍛える運動を行います。娯楽で画面の前に座る時間を減らしましょう。"
+
+[[t]]
+vi = "Hằng ngày; 3 ngày/tuần tập cơ, xương"
+en = "Every day; muscle and bone exercise 3 days/week"
+ja = "毎日、筋肉と骨の運動は週3日"
+
+[[t]]
+vi = "Ngủ 9–12 giờ mỗi đêm"
+en = "Sleep 9–12 hours a night"
+ja = "毎晩9～12時間眠る"
+
+[[t]]
+vi = "Theo AASM (Hoa Kỳ), trẻ 6–12 tuổi nên ngủ 9–12 giờ mỗi 24 giờ; Việt Nam chưa có khuyến nghị riêng mà chúng tôi tìm được."
+en = "According to AASM (United States), ages 6–12 should sleep 9–12 hours in 24 hours; we found no separate recommendation in Vietnam."
+ja = "AASM（米国）によれば、6～12歳は24時間あたり9～12時間の睡眠が必要です。ベトナム独自の推奨は見つかりませんでした。"
+
+[[t]]
+vi = "Mỗi đêm"
+en = "Every night"
+ja = "毎晩"
+
+[[t]]
+vi = "Chải răng hai lần mỗi ngày"
+en = "Brush teeth twice a day"
+ja = "1日二回歯をみがく"
+
+[[t]]
+vi = "WHO khuyến khích chải răng hai lần mỗi ngày bằng kem có fluor; khi đi xe máy, xe đạp nên dùng đồ bảo hộ để tránh chấn thương mặt và răng."
+en = "WHO encourages brushing twice a day with fluoride toothpaste; wear protective gear on motorbikes and bicycles to avoid injury to the face and teeth."
+ja = "WHOはフッ素入り歯みがきで1日二回みがくことを勧めています。バイクや自転車では保護具を着け、顔と歯のけがを防ぎましょう。"
+
+[[t]]
+vi = "Cho trẻ ngồi hàng ghế sau với thiết bị an toàn trên ô tô"
+en = "In a car, children sit in the back row with a safety device"
+ja = "車では後部座席に安全装置をつけて座らせる"
+
+[[t]]
+vi = "Trẻ dưới 10 tuổi và cao dưới 1,35 m không được ngồi cùng hàng ghế với tài xế và phải dùng thiết bị an toàn phù hợp (áp dụng từ 01/01/2026)."
+en = "Children under 10 and shorter than 1.35 m may not sit in the same row as the driver and must use a suitable safety device (from 1 January 2026)."
+ja = "10歳未満で身長1.35 m未満の子どもは運転手と同じ列に座れず、適切な安全装置が必要です（2026年1月1日から）。"
+
+[[t]]
+vi = "Mỗi lần đi ô tô, đến khi đủ 10 tuổi hoặc cao từ 1,35 m"
+en = "Every car trip, until age 10 or a height of 1.35 m"
+ja = "10歳になるか身長1.35 mに達するまで、車に乗るたびに"
+
+[[t]]
+vi = "Vị thành niên"
+en = "Teenagers"
+ja = "思春期"
+
+[[t]]
+vi = "12–18 tuổi"
+en = "12–18 years"
+ja = "12～18歳"
+
+[[t]]
+vi = "Tuổi dậy thì cần nhiều năng lượng và chất đạm nhất đời người, đồng thời dễ thiếu ngủ và ít vận động. Thói quen ăn, ngủ, không thuốc lá và rượu bia hình thành lúc này theo bạn cả đời."
+en = "Puberty needs the most energy and protein of any age, yet teenagers often sleep too little and move too little. Habits of eating, sleeping and staying away from tobacco and alcohol formed now last a lifetime."
+ja = "思春期は一生で最も多くのエネルギーとたんぱく質が必要な一方、睡眠と運動が不足しがちです。この時期に身につく食事と睡眠の習慣、たばことお酒を避ける習慣は一生続きます。"
+
+[[t]]
+vi = "Tiêm phòng HPV nếu chưa tiêm"
+en = "Have HPV vaccine if you have not"
+ja = "未接種ならHPVワクチンを受ける"
+
+[[t]]
+vi = "HPV là nguyên nhân chính của ung thư cổ tử cung. WHO khuyến nghị tiêm cho bé gái 9–14 tuổi, trước khi có quan hệ tình dục. Chương trình miễn phí của Việt Nam đang thí điểm cho bé gái 11 tuổi; ngoài phạm vi đó, hãy hỏi cơ sở tiêm chủng."
+en = "HPV is the main cause of cervical cancer. WHO recommends vaccinating girls aged 9–14, before they are sexually active. Vietnam's free programme is a pilot for girls aged 11; outside it, ask a vaccination centre."
+ja = "HPVは子宮頸がんの主な原因です。WHOは性交渉を経験する前の9～14歳の女子への接種を勧めています。ベトナムの無料接種は11歳の女子への試行段階で、それ以外は接種施設に相談しましょう。"
+
+[[t]]
+vi = "Càng sớm càng tốt, lý tưởng trước 15 tuổi"
+en = "As early as possible, ideally before 15"
+ja = "できるだけ早く、理想は15歳まで"
+
+[[t]]
+vi = "Khám sức khỏe định kỳ mỗi năm"
+en = "A health check every year"
+ja = "毎年健診を受ける"
+
+[[t]]
+vi = "Từ 6 đến dưới 18 tuổi: khám lâm sàng các chuyên khoa ít nhất mỗi năm một lần, miễn phí theo Luật Phòng bệnh; từ 18 tuổi chuyển sang gói khám người lớn có xét nghiệm máu, nước tiểu và X-quang ngực. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+en = "From 6 to under 18: a clinical examination in all specialties at least once a year, free under the Law on Disease Prevention; from 18 you move to the adult package with blood tests, urine tests and a chest X-ray. Free checks are being phased in by priority group; ask your commune health station."
+ja = "6歳以上18歳未満は年1回以上、各科の診察を疾病予防法により無料で受けます。18歳からは血液検査、尿検査、胸部X線を含む成人の健診に移ります。無料健診は優先グループから段階的に始まるため、地域の保健所に確認しましょう。"
+
+[[t]]
+vi = "Theo dõi cân nặng, chiều cao và chỉ số BMI ở trường"
+en = "Track weight, height and BMI at school"
+ja = "学校で体重、身長、BMIを見守る"
+
+[[t]]
+vi = "Quy định y tế trường học: đo chiều cao, cân nặng, huyết áp, thị lực đầu năm học và tính BMI ít nhất 2 lần mỗi năm học. Chiến lược quốc gia đặt mục tiêu giữ tỉ lệ thừa cân, béo phì ở tuổi 5–18 dưới 19%."
+en = "School health rules: height, weight, blood pressure and eyesight at the start of the year, and BMI at least 2 times a school year. The national strategy aims to keep overweight and obesity at ages 5–18 below 19%."
+ja = "学校保健の規定では、年度初めに身長、体重、血圧、視力を測り、BMIを年度内に2回以上計算します。国家戦略は5～18歳の過体重・肥満を19％未満に抑えることを目標にしています。"
+
+[[t]]
+vi = "Ít nhất 2 lần mỗi năm học"
+en = "At least 2 times a school year"
+ja = "年度内に2回以上"
+
+[[t]]
+vi = "Ăn đủ năng lượng và chất đạm cho tuổi dậy thì"
+en = "Eat enough energy and protein for puberty"
+ja = "思春期に必要なエネルギーとたんぱく質をとる"
+
+[[t]]
+vi = "Nhu cầu ở mức hoạt động vừa: nam 12–14 tuổi 2.500 kcal, 15–19 tuổi 2.820 kcal; nữ 2.310 và 2.380 kcal. Chất đạm: nam 65 g và 74 g, nữ 60 g và 63 g mỗi ngày. Đừng bỏ bữa sáng."
+en = "Needs at moderate activity: males 2,500 kcal at 12–14 and 2,820 kcal at 15–19; females 2,310 and 2,380 kcal. Protein: males 65 g and 74 g, females 60 g and 63 g a day. Do not skip breakfast."
+ja = "中等度の活動での必要量は、男子が12～14歳2,500 kcal、15～19歳2,820 kcal、女子が2,310 kcalと2,380 kcalです。たんぱく質は1日あたり男子65 gと74 g、女子60 gと63 g。朝食を抜かないようにしましょう。"
+
+[[t]]
+vi = "Giữ muối dưới 5 g và hạn chế đồ uống có đường"
+en = "Keep salt under 5 g and limit sugary drinks"
+ja = "食塩は5 g未満、砂糖入り飲料は控えめに"
+
+[[t]]
+vi = "Bộ Y tế khuyến nghị người lớn ăn không quá 5 g muối mỗi ngày (tính cả nước mắm, bột nêm) và đường tự do dưới 10% năng lượng. Chiến lược quốc gia muốn hạ lượng muối trung bình của người 15–49 tuổi xuống dưới 7 g/ngày vào năm 2030."
+en = "The Ministry of Health advises adults to eat no more than 5 g of salt a day (fish sauce and seasoning included) and to keep free sugars under 10% of energy. The national strategy aims to bring average salt intake at ages 15–49 below 7 g/day by 2030."
+ja = "保健省は成人に、食塩を1日5 g以下（ヌクマムや調味料を含む）、遊離糖類をエネルギーの10％未満にするよう勧めています。国家戦略は15～49歳の平均食塩摂取量を2030年までに1日7 g未満にすることを目指しています。"
+
+[[t]]
+vi = "Trẻ 5–17 tuổi: trung bình ít nhất 60 phút vận động vừa đến mạnh mỗi ngày, ít nhất 3 ngày mỗi tuần có bài tập mạnh và tăng sức cơ, xương (WHO, Bộ Y tế)."
+en = "Ages 5–17: an average of at least 60 minutes of moderate to vigorous activity a day, with vigorous exercise and exercise for muscles and bones on at least 3 days a week (WHO, Ministry of Health)."
+ja = "5～17歳は1日平均60分以上の中～高強度の運動をし、週3日以上は強い運動と筋肉・骨を鍛える運動を行います（WHO、保健省）。"
+
+[[t]]
+vi = "Ngủ 8–10 giờ mỗi đêm"
+en = "Sleep 8–10 hours a night"
+ja = "毎晩8～10時間眠る"
+
+[[t]]
+vi = "AASM (Hoa Kỳ) khuyến nghị thanh thiếu niên 13–18 tuổi ngủ 8–10 giờ mỗi 24 giờ."
+en = "AASM (United States) recommends 8–10 hours of sleep in 24 hours at ages 13–18."
+ja = "AASM（米国）は13～18歳に24時間あたり8～10時間の睡眠を勧めています。"
+
+[[t]]
+vi = "Nói không với thuốc lá và đồ uống có cồn"
+en = "Say no to tobacco and alcohol"
+ja = "たばことお酒を断る"
+
+[[t]]
+vi = "Bộ Y tế khuyên hạn chế đồ uống có cồn; WHO khuyên bỏ mọi dạng thuốc lá (kể cả nhai trầu cau) vì hại cả răng miệng lẫn toàn thân."
+en = "The Ministry of Health advises limiting alcohol; WHO advises giving up every form of tobacco (betel quid included), which harms the mouth and the whole body."
+ja = "保健省は飲酒を控えるよう勧めています。WHOは、口だけでなく全身に害があるため、あらゆる形のたばこ（キンマの噛みたばこを含む）をやめるよう勧めています。"
+
+[[t]]
+vi = "Luôn luôn"
+en = "Always"
+ja = "いつも"
+
+[[t]]
+vi = "Khám mắt khi thấy nhìn bảng mờ"
+en = "Have an eye exam when the board looks blurred"
+ja = "黒板がぼやけたら眼科を受診する"
+
+[[t]]
+vi = "Trường học theo dõi giảm thị lực và cong vẹo cột sống trong năm học; AAO (Hoa Kỳ) khuyên kiểm tra thị lực khoảng 1–2 năm một lần ở tuổi đi học."
+en = "Schools watch for falling eyesight and spine curvature during the year; AAO (United States) advises vision checks about every 1–2 years at school age."
+ja = "学校は年度を通じて視力低下と背骨の曲がりを見守ります。AAO（米国）は学齢期に約1～2年ごとの視力検査を勧めています。"
+
+[[t]]
+vi = "Đầu năm học và khi có dấu hiệu"
+en = "At the start of the school year and when signs appear"
+ja = "年度初めと、兆候があるとき"
+
+[[t]]
+vi = "Thanh niên"
+en = "Young adults"
+ja = "青年期"
+
+[[t]]
+vi = "19–29 tuổi"
+en = "19–29 years"
+ja = "19～29歳"
+
+[[t]]
+vi = "Ở tuổi 20, bệnh mạn tính còn ít nhưng nguy cơ bắt đầu từ thói quen: ăn mặn, ít vận động, thức khuya, rượu bia. Từ 01/07/2026, người dân được khám sức khỏe miễn phí ít nhất mỗi năm một lần, triển khai theo nhóm ưu tiên và lộ trình – hãy hỏi trạm y tế nơi bạn ở và dùng quyền này."
+en = "In your 20s chronic disease is still rare, but risk begins with habits: salty food, little activity, late nights, alcohol. From 1 July 2026, people are entitled to a free health check at least once a year, phased in by priority group; ask your commune health station and use this right."
+ja = "20代は慢性疾患がまだ少ないものの、塩辛い食事、運動不足、夜更かし、飲酒といった習慣からリスクが始まります。2026年7月1日から、年1回以上の無料健診が優先グループから段階的に始まっています。地域の保健所に確認し、この権利を使いましょう。"
+
+[[t]]
+vi = "Đi khám sức khỏe định kỳ mỗi năm (miễn phí theo lộ trình)"
+en = "Have a health check every year (free, being phased in)"
+ja = "毎年健診を受ける（無料化を段階的に実施）"
+
+[[t]]
+vi = "Luật Phòng bệnh (hiệu lực 01/07/2026) cho người dân khám định kỳ hoặc khám sàng lọc miễn phí ít nhất mỗi năm một lần, triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở. Gói cho người từ 18 tuổi gồm khám lâm sàng, công thức máu, đường huyết, urê, creatinin, men gan AST, ALT, nước tiểu và X-quang ngực. Lao động nữ được khám phụ khoa theo mẫu của Thông tư 32/2023/TT-BYT; nhóm khác hỏi nơi khám."
+en = "The Law on Disease Prevention (in force from 1 July 2026) gives people a free regular or screening check at least once a year, phased in by priority group; ask your commune health station. The package from age 18 includes a clinical examination, blood count, blood sugar, urea, creatinine, liver enzymes AST and ALT, urine tests and a chest X-ray. Female workers have a gynaecological examination on the form in Circular 32/2023/TT-BYT; others should ask at the clinic."
+ja = "疾病予防法（2026年7月1日施行）により、年1回以上の無料の定期健診またはスクリーニングが優先グループから段階的に始まっています。地域の保健所に確認しましょう。18歳以上の内容は、診察、血球検査、血糖、尿素、クレアチニン、肝酵素ASTとALT、尿検査、胸部X線です。女性労働者は通達32/2023/TT-BYTの様式で婦人科の診察を受けます。それ以外の人は受診先に確認しましょう。"
+
+[[t]]
+vi = "Đo huyết áp ít nhất mỗi năm"
+en = "Measure blood pressure at least once a year"
+ja = "年に一度は血圧を測る"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc tăng huyết áp cho mọi người từ 18 tuổi; Hà Nội đưa tăng huyết áp vào 12 nhóm bệnh sàng lọc miễn phí. Đo trong mỗi lần khám định kỳ."
+en = "USPSTF (United States) recommends screening everyone from 18 for high blood pressure; Hanoi includes it in 12 disease groups with free screening. Measure it at every regular check."
+ja = "USPSTF（米国）は18歳以上の全員に高血圧のスクリーニングを勧めています。ハノイは無料スクリーニングの12疾患群に高血圧を含めています。健診のたびに測りましょう。"
+
+[[t]]
+vi = "Mỗi lần khám định kỳ"
+en = "At every regular check"
+ja = "定期健診のたびに"
+
+[[t]]
+vi = "Tầm soát ung thư cổ tử cung từ 21 tuổi (đã có quan hệ tình dục)"
+en = "Cervical cancer screening from age 21 (once sexually active)"
+ja = "21歳から子宮頸がん検診を受ける（性交渉の経験がある人）"
+
+[[t]]
+vi = "Phác đồ dựa trên tài liệu của Bộ Y tế: phết tế bào từ 21 tuổi; xét nghiệm HPV từ 25 tuổi, âm tính thì làm lại sau 3 năm; nơi không có xét nghiệm có thể quan sát cổ tử cung với axit axetic (VIA), âm tính làm lại sau 2 năm. WHO khuyến nghị bắt đầu xét nghiệm HPV từ 30 tuổi."
+en = "Protocol based on Ministry of Health documents: cytology (Pap test) from 21; HPV test from 25, repeated after 3 years if negative; where tests are lacking, visual inspection with acetic acid (VIA), repeated after 2 years if negative. WHO recommends starting HPV tests at 30."
+ja = "保健省の資料に基づく手順：21歳から細胞診、25歳からHPV検査（陰性なら3年後に再検査）。検査ができない所では酢酸を使った視診（VIA）を行い、陰性なら2年後に再検査します。WHOは30歳からのHPV検査を勧めています。"
+
+[[t]]
+vi = "2–3 năm một lần tùy phương pháp"
+en = "Every 2–3 years depending on the method"
+ja = "方法により2～3年ごと"
+
+[[t]]
+vi = "Khám tuyến vú lâm sàng từ 25 tuổi"
+en = "Clinical breast examination from age 25"
+ja = "25歳から医師による乳腺の診察を受ける"
+
+[[t]]
+vi = "Hướng dẫn của Bộ Y tế (8/2026): phụ nữ 25–39 tuổi khám tuyến vú lâm sàng 1–3 năm một lần; người có nguy cơ cao (ví dụ gia đình có người ung thư tuyến vú): khám tuyến vú lâm sàng 6–12 tháng một lần; phụ nữ trẻ có nguy cơ cao bắt đầu sàng lọc từ 25 tuổi, mỗi năm một lần."
+en = "Ministry of Health guideline (August 2026): women aged 25–39 have a clinical breast examination every 1–3 years; those at high risk (for example with breast cancer in the family) every 6–12 months; young women at high risk start screening at 25, once a year."
+ja = "保健省の指針（2026年8月）：25～39歳の女性は1～3年ごとに医師による乳腺の診察を受けます。高リスクの人（家族に乳がんの人がいるなど）は6～12か月ごと、高リスクの若い女性は25歳から毎年スクリーニングを始めます。"
+
+[[t]]
+vi = "1–3 năm một lần"
+en = "Every 1–3 years"
+ja = "1～3年ごと"
+
+[[t]]
+vi = "Xét nghiệm viêm gan B ít nhất một lần"
+en = "Test for hepatitis B at least once"
+ja = "一度はB型肝炎の検査を受ける"
+
+[[t]]
+vi = "WHO khuyến nghị mọi người lớn được xét nghiệm HBsAg ở nơi tỉ lệ nhiễm trong dân số trên 2%. Nếu bạn chưa từng xét nghiệm hoặc không rõ đã tiêm vắc xin, hãy hỏi bác sĩ; người mang virus cần theo dõi gan định kỳ."
+en = "WHO recommends HBsAg testing for all adults where more than 2% of the population is infected. If you have never been tested or do not know whether you were vaccinated, ask your doctor; carriers need regular liver checks."
+ja = "WHOは、人口の感染率が2％を超える地域ではすべての成人にHBsAg検査を勧めています。検査を受けたことがない人や接種歴が不明な人は医師に相談しましょう。キャリアの人は定期的な肝臓の検査が必要です。"
+
+[[t]]
+vi = "Một lần, nếu chưa làm"
+en = "Once, if never done"
+ja = "未検査なら一度"
+
+[[t]]
+vi = "Xét nghiệm đường huyết nếu thừa cân và có yếu tố nguy cơ"
+en = "Test blood sugar if you are overweight with a risk factor"
+ja = "過体重でリスク要因があれば血糖を調べる"
+
+[[t]]
+vi = "Bộ Y tế (Quyết định 5481/QĐ-BYT) khuyên xét nghiệm tiểu đường ở mọi tuổi khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em bị tiểu đường, tăng huyết áp, ít vận động, buồng trứng đa nang. Bình thường thì làm lại trong 1–3 năm."
+en = "The Ministry of Health (Decision 5481/QĐ-BYT) advises diabetes testing at any age when BMI is 23 or more together with a factor such as a parent or sibling with diabetes, high blood pressure, low activity or polycystic ovaries. If normal, repeat within 1–3 years."
+ja = "保健省（決定5481/QĐ-BYT）は、BMIが23以上で、親やきょうだいの糖尿病、高血圧、運動不足、多嚢胞性卵巣などの要因が一つあれば、年齢を問わず糖尿病の検査を勧めています。正常なら1～3年以内に再検査します。"
+
+[[t]]
+vi = "Khi có nguy cơ; nhắc lại 1–3 năm"
+en = "When at risk; repeat every 1–3 years"
+ja = "リスクがあるとき、1～3年ごとに再検査"
+
+[[t]]
+vi = "Ăn nhạt, ít đường, nhiều rau quả"
+en = "Less salt, less sugar, plenty of vegetables and fruit"
+ja = "薄味、糖は控えめ、野菜と果物をたっぷり"
+
+[[t]]
+vi = "Nhu cầu năng lượng tuổi 20–29 (hoạt động vừa): nam 2.570 kcal, nữ 2.050 kcal. Giữ muối không quá 5 g/ngày, chất béo 20–25% năng lượng, đường tự do dưới 10%; WHO khuyên ít nhất 400 g rau quả mỗi ngày."
+en = "Energy needs at 20–29 (moderate activity): men 2,570 kcal, women 2,050 kcal. Keep salt to 5 g/day or less, fat at 20–25% of energy, free sugars under 10%; WHO advises at least 400 g of vegetables and fruit a day."
+ja = "20～29歳の必要エネルギー量（中等度の活動）は男性2,570 kcal、女性2,050 kcalです。食塩は1日5 g以下、脂質はエネルギーの20～25％、遊離糖類は10％未満に。WHOは野菜と果物を1日400 g以上勧めています。"
+
+[[t]]
+vi = "Vận động 150–300 phút mỗi tuần"
+en = "Be active for 150–300 minutes a week"
+ja = "週150～300分、体を動かす"
+
+[[t]]
+vi = "Cẩm nang của Bộ Y tế cho người 18–59 tuổi và WHO: 150–300 phút cường độ vừa hoặc 75–150 phút cường độ mạnh mỗi tuần. WHO khuyên thêm bài tập tăng sức cơ ít nhất 2 ngày mỗi tuần; ngồi ít lại."
+en = "The Ministry of Health handbook for ages 18–59 and WHO: 150–300 minutes of moderate or 75–150 minutes of vigorous activity a week. WHO adds muscle-strengthening exercise on at least 2 days a week; sit less."
+ja = "保健省の18～59歳向けの手引きとWHO：週に中等度の運動を150～300分、または強い運動を75～150分。WHOはさらに週2日以上の筋力トレーニングを勧めています。座る時間も減らしましょう。"
+
+[[t]]
+vi = "Ngủ ít nhất 7 giờ mỗi đêm"
+en = "Sleep at least 7 hours a night"
+ja = "毎晩7時間以上眠る"
+
+[[t]]
+vi = "Việt Nam chưa có khuyến nghị số giờ ngủ cho người lớn mà chúng tôi tìm được; theo AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ), người trưởng thành nên ngủ 7 giờ trở lên mỗi đêm một cách đều đặn."
+en = "We found no recommended hours of sleep for adults in Vietnam; according to AASM and the Sleep Research Society (United States), adults should regularly sleep 7 hours or more a night."
+ja = "ベトナムの成人向けの睡眠時間の推奨は見つかりませんでした。AASMと睡眠研究学会（米国）によれば、成人は毎晩規則的に7時間以上眠るべきです。"
+
+[[t]]
+vi = "Quan tâm sức khỏe tâm thần"
+en = "Look after your mental health"
+ja = "心の健康に気を配る"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm cho người lớn và lo âu cho người đến 64 tuổi. Hà Nội sàng lọc miễn phí trầm cảm, lo âu và rối loạn do rượu cho người từ 18 tuổi."
+en = "USPSTF (United States) recommends screening adults for depression, and for anxiety up to age 64. Hanoi offers free screening for depression, anxiety and alcohol disorders from 18."
+ja = "USPSTF（米国）は成人にうつのスクリーニングを、64歳までの人に不安のスクリーニングを勧めています。ハノイでは18歳から、うつ、不安、アルコール関連障害の無料スクリーニングがあります。"
+
+[[t]]
+vi = "Trong lần khám định kỳ, hoặc khi cần"
+en = "At the regular check, or whenever needed"
+ja = "定期健診のとき、または必要なとき"
+
+[[t]]
+vi = "Hạn chế rượu bia, không hút thuốc"
+en = "Limit alcohol and do not smoke"
+ja = "お酒を控え、たばこを吸わない"
+
+[[t]]
+vi = "Bộ Y tế khuyên hạn chế đồ uống có cồn; WHO khuyên bỏ mọi dạng thuốc lá và giảm rượu."
+en = "The Ministry of Health advises limiting alcohol; WHO advises giving up every form of tobacco and drinking less."
+ja = "保健省は飲酒を控えるよう勧め、WHOはあらゆる形のたばこをやめて飲酒を減らすよう勧めています。"
+
+[[t]]
+vi = "Tuổi trưởng thành"
+en = "Adults in their 30s"
+ja = "30代"
+
+[[t]]
+vi = "30–39 tuổi"
+en = "30–39 years"
+ja = "30～39歳"
+
+[[t]]
+vi = "Tuổi 30 thường bận công việc và con nhỏ, dễ bỏ quên sức khỏe bản thân. Đây là lúc giữ cân nặng, đo huyết áp đều và với phụ nữ, tầm soát ung thư cổ tử cung và tuyến vú định kỳ."
+en = "In your 30s, work and small children make it easy to forget your own health. Keep a healthy weight, measure blood pressure regularly and, for women, have regular cervical and breast cancer screening."
+ja = "30代は仕事と子育てで自分の健康を忘れがちです。体重を保ち、血圧を定期的に測り、女性は子宮頸がんと乳がんの検診を定期的に受けましょう。"
+
+[[t]]
+vi = "Gói khám từ 18 tuổi gồm khám lâm sàng, xét nghiệm máu, nước tiểu và X-quang ngực, ít nhất mỗi năm một lần, được quỹ bảo hiểm y tế chi trả theo lộ trình (Luật Phòng bệnh). Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+en = "The package from age 18 includes a clinical examination, blood and urine tests and a chest X-ray at least once a year, paid by health insurance as it is phased in (Law on Disease Prevention). Free checks are being phased in by priority group; ask your commune health station."
+ja = "18歳以上の健診は、診察、血液検査、尿検査、胸部X線を年1回以上行い、費用は段階的に健康保険基金が負担します（疾病予防法）。無料健診は優先グループから段階的に始まるため、地域の保健所に確認しましょう。"
+
+[[t]]
+vi = "Tầm soát ung thư cổ tử cung đều đặn"
+en = "Keep up cervical cancer screening"
+ja = "子宮頸がん検診を続ける"
+
+[[t]]
+vi = "Từ 30 tuổi có thể làm đồng thời phết tế bào và HPV; cả hai âm tính thì 3 năm sau làm lại (phác đồ dựa trên tài liệu Bộ Y tế). WHO: xét nghiệm HPV 5–10 năm một lần từ 30 tuổi. Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
+en = "From 30 you can have cytology and an HPV test together; if both are negative, repeat after 3 years (protocol based on Ministry of Health documents). WHO: HPV test every 5–10 years from 30. Hanoi screens women aged 30–49 free of charge."
+ja = "30歳からは細胞診とHPV検査を同時に受けられ、両方陰性なら3年後に再検査します（保健省の資料に基づく手順）。WHOは30歳から5～10年ごとのHPV検査を勧めています。ハノイでは30～49歳の女性の検診が無料です。"
+
+[[t]]
+vi = "3 năm một lần (phác đồ Việt Nam); WHO: xét nghiệm HPV 5–10 năm"
+en = "Every 3 years (Vietnamese protocol); WHO: HPV test every 5–10 years"
+ja = "3年ごと（ベトナムの手順）、WHOはHPV検査を5～10年ごと"
+
+[[t]]
+vi = "Khám tuyến vú lâm sàng 1–3 năm một lần"
+en = "Clinical breast examination every 1–3 years"
+ja = "1～3年ごとに医師による乳腺の診察を受ける"
+
+[[t]]
+vi = "Theo hướng dẫn của Bộ Y tế (2026) cho phụ nữ 25–39 tuổi; người có nguy cơ cao khám 6–12 tháng một lần, kèm chụp X-quang tuyến vú hoặc cộng hưởng từ nếu có điều kiện."
+en = "Ministry of Health guideline (2026) for women aged 25–39; those at high risk every 6–12 months, with mammography or MRI where available."
+ja = "25～39歳の女性に対する保健省の指針（2026年）です。高リスクの人は6～12か月ごとに診察を受け、可能ならマンモグラフィーかMRIも行います。"
+
+[[t]]
+vi = "Đo huyết áp và xét nghiệm đường huyết"
+en = "Measure blood pressure and test blood sugar"
+ja = "血圧を測り、血糖を調べる"
+
+[[t]]
+vi = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Xét nghiệm tiểu đường nếu BMI từ 23 kèm yếu tố nguy cơ; phụ nữ từng bị tiểu đường thai kỳ cần xét nghiệm ít nhất 3 năm một lần (Quyết định 5481/QĐ-BYT)."
+en = "Measure blood pressure at every visit (USPSTF recommends it for everyone from 18). Test for diabetes if BMI is 23 or more with a risk factor; women who had diabetes in pregnancy need testing at least every 3 years (Decision 5481/QĐ-BYT)."
+ja = "受診のたびに血圧を測ります（USPSTFは18歳以上の全員に推奨）。BMIが23以上でリスク要因があれば糖尿病の検査を。妊娠糖尿病になったことがある女性は、少なくとも3年ごとの検査が必要です（決定5481/QĐ-BYT）。"
+
+[[t]]
+vi = "Mỗi năm; đường huyết 1–3 năm nếu có nguy cơ"
+en = "Every year; blood sugar every 1–3 years if at risk"
+ja = "毎年、血糖はリスクがあれば1～3年ごと"
+
+[[t]]
+vi = "Theo dõi gan nếu đang mang virus viêm gan B hoặc C"
+en = "Have liver checks if you carry hepatitis B or C"
+ja = "B型・C型肝炎ウイルスを持つ人は肝臓を定期的に調べる"
+
+[[t]]
+vi = "Bộ Y tế (Quyết định 3129/QĐ-BYT) khuyên người viêm gan B, C mạn siêu âm bụng kèm xét nghiệm AFP, AFP-L3, PIVKA-II mỗi 6 tháng để phát hiện sớm ung thư gan; người đã xơ gan do virus thì mỗi 3 tháng."
+en = "The Ministry of Health (Decision 3129/QĐ-BYT) advises people with chronic hepatitis B or C to have an abdominal ultrasound with AFP, AFP-L3 and PIVKA-II tests every 6 months to find liver cancer early; every 3 months if they already have cirrhosis from the virus."
+ja = "保健省（決定3129/QĐ-BYT）は、慢性B型・C型肝炎の人に、肝がんを早く見つけるため6か月ごとの腹部超音波とAFP、AFP-L3、PIVKA-IIの検査を勧めています。ウイルス性の肝硬変がある人は3か月ごとです。"
+
+[[t]]
+vi = "Mỗi 6 tháng (xơ gan: mỗi 3 tháng)"
+en = "Every 6 months (cirrhosis: every 3 months)"
+ja = "6か月ごと（肝硬変は3か月ごと）"
+
+[[t]]
+vi = "Giữ cân nặng hợp lý, ăn đủ bữa"
+en = "Keep a healthy weight and do not skip meals"
+ja = "適正体重を保ち、食事を抜かない"
+
+[[t]]
+vi = "Nhu cầu năng lượng tuổi 30–49 (hoạt động vừa): nam 2.350 kcal, nữ 2.010 kcal. Bộ Y tế khuyên duy trì cân nặng hợp lý, ăn đủ ba bữa, không ăn quá no, không bỏ bữa."
+en = "Energy needs at 30–49 (moderate activity): men 2,350 kcal, women 2,010 kcal. The Ministry of Health advises keeping a healthy weight and eating three full meals, without overeating or skipping meals."
+ja = "30～49歳の必要エネルギー量（中等度の活動）は男性2,350 kcal、女性2,010 kcalです。保健省は、適正体重を保ち、三食をきちんと食べ、食べ過ぎも欠食もしないよう勧めています。"
+
+[[t]]
+vi = "Ăn không quá 5 g muối mỗi ngày"
+en = "Eat no more than 5 g of salt a day"
+ja = "食塩は1日5 g以下にする"
+
+[[t]]
+vi = "Tính cả muối trong nước mắm, bột canh, hạt nêm. WHO: dưới 5 g muối tương đương dưới 2 g natri mỗi ngày."
+en = "Count the salt in fish sauce, seasoning powder and stock granules. WHO: under 5 g of salt equals under 2 g of sodium a day."
+ja = "ヌクマム、粉末スープの素、顆粒だしの塩分も含めます。WHO：1日の食塩5 g未満はナトリウム2 g未満に相当します。"
+
+[[t]]
+vi = "Vận động 150–300 phút mỗi tuần và tập cơ 2 buổi"
+en = "Be active 150–300 minutes a week, with 2 muscle sessions"
+ja = "週150～300分の運動と、2回の筋力トレーニング"
+
+[[t]]
+vi = "Theo cẩm nang của Bộ Y tế và WHO cho người 18–59 tuổi. Ví dụ: 30 phút mỗi ngày trong 5 ngày là đủ 150 phút."
+en = "From the Ministry of Health handbook and WHO for ages 18–59. For example, 30 minutes a day on 5 days makes 150 minutes."
+ja = "18～59歳向けの保健省の手引きとWHOによります。たとえば1日30分を5日で150分になります。"
+
+[[t]]
+vi = "Khuyến nghị của AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ) cho người trưởng thành; Việt Nam chưa có số giờ khuyến nghị riêng mà chúng tôi tìm được."
+en = "Recommendation of AASM and the Sleep Research Society (United States) for adults; we found no separate figure in Vietnam."
+ja = "成人に対するAASMと睡眠研究学会（米国）の推奨です。ベトナム独自の時間数は見つかりませんでした。"
+
+[[t]]
+vi = "Hỏi bác sĩ khi buồn chán, lo âu kéo dài"
+en = "Talk to a doctor when sadness or anxiety lasts"
+ja = "落ち込みや不安が続くときは医師に相談する"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm và lo âu ở người lớn, kể cả sau sinh. Hà Nội có sàng lọc miễn phí cho người từ 18 tuổi."
+en = "USPSTF (United States) recommends screening adults for depression and anxiety, including after birth. Hanoi has free screening from 18."
+ja = "USPSTF（米国）は、産後を含む成人にうつと不安のスクリーニングを勧めています。ハノイでは18歳から無料で受けられます。"
+
+[[t]]
+vi = "Khi khám định kỳ hoặc khi cần"
+en = "At the regular check or whenever needed"
+ja = "定期健診のとき、または必要なとき"
+
+[[t]]
+vi = "Trung niên"
+en = "Middle age"
+ja = "中年期"
+
+[[t]]
+vi = "40–49 tuổi"
+en = "40–49 years"
+ja = "40～49歳"
+
+[[t]]
+vi = "Sau 40 tuổi, nguy cơ tiểu đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp X-quang tuyến vú, đường huyết từ 45 tuổi, khám mắt nền."
+en = "After 40, the risk of diabetes, high blood pressure, high blood lipids and some cancers rises clearly. Many screenings start now: mammography, blood sugar from 45, a baseline eye exam."
+ja = "40歳を過ぎると、糖尿病、高血圧、脂質異常、一部のがんのリスクがはっきり上がります。マンモグラフィー、45歳からの血糖検査、基準となる目の検査など、多くの検診がこの年代で始まります。"
+
+[[t]]
+vi = "Khám lâm sàng, xét nghiệm máu, nước tiểu, X-quang ngực ít nhất mỗi năm một lần theo Luật Phòng bệnh. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở."
+en = "Clinical examination, blood and urine tests and a chest X-ray at least once a year under the Law on Disease Prevention. Free checks are being phased in by priority group; ask your commune health station."
+ja = "疾病予防法により、診察、血液検査、尿検査、胸部X線を年1回以上受けます。無料健診は優先グループから段階的に始まるため、地域の保健所に確認しましょう。"
+
+[[t]]
+vi = "Khám tuyến vú mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần"
+en = "Breast examination every year and mammography every 1–2 years"
+ja = "毎年の乳腺の診察と、1～2年ごとのマンモグラフィー"
+
+[[t]]
+vi = "Hướng dẫn của Bộ Y tế (2026): từ 40 tuổi, khám tuyến vú lâm sàng mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện. USPSTF (Hoa Kỳ) khuyên chụp 2 năm một lần cho phụ nữ 40–74 tuổi."
+en = "Ministry of Health guideline (2026): from 40, a clinical breast examination every year and mammography every 1–2 years where available. USPSTF (United States) advises mammography every 2 years for women aged 40–74."
+ja = "保健省の指針（2026年）：40歳から毎年医師による乳腺の診察を受け、可能なら1～2年ごとにマンモグラフィーを受けます。USPSTF（米国）は40～74歳の女性に2年ごとのマンモグラフィーを勧めています。"
+
+[[t]]
+vi = "Khám mỗi năm; chụp 1–2 năm"
+en = "Examination every year; mammography every 1–2 years"
+ja = "診察は毎年、撮影は1～2年ごと"
+
+[[t]]
+vi = "Xét nghiệm tiểu đường cho mọi người từ 45 tuổi"
+en = "Diabetes test for everyone from 45"
+ja = "45歳から全員が糖尿病の検査を受ける"
+
+[[t]]
+vi = "Bộ Y tế (Quyết định 5481/QĐ-BYT): mọi người từ 45 tuổi nên xét nghiệm, không cần có yếu tố nguy cơ; kết quả bình thường thì làm lại trong 1–3 năm. Hà Nội sàng lọc miễn phí tiểu đường típ 2 từ 45 tuổi."
+en = "The Ministry of Health (Decision 5481/QĐ-BYT): everyone from 45 should be tested, with or without risk factors; if normal, repeat within 1–3 years. Hanoi offers free type 2 diabetes screening from 45."
+ja = "保健省（決定5481/QĐ-BYT）：45歳からはリスク要因がなくても全員が検査を受け、正常なら1～3年以内に再検査します。ハノイでは45歳から2型糖尿病の無料スクリーニングがあります。"
+
+[[t]]
+vi = "Từ 45 tuổi, 1–3 năm một lần"
+en = "From 45, every 1–3 years"
+ja = "45歳から1～3年ごと"
+
+[[t]]
+vi = "Hỏi bác sĩ về xét nghiệm mỡ máu"
+en = "Ask your doctor about a blood lipid test"
+ja = "血中脂質の検査について医師に聞く"
+
+[[t]]
+vi = "Gói khám miễn phí không có mỡ máu và Việt Nam chưa có quy định tuổi xét nghiệm mỡ máu mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên cân nhắc thuốc statin cho người 40–75 tuổi có yếu tố nguy cơ tim mạch và nguy cơ 10 năm từ 10%; việc tính nguy cơ cần đo mỡ máu."
+en = "The free package does not include blood lipids, and we found no age set for lipid tests in Vietnam. USPSTF (United States) advises considering a statin at ages 40–75 with cardiovascular risk factors and a 10-year risk of 10% or more; working out the risk needs a lipid test."
+ja = "無料健診に血中脂質は含まれず、ベトナムで検査を始める年齢の規定は見つかりませんでした。USPSTF（米国）は、心血管リスク要因があり10年リスクが10％以上の40～75歳にスタチンの検討を勧めており、リスクの計算には脂質検査が必要です。"
+
+[[t]]
+vi = "Hỏi trong lần khám định kỳ"
+en = "Ask at your regular check"
+ja = "定期健診のときに聞く"
+
+[[t]]
+vi = "Tầm soát ung thư đại trực tràng từ 45–50 tuổi"
+en = "Colorectal cancer screening from 45–50"
+ja = "45～50歳から大腸がん検診を受ける"
+
+[[t]]
+vi = "Hà Nội sàng lọc ung thư đại trực tràng từ 50 tuổi. USPSTF (Hoa Kỳ) khuyến nghị bắt đầu từ 45 tuổi, ví dụ xét nghiệm máu ẩn trong phân (FIT) mỗi năm hoặc nội soi đại tràng 10 năm một lần. Bàn với bác sĩ, nhất là khi gia đình có người mắc."
+en = "Hanoi screens for colorectal cancer from 50. USPSTF (United States) recommends starting at 45, for example a stool blood test (FIT) every year or a colonoscopy every 10 years. Talk to your doctor, especially if a relative has had it."
+ja = "ハノイは50歳から大腸がん検診を行っています。USPSTF（米国）は45歳からの開始を勧めており、便潜血検査（FIT）を毎年、または大腸内視鏡を10年ごとに受けます。家族に患者がいる人は特に、医師と相談しましょう。"
+
+[[t]]
+vi = "Từ 45 tuổi (USPSTF) hoặc 50 tuổi (Hà Nội)"
+en = "From 45 (USPSTF) or 50 (Hanoi)"
+ja = "45歳から（USPSTF）、または50歳から（ハノイ）"
+
+[[t]]
+vi = "Tiếp tục tầm soát ung thư cổ tử cung"
+en = "Continue cervical cancer screening"
+ja = "子宮頸がん検診を続ける"
+
+[[t]]
+vi = "Duy trì lịch xét nghiệm HPV, phết tế bào hoặc VIA như tuổi 30; Hà Nội sàng lọc miễn phí cho phụ nữ 30–49 tuổi."
+en = "Keep the same schedule of HPV tests, cytology or VIA as in your 30s; Hanoi screens women aged 30–49 free of charge."
+ja = "HPV検査、細胞診、VIAの間隔は30代と同じです。ハノイでは30～49歳の女性の検診が無料です。"
+
+[[t]]
+vi = "Khám mắt toàn diện lần đầu lúc 40 tuổi"
+en = "First full eye exam at 40"
+ja = "40歳で初めての総合的な目の検査を受ける"
+
+[[t]]
+vi = "Việt Nam chưa có lịch khám mắt cho người lớn mà chúng tôi tìm được. Học viện Nhãn khoa Hoa Kỳ (AAO) khuyên khám mắt toàn diện lúc 40 tuổi, sau đó 2–4 năm một lần đến 54 tuổi."
+en = "We found no eye exam schedule for adults in Vietnam. The American Academy of Ophthalmology (AAO) advises a full eye exam at 40, then every 2–4 years until 54."
+ja = "ベトナムの成人向けの目の検査の日程は見つかりませんでした。米国眼科学会（AAO）は40歳で総合的な検査を受け、その後54歳まで2～4年ごとに受けるよう勧めています。"
+
+[[t]]
+vi = "Lúc 40 tuổi, rồi 2–4 năm một lần"
+en = "At 40, then every 2–4 years"
+ja = "40歳、その後2～4年ごと"
+
+[[t]]
+vi = "Theo dõi gan mỗi 6 tháng nếu mang virus viêm gan B, C"
+en = "Liver checks every 6 months if you carry hepatitis B or C"
+ja = "B型・C型肝炎ウイルスを持つ人は6か月ごとに肝臓を調べる"
+
+[[t]]
+vi = "Siêu âm bụng kèm AFP, AFP-L3, PIVKA-II mỗi 6 tháng (xơ gan do virus: mỗi 3 tháng), theo hướng dẫn của Bộ Y tế."
+en = "Abdominal ultrasound with AFP, AFP-L3 and PIVKA-II every 6 months (viral cirrhosis: every 3 months), as the Ministry of Health advises."
+ja = "保健省の指針に従い、6か月ごとに腹部超音波とAFP、AFP-L3、PIVKA-IIの検査を受けます（ウイルス性肝硬変は3か月ごと）。"
+
+[[t]]
+vi = "Mỗi 6 tháng"
+en = "Every 6 months"
+ja = "6か月ごと"
+
+[[t]]
+vi = "Đi khám nếu ho kéo dài, khó thở khi hút thuốc lâu năm"
+en = "Long-term smokers: see a doctor for a lasting cough or breathlessness"
+ja = "長年の喫煙者は、せきや息切れが続けば受診する"
+
+[[t]]
+vi = "Hà Nội sàng lọc bệnh phổi tắc nghẽn mạn tính (COPD) cho người từ 40 tuổi và ung thư khoang miệng cho nam trên 45 tuổi."
+en = "Hanoi screens for chronic obstructive pulmonary disease (COPD) from 40 and for mouth cancer in men over 45."
+ja = "ハノイは40歳から慢性閉塞性肺疾患（COPD）、45歳を超える男性に口腔がんの検診を行っています。"
+
+[[t]]
+vi = "Từ 40 tuổi"
+en = "From 40"
+ja = "40歳から"
+
+[[t]]
+vi = "Giữ 150–300 phút vận động mỗi tuần"
+en = "Keep up 150–300 minutes of activity a week"
+ja = "週150～300分の運動を続ける"
+
+[[t]]
+vi = "Theo cẩm nang của Bộ Y tế và WHO. WHO khuyên thêm bài tập tăng sức cơ ít nhất 2 ngày mỗi tuần."
+en = "From the Ministry of Health handbook and WHO. WHO adds muscle-strengthening exercise on at least 2 days a week."
+ja = "保健省の手引きとWHOによります。WHOはさらに週2日以上の筋力トレーニングを勧めています。"
+
+[[t]]
+vi = "Giảm muối, đường và mỡ bão hòa"
+en = "Cut salt, sugar and saturated fat"
+ja = "食塩、糖、飽和脂肪酸を減らす"
+
+[[t]]
+vi = "Muối không quá 5 g/ngày, chất béo bão hòa không quá 10% năng lượng, đường tự do dưới 10% (Nhu cầu dinh dưỡng khuyến nghị 2016, WHO). Ăn có mức độ thịt đỏ, nên ăn cá, thịt gia cầm và các loại hạt."
+en = "Salt no more than 5 g/day, saturated fat no more than 10% of energy, free sugars under 10% (Recommended Dietary Allowances 2016, WHO). Eat red meat in moderation; choose fish, poultry and nuts."
+ja = "食塩は1日5 g以下、飽和脂肪酸はエネルギーの10％以下、遊離糖類は10％未満に（推奨栄養所要量2016年、WHO）。赤身肉はほどほどにし、魚、鶏肉、種実を選びましょう。"
+
+[[t]]
+vi = "Tuổi trung niên muộn"
+en = "Late middle age"
+ja = "中年後期"
+
+[[t]]
+vi = "50–64 tuổi"
+en = "50–64 years"
+ja = "50～64歳"
+
+[[t]]
+vi = "Từ 50 tuổi, tầm soát ung thư đại trực tràng, tuyến vú, phổi (với người hút thuốc) và theo dõi mắt, xương trở nên quan trọng. Vận động và ăn uống hợp lý vẫn là nền tảng để giữ sức khỏe."
+en = "From 50, screening for colorectal, breast and lung cancer (in smokers) and checks of eyes and bones become important. Activity and sensible eating are still the foundation."
+ja = "50歳からは大腸がん、乳がん、肺がん（喫煙者）の検診と、目や骨の検査が重要になります。運動と適切な食事が健康の土台であることは変わりません。"
+
+[[t]]
+vi = "Gói khám từ 18 tuổi, ít nhất mỗi năm một lần, theo Luật Phòng bệnh. Việc khám miễn phí triển khai theo nhóm ưu tiên và lộ trình; hỏi trạm y tế nơi bạn ở. Mang theo kết quả cũ để bác sĩ so sánh."
+en = "The package from age 18, at least once a year, under the Law on Disease Prevention. Free checks are being phased in by priority group; ask your commune health station. Bring earlier results so the doctor can compare."
+ja = "疾病予防法による18歳以上の健診を年1回以上受けます。無料健診は優先グループから段階的に始まるため、地域の保健所に確認しましょう。医師が比べられるよう、以前の結果を持参します。"
+
+[[t]]
+vi = "Tầm soát ung thư đại trực tràng"
+en = "Colorectal cancer screening"
+ja = "大腸がん検診を受ける"
+
+[[t]]
+vi = "Hà Nội sàng lọc miễn phí từ 50 tuổi. USPSTF (Hoa Kỳ) khuyến nghị mạnh cho người 50–75 tuổi: xét nghiệm máu ẩn trong phân (FIT) mỗi năm, hoặc nội soi đại tràng 10 năm một lần, hoặc cách khác bác sĩ chọn."
+en = "Hanoi offers free screening from 50. USPSTF (United States) strongly recommends it at ages 50–75: a stool blood test (FIT) every year, a colonoscopy every 10 years, or another method your doctor chooses."
+ja = "ハノイでは50歳から無料で受けられます。USPSTF（米国）は50～75歳に強く勧めています。便潜血検査（FIT）を毎年、大腸内視鏡を10年ごと、または医師が選ぶ別の方法です。"
+
+[[t]]
+vi = "FIT mỗi năm hoặc nội soi 10 năm"
+en = "FIT every year or colonoscopy every 10 years"
+ja = "FITを毎年、または内視鏡を10年ごと"
+
+[[t]]
+vi = "Khám tuyến vú mỗi năm, chụp X-quang tuyến vú 1–2 năm"
+en = "Breast examination every year, mammography every 1–2 years"
+ja = "毎年の乳腺の診察と、1～2年ごとのマンモグラフィーを受ける"
+
+[[t]]
+vi = "Hướng dẫn của Bộ Y tế (2026) cho phụ nữ từ 40 tuổi; Hà Nội sàng lọc ung thư tuyến vú cho phụ nữ 40–70 tuổi."
+en = "Ministry of Health guideline (2026) for women from 40; Hanoi screens women aged 40–70 for breast cancer."
+ja = "40歳以上の女性に対する保健省の指針（2026年）です。ハノイは40～70歳の女性に乳がん検診を行っています。"
+
+[[t]]
+vi = "Chụp CT phổi liều thấp nếu hút thuốc nhiều năm"
+en = "Low-dose lung CT if you have smoked for many years"
+ja = "長年喫煙した人は低線量肺CTを受ける"
+
+[[t]]
+vi = "Việt Nam chưa có quy định toàn quốc mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên chụp CT liều thấp mỗi năm cho người 50–80 tuổi đã hút 20 gói-năm trở lên, đang hút hoặc bỏ chưa quá 15 năm."
+en = "We found no nationwide rule in Vietnam. USPSTF (United States) advises a low-dose CT every year at ages 50–80 for people with 20 pack-years or more who still smoke or quit within the past 15 years."
+ja = "ベトナム全国の規定は見つかりませんでした。USPSTF（米国）は、喫煙歴20パック・年以上で、現在喫煙中または禁煙15年以内の50～80歳に、毎年の低線量CTを勧めています。"
+
+[[t]]
+vi = "Mỗi năm, nếu đủ điều kiện"
+en = "Every year, if you qualify"
+ja = "条件に当てはまれば毎年"
+
+[[t]]
+vi = "Bàn với bác sĩ về tầm soát ung thư tuyến tiền liệt"
+en = "Discuss prostate cancer screening with your doctor"
+ja = "前立腺がん検診について医師と相談する"
+
+[[t]]
+vi = "Hà Nội đưa ung thư tuyến tiền liệt cho nam 50–69 tuổi vào danh sách sàng lọc miễn phí. Hỏi bác sĩ về xét nghiệm phù hợp với bạn."
+en = "Hanoi includes prostate cancer for men aged 50–69 in its free screening list. Ask your doctor which test suits you."
+ja = "ハノイは50～69歳の男性の前立腺がんを無料検診に含めています。自分に合う検査を医師に相談しましょう。"
+
+[[t]]
+vi = "Nam 50–69 tuổi"
+en = "Men 50–69"
+ja = "50～69歳の男性"
+
+[[t]]
+vi = "Xét nghiệm đường huyết và hỏi về mỡ máu"
+en = "Test blood sugar and ask about blood lipids"
+ja = "血糖を調べ、血中脂質について聞く"
+
+[[t]]
+vi = "Đường huyết 1–3 năm một lần từ 45 tuổi (Quyết định 5481/QĐ-BYT). USPSTF (Hoa Kỳ) khuyên cân nhắc statin cho người 40–75 tuổi có nguy cơ tim mạch, cần đo mỡ máu để tính nguy cơ."
+en = "Blood sugar every 1–3 years from 45 (Decision 5481/QĐ-BYT). USPSTF (United States) advises considering a statin at ages 40–75 with cardiovascular risk; working out the risk needs a lipid test."
+ja = "血糖は45歳から1～3年ごと（決定5481/QĐ-BYT）。USPSTF（米国）は心血管リスクのある40～75歳にスタチンの検討を勧めており、リスクの計算には脂質検査が必要です。"
+
+[[t]]
+vi = "Khám mắt định kỳ"
+en = "Regular eye exams"
+ja = "定期的に目の検査を受ける"
+
+[[t]]
+vi = "Theo AAO (Hoa Kỳ): 2–4 năm một lần đến 54 tuổi, 1–3 năm một lần ở tuổi 55–64. Người tiểu đường khám mắt ít nhất mỗi năm."
+en = "According to AAO (United States): every 2–4 years until 54, every 1–3 years at 55–64. People with diabetes need an eye exam at least every year."
+ja = "AAO（米国）によれば、54歳までは2～4年ごと、55～64歳は1～3年ごとです。糖尿病の人は少なくとも毎年受けます。"
+
+[[t]]
+vi = "1–4 năm một lần tùy tuổi"
+en = "Every 1–4 years depending on age"
+ja = "年齢により1～4年ごと"
+
+[[t]]
+vi = "Hỏi bác sĩ về đo mật độ xương sau mãn kinh"
+en = "Ask your doctor about a bone density test after menopause"
+ja = "閉経後は骨密度検査について医師に聞く"
+
+[[t]]
+vi = "Việt Nam chưa có quy định tuổi đo mật độ xương mà chúng tôi tìm được. USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho phụ nữ sau mãn kinh dưới 65 tuổi có ít nhất một yếu tố nguy cơ."
+en = "We found no age set for bone density tests in Vietnam. USPSTF (United States) advises osteoporosis screening for women under 65 after menopause who have at least one risk factor."
+ja = "ベトナムで骨密度検査を始める年齢の規定は見つかりませんでした。USPSTF（米国）は、リスク要因が一つ以上ある65歳未満の閉経後の女性に骨粗しょう症のスクリーニングを勧めています。"
+
+[[t]]
+vi = "Sau mãn kinh, nếu có nguy cơ"
+en = "After menopause, if at risk"
+ja = "閉経後、リスクがあれば"
+
+[[t]]
+vi = "Kiểm tra tai khi nghe kém"
+en = "Have your ears checked when hearing gets worse"
+ja = "聞こえにくくなったら耳を調べる"
+
+[[t]]
+vi = "WHO khuyên sàng lọc thính lực cho người cao tuổi và người làm việc trong môi trường ồn. Hãy nói với bác sĩ nếu bạn phải nghe to tivi hay hỏi lại nhiều lần."
+en = "WHO advises hearing screening for older people and people who work in noise. Tell your doctor if you need the TV loud or often ask people to repeat."
+ja = "WHOは高齢者と騒音の中で働く人に聴力スクリーニングを勧めています。テレビの音を大きくしたり、何度も聞き返したりするようなら医師に伝えましょう。"
+
+[[t]]
+vi = "Khi có dấu hiệu, hoặc trong khám định kỳ"
+en = "When signs appear, or at the regular check"
+ja = "兆候があるとき、または定期健診で"
+
+[[t]]
+vi = "Vận động đều và tập sức cơ, thăng bằng"
+en = "Stay active, with strength and balance exercise"
+ja = "運動を続け、筋力とバランスも鍛える"
+
+[[t]]
+vi = "Người 18–59 tuổi: 150–300 phút vận động vừa mỗi tuần (Bộ Y tế); từ 60 tuổi tập theo khả năng và sức khỏe, chú ý phòng ngã."
+en = "Ages 18–59: 150–300 minutes of moderate activity a week (Ministry of Health); from 60, exercise as your ability and health allow, and take care not to fall."
+ja = "18～59歳は週150～300分の中等度の運動（保健省）。60歳からは体力と健康状態に合わせ、転倒に注意します。"
+
+[[t]]
+vi = "Ăn đủ đạm, ít muối khi nhu cầu năng lượng giảm"
+en = "Enough protein and little salt as energy needs fall"
+ja = "必要エネルギーが減る時期も、たんぱく質は十分に、食塩は控えめに"
+
+[[t]]
+vi = "Tuổi 50–69 (hoạt động vừa): nam 2.330 kcal và 70 g đạm, nữ 1.980 kcal và 62 g đạm mỗi ngày. Muối không quá 5 g/ngày."
+en = "At 50–69 (moderate activity): men 2,330 kcal and 70 g of protein, women 1,980 kcal and 62 g a day. Salt no more than 5 g/day."
+ja = "50～69歳（中等度の活動）は1日あたり、男性2,330 kcalとたんぱく質70 g、女性1,980 kcalと62 gです。食塩は1日5 g以下。"
+
+[[t]]
+vi = "Giữ giấc ngủ đều, ít nhất 7 giờ"
+en = "Keep regular sleep, at least 7 hours"
+ja = "規則的に7時間以上眠る"
+
+[[t]]
+vi = "Khuyến nghị cho người trưởng thành của AASM và Hội Nghiên cứu Giấc ngủ (Hoa Kỳ)."
+en = "Recommendation of AASM and the Sleep Research Society (United States) for adults."
+ja = "成人に対するAASMと睡眠研究学会（米国）の推奨です。"
+
+[[t]]
+vi = "Người cao tuổi"
+en = "Older people"
+ja = "高齢期"
+
+[[t]]
+vi = "65 tuổi trở lên"
+en = "65 years and over"
+ja = "65歳以上"
+
+[[t]]
+vi = "Tuổi già cần giữ sức cơ, thăng bằng, mắt và tai để sống độc lập và tránh té ngã. Khám định kỳ mỗi năm, tiêm cúm và ăn đủ đạm giúp phòng nhiều bệnh."
+en = "In later life, keep your strength, balance, eyes and ears so you can live independently and avoid falls. A yearly check, flu vaccine and enough protein prevent many illnesses."
+ja = "高齢期は、自立した生活と転倒予防のために、筋力、バランス、目、耳を保つことが大切です。毎年の健診、インフルエンザワクチン、十分なたんぱく質が多くの病気を防ぎます。"
+
+[[t]]
+vi = "Khám sức khỏe định kỳ ít nhất mỗi năm một lần"
+en = "A health check at least once a year"
+ja = "年1回以上健診を受ける"
+
+[[t]]
+vi = "Luật Phòng bệnh cho người dân khám miễn phí ít nhất mỗi năm, triển khai theo nhóm ưu tiên và lộ trình (hỏi trạm y tế nơi bạn ở); Thông tư 35/2011/TT-BYT cũng quy định người cao tuổi khám định kỳ ít nhất một lần một năm và có hồ sơ theo dõi sức khỏe."
+en = "The Law on Disease Prevention gives people a free check at least once a year, phased in by priority group (ask your commune health station); Circular 35/2011/TT-BYT also sets a regular check at least once a year for older people, with a health record."
+ja = "疾病予防法により、年1回以上の無料健診が優先グループから段階的に始まっています（地域の保健所に確認）。通達35/2011/TT-BYTも、高齢者に年1回以上の定期健診と健康記録を定めています。"
+
+[[t]]
+vi = "Tiêm vắc xin cúm mỗi năm"
+en = "Flu vaccine every year"
+ja = "毎年インフルエンザワクチンを受ける"
+
+[[t]]
+vi = "WHO khuyến nghị người trên 65 tuổi và người có bệnh mạn tính tiêm cúm hằng năm. Ở Việt Nam vắc xin cúm chưa thuộc tiêm chủng mở rộng, thường phải tiêm dịch vụ."
+en = "WHO recommends yearly flu vaccine for people over 65 and people with chronic disease. In Vietnam it is not yet in the national programme, so you usually have to pay for it."
+ja = "WHOは65歳を超える人と慢性疾患のある人に毎年の接種を勧めています。ベトナムではまだ国の定期接種に含まれず、通常は自費です。"
+
+[[t]]
+vi = "Mỗi năm, trước mùa cúm"
+en = "Every year, before the flu season"
+ja = "毎年、流行期の前"
+
+[[t]]
+vi = "Tập thăng bằng và sức cơ ít nhất 3 ngày mỗi tuần"
+en = "Balance and strength exercise on at least 3 days a week"
+ja = "週3日以上、バランスと筋力の運動をする"
+
+[[t]]
+vi = "WHO: người từ 65 tuổi vận động như người lớn và thêm bài tập kết hợp thăng bằng, sức cơ ít nhất 3 ngày mỗi tuần để phòng ngã. Cẩm nang của Bộ Y tế cho người từ 60 tuổi cũng đặt mục tiêu phòng té ngã."
+en = "WHO: from 65, be as active as other adults and add exercise that combines balance and strength on at least 3 days a week to prevent falls. The Ministry of Health handbook for people from 60 also aims to prevent falls."
+ja = "WHO：65歳からはほかの成人と同じように体を動かし、転倒予防のため週3日以上、バランスと筋力を組み合わせた運動を加えます。保健省の60歳以上向けの手引きも転倒予防を目標にしています。"
+
+[[t]]
+vi = "Ít nhất 3 ngày mỗi tuần"
+en = "At least 3 days a week"
+ja = "週3日以上"
+
+[[t]]
+vi = "Phòng té ngã trong nhà"
+en = "Prevent falls at home"
+ja = "家の中での転倒を防ぐ"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyên người từ 65 tuổi có nguy cơ té ngã tập luyện để phòng ngã. Hãy nói với bác sĩ nếu bạn đã từng ngã, chóng mặt hoặc đi không vững."
+en = "USPSTF (United States) advises people from 65 at risk of falling to exercise to prevent falls. Tell your doctor if you have fallen, feel dizzy or walk unsteadily."
+ja = "USPSTF（米国）は、転倒リスクのある65歳以上に予防のための運動を勧めています。転んだことがある、めまいがする、歩行が不安定な人は医師に伝えましょう。"
+
+[[t]]
+vi = "Hằng ngày; báo bác sĩ khi từng ngã"
+en = "Every day; tell your doctor if you have fallen"
+ja = "毎日、転んだことがあれば医師に伝える"
+
+[[t]]
+vi = "Đo mật độ xương"
+en = "Bone density test"
+ja = "骨密度検査を受ける"
+
+[[t]]
+vi = "Việt Nam chưa có quy định mà chúng tôi tìm được; USPSTF (Hoa Kỳ) khuyên sàng lọc loãng xương cho mọi phụ nữ từ 65 tuổi."
+en = "We found no rule in Vietnam; USPSTF (United States) advises osteoporosis screening for all women from 65."
+ja = "ベトナムの規定は見つかりませんでした。USPSTF（米国）は65歳以上のすべての女性に骨粗しょう症のスクリーニングを勧めています。"
+
+[[t]]
+vi = "Hỏi bác sĩ về thời điểm và tần suất"
+en = "Ask your doctor when and how often"
+ja = "時期と頻度は医師に聞く"
+
+[[t]]
+vi = "Khám mắt 1–2 năm một lần"
+en = "Eye exam every 1–2 years"
+ja = "1～2年ごとに目の検査を受ける"
+
+[[t]]
+vi = "AAO (Hoa Kỳ) khuyên người từ 65 tuổi khám mắt toàn diện 1–2 năm một lần để phát hiện sớm bệnh mắt."
+en = "AAO (United States) advises a full eye exam every 1–2 years from 65 to find eye disease early."
+ja = "AAO（米国）は、目の病気を早く見つけるため、65歳から1～2年ごとの総合的な検査を勧めています。"
+
+[[t]]
+vi = "1–2 năm một lần"
+en = "Every 1–2 years"
+ja = "1～2年ごと"
+
+[[t]]
+vi = "Kiểm tra thính lực"
+en = "Have your hearing checked"
+ja = "聴力を調べる"
+
+[[t]]
+vi = "WHO xếp người cao tuổi vào nhóm nên được sàng lọc nghe kém có hệ thống."
+en = "WHO lists older people among those who should be systematically screened for hearing loss."
+ja = "WHOは、難聴の系統的なスクリーニングを受けるべき人に高齢者を挙げています。"
+
+[[t]]
+vi = "Trong khám định kỳ hoặc khi nghe kém"
+en = "At the regular check or when hearing gets worse"
+ja = "定期健診のとき、または聞こえにくいとき"
+
+[[t]]
+vi = "Tiếp tục hoặc dừng tầm soát ung thư theo tư vấn"
+en = "Continue or stop cancer screening on your doctor's advice"
+ja = "がん検診を続けるかやめるか、医師と相談する"
+
+[[t]]
+vi = "Đại trực tràng: USPSTF khuyên tầm soát đến 75 tuổi, 76–85 tuổi cân nhắc từng người. Tuyến vú: USPSTF đến 74 tuổi; Hà Nội đến 70 tuổi. Cổ tử cung: có thể dừng ở 65 tuổi nếu đã 3 lần phết tế bào hoặc 2 lần xét nghiệm kết hợp âm tính (phác đồ dựa trên tài liệu Bộ Y tế)."
+en = "Colorectal: USPSTF advises screening to 75, and a case-by-case decision at 76–85. Breast: USPSTF to 74; Hanoi to 70. Cervical: may stop at 65 after 3 negative cytology tests or 2 negative combined tests (protocol based on Ministry of Health documents)."
+ja = "大腸：USPSTFは75歳まで検診を勧め、76～85歳は個別に判断します。乳腺：USPSTFは74歳まで、ハノイは70歳まで。子宮頸部：細胞診で3回、または併用検査で2回陰性なら65歳で終了できます（保健省の資料に基づく手順）。"
+
+[[t]]
+vi = "Bàn với bác sĩ mỗi năm"
+en = "Discuss with your doctor every year"
+ja = "毎年医師と相談する"
+
+[[t]]
+vi = "Siêu âm động mạch chủ bụng một lần (từng hút thuốc)"
+en = "One ultrasound of the abdominal aorta (if you ever smoked)"
+ja = "腹部大動脈の超音波検査を一度受ける（喫煙歴のある人）"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị siêu âm một lần cho nam 65–75 tuổi đã từng hút thuốc để phát hiện phình động mạch chủ bụng; Việt Nam chưa có quy định mà chúng tôi tìm được."
+en = "USPSTF (United States) recommends one ultrasound for men aged 65–75 who have ever smoked, to find an abdominal aortic aneurysm; we found no rule in Vietnam."
+ja = "USPSTF（米国）は、腹部大動脈瘤を見つけるため、喫煙歴のある65～75歳の男性に一度の超音波検査を勧めています。ベトナムの規定は見つかりませんでした。"
+
+[[t]]
+vi = "Một lần, nam 65–75 tuổi"
+en = "Once, men 65–75"
+ja = "65～75歳の男性に一度"
+
+[[t]]
+vi = "Ăn đủ đạm và rau quả, ít muối"
+en = "Enough protein, vegetables and fruit, little salt"
+ja = "たんぱく質、野菜、果物を十分に、食塩は控えめに"
+
+[[t]]
+vi = "Từ 70 tuổi (hoạt động vừa): nam khoảng 2.190 kcal và 68 g đạm, nữ 1.820 kcal và 59 g đạm mỗi ngày. Giữ muối không quá 5 g/ngày và uống đủ nước."
+en = "From 70 (moderate activity): men about 2,190 kcal and 68 g of protein, women 1,820 kcal and 59 g a day. Keep salt to 5 g/day or less and drink enough water."
+ja = "70歳から（中等度の活動）は1日あたり、男性約2,190 kcalとたんぱく質68 g、女性1,820 kcalと59 gです。食塩は1日5 g以下にし、水分を十分にとりましょう。"
+
+[[t]]
+vi = "Để ý dấu hiệu trầm cảm"
+en = "Watch for signs of depression"
+ja = "うつの兆候に気を配る"
+
+[[t]]
+vi = "USPSTF (Hoa Kỳ) khuyến nghị sàng lọc trầm cảm cho cả người từ 65 tuổi. Người thân nên báo bác sĩ khi thấy ông bà buồn bã, thu mình kéo dài."
+en = "USPSTF (United States) recommends depression screening for people from 65 too. Family members should tell a doctor when a grandparent is sad or withdrawn for a long time."
+ja = "USPSTF（米国）は65歳以上にもうつのスクリーニングを勧めています。祖父母のふさぎ込みや引きこもりが続くときは、家族が医師に伝えましょう。"
+
+[[t]]
+vi = "Trong khám định kỳ"
+en = "At the regular check"
+ja = "定期健診のとき"

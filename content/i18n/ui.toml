@@ -1,0 +1,1478 @@
+# English and Japanese for the interface: templates, page titles, labels and
+# messages. The key is the exact Vietnamese text in the code; {0} and {1} are
+# filled in by the page.
+
+[[t]]
+vi = "Bỏ qua, tới nội dung"
+en = "Skip to content"
+ja = "本文へ移動"
+
+[[t]]
+vi = "QHealth, trang chủ"
+en = "QHealth, home page"
+ja = "QHealth、ホーム"
+
+[[t]]
+vi = "Sổ tay sức khỏe gia đình"
+en = "Family health handbook"
+ja = "家族の健康手帳"
+
+[[t]]
+vi = "Tìm kiếm"
+en = "Search"
+ja = "検索"
+
+[[t]]
+vi = "Tìm: sắt, cá thu, 50 tuổi, paracetamol…"
+en = "Search: iron, mackerel, age 50, paracetamol…"
+ja = "検索：鉄、サワラ、50歳、パラセタモール…"
+
+[[t]]
+vi = "Tìm"
+en = "Search"
+ja = "検索"
+
+[[t]]
+vi = "Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất."
+en = "No matching page yet. Try an illness, a dish or an active ingredient."
+ja = "一致するページはまだありません。病気、料理、有効成分の名前で試してください。"
+
+[[t]]
+vi = "Gợi ý"
+en = "Suggestions"
+ja = "候補"
+
+[[t]]
+vi = "Ngôn ngữ"
+en = "Language"
+ja = "言語"
+
+[[t]]
+vi = "Đổi giao diện sáng hoặc tối"
+en = "Switch between light and dark"
+ja = "明るい表示と暗い表示を切り替える"
+
+[[t]]
+vi = "Mục chính"
+en = "Main sections"
+ja = "主なメニュー"
+
+[[t]]
+vi = "Đơn thuốc"
+en = "Prescriptions"
+ja = "処方箋"
+
+[[t]]
+vi = "Bản dịch từ tiếng Việt. Nếu có chỗ khác nhau, bản tiếng Việt là bản gốc."
+en = "Translated from Vietnamese. Where the two differ, the Vietnamese page is the original."
+ja = "ベトナム語からの翻訳です。内容が異なる場合は、ベトナム語版が原文です。"
+
+[[t]]
+vi = "<strong>Lưu ý:</strong> Thông tin trên QHealth chỉ nhằm tham khảo và phổ biến kiến thức sức khỏe, không phải lời khuyên y khoa, chẩn đoán hay hướng dẫn điều trị cho bất kỳ ai. Không tự ý dùng, ngừng hoặc đổi liều thuốc theo nội dung trang này; hãy hỏi bác sĩ, dược sĩ và đọc kỹ tờ hướng dẫn sử dụng. Khẩn cấp: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất."
+en = "<strong>Please note:</strong> QHealth is for reference and general health knowledge only. It is not medical advice, a diagnosis or a treatment plan for anyone. Do not start, stop or change the dose of a medicine because of this site; ask a doctor or pharmacist and read the leaflet carefully. Emergency in Vietnam: call <strong>115</strong> or go to the nearest health facility."
+ja = "<strong>ご注意：</strong>QHealthの情報は、参考と健康知識の普及だけを目的としています。医学的な助言、診断、治療の指示ではありません。このサイトの内容をもとに、自分の判断で薬を始めたり、やめたり、量を変えたりしないでください。医師や薬剤師に相談し、添付文書をよく読んでください。ベトナムでの緊急時は<strong>115</strong>に電話するか、最寄りの医療機関へ行ってください。"
+
+[[t]]
+vi = "Nguồn tham khảo"
+en = "Sources"
+ja = "出典"
+
+[[t]]
+vi = "Giới thiệu và cách dùng"
+en = "About and how to use"
+ja = "このサイトについて"
+
+[[t]]
+vi = "Mã nguồn"
+en = "Source code"
+ja = "ソースコード"
+
+[[t]]
+vi = "Điều hướng nhanh"
+en = "Quick navigation"
+ja = "クイックメニュー"
+
+[[t]]
+vi = "Trang chủ"
+en = "Home"
+ja = "ホーム"
+
+[[t]]
+vi = "Tra cứu"
+en = "Search"
+ja = "検索"
+
+[[t]]
+vi = "Theo tuổi"
+en = "By age"
+ja = "年齢別"
+
+[[t]]
+vi = "Công cụ"
+en = "Tool"
+ja = "ツール"
+
+[[t]]
+vi = "Dành cho người từ 18 tuổi. Kết quả tính ngay trong trình duyệt; QHealth không lưu số đo của bạn."
+en = "For people aged 18 and over. The result is worked out in your browser; QHealth does not keep your measurements."
+ja = "18歳以上の方が対象です。結果はブラウザー内で計算され、QHealthは測定値を保存しません。"
+
+[[t]]
+vi = "Nhập chiều cao và cân nặng để xem kết quả."
+en = "Enter height and weight to see the result."
+ja = "身長と体重を入力すると結果が表示されます。"
+
+[[t]]
+vi = "Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số."
+en = "Please enter height (cm) and weight (kg) as numbers."
+ja = "身長（cm）と体重（kg）を数字で入力してください。"
+
+[[t]]
+vi = "Chiều cao cần trong khoảng 100–230 cm."
+en = "Height must be between 100 and 230 cm."
+ja = "身長は100～230 cmの範囲で入力してください。"
+
+[[t]]
+vi = "Cân nặng cần trong khoảng 25–300 kg."
+en = "Weight must be between 25 and 300 kg."
+ja = "体重は25～300 kgの範囲で入力してください。"
+
+[[t]]
+vi = "Chiều cao (cm)"
+en = "Height (cm)"
+ja = "身長（cm）"
+
+[[t]]
+vi = "Ví dụ: 165"
+en = "For example: 165"
+ja = "例：165"
+
+[[t]]
+vi = "Cân nặng (kg)"
+en = "Weight (kg)"
+ja = "体重（kg）"
+
+[[t]]
+vi = "Ví dụ: 60"
+en = "For example: 60"
+ja = "例：60"
+
+[[t]]
+vi = "Giới tính"
+en = "Sex"
+ja = "性別"
+
+[[t]]
+vi = "(để xét vòng bụng, không bắt buộc)"
+en = "(to check the waist, optional)"
+ja = "（腹囲の判定用、任意）"
+
+[[t]]
+vi = "Nam"
+en = "Men"
+ja = "男性"
+
+[[t]]
+vi = "Nữ"
+en = "Women"
+ja = "女性"
+
+[[t]]
+vi = "Vòng bụng (cm)"
+en = "Waist (cm)"
+ja = "腹囲（cm）"
+
+[[t]]
+vi = "không bắt buộc"
+en = "optional"
+ja = "任意"
+
+[[t]]
+vi = "Đo ngang giữa xương sườn cuối và mào chậu"
+en = "Measure level, midway between the lowest rib and the hip bone"
+ja = "一番下の肋骨と腰骨の中間を水平に測る"
+
+[[t]]
+vi = "Tính BMI"
+en = "Calculate BMI"
+ja = "BMIを計算"
+
+[[t]]
+vi = "Kết quả"
+en = "Result"
+ja = "結果"
+
+[[t]]
+vi = "Thang BMI từ 15 đến 35: thiếu cân dưới 18,5; bình thường 18,5 đến 22,9; thừa cân 23 đến 24,9; béo phì độ I 25 đến 29,9; béo phì độ II từ 30"
+en = "BMI scale from 15 to 35: underweight below 18.5; normal 18.5 to 22.9; overweight 23 to 24.9; obesity grade I 25 to 29.9; obesity grade II from 30"
+ja = "BMI 15～35の目盛り：低体重 18.5未満、普通 18.5～22.9、過体重 23～24.9、肥満I度 25～29.9、肥満II度 30以上"
+
+[[t]]
+vi = "Vòng bụng từ"
+en = "Waist of"
+ja = "腹囲"
+
+[[t]]
+vi = "cm trở lên: theo Bộ Y tế đây là béo phì dạng nam (mỡ tập trung ở bụng). Nên trao đổi với bác sĩ."
+en = "cm or more: the Ministry of Health calls this abdominal (android) obesity, with fat gathered around the belly. Talk to a doctor."
+ja = "cm以上：ベトナム保健省の基準では、お腹に脂肪が集まる内臓脂肪型（男性型）肥満にあたります。医師に相談してください。"
+
+[[t]]
+vi = "Đọc kết quả thế nào"
+en = "How to read the result"
+ja = "結果の見方"
+
+[[t]]
+vi = "BMI = cân nặng (kg) chia bình phương chiều cao (m). Ngưỡng trên là của Bộ Y tế, theo tiêu chuẩn WHO áp dụng cho người châu Á."
+en = "BMI = weight (kg) divided by height (m) squared. The limits above are those of the Ministry of Health, following the WHO standard for Asian people."
+ja = "BMI＝体重（kg）÷身長（m）の2乗。上の基準値はベトナム保健省のもので、アジア人向けのWHO基準に基づきます。"
+
+[[t]]
+vi = "Vòng bụng từ 90 cm ở nam, từ 80 cm ở nữ là béo phì dạng nam theo Bộ Y tế."
+en = "A waist from 90 cm in men and from 80 cm in women is abdominal (android) obesity according to the Ministry of Health."
+ja = "ベトナム保健省の基準では、腹囲が男性90 cm以上、女性80 cm以上で内臓脂肪型（男性型）肥満とされます。"
+
+[[t]]
+vi = "Trẻ em và thanh thiếu niên dưới 18 tuổi không dùng thang này: BMI được so với bảng theo tuổi và giới của WHO (chuẩn cho trẻ dưới 5 tuổi và tham chiếu 5–19 tuổi). Hãy hỏi bác sĩ nhi hoặc trạm y tế."
+en = "This scale is not for children and teenagers under 18: their BMI is compared with the WHO charts by age and sex (the standard for children under 5 and the reference for ages 5–19). Ask a paediatrician or the commune health station."
+ja = "18歳未満の子どもと青少年には、この目盛りを使いません。BMIはWHOの年齢・性別の表（5歳未満の基準と5～19歳の参照値）と比べます。小児科医か地域の保健所に聞いてください。"
+
+[[t]]
+vi = "Kết quả chỉ để tham khảo, không thay cho khám bác sĩ."
+en = "The result is for reference only and does not replace seeing a doctor."
+ja = "結果は参考であり、医師の診察に代わるものではありません。"
+
+[[t]]
+vi = "Xem việc nên làm theo độ tuổi"
+en = "See what to do at each age"
+ja = "年齢別にすることを見る"
+
+[[t]]
+vi = "Nhu cầu năng lượng"
+en = "Energy needs"
+ja = "必要なエネルギー"
+
+[[t]]
+vi = "Đường dẫn"
+en = "Breadcrumb"
+ja = "現在の位置"
+
+[[t]]
+vi = "Thực phẩm"
+en = "Foods"
+ja = "食品"
+
+[[t]]
+vi = "Thành phần trong 100 g phần ăn được"
+en = "Composition per 100 g edible portion"
+ja = "可食部100 gあたりの成分"
+
+[[t]]
+vi = "Thành phần dinh dưỡng"
+en = "Nutrition facts"
+ja = "栄養成分"
+
+[[t]]
+vi = "Chất"
+en = "Nutrient"
+ja = "栄養素"
+
+[[t]]
+vi = "Lượng"
+en = "Amount"
+ja = "量"
+
+[[t]]
+vi = "Đơn vị"
+en = "Unit"
+ja = "単位"
+
+[[t]]
+vi = "Ghi chú"
+en = "Notes"
+ja = "備考"
+
+[[t]]
+vi = "Xếp hạng theo chất"
+en = "Rank by nutrient"
+ja = "栄養素で並べる"
+
+[[t]]
+vi = "Tất cả, theo nhóm"
+en = "All, by group"
+ja = "すべて（分類別）"
+
+[[t]]
+vi = "Xem"
+en = "Show"
+ja = "表示"
+
+[[t]]
+vi = "Từ nhiều đến ít, trong 100 g phần ăn được. Hạt khô và nước mắm đậm đặc hơn món đã nấu, nên hãy nhìn cả lượng ăn thật trong bữa."
+en = "From most to least, per 100 g edible portion. Dried seeds and fish sauce are more concentrated than cooked dishes, so also consider how much you really eat in a meal."
+ja = "可食部100 gあたり、多い順です。乾燥した種実や魚醤は調理済みの料理より濃いので、実際に食べる量も考えてください。"
+
+[[t]]
+vi = "Mỗi ngày cần bao nhiêu {0}"
+en = "How much {0} is needed each day"
+ja = "1日に必要な{0}の量"
+
+[[t]]
+vi = "Nhóm"
+en = "Group"
+ja = "分類"
+
+[[t]]
+vi = "Năng lượng (kcal)"
+en = "Energy (kcal)"
+ja = "エネルギー（kcal）"
+
+[[t]]
+vi = "Đạm (g)"
+en = "Protein (g)"
+ja = "たんぱく質（g）"
+
+[[t]]
+vi = "Chưa có dữ liệu thực phẩm."
+en = "No food data yet."
+ja = "食品のデータはまだありません。"
+
+[[t]]
+vi = "Bộ Y tế"
+en = "Ministry of Health"
+ja = "保健省"
+
+[[t]]
+vi = "Rà soát lần cuối:"
+en = "Last reviewed:"
+ja = "最終確認日："
+
+[[t]]
+vi = "Có nguồn Bộ Y tế, Viện Dinh dưỡng, WHO"
+en = "Sources: Vietnam's Ministry of Health, National Institute of Nutrition, WHO"
+ja = "出典：ベトナム保健省、国立栄養研究所、WHO"
+
+[[t]]
+vi = "Bạn bao nhiêu tuổi, cần làm gì?"
+en = "How old are you, and what should you do?"
+ja = "今の年齢で、何をすればいい？"
+
+[[t]]
+vi = "Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi; chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng, có nguồn rõ ràng."
+en = "A family health handbook: what to eat, drink and have checked at each age; nutrients, foods, medicines and supplements, with clear sources."
+ja = "家族の健康手帳です。年齢ごとの食事、飲み物、検査に加え、栄養素、食品、薬、健康食品を、出典つきでまとめています。"
+
+[[t]]
+vi = "Tìm trong QHealth"
+en = "Search QHealth"
+ja = "QHealthを検索"
+
+[[t]]
+vi = "Ví dụ: vitamin D, rau ngót, 40 tuổi"
+en = "For example: vitamin D, katuk leaves, age 40"
+ja = "例：ビタミンD、アマメシバ、40歳"
+
+[[t]]
+vi = "Theo độ tuổi"
+en = "By age"
+ja = "年齢別"
+
+[[t]]
+vi = "Xem cả hành trình"
+en = "See the whole journey"
+ja = "すべての年齢を見る"
+
+[[t]]
+vi = "Việc nên làm theo độ tuổi đã chọn"
+en = "What to do at the chosen age"
+ja = "選んだ年齢ですること"
+
+[[t]]
+vi = "Chọn một độ tuổi ở trên để xem nhanh việc nên làm. QHealth chỉ nhớ lựa chọn trên máy của bạn."
+en = "Choose an age above for a quick look at what to do. QHealth remembers your choice on your device only."
+ja = "上で年齢を選ぶと、することをすぐに確認できます。選んだ内容はお使いの端末にだけ保存されます。"
+
+[[t]]
+vi = "{0} việc nên làm"
+en = "{0} things to do"
+ja = "すること{0}件"
+
+[[t]]
+vi = "Xem cả {0} việc và nguồn"
+en = "See all {0} with sources"
+ja = "{0}件すべてと出典を見る"
+
+[[t]]
+vi = "Các mục"
+en = "Sections"
+ja = "メニュー"
+
+[[t]]
+vi = "Dinh dưỡng"
+en = "Nutrition"
+ja = "栄養"
+
+[[t]]
+vi = "{0} chất"
+en = "{0} nutrients"
+ja = "{0}種類"
+
+[[t]]
+vi = "{0} loại"
+en = "{0} items"
+ja = "{0}種類"
+
+[[t]]
+vi = "{0} giai đoạn"
+en = "{0} stages"
+ja = "{0}段階"
+
+[[t]]
+vi = "Thuốc"
+en = "Medicines"
+ja = "薬"
+
+[[t]]
+vi = "{0} hoạt chất"
+en = "{0} active ingredients"
+ja = "{0}成分"
+
+[[t]]
+vi = "Thực phẩm chức năng"
+en = "Supplements"
+ja = "健康食品"
+
+[[t]]
+vi = "Hướng dẫn, tháp dinh dưỡng"
+en = "Guidelines, food pyramid"
+ja = "指針、栄養ピラミッド"
+
+[[t]]
+vi = "Kênh bác sĩ"
+en = "Doctors' channels"
+ja = "医師のチャンネル"
+
+[[t]]
+vi = "{0} kênh được chọn"
+en = "{0} selected channels"
+ja = "厳選{0}チャンネル"
+
+[[t]]
+vi = "Khoá bằng mã PIN"
+en = "Locked with a PIN"
+ja = "PINで保護"
+
+[[t]]
+vi = "Tính BMI của bạn"
+en = "Work out your BMI"
+ja = "BMIを計算する"
+
+[[t]]
+vi = "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng Bộ Y tế dùng cho người châu Á."
+en = "Enter height and weight to see whether you are underweight, normal, overweight or obese by the limits the Ministry of Health uses for Asian people."
+ja = "身長と体重を入力すると、低体重、普通、過体重、肥満のどれにあたるかが、ベトナム保健省がアジア人向けに使う基準でわかります。"
+
+[[t]]
+vi = "Tính ngay"
+en = "Calculate now"
+ja = "今すぐ計算"
+
+[[t]]
+vi = "Cách QHealth chọn thông tin"
+en = "How QHealth chooses information"
+ja = "情報の選び方"
+
+[[t]]
+vi = "Ưu tiên hướng dẫn của Bộ Y tế và Viện Dinh dưỡng Quốc gia; khi Việt Nam chưa có, dùng WHO và cơ quan y tế uy tín."
+en = "Guidance from Vietnam's Ministry of Health and National Institute of Nutrition comes first; where Vietnam has none yet, WHO and trusted health authorities."
+ja = "ベトナム保健省と国立栄養研究所の指針を優先し、ベトナムにまだない場合はWHOや信頼できる保健機関のものを使います。"
+
+[[t]]
+vi = "Mỗi trang ghi nguồn và ngày đọc."
+en = "Every page gives its sources and the date we read them."
+ja = "どのページにも出典と閲覧日を載せています。"
+
+[[t]]
+vi = "Xem toàn bộ nguồn"
+en = "See all sources"
+ja = "すべての出典を見る"
+
+[[t]]
+vi = "Trang thuốc không ghi liều dùng: liều do bác sĩ, dược sĩ và tờ hướng dẫn quyết định."
+en = "Medicine pages give no doses: doses are decided by the doctor, the pharmacist and the leaflet."
+ja = "薬のページに用量は載せていません。用量は医師、薬剤師、添付文書に従ってください。"
+
+[[t]]
+vi = "Tên thương mại hay gặp:"
+en = "Common brand names:"
+ja = "よく見る商品名："
+
+[[t]]
+vi = "Không dùng hoặc hỏi bác sĩ trước"
+en = "Do not use, or ask a doctor first"
+ja = "使わない、または先に医師に相談"
+
+[[t]]
+vi = "Lưu ý an toàn"
+en = "Safety notes"
+ja = "安全上の注意"
+
+[[t]]
+vi = "<strong>Khẩn cấp</strong> (khó thở, sưng môi, lưỡi, uống quá liều, trẻ uống nhầm thuốc): gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất ngay."
+en = "<strong>Emergency</strong> (trouble breathing, swollen lips or tongue, overdose, a child swallowed medicine by mistake): in Vietnam call <strong>115</strong> or go to the nearest health facility at once."
+ja = "<strong>緊急時</strong>（息苦しい、唇や舌の腫れ、飲みすぎ、子どもの誤飲）：ベトナムでは<strong>115</strong>に電話するか、すぐに最寄りの医療機関へ行ってください。"
+
+[[t]]
+vi = "Dùng khi"
+en = "Used for"
+ja = "使う場面"
+
+[[t]]
+vi = "Tương tác cần biết"
+en = "Interactions to know"
+ja = "知っておきたい飲み合わせ"
+
+[[t]]
+vi = "Liều dùng: theo chỉ định của bác sĩ, dược sĩ và tờ hướng dẫn trong hộp thuốc. Tra cứu tờ hướng dẫn đã được duyệt trên <a href='https://dichvucong.dav.gov.vn/congbothuoc/index' rel='noopener' target='_blank'>cổng của Cục Quản lý Dược</a>."
+en = "Dose: follow the doctor, the pharmacist and the leaflet in the box. Look up the approved leaflet on <a href='https://dichvucong.dav.gov.vn/congbothuoc/index' rel='noopener' target='_blank'>the portal of the Drug Administration of Vietnam</a>."
+ja = "用量：医師、薬剤師、箱の中の添付文書に従ってください。承認済みの添付文書は<a href='https://dichvucong.dav.gov.vn/congbothuoc/index' rel='noopener' target='_blank'>ベトナム医薬品管理局のサイト</a>で調べられます。"
+
+[[t]]
+vi = "Vì sao ghi “{0}”"
+en = "Why it says “{0}”"
+ja = "「{0}」と書いた理由"
+
+[[t]]
+vi = "<strong>QHealth không ghi liều dùng.</strong> Liều phụ thuộc tuổi, cân nặng, bệnh kèm theo và dạng thuốc: hãy làm theo chỉ định của bác sĩ, dược sĩ và tờ hướng dẫn sử dụng trong hộp thuốc."
+en = "<strong>QHealth gives no doses.</strong> The dose depends on age, weight, other illnesses and the form of the medicine: follow your doctor, your pharmacist and the leaflet in the box."
+ja = "<strong>QHealthは用量を載せていません。</strong>用量は年齢、体重、持病、薬の形によって変わります。医師、薬剤師、箱の中の添付文書に従ってください。"
+
+[[t]]
+vi = "Nhãn “kê đơn / không kê đơn” lấy từ đâu"
+en = "Where the “prescription / non-prescription” labels come from"
+ja = "「処方薬・非処方薬」の表示の根拠"
+
+[[t]]
+vi = "Nhãn trên QHealth dựa trên danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Danh mục này đã hết hiệu lực từ 01/07/2025; nay mỗi sản phẩm được xếp loại theo tiêu chí khi đăng ký (từ 01/10/2026 theo Thông tư 32/2026/TT-BYT), nên cùng một hoạt chất có thể khác nhau giữa các sản phẩm. Hãy xem nhãn hộp thuốc hoặc hỏi dược sĩ."
+en = "The labels on QHealth follow the list of non-prescription medicines attached to Circular 07/2017/TT-BYT. That list lapsed on 1 July 2025; each product is now classed by set criteria at registration (from 1 October 2026 under Circular 32/2026/TT-BYT), so the same active ingredient may differ between products. Check the label on the box or ask a pharmacist."
+ja = "QHealthの表示は、通達07/2017/TT-BYT付属の非処方薬リストに基づいています。このリストは2025年7月1日に失効し、現在は製品ごとに登録時の基準で分類されます（2026年10月1日からは通達32/2026/TT-BYTによる）。そのため、同じ有効成分でも製品によって異なることがあります。箱の表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Chưa có dữ liệu thuốc."
+en = "No medicine data yet."
+ja = "薬のデータはまだありません。"
+
+[[t]]
+vi = "Bộ Y tế · Viện Dinh dưỡng Quốc gia"
+en = "Ministry of Health · National Institute of Nutrition"
+ja = "保健省 · 国立栄養研究所"
+
+[[t]]
+vi = "Chưa có hướng dẫn."
+en = "No guides yet."
+ja = "ガイドはまだありません。"
+
+[[t]]
+vi = "Không tìm thấy trang này"
+en = "This page was not found"
+ja = "ページが見つかりません"
+
+[[t]]
+vi = "Có thể đường dẫn đã đổi. Thử tìm kiếm hoặc về <a href='/'>trang chủ</a>."
+en = "The address may have changed. Try a search or go to the <a href='/'>home page</a>."
+ja = "アドレスが変わった可能性があります。検索するか、<a href='/'>ホーム</a>へ戻ってください。"
+
+[[t]]
+vi = "Tên khác:"
+en = "Other names:"
+ja = "別名："
+
+[[t]]
+vi = "Vai trò"
+en = "What it does"
+ja = "働き"
+
+[[t]]
+vi = "Có nhiều trong"
+en = "Found in"
+ja = "多く含む食品"
+
+[[t]]
+vi = "Nhu cầu khuyến nghị mỗi ngày"
+en = "Recommended daily intake"
+ja = "1日の推奨量"
+
+[[t]]
+vi = "Bảng nhu cầu khuyến nghị"
+en = "Table of recommended intakes"
+ja = "推奨量の表"
+
+[[t]]
+vi = "Đối tượng"
+en = "Who"
+ja = "対象"
+
+[[t]]
+vi = "Nguồn"
+en = "Source"
+ja = "出典"
+
+[[t]]
+vi = "Giới hạn trên:"
+en = "Upper limit:"
+ja = "上限："
+
+[[t]]
+vi = "Khi thiếu"
+en = "Too little"
+ja = "不足すると"
+
+[[t]]
+vi = "Khi thừa"
+en = "Too much"
+ja = "とりすぎると"
+
+[[t]]
+vi = "Thực phẩm giàu {0} trong QHealth"
+en = "Foods rich in {0} on QHealth"
+ja = "{0}の多い食品（QHealth内）"
+
+[[t]]
+vi = "Xếp hạng tất cả thực phẩm theo {0}"
+en = "Rank all foods by {0}"
+ja = "すべての食品を{0}の量で並べる"
+
+[[t]]
+vi = "Mẹo trong bữa ăn"
+en = "Tips for meals"
+ja = "食事のコツ"
+
+[[t]]
+vi = "Dạng bổ sung"
+en = "As a supplement"
+ja = "健康食品として"
+
+[[t]]
+vi = "Chưa có dữ liệu chất dinh dưỡng."
+en = "No nutrient data yet."
+ja = "栄養素のデータはまだありません。"
+
+[[t]]
+vi = "Lọc theo giới"
+en = "Filter by sex"
+ja = "性別で絞り込む"
+
+[[t]]
+vi = "Xem cho"
+en = "Show for"
+ja = "表示："
+
+[[t]]
+vi = "Tất cả"
+en = "Everyone"
+ja = "全員"
+
+[[t]]
+vi = "Từ khoá"
+en = "Keyword"
+ja = "キーワード"
+
+[[t]]
+vi = "Ví dụ: canxi, trứng, tiêm phòng"
+en = "For example: calcium, eggs, vaccines"
+ja = "例：カルシウム、卵、予防接種"
+
+[[t]]
+vi = "Gõ câu hỏi như bạn vẫn nói, ví dụ “thiếu sắt ăn gì”. Không cần gõ dấu."
+en = "Ask the way you would say it, for example “what to eat for low iron”."
+ja = "ふだんの言葉で入力してください。例：「鉄分不足 食べ物」"
+
+[[t]]
+vi = "Chưa có trang nào về “{0}”."
+en = "There is no page about “{0}” yet."
+ja = "「{0}」のページはまだありません。"
+
+[[t]]
+vi = "Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất."
+en = "Try the name of an illness, a dish or the active ingredient on the medicine box. If symptoms are severe, do not wait to look things up: in Vietnam call <strong>115</strong> or go to the nearest health facility."
+ja = "病気、料理、または薬の箱に書かれた有効成分の名前で試してください。症状が重いときは、調べるのを待たず、ベトナムでは<strong>115</strong>に電話するか、最寄りの医療機関へ行ってください。"
+
+[[t]]
+vi = "{0} kết quả cho “{1}”"
+en = "{0} results for “{1}”"
+ja = "{0}件の結果：「{1}」"
+
+[[t]]
+vi = "Chủ đề hay tìm"
+en = "Popular topics"
+ja = "よく調べられる話題"
+
+[[t]]
+vi = "{0} nguồn"
+en = "{0} sources"
+ja = "{0}件"
+
+[[t]]
+vi = "đọc {0}"
+en = "read {0}"
+ja = "閲覧 {0}"
+
+[[t]]
+vi = "Khi nào:"
+en = "When:"
+ja = "時期："
+
+[[t]]
+vi = "Nguồn:"
+en = "Source:"
+ja = "出典："
+
+[[t]]
+vi = "Giai đoạn khác"
+en = "Other stages"
+ja = "ほかの段階"
+
+[[t]]
+vi = "Chưa có dữ liệu."
+en = "No data yet."
+ja = "データはまだありません。"
+
+[[t]]
+vi = "Có thể có ích cho"
+en = "May help"
+ja = "役立つ可能性"
+
+[[t]]
+vi = "Chưa chứng minh được"
+en = "Not shown to help"
+ja = "効果が証明されていないこと"
+
+[[t]]
+vi = "Thận trọng"
+en = "Cautions"
+ja = "注意"
+
+[[t]]
+vi = "Ưu tiên thực phẩm:"
+en = "Food first:"
+ja = "まず食品から："
+
+[[t]]
+vi = "Xem thêm:"
+en = "See also:"
+ja = "関連："
+
+[[t]]
+vi = "{0}: vai trò và nhu cầu khuyến nghị"
+en = "{0}: what it does and recommended intake"
+ja = "{0}：働きと推奨量"
+
+[[t]]
+vi = "Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh."
+en = "This product is not a medicine and does not replace medicines."
+ja = "この製品は薬ではなく、薬の代わりにはなりません。"
+
+[[t]]
+vi = "Thực phẩm bảo vệ sức khỏe <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>. Người đang dùng thuốc, phụ nữ có thai và trẻ em nên hỏi bác sĩ trước khi dùng."
+en = "Food supplements <strong>are not medicines and do not replace medicines</strong>. People taking medicines, pregnant women and children should ask a doctor before using them."
+ja = "健康食品は<strong>薬ではなく、薬の代わりにはなりません</strong>。薬を飲んでいる人、妊娠中の女性、子どもは、使う前に医師に相談してください。"
+
+[[t]]
+vi = "Đơn thuốc gia đình"
+en = "Family prescriptions"
+ja = "家族の処方箋"
+
+[[t]]
+vi = "Khu vực riêng của gia đình. Nhập mã PIN 6 chữ số để mở."
+en = "A private area for the family. Enter the 6-digit PIN to open it."
+ja = "家族専用の場所です。6桁のPINを入力して開いてください。"
+
+[[t]]
+vi = "Mã PIN"
+en = "PIN"
+ja = "PIN"
+
+[[t]]
+vi = "Mở khoá"
+en = "Unlock"
+ja = "開く"
+
+[[t]]
+vi = "Nhập sai nhiều lần sẽ bị tạm khoá, thời gian khoá tăng dần. Dữ liệu được mã hoá trên máy chủ."
+en = "Several wrong entries lock it for a while, longer each time. The data is encrypted on the server."
+ja = "何度も間違えると一時的にロックされ、ロック時間はだんだん長くなります。データはサーバー上で暗号化されています。"
+
+[[t]]
+vi = "Khu vực này chưa được bật trên máy chủ."
+en = "This area is not turned on on this server."
+ja = "この機能はサーバーで有効になっていません。"
+
+[[t]]
+vi = "Khu vực riêng"
+en = "Private area"
+ja = "専用エリア"
+
+[[t]]
+vi = "Tự khoá sau {0} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn."
+en = "Locks itself after {0} minutes without use. These are past prescriptions for reference; each new illness still needs a doctor's examination and prescription."
+ja = "{0}分間使わないと自動でロックされます。これは参考用の処方箋です。病気のたびに、医師の診察と処方が必要です。"
+
+[[t]]
+vi = "Khoá lại"
+en = "Lock again"
+ja = "ロックする"
+
+[[t]]
+vi = "sinh năm {0}"
+en = "born {0}"
+ja = "{0}年生まれ"
+
+[[t]]
+vi = "Chẩn đoán"
+en = "Diagnosis"
+ja = "診断"
+
+[[t]]
+vi = "Bác sĩ"
+en = "Doctor"
+ja = "医師"
+
+[[t]]
+vi = "Thuốc trong đơn"
+en = "Medicines in the prescription"
+ja = "処方された薬"
+
+[[t]]
+vi = "Liều"
+en = "Dose"
+ja = "用量"
+
+[[t]]
+vi = "Cách dùng"
+en = "How to take"
+ja = "飲み方"
+
+[[t]]
+vi = "Thời gian"
+en = "Duration"
+ja = "期間"
+
+[[t]]
+vi = "Chưa có đơn nào."
+en = "No prescriptions yet."
+ja = "処方箋はまだありません。"
+
+[[t]]
+vi = "Kho đơn thuốc trống."
+en = "There are no prescriptions stored."
+ja = "保存された処方箋はありません。"
+
+[[t]]
+vi = "Video chỉ phát khi bạn bấm vào (chế độ không cookie của YouTube). Lời khuyên trong video là của người nói; với liều vitamin hay thuốc, hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trong mục <a href='/dinh-duong'>Dinh dưỡng</a>."
+en = "Videos play only when you press them (YouTube's no-cookie mode). Advice in a video is the speaker's own; for doses of vitamins or medicines, compare it with the Ministry of Health's recommended intakes under <a href='/dinh-duong'>Nutrition</a>."
+ja = "動画は押したときだけ再生されます（YouTubeのCookieなしモード）。動画の助言は話し手のものです。ビタミンや薬の量については、<a href='/dinh-duong'>栄養</a>にあるベトナム保健省の推奨量と照らし合わせてください。"
+
+[[t]]
+vi = "Video đang được xem và đối chiếu người đăng trước khi đưa lên. Trong lúc chờ, bạn có thể mở trực tiếp các kênh dưới đây."
+en = "Videos are being watched and their uploaders checked before they are listed. Meanwhile you can open the channels below directly."
+ja = "動画は、内容と投稿者を確認してから掲載します。それまでは、下のチャンネルを直接開いてください。"
+
+[[t]]
+vi = "Mở kênh trên YouTube"
+en = "Open the channel on YouTube"
+ja = "YouTubeでチャンネルを開く"
+
+[[t]]
+vi = "Phát video: {0}"
+en = "Play video: {0}"
+ja = "動画を再生：{0}"
+
+[[t]]
+vi = "Kênh được QHealth chọn"
+en = "Channels selected by QHealth"
+ja = "QHealthが選んだチャンネル"
+
+[[t]]
+vi = ". "
+en = ". "
+ja = "。"
+
+[[t]]
+vi = "Chưa có kênh nào trong danh sách."
+en = "No channels in the list yet."
+ja = "チャンネルはまだありません。"
+
+[[t]]
+vi = "QHealth: sổ tay sức khỏe gia đình"
+en = "QHealth: family health handbook"
+ja = "QHealth：家族の健康手帳"
+
+[[t]]
+vi = "Dinh dưỡng, thực phẩm, thuốc, thực phẩm chức năng và việc cần làm theo từng độ tuổi, có nguồn Bộ Y tế."
+en = "Nutrition, foods, medicines, supplements and what to do at each age, with sources from Vietnam's Ministry of Health."
+ja = "栄養、食品、薬、健康食品、年齢ごとにすることを、ベトナム保健省などの出典つきで紹介します。"
+
+[[t]]
+vi = "Các chất dinh dưỡng"
+en = "Nutrients"
+ja = "栄養素"
+
+[[t]]
+vi = "Năng lượng, đạm, béo, bột đường, chất xơ, vitamin và chất khoáng: vai trò, nhu cầu khuyến nghị, nguồn thực phẩm."
+en = "Energy, protein, fat, carbohydrate, fibre, vitamins and minerals: what they do, recommended intakes and food sources."
+ja = "エネルギー、たんぱく質、脂質、炭水化物、食物繊維、ビタミン、ミネラルの働き、推奨量、多く含む食品。"
+
+[[t]]
+vi = "Thực phẩm nhiều {0}"
+en = "Foods high in {0}"
+ja = "{0}の多い食品"
+
+[[t]]
+vi = "Thực phẩm và thành phần dinh dưỡng"
+en = "Foods and their nutrition facts"
+ja = "食品と栄養成分"
+
+[[t]]
+vi = "Thành phần dinh dưỡng trong 100 g phần ăn được của thực phẩm quen thuộc ở Việt Nam."
+en = "Nutrition facts per 100 g edible portion of foods common in Vietnam."
+ja = "ベトナムでなじみのある食品の、可食部100 gあたりの栄養成分。"
+
+[[t]]
+vi = "Thành phần dinh dưỡng của {0} trong 100 g."
+en = "Nutrition facts of {0} per 100 g."
+ja = "{0} 100 gあたりの栄養成分。"
+
+[[t]]
+vi = "Theo độ tuổi: cần làm gì để phòng bệnh"
+en = "By age: what to do to prevent disease"
+ja = "年齢別：病気を防ぐためにすること"
+
+[[t]]
+vi = "Tiêm chủng, khám định kỳ, tầm soát, dinh dưỡng và vận động cho từng giai đoạn của đời người."
+en = "Vaccines, check-ups, screening, nutrition and activity for each stage of life."
+ja = "人生の段階ごとの予防接種、健康診断、検診、栄養、運動。"
+
+[[t]]
+vi = "Thuốc thường gặp trong gia đình"
+en = "Common household medicines"
+ja = "家庭でよく使う薬"
+
+[[t]]
+vi = "Công dụng, lưu ý và nhóm thuốc kê đơn hay không kê đơn. Không thay cho chỉ định của bác sĩ."
+en = "What they are for, cautions, and whether they need a prescription. Not a substitute for a doctor's instructions."
+ja = "用途、注意点、処方箋が必要かどうか。医師の指示に代わるものではありません。"
+
+[[t]]
+vi = "Thực phẩm chức năng: cái nào có bằng chứng?"
+en = "Supplements: which ones have evidence?"
+ja = "健康食品：根拠があるのはどれ？"
+
+[[t]]
+vi = "Vitamin, khoáng chất và thực phẩm bảo vệ sức khỏe phổ biến, xếp theo mức bằng chứng khoa học."
+en = "Common vitamins, minerals and food supplements, ordered by the strength of the scientific evidence."
+ja = "よく使われるビタミン、ミネラル、健康食品を、科学的根拠の強さの順に並べています。"
+
+[[t]]
+vi = "Kênh sức khỏe được chọn"
+en = "Selected health channels"
+ja = "厳選した健康チャンネル"
+
+[[t]]
+vi = "Kênh YouTube của cơ quan y tế, bệnh viện và bác sĩ có danh tính rõ ràng, kèm mức độ tin cậy."
+en = "YouTube channels of health authorities, hospitals and doctors with a clear identity, with how far to trust each."
+ja = "保健機関、病院、身元の明らかな医師のYouTubeチャンネルを、信頼度とともに紹介します。"
+
+[[t]]
+vi = "Khuyến cáo của Bộ Y tế"
+en = "Recommendations of Vietnam's Ministry of Health"
+ja = "ベトナム保健省の推奨"
+
+[[t]]
+vi = "Tháp dinh dưỡng, lời khuyên dinh dưỡng hợp lý, giới hạn muối và đường, tiêm chủng và khám sức khỏe theo hướng dẫn chính thức."
+en = "The food pyramid, healthy eating advice, limits for salt and sugar, vaccination and health checks from the official guidelines."
+ja = "栄養ピラミッド、健康的な食事の助言、塩と砂糖の上限、予防接種、健康診断を公式の指針に沿って紹介します。"
+
+[[t]]
+vi = "Độ tuổi, tiêm chủng và hướng dẫn của Bộ Y tế"
+en = "Ages, vaccination and Ministry of Health guidelines"
+ja = "年齢、予防接種、保健省の指針"
+
+[[t]]
+vi = "Thuốc và thực phẩm chức năng"
+en = "Medicines and supplements"
+ja = "薬と健康食品"
+
+[[t]]
+vi = "Khác"
+en = "Other"
+ja = "その他"
+
+[[t]]
+vi = "Mọi thông tin trên QHealth đều ghi nguồn. Đây là danh sách đầy đủ."
+en = "Everything on QHealth has a source. This is the full list."
+ja = "QHealthの情報にはすべて出典があります。これがその一覧です。"
+
+[[t]]
+vi = "Tính chỉ số BMI"
+en = "BMI calculator"
+ja = "BMI計算"
+
+[[t]]
+vi = "Tăng huyết áp"
+en = "High blood pressure"
+ja = "高血圧"
+
+[[t]]
+vi = "Tiểu đường"
+en = "Diabetes"
+ja = "糖尿病"
+
+[[t]]
+vi = "Mỡ máu"
+en = "Blood cholesterol"
+ja = "コレステロール"
+
+[[t]]
+vi = "Đau dạ dày"
+en = "Stomach ache"
+ja = "胃の痛み"
+
+[[t]]
+vi = "Mất ngủ"
+en = "Insomnia"
+ja = "不眠"
+
+[[t]]
+vi = "Dị ứng"
+en = "Allergy"
+ja = "アレルギー"
+
+[[t]]
+vi = "Tiêm chủng cho trẻ"
+en = "Vaccines for children"
+ja = "子どもの予防接種"
+
+[[t]]
+vi = "Loãng xương"
+en = "Osteoporosis"
+ja = "骨粗しょう症"
+
+[[t]]
+vi = "Thực phẩm nhiều sắt"
+en = "Foods high in iron"
+ja = "鉄の多い食品"
+
+[[t]]
+vi = "Tìm: {0}"
+en = "Search: {0}"
+ja = "検索：{0}"
+
+[[t]]
+vi = "Tìm chất dinh dưỡng, thực phẩm, thuốc, độ tuổi."
+en = "Search nutrients, foods, medicines and ages."
+ja = "栄養素、食品、薬、年齢を検索できます。"
+
+[[t]]
+vi = "Không tìm thấy trang"
+en = "Page not found"
+ja = "ページが見つかりません"
+
+[[t]]
+vi = "Thiếu cân"
+en = "Underweight"
+ja = "低体重"
+
+[[t]]
+vi = "Thấp hơn khoảng bình thường. Nếu sụt cân không rõ lý do hoặc ăn kém kéo dài, hãy đi khám."
+en = "Below the normal range. If you are losing weight without a clear reason or have been eating poorly for a long time, see a doctor."
+ja = "普通の範囲より低い値です。理由のない体重減少や、長く続く食欲不振があれば、受診してください。"
+
+[[t]]
+vi = "Bình thường"
+en = "Normal"
+ja = "普通"
+
+[[t]]
+vi = "Trong khoảng bình thường cho người châu Á (18,5–22,9)."
+en = "Within the normal range for Asian people (18.5–22.9)."
+ja = "アジア人の普通の範囲内です（18.5～22.9）。"
+
+[[t]]
+vi = "Thừa cân"
+en = "Overweight"
+ja = "過体重"
+
+[[t]]
+vi = "Từ BMI 23, nếu có thêm yếu tố nguy cơ, Bộ Y tế khuyên xét nghiệm tiểu đường."
+en = "From BMI 23, if you have another risk factor, the Ministry of Health advises a diabetes test."
+ja = "BMI 23以上でほかの危険因子がある場合、ベトナム保健省は糖尿病の検査を勧めています。"
+
+[[t]]
+vi = "Béo phì độ I"
+en = "Obesity grade I"
+ja = "肥満I度"
+
+[[t]]
+vi = "Bộ Y tế xếp vào béo phì. Nên gặp bác sĩ để kiểm tra đường huyết, huyết áp, mỡ máu và được tư vấn."
+en = "The Ministry of Health classes this as obesity. See a doctor to check blood sugar, blood pressure and cholesterol and to get advice."
+ja = "ベトナム保健省の分類では肥満です。医師に血糖、血圧、コレステロールを調べてもらい、助言を受けてください。"
+
+[[t]]
+vi = "Béo phì độ II"
+en = "Obesity grade II"
+ja = "肥満II度"
+
+[[t]]
+vi = "Bộ Y tế xếp vào béo phì độ II. Nên gặp bác sĩ để được đánh giá và điều trị."
+en = "The Ministry of Health classes this as obesity grade II. See a doctor for assessment and treatment."
+ja = "ベトナム保健省の分類では肥満II度です。医師の評価と治療を受けてください。"
+
+[[t]]
+vi = "{0} giây"
+en = "{0} s"
+ja = "{0}秒"
+
+[[t]]
+vi = "{0} phút"
+en = "{0} min"
+ja = "{0}分"
+
+[[t]]
+vi = "{0} giờ"
+en = "{0} h"
+ja = "{0}時間"
+
+[[t]]
+vi = "Tạm khoá do nhập sai nhiều lần. Thử lại sau {0}."
+en = "Locked for now after several wrong entries. Try again in {0}."
+ja = "何度も間違えたため、一時的にロックされています。{0}後にもう一度試してください。"
+
+[[t]]
+vi = "Khu vực riêng, cần mã PIN."
+en = "Private area, PIN needed."
+ja = "専用エリアです。PINが必要です。"
+
+[[t]]
+vi = "Mã PIN gồm đúng 6 chữ số."
+en = "The PIN is exactly 6 digits."
+ja = "PINは6桁の数字です。"
+
+[[t]]
+vi = "Đang kiểm tra một mã khác. Thử lại sau vài giây."
+en = "Another PIN is being checked. Try again in a few seconds."
+ja = "別のPINを確認しています。数秒後にもう一度試してください。"
+
+[[t]]
+vi = "Lỗi máy chủ. Thử lại."
+en = "Server error. Try again."
+ja = "サーバーエラーです。もう一度試してください。"
+
+[[t]]
+vi = "Không tạo được phiên. Thử lại."
+en = "Could not start a session. Try again."
+ja = "セッションを開始できませんでした。もう一度試してください。"
+
+[[t]]
+vi = "Sai mã PIN. Tạm khoá {0}."
+en = "Wrong PIN. Locked for {0}."
+ja = "PINが違います。{0}ロックされます。"
+
+[[t]]
+vi = "Sai mã PIN. Còn {0} lần thử trước khi bị tạm khoá."
+en = "Wrong PIN. Attempts left before a temporary lock: {0}."
+ja = "PINが違います。あと{0}回で一時的にロックされます。"
+
+[[t]]
+vi = "Khu vực này chưa được bật."
+en = "This area is not turned on."
+ja = "この機能は有効になっていません。"
+
+[[t]]
+vi = "Máy chủ đang lỗi, chưa thể mở khoá."
+en = "The server has a fault and cannot unlock right now."
+ja = "サーバーに問題があり、今は開けません。"
+
+[[t]]
+vi = "Chưa có dữ liệu đơn thuốc trên máy chủ."
+en = "There is no prescription data on the server yet."
+ja = "サーバーに処方箋のデータがまだありません。"
+
+[[t]]
+vi = "Dữ liệu đơn thuốc trên máy chủ bị lỗi. Báo người quản trị."
+en = "The prescription data on the server is damaged. Tell the administrator."
+ja = "サーバー上の処方箋データに問題があります。管理者に知らせてください。"
+
+[[t]]
+vi = "Yêu cầu không hợp lệ."
+en = "Invalid request."
+ja = "無効なリクエストです。"
+
+[[t]]
+vi = "Văn bản pháp luật"
+en = "Legal document"
+ja = "法令"
+
+[[t]]
+vi = "Cơ quan y tế"
+en = "Health authority"
+ja = "保健機関"
+
+[[t]]
+vi = "Cơ sở dữ liệu"
+en = "Database"
+ja = "データベース"
+
+[[t]]
+vi = "Nghiên cứu"
+en = "Research"
+ja = "研究"
+
+[[t]]
+vi = "Tài liệu tham khảo"
+en = "Reference"
+ja = "参考資料"
+
+[[t]]
+vi = "Video"
+en = "Video"
+ja = "動画"
+
+[[t]]
+vi = "Báo chí"
+en = "News"
+ja = "報道"
+
+[[t]]
+vi = "Năng lượng"
+en = "Energy"
+ja = "エネルギー"
+
+[[t]]
+vi = "Chất sinh năng lượng và chất xơ"
+en = "Energy nutrients and fibre"
+ja = "エネルギー源となる栄養素と食物繊維"
+
+[[t]]
+vi = "Vitamin"
+en = "Vitamins"
+ja = "ビタミン"
+
+[[t]]
+vi = "Chất khoáng"
+en = "Minerals"
+ja = "ミネラル"
+
+[[t]]
+vi = "Nước và chất khác"
+en = "Water and others"
+ja = "水とその他"
+
+[[t]]
+vi = "Dành cho nam"
+en = "For men"
+ja = "男性向け"
+
+[[t]]
+vi = "Dành cho nữ"
+en = "For women"
+ja = "女性向け"
+
+[[t]]
+vi = "Ngũ cốc"
+en = "Grains"
+ja = "穀類"
+
+[[t]]
+vi = "Khoai củ"
+en = "Roots and tubers"
+ja = "いも類"
+
+[[t]]
+vi = "Đậu đỗ"
+en = "Beans and pulses"
+ja = "豆類"
+
+[[t]]
+vi = "Quả"
+en = "Fruit"
+ja = "果物"
+
+[[t]]
+vi = "Thịt"
+en = "Meat"
+ja = "肉"
+
+[[t]]
+vi = "Cá và hải sản"
+en = "Fish and seafood"
+ja = "魚介類"
+
+[[t]]
+vi = "Trứng"
+en = "Eggs"
+ja = "卵"
+
+[[t]]
+vi = "Sữa"
+en = "Milk and dairy"
+ja = "乳製品"
+
+[[t]]
+vi = "Dầu mỡ"
+en = "Oils and fats"
+ja = "油脂"
+
+[[t]]
+vi = "Hạt"
+en = "Nuts and seeds"
+ja = "種実類"
+
+[[t]]
+vi = "Đồ uống"
+en = "Drinks"
+ja = "飲み物"
+
+[[t]]
+vi = "Món ăn"
+en = "Dishes"
+ja = "料理"
+
+[[t]]
+vi = "Tiêm chủng"
+en = "Vaccines"
+ja = "予防接種"
+
+[[t]]
+vi = "Tầm soát"
+en = "Screening"
+ja = "検診"
+
+[[t]]
+vi = "Khám định kỳ"
+en = "Check-ups"
+ja = "健康診断"
+
+[[t]]
+vi = "Vận động"
+en = "Activity"
+ja = "運動"
+
+[[t]]
+vi = "Giấc ngủ"
+en = "Sleep"
+ja = "睡眠"
+
+[[t]]
+vi = "Thói quen"
+en = "Habits"
+ja = "習慣"
+
+[[t]]
+vi = "An toàn"
+en = "Safety"
+ja = "安全"
+
+[[t]]
+vi = "Không kê đơn (DM 2017)"
+en = "Non-prescription (2017 list)"
+ja = "非処方薬（2017年リスト）"
+
+[[t]]
+vi = "Kê đơn"
+en = "Prescription only"
+ja = "処方薬"
+
+[[t]]
+vi = "Tuỳ dạng, hàm lượng"
+en = "Depends on form and strength"
+ja = "形・含量による"
+
+[[t]]
+vi = "Chưa xác định"
+en = "Not confirmed"
+ja = "未確認"
+
+[[t]]
+vi = "Bằng chứng rõ, cho đúng đối tượng"
+en = "Clear evidence for the right people"
+ja = "対象が合えば根拠は明確"
+
+[[t]]
+vi = "Bằng chứng một phần"
+en = "Partial evidence"
+ja = "根拠は一部"
+
+[[t]]
+vi = "Ít hoặc chưa có bằng chứng"
+en = "Little or no evidence"
+ja = "根拠はほとんどない"
+
+[[t]]
+vi = "Khuyến cáo không dùng thường quy"
+en = "Advised against routine use"
+ja = "日常的な使用は勧められない"
+
+[[t]]
+vi = "Kênh bệnh viện"
+en = "Hospital channel"
+ja = "病院のチャンネル"
+
+[[t]]
+vi = "Bác sĩ đã xác minh"
+en = "Verified doctor"
+ja = "確認済みの医師"
+
+[[t]]
+vi = "Ý kiến cá nhân bác sĩ"
+en = "A doctor's personal opinion"
+ja = "医師個人の意見"
+
+[[t]]
+vi = "calo kcal năng lượng thành phần dinh dưỡng"
+en = "calories kcal energy nutrition facts"
+ja = "カロリー kcal エネルギー 栄養成分"
+
+[[t]]
+vi = "giàu rau quả thịt cá món ăn"
+en = "rich source vegetables fruit meat fish dishes"
+ja = "多い 豊富 野菜 果物 肉 魚 料理"
+
+[[t]]
+vi = "Xếp hạng"
+en = "Ranking"
+ja = "ランキング"
+
+[[t]]
+vi = "Xếp hạng thực phẩm theo lượng trong 100 g phần ăn được."
+en = "Foods ranked by the amount in 100 g edible portion."
+ja = "可食部100 gあたりの量で食品を並べています。"
+
+[[t]]
+vi = "Hướng dẫn"
+en = "Guides"
+ja = "ガイド"
+
+[[t]]
+vi = "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng cho người châu Á."
+en = "Enter height and weight to see whether you are underweight, normal, overweight or obese by the limits for Asian people."
+ja = "身長と体重を入力すると、低体重、普通、過体重、肥満のどれかがアジア人向けの基準でわかります。"
+
+[[t]]
+vi = "bmi, béo phì, thừa cân, thiếu cân, cân nặng, cân nặng chuẩn, chiều cao, vòng bụng, vòng eo"
+en = "bmi, obesity, obese, overweight, underweight, weight, ideal weight, healthy weight, height, waist"
+ja = "bmi、肥満、過体重、低体重、体重、標準体重、適正体重、身長、腹囲、ウエスト"
+
+[[t]]
+vi = "Video bác sĩ"
+en = "Doctor's video"
+ja = "医師の動画"
+
+[[t]]
+vi = "Mang thai"
+en = "Pregnancy"
+ja = "妊娠"
+
+[[t]]
+vi = "Rau"
+en = "Vegetables"
+ja = "野菜"

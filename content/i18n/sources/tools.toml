@@ -1,0 +1,16 @@
+# English and Japanese for content/sources/tools.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Bảng 4.1, phân loại theo tiêu chuẩn WHO áp dụng cho người châu Á: dưới 18,5 thiếu cân; 18,5–22,9 bình thường; 23–24,9 thừa cân; 25–29,9 béo phì độ I; từ 30 béo phì độ II. Mục 4.2: béo phì dạng nam khi vòng bụng từ 90 cm ở nam, từ 80 cm ở nữ. Bản PDF để trống số và ngày; số 2892, ngày 22/10/2022 theo bản đăng trên hoatieu.vn."
+en = "Table 4.1, classes by the WHO standard for Asians: under 18.5 underweight; 18.5–22.9 normal; 23–24.9 overweight; 25–29.9 obese class I; from 30 obese class II. Section 4.2: abdominal obesity when the waist is 90 cm or more in men, 80 cm or more in women. The PDF leaves the number and date blank; the number 2892 and the date 22 October 2022 come from the copy on hoatieu.vn."
+ja = "表4.1、アジア人向けWHO基準による分類：18.5未満は低体重、18.5～22.9は普通、23～24.9は過体重、25～29.9は肥満I度、30以上は肥満II度。4.2節：腹囲が男性90 cm以上、女性80 cm以上で腹部肥満。PDFでは番号と日付が空欄で、番号2892と日付2022年10月22日はhoatieu.vn掲載の版によります。"
+
+[[t]]
+vi = "Bảng và biểu đồ BMI theo tuổi, riêng cho nam và nữ, 5–19 tuổi. Ngưỡng: gầy dưới -2SD, thừa cân trên +1SD (tương đương BMI 25 ở tuổi 19). Bổ sung cho chuẩn tăng trưởng trẻ dưới 5 tuổi (WHO, 4/2006)."
+en = "BMI-for-age tables and charts, separate for boys and girls, ages 5–19. Cut-offs: thin below -2SD, overweight above +1SD (equal to BMI 25 at age 19). Complements the growth standards for children under 5 (WHO, 4/2006)."
+ja = "5～19歳の年齢別BMIの表とグラフ（男女別）。基準：やせは-2SD未満、過体重は+1SD超（19歳でBMI 25に相当）。5歳未満の成長基準（WHO、4/2006）を補うものです。"
+
+[[t]]
+vi = "Chuẩn tăng trưởng trẻ từ 0 đến 5 tuổi (60 tháng), có BMI theo tuổi."
+en = "Growth standards for children from 0 to 5 years (60 months), including BMI-for-age."
+ja = "0～5歳（60か月）の子どもの成長基準。年齢別BMIを含む。"

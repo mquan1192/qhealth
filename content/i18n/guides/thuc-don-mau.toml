@@ -1,0 +1,186 @@
+# English and Japanese for content/guides/thuc-don-mau.md. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Thực đơn mẫu trong hướng dẫn của Bộ Y tế"
+en = "Sample menus in Ministry of Health guidance"
+ja = "保健省の指針にある献立例"
+
+[[t]]
+vi = "Bộ Y tế đã công bố thực đơn mẫu theo cân nặng và độ tuổi trong hướng dẫn dinh dưỡng năm 2021 cho người nhiễm COVID-19 nhẹ tại nhà. Trang này tóm tắt cách các thực đơn đó chia bữa và khẩu phần."
+en = "In its 2021 nutrition guidance for people with mild COVID-19 at home, the Ministry of Health published sample menus by weight and age. This page sums up how those menus split meals and portions."
+ja = "保健省は2021年、自宅で療養する軽症のCOVID-19の人向けの栄養指針で、体重・年齢別の献立例を公表しました。このページでは、食事の分け方と量を要約します。"
+
+[[t]]
+vi = "## Đọc trước khi dùng"
+en = "## Read this first"
+ja = "## 使う前に"
+
+[[t]]
+vi = "Chúng tôi chưa tìm thấy một bộ **thực đơn mẫu chung cho người khỏe mạnh** do Bộ Y tế hoặc Viện Dinh dưỡng ban hành. Chiến lược quốc gia về dinh dưỡng có nhắc tới thực đơn bữa ăn học đường \"đáp ứng hướng dẫn của Bộ Y tế\", nhưng chúng tôi chưa đọc được văn bản hướng dẫn đó."
+en = "We have not found a set of **general sample menus for healthy people** issued by the Ministry of Health or the National Institute of Nutrition. The National Nutrition Strategy mentions school meal menus \"that follow Ministry of Health guidance\", but we have not been able to read that guidance."
+ja = "保健省や国立栄養研究所が公布した**健康な人向けの一般的な献立例**は、まだ見つかっていません。国家栄養戦略には「保健省の指針に沿った」学校給食の献立への言及がありますが、その指針はまだ読めていません。"
+
+[[t]]
+vi = "Bộ thực đơn mẫu đầy đủ nhất mà chúng tôi đọc được nằm trong tài liệu **\"Hướng dẫn chế độ dinh dưỡng cho người nhiễm COVID-19 tại nhà\"** của Bộ Y tế (tháng 8/2021, Cục Quản lý Khám, chữa bệnh chủ biên). Tài liệu viết cho người nhiễm COVID-19 nhẹ hoặc không triệu chứng, nhưng cách chia bữa và khẩu phần là ví dụ cụ thể về một ngày ăn cân đối. Số hiệu quyết định ban hành để trống trong bản chúng tôi đọc."
+en = "The most complete set we could read is in the Ministry of Health's **\"Nutrition guidance for people with COVID-19 at home\"** (August 2021, lead editor: the Medical Services Administration). It was written for people with mild or symptom-free COVID-19, but the way it splits meals and portions is a concrete example of a balanced day. The number of the issuing decision is blank in the copy we read."
+ja = "読めた中で最も充実した献立例は、保健省の**「自宅療養中のCOVID-19の人のための栄養指針」**（2021年8月、編集責任：診療管理局）にあります。軽症または無症状のCOVID-19の人向けですが、食事の分け方と量は、バランスのとれた一日の具体例になります。読んだ版では、公布した決定の番号が空欄でした。"
+
+[[t]]
+vi = "Đây **không** phải chế độ ăn cho người có bệnh mạn tính (tiểu đường, bệnh thận…). Người bệnh cần chế độ ăn riêng theo bác sĩ."
+en = "This is **not** a diet for people with long-term disease (diabetes, kidney disease…). They need their own diet from a doctor."
+ja = "これは慢性の病気（糖尿病、腎臓病など）のある人の食事療法では**ありません**。病気のある人には、医師による個別の食事療法が必要です。"
+
+[[t]]
+vi = "## Các thực đơn có trong tài liệu"
+en = "## Menus in the document"
+ja = "## 文書にある献立"
+
+[[t]]
+vi = """
+| Phụ lục | Dành cho | Năng lượng khoảng |
+|---|---|---|
+| 1.1 | Người lớn 45–50 kg | 1.350–1.450 kcal/ngày |
+| 1.2 | Người lớn 50–55 kg | 1.500–1.600 kcal/ngày |
+| 1.3 | Người lớn 60–70 kg | 1.800–2.000 kcal/ngày |
+| 1.4 | Người lớn 70–75 kg | 2.000–2.200 kcal/ngày |
+| 2.1 | Trẻ 2–5 tuổi | 1.300 kcal/ngày |
+| 2.2 | Trẻ 6–9 tuổi | 1.800 kcal/ngày |
+| 2.3 | Trẻ 11–12 tuổi | 2.100 kcal/ngày |
+| 2.4 | Trẻ 13–15 tuổi | 2.500 kcal/ngày |
+| 2.5 | Trẻ 16–19 tuổi | 2.800 kcal/ngày |"""
+en = """
+| Appendix | For | Energy, about |
+|---|---|---|
+| 1.1 | Adults 45–50 kg | 1,350–1,450 kcal/day |
+| 1.2 | Adults 50–55 kg | 1,500–1,600 kcal/day |
+| 1.3 | Adults 60–70 kg | 1,800–2,000 kcal/day |
+| 1.4 | Adults 70–75 kg | 2,000–2,200 kcal/day |
+| 2.1 | Children 2–5 years | 1,300 kcal/day |
+| 2.2 | Children 6–9 years | 1,800 kcal/day |
+| 2.3 | Children 11–12 years | 2,100 kcal/day |
+| 2.4 | Children 13–15 years | 2,500 kcal/day |
+| 2.5 | Children 16–19 years | 2,800 kcal/day |"""
+ja = """
+| 付録 | 対象 | エネルギーの目安 |
+|---|---|---|
+| 1.1 | 成人45～50 kg | 1,350～1,450 kcal/日 |
+| 1.2 | 成人50～55 kg | 1,500～1,600 kcal/日 |
+| 1.3 | 成人60～70 kg | 1,800～2,000 kcal/日 |
+| 1.4 | 成人70～75 kg | 2,000～2,200 kcal/日 |
+| 2.1 | 子ども2～5歳 | 1,300 kcal/日 |
+| 2.2 | 子ども6～9歳 | 1,800 kcal/日 |
+| 2.3 | 子ども11～12歳 | 2,100 kcal/日 |
+| 2.4 | 子ども13～15歳 | 2,500 kcal/日 |
+| 2.5 | 子ども16～19歳 | 2,800 kcal/日 |"""
+
+[[t]]
+vi = "## Nguyên tắc chung của tài liệu"
+en = "## General principles in the document"
+ja = "## 文書の基本原則"
+
+[[t]]
+vi = """
+- Năng lượng khoảng 30–35 kcal cho mỗi kg cân nặng mỗi ngày; đạm 15–20%, chất béo 20–25%, bột đường 50–65% năng lượng.
+- Ba bữa chính và 1–2 bữa phụ; bữa phụ có sữa hoặc sản phẩm từ sữa.
+- Khoảng 300 g rau và 200 g quả mỗi ngày; chất xơ 18–20 g.
+- Muối 5 g mỗi ngày; đường dưới 10% năng lượng (trẻ em dưới 5%).
+- Trẻ em ăn ít nhất 5 trong 8 nhóm thực phẩm mỗi ngày."""
+en = """
+- Energy about 30–35 kcal per kg of body weight a day; protein 15–20%, fat 20–25%, carbohydrate 50–65% of energy.
+- Three main meals and 1–2 snacks; snacks include milk or dairy products.
+- About 300 g of vegetables and 200 g of fruit a day; fibre 18–20 g.
+- Salt 5 g a day; sugar under 10% of energy (children under 5%).
+- Children eat at least 5 of the 8 food groups every day."""
+ja = """
+- エネルギーは体重1 kgあたり1日約30～35 kcal。たんぱく質15～20%、脂質20～25%、炭水化物50～65%（エネルギー比）。
+- 主な食事3回と間食1～2回。間食には牛乳か乳製品を入れる。
+- 1日に野菜約300 g、果物200 g。食物繊維18～20 g。
+- 塩は1日5 g。糖はエネルギーの10%未満（子どもは5%未満）。
+- 子どもは毎日、8つの食品群のうち5つ以上を食べる。"""
+
+[[t]]
+vi = "Mức uống nước trong tài liệu tính cho người đang sốt, nên chúng tôi không đưa vào đây."
+en = "The water intake in the document is for people with a fever, so we leave it out here."
+ja = "文書の水分量は発熱中の人向けのため、ここには載せません。"
+
+[[t]]
+vi = "## Ví dụ một ngày (tóm tắt món, không chép bảng định lượng)"
+en = "## Example of one day (dishes only, without the amounts)"
+ja = "## 一日の例（料理のみ、量の表は省略）"
+
+[[t]]
+vi = "**Người lớn 50–55 kg, thực đơn 1 (khoảng 1.500–1.600 kcal):**"
+en = "**Adults 50–55 kg, menu 1 (about 1,500–1,600 kcal):**"
+ja = "**成人50～55 kg、献立1（約1,500～1,600 kcal）：**"
+
+[[t]]
+vi = """
+- Sáng: phở gà.
+- Giữa buổi sáng: một ít lê.
+- Trưa: cơm, thịt gà, thịt lợn, rau.
+- Giữa buổi chiều: một ít na.
+- Tối: cơm, cá rô phi, thịt lợn, rau."""
+en = """
+- Breakfast: chicken pho.
+- Mid-morning: a little pear.
+- Lunch: rice, chicken, pork, vegetables.
+- Mid-afternoon: a little custard apple.
+- Dinner: rice, tilapia, pork, vegetables."""
+ja = """
+- 朝：鶏肉のフォー。
+- 午前の間食：梨を少し。
+- 昼：ご飯、鶏肉、豚肉、野菜。
+- 午後の間食：釈迦頭を少し。
+- 夕：ご飯、ティラピア、豚肉、野菜。"""
+
+[[t]]
+vi = "**Trẻ 6–9 tuổi (khoảng 1.800 kcal):**"
+en = "**Children 6–9 years (about 1,800 kcal):**"
+ja = "**子ども6～9歳（約1,800 kcal）：**"
+
+[[t]]
+vi = """
+- Sáng: cháo cá nấu rau, một ít quýt.
+- Giữa buổi sáng: một cốc sữa.
+- Trưa: cơm, thịt lợn băm, đậu phụ sốt cà chua, súp lơ xanh, canh rau.
+- Giữa buổi chiều: dưa hấu.
+- Tối: cơm, thịt bò xào giá, canh rau.
+- Trước khi ngủ: một cốc sữa."""
+en = """
+- Breakfast: fish porridge with vegetables, a little mandarin.
+- Mid-morning: a glass of milk.
+- Lunch: rice, minced pork, tofu in tomato sauce, broccoli, vegetable soup.
+- Mid-afternoon: watermelon.
+- Dinner: rice, stir-fried beef with bean sprouts, vegetable soup.
+- Before bed: a glass of milk."""
+ja = """
+- 朝：野菜入りの魚のおかゆ、みかんを少し。
+- 午前の間食：牛乳1杯。
+- 昼：ご飯、豚ひき肉、豆腐のトマトソース、ブロッコリー、野菜スープ。
+- 午後の間食：すいか。
+- 夕：ご飯、牛肉ともやしの炒め物、野菜スープ。
+- 寝る前：牛乳1杯。"""
+
+[[t]]
+vi = "Định lượng từng món (gam, ml) có trong tài liệu gốc; hãy mở liên kết ở mục Nguồn để xem."
+en = "The amount of each dish (grams, ml) is in the original document; open the link under Sources to see it."
+ja = "各料理の量（グラム、ml）は元の文書にあります。「出典」のリンクからご覧ください。"
+
+[[t]]
+vi = "## Áp dụng cho gia đình"
+en = "## For your family"
+ja = "## 家庭での応用"
+
+[[t]]
+vi = """
+- Mỗi bữa chính có đủ: tinh bột, một món đạm (thay đổi giữa cá, thịt, trứng, đậu), rau, và quả tráng miệng hoặc bữa phụ.
+- Tổ chức bữa ăn gia đình, ăn đủ ba bữa, không bỏ bữa sáng (lời khuyên số 9 của Bộ Y tế, 2024).
+- Điều chỉnh lượng cơm theo nhu cầu năng lượng của từng người: xem [Nhu cầu năng lượng](/huong-dan/nhu-cau-nang-luong)."""
+en = """
+- Every main meal has a starch, a protein dish (rotate fish, meat, eggs, beans), vegetables, and fruit as dessert or a snack.
+- Hold family meals, eat all three meals, do not skip breakfast (tip 9 of the Ministry of Health, 2024).
+- Adjust the amount of rice to each person's energy needs: see [Energy needs](/huong-dan/nhu-cau-nang-luong)."""
+ja = """
+- 主な食事には、主食、たんぱく質のおかず（魚、肉、卵、豆を順に）、野菜をそろえ、果物をデザートか間食にとります。
+- 家族で食事をし、3食をきちんととり、朝食を抜かないようにします（保健省の助言9、2024年）。
+- ご飯の量は一人ひとりのエネルギー必要量に合わせます。[エネルギー必要量](/huong-dan/nhu-cau-nang-luong)をご覧ください。"""

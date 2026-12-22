@@ -1,15 +1,17 @@
 //! Router, shared state and response helpers.
 
+use std::convert::Infallible;
 use std::sync::Arc;
 
 use axum::Router;
-use axum::extract::{Path, Query, Request, State};
+use axum::extract::{FromRequestParts, OriginalUri, Path, Query, Request, State};
 use axum::http::header::{CACHE_CONTROL, CONTENT_TYPE, COOKIE, LOCATION, SET_COOKIE};
+use axum::http::request::Parts;
 use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode};
 use axum::middleware::{self, Next};
-use axum::response::{IntoResponse, Response};
+use axum::response::{IntoResponse, Redirect, Response};
 use axum::routing::{get, post};
-use qhealth_content::Library;
+use qhealth_content::{Lang, Library};
 use serde::Deserialize;
 use tower_http::compression::CompressionLayer;
 
@@ -25,7 +27,8 @@ font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com;
 base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 
 pub struct AppState {
-    pub lib: Library,
+    /// The content in every language, in the order of [`Lang::ALL`].
+    pub libs: [Library; 3],
     pub cfg: Config,
     pub assets: Assets,
     pub vault: Option<VaultRuntime>,
@@ -33,9 +36,62 @@ pub struct AppState {
 
 pub type Shared = Arc<AppState>;
 
-pub fn router(state: Shared) -> Router {
+/// One visit to a page: the shared state, the language of the address and
+/// the request headers.
+pub struct Site {
+    state: Shared,
+    pub lang: Lang,
+    pub headers: HeaderMap,
+}
+
+impl Site {
+    /// The content in the language of the page.
+    pub fn lib(&self) -> &Library {
+        let [vi, en, ja] = &self.state.libs;
+        match self.lang {
+            Lang::Vi => vi,
+            Lang::En => en,
+            Lang::Ja => ja,
+        }
+    }
+
+    pub fn theme(&self) -> &'static str {
+        theme_of(&self.headers)
+    }
+
+    pub fn shared(&self) -> Shared {
+        self.state.clone()
+    }
+}
+
+impl std::ops::Deref for Site {
+    type Target = AppState;
+
+    fn deref(&self) -> &AppState {
+        &self.state
+    }
+}
+
+impl FromRequestParts<Shared> for Site {
+    type Rejection = Infallible;
+
+    async fn from_request_parts(parts: &mut Parts, state: &Shared) -> Result<Self, Infallible> {
+        // Under `nest` the inner routes see the path without `/en`.
+        let uri = parts
+            .extensions
+            .get::<OriginalUri>()
+            .map_or(&parts.uri, |u| &u.0);
+        Ok(Self {
+            state: state.clone(),
+            lang: Lang::of_path(uri.path()),
+            headers: parts.headers.clone(),
+        })
+    }
+}
+
+/// The pages, the same for every language.
+fn site() -> Router<Shared> {
     Router::new()
-        .route("/", get(pages::home))
         .route("/dinh-duong", get(pages::nutrients))
         .route("/dinh-duong/{slug}", get(pages::nutrient))
         .route("/thuc-pham", get(pages::foods))
@@ -52,10 +108,22 @@ pub fn router(state: Shared) -> Router {
         .route("/bmi", get(pages::bmi))
         .route("/nguon", get(pages::sources))
         .route("/tim-kiem", get(pages::search))
-        .route("/api/search.json", get(pages::search_index))
+        .route("/api/goi-y", get(pages::suggest))
         .route("/don-thuoc", get(vault_web::show))
         .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
         .route("/don-thuoc/khoa", post(vault_web::lock))
+}
+
+pub fn router(state: Shared) -> Router {
+    Router::new()
+        .route("/", get(pages::home))
+        .route("/en/", get(pages::home))
+        .route("/ja/", get(pages::home))
+        .route("/en", get(|| async { Redirect::permanent("/en/") }))
+        .route("/ja", get(|| async { Redirect::permanent("/ja/") }))
+        .merge(site())
+        .nest("/en", site())
+        .nest("/ja", site())
         .route("/giao-dien", get(theme))
         .route(
             "/healthz",
@@ -93,14 +161,10 @@ async fn asset(State(s): State<Shared>, Path(name): Path<String>, headers: Heade
     s.assets.hashed(&name, &headers)
 }
 
-async fn fixed_file(
-    State(s): State<Shared>,
-    Path(name): Path<String>,
-    headers: HeaderMap,
-) -> Response {
-    let res = s.assets.fixed(&name, &headers);
+async fn fixed_file(s: Site, Path(name): Path<String>) -> Response {
+    let res = s.assets.fixed(&name, &s.headers);
     if res.status() == StatusCode::NOT_FOUND {
-        return pages::not_found(State(s), headers).await;
+        return pages::missing(&s);
     }
     res
 }

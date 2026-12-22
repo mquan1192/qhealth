@@ -1,0 +1,51 @@
+# English and Japanese for content/videos.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Kênh chính thức của Bộ Y tế Việt Nam"
+en = "Official channel of the Ministry of Health of Vietnam"
+ja = "ベトナム保健省の公式チャンネル"
+
+[[t]]
+vi = "Đơn vị truyền thông giáo dục sức khỏe thuộc Bộ Y tế"
+en = "Health education and communication unit of the Ministry of Health"
+ja = "保健省の健康教育・広報機関"
+
+[[t]]
+vi = "Viện Dinh dưỡng Quốc gia, Bộ Y tế: cơ quan về nhu cầu dinh dưỡng của người Việt"
+en = "National Institute of Nutrition, Ministry of Health: the body responsible for the nutritional needs of Vietnamese people"
+ja = "保健省の国立栄養研究所：ベトナム人の栄養必要量を扱う機関"
+
+[[t]]
+vi = "Bệnh viện tuyến cuối ở Hà Nội"
+en = "Top-level referral hospital in Hanoi"
+ja = "ハノイの最上位の基幹病院"
+
+[[t]]
+vi = "Trang kênh chưa ghi đơn vị vận hành; QHealth đang đối chiếu với website bệnh viện."
+en = "The channel page does not name its operator; QHealth is checking against the hospital's website."
+ja = "チャンネルのページに運営者の記載がなく、QHealthが病院のウェブサイトと照合しています。"
+
+[[t]]
+vi = "Hệ thống bệnh viện tư nhân, thành lập năm 2012"
+en = "Private hospital group, founded in 2012"
+ja = "2012年設立の民間病院グループ"
+
+[[t]]
+vi = "Bệnh viện tư: một số video có nội dung giới thiệu dịch vụ."
+en = "Private hospital: some videos promote its services."
+ja = "民間病院：一部の動画はサービスの紹介を含みます。"
+
+[[t]]
+vi = "Hệ thống bệnh viện tư nhân; bác sĩ xuất hiện có tên"
+en = "Private hospital group; doctors appear by name"
+ja = "民間病院グループ。医師が実名で出演"
+
+[[t]]
+vi = "BS Trần Văn Phúc, Bệnh viện Đa khoa Saint Paul (Hà Nội), chuyên ngành chẩn đoán hình ảnh"
+en = "Dr Trần Văn Phúc, Saint Paul General Hospital (Hanoi), specialist in diagnostic imaging"
+ja = "チャン・ヴァン・フック医師、サンポール総合病院（ハノイ）、専門は画像診断"
+
+[[t]]
+vi = "Nhiều video nói về liều vi chất và thực phẩm bổ sung. Đây là ý kiến của một bác sĩ, chuyên ngành chính là chẩn đoán hình ảnh: hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trước khi tự bổ sung. Có kênh khác dùng tên tương tự; QHealth chỉ liệt kê kênh này."
+en = "Many videos discuss doses of micronutrients and supplements. These are the views of one doctor whose main specialty is diagnostic imaging: check against the Ministry of Health's recommended intakes before supplementing on your own. Other channels use similar names; QHealth lists only this one."
+ja = "微量栄養素やサプリメントの量を扱う動画が多くあります。画像診断を主な専門とする一人の医師の意見です。自分で補う前に、保健省の推奨量と照らし合わせてください。似た名前のチャンネルがほかにもありますが、QHealthが載せるのはこのチャンネルだけです。"

@@ -1,0 +1,46 @@
+# English and Japanese for the dates of sources that hold words.
+
+[[t]]
+vi = "2019-02-28 (cập nhật 2021-03-16)"
+en = "2019-02-28 (updated 2021-03-16)"
+ja = "2019-02-28（更新 2021-03-16）"
+
+[[t]]
+vi = "2021-05-26 (sửa 2024-11-07)"
+en = "2021-05-26 (revised 2024-11-07)"
+ja = "2021-05-26（改訂 2024-11-07）"
+
+[[t]]
+vi = "2024-11-04 (chuyên luận dạng gói uống)"
+en = "2024-11-04 (monograph for oral sachets)"
+ja = "2024-11-04（内服用分包の項）"
+
+[[t]]
+vi = "bộ tháp giai đoạn 2016–2020"
+en = "pyramids for 2016–2020"
+ja = "2016～2020年のピラミッド"
+
+[[t]]
+vi = "không ghi ngày"
+en = "no date given"
+ja = "日付の記載なし"
+
+[[t]]
+vi = "không ghi ngày cập nhật trên phần đã đọc"
+en = "no update date on the part we read"
+ja = "閲覧した部分に更新日の記載なし"
+
+[[t]]
+vi = "không ghi ngày trong bản đọc"
+en = "no date in the copy we read"
+ja = "閲覧した版に日付の記載なし"
+
+[[t]]
+vi = "không rõ"
+en = "unknown"
+ja = "不明"
+
+[[t]]
+vi = "nhiều năm, từ 2017 đến 2025 tùy khuyến nghị"
+en = "several years, from 2017 to 2025 depending on the recommendation"
+ja = "推奨ごとに異なる（2017～2025年）"

@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="vi" data-theme="{{ page.theme }}">
+<html lang="{{ page.lang.code() }}" data-base="{{ page.lang.base() }}" data-theme="{{ page.theme }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ page.title }}{% if page.path != "/" %} · QHealth{% endif %}</title>
 {% if !page.description.is_empty() %}<meta name="description" content="{{ page.description }}">{% endif %}
-{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% for l in page.langs() %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ page.origin }}{{ l.href }}">{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ page.origin }}{{ page.path }}">{% endif %}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0e6b55">
 <link rel="icon" href="{{ page.icon }}" type="image/svg+xml">
@@ -13,30 +13,31 @@
 <script type="module" src="{{ page.js }}"></script>
 </head>
 <body>
-<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<a class="skip" href="#main">{{ page.t("Bỏ qua, tới nội dung") }}</a>
 <header class="site-head">
  <div class="head-glass lg">
   <span class="lg__lens" aria-hidden="true"></span>
   <div class="head-row">
-    <a class="brand" href="/" aria-label="QHealth, trang chủ">
+    <a class="brand" href="{{ page.lang.base() }}/" aria-label="{{ page.t("QHealth, trang chủ") }}">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="9"/><path d="M16 9v14M9 16h14"/></svg>
       <span class="brand-name">QHealth</span>
-      <span class="brand-tag">Sổ tay sức khỏe gia đình</span>
+      <span class="brand-tag">{{ page.t("Sổ tay sức khỏe gia đình") }}</span>
     </a>
-    <form class="search" action="/tim-kiem" method="get" role="search">
-      <label class="sr" for="q">Tìm kiếm</label>
-      <input id="q" name="q" type="search" value="{{ page.q }}" placeholder="Tìm: sắt, cá thu, 50 tuổi, paracetamol…" autocomplete="off" enterkeyhint="search" data-instant>
-      <button type="submit" aria-label="Tìm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
-      <div class="instant" role="listbox" aria-label="Gợi ý" hidden></div>
+    <form class="search" data-search action="{{ page.lang.base() }}/tim-kiem" method="get" role="search">
+      <label class="sr" for="q">{{ page.t("Tìm kiếm") }}</label>
+      <input id="q" name="q" type="search" value="{{ page.q }}" placeholder="{{ page.t("Tìm: sắt, cá thu, 50 tuổi, paracetamol…") }}" autocomplete="off" enterkeyhint="search" data-instant>
+      <button type="submit" aria-label="{{ page.t("Tìm") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
     </form>
-    <a class="theme-btn" href="/giao-dien?chon={% if page.theme == "dark" %}light{% else %}dark{% endif %}&amp;ve={{ page.path|urlencode }}" data-theme-toggle aria-label="Đổi giao diện sáng hoặc tối">
+    <nav class="langs" aria-label="{{ page.t("Ngôn ngữ") }}">{% for l in page.langs() %}<a href="{{ l.href }}" lang="{{ l.code }}" hreflang="{{ l.code }}" title="{{ l.name }}"{% if l.current %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="sr">{{ l.name }}</span></a>{% endfor %}</nav>
+    <a class="theme-btn" href="/giao-dien?chon={% if page.theme == "dark" %}light{% else %}dark{% endif %}&amp;ve={{ page.here()|urlencode }}" data-theme-toggle aria-label="{{ page.t("Đổi giao diện sáng hoặc tối") }}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
     </a>
   </div>
-  <nav class="nav" aria-label="Mục chính">
-    {% for item in page.nav_items() %}<a href="{{ item.href }}"{% if item.key == page.nav %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
-    <a class="nav-tool" href="/bmi"{% if page.nav == "bmi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0"/><path d="m12 18 4-6"/></svg>BMI</a>
-    <a class="nav-vault" href="/don-thuoc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Đơn thuốc</a>
+  <nav class="nav" aria-label="{{ page.t("Mục chính") }}">
+    {% for item in page.nav_items() %}<a href="{{ page.lang.base() }}{{ item.href }}"{% if item.key == page.nav %} aria-current="page"{% endif %}>{{ page.t(item.label) }}</a>{% endfor %}
+    <a class="nav-tool" href="{{ page.lang.base() }}/bmi"{% if page.nav == "bmi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0"/><path d="m12 18 4-6"/></svg>BMI</a>
+    <a class="nav-vault" href="{{ page.lang.base() }}/don-thuoc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>{{ page.t("Đơn thuốc") }}</a>
   </nav>
  </div>
 </header>
@@ -45,17 +46,18 @@
 </main>
 <footer class="site-foot">
   <div class="wrap">
-    <p class="disclaimer"><strong>Lưu ý:</strong> Thông tin trên QHealth chỉ nhằm tham khảo và phổ biến kiến thức sức khỏe, không phải lời khuyên y khoa, chẩn đoán hay hướng dẫn điều trị cho bất kỳ ai. Không tự ý dùng, ngừng hoặc đổi liều thuốc theo nội dung trang này; hãy hỏi bác sĩ, dược sĩ và đọc kỹ tờ hướng dẫn sử dụng. Khẩn cấp: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.</p>
-    <p class="foot-links"><a href="/nguon">Nguồn tham khảo</a> · <a href="/huong-dan/gioi-thieu">Giới thiệu và cách dùng</a> · <a href="https://github.com/mquan1192/qhealth">Mã nguồn</a></p>
+    {% if page.translated() %}<p class="tr-note">{{ page.t("Bản dịch từ tiếng Việt. Nếu có chỗ khác nhau, bản tiếng Việt là bản gốc.") }} <a href="{{ page.vi_path() }}" lang="vi" hreflang="vi">Xem bản tiếng Việt</a></p>{% endif %}
+    <p class="disclaimer">{{ page.h("<strong>Lưu ý:</strong> Thông tin trên QHealth chỉ nhằm tham khảo và phổ biến kiến thức sức khỏe, không phải lời khuyên y khoa, chẩn đoán hay hướng dẫn điều trị cho bất kỳ ai. Không tự ý dùng, ngừng hoặc đổi liều thuốc theo nội dung trang này; hãy hỏi bác sĩ, dược sĩ và đọc kỹ tờ hướng dẫn sử dụng. Khẩn cấp: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
+    <p class="foot-links"><a href="{{ page.lang.base() }}/nguon">{{ page.t("Nguồn tham khảo") }}</a> · <a href="{{ page.lang.base() }}/huong-dan/gioi-thieu">{{ page.t("Giới thiệu và cách dùng") }}</a> · <a href="https://github.com/mquan1192/qhealth">{{ page.t("Mã nguồn") }}</a></p>
   </div>
 </footer>
-<nav class="tabbar lg" aria-label="Điều hướng nhanh">
+<nav class="tabbar lg" aria-label="{{ page.t("Điều hướng nhanh") }}">
   <span class="lg__lens" aria-hidden="true"></span>
-  <a class="lg__item" href="/"{% if page.path == "/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4Z"/></svg>Trang chủ</a>
-  <a class="lg__item" href="/tim-kiem"{% if page.path.starts_with("/tim-kiem") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>Tra cứu</a>
-  <a class="lg__item" href="/theo-tuoi"{% if page.nav == "theo-tuoi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Theo tuổi</a>
-  <a class="lg__item" href="/bmi"{% if page.nav == "bmi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0"/><path d="m12 18 4-6"/></svg>BMI</a>
-  <a class="lg__item" href="/don-thuoc"{% if page.path.starts_with("/don-thuoc") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Đơn thuốc</a>
+  <a class="lg__item" href="{{ page.lang.base() }}/"{% if page.path == "/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4Z"/></svg>{{ page.t("Trang chủ") }}</a>
+  <a class="lg__item" href="{{ page.lang.base() }}/tim-kiem"{% if page.path.starts_with("/tim-kiem") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>{{ page.t("Tra cứu") }}</a>
+  <a class="lg__item" href="{{ page.lang.base() }}/theo-tuoi"{% if page.nav == "theo-tuoi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>{{ page.t("Theo tuổi") }}</a>
+  <a class="lg__item" href="{{ page.lang.base() }}/bmi"{% if page.nav == "bmi" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0"/><path d="m12 18 4-6"/></svg>BMI</a>
+  <a class="lg__item" href="{{ page.lang.base() }}/don-thuoc"{% if page.path.starts_with("/don-thuoc") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>{{ page.t("Đơn thuốc") }}</a>
 </nav>
 </body>
 </html>

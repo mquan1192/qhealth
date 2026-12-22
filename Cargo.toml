@@ -21,7 +21,7 @@ qhealth-content = { path = "crates/qhealth-content" }
 qhealth-vault = { path = "crates/qhealth-vault" }
 
 # Server: the same stack as qdash (axum + tokio, HTTP/1.1).
-axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "form", "query", "tokio", "matched-path"] }
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "form", "query", "tokio", "matched-path", "original-uri"] }
 tokio = { version = "1.54.2", default-features = false, features = ["rt-multi-thread", "macros", "net", "time", "sync", "signal", "fs"] }
 tower = { version = "0.5.2", default-features = false }
 tower-http = { version = "0.7.1", default-features = false, features = ["compression-br", "compression-gzip"] }

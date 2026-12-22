@@ -27,7 +27,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng vì có thể cần chỉnh liều.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-amlodipine", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-amlodipine", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "metformin"
@@ -57,7 +57,7 @@ interactions = [
   "Rượu.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-metformin", "th-ods-b12", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-metformin", "th-ods-b12", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "atorvastatin"
@@ -89,7 +89,7 @@ interactions = [
   "Vitamin D liều cao có thể làm statin kém tác dụng.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-atorvastatin", "th-ods-vitd", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-atorvastatin", "th-ods-vitd", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "losartan"
@@ -119,7 +119,7 @@ interactions = [
   "Aspirin và thuốc chống viêm không steroid như ibuprofen, naproxen.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-losartan", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-losartan", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "amoxicilin"
@@ -152,7 +152,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe, thảo dược đang dùng.",
 ]
 cabinet = false
-refs = ["th-byt-amr-2025", "th-who-vn-amr-2023", "th-tt07-2017", "th-mp-amoxicillin", "th-tt12-2025"]
+refs = ["th-byt-amr-2025", "th-who-vn-amr-2023", "th-tt07-2017", "th-mp-amoxicillin", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "prednisolon"
@@ -183,4 +183,4 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, thực phẩm bảo vệ sức khỏe đang dùng.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-prednisolone", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-prednisolone", "th-tt12-2025", "th-tt32-2026-thanhtra"]

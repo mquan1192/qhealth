@@ -1,0 +1,36 @@
+# English and Japanese for content/foods/legume.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Đậu phụ là nguồn đạm thực vật, ít béo bão hòa và giàu canxi khi làm bằng thạch cao (calci sulfat)."
+en = "Tofu is a plant protein, low in saturated fat and rich in calcium when it is set with gypsum (calcium sulphate)."
+ja = "豆腐は植物性たんぱく源で飽和脂肪酸が少なく、石こう（硫酸カルシウム）で固めたものはカルシウムが豊富です。"
+
+[[t]]
+vi = "Bản ghi là đậu phụ mềm làm đông bằng calci sulfat."
+en = "The record is soft tofu set with calcium sulphate."
+ja = "データは硫酸カルシウムで固めたやわらかい豆腐。"
+
+[[t]]
+vi = "Đậu xanh cho đạm thực vật, chất xơ, kali và rất nhiều folate."
+en = "Mung beans give plant protein, fibre, potassium and a great deal of folate."
+ja = "緑豆は植物性たんぱく質、食物繊維、カリウム、そして非常に多くの葉酸を含みます。"
+
+[[t]]
+vi = "Số liệu cho hạt khô chưa nấu."
+en = "Figures are for dry, uncooked beans."
+ja = "数値は乾燥した豆（加熱前）のもの。"
+
+[[t]]
+vi = "Đậu nành là hạt đậu nhiều đạm nhất, cũng giàu canxi, sắt, magie và kali."
+en = "Soybeans have the most protein of all the beans here, and are also rich in calcium, iron, magnesium and potassium."
+ja = "大豆は豆の中で最もたんぱく質が多く、カルシウム、鉄、マグネシウム、カリウムも豊富です。"
+
+[[t]]
+vi = "Số liệu cho hạt khô chưa nấu; sữa đậu nành và đậu phụ làm từ hạt này nhưng loãng hơn nhiều."
+en = "Figures are for dry, uncooked beans; soy milk and tofu are made from them but are much more dilute."
+ja = "数値は乾燥した豆（加熱前）のもの。豆乳や豆腐はこの豆からつくるが、ずっと薄い。"
+
+[[t]]
+vi = "Đậu đen cho đạm thực vật, nhiều chất xơ, kali và folate."
+en = "Black beans give plant protein and plenty of fibre, potassium and folate."
+ja = "黒豆は植物性たんぱく質と、豊富な食物繊維、カリウム、葉酸を含みます。"

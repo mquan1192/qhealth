@@ -4,16 +4,26 @@
 //! script repeats the same arithmetic in the browser from the bands this
 //! module writes into the page, so there is one table of thresholds.
 
-use serde::Serialize;
-
 /// One band of the adult scale. `from` is inclusive, on the BMI rounded to
 /// one decimal (the table is written 18,5–22,9 / 23–24,9).
-#[derive(Debug, Serialize)]
+#[derive(Debug)]
 pub struct Band {
     pub key: &'static str,
     pub label: &'static str,
     pub from: f64,
     pub advice: &'static str,
+}
+
+/// [`BANDS`] for the page script, in the language of `lib`.
+pub fn bands(lib: &qhealth_content::Library) -> Vec<serde_json::Value> {
+    BANDS
+        .iter()
+        .map(|b| {
+            serde_json::json!({
+                "key": b.key, "from": b.from, "label": lib.t(b.label), "advice": lib.t(b.advice),
+            })
+        })
+        .collect()
 }
 
 pub const BANDS: [Band; 5] = [

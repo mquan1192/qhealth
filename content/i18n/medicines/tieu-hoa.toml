@@ -1,0 +1,356 @@
+# English and Japanese for content/medicines/tieu-hoa.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Oresol (muối bù nước uống, ORS)"
+en = "Oresol (oral rehydration salts, ORS)"
+ja = "経口補水塩（ORS、オレゾール）"
+
+[[t]]
+vi = "Tiêu hoá"
+en = "Digestion"
+ja = "胃腸"
+
+[[t]]
+vi = "Natri clorid dạng uống phối hợp các muối kali, natri citrat (dòng 173) và glucose phối hợp muối natri, kali để bổ sung đường và chất điện giải (dòng 114) có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral sodium chloride with potassium salts and sodium citrate (line 173) and glucose with sodium and potassium salts for sugar and electrolytes (line 114) are on the non-prescription list attached to Circular 07/2017/TT-BYT. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "塩化ナトリウムにカリウム塩とクエン酸ナトリウムを配合した内服薬（173行）と、糖と電解質を補うためにブドウ糖にナトリウム塩とカリウム塩を配合したもの（114行）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Gói muối và đường pha với nước sạch để bù nước và muối khoáng mất đi khi tiêu chảy. Theo WHO, dung dịch này được hấp thu ở ruột non và là cách xử trí chính, rẻ tiền khi tiêu chảy. Với trẻ dưới 2 tuổi bị tiêu chảy cấp, cơ quan quản lý dược Pháp (ANSM) coi ORS là điều trị tham chiếu."
+en = "A sachet of salts and sugar mixed with clean water to replace water and minerals lost in diarrhoea. According to WHO, the solution is absorbed in the small intestine and is the main, low-cost treatment for diarrhoea. For children under 2 with acute diarrhoea, the French medicines agency (ANSM) regards ORS as the reference treatment."
+ja = "塩と糖の粉を清潔な水に溶かし、下痢で失った水分とミネラルを補うものです。WHOによると、この液は小腸で吸収され、下痢への主要で安価な対処法です。急性の下痢を起こした2歳未満の子どもについて、フランスの医薬品庁（ANSM）はORSを標準治療としています。"
+
+[[t]]
+vi = "Bù nước và chất điện giải bị mất do tiêu chảy."
+en = "Replaces water and electrolytes lost in diarrhoea."
+ja = "下痢で失った水分と電解質を補う。"
+
+[[t]]
+vi = "Với trẻ em bị tiêu chảy, WHO khuyến nghị dùng ORS kèm kẽm; hỏi nhân viên y tế về cách dùng."
+en = "For children with diarrhoea, WHO recommends ORS together with zinc; ask a health worker how to use them."
+ja = "子どもの下痢に、WHOはORSと亜鉛の併用を勧めている。使い方は医療従事者に聞く。"
+
+[[t]]
+vi = "Pha bằng nước sạch, theo đúng hướng dẫn in trên gói."
+en = "Mix with clean water, following the instructions on the sachet exactly."
+ja = "清潔な水で、袋に書かれた指示どおりに溶かす。"
+
+[[t]]
+vi = "Đi khám khi tiêu chảy kéo dài, phân có máu hoặc có dấu hiệu mất nước."
+en = "See a doctor if diarrhoea goes on, there is blood in the stool or there are signs of dehydration."
+ja = "下痢が長引く、便に血が混じる、脱水のサインがあるときは受診する。"
+
+[[t]]
+vi = "Dấu hiệu mất nước nặng theo WHO: li bì hoặc mê, mắt trũng, không uống được hoặc uống kém, véo da rất lâu mới trở lại (từ 2 giây trở lên). Trường hợp này cần truyền dịch tại cơ sở y tế."
+en = "Signs of severe dehydration according to WHO: very sleepy or unconscious, sunken eyes, cannot drink or drinks poorly, pinched skin goes back very slowly (2 seconds or more). This needs a drip at a health facility."
+ja = "WHOによる重い脱水のサイン：ぐったりして反応が鈍い、または意識がない、目が落ちくぼむ、飲めない・あまり飲めない、つまんだ皮膚の戻りがとても遅い（2秒以上）。この場合は医療機関での点滴が必要。"
+
+[[t]]
+vi = "Dấu hiệu có mất nước: vật vã, quấy khóc, mắt trũng, khát và uống háo hức."
+en = "Signs of some dehydration: restless, irritable, sunken eyes, thirsty and drinking eagerly."
+ja = "脱水のサイン：落ち着かない、機嫌が悪い、目が落ちくぼむ、のどが渇いて勢いよく飲む。"
+
+[[t]]
+vi = "Người mất nước nặng: không chỉ uống ORS ở nhà mà cần đến cơ sở y tế ngay."
+en = "People with severe dehydration: do not rely on ORS at home; go to a health facility at once."
+ja = "重い脱水の人：家でORSを飲むだけにせず、すぐ医療機関へ行く。"
+
+[[t]]
+vi = "Diosmectit"
+en = "Diosmectite"
+ja = "ジオスメクタイト"
+
+[[t]]
+vi = "Diosmectit dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 95). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral diosmectite is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 95). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "ジオスメクタイトの内服薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（95行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Một loại đất sét y tế dùng để giảm triệu chứng tiêu chảy cấp. Năm 2019 cơ quan quản lý dược Pháp (ANSM) khuyến cáo, để thận trọng, không dùng cho trẻ dưới 2 tuổi vì đất sét tự nhiên có thể chứa vết chì; ANSM cũng cho biết chưa ghi nhận ca nhiễm độc chì nào do thuốc này."
+en = "A medical clay that eases the symptoms of acute diarrhoea. In 2019 the French medicines agency (ANSM) advised, as a precaution, not to use it in children under 2 because natural clay can contain traces of lead; ANSM also said it knew of no case of lead poisoning from this medicine."
+ja = "急性の下痢の症状を和らげる医療用の粘土です。2019年、フランスの医薬品庁（ANSM）は、天然の粘土に微量の鉛が含まれることがあるため、念のため2歳未満の子どもに使わないよう勧告しました。ANSMは、この薬による鉛中毒の例は確認していないとも述べています。"
+
+[[t]]
+vi = "Giảm triệu chứng tiêu chảy cấp ở người lớn và trẻ trên 2 tuổi (theo ANSM)."
+en = "Eases the symptoms of acute diarrhoea in adults and children over 2 (according to ANSM)."
+ja = "大人と2歳を超える子どもの急性の下痢の症状を和らげる（ANSMによる）。"
+
+[[t]]
+vi = "Diosmectit không thay thế việc bù nước. Khi tiêu chảy, bù nước bằng ORS vẫn là việc chính."
+en = "Diosmectite does not replace rehydration. In diarrhoea, rehydrating with ORS is still the main thing."
+ja = "ジオスメクタイトは水分補給の代わりにならない。下痢のときは、ORSでの水分補給がいちばん大切。"
+
+[[t]]
+vi = "Đi khám khi tiêu chảy kéo dài, phân có máu, sốt cao hoặc có dấu hiệu mất nước."
+en = "See a doctor if diarrhoea goes on, there is blood in the stool, a high fever or signs of dehydration."
+ja = "下痢が長引く、便に血が混じる、高い熱が出る、脱水のサインがあるときは受診する。"
+
+[[t]]
+vi = "Trẻ dưới 2 tuổi: ANSM khuyến cáo không dùng, kể cả đợt ngắn."
+en = "Children under 2: ANSM advises against it, even for a short course."
+ja = "2歳未満の子ども：ANSMは短期間でも使わないよう勧めている。"
+
+[[t]]
+vi = "Phụ nữ có thai hoặc cho con bú: ANSM không khuyến cáo dùng."
+en = "Pregnant or breastfeeding women: ANSM does not recommend it."
+ja = "妊娠中または授乳中の女性：ANSMは使用を勧めていない。"
+
+[[t]]
+vi = "Có thể ảnh hưởng đến việc hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc."
+en = "May affect the absorption of medicines taken at the same time: ask a pharmacist how far apart to take them."
+ja = "同時に飲んだ薬の吸収に影響することがある。間隔を薬剤師に聞く。"
+
+[[t]]
+vi = "Men vi sinh (vi khuẩn có lợi cho đường tiêu hoá)"
+en = "Probiotics (bacteria that help the gut)"
+ja = "整腸剤・プロバイオティクス（腸によい細菌）"
+
+[[t]]
+vi = "Vi khuẩn có lợi cho đường tiêu hoá (Bacillus subtilis, Bacillus clausii, Lactobacillus acidophilus...) dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 241). Nhiều sản phẩm men vi sinh khác là thực phẩm bảo vệ sức khỏe: xem trên nhãn. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Bacteria that help the gut (Bacillus subtilis, Bacillus clausii, Lactobacillus acidophilus...) taken by mouth are on the non-prescription list attached to Circular 07/2017/TT-BYT (line 241). Many other probiotic products are food supplements: check the label. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "腸によい細菌（Bacillus subtilis、Bacillus clausii、Lactobacillus acidophilusなど）の内服薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（241行）。ほかの多くのプロバイオティクス製品は健康食品です。表示を確認してください。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Vi sinh vật sống dùng qua đường uống. Theo NCCIH (Hoa Kỳ), có bằng chứng ở mức trung bình rằng một số chủng giúp giảm tiêu chảy khi dùng kháng sinh, nhưng tác dụng khác nhau theo từng chủng và chưa rõ ai được lợi nhiều nhất."
+en = "Live microorganisms taken by mouth. According to NCCIH (United States), there is moderate evidence that some strains reduce diarrhoea during antibiotic use, but the effect differs by strain and it is not clear who benefits most."
+ja = "口からとる生きた微生物です。NCCIH（米国）によると、一部の菌株が抗菌薬使用時の下痢を減らすという中程度の根拠がありますが、効果は菌株によって違い、誰に最も役立つかは分かっていません。"
+
+[[t]]
+vi = "Có thể giúp giảm nguy cơ tiêu chảy do dùng kháng sinh (bằng chứng mức trung bình; chưa thấy lợi ở người cao tuổi)."
+en = "May help lower the risk of diarrhoea from antibiotics (moderate evidence; no benefit seen in older people)."
+ja = "抗菌薬による下痢のリスクを下げる可能性がある（中程度の根拠。高齢の人では効果が確認されていない）。"
+
+[[t]]
+vi = "Có bằng chứng mức trung bình về giảm nguy cơ nhiễm Clostridioides difficile ở người đang dùng kháng sinh."
+en = "Moderate evidence of a lower risk of Clostridioides difficile infection in people taking antibiotics."
+ja = "抗菌薬を使っている人で、Clostridioides difficile感染のリスクが下がるという中程度の根拠がある。"
+
+[[t]]
+vi = "Tác dụng của một chủng không suy ra được cho chủng khác."
+en = "The effect of one strain cannot be assumed for another."
+ja = "ある菌株の効果を、別の菌株に当てはめることはできない。"
+
+[[t]]
+vi = "Đã có báo cáo nhiễm trùng nặng, có ca tử vong, ở trẻ sinh non dùng men vi sinh."
+en = "Severe infections, some fatal, have been reported in premature babies given probiotics."
+ja = "プロバイオティクスを与えられた早産児で、死亡例を含む重い感染症が報告されている。"
+
+[[t]]
+vi = "Có sản phẩm chứa vi sinh vật không ghi trên nhãn."
+en = "Some products contain microorganisms not listed on the label."
+ja = "表示にない微生物を含む製品がある。"
+
+[[t]]
+vi = "Trẻ sinh non: chỉ dùng khi bác sĩ chỉ định."
+en = "Premature babies: only when a doctor prescribes it."
+ja = "早産児：医師の指示があるときだけ使う。"
+
+[[t]]
+vi = "Người suy giảm miễn dịch hoặc đang bệnh nặng: hỏi bác sĩ trước."
+en = "People with a weakened immune system or a severe illness: ask a doctor first."
+ja = "免疫が低下している人、重い病気の人：先に医師に相談する。"
+
+[[t]]
+vi = "Omeprazol"
+en = "Omeprazole"
+ja = "オメプラゾール"
+
+[[t]]
+vi = "Chỉ dạng uống hàm lượng thấp trong giới hạn, dùng cho chứng ợ nóng và bán không đơn với số lượng giới hạn, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 185); các dạng, hàm lượng khác thì không. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Only the low-strength oral form within the limit, for heartburn and sold without a prescription in limited quantities, is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 185); other forms and strengths are not. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "胸やけに使い、数量を限って処方箋なしで販売する低含量の内服薬（上限以内のもの）だけが、通達07/2017/TT-BYT付属の非処方薬リストに載っています（185行）。ほかの剤形や含量は載っていません。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc ức chế bơm proton (PPI), làm giảm tiết acid dạ dày. Dùng cho trào ngược dạ dày thực quản, loét dạ dày tá tràng và ợ nóng thường xuyên. Dùng lâu dài có một số nguy cơ cần bác sĩ theo dõi."
+en = "A proton pump inhibitor (PPI) that reduces stomach acid. Used for acid reflux, stomach and duodenal ulcers and frequent heartburn. Long use has some risks that a doctor should monitor."
+ja = "胃酸の分泌を減らすプロトンポンプ阻害薬（PPI）です。胃食道逆流症、胃・十二指腸潰瘍、頻繁な胸やけに使います。長く使うといくつかのリスクがあり、医師の経過観察が必要です。"
+
+[[t]]
+vi = "Theo đơn: trào ngược dạ dày thực quản, loét dạ dày tá tràng, phối hợp thuốc khác để diệt vi khuẩn H. pylori."
+en = "On prescription: acid reflux, stomach and duodenal ulcers, combined with other medicines to clear H. pylori."
+ja = "処方で：胃食道逆流症、胃・十二指腸潰瘍、ほかの薬と組み合わせたピロリ菌（H. pylori）の除菌。"
+
+[[t]]
+vi = "Dạng không kê đơn: ợ nóng thường xuyên ở người lớn."
+en = "Non-prescription form: frequent heartburn in adults."
+ja = "非処方薬：大人の頻繁な胸やけ。"
+
+[[t]]
+vi = "Dùng liều cao hoặc kéo dài từ một năm trở lên có thể làm tăng nguy cơ gãy xương cổ tay, háng, cột sống."
+en = "High doses or use for a year or more may raise the risk of fractures of the wrist, hip and spine."
+ja = "高用量、または1年以上の使用で、手首、股関節、背骨の骨折のリスクが高まることがある。"
+
+[[t]]
+vi = "Dùng lâu có thể kèm thiếu magie, canxi, kali hoặc vitamin B12: báo bác sĩ nếu đã từng thiếu."
+en = "Long use may come with low magnesium, calcium, potassium or vitamin B12: tell your doctor if you have been low before."
+ja = "長く使うと、マグネシウム、カルシウム、カリウム、ビタミンB12が不足することがある。不足したことのある人は医師に伝える。"
+
+[[t]]
+vi = "Có dấu hiệu báo động thì đi khám trước, không tự dùng: nuốt khó, nôn ra máu, phân đen hoặc có máu, đau ngực hoặc vai, sụt cân không rõ lý do."
+en = "With warning signs, see a doctor first and do not treat yourself: trouble swallowing, vomiting blood, black or bloody stools, chest or shoulder pain, unexplained weight loss."
+ja = "次の警告サインがあれば、自己判断で使わず先に受診する：飲み込みにくい、血を吐く、黒い便や血の混じった便、胸や肩の痛み、原因不明の体重減少。"
+
+[[t]]
+vi = "Ợ nóng kéo dài từ 3 tháng trở lên: hỏi bác sĩ trước khi tự dùng."
+en = "Heartburn for 3 months or more: ask a doctor before treating yourself."
+ja = "胸やけが3か月以上続く：自分で使う前に医師に相談する。"
+
+[[t]]
+vi = "Tiêu chảy nặng kéo dài, đau bụng, sốt không đỡ: đi khám."
+en = "Severe, lasting diarrhoea, stomach pain, fever that does not go down: see a doctor."
+ja = "ひどい下痢が続く、腹痛、下がらない熱：受診する。"
+
+[[t]]
+vi = "Người dị ứng omeprazol hoặc thuốc cùng nhóm PPI."
+en = "People allergic to omeprazole or another PPI."
+ja = "オメプラゾールやほかのPPIにアレルギーのある人。"
+
+[[t]]
+vi = "Người bị loãng xương, bệnh gan, lupus hoặc bệnh tự miễn khác, thiếu magie, canxi, kali hoặc B12: hỏi bác sĩ."
+en = "People with osteoporosis, liver disease, lupus or another autoimmune disease, or low magnesium, calcium, potassium or B12: ask a doctor."
+ja = "骨粗しょう症、肝臓病、ループスなどの自己免疫疾患、マグネシウム・カルシウム・カリウム・B12の不足がある人：医師に相談する。"
+
+[[t]]
+vi = "Có thể làm giảm hấp thu sắt từ thực phẩm và vitamin B12 từ thức ăn."
+en = "May reduce the absorption of iron and vitamin B12 from food."
+ja = "食品からの鉄とビタミンB12の吸収を減らすことがある。"
+
+[[t]]
+vi = "Viên sắt và cỏ St. John: báo bác sĩ."
+en = "Iron tablets and St John's wort: tell your doctor."
+ja = "鉄剤とセントジョーンズワート：医師に伝える。"
+
+[[t]]
+vi = "Một số thuốc không được dùng cùng omeprazol: báo bác sĩ, dược sĩ mọi thuốc đang dùng."
+en = "Some medicines must not be taken with omeprazole: tell your doctor or pharmacist about every medicine you take."
+ja = "オメプラゾールと併用できない薬がある：使用中の薬はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Nhôm hydroxyd và magnesi hydroxyd (thuốc kháng acid)"
+en = "Aluminium hydroxide and magnesium hydroxide (antacid)"
+ja = "水酸化アルミニウム・水酸化マグネシウム（制酸薬）"
+
+[[t]]
+vi = "Các hợp chất nhôm, magnesi, calci dạng uống với chỉ định trung hoà acid dịch vị có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 181; magnesi dòng 148). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral aluminium, magnesium and calcium compounds for neutralising stomach acid are on the non-prescription list attached to Circular 07/2017/TT-BYT (line 181; magnesium line 148). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "胃酸を中和する目的のアルミニウム、マグネシウム、カルシウム化合物の内服薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（181行、マグネシウムは148行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc trung hoà acid dạ dày, giảm nhanh ợ nóng, khó tiêu. Chỉ dùng ngắn ngày; triệu chứng kéo dài cần đi khám."
+en = "A medicine that neutralises stomach acid and quickly eases heartburn and indigestion. For short use only; lasting symptoms need a doctor."
+ja = "胃酸を中和し、胸やけや消化不良を早く和らげる薬です。短期間だけ使い、症状が続くときは受診してください。"
+
+[[t]]
+vi = "Giảm ợ nóng, ợ chua, khó tiêu, đầy bụng do acid."
+en = "Eases heartburn, sour stomach, indigestion and bloating from acid."
+ja = "胃酸による胸やけ、すっぱいげっぷ、消化不良、おなかの張りを和らげる。"
+
+[[t]]
+vi = "Nếu triệu chứng kéo dài quá 2 tuần, hãy đi khám thay vì tự dùng tiếp."
+en = "If symptoms last more than 2 weeks, see a doctor instead of carrying on by yourself."
+ja = "症状が2週間を超えて続くときは、自分で使い続けずに受診する。"
+
+[[t]]
+vi = "Tác dụng phụ ít gặp: tiêu chảy, táo bón, chán ăn, mệt, yếu cơ."
+en = "Less common side effects: diarrhoea, constipation, loss of appetite, tiredness, muscle weakness."
+ja = "あまり多くない副作用：下痢、便秘、食欲不振、だるさ、筋力の低下。"
+
+[[t]]
+vi = "Người đang hoặc đã từng bị bệnh thận: hỏi bác sĩ trước."
+en = "People who have or have had kidney disease: ask a doctor first."
+ja = "腎臓病のある人、かかったことのある人：先に医師に相談する。"
+
+[[t]]
+vi = "Thuốc kháng acid có thể làm giảm hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc."
+en = "Antacids can reduce the absorption of medicines taken at the same time: ask a pharmacist how far apart to take them."
+ja = "制酸薬は同時に飲んだ薬の吸収を減らすことがある。間隔を薬剤師に聞く。"
+
+[[t]]
+vi = "Viên sắt và vitamin tổng hợp: hỏi dược sĩ trước khi dùng cùng."
+en = "Iron tablets and multivitamins: ask a pharmacist before taking them together."
+ja = "鉄剤とマルチビタミン：併用の前に薬剤師に聞く。"
+
+[[t]]
+vi = "Magie có thể làm giảm hấp thu một số kháng sinh nếu uống gần nhau."
+en = "Magnesium can reduce the absorption of some antibiotics if taken close together."
+ja = "マグネシウムは、近い時間に飲むと一部の抗菌薬の吸収を減らすことがある。"
+
+[[t]]
+vi = "Loperamid"
+en = "Loperamide"
+ja = "ロペラミド"
+
+[[t]]
+vi = "Loperamid dạng uống có hàm lượng trong giới hạn có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 143). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral loperamide within the strength limit is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 143). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "ロペラミドの内服薬（含量が上限以内のもの）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（143行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc làm chậm nhu động ruột, giảm số lần đi ngoài khi tiêu chảy cấp. Không bù lại nước đã mất; dùng quá liều có thể gây rối loạn nhịp tim nguy hiểm."
+en = "A medicine that slows the bowel and reduces the number of stools in acute diarrhoea. It does not replace lost water; an overdose can cause a dangerous heart rhythm problem."
+ja = "腸の動きを遅くし、急性の下痢の回数を減らす薬です。失った水分は補えません。過量では危険な不整脈を起こすことがあります。"
+
+[[t]]
+vi = "Kiểm soát tiêu chảy cấp."
+en = "Controls acute diarrhoea."
+ja = "急性の下痢を抑える。"
+
+[[t]]
+vi = "Dùng nhiều hơn hướng dẫn có thể gây rối loạn nhịp tim nghiêm trọng, có thể tử vong."
+en = "Taking more than directed can cause a serious heart rhythm problem and can kill."
+ja = "指示より多く使うと重い不整脈を起こし、死亡することもある。"
+
+[[t]]
+vi = "Tim đập nhanh, không đều, chóng mặt, ngất: cấp cứu ngay."
+en = "A fast or irregular heartbeat, dizziness, fainting: get emergency care at once."
+ja = "脈が速い・乱れる、めまい、気を失う：すぐ救急へ。"
+
+[[t]]
+vi = "Tiêu chảy nặng hơn hoặc kéo dài quá 48 giờ: ngừng thuốc và đi khám."
+en = "Diarrhoea that gets worse or lasts more than 48 hours: stop the medicine and see a doctor."
+ja = "下痢が悪化する、または48時間を超えて続く：薬をやめて受診する。"
+
+[[t]]
+vi = "Sốt, phân có máu, đau hoặc chướng bụng, phát ban, khó thở: đi khám."
+en = "Fever, blood in the stool, stomach pain or swelling, rash, trouble breathing: see a doctor."
+ja = "熱、血便、おなかの痛みや張り、発疹、息苦しさ：受診する。"
+
+[[t]]
+vi = "Có thể gây buồn ngủ, chóng mặt."
+en = "Can cause drowsiness and dizziness."
+ja = "眠気やめまいが出ることがある。"
+
+[[t]]
+vi = "Khi tiêu chảy, bù nước bằng ORS vẫn là việc chính."
+en = "In diarrhoea, rehydrating with ORS is still the main thing."
+ja = "下痢のときは、ORSでの水分補給がいちばん大切。"
+
+[[t]]
+vi = "Trẻ dưới 2 tuổi: không dùng."
+en = "Children under 2: do not use."
+ja = "2歳未満の子ども：使わない。"
+
+[[t]]
+vi = "Người có khoảng QT kéo dài, nhịp tim chậm hoặc không đều, hạ kali máu."
+en = "People with a long QT interval, a slow or irregular heartbeat, or low potassium."
+ja = "QT延長、脈が遅い・乱れる、低カリウム血症のある人。"
+
+[[t]]
+vi = "Người bị viêm loét đại tràng; người có sốt, phân có máu hoặc nhầy, phân đen."
+en = "People with ulcerative colitis; people with fever, blood or mucus in the stool, or black stools."
+ja = "潰瘍性大腸炎のある人。熱、血便、粘液便、黒い便のある人。"
+
+[[t]]
+vi = "Người bị bệnh gan hoặc AIDS: hỏi bác sĩ."
+en = "People with liver disease or AIDS: ask a doctor."
+ja = "肝臓病やエイズのある人：医師に相談する。"
+
+[[t]]
+vi = "Phụ nữ có thai hoặc đang cho con bú: hỏi bác sĩ."
+en = "Women who are pregnant or breastfeeding: ask a doctor."
+ja = "妊娠中・授乳中の女性：医師に相談する。"
+
+[[t]]
+vi = "Các thuốc ảnh hưởng nhịp tim như amiodaron, haloperidol, methadon, moxifloxacin, quinidin, sotalol: báo bác sĩ."
+en = "Medicines that affect the heart rhythm, such as amiodarone, haloperidol, methadone, moxifloxacin, quinidine, sotalol: tell your doctor."
+ja = "アミオダロン、ハロペリドール、メサドン、モキシフロキサシン、キニジン、ソタロールなど心臓のリズムに影響する薬：医師に伝える。"

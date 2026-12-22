@@ -1,0 +1,11 @@
+# English and Japanese for content/sources/videos.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Kênh tự giới thiệu là kênh của BS Trần Văn Phúc, Bệnh viện Saint Paul, Hà Nội."
+en = "The channel describes itself as that of Dr Trần Văn Phúc, Saint Paul Hospital, Hanoi."
+ja = "ハノイのサンポール病院のチャン・ヴァン・フック医師のチャンネルと自己紹介しています。"
+
+[[t]]
+vi = "Trang kênh không ghi đơn vị vận hành; cần đối chiếu với website bệnh viện."
+en = "The channel page does not name its operator; to be checked against the hospital's website."
+ja = "チャンネルのページに運営者の記載がなく、病院のウェブサイトとの照合が必要です。"

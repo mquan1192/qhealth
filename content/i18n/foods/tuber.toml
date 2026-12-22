@@ -1,0 +1,41 @@
+# English and Japanese for content/foods/tuber.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Khoai lang cho tinh bột, chất xơ và nhiều tiền vitamin A, nhất là loại ruột vàng, cam."
+en = "Sweet potatoes give starch, fibre and plenty of provitamin A, above all the yellow and orange kinds."
+ja = "さつまいもはでんぷんと食物繊維、特に黄色やオレンジ色の品種はプロビタミンAを多く含みます。"
+
+[[t]]
+vi = "Số liệu cho khoai lang sống, đã gọt bỏ phần không ăn được."
+en = "Figures are for raw sweet potato, inedible parts removed."
+ja = "数値は食べられない部分を除いた生のさつまいものもの。"
+
+[[t]]
+vi = "Khoai tây cho tinh bột, kali và vitamin C."
+en = "Potatoes give starch, potassium and vitamin C."
+ja = "じゃがいもはでんぷん、カリウム、ビタミンCを含みます。"
+
+[[t]]
+vi = "Số liệu cho khoai tây sống cả vỏ."
+en = "Figures are for raw potato with its skin."
+ja = "数値は皮つきの生のじゃがいものもの。"
+
+[[t]]
+vi = "Sắn giàu tinh bột, cho nhiều năng lượng nhưng ít chất đạm."
+en = "Cassava is rich in starch and gives a lot of energy but little protein."
+ja = "キャッサバはでんぷんが多くエネルギーも多い一方、たんぱく質は少なめです。"
+
+[[t]]
+vi = "Số liệu cho củ sắn sống ; luôn nấu chín trước khi ăn."
+en = "Figures are for raw cassava root; always cook it before eating."
+ja = "数値は生のキャッサバのもの。必ず加熱して食べる。"
+
+[[t]]
+vi = "Khoai môn cho tinh bột, chất xơ và nhiều kali."
+en = "Taro gives starch, fibre and a lot of potassium."
+ja = "タロいもはでんぷん、食物繊維、豊富なカリウムを含みます。"
+
+[[t]]
+vi = "Số liệu cho củ khoai môn sống đã gọt vỏ; luôn nấu chín trước khi ăn."
+en = "Figures are for raw peeled taro; always cook it before eating."
+ja = "数値は皮をむいた生のタロいものもの。必ず加熱して食べる。"

@@ -1,0 +1,61 @@
+# English and Japanese for content/foods/grain.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Cơm trắng là nguồn tinh bột chính, cho năng lượng cho cả ngày."
+en = "White rice is the main source of starch and gives energy for the day."
+ja = "白いご飯は主なでんぷん源で、1日のエネルギーになります。"
+
+[[t]]
+vi = "Số liệu cho cơm đã nấu chín, gạo hạt dài không tăng cường vi chất, nấu không muối."
+en = "Figures are for cooked, unenriched long-grain rice, without salt."
+ja = "数値は炊いた長粒米（栄養強化なし、塩なし）のもの。"
+
+[[t]]
+vi = "Cơm gạo lứt giữ lớp cám nên có nhiều chất xơ và magie hơn cơm trắng."
+en = "Brown rice keeps the bran, so it has more fibre and magnesium than white rice."
+ja = "玄米はぬかが残っているため、白米より食物繊維とマグネシウムが多くなります。"
+
+[[t]]
+vi = "Số liệu cho cơm gạo lứt hạt dài đã nấu chín: 1,6 g chất xơ và 39 mg magie trong 100 g, so với 0,4 g và 12 mg ở cơm trắng (cùng nguồn)."
+en = "Figures are for cooked long-grain brown rice: 1.6 g of fibre and 39 mg of magnesium in 100 g, against 0.4 g and 12 mg in white rice (same source)."
+ja = "数値は炊いた長粒玄米のもの。100 g中の食物繊維1.6 g、マグネシウム39 mgで、白米は0.4 gと12 mg（同じ出典）。"
+
+[[t]]
+vi = "Sợi gạo đã chín cho tinh bột, ít chất béo, dùng thay cơm trong bữa sáng."
+en = "Cooked rice noodles give starch with little fat and replace rice at breakfast."
+ja = "ゆでた米麺はでんぷん源で脂質が少なく、朝食でご飯の代わりになります。"
+
+[[t]]
+vi = "Bản ghi của USDA là sợi gạo đã luộc chín; bánh phở, bún tươi làm ở Việt Nam có thể khác về độ ẩm và độ mặn."
+en = "The USDA record is boiled rice noodles; fresh pho and bun noodles made in Vietnam may differ in moisture and salt."
+ja = "USDAのデータはゆでた米麺。ベトナムの生のフォーやブンは水分と塩分が異なることがある。"
+
+[[t]]
+vi = "Bánh mì cho tinh bột và một phần chất đạm, nhưng khá nhiều muối."
+en = "Bread gives starch and some protein, but quite a lot of salt."
+ja = "パンはでんぷんといくらかのたんぱく質を含みますが、塩分はやや多めです。"
+
+[[t]]
+vi = "Bản ghi là bánh mì kiểu Pháp ở Mỹ, làm từ bột mì đã tăng cường vi chất; sắt và folate trong bánh mì ở Việt Nam có thể khác."
+en = "The record is French-style bread in the US, made from enriched flour; iron and folate in Vietnamese bread may differ."
+ja = "データは栄養強化小麦粉を使った米国のフランスパン。ベトナムのパンは鉄と葉酸が異なることがある。"
+
+[[t]]
+vi = "Folate tính theo µg DFE, gồm cả 67 µg acid folic bổ sung vào bột mì."
+en = "Folate is given in µg DFE and includes 67 µg of folic acid added to the flour."
+ja = "葉酸はµg DFEで表示し、小麦粉に加えられた葉酸67 µgを含む。"
+
+[[t]]
+vi = "100 g bánh mì có 602 mg natri, nên tính vào lượng muối trong ngày."
+en = "100 g of bread has 602 mg of sodium, so count it in your salt for the day."
+ja = "パン100 g中のナトリウムは602 mg。1日の塩分量に数える。"
+
+[[t]]
+vi = "Ngô ngọt cho tinh bột, chất xơ và folate."
+en = "Sweet corn gives starch, fibre and folate."
+ja = "スイートコーンはでんぷん、食物繊維、葉酸を含みます。"
+
+[[t]]
+vi = "Số liệu cho hạt ngô ngọt trắng còn sống."
+en = "Figures are for raw white sweet corn kernels."
+ja = "数値は白いスイートコーンの生の粒のもの。"

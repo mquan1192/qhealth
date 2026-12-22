@@ -1,0 +1,196 @@
+# English and Japanese for content/medicines/di-ung.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Loratadin"
+en = "Loratadine"
+ja = "ロラタジン"
+
+[[t]]
+vi = "Chống dị ứng"
+en = "Allergy"
+ja = "アレルギー"
+
+[[t]]
+vi = "Loratadin dạng uống, đơn thành phần hoặc phối hợp, có hàm lượng trong giới hạn, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 144); dạng phối hợp với pseudoephedrin chỉ được bán không đơn với số lượng giới hạn. Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral loratadine, alone or in combination and within the strength limit, is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 144); the combination with pseudoephedrine may be sold without a prescription only in limited quantities. That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "ロラタジンの内服薬（単剤または配合剤、含量が上限以内のもの）は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（144行）。プソイドエフェドリンとの配合剤は、数量を限って処方箋なしで販売できます。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc kháng histamin (chặn histamin, chất gây triệu chứng dị ứng). Giảm hắt hơi, sổ mũi, ngứa mũi họng, chảy nước mắt và ngứa do mày đay. Có thể gây buồn ngủ, mệt."
+en = "An antihistamine (it blocks histamine, which causes allergy symptoms). It eases sneezing, runny nose, itchy nose and throat, watery eyes and itching from hives. It can cause drowsiness and tiredness."
+ja = "抗ヒスタミン薬（アレルギー症状を起こすヒスタミンの働きを抑える薬）です。くしゃみ、鼻水、鼻やのどのかゆみ、涙目、じんましんのかゆみを和らげます。眠気やだるさが出ることがあります。"
+
+[[t]]
+vi = "Viêm mũi dị ứng: hắt hơi, sổ mũi, ngứa mũi hoặc họng, mắt đỏ ngứa chảy nước."
+en = "Allergic rhinitis: sneezing, runny nose, itchy nose or throat, red, itchy, watery eyes."
+ja = "アレルギー性鼻炎：くしゃみ、鼻水、鼻やのどのかゆみ、目の充血・かゆみ・涙。"
+
+[[t]]
+vi = "Ngứa và đỏ da do mày đay."
+en = "Itching and redness from hives."
+ja = "じんましんによるかゆみと赤み。"
+
+[[t]]
+vi = "Tác dụng phụ hay gặp: đau đầu, buồn ngủ, mệt."
+en = "Common side effects: headache, drowsiness, tiredness."
+ja = "よくある副作用：頭痛、眠気、だるさ。"
+
+[[t]]
+vi = "Ngừng thuốc và đi khám ngay khi nổi mẩn, ngứa, khó thở, khó nuốt, sưng mặt, môi, lưỡi hoặc họng."
+en = "Stop the medicine and see a doctor at once if you have a rash, itching, trouble breathing or swallowing, or swelling of the face, lips, tongue or throat."
+ja = "発疹、かゆみ、息苦しさ、飲み込みにくさ、顔・唇・舌・のどの腫れが出たら、薬をやめてすぐ受診する。"
+
+[[t]]
+vi = "Thuốc phối hợp loratadin với pseudoephedrin (thuốc chống nghẹt mũi) là một thuốc khác, có thêm lưu ý riêng: hỏi dược sĩ."
+en = "Loratadine combined with pseudoephedrine (a decongestant) is a different medicine with its own warnings: ask a pharmacist."
+ja = "ロラタジンとプソイドエフェドリン（鼻づまりの薬）の配合剤は別の薬で、固有の注意点があります。薬剤師に聞く。"
+
+[[t]]
+vi = "Người bị bệnh gan hoặc thận: hỏi bác sĩ, dược sĩ trước."
+en = "People with liver or kidney disease: ask a doctor or pharmacist first."
+ja = "肝臓病や腎臓病のある人：先に医師か薬剤師に相談する。"
+
+[[t]]
+vi = "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi trước."
+en = "Women who are pregnant, planning pregnancy or breastfeeding: ask first."
+ja = "妊娠中、妊娠を考えている、または授乳中の女性：先に相談する。"
+
+[[t]]
+vi = "Người bị phenylceton niệu: viên nhai có thể chứa aspartam."
+en = "People with phenylketonuria: chewable tablets may contain aspartame."
+ja = "フェニルケトン尿症の人：チュアブル錠にアスパルテームが含まれることがある。"
+
+[[t]]
+vi = "Nguồn tham khảo không nêu tương tác cụ thể. Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng."
+en = "The reference source lists no specific interactions. Tell your doctor or pharmacist about every medicine, vitamin and herbal product you take."
+ja = "参考にした情報源には具体的な相互作用の記載がありません。使用中の薬、ビタミン、ハーブ製品はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Cetirizin"
+en = "Cetirizine"
+ja = "セチリジン"
+
+[[t]]
+vi = "Cetirizin dihydroclorid dạng uống có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 61). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Oral cetirizine dihydrochloride is on the non-prescription list attached to Circular 07/2017/TT-BYT (line 61). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "セチリジン塩酸塩の内服薬は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（61行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc kháng histamin dùng cho viêm mũi dị ứng và mày đay. Có thể gây buồn ngủ, mệt; rượu làm buồn ngủ nhiều hơn."
+en = "An antihistamine for allergic rhinitis and hives. It can cause drowsiness and tiredness; alcohol makes the drowsiness worse."
+ja = "アレルギー性鼻炎とじんましんに使う抗ヒスタミン薬です。眠気やだるさが出ることがあり、お酒で眠気が強くなります。"
+
+[[t]]
+vi = "Viêm mũi dị ứng: hắt hơi, sổ mũi, ngứa mũi họng, mắt đỏ chảy nước."
+en = "Allergic rhinitis: sneezing, runny nose, itchy nose and throat, red, watery eyes."
+ja = "アレルギー性鼻炎：くしゃみ、鼻水、鼻やのどのかゆみ、目の充血と涙。"
+
+[[t]]
+vi = "Mày đay (nổi mề đay)."
+en = "Hives (urticaria)."
+ja = "じんましん。"
+
+[[t]]
+vi = "Có thể gây buồn ngủ, mệt. Chưa lái xe, vận hành máy cho đến khi biết thuốc ảnh hưởng đến mình thế nào."
+en = "May cause drowsiness and tiredness. Do not drive or use machines until you know how the medicine affects you."
+ja = "眠気やだるさが出ることがある。自分への影響が分かるまで、運転や機械の操作をしない。"
+
+[[t]]
+vi = "Tránh rượu vì làm tăng buồn ngủ."
+en = "Avoid alcohol, which makes drowsiness worse."
+ja = "眠気が強くなるので、お酒を避ける。"
+
+[[t]]
+vi = "Sau khi ngừng thuốc, nhất là khi đã dùng lâu, có thể ngứa nhiều trong vài ngày: báo bác sĩ."
+en = "After stopping, especially after long use, you may itch a lot for a few days: tell your doctor."
+ja = "薬をやめた後、特に長く使った後は、数日間強いかゆみが出ることがある。医師に伝える。"
+
+[[t]]
+vi = "Người bị bệnh thận hoặc gan: hỏi trước."
+en = "People with kidney or liver disease: ask first."
+ja = "腎臓病や肝臓病のある人：先に相談する。"
+
+[[t]]
+vi = "Rượu và các thuốc gây buồn ngủ: tăng buồn ngủ."
+en = "Alcohol and medicines that cause drowsiness: more drowsiness."
+ja = "お酒や眠気を起こす薬：眠気が強くなる。"
+
+[[t]]
+vi = "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng."
+en = "Tell your doctor or pharmacist about every medicine, vitamin and herbal product you take."
+ja = "使用中の薬、ビタミン、ハーブ製品はすべて医師か薬剤師に伝える。"
+
+[[t]]
+vi = "Clorpheniramin"
+en = "Chlorphenamine (chlorpheniramine)"
+ja = "クロルフェニラミン"
+
+[[t]]
+vi = "Clorpheniramin maleat dạng đơn thành phần có hàm lượng trong giới hạn, và một số dạng phối hợp, có trong danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT (dòng 76, 77). Phần danh mục này hết hiệu lực từ 01/07/2025; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Xem nhãn hoặc hỏi dược sĩ."
+en = "Single-ingredient chlorphenamine maleate within the strength limit, and some combinations, are on the non-prescription list attached to Circular 07/2017/TT-BYT (lines 76, 77). That part of the list lapsed on 1 July 2025; medicines are now classed as prescription or non-prescription product by product at registration. Check the label or ask a pharmacist."
+ja = "クロルフェニラミンマレイン酸塩の単剤（含量が上限以内のもの）と一部の配合剤は、通達07/2017/TT-BYT付属の非処方薬リストに載っています（76、77行）。リストのこの部分は2025年7月1日に失効し、現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。表示を見るか、薬剤師に聞いてください。"
+
+[[t]]
+vi = "Thuốc kháng histamin thế hệ cũ, gây buồn ngủ rõ. Có mặt trong rất nhiều thuốc cảm cúm phối hợp, nên dễ dùng trùng."
+en = "An older antihistamine that clearly causes drowsiness. It is in a great many combination cold medicines, so it is easy to take twice by mistake."
+ja = "古い世代の抗ヒスタミン薬で、はっきりした眠気が出ます。多くの総合かぜ薬に含まれるため、重複して飲みやすい薬です。"
+
+[[t]]
+vi = "Giảm hắt hơi, sổ mũi, ngứa mũi họng, mắt đỏ chảy nước do dị ứng."
+en = "Eases sneezing, runny nose, itchy nose and throat and red, watery eyes from allergy."
+ja = "アレルギーによるくしゃみ、鼻水、鼻やのどのかゆみ、目の充血と涙を和らげる。"
+
+[[t]]
+vi = "Gây buồn ngủ: không lái xe, vận hành máy khi chưa biết thuốc ảnh hưởng ra sao."
+en = "Causes drowsiness: do not drive or use machines until you know how it affects you."
+ja = "眠気が出る：自分への影響が分かるまで、運転や機械の操作をしない。"
+
+[[t]]
+vi = "Rượu làm tác dụng phụ nặng hơn."
+en = "Alcohol makes the side effects worse."
+ja = "お酒で副作用が強くなる。"
+
+[[t]]
+vi = "Nhiều thuốc cảm cúm có sẵn clorpheniramin. Dùng hai thuốc cùng lúc có thể quá liều: đọc thành phần trên nhãn."
+en = "Many cold medicines already contain chlorphenamine. Taking two at once can be an overdose: read the ingredients on the label."
+ja = "多くのかぜ薬にクロルフェニラミンが含まれている。2つを同時に使うと過量になることがある。表示の成分を読む。"
+
+[[t]]
+vi = "Người từ 65 tuổi thường không nên dùng vì có thuốc khác phù hợp hơn."
+en = "People aged 65 and over should usually not take it because other medicines suit them better."
+ja = "65歳以上の人は、より適した薬があるため、通常は使わないほうがよい。"
+
+[[t]]
+vi = "Báo bác sĩ khi nhìn mờ hoặc khó tiểu."
+en = "Tell your doctor about blurred vision or trouble passing urine."
+ja = "目のかすみや尿の出にくさがあれば医師に伝える。"
+
+[[t]]
+vi = "Người bị hen, khí phế thũng, viêm phế quản mạn hoặc bệnh phổi khác: hỏi trước."
+en = "People with asthma, emphysema, chronic bronchitis or other lung disease: ask first."
+ja = "ぜんそく、肺気腫、慢性気管支炎などの肺の病気がある人：先に相談する。"
+
+[[t]]
+vi = "Người bị glôcôm (tăng nhãn áp), loét dạ dày, tiểu đường, khó tiểu do phì đại tuyến tiền liệt: hỏi trước."
+en = "People with glaucoma (raised eye pressure), stomach ulcer, diabetes, or trouble passing urine from an enlarged prostate: ask first."
+ja = "緑内障（眼圧が高い病気）、胃潰瘍、糖尿病、前立腺肥大による排尿困難のある人：先に相談する。"
+
+[[t]]
+vi = "Người có bệnh tim, tăng huyết áp, động kinh, cường giáp: hỏi trước."
+en = "People with heart disease, high blood pressure, epilepsy or an overactive thyroid: ask first."
+ja = "心臓病、高血圧、てんかん、甲状腺機能亢進症のある人：先に相談する。"
+
+[[t]]
+vi = "Trẻ em: thận trọng với thuốc ho cảm phối hợp; hỏi bác sĩ, dược sĩ."
+en = "Children: take care with combination cough and cold medicines; ask a doctor or pharmacist."
+ja = "子ども：配合のせき・かぜ薬には注意し、医師か薬剤師に相談する。"
+
+[[t]]
+vi = "Thuốc cảm cúm phối hợp có cùng hoạt chất: nguy cơ quá liều."
+en = "Combination cold medicines with the same active ingredient: risk of overdose."
+ja = "同じ有効成分を含む総合かぜ薬：過量のおそれ。"
+
+[[t]]
+vi = "Rượu và thuốc gây buồn ngủ khác."
+en = "Alcohol and other medicines that cause drowsiness."
+ja = "お酒と、眠気を起こすほかの薬。"

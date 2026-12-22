@@ -24,7 +24,7 @@ avoid = [
 ]
 interactions = []
 cabinet = true
-refs = ["th-who-diarrhoea", "th-ansm-argile-2019", "th-tt07-2017", "th-tt12-2025"]
+refs = ["th-who-diarrhoea", "th-ansm-argile-2019", "th-tt07-2017", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "diosmectit"
@@ -50,7 +50,7 @@ interactions = [
   "Có thể ảnh hưởng đến việc hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc.",
 ]
 cabinet = false
-refs = ["th-ansm-argile-2019", "th-tt07-2017", "th-tt07-2017-tvpl", "th-who-diarrhoea", "th-tt12-2025"]
+refs = ["th-ansm-argile-2019", "th-tt07-2017", "th-tt07-2017-tvpl", "th-who-diarrhoea", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "men-vi-sinh"
@@ -76,7 +76,7 @@ avoid = [
 ]
 interactions = []
 cabinet = false
-refs = ["th-tt07-2017", "th-nccih-probiotics", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-nccih-probiotics", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "omeprazol"
@@ -108,7 +108,7 @@ interactions = [
   "Một số thuốc không được dùng cùng omeprazol: báo bác sĩ, dược sĩ mọi thuốc đang dùng.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-omeprazole", "th-ods-iron", "th-ods-b12", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-omeprazole", "th-ods-iron", "th-ods-b12", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "thuoc-khang-acid-nhom-magie"
@@ -136,7 +136,7 @@ interactions = [
   "Magie có thể làm giảm hấp thu một số kháng sinh nếu uống gần nhau.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-mp-antacid", "th-ods-magnesium", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-antacid", "th-ods-magnesium", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "loperamid"
@@ -169,4 +169,4 @@ interactions = [
   "Các thuốc ảnh hưởng nhịp tim như amiodaron, haloperidol, methadon, moxifloxacin, quinidin, sotalol: báo bác sĩ.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loperamide", "th-who-diarrhoea", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loperamide", "th-who-diarrhoea", "th-tt12-2025", "th-tt32-2026-thanhtra"]

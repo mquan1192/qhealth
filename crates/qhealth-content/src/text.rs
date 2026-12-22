@@ -15,17 +15,100 @@ pub fn fold(s: &str) -> String {
     out
 }
 
-/// Folded spellings that mean the same thing as a word the pages use. The
-/// pages say "tiểu đường", the formal name is "đái tháo đường".
-const SYNONYMS: [(&str, &str); 1] = [("dai thao duong", "tieu duong")];
+/// One word of a text, as the search compares it.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Syllable {
+    /// Letters with their hats and hooks, then the tone as a digit, so both
+    /// tone placements ("khoẻ", "khỏe") and both Unicode forms are equal.
+    pub exact: String,
+    /// Without any diacritics.
+    pub folded: String,
+}
 
-/// Rewrites a folded query so a formal name finds the everyday one.
-pub fn synonyms(folded: &str) -> String {
-    let mut q = folded.to_owned();
-    for (from, to) in SYNONYMS {
-        q = q.replace(from, to);
+impl Syllable {
+    pub fn accented(&self) -> bool {
+        self.exact != self.folded
     }
-    q
+}
+
+/// Splits text into search words.
+pub fn syllables(s: &str) -> Vec<Syllable> {
+    s.split(|c: char| !c.is_alphanumeric() && !is_mark(c))
+        .filter(|w| w.chars().any(char::is_alphanumeric))
+        .map(syllable)
+        .collect()
+}
+
+fn is_mark(c: char) -> bool {
+    ('\u{300}'..='\u{36f}').contains(&c)
+}
+
+fn syllable(word: &str) -> Syllable {
+    let mut exact = String::with_capacity(word.len() + 1);
+    let mut tone = None;
+    for c in word.chars().flat_map(char::to_lowercase) {
+        let (letter, t) = split_tone(c);
+        tone = t.or(tone);
+        match (letter, exact.chars().last()) {
+            // Combining hat, breve and horn join the letter before them.
+            (Some('\u{302}'), Some(l @ ('a' | 'e' | 'o'))) => {
+                exact.pop();
+                exact.push(if l == 'a' {
+                    'â'
+                } else if l == 'e' {
+                    'ê'
+                } else {
+                    'ô'
+                });
+            }
+            (Some('\u{306}'), Some('a')) => {
+                exact.pop();
+                exact.push('ă');
+            }
+            (Some('\u{31b}'), Some(l @ ('o' | 'u'))) => {
+                exact.pop();
+                exact.push(if l == 'o' { 'ơ' } else { 'ư' });
+            }
+            (Some(l), _) if !is_mark(l) => exact.push(l),
+            _ => {}
+        }
+    }
+    let folded = fold(&exact);
+    exact.extend(tone);
+    Syllable { exact, folded }
+}
+
+/// A letter without its tone, and the tone as a digit. A combining tone
+/// mark has no letter.
+fn split_tone(c: char) -> (Option<char>, Option<char>) {
+    const TONES: [char; 5] = ['1', '2', '3', '4', '5'];
+    const MARKS: [char; 5] = ['\u{300}', '\u{301}', '\u{309}', '\u{303}', '\u{323}'];
+    const ROWS: [(char, &str); 12] = [
+        ('a', "àáảãạ"),
+        ('ă', "ằắẳẵặ"),
+        ('â', "ầấẩẫậ"),
+        ('e', "èéẻẽẹ"),
+        ('ê', "ềếểễệ"),
+        ('i', "ìíỉĩị"),
+        ('o', "òóỏõọ"),
+        ('ô', "ồốổỗộ"),
+        ('ơ', "ờớởỡợ"),
+        ('u', "ùúủũụ"),
+        ('ư', "ừứửữự"),
+        ('y', "ỳýỷỹỵ"),
+    ];
+    if c.is_ascii() {
+        return (Some(c), None);
+    }
+    if let Some(i) = MARKS.iter().position(|&m| m == c) {
+        return (None, Some(TONES[i]));
+    }
+    for (l, row) in ROWS {
+        if let Some(i) = row.chars().position(|r| r == c) {
+            return (Some(l), Some(TONES[i]));
+        }
+    }
+    (Some(c), None)
 }
 
 fn base(c: char) -> char {
@@ -47,13 +130,6 @@ fn base(c: char) -> char {
         }
     }
     c
-}
-
-/// Splits folded text into search words (letters and digits).
-pub fn words(folded: &str) -> impl Iterator<Item = &str> {
-    folded
-        .split(|c: char| !c.is_alphanumeric())
-        .filter(|w| !w.is_empty())
 }
 
 /// A link target we allow from content: https, http, mailto, or a site path
@@ -141,7 +217,16 @@ mod tests {
 
     #[test]
     fn splits_words() {
-        let w: Vec<_> = words("vitamin b12, sắt").collect();
-        assert_eq!(w, ["vitamin", "b12", "sắt"]);
+        let w: Vec<_> = syllables("Vitamin B12, sắt!")
+            .into_iter()
+            .map(|w| (w.exact, w.folded))
+            .collect();
+        let want = [("vitamin", "vitamin"), ("b12", "b12"), ("săt2", "sat")];
+        assert_eq!(w, want.map(|(a, b)| (a.to_owned(), b.to_owned())));
+        // "ệ" typed as e + dot below + circumflex, in both orders.
+        for s in ["bệnh", "be\u{323}\u{302}nh", "be\u{302}\u{323}nh"] {
+            assert_eq!(syllables(s)[0].exact, "bênh5", "{s:?}");
+        }
+        assert_eq!(syllables("ƯỚC"), syllables("u\u{31b}o\u{31b}\u{301}c"));
     }
 }

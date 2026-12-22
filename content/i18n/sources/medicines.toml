@@ -1,0 +1,36 @@
+# English and Japanese for content/sources/medicines.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Văn bản cũ, chỉ dùng để tra cứu. Phần nội dung về thuốc hóa dược, sinh phẩm, thuốc dược liệu hết hiệu lực từ 01/07/2025 theo Điều 52 khoản 2 Thông tư 12/2025/TT-BYT; nay thuốc được phân loại kê đơn hay không kê đơn theo từng sản phẩm khi đăng ký. Số dòng ghi trong trang thuốc là số thứ tự trong Phụ lục I của danh mục năm 2017. Đối chiếu nhãn sản phẩm."
+en = "Old text, for reference only. The part on chemical medicines, biologicals and herbal medicines lapsed on 1 July 2025 under Article 52, clause 2 of Circular 12/2025/TT-BYT; medicines are now classed as prescription or non-prescription product by product at registration. The line numbers on the medicine pages are the item numbers in Appendix I of the 2017 list. Check the product label."
+ja = "古い文書で、参照用です。化学薬品、生物学的製剤、生薬製剤に関する部分は、通達12/2025/TT-BYT第52条第2項により2025年7月1日に失効しました。現在は登録時に製品ごとに処方薬か非処方薬かが分類されます。薬のページの行番号は、2017年のリストの付録Iの番号です。製品の表示を確認してください。"
+
+[[t]]
+vi = "Điều 52 khoản 1: hiệu lực từ 01/07/2025. Khoản 2: nội dung về thuốc hóa dược, sinh phẩm, thuốc dược liệu trong Thông tư 07/2017/TT-BYT (danh mục thuốc không kê đơn) hết hiệu lực từ ngày đó."
+en = "Article 52, clause 1: in force from 1 July 2025. Clause 2: the part of Circular 07/2017/TT-BYT (the non-prescription list) on chemical medicines, biologicals and herbal medicines lapses from that day."
+ja = "第52条第1項：2025年7月1日施行。第2項：通達07/2017/TT-BYT（非処方薬リスト）のうち化学薬品、生物学的製剤、生薬製剤に関する内容は、その日から失効。"
+
+[[t]]
+vi = "Nguồn báo chí: Thông tư 32/2026/TT-BYT ngày 29/07/2026 có hiệu lực từ 01/10/2026, thay thế Thông tư 12/2025/TT-BYT. Chưa đọc được điều khoản thi hành trong bản ký."
+en = "Press source: Circular 32/2026/TT-BYT of 29 July 2026 is in force from 1 October 2026 and replaces Circular 12/2025/TT-BYT. We have not been able to read the implementing clause in the signed text."
+ja = "報道による情報：2026年7月29日の通達32/2026/TT-BYTは2026年10月1日に施行され、通達12/2025/TT-BYTに代わります。署名済みの本文の施行条項はまだ読めていません。"
+
+[[t]]
+vi = "Bản đọc được đến dòng 168; dùng để đối chiếu các dòng 1 đến 168."
+en = "The readable copy goes up to line 168; used to check lines 1 to 168."
+ja = "読めた版は168行までで、1～168行の照合に使いました。"
+
+[[t]]
+vi = "Tài liệu do UNICEF soạn, Viện Dinh dưỡng đăng lại; không ghi liều."
+en = "Written by UNICEF, republished by the National Institute of Nutrition; we do not state doses."
+ja = "UNICEFが作成し、国立栄養研究所が再掲載した資料。用量は記載していません。"
+
+[[t]]
+vi = "Dòng acid folic (mức A, ban hành 08/2023): người dự định hoặc có thể mang thai dùng mỗi ngày viên bổ sung có 0,4 đến 0,8 mg (400 đến 800 µg) acid folic."
+en = "Folic acid row (grade A, issued 08/2023): people who plan to or could become pregnant take a daily supplement with 0.4 to 0.8 mg (400 to 800 µg) of folic acid."
+ja = "葉酸の行（グレードA、08/2023発表）：妊娠を考えている、または可能性がある人は、0.4～0.8 mg（400～800 µg）の葉酸を含むサプリメントを毎日とる。"
+
+[[t]]
+vi = "Áp dụng cho người lớn không mang thai, không có thiếu hụt dinh dưỡng đã biết."
+en = "Applies to non-pregnant adults with no known nutritional deficiency."
+ja = "妊娠しておらず、栄養不足が確認されていない成人が対象。"

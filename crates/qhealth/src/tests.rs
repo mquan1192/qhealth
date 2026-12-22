@@ -76,11 +76,10 @@ fn post_pin(pin: &str, cookie: Option<&str>) -> Request<Body> {
     b.body(Body::from(format!("pin={pin}"))).unwrap()
 }
 
-#[tokio::test]
-async fn every_listed_page_renders() {
-    let f = fixture("pages", false);
+/// Every address of the Vietnamese site.
+fn all_pages() -> Vec<String> {
     let state = crate::state(Config::local()).unwrap();
-    let lib = &state.lib;
+    let lib = &state.libs[0];
     let mut uris: Vec<String> = [
         "/",
         "/dinh-duong",
@@ -98,7 +97,9 @@ async fn every_listed_page_renders() {
         "/healthz",
         "/robots.txt",
         "/favicon.svg",
-        "/api/search.json",
+        "/api/goi-y?q=s%E1%BA%AFt",
+        "/thuc-pham?chat=sat",
+        "/tim-kiem?q=viem+xoang",
     ]
     .iter()
     .map(|s| s.to_string())
@@ -121,7 +122,13 @@ async fn every_listed_page_renders() {
             .iter()
             .map(|x| format!("/huong-dan/{}", x.meta.slug)),
     );
-    for uri in &uris {
+    uris
+}
+
+#[tokio::test]
+async fn every_listed_page_renders() {
+    let f = fixture("pages", false);
+    for uri in &all_pages() {
         let (status, headers, body) = get(&f.app, uri).await;
         assert_eq!(status, StatusCode::OK, "{uri}");
         assert!(
@@ -461,7 +468,10 @@ async fn sex_specific_items_carry_a_symbol_and_a_filter() {
     // Intake rows: "Nam 20–29 tuổi" is for men, "Phụ nữ có thai" for women,
     // "Nam, nữ …" for everyone.
     let (_, _, body) = get(&f.app, "/dinh-duong/nang-luong").await;
-    assert!(body.contains(r#"<tr data-sex="nam">"#) && body.contains(r#"<tr data-sex="nu">"#));
+    assert!(
+        body.contains(r#"<tr role="row" data-sex="nam">"#)
+            && body.contains(r#"<tr role="row" data-sex="nu">"#)
+    );
 
     // Plain words: screening pages say "tuyến vú".
     let (_, _, body) = get(&f.app, "/theo-tuoi/40-49-tuoi").await;
@@ -474,4 +484,255 @@ fn formal_disease_name_finds_the_everyday_one() {
     let formal = lib.search("đái tháo đường", 50).len();
     assert!(formal > 0);
     assert_eq!(formal, lib.search("tiểu đường", 50).len());
+}
+
+#[test]
+fn offered_topics_have_results() {
+    for lib in qhealth_content::Library::load_all().expect("content") {
+        for t in crate::pages::TOPICS {
+            let t = lib.t(t);
+            assert!(!lib.search(t, 5).is_empty(), "{t}");
+        }
+    }
+}
+
+#[tokio::test]
+async fn search_suggests_and_explains_an_empty_result() {
+    let f = fixture("search", false);
+    let (st, h, body) = get(&f.app, "/api/goi-y?q=cao+huy%E1%BA%BF").await;
+    assert_eq!(st, StatusCode::OK);
+    assert_eq!(h["cache-control"], "no-store");
+    assert!(body.contains("/thuoc/amlodipin"), "{body}");
+    let (_, _, body) = get(&f.app, "/api/goi-y").await;
+    assert_eq!(body, "[]");
+    let (_, _, body) = get(&f.app, "/tim-kiem?q=vi%C3%AAm+xoang").await;
+    assert!(body.contains("Chưa có trang nào về") && body.contains("Chủ đề hay tìm"));
+}
+
+#[tokio::test]
+async fn foods_rank_by_a_nutrient() {
+    let f = fixture("rank", false);
+    let (_, _, body) = get(&f.app, "/thuc-pham?chat=sat").await;
+    assert!(body.contains("<h1>Thực phẩm nhiều sắt</h1>"));
+    let at = |s: &str| body.find(s).unwrap_or_else(|| panic!("{s} missing"));
+    assert!(at("/thuc-pham/gan-lon\"") < at("/thuc-pham/rau-muong\""));
+    // An unknown nutrient falls back to the full list.
+    let (st, _, body) = get(&f.app, "/thuc-pham?chat=khong-co").await;
+    assert_eq!(st, StatusCode::OK);
+    assert!(body.contains("Ngũ cốc"));
+}
+
+#[tokio::test]
+async fn medicine_page_puts_safety_first() {
+    let f = fixture("safety", false);
+    let (_, _, body) = get(&f.app, "/thuoc/paracetamol").await;
+    let at = |s: &str| body.find(s).unwrap_or_else(|| panic!("{s} missing"));
+    assert!(at("Không dùng hoặc hỏi bác sĩ trước") < at("Dùng khi"));
+    assert!(at("Lưu ý an toàn") < at("Thông tư 07/2017"));
+}
+
+/// The texts a visitor can read on a page outside elements marked
+/// `lang="vi"`: text nodes and the attributes that are shown or read aloud.
+fn readable(html: &str) -> Vec<String> {
+    const VOID: [&str; 12] = [
+        "meta", "link", "input", "br", "hr", "img", "path", "circle", "rect", "polygon",
+        "!doctype", "col",
+    ];
+    let mut out = Vec::new();
+    // Open elements and whether they are Vietnamese.
+    let mut stack: Vec<(String, bool)> = Vec::new();
+    let mut rest = html;
+    while let Some(i) = rest.find('<') {
+        let vi = stack.last().is_some_and(|e| e.1);
+        if !vi && !rest[..i].trim().is_empty() {
+            out.push(rest[..i].trim().to_owned());
+        }
+        let end = i + rest[i..].find('>').unwrap();
+        let tag = &rest[i + 1..end];
+        rest = &rest[end + 1..];
+        if let Some(name) = tag.strip_prefix('/') {
+            while let Some((open, _)) = stack.pop() {
+                if open == name {
+                    break;
+                }
+            }
+            continue;
+        }
+        let name = tag.split([' ', '/']).next().unwrap().to_lowercase();
+        let vi = if tag.contains(" lang=\"") {
+            tag.contains(" lang=\"vi\"")
+        } else {
+            vi
+        };
+        if !vi {
+            for part in tag.split("=\"").skip(1) {
+                out.push(part.split('"').next().unwrap().to_owned());
+            }
+        }
+        if !VOID.contains(&name.as_str()) && !tag.ends_with('/') {
+            stack.push((name, vi));
+        }
+    }
+    out
+}
+
+/// Vietnamese a translated page may hold: numbers of documents, people,
+/// newspapers, provinces and two seasonings, named beside their translation.
+const NAMES: [&str; 25] = [
+    "/QĐ-",
+    "Nguyễn Thị Ngọc Hương",
+    "Trần Văn Phúc",
+    "Thư Viện Pháp Luật",
+    "Báo Đại biểu Nhân dân",
+    "Báo Nông nghiệp và Môi trường",
+    "Báo Tiền Phong",
+    "Báo Lào Cai",
+    "Bắc Kạn",
+    "Lạng Sơn",
+    "Quảng Nam",
+    "Quảng Ngãi",
+    "Đắk Nông",
+    "Đắk Lắk",
+    "Sóc Trăng",
+    "Trà Vinh",
+    "Vĩnh Long",
+    "Tuyên Quang",
+    "Lào Cai",
+    "Cao Bằng",
+    "Sơn La",
+    "Điện Biên",
+    "Phú Thọ",
+    "Nghệ An",
+    "Lai Châu",
+];
+
+#[tokio::test]
+async fn translated_pages_hold_no_vietnamese() {
+    let f = fixture("i18n", false);
+    let mut left = std::collections::BTreeMap::<String, String>::new();
+    for base in ["/en", "/ja"] {
+        for uri in all_pages() {
+            if matches!(uri.as_str(), "/healthz" | "/robots.txt" | "/favicon.svg") {
+                continue;
+            }
+            let uri = format!("{base}{uri}");
+            let (status, _, body) = get(&f.app, &uri).await;
+            assert_eq!(status, StatusCode::OK, "{uri}");
+            if uri.contains("/api/") {
+                assert!(
+                    !body.contains("\"/dinh-duong"),
+                    "{uri}: links keep the language"
+                );
+                continue;
+            }
+            let code = &base[1..];
+            assert!(body.contains(&format!("<html lang=\"{code}\"")), "{uri}");
+            assert!(body.contains("tr-note"), "{uri}: says it is a translation");
+            for link in body.split("href=\"/").skip(1) {
+                let ok = ["en/", "ja/", "assets/", "favicon", "giao-dien"]
+                    .iter()
+                    .any(|p| link.starts_with(p));
+                let to = link.split('"').next().unwrap();
+                // The switch and the note lead to the Vietnamese page.
+                assert!(ok || link.contains("lang=\"vi\""), "{uri}: /{to}");
+            }
+            for text in readable(&body) {
+                let mut rest = text.replace("bột canh", "").replace("hạt nêm", "");
+                for name in NAMES {
+                    rest = rest.replace(name, "");
+                }
+                if qhealth_content::is_vietnamese(&rest) {
+                    left.insert(text, uri.clone());
+                }
+            }
+        }
+    }
+    let list: Vec<String> = left.iter().map(|(w, at)| format!("{at}: {w}")).collect();
+    assert!(list.is_empty(), "{} texts\n{}", list.len(), list.join("\n"));
+}
+
+/// Every text the templates ask for is in `ui.toml`, and every one there is
+/// still used in a template or in the code.
+#[test]
+fn interface_texts_match_the_code() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let read = |p: &std::path::Path| std::fs::read_to_string(p).unwrap();
+    let mut templates = String::new();
+    for dir in ["web/templates", "web/templates/partials"] {
+        for e in std::fs::read_dir(root.join(dir)).unwrap() {
+            let p = e.unwrap().path();
+            if p.is_file() {
+                templates.push_str(&read(&p));
+            }
+        }
+    }
+    let ui: toml::Table = read(&root.join("content/i18n/ui.toml")).parse().unwrap();
+    let known: Vec<&str> = ui["t"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|t| t["vi"].as_str().unwrap())
+        .collect();
+    for call in ["page.t(\"", "page.f(\"", "page.f2(\"", "page.h(\""] {
+        for part in templates.split(call).skip(1) {
+            let text = part.split('"').next().unwrap();
+            assert!(known.contains(&text), "not in ui.toml: {text}");
+        }
+    }
+    let mut code = templates;
+    for f in [
+        "qhealth/src/pages.rs",
+        "qhealth/src/bmi.rs",
+        "qhealth/src/vault_web.rs",
+        "qhealth-content/src/model.rs",
+        "qhealth-content/src/lib.rs",
+    ] {
+        code.push_str(&read(&root.join("crates").join(f)));
+    }
+    for text in known {
+        assert!(
+            code.contains(&format!("\"{text}\"")),
+            "unused in ui.toml: {text}"
+        );
+    }
+}
+
+#[tokio::test]
+async fn languages_have_their_own_addresses() {
+    let f = fixture("langs", false);
+    let (status, headers, _) = get(&f.app, "/en").await;
+    assert_eq!(status, StatusCode::PERMANENT_REDIRECT);
+    assert_eq!(headers.get(header::LOCATION).unwrap(), "/en/");
+    let (_, _, body) = get(&f.app, "/ja/thuoc/paracetamol").await;
+    for want in [
+        "hreflang=\"en\" href=\"http://127.0.0.1:8095/en/thuoc/paracetamol\"",
+        "rel=\"canonical\" href=\"http://127.0.0.1:8095/ja/thuoc/paracetamol\"",
+        "ve=/ja/thuoc/paracetamol",
+    ] {
+        assert!(body.contains(want), "{want}");
+    }
+    let (_, _, body) = get(&f.app, "/en/dinh-duong/nang-luong").await;
+    assert!(body.contains("2,200 kcal") && !body.contains("2.200"));
+    assert!(body.contains("data-sex=\"nu\""), "rows keep their sex");
+    let (status, _, body) = get(&f.app, "/en/khong-co").await;
+    assert_eq!(status, StatusCode::NOT_FOUND);
+    assert!(body.contains("This page was not found"));
+}
+
+#[tokio::test]
+async fn vault_speaks_the_language_of_the_page() {
+    let f = fixture("vaultlang", true);
+    let post = |pin: &str| {
+        Request::post("/ja/don-thuoc/mo-khoa")
+            .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
+            .header("sec-fetch-site", "same-origin")
+            .body(Body::from(format!("pin={pin}")))
+            .unwrap()
+    };
+    let (status, _, body) = send(&f.app, post("000000")).await;
+    assert_eq!(status, StatusCode::UNAUTHORIZED);
+    assert!(body.contains("PINが違います。あと2回"), "{body}");
+    let (status, headers, _) = send(&f.app, post(PIN)).await;
+    assert_eq!(status, StatusCode::SEE_OTHER);
+    assert_eq!(headers.get(header::LOCATION).unwrap(), "/ja/don-thuoc");
 }

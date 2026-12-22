@@ -1,23 +1,35 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head">
-  <h1>Tìm kiếm</h1>
-  <form class="hero-search" action="/tim-kiem" method="get" role="search">
-    <label class="sr" for="sq">Từ khoá</label>
-    <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="Ví dụ: canxi, trứng, tiêm phòng" autocomplete="off" enterkeyhint="search">
-    <button type="submit">Tìm</button>
+  <h1>{{ page.t("Tìm kiếm") }}</h1>
+  <form class="hero-search" data-search action="{{ page.lang.base() }}/tim-kiem" method="get" role="search">
+    <label class="sr" for="sq">{{ page.t("Từ khoá") }}</label>
+    <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="{{ page.t("Ví dụ: canxi, trứng, tiêm phòng") }}" autocomplete="off" enterkeyhint="search" data-instant>
+    <button type="submit">{{ page.t("Tìm") }}</button>
+    <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
   </form>
 </header>
 {% if page.q.trim().is_empty() %}
-<p class="empty">Gõ tên chất dinh dưỡng, thực phẩm, thuốc hay độ tuổi. Không cần gõ dấu.</p>
+<p class="muted">{{ page.t("Gõ câu hỏi như bạn vẫn nói, ví dụ “thiếu sắt ăn gì”. Không cần gõ dấu.") }}</p>
+{% else if hits.is_empty() %}
+<p role="status"><strong>{{ page.f("Chưa có trang nào về “{0}”.", page.q.trim()) }}</strong></p>
+<p class="muted">{{ page.h("Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
 {% else %}
-<p class="muted" role="status">{{ hits.len() }} kết quả cho “{{ page.q.trim() }}”</p>
+<p class="muted" role="status">{{ page.f2("{0} kết quả cho “{1}”", hits.len(), page.q.trim()) }}</p>
 <ul class="results">
 {% for h in hits %}
   <li><a href="{{ h.url }}"><span class="badge">{{ h.kind }}</span> <span class="res-title">{{ h.title }}</span></a>{% if !h.summary.is_empty() %}<p>{{ h.summary }}</p>{% endif %}</li>
-{% else %}
-  <li class="empty">Không tìm thấy. Thử từ ngắn hơn, ví dụ “sắt” thay vì “thiếu sắt ở trẻ”.</li>
 {% endfor %}
 </ul>
+{% endif %}
+{% if hits.is_empty() %}
+<section class="block" aria-labelledby="topics-h">
+  <h2 id="topics-h">{{ page.t("Chủ đề hay tìm") }}</h2>
+  <ul class="topics">
+  {% for t in topics %}<li><a href="{{ page.lang.base() }}/tim-kiem?q={{ page.t(t)|urlencode }}">{{ page.t(t) }}</a></li>{% endfor %}
+  <li><a href="{{ page.lang.base() }}/theo-tuoi">{{ page.t("Theo độ tuổi") }}</a></li>
+  <li><a href="{{ page.lang.base() }}/bmi">{{ page.t("Tính BMI") }}</a></li>
+  </ul>
+</section>
 {% endif %}
 {% endblock %}

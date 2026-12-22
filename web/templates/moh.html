@@ -1,15 +1,15 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head t-moh">
-  <p class="eyebrow">Bộ Y tế · Viện Dinh dưỡng Quốc gia</p>
+  <p class="eyebrow">{{ page.t("Bộ Y tế · Viện Dinh dưỡng Quốc gia") }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
 <ul class="cards">
 {% for g in guides %}
-  <li><a class="card" href="/huong-dan/{{ g.meta.slug }}"><span class="card-title">{{ g.meta.title }}</span><span class="card-sub">{{ g.meta.summary }}</span></a></li>
+  <li><a class="card" href="{{ page.lang.base() }}/huong-dan/{{ g.meta.slug }}"><span class="card-title">{{ g.meta.title }}</span><span class="card-sub">{{ g.meta.summary }}</span></a></li>
 {% else %}
-  <li class="empty">Chưa có hướng dẫn.</li>
+  <li class="empty">{{ page.t("Chưa có hướng dẫn.") }}</li>
 {% endfor %}
 </ul>
 {% endblock %}
