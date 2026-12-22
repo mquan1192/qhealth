@@ -27,7 +27,7 @@ interactions = [
   "Nguồn tham khảo không nêu tương tác cụ thể. Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loratadine", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-loratadine", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "cetirizin"
@@ -56,7 +56,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-cetirizine", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-cetirizine", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "clorpheniramin"
@@ -90,4 +90,4 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-chlorpheniramine", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-chlorpheniramine", "th-tt12-2025", "th-tt32-2026-thanhtra"]

@@ -77,7 +77,7 @@ pub const NAV: [NavItem; 7] = [
     NavItem {
         key: "bac-si",
         href: "/bac-si",
-        label: "Bác sĩ",
+        label: "Kênh bác sĩ",
     },
 ];
 
@@ -260,6 +260,25 @@ pub async fn nutrient(
 
 // ---------------------------------------------------------------- foods
 
+#[derive(Deserialize)]
+pub struct FoodsQuery {
+    /// Slug of the nutrient to rank by.
+    #[serde(default)]
+    chat: String,
+}
+
+/// Foods in order of one nutrient.
+pub struct RankView<'a> {
+    pub n: &'a Nutrient,
+    pub rows: Vec<RankRow<'a>>,
+}
+
+pub struct RankRow<'a> {
+    pub food: &'a Food,
+    pub group: &'static str,
+    pub amount: String,
+}
+
 pub struct FoodGroupView<'a> {
     pub label: &'static str,
     pub items: Vec<FoodRow<'a>>,
@@ -276,6 +295,14 @@ pub struct FoodRow<'a> {
 struct FoodsPage<'a> {
     page: Chrome<'a>,
     groups: Vec<FoodGroupView<'a>>,
+    choices: Vec<&'a Nutrient>,
+    rank: Option<RankView<'a>>,
+}
+
+impl FoodsPage<'_> {
+    fn picked(&self, n: &Nutrient) -> bool {
+        self.rank.as_ref().is_some_and(|r| r.n.slug == n.slug)
+    }
 }
 
 fn per(f: &Food, key: &str) -> String {
@@ -285,7 +312,28 @@ fn per(f: &Food, key: &str) -> String {
         .unwrap_or_else(|| "–".into())
 }
 
-pub async fn foods(State(s): State<Shared>, headers: HeaderMap) -> Response {
+pub async fn foods(
+    State(s): State<Shared>,
+    headers: HeaderMap,
+    Query(q): Query<FoodsQuery>,
+) -> Response {
+    let choices: Vec<&Nutrient> = s.lib.ranked_nutrients().collect();
+    let rank = choices
+        .iter()
+        .find(|n| n.slug == q.chat)
+        .map(|&n| RankView {
+            n,
+            rows: s
+                .lib
+                .foods_rich_in(&n.slug, usize::MAX)
+                .into_iter()
+                .map(|(food, v)| RankRow {
+                    food,
+                    group: food.group.label(),
+                    amount: vn_num(v),
+                })
+                .collect(),
+        });
     let groups = FoodGroup::ALL
         .iter()
         .map(|&g| FoodGroupView {
@@ -304,17 +352,33 @@ pub async fn foods(State(s): State<Shared>, headers: HeaderMap) -> Response {
         })
         .filter(|g| !g.items.is_empty())
         .collect();
+    let (title, path) = match &rank {
+        Some(r) => (
+            format!("Thực phẩm nhiều {}", lower_first(&r.n.name)),
+            format!("/thuc-pham?chat={}", r.n.slug),
+        ),
+        None => (
+            "Thực phẩm và thành phần dinh dưỡng".to_owned(),
+            "/thuc-pham".to_owned(),
+        ),
+    };
     let page = chrome(
         &s,
         &headers,
-        "Thực phẩm và thành phần dinh dưỡng",
+        title,
         "Thành phần dinh dưỡng trong 100 g phần ăn được của thực phẩm quen thuộc ở Việt Nam.",
         "thuc-pham",
-        "/thuc-pham",
+        path,
     );
     html(
         StatusCode::OK,
-        FoodsPage { page, groups }.render(),
+        FoodsPage {
+            page,
+            groups,
+            choices,
+            rank,
+        }
+        .render(),
         PAGE_CACHE,
     )
 }
@@ -628,8 +692,8 @@ pub async fn videos(State(s): State<Shared>, headers: HeaderMap) -> Response {
     let page = chrome(
         &s,
         &headers,
-        "Lời khuyên từ bác sĩ (video)",
-        "Video sức khỏe từ kênh chính thức và bác sĩ có danh tính rõ ràng, kèm mức độ tin cậy.",
+        "Kênh sức khỏe được chọn",
+        "Kênh YouTube của cơ quan y tế, bệnh viện và bác sĩ có danh tính rõ ràng, kèm mức độ tin cậy.",
         "bac-si",
         "/bac-si",
     );
@@ -721,8 +785,18 @@ pub async fn guide(
 #[template(path = "sources.html")]
 struct SourcesPage<'a> {
     page: Chrome<'a>,
-    sources: Vec<&'a Source>,
+    groups: Vec<(&'static str, Vec<&'a Source>)>,
 }
+
+/// Source ids start with the section that cites them.
+const SOURCE_GROUPS: [(&str, &str); 6] = [
+    ("dd-", "Dinh dưỡng"),
+    ("tp-", "Thực phẩm"),
+    ("yt-", "Độ tuổi, tiêm chủng và hướng dẫn của Bộ Y tế"),
+    ("th-", "Thuốc và thực phẩm chức năng"),
+    ("vd-", "Kênh bác sĩ"),
+    ("cc-", "Công cụ"),
+];
 
 pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
     let mut sources: Vec<&Source> = s.lib.sources.iter().collect();
@@ -731,6 +805,14 @@ pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
             .cmp(&b.publisher)
             .then_with(|| a.title.cmp(&b.title))
     });
+    let mut groups: Vec<(&str, Vec<&Source>)> = Vec::new();
+    for (prefix, label) in SOURCE_GROUPS {
+        let (here, rest) = sources.into_iter().partition(|s| s.id.starts_with(prefix));
+        sources = rest;
+        groups.push((label, here));
+    }
+    groups.push(("Khác", sources));
+    groups.retain(|(_, list)| !list.is_empty());
     let page = chrome(
         &s,
         &headers,
@@ -741,7 +823,7 @@ pub async fn sources(State(s): State<Shared>, headers: HeaderMap) -> Response {
     );
     html(
         StatusCode::OK,
-        SourcesPage { page, sources }.render(),
+        SourcesPage { page, groups }.render(),
         PAGE_CACHE,
     )
 }
@@ -898,7 +980,23 @@ pub struct SearchQuery {
 struct SearchPage<'a> {
     page: Chrome<'a>,
     hits: Vec<&'a Entry>,
+    topics: &'static [&'static str],
 }
+
+/// Topics offered on an empty search page and when nothing was found. Each
+/// one must give results (test `offered_topics_have_results`).
+pub const TOPICS: [&str; 10] = [
+    "Tăng huyết áp",
+    "Tiểu đường",
+    "Mỡ máu",
+    "Đau dạ dày",
+    "Mất ngủ",
+    "Dị ứng",
+    "Tiêm chủng cho trẻ",
+    "Mang thai",
+    "Loãng xương",
+    "Thực phẩm nhiều sắt",
+];
 
 pub async fn search(
     State(s): State<Shared>,
@@ -923,23 +1021,38 @@ pub async fn search(
     page.q = query;
     html(
         StatusCode::OK,
-        SearchPage { page, hits }.render(),
+        SearchPage {
+            page,
+            hits,
+            topics: &TOPICS,
+        }
+        .render(),
         "no-cache",
     )
 }
 
-pub async fn search_index(State(s): State<Shared>) -> Response {
-    match serde_json::to_string(s.lib.index()) {
-        Ok(body) => (
-            [
-                (axum::http::header::CONTENT_TYPE, "application/json"),
-                (CACHE_CONTROL, "public, max-age=3600"),
-            ],
-            body,
-        )
-            .into_response(),
-        Err(_) => StatusCode::INTERNAL_SERVER_ERROR.into_response(),
-    }
+#[derive(serde::Serialize)]
+struct Suggestion<'a> {
+    kind: &'a str,
+    title: &'a str,
+    url: &'a str,
+}
+
+/// Suggestions while typing. The ranking lives on the server only; the query
+/// is neither logged nor cached.
+pub async fn suggest(State(s): State<Shared>, Query(q): Query<SearchQuery>) -> Response {
+    let query: String = q.q.chars().take(100).collect();
+    let list: Vec<Suggestion> = s
+        .lib
+        .suggest(&query, 8)
+        .into_iter()
+        .map(|e| Suggestion {
+            kind: e.kind,
+            title: &e.title,
+            url: &e.url,
+        })
+        .collect();
+    ([(CACHE_CONTROL, "no-store")], axum::Json(list)).into_response()
 }
 
 // ---------------------------------------------------------------- 404

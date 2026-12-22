@@ -7,6 +7,7 @@
 #![forbid(unsafe_code)]
 
 pub mod model;
+mod search;
 pub mod text;
 
 use std::collections::{BTreeMap, HashMap, HashSet};
@@ -27,7 +28,8 @@ pub struct Library {
     pub channels: Vec<Channel>,
     pub videos: Vec<Video>,
     pub guides: Vec<Guide>,
-    index: Vec<Entry>,
+    entries: Vec<Entry>,
+    index: search::Index,
     source_pos: HashMap<String, usize>,
 }
 
@@ -39,11 +41,6 @@ pub struct Entry {
     pub title: String,
     pub url: String,
     pub summary: String,
-    #[serde(skip)]
-    folded_title: String,
-    /// Folded words of the title, aliases and summary.
-    #[serde(rename = "k")]
-    keys: String,
 }
 
 impl Library {
@@ -170,39 +167,36 @@ impl Library {
             .filter(move |s| s.nutrient == nutrient)
     }
 
-    /// Searches titles, aliases and summaries. Every query word must match;
-    /// title matches rank first. Diacritics are ignored.
+    /// Pages that answer a question in everyday words, best first (see
+    /// [`search`]). Diacritics are optional.
     pub fn search(&self, query: &str, limit: usize) -> Vec<&Entry> {
-        let q = text::synonyms(&text::fold(query));
-        let words: Vec<&str> = text::words(&q).collect();
-        if words.is_empty() {
-            return Vec::new();
-        }
-        let mut hits: Vec<(u8, &Entry)> = self
-            .index
-            .iter()
-            .filter(|e| words.iter().all(|w| e.keys.contains(w)))
-            .map(|e| {
-                let rank = if e.folded_title.starts_with(q.trim()) {
-                    0
-                } else if words.iter().all(|w| e.folded_title.contains(w)) {
-                    1
-                } else {
-                    2
-                };
-                (rank, e)
-            })
-            .collect();
-        hits.sort_by(|a, b| {
-            a.0.cmp(&b.0)
-                .then_with(|| a.1.title.len().cmp(&b.1.title.len()))
-        });
-        hits.into_iter().take(limit).map(|(_, e)| e).collect()
+        self.hits(query, limit, false)
     }
 
-    /// The whole index, for the client-side instant search.
-    pub fn index(&self) -> &[Entry] {
-        &self.index
+    /// Like [`Self::search`] while the visitor is still typing the last word.
+    pub fn suggest(&self, query: &str, limit: usize) -> Vec<&Entry> {
+        self.hits(query, limit, true)
+    }
+
+    fn hits(&self, query: &str, limit: usize, typing: bool) -> Vec<&Entry> {
+        self.index
+            .search(query, limit, typing)
+            .into_iter()
+            .map(|i| &self.entries[i])
+            .collect()
+    }
+
+    /// Nutrients worth ranking foods by: vitamins, minerals and the main
+    /// parts of a meal that enough foods have a figure for.
+    pub fn ranked_nutrients(&self) -> impl Iterator<Item = &Nutrient> {
+        self.nutrients.iter().filter(|n| {
+            let known = self
+                .foods
+                .iter()
+                .filter(|f| f.per_100g.get(&n.slug).is_some_and(|v| *v > 0.0))
+                .count();
+            known >= 10
+        })
     }
 
     fn validate(&self) -> Result<(), Vec<String>> {
@@ -369,127 +363,169 @@ impl Library {
     }
 
     fn build_index(&mut self) {
-        let mut idx = Vec::new();
-        let mut push =
-            |kind: &'static str, title: &str, extra: &[&str], url: String, summary: &str| {
-                let mut keys = text::fold(title);
-                for e in extra {
-                    keys.push(' ');
-                    keys.push_str(&text::fold(e));
-                }
-                keys.push(' ');
-                keys.push_str(&text::fold(summary));
-                idx.push(Entry {
-                    kind,
-                    title: title.to_owned(),
-                    url,
-                    summary: summary.to_owned(),
-                    folded_title: text::fold(title),
-                    keys,
-                });
-            };
+        let mut entries = Vec::new();
+        let mut pages = Vec::new();
+        let mut push = |kind: &'static str, url: String, summary: &str, page: search::Page| {
+            entries.push(Entry {
+                kind,
+                title: page.title.clone(),
+                url,
+                summary: summary.to_owned(),
+            });
+            pages.push(page);
+        };
         for n in &self.nutrients {
-            let mut extra = strs(&n.aliases);
-            extra.push(&n.name_en);
             let kind = match n.group {
                 NutrientGroup::Vitamin => "Vitamin",
                 NutrientGroup::Mineral => "Chất khoáng",
                 _ => "Dinh dưỡng",
             };
-            push(
-                kind,
+            let mut p = page(
                 &n.name,
-                &extra,
-                format!("/dinh-duong/{}", n.slug),
+                [&n.aliases[..], std::slice::from_ref(&n.name_en)].concat(),
                 &n.summary,
             );
+            p.body = join(&[&n.roles, &n.food_sources, &n.deficiency, &n.excess, &n.tips]);
+            push(kind, format!("/dinh-duong/{}", n.slug), &n.summary, p);
         }
         for f in &self.foods {
-            let mut extra = strs(&f.aliases);
-            extra.push(&f.name_en);
-            extra.push(f.group.label());
+            let mut names = f.aliases.clone();
+            names.extend([f.name_en.clone(), f.group.label().to_owned()]);
+            let mut p = page(&f.name, names, &f.summary);
+            p.body = format!(
+                "{} calo kcal năng lượng thành phần dinh dưỡng",
+                f.notes.join(" ")
+            );
+            push("Thực phẩm", format!("/thuc-pham/{}", f.slug), &f.summary, p);
+        }
+        let ranked: Vec<(String, &Nutrient)> = self
+            .ranked_nutrients()
+            .map(|n| (format!("Thực phẩm nhiều {}", lower_first(&n.name)), n))
+            .collect();
+        for (title, n) in &ranked {
+            let mut p = page(title, n.aliases.clone(), "");
+            // "thực phẩm giàu sắt", "rau nào nhiều sắt", "quả nhiều kali".
+            p.body = "giàu rau quả thịt cá món ăn".to_owned();
             push(
-                "Thực phẩm",
-                &f.name,
-                &extra,
-                format!("/thuc-pham/{}", f.slug),
-                &f.summary,
+                "Xếp hạng",
+                format!("/thuc-pham?chat={}", n.slug),
+                "Xếp hạng thực phẩm theo lượng trong 100 g phần ăn được.",
+                p,
             );
         }
-        for s in &self.stages {
-            let extra: Vec<&str> = s.actions.iter().map(|a| a.title.as_str()).collect();
+        let titles: Vec<String> = self
+            .stages
+            .iter()
+            .map(|s| format!("{} ({})", s.name, s.ages))
+            .collect();
+        for (i, s) in self.stages.iter().enumerate() {
+            let mut p = page(&titles[i], Vec::new(), &s.summary);
+            for a in &s.actions {
+                p.summary = format!("{} {}", p.summary, a.title);
+                p.body = format!("{} {} {} {}", p.body, a.kind.label(), a.detail, a.when);
+            }
+            let to = self.stages.get(i + 1).map_or(200.0, |n| n.from_years);
+            p.ages = (s.from_years >= 0.0).then_some((s.from_years, to));
             push(
                 "Theo độ tuổi",
-                &format!("{} ({})", s.name, s.ages),
-                &extra,
                 format!("/theo-tuoi/{}", s.slug),
                 &s.summary,
+                p,
             );
         }
         for m in &self.medicines {
-            let mut extra = strs(&m.aliases);
-            extra.push(&m.name_en);
-            extra.push(&m.group);
-            push(
-                "Thuốc",
-                &m.name,
-                &extra,
-                format!("/thuoc/{}", m.slug),
-                &m.summary,
-            );
+            let mut names = m.aliases.clone();
+            names.extend([m.name_en.clone(), m.group.clone()]);
+            let mut p = page(&m.name, names, &m.summary);
+            // Only what it is for: a warning that names a group of people or
+            // an illness must not make the medicine look like the answer.
+            p.body = m.uses.join(" ");
+            p.not_for_children = m.not_for_children;
+            push("Thuốc", format!("/thuoc/{}", m.slug), &m.summary, p);
         }
         for s in &self.supplements {
-            let mut extra = strs(&s.aliases);
-            extra.push(&s.name_en);
+            let mut p = page(
+                &s.name,
+                [&s.aliases[..], std::slice::from_ref(&s.name_en)].concat(),
+                &s.summary,
+            );
+            // Food and needs come before pills.
+            p.prior = 0.9;
+            p.body = join(&[&s.may_help, &s.not_shown, &s.cautions]);
             push(
                 "Thực phẩm chức năng",
-                &s.name,
-                &extra,
                 format!("/thuc-pham-chuc-nang/{}", s.slug),
                 &s.summary,
+                p,
             );
         }
         for g in &self.guides {
+            let mut p = page(&g.meta.title, Vec::new(), &g.meta.summary);
+            // The introduction names every section; it answers no question.
+            if g.meta.slug != "gioi-thieu" {
+                p.body.clone_from(&g.body);
+            }
             push(
                 "Hướng dẫn",
-                &g.meta.title,
-                &[],
                 format!("/huong-dan/{}", g.meta.slug),
                 &g.meta.summary,
+                p,
             );
         }
+        const BMI: &str = "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng cho người châu Á.";
+        let words = "bmi, béo phì, thừa cân, thiếu cân, cân nặng, cân nặng chuẩn, chiều cao, vòng bụng, vòng eo";
         push(
             "Công cụ",
-            "Tính chỉ số BMI",
-            &[
-                "bmi",
-                "béo phì",
-                "thừa cân",
-                "thiếu cân",
-                "cân nặng",
-                "chiều cao",
-                "vòng bụng",
-                "vòng eo",
-            ],
             "/bmi".to_owned(),
-            "Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng cho người châu Á.",
+            BMI,
+            page("Tính chỉ số BMI", vec![words.to_owned()], BMI),
         );
         for v in self.shown_videos() {
-            let extra = strs(&v.tags);
             push(
                 "Video bác sĩ",
-                &v.title,
-                &extra,
                 format!("/bac-si#v-{}", v.id),
                 &v.summary,
+                page(&v.title, v.tags.clone(), &v.summary),
             );
         }
-        self.index = idx;
+        let index = search::Index::build(&pages);
+        self.index = index;
+        self.entries = entries;
     }
 }
 
-fn strs(v: &[String]) -> Vec<&str> {
-    v.iter().map(String::as_str).collect()
+fn page(title: &str, names: Vec<String>, summary: &str) -> search::Page {
+    search::Page {
+        title: title.to_owned(),
+        // A comma between names keeps them readable; pairs across names are
+        // harmless.
+        names: names.join(", "),
+        summary: summary.to_owned(),
+        body: String::new(),
+        ages: None,
+        not_for_children: false,
+        prior: 1.0,
+    }
+}
+
+fn join(lists: &[&Vec<String>]) -> String {
+    lists
+        .iter()
+        .flat_map(|l| l.iter())
+        .cloned()
+        .collect::<Vec<_>>()
+        .join(" ")
+}
+
+/// "Sắt" → "sắt", but "DHA" and "Vitamin C" keep their capitals.
+pub fn lower_first(s: &str) -> String {
+    let mut c = s.chars();
+    match (c.next(), c.clone().next()) {
+        (Some(a), Some(b)) if !b.is_uppercase() && !b.is_ascii_digit() => {
+            a.to_lowercase().chain(c).collect()
+        }
+        _ => s.to_owned(),
+    }
 }
 
 /// Parses a guide: TOML front matter between `+++` lines, then Markdown.
@@ -501,8 +537,12 @@ fn parse_guide(text: &str) -> Result<Guide, String> {
         .find("\n+++\n")
         .ok_or("front matter must end with a +++ line")?;
     let meta: GuideMeta = toml::from_str(&rest[..end]).map_err(|e| e.to_string())?;
-    let html = text::markdown(&rest[end + 5..]);
-    Ok(Guide { meta, html })
+    let body = &rest[end + 5..];
+    Ok(Guide {
+        meta,
+        html: text::markdown(body),
+        body: body.to_owned(),
+    })
 }
 
 fn is_slug(s: &str) -> bool {
@@ -542,7 +582,7 @@ kind = "official"
     fn embedded_content_is_valid() {
         let lib = Library::load().unwrap_or_else(|e| panic!("content errors:\n{}", e.join("\n")));
         assert!(!lib.sources.is_empty());
-        assert!(!lib.index().is_empty());
+        assert!(!lib.entries.is_empty());
     }
 
     #[test]

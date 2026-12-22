@@ -407,6 +407,10 @@ pub struct Medicine {
     pub avoid: Vec<String>,
     #[serde(default)]
     pub interactions: Vec<String>,
+    /// Children must not take it unless a doctor says so: the search does
+    /// not offer it for a question about a child.
+    #[serde(default)]
+    pub not_for_children: bool,
     /// Belongs in a family medicine cabinet.
     #[serde(default)]
     pub cabinet: bool,
@@ -595,4 +599,6 @@ pub struct Guide {
     pub meta: GuideMeta,
     /// Rendered HTML (raw HTML in the Markdown is escaped).
     pub html: String,
+    /// The Markdown source, for search.
+    pub body: String,
 }

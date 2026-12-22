@@ -1,56 +1,49 @@
 // QHealth page script. Every page works without it; this adds:
-// 1. instant search suggestions in the header,
+// 1. suggestions while typing in every search box,
 // 2. the theme toggle without a page reload,
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
 
-const fold = (s) =>
-  s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "d").toLowerCase();
-
 // ---------------------------------------------------------------- search
+// The server ranks (one set of rules); this only asks and draws.
 function setupSearch(form) {
   const input = form.querySelector("input[data-instant]");
   const box = form.querySelector(".instant");
   if (!input || !box) return;
-  let index = null;
-  let loading = null;
   let active = -1;
-
-  const load = () => {
-    if (index || loading) return loading;
-    loading = fetch("/api/search.json", { credentials: "same-origin" })
-      .then((r) => (r.ok ? r.json() : []))
-      .then((list) => { index = list.map((e) => ({ ...e, t: fold(e.title) })); })
-      .catch(() => { index = []; });
-    return loading;
-  };
+  let timer = 0;
+  let ask = null;
 
   const close = () => { box.hidden = true; active = -1; input.setAttribute("aria-expanded", "false"); };
 
-  const render = () => {
-    // Same synonym as the server: the pages say "tiểu đường".
-    const q = fold(input.value).trim().replace(/dai thao duong/g, "tieu duong");
-    const words = q.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const lookup = async () => {
+    ask?.abort();
+    const q = input.value.trim();
+    if (q.length < 2) { close(); return; }
+    ask = new AbortController();
+    try {
+      const r = await fetch(`/api/goi-y?q=${encodeURIComponent(q)}`, { credentials: "same-origin", signal: ask.signal });
+      if (r.ok) render(await r.json());
+    } catch { /* replaced by a newer question, or offline: Enter still works */ }
+  };
+
+  const render = (hits) => {
+    active = -1;
+    input.removeAttribute("aria-activedescendant");
     box.replaceChildren();
-    if (!words.length || !index) { close(); return; }
-    const hits = index
-      .filter((e) => words.every((w) => e.k.includes(w)))
-      .map((e) => ({ e, r: e.t.startsWith(q) ? 0 : words.every((w) => e.t.includes(w)) ? 1 : 2 }))
-      .sort((a, b) => a.r - b.r || a.e.title.length - b.e.title.length)
-      .slice(0, 8);
     if (!hits.length) {
       const p = document.createElement("p");
       p.className = "none";
-      p.textContent = "Không có gợi ý. Nhấn Enter để tìm đầy đủ.";
+      p.textContent = "Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.";
       box.append(p);
     }
-    hits.forEach(({ e }, i) => {
+    hits.forEach((e, i) => {
       const a = document.createElement("a");
       a.href = e.url;
       a.setAttribute("role", "option");
-      a.id = `sug-${i}`;
+      a.id = `${input.id}-sug-${i}`;
       const kind = document.createElement("span");
       kind.className = "kind";
       kind.textContent = e.kind;
@@ -75,8 +68,8 @@ function setupSearch(form) {
   input.setAttribute("role", "combobox");
   input.setAttribute("aria-autocomplete", "list");
   input.setAttribute("aria-expanded", "false");
-  input.addEventListener("focus", load, { once: true });
-  input.addEventListener("input", () => { (index ? Promise.resolve() : load()).then(render); });
+  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(lookup, 120); });
+  form.addEventListener("submit", () => { clearTimeout(timer); ask?.abort(); });
   input.addEventListener("keydown", (ev) => {
     if (ev.isComposing) return;
     if (ev.key === "ArrowDown") { ev.preventDefault(); move(1); }
@@ -235,7 +228,7 @@ function setupSexFilters(filters) {
   if (saved === "nam" || saved === "nu") apply(saved, false);
 }
 
-document.querySelectorAll("form.search").forEach(setupSearch);
+document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);

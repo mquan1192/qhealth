@@ -23,11 +23,11 @@ config/example/      qhealth.toml, vault-sample.toml (fake data)
 
 ## Routes (Vietnamese slugs)
 
-`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` · `/theo-tuoi[/<slug>]` · `/thuoc[/<slug>]` · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/search.json` · `/don-thuoc` (GET), `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
+`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/thuoc[/<slug>]` · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
 
 ## Search
 
-Folding removes Vietnamese diacritics (`sắt` = `sat`, `đậu` = `dau`) on both sides. The server searches titles, aliases and summaries (`/tim-kiem`, works without JS); the page script loads `/api/search.json` on first focus and suggests as you type. Every query word must match; title matches rank first.
+One ranking, on the server (`crates/qhealth-content/src/search.rs`): whole words and word pairs, weighted by field (title, other names, summary, body) and rarity; filler words skipped, everyday phrases mapped ("cao huyết áp" → "tăng huyết áp"), an age in the question picks the life stage. Diacritics count when typed and are optional otherwise. A page must carry over half of the question's weight, so an uncovered topic gives no result. Medicines marked `not_for_children` are not offered for a question about a child; medicine warnings are not indexed. `/tim-kiem` works without JS; the page script asks `/api/goi-y?q=` while typing. Questions with their expected pages: `crates/qhealth-content/tests/search_questions.rs`; add to it when a search disappoints. Semantic (AI) search was weighed on 2026-12-22 and left out: about 180 short pages, and word search meets the target. Look again if real questions fall under 80 % in the first three results.
 
 ## Security
 

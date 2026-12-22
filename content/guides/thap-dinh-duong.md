@@ -27,10 +27,10 @@ Các con số dưới đây đọc được rõ ràng trên tháp NIN-VN-01. Đ�
 | Nhóm (từ đáy lên đỉnh) | Lượng mỗi ngày |
 |---|---|
 | Lương thực (gạo, bún, phở, bánh mì, khoai) | 12–15 đơn vị |
-| Rau, củ, quả | đang xác minh |
+| Rau, củ, quả | xem [hình tháp của Viện](https://viendinhduong.vn/storage/app/uploads/public/FileUpload/Files/Cac%20Thap%20DD%20hop%20ly%20cho%20nguoi%20VN-phien%20ban%20Tieng%20Anh.pdf) |
 | Thịt, cá, trứng, đậu đỗ, các loại hạt | 5–6 đơn vị |
 | Sữa và sản phẩm từ sữa | 3–4 đơn vị |
-| Dầu, mỡ | đang xác minh |
+| Dầu, mỡ | xem hình tháp của Viện |
 | Đường | dưới 5 đơn vị |
 | Muối | dưới 5 g |
 

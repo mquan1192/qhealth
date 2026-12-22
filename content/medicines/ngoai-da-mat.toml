@@ -29,7 +29,7 @@ interactions = [
   "Không dùng cùng hợp chất chứa thuỷ ngân: nguy cơ hoại tử da.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-msf-povidone", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-msf-povidone", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "natri-clorid-0-9"
@@ -55,7 +55,7 @@ avoid = [
 ]
 interactions = []
 cabinet = true
-refs = ["th-tt07-2017", "th-fda-neti", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-fda-neti", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "khang-sinh-boi-da"
@@ -84,7 +84,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc đang dùng, kể cả thuốc bôi.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-mupirocin", "th-byt-amr-2025", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-mp-mupirocin", "th-byt-amr-2025", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "hydrocortison-boi-da"
@@ -114,7 +114,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc, vitamin, thảo dược đang dùng.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-hydrocortisone-topical", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-hydrocortisone-topical", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "thuoc-nho-mat"
@@ -139,4 +139,4 @@ avoid = [
 ]
 interactions = []
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-conjunctivitis", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-mp-conjunctivitis", "th-tt12-2025", "th-tt32-2026-thanhtra"]

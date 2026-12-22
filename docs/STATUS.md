@@ -1,10 +1,11 @@
 # qhealth status
-Updated: 2026-12-19 by Opus 5.5 (coordinator, high effort)
-Phase: P0 Foundation, in progress.
+Updated: 2026-12-22 by Opus 5.6
+Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud`; Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
-- 2026-12-20 (pending): approve the Liquid Glass UI proposal (design canvas shared in the project thread) before it is applied.
+- 2026-12-20: Liquid Glass UI proposal approved and applied in PR #1.
+- 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -25,6 +26,7 @@ Phase: P0 Foundation, in progress.
 | T-015 | Men/women marks and filter (♀/♂) on life stages, home peek and intake tables; gentler words ("tuyến vú", "tiểu đường", owner chose 2026-12-20; source titles kept verbatim, search maps "đái tháo đường" to "tiểu đường") | T2 | Opus 5.5 high | PR #1 | done 2026-12-20. VERIFIED fmt, clippy, 46 tests, check, 174-page crawl at 390/1440 light/dark, filter test in Playwright; symbol contrast ≥ 6.8:1 |
 | T-016 | QHome site contract (qhome-network contracts/site.md): pepper from `QHEALTH_VAULT_PEPPER` (EnvironmentFile /etc/qhome/health.env), paths /opt/health + /var/lib/health, hardened unit deploy/qhealth.service, deploy/README.md, release workflow (static musl, SHA256SUMS, Sigstore attestation, no secrets) | T2 | Opus 5.5 high | PR #1; then sites/health.yaml in qhome-network | VERIFIED 2026-12-20: 47 tests, musl build static (no NEEDED/INTERP), unlock with env pepper, systemd-analyze verify clean and exposure 1.5, RSS 7 MB idle / 29 MB after all pages / 92 MB peak during unlock. Release v0.1.0 waits for the merge of PR #1 |
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
+| T-017 | Search in everyday words (one server ranking, suggestions in every search box, empty-result page); foods ranked by nutrient; phone tables; medicine page safety first; sources grouped; Circular 32/2026 noted (news source, signed text not read) | T2 | Opus 5.6 | search.rs, search_questions.rs, web/ | in PR |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

@@ -52,7 +52,7 @@ pub fn router(state: Shared) -> Router {
         .route("/bmi", get(pages::bmi))
         .route("/nguon", get(pages::sources))
         .route("/tim-kiem", get(pages::search))
-        .route("/api/search.json", get(pages::search_index))
+        .route("/api/goi-y", get(pages::suggest))
         .route("/don-thuoc", get(vault_web::show))
         .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
         .route("/don-thuoc/khoa", post(vault_web::lock))

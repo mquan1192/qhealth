@@ -2,22 +2,34 @@
 {% block content %}
 <header class="page-head">
   <h1>Tìm kiếm</h1>
-  <form class="hero-search" action="/tim-kiem" method="get" role="search">
+  <form class="hero-search" data-search action="/tim-kiem" method="get" role="search">
     <label class="sr" for="sq">Từ khoá</label>
-    <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="Ví dụ: canxi, trứng, tiêm phòng" autocomplete="off" enterkeyhint="search">
+    <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="Ví dụ: canxi, trứng, tiêm phòng" autocomplete="off" enterkeyhint="search" data-instant>
     <button type="submit">Tìm</button>
+    <div class="instant" role="listbox" aria-label="Gợi ý" hidden></div>
   </form>
 </header>
 {% if page.q.trim().is_empty() %}
-<p class="empty">Gõ tên chất dinh dưỡng, thực phẩm, thuốc hay độ tuổi. Không cần gõ dấu.</p>
+<p class="muted">Gõ câu hỏi như bạn vẫn nói, ví dụ “thiếu sắt ăn gì”. Không cần gõ dấu.</p>
+{% else if hits.is_empty() %}
+<p role="status"><strong>Chưa có trang nào về “{{ page.q.trim() }}”.</strong></p>
+<p class="muted">Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.</p>
 {% else %}
 <p class="muted" role="status">{{ hits.len() }} kết quả cho “{{ page.q.trim() }}”</p>
 <ul class="results">
 {% for h in hits %}
   <li><a href="{{ h.url }}"><span class="badge">{{ h.kind }}</span> <span class="res-title">{{ h.title }}</span></a>{% if !h.summary.is_empty() %}<p>{{ h.summary }}</p>{% endif %}</li>
-{% else %}
-  <li class="empty">Không tìm thấy. Thử từ ngắn hơn, ví dụ “sắt” thay vì “thiếu sắt ở trẻ”.</li>
 {% endfor %}
 </ul>
+{% endif %}
+{% if hits.is_empty() %}
+<section class="block" aria-labelledby="topics-h">
+  <h2 id="topics-h">Chủ đề hay tìm</h2>
+  <ul class="topics">
+  {% for t in topics %}<li><a href="/tim-kiem?q={{ t|urlencode }}">{{ t }}</a></li>{% endfor %}
+  <li><a href="/theo-tuoi">Theo độ tuổi</a></li>
+  <li><a href="/bmi">Tính BMI</a></li>
+  </ul>
+</section>
 {% endif %}
 {% endblock %}

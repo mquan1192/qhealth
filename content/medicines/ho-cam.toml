@@ -29,7 +29,7 @@ interactions = [
   "Thuốc ho cảm phối hợp có cùng hoạt chất.",
 ]
 cabinet = false
-refs = ["th-mp-dextromethorphan", "th-tt07-2017", "th-tt07-2017-tvpl", "th-tt12-2025"]
+refs = ["th-mp-dextromethorphan", "th-tt07-2017", "th-tt07-2017-tvpl", "th-tt12-2025", "th-tt32-2026-thanhtra"]
 
 [[medicine]]
 slug = "acetylcystein"
@@ -58,4 +58,4 @@ interactions = [
   "Thuốc kháng acid, chất hấp phụ đường tiêu hoá và một số thuốc khác có thể làm giảm hấp thu thuốc uống cùng lúc: hỏi dược sĩ về khoảng cách giữa các thuốc.",
 ]
 cabinet = false
-refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-vidal-acetylcysteine", "th-emc-acetylcysteine-inj", "th-tt12-2025"]
+refs = ["th-tt07-2017", "th-tt07-2017-tvpl", "th-vidal-acetylcysteine", "th-emc-acetylcysteine-inj", "th-tt12-2025", "th-tt32-2026-thanhtra"]

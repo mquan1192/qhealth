@@ -14,15 +14,15 @@
   {% if !mv.m.notes.is_empty() %}<p class="callout warn">{{ mv.m.notes }}</p>{% endif %}
   {% for p in mv.list %}
   <details class="rx">
-    <summary><span class="rx-date">{{ p.date }}</span> <span class="rx-title">{{ p.title }}</span></summary>
+    <summary><time class="rx-date" datetime="{{ p.date }}">{{ self.day(p.date) }}</time> <span class="rx-title">{{ p.title }}</span></summary>
     <dl class="rx-meta">
       {% if !p.diagnosis.is_empty() %}<dt>Chẩn đoán</dt><dd>{{ p.diagnosis }}</dd>{% endif %}
       {% if !p.doctor.is_empty() %}<dt>Bác sĩ</dt><dd>{{ p.doctor }}{% if !p.place.is_empty() %}, {{ p.place }}{% endif %}</dd>{% endif %}
     </dl>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Thuốc trong đơn">
-    <table>
+    <table class="stack" role="table">
       <thead><tr><th scope="col">Thuốc</th><th scope="col">Liều</th><th scope="col">Cách dùng</th><th scope="col">Thời gian</th><th scope="col">Ghi chú</th></tr></thead>
-      <tbody>{% for it in p.items %}<tr><th scope="row">{{ it.drug }}</th><td>{{ it.dose }}</td><td>{{ it.schedule }}</td><td>{{ it.duration }}</td><td>{{ it.note }}</td></tr>{% endfor %}</tbody>
+      <tbody role="rowgroup">{% for it in p.items %}<tr role="row"><th scope="row" role="rowheader">{{ it.drug }}</th><td role="cell" data-label="Liều">{{ it.dose }}</td><td role="cell" data-label="Cách dùng">{{ it.schedule }}</td><td role="cell" data-label="Thời gian">{{ it.duration }}</td>{% if it.note.is_empty() %}<td role="cell"></td>{% else %}<td role="cell" data-label="Ghi chú">{{ it.note }}</td>{% endif %}</tr>{% endfor %}</tbody>
     </table>
     </div>
     {% if !p.notes.is_empty() %}<p>{{ p.notes }}</p>{% endif %}

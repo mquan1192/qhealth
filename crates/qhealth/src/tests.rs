@@ -98,7 +98,9 @@ async fn every_listed_page_renders() {
         "/healthz",
         "/robots.txt",
         "/favicon.svg",
-        "/api/search.json",
+        "/api/goi-y?q=s%E1%BA%AFt",
+        "/thuc-pham?chat=sat",
+        "/tim-kiem?q=viem+xoang",
     ]
     .iter()
     .map(|s| s.to_string())
@@ -461,7 +463,10 @@ async fn sex_specific_items_carry_a_symbol_and_a_filter() {
     // Intake rows: "Nam 20–29 tuổi" is for men, "Phụ nữ có thai" for women,
     // "Nam, nữ …" for everyone.
     let (_, _, body) = get(&f.app, "/dinh-duong/nang-luong").await;
-    assert!(body.contains(r#"<tr data-sex="nam">"#) && body.contains(r#"<tr data-sex="nu">"#));
+    assert!(
+        body.contains(r#"<tr role="row" data-sex="nam">"#)
+            && body.contains(r#"<tr role="row" data-sex="nu">"#)
+    );
 
     // Plain words: screening pages say "tuyến vú".
     let (_, _, body) = get(&f.app, "/theo-tuoi/40-49-tuoi").await;
@@ -474,4 +479,47 @@ fn formal_disease_name_finds_the_everyday_one() {
     let formal = lib.search("đái tháo đường", 50).len();
     assert!(formal > 0);
     assert_eq!(formal, lib.search("tiểu đường", 50).len());
+}
+
+#[test]
+fn offered_topics_have_results() {
+    let lib = qhealth_content::Library::load().expect("content");
+    for t in crate::pages::TOPICS {
+        assert!(!lib.search(t, 5).is_empty(), "{t}");
+    }
+}
+
+#[tokio::test]
+async fn search_suggests_and_explains_an_empty_result() {
+    let f = fixture("search", false);
+    let (st, h, body) = get(&f.app, "/api/goi-y?q=cao+huy%E1%BA%BF").await;
+    assert_eq!(st, StatusCode::OK);
+    assert_eq!(h["cache-control"], "no-store");
+    assert!(body.contains("/thuoc/amlodipin"), "{body}");
+    let (_, _, body) = get(&f.app, "/api/goi-y").await;
+    assert_eq!(body, "[]");
+    let (_, _, body) = get(&f.app, "/tim-kiem?q=vi%C3%AAm+xoang").await;
+    assert!(body.contains("Chưa có trang nào về") && body.contains("Chủ đề hay tìm"));
+}
+
+#[tokio::test]
+async fn foods_rank_by_a_nutrient() {
+    let f = fixture("rank", false);
+    let (_, _, body) = get(&f.app, "/thuc-pham?chat=sat").await;
+    assert!(body.contains("<h1>Thực phẩm nhiều sắt</h1>"));
+    let at = |s: &str| body.find(s).unwrap_or_else(|| panic!("{s} missing"));
+    assert!(at("/thuc-pham/gan-lon\"") < at("/thuc-pham/rau-muong\""));
+    // An unknown nutrient falls back to the full list.
+    let (st, _, body) = get(&f.app, "/thuc-pham?chat=khong-co").await;
+    assert_eq!(st, StatusCode::OK);
+    assert!(body.contains("Ngũ cốc"));
+}
+
+#[tokio::test]
+async fn medicine_page_puts_safety_first() {
+    let f = fixture("safety", false);
+    let (_, _, body) = get(&f.app, "/thuoc/paracetamol").await;
+    let at = |s: &str| body.find(s).unwrap_or_else(|| panic!("{s} missing"));
+    assert!(at("Không dùng hoặc hỏi bác sĩ trước") < at("Dùng khi"));
+    assert!(at("Lưu ý an toàn") < at("Thông tư 07/2017"));
 }

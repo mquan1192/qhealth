@@ -195,6 +195,12 @@ struct OpenPage<'a> {
     idle: u64,
 }
 
+impl OpenPage<'_> {
+    fn day(&self, d: &str) -> String {
+        vn_date(d)
+    }
+}
+
 fn vault_chrome<'a>(s: &'a Shared, headers: &HeaderMap) -> Chrome<'a> {
     let mut page = chrome(
         s,
@@ -482,4 +488,12 @@ pub async fn lock(State(s): State<Shared>, headers: HeaderMap) -> Response {
         res.headers_mut().insert(SET_COOKIE, v.set_cookie("", 0));
     }
     res
+}
+
+/// `2026-09-12` → `12/09/2026`; anything else stays as it is.
+fn vn_date(d: &str) -> String {
+    match d.split('-').collect::<Vec<_>>()[..] {
+        [y, m, day] if y.len() == 4 => format!("{day}/{m}/{y}"),
+        _ => d.to_owned(),
+    }
 }
