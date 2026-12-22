@@ -170,3 +170,169 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.18
 cholesterol = 0.0
 nuoc = 75.96
+
+[[food]]
+slug = "gao-nep"
+name = "Gạo nếp (hạt khô)"
+name_en = "Glutinous rice (dry)"
+aliases = ["nếp", "gạo nếp"]
+group = "grain"
+summary = "Gạo nếp dùng nấu xôi, bánh chưng; hạt khô nên nhiều calo hơn cơm đã nấu tính theo cùng cân nặng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20054"]
+[food.per_100g]
+nang-luong = 370.0
+protein = 6.81
+lipid = 0.55
+glucid = 81.68
+chat-xo = 2.8
+canxi = 11.0
+sat = 1.6
+magie = 23.0
+kali = 77.0
+natri = 7.0
+kem = 1.2
+vitamin-c = 0.0
+vitamin-b9 = 7.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.11
+cholesterol = 0.0
+nuoc = 10.46
+
+[[food]]
+slug = "mi-trung"
+name = "Mì trứng (sợi đã luộc)"
+name_en = "Egg noodles (cooked)"
+aliases = ["mì sợi", "mì vàng", "mì"]
+group = "grain"
+summary = "Mì trứng làm từ bột mì và trứng, cung cấp chủ yếu bột đường."
+notes = [
+  "Số liệu cho sợi mì luộc không cho muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20410"]
+[food.per_100g]
+nang-luong = 138.0
+protein = 4.54
+lipid = 2.07
+glucid = 25.16
+chat-xo = 1.2
+duong = 0.4
+canxi = 12.0
+sat = 0.6
+magie = 21.0
+kali = 38.0
+natri = 5.0
+kem = 0.65
+vitamin-c = 0.0
+vitamin-b9 = 7.0
+vitamin-b12 = 0.09
+vitamin-a = 6.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 0.42
+cholesterol = 29.0
+nuoc = 67.73
+
+[[food]]
+slug = "mien"
+name = "Miến (sợi khô)"
+name_en = "Glass noodles (dry)"
+aliases = ["bún tàu", "miến dong"]
+group = "grain"
+summary = "Miến gần như chỉ có bột đường, rất ít đạm."
+notes = [
+  "Số liệu cho miến đậu xanh khô; miến dong ở Việt Nam có thể khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16082"]
+[food.per_100g]
+nang-luong = 351.0
+protein = 0.16
+lipid = 0.06
+glucid = 86.09
+chat-xo = 0.5
+duong = 0.0
+canxi = 25.0
+sat = 2.17
+magie = 3.0
+kali = 10.0
+natri = 10.0
+kem = 0.41
+vitamin-c = 0.0
+vitamin-b9 = 2.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 13.42
+
+[[food]]
+slug = "bot-gao"
+name = "Bột gạo"
+name_en = "Rice flour"
+aliases = ["bánh tráng", "bột tẻ"]
+group = "grain"
+summary = "Bột gạo là nguyên liệu của bánh cuốn, bánh xèo, bánh tráng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20061"]
+[food.per_100g]
+nang-luong = 366.0
+protein = 5.95
+lipid = 1.42
+glucid = 80.13
+chat-xo = 2.4
+duong = 0.12
+canxi = 10.0
+sat = 0.35
+magie = 35.0
+kali = 76.0
+natri = 0.0
+kem = 0.8
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.39
+cholesterol = 0.0
+nuoc = 11.89
+
+[[food]]
+slug = "bot-mi"
+name = "Bột mì"
+name_en = "Wheat flour"
+aliases = ["bột mì đa dụng"]
+group = "grain"
+summary = "Bột mì trắng nhiều bột đường, ít chất xơ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20481"]
+[food.per_100g]
+nang-luong = 364.0
+protein = 10.33
+lipid = 0.98
+glucid = 76.31
+chat-xo = 2.7
+duong = 0.27
+canxi = 15.0
+sat = 1.17
+magie = 22.0
+kali = 107.0
+natri = 2.0
+kem = 0.7
+vitamin-c = 0.0
+vitamin-b9 = 26.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.15
+cholesterol = 0.0
+nuoc = 11.92

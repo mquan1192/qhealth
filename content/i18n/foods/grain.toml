@@ -59,3 +59,38 @@ ja = "スイートコーンはでんぷん、食物繊維、葉酸を含みま�
 vi = "Số liệu cho hạt ngô ngọt trắng còn sống."
 en = "Figures are for raw white sweet corn kernels."
 ja = "数値は白いスイートコーンの生の粒のもの。"
+
+[[t]]
+vi = "Gạo nếp dùng nấu xôi, bánh chưng; hạt khô nên nhiều calo hơn cơm đã nấu tính theo cùng cân nặng."
+en = "Glutinous rice is used for xoi and banh chung; dry grains hold more calories than cooked rice of the same weight."
+ja = "もち米はおこわ（ソイ）やバインチュンに使います。乾燥した米は、同じ重さの炊いたご飯よりカロリーが多くなります。"
+
+[[t]]
+vi = "Mì trứng làm từ bột mì và trứng, cung cấp chủ yếu bột đường."
+en = "Egg noodles are made of wheat flour and egg and provide mainly carbohydrate."
+ja = "卵麺は小麦粉と卵で作り、主に炭水化物を含みます。"
+
+[[t]]
+vi = "Số liệu cho sợi mì luộc không cho muối."
+en = "Figures are for noodles boiled without salt."
+ja = "数値は塩を入れずにゆでた麺のもの。"
+
+[[t]]
+vi = "Miến gần như chỉ có bột đường, rất ít đạm."
+en = "Glass noodles are almost pure carbohydrate, with very little protein."
+ja = "春雨はほぼ炭水化物だけで、たんぱく質はごくわずかです。"
+
+[[t]]
+vi = "Số liệu cho miến đậu xanh khô; miến dong ở Việt Nam có thể khác."
+en = "Figures are for dry mung bean noodles; canna starch noodles in Vietnam may differ."
+ja = "数値は乾燥緑豆春雨のもの。ベトナムのカンナ澱粉の春雨とは異なる場合があります。"
+
+[[t]]
+vi = "Bột gạo là nguyên liệu của bánh cuốn, bánh xèo, bánh tráng."
+en = "Rice flour is the base of banh cuon, banh xeo and rice paper."
+ja = "米粉はバインクオン、バインセオ、ライスペーパーの原料です。"
+
+[[t]]
+vi = "Bột mì trắng nhiều bột đường, ít chất xơ."
+en = "White wheat flour is high in carbohydrate and low in fibre."
+ja = "精白小麦粉は炭水化物が多く、食物繊維は少なめです。"

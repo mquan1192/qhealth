@@ -1,0 +1,569 @@
+# Món ăn: khẩu phần do QHealth giả định; năng lượng và các chất được tính từ content/foods.
+
+[[dish]]
+slug = "pho-bo"
+name = "Phở bò"
+name_en = "Beef pho"
+aliases = ["phở", "phở bò tái", "phở bò chín"]
+group = "noodle"
+serving = "1 tô"
+summary = "Tô phở bò với khoảng 140 g bánh phở và 100 g thịt bò nạc. Phần lớn muối nằm trong nước dùng và nước mắm."
+ingredients = [
+  { food = "banh-pho-bun", g = 140.0 },
+  { food = "thit-bo", g = 100.0 },
+  { food = "nuoc-dung-bo", g = 400.0, label = "nước dùng" },
+  { food = "mo-lon", g = 5.0, label = "mỡ trong nước dùng" },
+  { food = "nuoc-mam", g = 8.0 },
+  { food = "gia-do", g = 30.0 },
+  { food = "hanh-tay", g = 20.0 },
+]
+notes = [
+  "TS Nguyễn Trọng Hưng (Viện Dinh dưỡng Quốc gia) ước tính một tô phở với 140 g bánh phở và 100 g thịt bò khoảng 350–400 kcal và gần 4 g muối (VOV, 2023).",
+  "Dân trí dẫn Viện Dinh dưỡng (2024): phở bò chín hoặc tái khoảng 270–360 kcal; phở sốt vang, tái lăn, phở xào khoảng 480–620 kcal một tô.",
+]
+refs = ["tp-vov-pho", "tp-dantri-pho", "tp-usda-sr28"]
+
+[[dish]]
+slug = "pho-ga"
+name = "Phở gà"
+name_en = "Chicken pho"
+aliases = ["phở gà ta"]
+group = "noodle"
+serving = "1 tô"
+summary = "Phở với thịt gà bỏ da. Ăn cả da và thêm mỡ gà thì calo tăng lên."
+ingredients = [
+  { food = "banh-pho-bun", g = 140.0 },
+  { food = "thit-ga", g = 90.0 },
+  { food = "nuoc-dung-bo", g = 400.0, label = "nước dùng" },
+  { food = "dau-an", g = 4.0, label = "mỡ gà" },
+  { food = "nuoc-mam", g = 8.0 },
+  { food = "hanh-tay", g = 15.0 },
+]
+notes = [
+  "Dân trí dẫn Viện Dinh dưỡng (2024): phở bò chín, phở tái, phở gà khoảng 270–360 kcal một tô.",
+]
+refs = ["tp-dantri-pho", "tp-usda-sr28"]
+
+[[dish]]
+slug = "bun-bo-hue"
+name = "Bún bò Huế"
+name_en = "Huế beef noodle soup"
+aliases = ["bún bò", "bún bò giò heo"]
+group = "noodle"
+serving = "1 tô"
+summary = "Tô bún có thịt bò, giò heo và chả. Giò heo và chả là phần nhiều chất béo."
+ingredients = [
+  { food = "banh-pho-bun", g = 180.0 },
+  { food = "thit-bo", g = 60.0 },
+  { food = "suon-lon", g = 40.0, label = "giò heo, chỉ tính phần ăn được" },
+  { food = "thit-nguoi", g = 25.0, label = "chả ăn kèm" },
+  { food = "nuoc-dung-bo", g = 400.0, label = "nước dùng" },
+  { food = "dau-an", g = 5.0 },
+  { food = "nuoc-mam", g = 10.0 },
+  { food = "gia-do", g = 40.0 },
+  { food = "hanh-tay", g = 10.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "bun-cha"
+name = "Bún chả"
+name_en = "Grilled pork with noodles (bún chả)"
+aliases = ["bún chả Hà Nội"]
+group = "noodle"
+serving = "1 suất"
+summary = "Thịt nướng có cả nạc và ba chỉ, chấm nước mắm pha đường. Ba chỉ chiếm nhiều calo nhất."
+ingredients = [
+  { food = "banh-pho-bun", g = 200.0 },
+  { food = "thit-ba-chi", g = 60.0 },
+  { food = "thit-lon-nac", g = 50.0 },
+  { food = "nuoc-mam", g = 15.0 },
+  { food = "duong-kinh", g = 12.0 },
+  { food = "su-hao", g = 30.0 },
+  { food = "xa-lach", g = 50.0 },
+  { food = "toi", g = 3.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "bun-rieu"
+name = "Bún riêu cua"
+name_en = "Crab noodle soup (bún riêu)"
+aliases = ["bún riêu", "bún cua"]
+group = "noodle"
+serving = "1 tô"
+summary = "Bún với riêu cua, đậu phụ rán và cà chua."
+ingredients = [
+  { food = "banh-pho-bun", g = 180.0 },
+  { food = "cua", g = 50.0 },
+  { food = "dau-phu", g = 80.0 },
+  { food = "trung-ga", g = 25.0 },
+  { food = "ca-chua", g = 80.0 },
+  { food = "dau-an", g = 10.0, label = "dầu thấm vào món" },
+  { food = "nuoc-dung-bo", g = 350.0, label = "nước dùng" },
+  { food = "nuoc-mam", g = 8.0 },
+  { food = "gia-do", g = 30.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "bun-thit-nuong"
+name = "Bún thịt nướng"
+name_en = "Noodles with grilled pork"
+aliases = ["bún trộn thịt nướng"]
+group = "noodle"
+serving = "1 tô"
+summary = "Bún trộn thịt nướng, rau sống, lạc và nước mắm chua ngọt."
+ingredients = [
+  { food = "banh-pho-bun", g = 180.0 },
+  { food = "thit-lon-nac", g = 90.0 },
+  { food = "dau-an", g = 10.0 },
+  { food = "lac", g = 10.0 },
+  { food = "duong-kinh", g = 10.0 },
+  { food = "nuoc-mam", g = 15.0 },
+  { food = "xa-lach", g = 40.0 },
+  { food = "dua-chuot", g = 40.0 },
+  { food = "gia-do", g = 30.0 },
+  { food = "ca-rot", g = 20.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "hu-tieu"
+name = "Hủ tiếu Nam Vang"
+name_en = "Hủ tiếu Nam Vang (pork and shrimp noodles)"
+aliases = ["hủ tiếu", "hủ tíu"]
+group = "noodle"
+serving = "1 tô"
+summary = "Hủ tiếu với thịt nạc, tôm và gan, ít chất béo hơn các món bún có giò, chả."
+ingredients = [
+  { food = "banh-pho-bun", g = 180.0, label = "sợi hủ tiếu" },
+  { food = "thit-lon-nac", g = 50.0 },
+  { food = "tom", g = 40.0 },
+  { food = "gan-lon", g = 20.0 },
+  { food = "nuoc-dung-bo", g = 400.0, label = "nước dùng" },
+  { food = "mo-lon", g = 5.0 },
+  { food = "nuoc-mam", g = 8.0 },
+  { food = "gia-do", g = 40.0 },
+  { food = "toi", g = 3.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "mien-ga"
+name = "Miến gà"
+name_en = "Glass noodle soup with chicken"
+aliases = ["miến"]
+group = "noodle"
+serving = "1 tô"
+summary = "Miến với thịt gà bỏ da và nấm. Miến khô nở nhiều khi nấu, nên một tô chỉ cần khoảng 60 g miến khô."
+ingredients = [
+  { food = "mien", g = 60.0 },
+  { food = "thit-ga", g = 80.0 },
+  { food = "nuoc-dung-bo", g = 400.0, label = "nước dùng" },
+  { food = "dau-an", g = 4.0, label = "mỡ gà" },
+  { food = "nam-huong", g = 20.0 },
+  { food = "hanh-tay", g = 10.0 },
+  { food = "nuoc-mam", g = 8.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "mi-xao-bo"
+name = "Mì xào bò"
+name_en = "Stir-fried noodles with beef"
+aliases = ["mì xào"]
+group = "noodle"
+serving = "1 đĩa"
+summary = "Mì trứng xào thịt bò và rau cải. Lượng dầu khi xào quyết định nhiều calo của món này."
+ingredients = [
+  { food = "mi-trung", g = 200.0 },
+  { food = "thit-bo", g = 80.0 },
+  { food = "dau-an", g = 15.0 },
+  { food = "cai-xanh", g = 80.0 },
+  { food = "hanh-tay", g = 30.0 },
+  { food = "ca-rot", g = 20.0 },
+  { food = "toi", g = 3.0 },
+  { food = "nuoc-mam", g = 10.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "com-tam"
+name = "Cơm tấm sườn trứng"
+name_en = "Broken rice with pork rib and egg"
+aliases = ["cơm tấm", "cơm sườn", "cơm tấm sườn bì chả"]
+group = "rice"
+serving = "1 đĩa"
+summary = "Cơm với sườn nướng, trứng ốp la và nước mắm ngọt. Thêm bì, chả thì calo và muối còn cao hơn."
+ingredients = [
+  { food = "gao-te", g = 250.0 },
+  { food = "suon-lon", g = 100.0 },
+  { food = "trung-ga", g = 50.0 },
+  { food = "dau-an", g = 10.0 },
+  { food = "nuoc-mam", g = 15.0 },
+  { food = "duong-kinh", g = 10.0 },
+  { food = "dua-chuot", g = 40.0 },
+  { food = "ca-chua", g = 30.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "com-ga"
+name = "Cơm gà"
+name_en = "Chicken rice"
+aliases = ["cơm gà luộc", "cơm gà Hội An"]
+group = "rice"
+serving = "1 đĩa"
+summary = "Cơm với thịt gà luộc bỏ da và mỡ gà. Gà rán hoặc ăn cả da sẽ nhiều calo hơn."
+ingredients = [
+  { food = "gao-te", g = 250.0 },
+  { food = "thit-ga", g = 120.0 },
+  { food = "dau-an", g = 8.0, label = "mỡ gà" },
+  { food = "dua-chuot", g = 50.0 },
+  { food = "hanh-tay", g = 20.0 },
+  { food = "nuoc-mam", g = 10.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "com-rang"
+name = "Cơm rang thập cẩm"
+name_en = "Fried rice"
+aliases = ["cơm rang", "cơm chiên", "cơm chiên dương châu"]
+group = "rice"
+serving = "1 đĩa"
+summary = "Cơm rang với trứng, thịt nguội và rau củ. Dầu và thịt nguội làm món này nhiều chất béo."
+ingredients = [
+  { food = "gao-te", g = 250.0 },
+  { food = "trung-ga", g = 50.0 },
+  { food = "thit-nguoi", g = 30.0 },
+  { food = "dau-an", g = 15.0 },
+  { food = "ca-rot", g = 20.0 },
+  { food = "dau-cove", g = 20.0 },
+  { food = "nuoc-mam", g = 6.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "xoi-xeo"
+name = "Xôi xéo"
+name_en = "Sticky rice with mung bean"
+aliases = ["xôi đậu xanh", "xôi"]
+group = "rice"
+serving = "1 gói"
+summary = "Xôi với đậu xanh và mỡ hành. Gạo nếp là phần nhiều calo nhất."
+ingredients = [
+  { food = "gao-nep", g = 90.0 },
+  { food = "dau-xanh", g = 25.0 },
+  { food = "mo-lon", g = 8.0 },
+  { food = "hanh-tay", g = 10.0 },
+  { food = "muoi-an", g = 1.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "xoi-lac"
+name = "Xôi lạc"
+name_en = "Sticky rice with peanuts"
+aliases = ["xôi đậu phộng"]
+group = "rice"
+serving = "1 gói"
+summary = "Xôi nấu với lạc, ăn kèm muối vừng."
+ingredients = [
+  { food = "gao-nep", g = 90.0 },
+  { food = "lac", g = 25.0 },
+  { food = "vung", g = 3.0 },
+  { food = "muoi-an", g = 1.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "chao-ga"
+name = "Cháo gà"
+name_en = "Chicken rice porridge"
+aliases = ["cháo"]
+group = "rice"
+serving = "1 tô"
+summary = "Cháo nhiều nước nên một tô ít calo hơn một đĩa cơm."
+ingredients = [
+  { food = "gao-te", g = 150.0, label = "cơm nấu nhừ, ứng với khoảng 50 g gạo" },
+  { food = "thit-ga", g = 70.0 },
+  { food = "nuoc-dung-bo", g = 300.0, label = "nước dùng" },
+  { food = "dau-an", g = 3.0, label = "mỡ gà" },
+  { food = "nuoc-mam", g = 6.0 },
+  { food = "hanh-tay", g = 10.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "banh-mi-thit"
+name = "Bánh mì thịt"
+name_en = "Bánh mì with cold cuts"
+aliases = ["bánh mì pate", "bánh mì kẹp thịt", "bánh mì Sài Gòn"]
+group = "cake"
+serving = "1 ổ"
+summary = "Bánh mì kẹp pa tê, thịt nguội, bơ và dưa góp. Pa tê và thịt nguội là phần nhiều muối."
+ingredients = [
+  { food = "banh-mi", g = 90.0 },
+  { food = "pate-gan", g = 20.0 },
+  { food = "thit-nguoi", g = 40.0 },
+  { food = "bo", g = 8.0 },
+  { food = "dua-chuot", g = 30.0 },
+  { food = "ca-rot", g = 20.0 },
+  { food = "su-hao", g = 20.0 },
+  { food = "nuoc-mam", g = 3.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "banh-mi-trung"
+name = "Bánh mì trứng"
+name_en = "Bánh mì with fried eggs"
+aliases = ["bánh mì ốp la", "bánh mì trứng ốp la"]
+group = "cake"
+serving = "1 ổ"
+summary = "Bánh mì với hai quả trứng ốp la và dưa chuột."
+ingredients = [
+  { food = "banh-mi", g = 90.0 },
+  { food = "trung-ga", g = 100.0 },
+  { food = "dau-an", g = 10.0 },
+  { food = "dua-chuot", g = 50.0 },
+  { food = "nuoc-mam", g = 5.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "banh-cuon"
+name = "Bánh cuốn"
+name_en = "Steamed rice rolls"
+aliases = ["bánh cuốn nóng", "bánh cuốn nhân thịt"]
+group = "cake"
+serving = "1 đĩa"
+summary = "Bánh bột gạo tráng mỏng, nhân thịt và mộc nhĩ, ăn với chả và nước mắm."
+ingredients = [
+  { food = "bot-gao", g = 70.0 },
+  { food = "thit-lon-nac", g = 40.0 },
+  { food = "nam-huong", g = 15.0, label = "mộc nhĩ" },
+  { food = "hanh-tay", g = 20.0 },
+  { food = "dau-an", g = 8.0 },
+  { food = "thit-nguoi", g = 20.0, label = "chả ăn kèm" },
+  { food = "nuoc-mam", g = 12.0 },
+  { food = "duong-kinh", g = 5.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "banh-xeo"
+name = "Bánh xèo"
+name_en = "Sizzling pancake (bánh xèo)"
+aliases = ["bánh khoái"]
+group = "cake"
+serving = "1 cái lớn"
+summary = "Bánh rán giòn nên thấm nhiều dầu; dầu và nước cốt dừa góp nhiều calo."
+ingredients = [
+  { food = "bot-gao", g = 60.0 },
+  { food = "nuoc-cot-dua", g = 30.0 },
+  { food = "thit-ba-chi", g = 25.0 },
+  { food = "tom", g = 30.0 },
+  { food = "gia-do", g = 60.0 },
+  { food = "dau-an", g = 20.0, label = "dầu thấm vào món" },
+  { food = "nuoc-mam", g = 10.0 },
+  { food = "duong-kinh", g = 6.0 },
+  { food = "xa-lach", g = 50.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "banh-bao"
+name = "Bánh bao"
+name_en = "Steamed pork bun"
+aliases = ["bánh bao nhân thịt"]
+group = "cake"
+serving = "1 cái"
+summary = "Bánh bao nhân thịt và trứng cút, vỏ làm từ bột mì và chút đường."
+ingredients = [
+  { food = "bot-mi", g = 60.0 },
+  { food = "duong-kinh", g = 8.0 },
+  { food = "sua-bo-tuoi", g = 20.0 },
+  { food = "thit-lon-nac", g = 35.0 },
+  { food = "thit-ba-chi", g = 10.0 },
+  { food = "trung-ga", g = 15.0, label = "trứng cút" },
+  { food = "nam-huong", g = 5.0, label = "mộc nhĩ" },
+  { food = "hanh-tay", g = 10.0 },
+  { food = "muoi-an", g = 0.5 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "goi-cuon"
+name = "Gỏi cuốn"
+name_en = "Fresh spring rolls"
+aliases = ["nem cuốn", "cuốn tôm thịt"]
+group = "cake"
+serving = "2 cuốn, kèm nước chấm"
+summary = "Món cuốn không rán, có tôm, thịt nạc, bún và rau sống, nên ít calo hơn nem rán."
+ingredients = [
+  { food = "bot-gao", g = 20.0, label = "bánh tráng" },
+  { food = "banh-pho-bun", g = 60.0 },
+  { food = "tom", g = 40.0 },
+  { food = "thit-lon-nac", g = 30.0 },
+  { food = "xa-lach", g = 30.0 },
+  { food = "lac", g = 8.0 },
+  { food = "nuoc-mam", g = 6.0 },
+  { food = "duong-kinh", g = 4.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "nem-ran"
+name = "Nem rán (chả giò)"
+name_en = "Fried spring rolls"
+aliases = ["nem rán", "chả giò", "nem"]
+group = "cake"
+serving = "3 cái, kèm nước chấm"
+summary = "Nem rán ngập dầu; lượng dầu thấm vào vỏ góp nhiều calo nhất."
+ingredients = [
+  { food = "bot-gao", g = 20.0, label = "bánh tráng" },
+  { food = "thit-lon-nac", g = 40.0 },
+  { food = "thit-ba-chi", g = 15.0 },
+  { food = "mien", g = 8.0 },
+  { food = "trung-ga", g = 10.0 },
+  { food = "nam-huong", g = 5.0, label = "mộc nhĩ" },
+  { food = "ca-rot", g = 10.0 },
+  { food = "gia-do", g = 15.0 },
+  { food = "dau-an", g = 15.0, label = "dầu thấm vào món" },
+  { food = "nuoc-mam", g = 8.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "thit-kho-trung"
+name = "Thịt kho trứng"
+name_en = "Braised pork with egg"
+aliases = ["thịt kho tàu", "thịt kho hột vịt", "thịt kho"]
+group = "savoury"
+serving = "1 phần một người"
+summary = "Thịt ba chỉ kho với trứng và nước dừa. Chọn thịt nạc hơn sẽ giảm nhiều calo."
+ingredients = [
+  { food = "thit-ba-chi", g = 80.0 },
+  { food = "trung-ga", g = 50.0 },
+  { food = "nuoc-dua", g = 100.0 },
+  { food = "nuoc-mam", g = 12.0 },
+  { food = "duong-kinh", g = 6.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "ca-kho"
+name = "Cá kho"
+name_en = "Caramelised braised fish"
+aliases = ["cá kho tộ"]
+group = "savoury"
+serving = "1 phần một người"
+summary = "Cá kho đậm đà nên nhiều muối; ăn ít nước kho sẽ bớt muối."
+ingredients = [
+  { food = "ca-tra", g = 120.0 },
+  { food = "nuoc-mam", g = 15.0 },
+  { food = "duong-kinh", g = 8.0 },
+  { food = "dau-an", g = 5.0 },
+  { food = "toi", g = 3.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "canh-chua-ca"
+name = "Canh chua cá"
+name_en = "Sweet and sour fish soup"
+aliases = ["canh chua"]
+group = "savoury"
+serving = "1 bát"
+summary = "Canh cá với cà chua, dứa và giá, nhiều rau quả và ít calo."
+ingredients = [
+  { food = "ca-tra", g = 80.0 },
+  { food = "ca-chua", g = 60.0 },
+  { food = "dua-thom", g = 40.0 },
+  { food = "gia-do", g = 40.0 },
+  { food = "dau-an", g = 5.0 },
+  { food = "nuoc-mam", g = 10.0 },
+  { food = "duong-kinh", g = 5.0 },
+  { food = "toi", g = 2.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "dau-sot-ca-chua"
+name = "Đậu phụ sốt cà chua"
+name_en = "Tofu in tomato sauce"
+aliases = ["đậu sốt cà chua", "đậu hũ sốt cà"]
+group = "savoury"
+serving = "1 phần một người"
+summary = "Đậu phụ là nguồn đạm thực vật; đậu rán trước khi sốt sẽ thấm thêm dầu."
+ingredients = [
+  { food = "dau-phu", g = 150.0 },
+  { food = "ca-chua", g = 100.0 },
+  { food = "dau-an", g = 12.0 },
+  { food = "hanh-tay", g = 10.0 },
+  { food = "nuoc-mam", g = 8.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "rau-muong-xao-toi"
+name = "Rau muống xào tỏi"
+name_en = "Stir-fried morning glory with garlic"
+aliases = ["rau muống xào"]
+group = "savoury"
+serving = "1 đĩa"
+summary = "Rau muống ít calo; phần lớn calo của đĩa rau xào đến từ dầu."
+ingredients = [
+  { food = "rau-muong", g = 200.0 },
+  { food = "dau-an", g = 12.0 },
+  { food = "toi", g = 8.0 },
+  { food = "nuoc-mam", g = 8.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "trung-ran"
+name = "Trứng rán"
+name_en = "Fried eggs (omelette)"
+aliases = ["trứng chiên", "trứng ốp la"]
+group = "savoury"
+serving = "2 quả trứng"
+summary = "Trứng luộc không có phần dầu, nên ít calo hơn trứng rán."
+ingredients = [
+  { food = "trung-ga", g = 100.0 },
+  { food = "dau-an", g = 8.0 },
+  { food = "nuoc-mam", g = 4.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "che-dau-xanh"
+name = "Chè đậu xanh"
+name_en = "Sweet mung bean soup"
+aliases = ["chè", "chè đỗ xanh"]
+group = "sweet"
+serving = "1 cốc"
+summary = "Đậu xanh có chất xơ và đạm, nhưng một cốc chè cũng có khoảng 25 g đường cho thêm."
+ingredients = [
+  { food = "dau-xanh", g = 35.0 },
+  { food = "duong-kinh", g = 25.0 },
+  { food = "nuoc-cot-dua", g = 20.0 },
+]
+refs = ["tp-usda-sr28"]
+
+[[dish]]
+slug = "ca-phe-sua-da"
+name = "Cà phê sữa đá"
+name_en = "Iced coffee with condensed milk"
+aliases = ["cà phê sữa", "cafe sữa"]
+group = "sweet"
+serving = "1 ly"
+summary = "Gần như toàn bộ calo của ly cà phê sữa là từ sữa đặc."
+ingredients = [
+  { food = "ca-phe", g = 60.0 },
+  { food = "sua-dac", g = 30.0 },
+]
+refs = ["tp-usda-sr28"]

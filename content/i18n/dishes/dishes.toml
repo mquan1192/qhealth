@@ -1,0 +1,291 @@
+# English and Japanese for content/dishes/. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Tô phở bò với khoảng 140 g bánh phở và 100 g thịt bò nạc. Phần lớn muối nằm trong nước dùng và nước mắm."
+en = "A bowl with about 140 g of noodles and 100 g of lean beef. Most of the salt is in the broth and fish sauce."
+ja = "麺約140 g、牛赤身肉100 gの一杯。塩分の大半はスープとヌクマムに含まれます。"
+
+[[t]]
+vi = "TS Nguyễn Trọng Hưng (Viện Dinh dưỡng Quốc gia) ước tính một tô phở với 140 g bánh phở và 100 g thịt bò khoảng 350–400 kcal và gần 4 g muối (VOV, 2023)."
+en = "Dr Nguyen Trong Hung of the National Institute of Nutrition estimates about 350–400 kcal and almost 4 g of salt for a bowl with 140 g of noodles and 100 g of beef (VOV, 2023)."
+ja = "国立栄養研究所のNguyen Trong Hung博士の推定では、麺140 g、牛肉100 gのフォー一杯は約350～400 kcal、塩分は4 g近くです（VOV、2023年）。"
+
+[[t]]
+vi = "Dân trí dẫn Viện Dinh dưỡng (2024): phở bò chín hoặc tái khoảng 270–360 kcal; phở sốt vang, tái lăn, phở xào khoảng 480–620 kcal một tô."
+en = "Dân trí, citing the National Institute of Nutrition (2024): pho with well-done or rare beef is about 270–360 kcal; beef stew, seared beef and stir-fried pho are about 480–620 kcal a serving."
+ja = "国立栄養研究所を引用したDân trí（2024年）：よく煮た牛肉やレア牛肉のフォーは約270～360 kcal、赤ワイン煮込み、炒め牛肉、焼きフォーは一人前約480～620 kcal。"
+
+[[t]]
+vi = "1 tô"
+en = "1 bowl"
+ja = "1杯"
+
+[[t]]
+vi = "nước dùng"
+en = "broth"
+ja = "スープ"
+
+[[t]]
+vi = "mỡ trong nước dùng"
+en = "fat in the broth"
+ja = "スープの脂"
+
+[[t]]
+vi = "Phở với thịt gà bỏ da. Ăn cả da và thêm mỡ gà thì calo tăng lên."
+en = "Pho with skinless chicken. Skin and extra chicken fat add calories."
+ja = "皮なしの鶏肉を使ったフォー。皮や鶏の脂を加えるとカロリーが増えます。"
+
+[[t]]
+vi = "Dân trí dẫn Viện Dinh dưỡng (2024): phở bò chín, phở tái, phở gà khoảng 270–360 kcal một tô."
+en = "Dân trí, citing the National Institute of Nutrition (2024): pho with well-done beef, rare beef or chicken is about 270–360 kcal a bowl."
+ja = "国立栄養研究所を引用したDân trí（2024年）：よく煮た牛肉、レア牛肉、鶏肉のフォーは一杯約270～360 kcal。"
+
+[[t]]
+vi = "mỡ gà"
+en = "chicken fat"
+ja = "鶏の脂"
+
+[[t]]
+vi = "Tô bún có thịt bò, giò heo và chả. Giò heo và chả là phần nhiều chất béo."
+en = "Noodle soup with beef, pork hock and cha. The hock and cha bring most of the fat."
+ja = "牛肉、豚足、ハムの入ったスープ麺。脂質の多くは豚足とハムのものです。"
+
+[[t]]
+vi = "giò heo, chỉ tính phần ăn được"
+en = "pork hock, edible part only"
+ja = "豚足・すね肉（可食部のみ）"
+
+[[t]]
+vi = "chả ăn kèm"
+en = "cha on the side"
+ja = "添えのハム（チャー）"
+
+[[t]]
+vi = "Thịt nướng có cả nạc và ba chỉ, chấm nước mắm pha đường. Ba chỉ chiếm nhiều calo nhất."
+en = "Grilled lean pork and pork belly with a sweet fish sauce dip. The belly holds the most calories."
+ja = "赤身とバラ肉の焼き豚を甘いヌクマムだれで食べます。カロリーが最も多いのはバラ肉です。"
+
+[[t]]
+vi = "1 suất"
+en = "1 serving"
+ja = "1人前"
+
+[[t]]
+vi = "Bún với riêu cua, đậu phụ rán và cà chua."
+en = "Noodles with crab, fried tofu and tomato."
+ja = "かに、揚げ豆腐、トマトの入ったスープ麺。"
+
+[[t]]
+vi = "dầu thấm vào món"
+en = "oil taken up by the food"
+ja = "料理に吸われる油"
+
+[[t]]
+vi = "Bún trộn thịt nướng, rau sống, lạc và nước mắm chua ngọt."
+en = "Noodles mixed with grilled pork, raw vegetables, peanuts and sweet-sour fish sauce."
+ja = "焼き豚、生野菜、ピーナッツを甘酸っぱいヌクマムだれで和えた麺。"
+
+[[t]]
+vi = "Hủ tiếu với thịt nạc, tôm và gan, ít chất béo hơn các món bún có giò, chả."
+en = "Noodles with lean pork, shrimp and liver, leaner than noodle soups with hock or cha."
+ja = "赤身の豚肉、えび、レバー入り。豚足やハム入りの麺より脂質が少なめです。"
+
+[[t]]
+vi = "sợi hủ tiếu"
+en = "hu tieu noodles"
+ja = "フーティウ麺"
+
+[[t]]
+vi = "Miến với thịt gà bỏ da và nấm. Miến khô nở nhiều khi nấu, nên một tô chỉ cần khoảng 60 g miến khô."
+en = "Glass noodles with skinless chicken and mushroom. Dry noodles swell a lot, so about 60 g is enough for a bowl."
+ja = "皮なしの鶏肉ときのこの春雨スープ。乾燥春雨はよく膨らむので、一杯に約60 gで足ります。"
+
+[[t]]
+vi = "Mì trứng xào thịt bò và rau cải. Lượng dầu khi xào quyết định nhiều calo của món này."
+en = "Egg noodles stir-fried with beef and greens. The oil used decides much of the calories."
+ja = "卵麺を牛肉と青菜で炒めた料理。カロリーは使う油の量に大きく左右されます。"
+
+[[t]]
+vi = "1 đĩa"
+en = "1 plate"
+ja = "1皿"
+
+[[t]]
+vi = "Cơm với sườn nướng, trứng ốp la và nước mắm ngọt. Thêm bì, chả thì calo và muối còn cao hơn."
+en = "Rice with grilled rib, fried egg and sweet fish sauce. Shredded pork skin and cha add more calories and salt."
+ja = "焼きスペアリブ、目玉焼き、甘いヌクマムだれのご飯。豚皮の細切りやハムを足すとカロリーも塩分も増えます。"
+
+[[t]]
+vi = "Cơm với thịt gà luộc bỏ da và mỡ gà. Gà rán hoặc ăn cả da sẽ nhiều calo hơn."
+en = "Rice with boiled skinless chicken and chicken fat. Fried chicken or skin adds calories."
+ja = "ゆでた皮なし鶏肉と鶏の脂のご飯。揚げ鶏や皮つきではカロリーが増えます。"
+
+[[t]]
+vi = "Cơm rang với trứng, thịt nguội và rau củ. Dầu và thịt nguội làm món này nhiều chất béo."
+en = "Rice fried with egg, luncheon meat and vegetables. The oil and processed meat bring the fat."
+ja = "卵、加工肉、野菜のチャーハン。油と加工肉で脂質が多くなります。"
+
+[[t]]
+vi = "Xôi với đậu xanh và mỡ hành. Gạo nếp là phần nhiều calo nhất."
+en = "Sticky rice with mung bean and scallion fat. The rice holds the most calories."
+ja = "緑豆とねぎ脂のおこわ。カロリーが最も多いのはもち米です。"
+
+[[t]]
+vi = "1 gói"
+en = "1 pack"
+ja = "1包"
+
+[[t]]
+vi = "Xôi nấu với lạc, ăn kèm muối vừng."
+en = "Sticky rice steamed with peanuts, eaten with sesame salt."
+ja = "ピーナッツ入りのおこわ。ごま塩をかけて食べます。"
+
+[[t]]
+vi = "Cháo nhiều nước nên một tô ít calo hơn một đĩa cơm."
+en = "Porridge is mostly water, so a bowl has fewer calories than a plate of rice."
+ja = "かゆは水分が多いため、一杯のカロリーはご飯一皿より少なめです。"
+
+[[t]]
+vi = "cơm nấu nhừ, ứng với khoảng 50 g gạo"
+en = "rice cooked soft, about 50 g dry"
+ja = "やわらかく煮たご飯（米約50 g分）"
+
+[[t]]
+vi = "Bánh mì kẹp pa tê, thịt nguội, bơ và dưa góp. Pa tê và thịt nguội là phần nhiều muối."
+en = "Baguette with pate, cold cuts, butter and pickles. The pate and cold cuts are salty."
+ja = "パテ、ハム、バター、なますをはさんだパン。パテとハムは塩分が多めです。"
+
+[[t]]
+vi = "1 ổ"
+en = "1 loaf"
+ja = "1本"
+
+[[t]]
+vi = "Bánh mì với hai quả trứng ốp la và dưa chuột."
+en = "Baguette with two fried eggs and cucumber."
+ja = "目玉焼き2個ときゅうりのパン。"
+
+[[t]]
+vi = "Bánh bột gạo tráng mỏng, nhân thịt và mộc nhĩ, ăn với chả và nước mắm."
+en = "Thin steamed rice sheets filled with pork and wood ear, with cha and fish sauce."
+ja = "豚肉ときくらげを包んだ薄い米粉の皮を、ハムとヌクマムだれで食べます。"
+
+[[t]]
+vi = "mộc nhĩ"
+en = "wood ear mushroom"
+ja = "きくらげ"
+
+[[t]]
+vi = "Bánh rán giòn nên thấm nhiều dầu; dầu và nước cốt dừa góp nhiều calo."
+en = "Fried until crisp, it takes up much oil; the oil and coconut milk bring many of the calories."
+ja = "カリッと焼くため油を多く吸います。油とココナッツミルクがカロリーの多くを占めます。"
+
+[[t]]
+vi = "1 cái lớn"
+en = "1 large piece"
+ja = "大1枚"
+
+[[t]]
+vi = "Bánh bao nhân thịt và trứng cút, vỏ làm từ bột mì và chút đường."
+en = "Bun filled with pork and quail egg; the dough is wheat flour with a little sugar."
+ja = "豚肉とうずらの卵入り。皮は小麦粉と少しの砂糖で作ります。"
+
+[[t]]
+vi = "1 cái"
+en = "1 bun"
+ja = "1個"
+
+[[t]]
+vi = "trứng cút"
+en = "quail eggs"
+ja = "うずらの卵"
+
+[[t]]
+vi = "Món cuốn không rán, có tôm, thịt nạc, bún và rau sống, nên ít calo hơn nem rán."
+en = "Rolls that are not fried, with shrimp, lean pork, noodles and raw vegetables; fewer calories than fried rolls."
+ja = "揚げない春巻きで、えび、赤身の豚肉、麺、生野菜入り。揚げ春巻きよりカロリーが低めです。"
+
+[[t]]
+vi = "2 cuốn, kèm nước chấm"
+en = "2 rolls with dipping sauce"
+ja = "2本（つけだれ付き）"
+
+[[t]]
+vi = "bánh tráng"
+en = "rice paper"
+ja = "ライスペーパー"
+
+[[t]]
+vi = "Nem rán ngập dầu; lượng dầu thấm vào vỏ góp nhiều calo nhất."
+en = "Deep-fried rolls; the oil held in the wrapper brings the most calories."
+ja = "油で揚げた春巻き。皮が吸った油が最も多くのカロリーを占めます。"
+
+[[t]]
+vi = "3 cái, kèm nước chấm"
+en = "3 rolls with dipping sauce"
+ja = "3本（つけだれ付き）"
+
+[[t]]
+vi = "Thịt ba chỉ kho với trứng và nước dừa. Chọn thịt nạc hơn sẽ giảm nhiều calo."
+en = "Pork belly braised with egg in coconut water. A leaner cut takes off many calories."
+ja = "豚バラ肉と卵をココナッツウォーターで煮込みます。脂の少ない部位にするとカロリーが大きく減ります。"
+
+[[t]]
+vi = "1 phần một người"
+en = "1 portion for one person"
+ja = "1人分"
+
+[[t]]
+vi = "Cá kho đậm đà nên nhiều muối; ăn ít nước kho sẽ bớt muối."
+en = "Braised fish is strongly seasoned and salty; leaving some sauce cuts the salt."
+ja = "味の濃い煮魚で塩分が多めです。煮汁を残すと塩分を減らせます。"
+
+[[t]]
+vi = "Canh cá với cà chua, dứa và giá, nhiều rau quả và ít calo."
+en = "Fish soup with tomato, pineapple and bean sprouts: plenty of vegetables, few calories."
+ja = "トマト、パイナップル、もやし入りの魚のスープ。野菜と果物が多く、低カロリーです。"
+
+[[t]]
+vi = "1 bát"
+en = "1 bowl (small)"
+ja = "1椀"
+
+[[t]]
+vi = "Đậu phụ là nguồn đạm thực vật; đậu rán trước khi sốt sẽ thấm thêm dầu."
+en = "Tofu is a plant protein; frying it first adds oil."
+ja = "豆腐は植物性のたんぱく源です。先に揚げると油が加わります。"
+
+[[t]]
+vi = "Rau muống ít calo; phần lớn calo của đĩa rau xào đến từ dầu."
+en = "Morning glory is low in calories; most of the calories in this dish come from oil."
+ja = "空心菜は低カロリーで、この料理のカロリーの大半は油のものです。"
+
+[[t]]
+vi = "Trứng luộc không có phần dầu, nên ít calo hơn trứng rán."
+en = "Boiled eggs need no oil, so they have fewer calories than fried ones."
+ja = "ゆで卵は油を使わないので、焼いた卵よりカロリーが低めです。"
+
+[[t]]
+vi = "2 quả trứng"
+en = "2 eggs"
+ja = "卵2個"
+
+[[t]]
+vi = "Đậu xanh có chất xơ và đạm, nhưng một cốc chè cũng có khoảng 25 g đường cho thêm."
+en = "Mung beans bring fibre and protein, but a cup also holds about 25 g of added sugar."
+ja = "緑豆には食物繊維とたんぱく質がありますが、1カップに約25 gの砂糖が加えられています。"
+
+[[t]]
+vi = "1 cốc"
+en = "1 cup"
+ja = "1カップ"
+
+[[t]]
+vi = "Gần như toàn bộ calo của ly cà phê sữa là từ sữa đặc."
+en = "Almost all the calories in this glass come from the condensed milk."
+ja = "このコーヒーのカロリーはほぼすべて練乳のものです。"
+
+[[t]]
+vi = "1 ly"
+en = "1 glass"
+ja = "1杯（グラス）"

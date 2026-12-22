@@ -148,6 +148,8 @@ struct Names {
 struct NamesFile {
     nutrient: BTreeMap<String, Names>,
     food: BTreeMap<String, Names>,
+    #[serde(default)]
+    dish: BTreeMap<String, Names>,
     supplement: BTreeMap<String, Names>,
 }
 
@@ -167,6 +169,7 @@ impl Catalog {
             names: NamesFile {
                 nutrient: BTreeMap::new(),
                 food: BTreeMap::new(),
+                dish: BTreeMap::new(),
                 supplement: BTreeMap::new(),
             },
         };
@@ -293,6 +296,7 @@ impl Library {
             sources: self.sources.clone(),
             nutrients: self.nutrients.clone(),
             foods: self.foods.clone(),
+            dishes: self.dishes.clone(),
             stages: self.stages.clone(),
             medicines: self.medicines.clone(),
             supplements: self.supplements.clone(),
@@ -334,6 +338,16 @@ impl Library {
             run.names(t, &f.slug, &mut f.name, &mut f.name_en, &mut f.aliases);
             run.text(&mut f.summary);
             run.list(&mut f.notes);
+        }
+        for d in &mut lib.dishes {
+            let t = &cat.names.dish;
+            run.names(t, &d.slug, &mut d.name, &mut d.name_en, &mut d.aliases);
+            run.text(&mut d.serving);
+            run.text(&mut d.summary);
+            run.list(&mut d.notes);
+            for i in &mut d.ingredients {
+                run.text(&mut i.label);
+            }
         }
         for s in &mut lib.stages {
             run.text(&mut s.name);
@@ -381,6 +395,7 @@ impl Library {
         for g in &mut lib.guides {
             run.text(&mut g.meta.title);
             run.text(&mut g.meta.summary);
+            run.text(&mut g.meta.keywords);
             let blocks: Vec<String> = blocks(&g.body)
                 .into_iter()
                 .map(|b| {

@@ -59,10 +59,11 @@ fn check() -> Result<(), String> {
     let [lib, _, _] =
         Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
     println!(
-        "content ok: {} sources, {} nutrients, {} foods, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
+        "content ok: {} sources, {} nutrients, {} foods, {} dishes, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
         lib.sources.len(),
         lib.nutrients.len(),
         lib.foods.len(),
+        lib.dishes.len(),
         lib.stages.len(),
         lib.medicines.len(),
         lib.supplements.len(),

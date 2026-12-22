@@ -203,3 +203,69 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.36
 cholesterol = 233.0
 nuoc = 78.55
+
+[[food]]
+slug = "cua"
+name = "Cua"
+name_en = "Crab"
+aliases = ["cua biển", "cua đồng", "ghẹ"]
+group = "fish"
+summary = "Thịt cua nhiều đạm, ít chất béo."
+notes = [
+  "Số liệu cho thịt cua xanh (blue crab) sống; cua đồng có thể khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15139"]
+[food.per_100g]
+nang-luong = 87.0
+protein = 18.06
+lipid = 1.08
+glucid = 0.04
+chat-xo = 0.0
+canxi = 89.0
+sat = 0.74
+magie = 34.0
+kali = 329.0
+natri = 293.0
+kem = 3.54
+vitamin-c = 3.0
+vitamin-b9 = 44.0
+vitamin-b12 = 9.0
+vitamin-a = 2.0
+acid-beo-bao-hoa = 0.22
+cholesterol = 78.0
+nuoc = 79.02
+
+[[food]]
+slug = "ca-tra"
+name = "Cá tra, cá da trơn"
+name_en = "Catfish"
+aliases = ["cá basa", "cá trê", "cá lăng"]
+group = "fish"
+summary = "Cá da trơn là nguồn đạm dễ ăn, béo vừa phải."
+notes = [
+  "Số liệu cho cá da trơn nuôi ở Mỹ (channel catfish), sống; cá tra Việt Nam có thể khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15234"]
+[food.per_100g]
+nang-luong = 119.0
+protein = 15.23
+lipid = 5.94
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 8.0
+sat = 0.23
+magie = 19.0
+kali = 302.0
+natri = 98.0
+kem = 0.48
+vitamin-c = 0.0
+vitamin-b9 = 10.0
+vitamin-b12 = 2.88
+vitamin-a = 0.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 1.31
+cholesterol = 55.0
+nuoc = 79.06

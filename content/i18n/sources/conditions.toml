@@ -1,0 +1,21 @@
+# English and Japanese for content/sources/conditions.toml. The key is the exact Vietnamese text.
+
+[[t]]
+vi = "Chưa kiểm tra văn bản này đã được thay thế hay chưa. Bản PDF in nhầm hai chỗ trong bảng phân độ (\"140–150\" và \"110–109\"); trang dùng 140–159 và 100–109."
+en = "We have not checked whether this document has been replaced. The PDF has two misprints in the table of grades (\"140–150\" and \"110–109\"); the page uses 140–159 and 100–109."
+ja = "この文書がすでに置き換えられているかどうかは確認していません。PDFの区分表には誤植が2か所あり（「140–150」と「110–109」）、このページでは140～159と100～109を使っています。"
+
+[[t]]
+vi = "Chế độ ăn dùng trong bệnh viện; mã TM01, TM02, GU01."
+en = "Diets for use in hospitals; codes TM01, TM02 and GU01."
+ja = "病院で使う食事療法。コードTM01、TM02、GU01。"
+
+[[t]]
+vi = "Hiệu lực từ ngày ký, thay Quyết định 2760/QĐ-BYT ngày 04/07/2023."
+en = "In force from the date of signing; replaces Decision 2760/QĐ-BYT of 4 July 2023."
+ja = "署名日から施行。2023年7月4日付の決定2760/QĐ-BYTに代わるもの。"
+
+[[t]]
+vi = "Thay Quyết định 1003/QĐ-BYT ngày 30/03/2012."
+en = "Replaces Decision 1003/QĐ-BYT of 30 March 2012."
+ja = "2012年3月30日付の決定1003/QĐ-BYTに代わるもの。"

@@ -30,6 +30,14 @@ protein rich foods | /dinh-duong/protein /thuc-pham?chat=protein
 fish oil benefits | /thuc-pham-chuc-nang/omega-3-dau-ca /dinh-duong/omega-3
 am I overweight | /bmi
 clean a wound | /thuoc/povidon-iod /thuoc/natri-clorid-0-9
+how many calories in pho | /mon-an/pho-bo /mon-an/pho-ga
+banh mi calories | /mon-an/banh-mi-thit /mon-an/banh-mi-trung
+dengue fever | /huong-dan/sot-xuat-huyet
+hand foot and mouth disease | /huong-dan/tay-chan-mieng
+what to eat with gout | /huong-dan/gut-nen-an-gi
+fatty liver diet | /huong-dan/gan-nhiem-mo-nen-an-gi
+diabetes diet | /huong-dan/tieu-duong-nen-an-gi
+cervical cancer | /huong-dan/hpv-va-ung-thu-co-tu-cung
 ";
 
 const EN_HELD_OUT: &str = "
@@ -76,6 +84,14 @@ const JA: &str = "
 魚油 効果 | /thuc-pham-chuc-nang/omega-3-dau-ca /dinh-duong/omega-3
 太りすぎかどうか | /bmi
 傷の消毒 | /thuoc/povidon-iod /thuoc/natri-clorid-0-9
+フォーのカロリー | /mon-an/pho-bo /mon-an/pho-ga
+バインミー カロリー | /mon-an/banh-mi-thit /mon-an/banh-mi-trung /thuc-pham/banh-mi
+デング熱 | /huong-dan/sot-xuat-huyet
+手足口病 | /huong-dan/tay-chan-mieng
+痛風 食事 | /huong-dan/gut-nen-an-gi
+脂肪肝 | /huong-dan/gan-nhiem-mo-nen-an-gi
+糖尿病の食事 | /huong-dan/tieu-duong-nen-an-gi
+子宮頸がん | /huong-dan/hpv-va-ung-thu-co-tu-cung
 ";
 
 const JA_HELD_OUT: &str = "
@@ -185,11 +201,11 @@ fn child_fever_never_offers_aspirin() {
 #[test]
 fn unknown_topics_give_nothing() {
     let en = library(Lang::En);
-    for q in ["sinusitis", "dengue fever", "football results", " ?! "] {
+    for q in ["sinusitis", "vertigo", "football results", " ?! "] {
         assert!(urls(&en, q, 5).is_empty(), "{q}: {:?}", urls(&en, q, 5));
     }
     let ja = library(Lang::Ja);
-    for q in ["副鼻腔炎", "デング熱", "サッカーの結果", "　？"] {
+    for q in ["副鼻腔炎", "坐骨神経痛", "サッカーの結果", "　？"] {
         assert!(urls(&ja, q, 5).is_empty(), "{q}: {:?}", urls(&ja, q, 5));
     }
 }

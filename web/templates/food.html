@@ -19,6 +19,7 @@
 </section>
 {% endif %}
 {% if !f.notes.is_empty() %}<section class="block"><h2>{{ page.t("Ghi chú") }}</h2><ul class="checks">{% for t in f.notes %}<li>{{ t }}</li>{% endfor %}</ul></section>{% endif %}
+{% if !dishes.is_empty() %}<section class="block"><h2>{{ page.t("Có trong món") }}</h2><ul class="dish-links">{% for d in dishes %}<li><a href="{{ page.lang.base() }}/mon-an/{{ d.slug }}">{{ d.name }}</a></li>{% endfor %}</ul></section>{% endif %}
 {% include "partials/refs.html" %}
 </article>
 {% endblock %}

@@ -1,0 +1,167 @@
+# Sources of the condition pages (content/guides, section "benh").
+
+[[source]]
+id = "bn-niddk-ha-duong-huyet"
+title = "Low Blood Glucose (Hypoglycemia)"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+date = "2021-07"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-who-dai-thao-duong"
+title = "Diabetes (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+date = "2026-11-11"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-qd3192-tang-huyet-ap"
+title = "Hướng dẫn chẩn đoán và điều trị tăng huyết áp (ban hành kèm theo Quyết định 3192/QĐ-BYT)"
+publisher = "Bộ Y tế, Cục Quản lý Khám, chữa bệnh"
+url = "https://kcb.vn/upload/2005611/20210723/huong_dan_chan_doan_dieu_tri_tha.pdf"
+date = "2010-08-31"
+accessed = "2026-12-22"
+kind = "official"
+note = "Chưa kiểm tra văn bản này đã được thay thế hay chưa. Bản PDF in nhầm hai chỗ trong bảng phân độ (\"140–150\" và \"110–109\"); trang dùng 140–159 và 100–109."
+
+[[source]]
+id = "bn-who-tang-huyet-ap"
+title = "Hypertension (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+date = "2025-09-25"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-qd2879-che-do-an"
+title = "Hướng dẫn chế độ ăn bệnh viện (Quyết định 2879/QĐ-BYT)"
+publisher = "Bộ Y tế; bản đăng của Trung tâm Dinh dưỡng TP.HCM"
+url = "https://viendinhduongtphcm.org/Media/Tai_lieu_chuyen_mon/Van_ban_chuyen_mon/15.%20Huong%20dan%20che%20do%20an%20benh%20vien%20-%20BYT-%C4%91%C3%A3%20chuy%E1%BB%83n%20%C4%91%E1%BB%95i.pdf"
+date = "2006-08-10"
+accessed = "2026-12-22"
+kind = "official"
+note = "Chế độ ăn dùng trong bệnh viện; mã TM01, TM02, GU01."
+
+[[source]]
+id = "bn-vdd-lipid-2025"
+title = "Giải pháp ăn uống khoa học cho người bị rối loạn lipid máu"
+publisher = "Viện Dinh dưỡng Quốc gia"
+url = "https://viendinhduong.vn/vi/article/tin-tuc/688356d770185b05a6022336"
+date = "2025-07-25"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-vddhcm-mo-mau"
+title = "Nguyên tắc dinh dưỡng cơ bản trong khẩu phần ăn của người bệnh rối loạn mỡ máu"
+publisher = "Trung tâm Dinh dưỡng TP.HCM"
+url = "https://viendinhduongtphcm.org/vi/tang-huyet-ap-tim-mach/nguyen-tac-dinh-duong-co-ban-trong-khau-phan-an-cua-nguoi-benh-roi-loan-mo-mau.html"
+date = "2021-10-26"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-niddk-gan-an-uong"
+title = "Eating, Diet, & Nutrition for NAFLD & NASH"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/eating-diet-nutrition"
+date = "2021-04"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-gan-dieu-tri"
+title = "Treatment for NAFLD & NASH"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://niddk.nih.gov/health-information/liver-disease/nafld-nash/treatment"
+date = "2021-04"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-niddk-xo-gan"
+title = "Symptoms & Causes of Cirrhosis"
+publisher = "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH)"
+url = "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes"
+date = "2023-06"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-bvnghean-gut"
+title = "Dinh dưỡng cho người bệnh tăng acid uric máu và gout"
+publisher = "Bệnh viện Hữu nghị Đa khoa Nghệ An"
+url = "https://bvnghean.vn/dinh-duong-cho-nguoi-benh-tang-acid-uric-mau-va-gout/"
+date = "không ghi ngày"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-mayo-gut-an-uong"
+title = "Gout diet: What's allowed, what's not"
+publisher = "Mayo Clinic"
+url = "https://www.mayoclinic.org/gout-diet/ART-20048524"
+date = "2025-04-02"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-mayo-gut-trieu-chung"
+title = "Gout: Symptoms and causes"
+publisher = "Mayo Clinic"
+url = "https://www.mayoclinic.org/diseases-conditions/gout/symptoms-causes/syc-20372897"
+date = "2026-06-12"
+accessed = "2026-12-22"
+kind = "reference"
+
+[[source]]
+id = "bn-qd3848-sot-xuat-huyet"
+title = "Quyết định 3848/QĐ-BYT về việc ban hành Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue"
+publisher = "Bộ Y tế; bản đăng của Luật Nguyễn"
+url = "https://luatnguyen.vn/van-ban-phap-luat/quyet-dinh-so-3848-qd-byt-ve-viec-ban-hanh-huong-dan-chan-doan-dieu-tri-sot-xuat-huyet-dengue-5107.html"
+date = "2026-12-08"
+accessed = "2026-12-22"
+kind = "official"
+note = "Hiệu lực từ ngày ký, thay Quyết định 2760/QĐ-BYT ngày 04/07/2023."
+
+[[source]]
+id = "bn-skds-sxh-2026"
+title = "Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue mới nhất của Bộ Y tế: 5 điểm cập nhật đáng chú ý"
+publisher = "Báo Sức khỏe và Đời sống"
+url = "https://suckhoedoisong.vn/huong-dan-chan-doan-dieu-tri-sot-xuat-huyet-dengue-moi-nhat-cua-bo-y-te-5-diem-cap-nhat-dang-chu-y-169261210114916685.htm"
+date = "2026-12-10"
+accessed = "2026-12-22"
+kind = "news"
+
+[[source]]
+id = "bn-qd292-tay-chan-mieng"
+title = "Quyết định 292/QĐ-BYT 2024 Hướng dẫn chẩn đoán, điều trị bệnh Tay chân miệng"
+publisher = "Bộ Y tế; bản đăng của LuatVietnam"
+url = "https://luatvietnam.vn/y-te/quyet-dinh-292-qd-byt-2024-huong-dan-chan-doan-dieu-tri-benh-tay-chan-mieng-295857-d1.html"
+date = "2024-02-06"
+accessed = "2026-12-22"
+kind = "official"
+note = "Thay Quyết định 1003/QĐ-BYT ngày 30/03/2012."
+
+[[source]]
+id = "bn-who-co-tu-cung"
+title = "Cervical cancer (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer"
+date = "2026-11-10"
+accessed = "2026-12-22"
+kind = "official"
+
+[[source]]
+id = "bn-vnexpress-hpv-2026"
+title = "Sắp tiêm vaccine HPV miễn phí cho bé gái vùng khó khăn"
+publisher = "Báo VnExpress"
+url = "https://vnexpress.net/sap-tiem-vaccine-hpv-mien-phi-cho-be-gai-vung-kho-khan-5081667.html"
+date = "2026-06-03"
+accessed = "2026-12-22"
+kind = "news"

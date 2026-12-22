@@ -59,3 +59,23 @@ ja = "いかはたんぱく質と亜鉛を含み、脂質は少ないものの�
 vi = "Số liệu cho mực sống."
 en = "Figures are for raw squid."
 ja = "数値は生のいかのもの。"
+
+[[t]]
+vi = "Thịt cua nhiều đạm, ít chất béo."
+en = "Crab meat is high in protein and low in fat."
+ja = "かにの身は高たんぱく、低脂質です。"
+
+[[t]]
+vi = "Số liệu cho thịt cua xanh (blue crab) sống; cua đồng có thể khác."
+en = "Figures are for raw blue crab meat; Vietnamese rice-field crab may differ."
+ja = "数値は生のブルークラブの身のもの。ベトナムの田ガニとは異なる場合があります。"
+
+[[t]]
+vi = "Cá da trơn là nguồn đạm dễ ăn, béo vừa phải."
+en = "Catfish is an easy source of protein with a moderate amount of fat."
+ja = "なまずは食べやすいたんぱく源で、脂質はほどほどです。"
+
+[[t]]
+vi = "Số liệu cho cá da trơn nuôi ở Mỹ (channel catfish), sống; cá tra Việt Nam có thể khác."
+en = "Figures are for raw farmed channel catfish in the United States; Vietnamese pangasius may differ."
+ja = "数値は米国産養殖アメリカナマズ（生）のもの。ベトナムのパンガシウスとは異なる場合があります。"

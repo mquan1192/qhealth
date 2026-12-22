@@ -6,6 +6,7 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 - 2026-12-20 (answered): host `health.qhome.cloud`; Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
 - 2026-12-20: Liquid Glass UI proposal approved and applied in PR #1.
 - 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
+- 2026-12-22: approved the content plan from the search-demand survey: dishes with calories, then diet by condition, dengue and hand-foot-mouth, HPV; later flu and measles, weight loss, everyday questions, myth checks.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -26,8 +27,10 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | T-015 | Men/women marks and filter (♀/♂) on life stages, home peek and intake tables; gentler words ("tuyến vú", "tiểu đường", owner chose 2026-12-20; source titles kept verbatim, search maps "đái tháo đường" to "tiểu đường") | T2 | Opus 5.5 high | PR #1 | done 2026-12-20. VERIFIED fmt, clippy, 46 tests, check, 174-page crawl at 390/1440 light/dark, filter test in Playwright; symbol contrast ≥ 6.8:1 |
 | T-016 | QHome site contract (qhome-network contracts/site.md): pepper from `QHEALTH_VAULT_PEPPER` (EnvironmentFile /etc/qhome/health.env), paths /opt/health + /var/lib/health, hardened unit deploy/qhealth.service, deploy/README.md, release workflow (static musl, SHA256SUMS, Sigstore attestation, no secrets) | T2 | Opus 5.5 high | PR #1; then sites/health.yaml in qhome-network | VERIFIED 2026-12-20: 47 tests, musl build static (no NEEDED/INTERP), unlock with env pepper, systemd-analyze verify clean and exposure 1.5, RSS 7 MB idle / 29 MB after all pages / 92 MB peak during unlock. Release v0.1.0 waits for the merge of PR #1 |
 | T-011 | Security + code review of vault and server (fresh context) | T1 | Fable 5.2 high | docs/reviews/P0-security.md | done: PASS WITH FIXES, all majors fixed |
-| T-017 | Search in everyday words (one server ranking, suggestions in every search box, empty-result page); foods ranked by nutrient; phone tables; medicine page safety first; sources grouped; Circular 32/2026 noted (news source, signed text not read) | T2 | Opus 5.6 | search.rs, search_questions.rs, web/ | in PR |
-| T-018 | English and Japanese: interface, all content, search (translated by Claude, not reviewed by a medical translator) | T2 | Opus 5.6 | content/i18n/, i18n.rs, words.rs, web/ | in PR |
+| T-017 | Search in everyday words (one server ranking, suggestions in every search box, empty-result page); foods ranked by nutrient; phone tables; medicine page safety first; sources grouped; Circular 32/2026 noted (news source, signed text not read) | T2 | Opus 5.6 | search.rs, search_questions.rs, web/ | done (PR #2) |
+| T-018 | English and Japanese: interface, all content, search (translated by Claude, not reviewed by a medical translator) | T2 | Opus 5.6 | content/i18n/, i18n.rs, words.rs, web/ | done (PR #2) |
+| T-019 | 30 Vietnamese dishes with estimated energy, protein and salt, computed from ingredients (21 foods added from SR28); page `/mon-an` | T2 | Opus 5.6 | content/dishes/, content/foods/, pages.rs | in PR |
+| T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | in PR |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
@@ -41,3 +44,6 @@ Phase: P0 Foundation merged (PR #1). Search and phone UI round before v0.1.0.
 | 2026-12-22 | English and Japanese at `/en/`, `/ja/`; replaces "Vietnamese UI only". Vietnamese stays the default and the original; every translated page says so | Owner request | Remove the two nested routers |
 | 2026-12-20 | BMI on the adult scale of QĐ 2892/QĐ-BYT (WHO for Asians: 18,5 / 23 / 25 / 30), rounded to one decimal before banding; under 18 sent to WHO BMI-for-age | Owner request; Vietnamese official scale | Change `BANDS` in bmi.rs |
 | 2026-12-20 | Liquid Glass only on floating layers (header, mobile tab bar), solid fallback for reduced transparency | q-design:liquid-glass rules; readability | Drop the `.lg` class |
+| 2026-12-22 | Dish figures are the sum of assumed raw ingredient weights, shown rounded and labelled as estimates; the assumed grams are on the page | No openly usable Vietnamese dish table was found; beef pho lands inside the published 350–400 kcal (test) | Replace the grams, or add measured values to the model |
+| 2026-12-22 | Known search noise, not fixed: "đau thần kinh tọa" (not covered) returns copper and magnesium, because three of its four words are on those pages | The 0.55 share in search.rs lets it through; raising it would lose everyday questions | Tune `MIN_SHARE` with more questions |
+| 2026-12-22 | Condition pages are found by title, summary and keywords, not body text | They name symptoms and medicines and pushed paracetamol below ibuprofen for a child's fever | Index the body again in `build_index` |

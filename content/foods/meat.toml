@@ -133,3 +133,135 @@ vitamin-a = 6502.0
 acid-beo-bao-hoa = 1.17
 cholesterol = 301.0
 nuoc = 71.06
+
+[[food]]
+slug = "thit-ba-chi"
+name = "Thịt ba chỉ"
+name_en = "Pork belly"
+aliases = ["thịt ba rọi", "ba chỉ", "ba rọi"]
+group = "meat"
+summary = "Thịt ba chỉ có hơn một nửa là chất béo, nên nhiều calo hơn thịt nạc nhiều lần."
+notes = [
+  "Số liệu cho thịt sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10005"]
+[food.per_100g]
+nang-luong = 518.0
+protein = 9.34
+lipid = 53.01
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 5.0
+sat = 0.52
+magie = 4.0
+kali = 185.0
+natri = 32.0
+kem = 1.02
+vitamin-c = 0.3
+vitamin-b9 = 1.0
+vitamin-b12 = 0.84
+vitamin-a = 3.0
+acid-beo-bao-hoa = 19.33
+cholesterol = 72.0
+nuoc = 36.74
+
+[[food]]
+slug = "suon-lon"
+name = "Sườn lợn"
+name_en = "Pork ribs"
+aliases = ["sườn heo", "sườn non"]
+group = "meat"
+summary = "Sườn lợn có cả nạc và mỡ, nhiều đạm nhưng cũng nhiều chất béo."
+notes = [
+  "Số liệu cho phần thịt sống, không tính xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10088"]
+[food.per_100g]
+nang-luong = 277.0
+protein = 15.47
+lipid = 23.4
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 15.0
+sat = 0.91
+magie = 16.0
+kali = 242.0
+natri = 81.0
+kem = 2.5
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.38
+vitamin-a = 0.0
+vitamin-d = 2.3
+acid-beo-bao-hoa = 7.53
+cholesterol = 80.0
+nuoc = 59.75
+
+[[food]]
+slug = "pate-gan"
+name = "Pa tê gan"
+name_en = "Liver pâté"
+aliases = ["pate", "patê"]
+group = "meat"
+summary = "Pa tê gan nhiều sắt và vitamin A, đồng thời nhiều chất béo và muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-07055"]
+[food.per_100g]
+nang-luong = 319.0
+protein = 14.2
+lipid = 28.0
+glucid = 1.5
+chat-xo = 0.0
+canxi = 70.0
+sat = 5.5
+magie = 13.0
+kali = 138.0
+natri = 697.0
+kem = 2.85
+vitamin-c = 2.0
+vitamin-b9 = 60.0
+vitamin-b12 = 3.2
+vitamin-a = 991.0
+acid-beo-bao-hoa = 9.57
+cholesterol = 255.0
+nuoc = 53.9
+
+[[food]]
+slug = "thit-nguoi"
+name = "Thịt nguội, thịt hộp"
+name_en = "Luncheon meat (pork)"
+aliases = ["thịt hộp", "giò chả"]
+group = "meat"
+summary = "Thịt chế biến sẵn nhiều muối và chất béo."
+notes = [
+  "Số liệu cho thịt lợn hộp; giò, chả Việt Nam có thể khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-07045"]
+[food.per_100g]
+nang-luong = 334.0
+protein = 12.5
+lipid = 30.3
+glucid = 2.1
+chat-xo = 0.0
+duong = 0.0
+canxi = 6.0
+sat = 0.72
+magie = 10.0
+kali = 215.0
+natri = 1289.0
+kem = 1.48
+vitamin-c = 1.0
+vitamin-b9 = 6.0
+vitamin-b12 = 0.9
+vitamin-a = 0.0
+vitamin-d = 0.5
+acid-beo-bao-hoa = 10.79
+cholesterol = 62.0
+nuoc = 51.5

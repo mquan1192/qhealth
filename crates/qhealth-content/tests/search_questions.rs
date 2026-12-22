@@ -53,6 +53,24 @@ một ngày cần bao nhiêu calo | /dinh-duong/nang-luong /huong-dan/nhu-cau-na
 khoai lang có tốt không | /thuc-pham/khoai-lang
 đau khớp gối uống gì | /thuc-pham-chuc-nang/glucosamin
 kháng sinh uống khi nào | /thuoc/amoxicilin
+phở bò bao nhiêu calo | /mon-an/pho-bo
+bún chả bao nhiêu calo | /mon-an/bun-cha
+cơm tấm calo | /mon-an/com-tam
+ăn xôi có béo không | /mon-an/xoi-xeo /mon-an/xoi-lac
+bánh mì thịt bao nhiêu calo | /mon-an/banh-mi-thit
+chả giò | /mon-an/nem-ran
+tiểu đường kiêng gì | /huong-dan/tieu-duong-nen-an-gi
+bệnh gút không nên ăn gì | /huong-dan/gut-nen-an-gi
+axit uric cao | /huong-dan/gut-nen-an-gi
+gan nhiễm mỡ | /huong-dan/gan-nhiem-mo-nen-an-gi
+giải độc gan | /huong-dan/gan-nhiem-mo-nen-an-gi
+cao huyết áp nên ăn gì | /huong-dan/tang-huyet-ap-nen-an-gi
+máu nhiễm mỡ nên ăn gì | /huong-dan/mo-mau-nen-an-gi
+sốt xuất huyết ngày thứ mấy nguy hiểm | /huong-dan/sot-xuat-huyet
+tay chan mieng | /huong-dan/tay-chan-mieng
+bé bị tay chân miệng | /huong-dan/tay-chan-mieng
+hpv | /huong-dan/hpv-va-ung-thu-co-tu-cung
+hạ đường huyết phải làm gì | /huong-dan/tieu-duong-nen-an-gi
 ";
 
 /// Written before the ranking was coded and not used to tune it.
@@ -143,12 +161,7 @@ fn whole_words_and_diacritics() {
     assert_eq!(urls("sức khoẻ"), urls("sức khỏe"));
     assert_eq!(urls("ca\u{301}"), urls("cá"));
     // A topic the site does not cover gives nothing rather than noise.
-    for q in [
-        "viêm xoang",
-        "sốt xuất huyết",
-        "tay chan mieng",
-        "rối loạn tiền đình",
-    ] {
+    for q in ["viêm xoang", "thoát vị đĩa đệm", "rối loạn tiền đình"] {
         assert!(urls(q).is_empty(), "{q}: {:?}", urls(q));
     }
     assert!(urls("").is_empty() && urls("  ?! ").is_empty());

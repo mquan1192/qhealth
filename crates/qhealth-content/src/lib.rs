@@ -28,6 +28,7 @@ pub struct Library {
     pub sources: Vec<Source>,
     pub nutrients: Vec<Nutrient>,
     pub foods: Vec<Food>,
+    pub dishes: Vec<Dish>,
     pub stages: Vec<Stage>,
     pub medicines: Vec<Medicine>,
     pub supplements: Vec<Supplement>,
@@ -38,6 +39,22 @@ pub struct Library {
     index: search::Index,
     source_pos: HashMap<String, usize>,
 }
+
+/// Nutrition of one portion of a dish.
+#[derive(Debug, Clone, Copy, PartialEq)]
+pub struct DishFacts {
+    pub kcal: f64,
+    /// Grams, as are the ones below.
+    pub protein: f64,
+    pub fat: f64,
+    pub carb: f64,
+    pub fibre: f64,
+    /// Sodium of every ingredient, as table salt.
+    pub salt: f64,
+}
+
+/// Grams of salt (NaCl) that hold one gram of sodium.
+pub const SALT_PER_SODIUM: f64 = 2.54;
 
 /// One search hit.
 #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize)]
@@ -81,6 +98,7 @@ impl Library {
                         lib.sources.extend(doc.source);
                         lib.nutrients.extend(doc.nutrient);
                         lib.foods.extend(doc.food);
+                        lib.dishes.extend(doc.dish);
                         lib.stages.extend(doc.stage);
                         lib.medicines.extend(doc.medicine);
                         lib.supplements.extend(doc.supplement);
@@ -144,6 +162,43 @@ impl Library {
     }
     pub fn food(&self, slug: &str) -> Option<&Food> {
         self.foods.iter().find(|f| f.slug == slug)
+    }
+    pub fn dish(&self, slug: &str) -> Option<&Dish> {
+        self.dishes.iter().find(|d| d.slug == slug)
+    }
+
+    /// Nutrition of one portion: the sum over the ingredients of grams times
+    /// the food's figures per 100 g.
+    pub fn dish_facts(&self, d: &Dish) -> DishFacts {
+        DishFacts {
+            kcal: self.dish_total(d, "nang-luong"),
+            protein: self.dish_total(d, "protein"),
+            fat: self.dish_total(d, "lipid"),
+            carb: self.dish_total(d, "glucid"),
+            fibre: self.dish_total(d, "chat-xo"),
+            salt: self.dish_total(d, "natri") * SALT_PER_SODIUM / 1000.0,
+        }
+    }
+
+    fn dish_total(&self, d: &Dish, nutrient: &str) -> f64 {
+        d.ingredients
+            .iter()
+            .map(|i| self.ingredient_amount(i, nutrient))
+            .sum()
+    }
+
+    /// How much of a nutrient one ingredient brings, in the nutrient's unit.
+    pub fn ingredient_amount(&self, i: &Ingredient, nutrient: &str) -> f64 {
+        self.food(&i.food)
+            .and_then(|f| f.per_100g.get(nutrient))
+            .map_or(0.0, |per| per * i.g / 100.0)
+    }
+
+    /// Dishes made with a food, in the order of the list.
+    pub fn dishes_with<'a>(&'a self, food: &'a str) -> impl Iterator<Item = &'a Dish> {
+        self.dishes
+            .iter()
+            .filter(move |d| d.ingredients.iter().any(|i| i.food == food))
     }
     pub fn stage(&self, slug: &str) -> Option<&Stage> {
         self.stages.iter().find(|s| s.slug == slug)
@@ -293,6 +348,22 @@ impl Library {
                 }
             }
         }
+        let foods: HashSet<&str> = self.foods.iter().map(|f| f.slug.as_str()).collect();
+        for d in &self.dishes {
+            unique("dish", &d.slug, &mut errors);
+            check_refs(&format!("dish {}", d.slug), &d.refs, &mut errors);
+            if d.ingredients.is_empty() {
+                errors.push(format!("dish {}: no ingredients", d.slug));
+            }
+            for i in &d.ingredients {
+                if !foods.contains(i.food.as_str()) {
+                    errors.push(format!("dish {}: unknown food {:?}", d.slug, i.food));
+                }
+                if !i.g.is_finite() || i.g <= 0.0 {
+                    errors.push(format!("dish {}: {} needs grams > 0", d.slug, i.food));
+                }
+            }
+        }
         for s in &self.stages {
             unique("stage", &s.slug, &mut errors);
             if s.actions.is_empty() {
@@ -422,6 +493,16 @@ impl Library {
             );
             push("Thực phẩm", format!("/thuc-pham/{}", f.slug), &f.summary, p);
         }
+        for d in &self.dishes {
+            let mut names = d.aliases.clone();
+            names.push(d.name_en.clone());
+            let mut p = page(&d.name, names, &d.summary);
+            // Not the ingredients: "trứng" must lead to the egg first.
+            p.body = self
+                .t("calo kcal năng lượng món ăn khẩu phần bao nhiêu")
+                .to_owned();
+            push("Món ăn", format!("/mon-an/{}", d.slug), &d.summary, p);
+        }
         let ranked: Vec<(String, &Nutrient)> = self
             .ranked_nutrients()
             .map(|n| (self.f("Thực phẩm nhiều {0}", &[&lower_first(&n.name)]), n))
@@ -493,13 +574,23 @@ impl Library {
             );
         }
         for g in &self.guides {
-            let mut p = page(&g.meta.title, Vec::new(), &g.meta.summary);
+            let mut p = page(
+                &g.meta.title,
+                vec![g.meta.keywords.clone()],
+                &g.meta.summary,
+            );
             // The introduction names every section; it answers no question.
-            if g.meta.slug != "gioi-thieu" {
+            // A condition page names symptoms and medicines that other pages
+            // are about: it is found by its title, summary and keywords.
+            if !matches!(g.meta.section.as_str(), "gioi-thieu" | "benh") {
                 p.body.clone_from(&g.body);
             }
             push(
-                "Hướng dẫn",
+                if g.meta.section == "benh" {
+                    "Bệnh thường gặp"
+                } else {
+                    "Hướng dẫn"
+                },
                 format!("/huong-dan/{}", g.meta.slug),
                 &g.meta.summary,
                 p,
@@ -690,6 +781,62 @@ refs = ["s1"]
         );
         let errs = Library::from_files([("x.toml", "[[source]]\nid='a'\nwhat=1\n")]).unwrap_err();
         assert!(errs[0].contains("unknown field"), "{errs:?}");
+    }
+
+    #[test]
+    fn dish_facts_add_up() {
+        let food = r#"
+[[food]]
+slug = "bun"
+name = "Bún"
+group = "grain"
+per_100g = { nang-luong = 100.0, natri = 100.0 }
+refs = ["s1"]
+
+[[nutrient]]
+slug = "nang-luong"
+name = "Năng lượng"
+group = "energy"
+unit = "kcal"
+summary = "x"
+refs = ["s1"]
+
+[[nutrient]]
+slug = "natri"
+name = "Natri"
+group = "mineral"
+unit = "mg"
+summary = "x"
+refs = ["s1"]
+
+[[dish]]
+slug = "bun-tron"
+name = "Bún trộn"
+group = "noodle"
+serving = "1 tô"
+summary = "x"
+ingredients = [{ food = "bun", g = 150.0 }, { food = "bun", g = 50.0 }]
+refs = ["s1"]
+"#;
+        let lib = Library::from_files([("s.toml", SRC), ("f.toml", food)]).unwrap();
+        let f = lib.dish_facts(lib.dish("bun-tron").unwrap());
+        assert!((f.kcal - 200.0).abs() < 1e-9);
+        assert!((f.salt - 0.508).abs() < 1e-9);
+        let bad = food.replace("food = \"bun\", g = 50.0", "food = \"pho\", g = 0.0");
+        let errs = Library::from_files([("s.toml", SRC), ("f.toml", &bad)]).unwrap_err();
+        assert!(errs.iter().any(|e| e.contains("unknown food")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("grams > 0")), "{errs:?}");
+    }
+
+    /// The one dish with a published figure: 350–400 kcal and almost 4 g of
+    /// salt for 140 g of noodles and 100 g of beef (National Institute of
+    /// Nutrition, source tp-vov-pho).
+    #[test]
+    fn beef_pho_is_near_the_published_figure() {
+        let lib = Library::load().unwrap();
+        let f = lib.dish_facts(lib.dish("pho-bo").unwrap());
+        assert!((350.0..=400.0).contains(&f.kcal), "{f:?}");
+        assert!((3.5..=4.0).contains(&f.salt), "{f:?}");
     }
 
     #[test]
