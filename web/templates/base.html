@@ -6,7 +6,8 @@
 <title>{{ page.title }}{% if page.path != "/" %} · QHealth{% endif %}</title>
 {% if !page.description.is_empty() %}<meta name="description" content="{{ page.description }}">{% endif %}
 {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% for l in page.langs() %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ page.origin }}{{ l.href }}">{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ page.origin }}{{ page.path }}">{% endif %}
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="{{ page.color_scheme() }}">
+<meta name="darkreader-lock">
 <meta name="theme-color" content="#0e6b55">
 <link rel="icon" href="{{ page.icon }}" type="image/svg+xml">
 <link rel="stylesheet" href="{{ page.css }}">

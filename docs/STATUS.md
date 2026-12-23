@@ -36,6 +36,7 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 | T-022 | Version of the build in the footer of every page (from the workspace `Cargo.toml`), in three languages; version 0.1.1 | T3 | Opus 5.6 | pages.rs, base.html, ui.toml | VERIFIED: fmt, clippy, 76 tests, check, footer in a browser at 390 and 1440 px, light and dark |
 | T-023 | Favicon from the new QHealth logo (gold magnifier Q, green cross, deep blue tile), with the script that draws the whole set | T3 | Opus 5.6 | tools/logo/, web/static/favicon.svg | in PR; VERIFIED: clippy, tests, check, favicon served by the running site and viewed at 16 and 32 px |
 | T-024 | Password in front of the medicine pages, search results and suggestions, in three languages; HSTS; vault paths for Cloudflare Access | T2 | Opus 5.6 | gate.rs, medicine_locked.html, pages.rs, deploy/README.md | in PR; VERIFIED: fmt, clippy, tests, check, browser at 390 and 1440 px, light and dark |
+| T-025 | Dark mode extensions and Chrome's Auto Dark Theme no longer repaint the site; dark comes only from the site's own theme | T3 | Opus 5.6 | base.html, app.css, app.js, pages.rs | in PR; VERIFIED: fmt, clippy, tests, check; `/dinh-duong` pixel-identical with and without Dark Reader 4.9.138 (all four modes) and Chromium's auto dark, in 6 theme/OS pairs. UNKNOWN: Night Eye, Samsung Internet, Firefox, Safari; an inline `!important` filter on `<html>` still wins |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

@@ -43,7 +43,8 @@
   --lg-press: rgb(14 107 85 / 0.14);
   --lg-blur: 16px;
   --lg-radius: 22px;
-  color-scheme: light;
+  /* "only": Chrome's Auto Dark Theme must not repaint either theme. */
+  color-scheme: only light;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -59,7 +60,7 @@
     --lg-tint: rgb(22 30 27 / 0.86); --lg-line: rgb(255 255 255 / 0.12);
     --lg-rim: inset 0 1px 0 rgb(255 255 255 / 0.12), inset 0 0 0 1px rgb(255 255 255 / 0.06);
     --lg-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 16px 36px -16px rgb(0 0 0 / 0.75); --lg-press: rgb(92 200 165 / 0.18);
-    color-scheme: dark;
+    color-scheme: only dark;
   }
 }
 :root[data-theme="dark"] {
@@ -74,8 +75,13 @@
   --lg-tint: rgb(22 30 27 / 0.86); --lg-line: rgb(255 255 255 / 0.12);
   --lg-rim: inset 0 1px 0 rgb(255 255 255 / 0.12), inset 0 0 0 1px rgb(255 255 255 / 0.06);
   --lg-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 16px 36px -16px rgb(0 0 0 / 0.75); --lg-press: rgb(92 200 165 / 0.18);
-  color-scheme: dark;
+  color-scheme: only dark;
 }
+
+/* The site has its own dark theme. Extensions that invert the whole page
+   (html { filter: invert() }, then img, video… back) must not repaint it. */
+:root:root:root,
+:root:root:root :is(img, video, picture, canvas, iframe, object, embed, svg, image) { filter: none !important; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }

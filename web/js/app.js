@@ -1,6 +1,6 @@
 // QHealth page script. Every page works without it; this adds:
 // 1. suggestions while typing in every search box,
-// 2. the theme toggle without a page reload,
+// 2. the theme toggle without a page reload, and no repainting by Dark Reader,
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
@@ -97,8 +97,20 @@ function setupTheme(link) {
       : root.dataset.theme;
     const next = current === "dark" ? "light" : "dark";
     root.dataset.theme = next;
+    // Same values as `color_scheme` in crates/qhealth/src/pages.rs.
+    document.querySelector('meta[name="color-scheme"]').content = `only ${next}`;
     document.cookie = `qh_theme=${next}; Path=/; Max-Age=31536000; SameSite=Lax`;
   });
+}
+
+// Dark Reader's dynamic mode obeys <meta name="darkreader-lock">. Its filter and
+// static modes ignore it and add a style element: switch that off. (Removing
+// it would make the extension add it again.)
+function ignoreDarkReader() {
+  const off = () => document.querySelectorAll("style.darkreader:not([media='not all'])")
+    .forEach((style) => { style.media = "not all"; });
+  off();
+  new MutationObserver(off).observe(document.head, { childList: true });
 }
 
 // ---------------------------------------------------------------- videos
@@ -234,6 +246,7 @@ function setupSexFilters(filters) {
 
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
+ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
 document.querySelectorAll("[data-peeks]").forEach(setupPeeks);

@@ -50,6 +50,17 @@ impl Chrome<'_> {
         &NAV
     }
 
+    /// `<meta name="color-scheme">` for the theme in use. "only" keeps Chrome's
+    /// Auto Dark Theme off the page; without a choice the page follows the OS
+    /// (`app.css` then adds "only"). The toggle in `app.js` writes the same values.
+    pub fn color_scheme(&self) -> &'static str {
+        match self.theme {
+            "dark" => "only dark",
+            "light" => "only light",
+            _ => "light dark",
+        }
+    }
+
     /// The version of this build (workspace `Cargo.toml`), for the footer.
     pub fn version(&self) -> &'static str {
         env!("CARGO_PKG_VERSION")
