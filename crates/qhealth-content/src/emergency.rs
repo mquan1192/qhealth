@@ -20,13 +20,13 @@ pub struct Topic {
 }
 
 /// The parts of the page, in its order.
-pub static TOPICS: [Topic; 10] = [
+pub static TOPICS: [Topic; 11] = [
     Topic {
         anchor: "dot-quy",
         name: "Đột quỵ",
         says: [
-            "đột quỵ, đột quị, tai biến, tai biến mạch máu não, nhồi máu não, xuất huyết não, méo miệng, méo mặt, liệt nửa người",
-            "stroke, face drooping, slurred speech",
+            "đột quỵ, đột quị, tai biến, tê nửa người, tai biến mạch máu não, nhồi máu não, xuất huyết não, méo miệng, méo mặt, liệt nửa người",
+            "stroke, face drooping, face droop, slurred speech",
             "脳卒中, 脳梗塞, 脳出血, くも膜下出血, ろれつ",
         ],
     },
@@ -34,7 +34,7 @@ pub static TOPICS: [Topic; 10] = [
         anchor: "dau-nguc",
         name: "Đau ngực",
         says: [
-            "đau ngực, đau thắt ngực, tức ngực, nhồi máu cơ tim, đau tim",
+            "đau ngực, đau thắt ngực, tức ngực, nhồi máu, nhồi máu cơ tim, đau tim",
             "heart attack, chest pain, chest tightness, tight chest",
             "心筋梗塞, 狭心症, 胸の痛み, 胸が痛い, 胸痛, 心臓発作",
         ],
@@ -43,18 +43,18 @@ pub static TOPICS: [Topic; 10] = [
         anchor: "ngung-tho",
         name: "Bất tỉnh, ngừng thở",
         says: [
-            "bất tỉnh, ngất, ngất xỉu, hôn mê, ngừng thở, ngưng thở, ngừng tim, ngưng tim, không thở, ép tim, hô hấp nhân tạo, hà hơi thổi ngạt, cpr",
-            "unconscious, passed out, fainted, fainting, not breathing, stopped breathing, cardiac arrest, cpr, chest compression",
-            "意識がない, 意識不明, 失神, 呼吸をしていない, 息をしていない, 呼吸停止, 心停止, 心肺蘇生, 心臓マッサージ, 胸骨圧迫",
+            "bất tỉnh, xỉu, tim ngừng đập, ngất, ngất xỉu, hôn mê, ngừng thở, ngưng thở, ngừng tim, ngưng tim, không thở, ép tim, hô hấp nhân tạo, hà hơi thổi ngạt, cpr",
+            "unconscious, unresponsive, collapsed, isnt breathing, passed out, fainted, fainting, not breathing, stopped breathing, cardiac arrest, cpr, chest compression",
+            "意識がない, 意識不明, 倒れた, 呼吸していない, 失神, 呼吸をしていない, 息をしていない, 呼吸停止, 心停止, 心肺蘇生, 心臓マッサージ, 胸骨圧迫",
         ],
     },
     Topic {
         anchor: "hoc",
         name: "Hóc dị vật",
         says: [
-            "hóc, hóc dị vật, hóc xương, bị hóc, dị vật đường thở, sặc sữa, sặc cháo, nghẹt thở, heimlich",
+            "hóc, bị nghẹn, mắc nghẹn, bị sặc, hóc dị vật, hóc xương, bị hóc, dị vật đường thở, sặc sữa, sặc cháo, nghẹt thở, heimlich",
             "choking, choke, choked, heimlich, object in throat",
-            "窒息, のどに詰, 喉に詰, のどにつま, 喉につま, 誤嚥",
+            "窒息, 息ができない, 餅が詰, のどに詰, 喉に詰, のどにつま, 喉につま, 誤嚥",
         ],
     },
     Topic {
@@ -79,7 +79,7 @@ pub static TOPICS: [Topic; 10] = [
         anchor: "bong",
         name: "Bỏng",
         says: [
-            "bỏng, phỏng, bỏng nước sôi, phỏng nước sôi, bỏng lửa, bỏng bô, bỏng dầu, sơ cứu bỏng, sơ cứu phỏng, điện giật",
+            "bỏng, phỏng, bị bỏng, bị phỏng, giật điện, bỏng nước sôi, phỏng nước sôi, bỏng lửa, bỏng bô, bỏng dầu, sơ cứu bỏng, sơ cứu phỏng, điện giật",
             "burn, burned, burnt, scald, scalded, electric shock, electrocuted",
             "やけど, 火傷, 熱傷, 感電",
         ],
@@ -88,8 +88,8 @@ pub static TOPICS: [Topic; 10] = [
         anchor: "ngo-doc",
         name: "Ngộ độc",
         says: [
-            "ngộ độc, trúng độc, uống nhầm, uống quá liều, quá liều thuốc, ngạt khí, khí than, thuốc trừ sâu, thuốc chuột",
-            "poisoning, poisoned, overdose, swallowed bleach, carbon monoxide",
+            "ngộ độc, trúng độc, uống nhầm, quá liều, ngạt khí, khí than, thuốc trừ sâu, thuốc chuột",
+            "poison, poisoning, poisoned, overdose, overdosed, swallowed bleach, carbon monoxide",
             "中毒, 誤飲, 過量服薬, 一酸化炭素",
         ],
     },
@@ -111,6 +111,15 @@ pub static TOPICS: [Topic; 10] = [
             "溺水, 溺れ, おぼれ",
         ],
     },
+    Topic {
+        anchor: "tu-hai",
+        name: "Khi có ý nghĩ tự hại",
+        says: [
+            "tự tử, tự sát, tự hại, muốn chết, không muốn sống",
+            "suicide, suicidal, kill myself, want to die, self harm, end my life",
+            "自殺, 死にたい, 自傷, 消えたい",
+        ],
+    },
 ];
 
 /// An emergency without a part of its own, or only the word for one.
@@ -118,17 +127,17 @@ static ANY: Topic = Topic {
     anchor: "",
     name: "Khẩn cấp và sơ cứu",
     says: [
-        "cấp cứu, sơ cứu, khẩn cấp, xe cứu thương, gọi 115, số 115, khó thở, rắn cắn, say nắng, sốc nhiệt, tự tử, tự sát, muốn chết",
-        "emergency, first aid, ambulance, 115, trouble breathing, difficulty breathing, shortness of breath, cant breathe, snake bite, heat stroke, heatstroke, suicide, suicidal, kill myself",
-        "救急, 応急, 緊急, 115, 呼吸困難, 息が苦しい, 息苦しい, 蛇にかまれ, 熱中症, 自殺, 死にたい",
+        "cấp cứu, sơ cứu, khẩn cấp, xe cứu thương, gọi 115, số 115, khó thở, rắn cắn, say nắng, sốc nhiệt",
+        "emergency, first aid, ambulance, call 115, trouble breathing, difficulty breathing, shortness of breath, cant breathe, snake bite, heat stroke, heatstroke",
+        "救急, 応急, 緊急, 115に電話, 呼吸困難, 息が苦しい, 息苦しい, 蛇にかまれ, 熱中症",
     ],
 };
 
 /// Phrases that hold a word of a topic above and mean something else.
 const OTHER: [&str; 3] = [
-    "bỏng ngô, bỏng gạo, bong gân",
-    "heat stroke, burn fat, burn calories, fat burn, burned calories, calories burned",
-    "アルコール中毒",
+    "bỏng ngô, bỏng gạo, bong gân, bỏng rạ, phỏng rạ, phỏng vấn, hóc môn, ngất ngây, tai biến sản khoa, tránh thai khẩn cấp",
+    "heat stroke, heart burn, emergency contraception, emergency contraceptive, emergency contraceptives, first aid kit, burn fat, burn calories, fat burn, burned calories, calories burned",
+    "アルコール中毒, スマホ中毒, カフェイン中毒, ゲーム中毒, 足がけいれん, 足のけいれん, まぶたのけいれん, 緊急避妊, 緊急避妊薬",
 ];
 
 impl Topic {
@@ -222,6 +231,16 @@ mod tests {
             ("sơ cứu đuối nước", "duoi-nuoc"),
             ("số điện thoại cấp cứu", ""),
             ("khó thở", ""),
+            ("dấu hiệu nhồi máu", "dau-nguc"),
+            ("bé bị nghẹn", "hoc"),
+            ("trẻ bị sặc", "hoc"),
+            ("bị giật điện", "bong"),
+            ("bi bong", "bong"),
+            ("quá liều paracetamol", "ngo-doc"),
+            ("uống thuốc quá liều", "ngo-doc"),
+            ("tim ngừng đập", "ngung-tho"),
+            ("tê nửa người", "dot-quy"),
+            ("muốn chết", "tu-hai"),
         ] {
             assert_eq!(anchor(q, Lang::Vi), Some(want), "{q}");
         }
@@ -232,6 +251,9 @@ mod tests {
             ("baby choking", "hoc"),
             ("burns first aid", "bong"),
             ("how to do CPR", "ngung-tho"),
+            ("he isn't breathing", "ngung-tho"),
+            ("overdosed on pills", "ngo-doc"),
+            ("I want to die", "tu-hai"),
         ] {
             assert_eq!(anchor(q, Lang::En), Some(want), "{q}");
         }
@@ -241,6 +263,9 @@ mod tests {
             ("胸が痛い", "dau-nguc"),
             ("喉に詰まった", "hoc"),
             ("救急車の番号", ""),
+            ("息ができない", "hoc"),
+            ("喉に餅が詰まった", "hoc"),
+            ("子供の熱性けいれん", "co-giat"),
         ] {
             assert_eq!(anchor(q, Lang::Ja), Some(want), "{q}");
         }
@@ -260,16 +285,30 @@ mod tests {
             "thiếu máu",
             "đau đầu uống thuốc gì",
             "nhiễm độc gan",
+            "hóc môn tăng trưởng",
+            "bỏng rạ",
+            "bi bong gan",
+            "phỏng vấn",
+            "thuốc tránh thai khẩn cấp",
+            "tai biến sản khoa",
             "",
         ] {
             assert_eq!(anchor(q, Lang::Vi), None, "{q}");
         }
         for q in [
             "heartburn",
+            "heart burn",
             "foods that burn fat",
             "calories burned walking",
+            "emergency contraception",
+            "first aid kit",
+            "blood pressure 115/75",
         ] {
             assert_eq!(anchor(q, Lang::En), None, "{q}");
+        }
+        for q in ["カフェイン中毒", "足がけいれんする", "緊急避妊", "血圧115"]
+        {
+            assert_eq!(anchor(q, Lang::Ja), None, "{q}");
         }
     }
 }

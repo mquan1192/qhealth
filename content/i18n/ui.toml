@@ -1749,8 +1749,8 @@ ja = "緊急時の対応と応急手当"
 
 [[t]]
 vi = "Khẩn cấp? Gọi 115"
-en = "Emergency? Call 115"
-ja = "緊急のときは115へ"
+en = "Emergency in Vietnam? Call 115"
+ja = "ベトナムでの緊急時は115へ"
 
 [[t]]
 vi = "Xem cách sơ cứu trong lúc chờ xe"
@@ -1759,8 +1759,8 @@ ja = "救急車を待つ間の応急手当を見る"
 
 [[t]]
 vi = "Đang khẩn cấp? Gọi 115 ngay"
-en = "Is this an emergency? Call 115 now"
-ja = "緊急ですか。すぐに115（ベトナムの救急）へ"
+en = "Is this an emergency? In Vietnam, call 115 now"
+ja = "緊急ですか。ベトナムではすぐに115（救急）へ"
 
 [[t]]
 vi = "Đừng chờ đọc xong. Gọi trước, rồi làm theo hướng dẫn sơ cứu."
@@ -1769,18 +1769,18 @@ ja = "読み終わるのを待たず、先に電話してから応急手当の�
 
 [[t]]
 vi = "Gọi 115"
-en = "Call 115"
-ja = "115に電話"
+en = "Call 115 (Vietnam)"
+ja = "115に電話（ベトナム）"
 
 [[t]]
-vi = "Sơ cứu: {0}"
-en = "First aid: {0}"
-ja = "応急手当：{0}"
+vi = "Việc cần làm: {0}"
+en = "What to do: {0}"
+ja = "すること：{0}"
 
 [[t]]
-vi = "Gọi 115. Sơ cứu: {0}"
-en = "Call 115. First aid: {0}"
-ja = "115に電話。応急手当：{0}"
+vi = "Gọi 115. Việc cần làm: {0}"
+en = "In Vietnam call 115. What to do: {0}"
+ja = "ベトナムでは115に電話。すること：{0}"
 
 [[t]]
 vi = "Chọn tình huống"
@@ -1851,3 +1851,8 @@ ja = "大量出血"
 vi = "Đuối nước"
 en = "Drowning"
 ja = "溺水"
+
+[[t]]
+vi = "Khi có ý nghĩ tự hại"
+en = "Thoughts of harming yourself"
+ja = "自分を傷つけたい気持ち"

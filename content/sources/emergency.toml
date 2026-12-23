@@ -136,6 +136,24 @@ accessed = "2026-12-23"
 kind = "official"
 
 [[source]]
+id = "kc-sja-chay-mau"
+title = "Severe bleeding: first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/severe-bleeding/"
+date = "2026-09-08"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-who-tu-hai"
+title = "Suicide (questions and answers)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/questions-and-answers/item/suicide"
+date = "2026-08-31"
+accessed = "2026-12-23"
+kind = "official"
+
+[[source]]
 id = "kc-vinmec-duoi-nuoc"
 title = "Đuối nước: Đừng vội xốc nước, hãy cấp cứu đúng cách"
 publisher = "Vinmec"

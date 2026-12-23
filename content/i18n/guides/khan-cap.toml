@@ -17,8 +17,8 @@ ja = "脳卒中のサイン, 心筋梗塞の前兆, 救急, 救急車, 緊急番
 
 [[t]]
 vi = "> **Gọi 115 trước, đọc sau.** Bật loa ngoài để vừa nghe hướng dẫn vừa làm. Nói rõ địa chỉ, chuyện gì đã xảy ra, người bệnh còn tỉnh và còn thở không."
-en = "> **Call 115 first, read later.** Put the phone on speaker so that you can listen and act at the same time. Say the address, what happened, and whether the person is awake and breathing."
-ja = "> **まず115（ベトナムの救急）に電話し、読むのはその後に。** スピーカーに切り替え、指示を聞きながら手当てをします。住所、何が起きたか、意識と呼吸があるかをはっきり伝えます。"
+en = "> **In Vietnam, call 115 first, read later.** Put the phone on speaker so that you can listen and act at the same time. Say the address, what happened, and whether the person is awake and breathing."
+ja = "> **ベトナムでは、まず115（救急）に電話し、読むのはその後に。** スピーカーに切り替え、指示を聞きながら手当てをします。住所、何が起きたか、意識と呼吸があるかをはっきり伝えます。"
 
 [[t]]
 vi = "Các số 113, 114 và 115 đang được gộp dần về 113. Trong thời gian chuyển đổi, 115 vẫn dùng được (theo báo Soha ngày 02/11/2026)."
@@ -96,9 +96,9 @@ en = "**Still able to cough or speak:** let them cough, and stay beside them."
 ja = "**せきができる、話せる：** せきを続けさせ、そばで見守ります。"
 
 [[t]]
-vi = "**Không ho, không nói, không thở được:** nhờ người gọi **115** và làm ngay:"
-en = "**Cannot cough, speak or breathe:** have someone call **115** and start at once:"
-ja = "**せきも声も出ず、息ができない：** 誰かに**115**へ電話してもらい、すぐに始めます。"
+vi = "**Không ho, không nói, không thở được:** nhờ người gọi **115** và làm ngay. Chỉ có một mình thì gọi, bật loa ngoài rồi làm:"
+en = "**Cannot cough, speak or breathe:** have someone call **115** and start at once. If you are alone, call, put the phone on speaker and start:"
+ja = "**せきも声も出ず、息ができない：** 誰かに**115**へ電話してもらい、すぐに始めます。一人のときは電話してスピーカーにし、手当てを始めます。"
 
 [[t]]
 vi = "| Người bị hóc | Cách làm, lặp lại đến khi dị vật ra |\n|---|---|\n| Người lớn, trẻ từ 1 tuổi | Vỗ mạnh 5 lần giữa hai bả vai, rồi ấn bụng 5 lần: đứng phía sau, đặt nắm tay trên rốn, giật vào trong và lên trên |\n| Trẻ dưới 1 tuổi | Đặt trẻ nằm sấp, đầu thấp, vỗ lưng 5 lần; lật ngửa, ấn ngực 5 lần bằng gót một bàn tay. **Không ấn bụng** |\n| Phụ nữ mang thai, người không vòng tay ôm được | Ấn ngực thay cho ấn bụng |"
@@ -171,9 +171,9 @@ en = "## Heavy bleeding {#chay-mau}"
 ja = "## 大量の出血 {#chay-mau}"
 
 [[t]]
-vi = "- Gọi **115**.\n- Dùng gạc hoặc vải sạch **ấn mạnh, trực tiếp** lên chỗ chảy máu và giữ liên tục.\n- Máu đã cầm: băng ép lại, không mở ra xem.\n- Máu ở tay, chân vẫn phun mạnh dù đã ấn: hỏi nhân viên 115 về cách buộc garô và ghi lại giờ buộc. Đã buộc thì không tự nới ra."
-en = "- Call **115**.\n- **Press hard and directly** on the wound with clean gauze or cloth, and keep pressing.\n- Once the bleeding is under control: put on a pressure bandage and do not open it to look.\n- If an arm or leg still bleeds heavily in spite of pressure: ask the 115 operator about a tourniquet and write down the time it was put on. Once it is on, do not loosen it yourself."
-ja = "- **115**に電話します。\n- 清潔なガーゼや布で出血部位を**直接強く押さえ**、押さえ続けます。\n- 血が止まったら圧迫包帯を巻き、外して見ないでください。\n- 押さえても腕や脚から激しく出血するとき：止血帯について115の係員に尋ね、巻いた時刻を書き留めます。巻いた後は自分で緩めないでください。"
+vi = "- Gọi **115**.\n- Dùng gạc hoặc vải sạch **ấn mạnh, trực tiếp** lên chỗ chảy máu và giữ liên tục.\n- Có vật cắm trong vết thương: **không rút ra**, ấn ở hai bên vật đó.\n- Máu đã cầm: băng ép lại, không mở ra xem.\n- Máu ở tay, chân vẫn phun mạnh dù đã ấn: hỏi nhân viên 115 về cách buộc garô và ghi lại giờ buộc. Đã buộc thì không tự nới ra."
+en = "- Call **115**.\n- **Press hard and directly** on the wound with clean gauze or cloth, and keep pressing.\n- If an object is stuck in the wound: **do not pull it out**, press on both sides of it.\n- Once the bleeding is under control: put on a pressure bandage and do not open it to look.\n- If an arm or leg still bleeds heavily in spite of pressure: ask the 115 operator about a tourniquet and write down the time it was put on. Once it is on, do not loosen it yourself."
+ja = "- **115**に電話します。\n- 清潔なガーゼや布で出血部位を**直接強く押さえ**、押さえ続けます。\n- 傷に物が刺さっているとき：**抜かず**、その両側を押さえます。\n- 血が止まったら圧迫包帯を巻き、外して見ないでください。\n- 押さえても腕や脚から激しく出血するとき：止血帯について115の係員に尋ね、巻いた時刻を書き留めます。巻いた後は自分で緩めないでください。"
 
 [[t]]
 vi = "## Đuối nước {#duoi-nuoc}"
@@ -184,6 +184,21 @@ ja = "## 溺水 {#duoi-nuoc}"
 vi = "- Chưa học cứu đuối thì **không nhảy xuống nước**: đưa sào, ném phao hoặc dây, gọi người giúp và gọi **115**.\n- **Không dốc ngược, không vác chạy, không ép bụng** để nước chảy ra. Việc này làm mất thời gian cứu.\n- Lên bờ mà không thở bình thường: đặt nằm ngửa trên mặt cứng, thổi ngạt 5 lần nếu bạn biết cách, rồi [ép tim](#ngung-tho) ngay.\n- Còn thở: đặt nằm nghiêng, giữ ấm, và vẫn đưa đi khám dù trông đã khỏe."
 en = "- If you are not trained in water rescue, **do not jump in**: reach with a pole, throw a float or rope, shout for help and call **115**.\n- **Do not hold the person upside down, run with them over your shoulder or press the belly** to drain water. It wastes time needed to save them.\n- Out of the water but not breathing normally: lay the person on their back on a hard surface, give 5 rescue breaths if you know how, then start [chest compressions](#ngung-tho) at once.\n- Still breathing: lay them on their side, keep them warm and have them seen by a doctor even if they look well."
 ja = "- 水難救助の訓練を受けていない人は**飛び込まないでください**。棒を差し出す、浮き輪やロープを投げる、助けを呼ぶ、**115**に電話します。\n- 水を出そうとして**逆さにする、担いで走る、腹を押す**ことはしないでください。救命の時間が失われます。\n- 引き上げて普段どおりの呼吸がないとき：硬い所にあおむけに寝かせ、できる人は人工呼吸を5回行い、すぐに[胸骨圧迫](#ngung-tho)を始めます。\n- 呼吸があるとき：横向きに寝かせて保温し、元気に見えても受診させます。"
+
+[[t]]
+vi = "## Khi có ý nghĩ tự hại {#tu-hai}"
+en = "## Thoughts of harming yourself {#tu-hai}"
+ja = "## 自分を傷つけたい気持ちがあるとき {#tu-hai}"
+
+[[t]]
+vi = "**Nếu là bạn:** bạn không phải chịu đựng một mình. Hãy nói với một người bạn tin về cảm giác của mình, hoặc gặp bác sĩ, người làm về sức khỏe tâm thần. Nếu thấy mình có thể làm hại bản thân ngay lúc này, gọi **115** hoặc đến bệnh viện gần nhất."
+en = "**If it is you:** you do not have to go through this alone. Tell someone you trust how you feel, or see a doctor or a mental health professional. If you feel you may harm yourself right now, call **115** in Vietnam or go to the nearest hospital."
+ja = "**あなた自身のことなら：** 一人で抱え込まなくて大丈夫です。信頼できる人に今の気持ちを話すか、医師や心の健康の専門家に相談してください。今すぐ自分を傷つけてしまいそうなときは、ベトナムでは**115**に電話するか、最寄りの病院へ行ってください。"
+
+[[t]]
+vi = "**Nếu là người thân:** lắng nghe, không trách móc. Đừng để người đó một mình khi nguy hiểm đang gần; cất xa thuốc, hóa chất, vật sắc; gọi **115** hoặc nhờ người nhà, nhân viên y tế cùng giúp."
+en = "**If it is someone close to you:** listen without blame. Do not leave them alone when the danger is near; put medicines, chemicals and sharp objects out of reach; call **115**, or ask family and health workers to help."
+ja = "**身近な人のことなら：** 責めずに話を聞きます。危険が迫っているときは一人にせず、薬、化学薬品、刃物を手の届かない所に移し、**115**に電話するか、家族や医療者に助けを求めてください。"
 
 [[t]]
 vi = "## Chuẩn bị trước"

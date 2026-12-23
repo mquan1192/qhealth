@@ -58,7 +58,7 @@ flowchart LR
 | Mục | Hiện tại (đo ngày 23/12/2026) |
 |---|---|
 | Giai đoạn | Đã phát hành [0.1.1](https://github.com/mquan1192/qhealth/releases/tag/v0.1.1), chưa cài lên máy nhà; bản 0.1.2 sẽ thay. Phiên bản đang chạy ghi ở chân trang |
-| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 300 nguồn |
+| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 302 nguồn |
 | Chưa có | Dùng khi mất mạng |
 
 Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).

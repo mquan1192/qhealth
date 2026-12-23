@@ -1028,7 +1028,7 @@ async fn the_open_vault_knows_when_it_ends() {
         .body(Body::empty())
         .unwrap();
     let (_, _, body) = send_in(&f, req).await;
-    assert!(body.contains("data-idle=\"600\" data-max=\"1800\""));
+    assert!(body.contains("data-idle=\"600\" data-max=\"1"), "{body}");
     assert!(body.contains("<noscript><meta http-equiv=\"refresh\" content=\"605\"></noscript>"));
 }
 

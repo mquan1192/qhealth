@@ -1347,7 +1347,9 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     hide_medicines(&s, &mut hits);
     let door = format!("{}/thuoc", s.lang.base());
     let urgent = emergency::find(&query, s.lang).map(|t| {
-        let title = s.lib().f("Gọi 115. Sơ cứu: {0}", &[s.lib().t(t.name)]);
+        let title = s
+            .lib()
+            .f("Gọi 115. Việc cần làm: {0}", &[s.lib().t(t.name)]);
         (title, format!("{}{}", s.lang.base(), t.path()))
     });
     let mut list: Vec<Suggestion> = Vec::new();

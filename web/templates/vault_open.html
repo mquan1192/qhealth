@@ -2,7 +2,7 @@
 {# Without the script the page asks the server again once the session is over. #}
 {% block head %}<noscript><meta http-equiv="refresh" content="{{ idle * 60 + 5 }}"></noscript>{% endblock %}
 {% block content %}
-<div data-vault data-idle="{{ idle * 60 }}" data-max="{{ max * 60 }}">
+<div data-vault data-idle="{{ idle * 60 }}" data-max="{{ left }}">
 <header class="page-head vault-head">
   <div>
     <p class="eyebrow">{{ page.t("Khu vực riêng") }}</p>

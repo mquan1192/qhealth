@@ -5,7 +5,7 @@ summary = "Việc cần làm ngay trong lúc chờ xe cấp cứu 115: đột qu
 keywords = "dấu hiệu đột quỵ, dấu hiệu nhồi máu, cấp cứu, gọi cấp cứu, số cấp cứu, tai biến, nhồi máu cơ tim, đau tim, bất tỉnh, ngất, hô hấp nhân tạo, ép tim, sốc phản vệ, dị ứng nặng, hóc xương, sốt cao co giật, điện giật, cầm máu"
 section = "khan-cap"
 reviewed = "2026-12-23"
-refs = ["kc-cdc-dot-quy", "kc-sja-dot-quy", "kc-sja-nhoi-mau", "kc-qd636-so-cuu", "kc-rcuk-nguoi-lon", "kc-rcuk-so-cuu", "kc-aha-hoc", "kc-mayo-hoc", "kc-sja-hoc-tre", "kc-sja-co-giat", "kc-vinmec-co-giat", "kc-tt51-phan-ve", "kc-who-bong", "kc-sja-ngo-doc", "kc-bachmai-chong-doc", "kc-vinmec-duoi-nuoc", "kc-soha-115"]
+refs = ["kc-cdc-dot-quy", "kc-sja-dot-quy", "kc-sja-nhoi-mau", "kc-qd636-so-cuu", "kc-rcuk-nguoi-lon", "kc-rcuk-so-cuu", "kc-aha-hoc", "kc-mayo-hoc", "kc-sja-hoc-tre", "kc-sja-co-giat", "kc-vinmec-co-giat", "kc-tt51-phan-ve", "kc-who-bong", "kc-sja-ngo-doc", "kc-bachmai-chong-doc", "kc-sja-chay-mau", "kc-who-tu-hai", "kc-vinmec-duoi-nuoc", "kc-soha-115"]
 +++
 
 > **Gọi 115 trước, đọc sau.** Bật loa ngoài để vừa nghe hướng dẫn vừa làm. Nói rõ địa chỉ, chuyện gì đã xảy ra, người bệnh còn tỉnh và còn thở không.
@@ -55,7 +55,7 @@ Người đã học sơ cứu có thể xen kẽ 30 lần ép với 2 lần th�
 
 **Còn ho hoặc nói được:** để người đó tự ho, ở bên cạnh theo dõi.
 
-**Không ho, không nói, không thở được:** nhờ người gọi **115** và làm ngay:
+**Không ho, không nói, không thở được:** nhờ người gọi **115** và làm ngay. Chỉ có một mình thì gọi, bật loa ngoài rồi làm:
 
 | Người bị hóc | Cách làm, lặp lại đến khi dị vật ra |
 |---|---|
@@ -108,6 +108,7 @@ Thường xảy ra nhanh sau khi dùng thuốc, ăn hoặc bị côn trùng đ�
 
 - Gọi **115**.
 - Dùng gạc hoặc vải sạch **ấn mạnh, trực tiếp** lên chỗ chảy máu và giữ liên tục.
+- Có vật cắm trong vết thương: **không rút ra**, ấn ở hai bên vật đó.
 - Máu đã cầm: băng ép lại, không mở ra xem.
 - Máu ở tay, chân vẫn phun mạnh dù đã ấn: hỏi nhân viên 115 về cách buộc garô và ghi lại giờ buộc. Đã buộc thì không tự nới ra.
 
@@ -117,6 +118,12 @@ Thường xảy ra nhanh sau khi dùng thuốc, ăn hoặc bị côn trùng đ�
 - **Không dốc ngược, không vác chạy, không ép bụng** để nước chảy ra. Việc này làm mất thời gian cứu.
 - Lên bờ mà không thở bình thường: đặt nằm ngửa trên mặt cứng, thổi ngạt 5 lần nếu bạn biết cách, rồi [ép tim](#ngung-tho) ngay.
 - Còn thở: đặt nằm nghiêng, giữ ấm, và vẫn đưa đi khám dù trông đã khỏe.
+
+## Khi có ý nghĩ tự hại {#tu-hai}
+
+**Nếu là bạn:** bạn không phải chịu đựng một mình. Hãy nói với một người bạn tin về cảm giác của mình, hoặc gặp bác sĩ, người làm về sức khỏe tâm thần. Nếu thấy mình có thể làm hại bản thân ngay lúc này, gọi **115** hoặc đến bệnh viện gần nhất.
+
+**Nếu là người thân:** lắng nghe, không trách móc. Đừng để người đó một mình khi nguy hiểm đang gần; cất xa thuốc, hóa chất, vật sắc; gọi **115** hoặc nhờ người nhà, nhân viên y tế cùng giúp.
 
 ## Chuẩn bị trước
 

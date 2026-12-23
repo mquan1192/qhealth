@@ -13,7 +13,7 @@
 <section class="urgent" aria-labelledby="urgent-h">
   <h2 id="urgent-h">{{ page.t("Đang khẩn cấp? Gọi 115 ngay") }}</h2>
   <p>{{ page.t("Đừng chờ đọc xong. Gọi trước, rồi làm theo hướng dẫn sơ cứu.") }}</p>
-  <p class="urgent-acts"><a class="call" href="tel:115">{{ page.t("Gọi 115") }}</a> <a href="{{ page.lang.base() }}{{ e.path() }}">{{ page.f("Sơ cứu: {0}", page.t(e.name)) }}</a></p>
+  <p class="urgent-acts"><a class="call" href="tel:115">{{ page.t("Gọi 115") }}</a> <a href="{{ page.lang.base() }}{{ e.path() }}">{{ page.f("Việc cần làm: {0}", page.t(e.name)) }}</a></p>
 </section>
 {% endif %}
 {% if locked %}<p class="callout"><a href="{{ page.lang.base() }}/thuoc?ve={{ page.lang.base() }}/tim-kiem%3Fq%3D{{ page.q.trim()|urlencode|urlencode }}">{{ page.t("Có kết quả trong mục thuốc. Nhập mật khẩu để xem.") }}</a></p>{% endif %}

@@ -84,14 +84,17 @@ impl VaultRuntime {
         }
     }
 
-    fn session(&self, headers: &HeaderMap) -> Option<Arc<VaultData>> {
+    /// The data of an open session and the seconds until it must end.
+    fn session(&self, headers: &HeaderMap) -> Option<(Arc<VaultData>, u64)> {
         let id = cookie(headers, self.cookie_name())?;
         let mut map = self.sessions.lock().ok()?;
         let now = Instant::now();
         self.prune(&mut map, now);
         let s = map.get_mut(id)?;
         s.last = now;
-        Some(s.data.clone())
+        let max = Duration::from_secs(self.cfg.max_minutes * 60);
+        let left = max.saturating_sub(now.duration_since(s.created));
+        Some((s.data.clone(), left.as_secs().max(1)))
     }
 
     fn prune(&self, map: &mut HashMap<String, Session>, now: Instant) {
@@ -202,7 +205,8 @@ struct OpenPage<'a> {
     page: Chrome<'a>,
     members: Vec<MemberView<'a>>,
     idle: u64,
-    max: u64,
+    /// Seconds until the session ends, used or not.
+    left: u64,
 }
 
 impl OpenPage<'_> {
@@ -249,7 +253,7 @@ pub async fn show(s: Site) -> Response {
     let Some(v) = &s.vault else {
         return locked_page(&s, StatusCode::OK, String::new(), false);
     };
-    if let Some(data) = v.session(&s.headers) {
+    if let Some((data, left)) = v.session(&s.headers) {
         let members = data
             .members
             .iter()
@@ -262,7 +266,7 @@ pub async fn show(s: Site) -> Response {
             page: vault_chrome(&s),
             members,
             idle: v.cfg.idle_minutes,
-            max: v.cfg.max_minutes,
+            left,
         }
         .render();
         let mut res = html(StatusCode::OK, body, NO_STORE);
