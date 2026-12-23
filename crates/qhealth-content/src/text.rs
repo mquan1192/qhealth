@@ -146,11 +146,12 @@ pub fn safe_link(url: &str) -> bool {
 /// Renders Markdown to HTML. Raw HTML in the source is shown as text, links
 /// with an unsafe scheme lose their target, and images become their alt text
 /// (no third-party request), so a content file can never inject markup,
-/// script or tracking.
+/// script or tracking. A heading may name its anchor: `## Bỏng {#bong}`.
 pub fn markdown(src: &str) -> String {
     let mut opts = Options::empty();
     opts.insert(Options::ENABLE_TABLES);
     opts.insert(Options::ENABLE_STRIKETHROUGH);
+    opts.insert(Options::ENABLE_HEADING_ATTRIBUTES);
     let parser = Parser::new_ext(src, opts).filter_map(|ev| match ev {
         Event::Html(t) | Event::InlineHtml(t) => Some(Event::Text(t)),
         Event::Start(Tag::Link {
@@ -171,6 +172,13 @@ pub fn markdown(src: &str) -> String {
                 id,
             }))
         }
+        // Only the anchor: other attributes could carry script.
+        Event::Start(Tag::Heading { level, id, .. }) => Some(Event::Start(Tag::Heading {
+            level,
+            id,
+            classes: Vec::new(),
+            attrs: Vec::new(),
+        })),
         // The alt text between the two image events stays as plain text.
         Event::Start(Tag::Image { .. }) | Event::End(TagEnd::Image) => None,
         other => Some(other),
@@ -213,6 +221,12 @@ mod tests {
         assert!(!html.contains("<img"), "{html}");
         assert!(html.contains("ảnh"));
         assert!(!safe_link("//evil.example") && safe_link("/nguon") && !safe_link("data:x"));
+    }
+
+    #[test]
+    fn headings_keep_only_their_anchor() {
+        let html = markdown("## Bỏng {#bong .x onclick=alert(1)}");
+        assert_eq!(html, "<h2 id=\"bong\">Bỏng</h2>\n");
     }
 
     #[test]

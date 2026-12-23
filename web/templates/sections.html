@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="home all-sections">
+<header class="page-head">
+  <h1>{{ page.t("Tất cả các mục") }}</h1>
+</header>
+{% include "partials/sos.html" %}
+{% include "partials/tiles.html" %}
+{% include "partials/bmi_card.html" %}
+</div>
+{% endblock %}

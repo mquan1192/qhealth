@@ -4,6 +4,7 @@
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
+// 6. on the prescriptions, hiding them when the session ends.
 // Every text comes from the page, in the page's language.
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
 
@@ -244,6 +245,35 @@ function setupSexFilters(filters) {
   if (saved === "nam" || saved === "nu") apply(saved, false);
 }
 
+// ---------------------------------------------------------------- vault
+// The server ends the session after some idle minutes; the page must not keep
+// showing the prescriptions on an unattended screen. A timer may sleep with
+// the device, so the clock is also read when the page comes back.
+function setupVault(box) {
+  const idle = Number(box.dataset.idle) * 1000, max = Number(box.dataset.max) * 1000;
+  const form = box.querySelector("[data-vault-lock]");
+  if (!(idle > 0) || !(max > 0) || !form) return;
+  const opened = Date.now();
+  let last = opened;
+  let done = false;
+  const check = () => {
+    const now = Date.now();
+    if (done || (now - last < idle && now - opened < max)) return false;
+    done = true;
+    clearInterval(timer);
+    box.querySelectorAll(".member").forEach((el) => el.remove());
+    form.requestSubmit();
+    return true;
+  };
+  // Look before counting the touch: the first touch after a sleep is late.
+  const touch = () => { if (!check()) last = Date.now(); };
+  const timer = setInterval(check, 5000);
+  ["pointerdown", "keydown", "scroll"].forEach((ev) => window.addEventListener(ev, touch, { passive: true }));
+  ["pageshow", "focus"].forEach((ev) => window.addEventListener(ev, check));
+  document.addEventListener("visibilitychange", check);
+}
+
+document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
 ignoreDarkReader();

@@ -1,12 +1,15 @@
 {% extends "base.html" %}
+{# Without the script the page asks the server again once the session is over. #}
+{% block head %}<noscript><meta http-equiv="refresh" content="{{ idle * 60 + 5 }}"></noscript>{% endblock %}
 {% block content %}
+<div data-vault data-idle="{{ idle * 60 }}" data-max="{{ left }}">
 <header class="page-head vault-head">
   <div>
     <p class="eyebrow">{{ page.t("Khu vực riêng") }}</p>
     <h1>{{ page.t("Đơn thuốc gia đình") }}</h1>
     <p class="muted">{{ page.f("Tự khoá sau {0} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn.", idle) }}</p>
   </div>
-  <form method="post" action="{{ page.lang.base() }}/don-thuoc/khoa"><button type="submit" class="btn-ghost">{{ page.t("Khoá lại") }}</button></form>
+  <form method="post" action="{{ page.lang.base() }}/don-thuoc/khoa" data-vault-lock><button type="submit" class="btn-ghost">{{ page.t("Khoá lại") }}</button></form>
 </header>
 {% for mv in members %}
 <section class="block member" aria-labelledby="m-{{ mv.m.id }}">
@@ -35,4 +38,5 @@
 {% else %}
 <p class="empty">{{ page.t("Kho đơn thuốc trống.") }}</p>
 {% endfor %}
+</div>
 {% endblock %}

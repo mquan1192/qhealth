@@ -156,6 +156,8 @@ li + li { margin-top: .3rem; }
 @media (max-width: 52rem) { .nav { mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 2rem; } }
 .nav a { white-space: nowrap; color: var(--muted); text-decoration: none; padding: .45rem .8rem; border-radius: 999px; font-weight: 550; font-size: .95rem; display: flex; align-items: center; gap: .35rem; min-height: 2.5rem; }
 @media (min-width: 52rem) and (max-width: 76rem) { .nav { gap: 0; } .nav a { padding-inline: .5rem; font-size: .88rem; } }
+@media (min-width: 76.01rem) { .nav a { padding-inline: .65rem; } :root:lang(en) .nav { gap: .1rem; } :root:lang(en) .nav a { padding-inline: .5rem; } }
+@media (min-width: 52rem) and (max-width: 76rem) { :root:lang(en) .nav a { padding-inline: .34rem; font-size: .84rem; } }
 .nav a:hover { color: var(--ink); background: var(--surface-2); }
 .nav a[aria-current="page"] { color: var(--brand-ink); background: var(--brand); }
 .nav-vault { margin-left: auto; border: 1px solid var(--line); }
@@ -246,6 +248,16 @@ main { padding-block: 1.5rem 3rem; }
 .callout { background: var(--brand-soft); border-radius: var(--radius-s); padding: .8rem 1rem; border-left: 4px solid var(--brand); max-width: 62rem; }
 .callout.warn { background: var(--warn-bg); color: var(--warn-ink); border-left-color: var(--warn-line); }
 .callout.warn a { color: inherit; }
+/* Emergencies: search card, home strip, call button. */
+.urgent { background: var(--err-bg); color: var(--err-ink); border-radius: var(--radius); border-left: 4px solid var(--err-ink); padding: 1rem 1.15rem; margin-block: 0 1.25rem; }
+.urgent h2 { margin: 0 0 .3rem; font-size: 1.25rem; color: inherit; }
+.urgent p { margin: 0; }
+.urgent a:not(.call) { color: inherit; font-weight: 650; }
+.urgent-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; }
+.urgent .urgent-acts { margin-top: .8rem; }
+.call { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .4rem 1.3rem; border-radius: 999px; background: var(--err-ink); color: var(--err-bg); font-weight: 750; text-decoration: none; }
+.sos { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .75rem; padding: .7rem 1rem; border-radius: var(--radius-s); background: var(--err-bg); color: var(--err-ink); text-decoration: none; }
+.sos:hover span { text-decoration: underline; }
 .callout.error { background: var(--err-bg); color: var(--err-ink); border-left-color: var(--err-ink); }
 .warns { list-style: none; padding: 0; }
 .warns li { padding: .55rem .8rem; background: var(--warn-bg); color: var(--warn-ink); border-radius: var(--radius-s); }
@@ -388,8 +400,9 @@ thead th.num { text-align: right; }
 
 /* ---------- BMI */
 .t-tool { --tint: var(--brand); --soft: var(--brand-soft); }
-.nav-tool { margin-left: auto; }
-.nav-tool + .nav-vault { margin-left: 0; }
+.nav-sos { margin-left: auto; }
+.nav a.nav-sos { color: var(--c-med); }
+.nav-tool, .nav-tool + .nav-vault { margin-left: 0; }
 .bmi { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); align-items: start; margin-block: 1rem 2rem; }
 .bmi-form { display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
 .bmi-form .field { display: grid; gap: .35rem; min-width: 0; }
@@ -463,6 +476,7 @@ thead th.num { text-align: right; }
   .home-bmi { grid-column: span 4; }
 }
 .home-peek, .home-bmi { align-self: start; }
+@media (min-width: 60rem) { .home > .sos { grid-row: 1; } .home > .home-intro, .home > .home-tiles { grid-row: 2; } .all-sections > .page-head { grid-column: 1 / -1; grid-row: 1; } .all-sections > .sos { grid-row: 2; } .all-sections > .home-tiles { grid-column: 1 / -1; grid-row: 3; } }
 .card-solid { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; }
 .home-ages .block-head { margin-bottom: .6rem; }
 .age-chips { list-style: none; margin: 0; padding: 0 0 .25rem; display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; }
@@ -520,5 +534,7 @@ thead th.num { text-align: right; }
 .dish-facts dd { margin: 0; font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .dish-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
 .condition blockquote { border-left-color: var(--c-med); background: var(--c-med-soft); }
+.condition h2[id] { scroll-margin-top: 6.5rem; }
+@media (min-width: 52.01rem) { .condition h2[id] { scroll-margin-top: 9rem; } }
 .condition blockquote > :last-child { margin-bottom: 0; }
 .condition :is(td, th) { min-width: 5.5rem; }

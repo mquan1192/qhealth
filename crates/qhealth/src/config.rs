@@ -23,9 +23,13 @@ pub struct Config {
     #[serde(default)]
     pub vault: Option<VaultConfig>,
     /// The password of the medicine pages. Never in the file: `serve` reads it
-    /// from the environment ([`crate::gate::ENV`]).
+    /// from the environment ([`crate::gate::MEDICINES`]).
     #[serde(skip)]
     pub medicine_password: Option<String>,
+    /// Password in front of the vault, from the environment
+    /// ([`crate::gate::VAULT`]).
+    #[serde(skip)]
+    pub vault_password: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -94,6 +98,7 @@ impl Config {
             secure_cookies: false,
             vault: None,
             medicine_password: None,
+            vault_password: None,
         }
     }
 }

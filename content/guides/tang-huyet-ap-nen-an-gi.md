@@ -5,8 +5,8 @@ summary = "Giảm muối là việc quan trọng nhất trong bữa ăn của ng
 keywords = "cao huyết áp, huyết áp cao, kiêng gì, ăn nhạt"
 section = "benh"
 order = 2
-reviewed = "2026-12-22"
-refs = ["bn-qd3192-tang-huyet-ap", "bn-who-tang-huyet-ap", "bn-qd2879-che-do-an", "yt-rni-2016", "dd-nih-potassium", "yt-thap-dd-tam-anh"]
+reviewed = "2026-12-23"
+refs = ["bn-qd3192-tang-huyet-ap", "bn-qd5904-tram-y-te", "bn-who-tang-huyet-ap", "bn-qd2879-che-do-an", "yt-rni-2016", "dd-nih-potassium", "yt-thap-dd-tam-anh"]
 +++
 
 > **Huyết áp rất cao (thường từ 180/120 mmHg) kèm đau ngực, khó thở, đau đầu dữ dội, nhìn mờ hoặc lú lẫn:** gọi **115** hoặc đến bệnh viện ngay.
@@ -60,4 +60,13 @@ Bảng theo hướng dẫn của Bộ Y tế (2010). Nếu hai số rơi vào ha
 
 - Đo nhiều lần vẫn từ 140/90 (tại nhà từ 135/85): đi khám để được chẩn đoán.
 - Đang dùng thuốc: uống đều và tái khám đúng hẹn, **không tự ngừng thuốc** khi số đo đã đẹp.
-- Mục tiêu chung là dưới 140/90; người bị tiểu đường, bệnh thận hoặc nguy cơ tim mạch cao thường là dưới 130/80, do bác sĩ quyết định.
+- Mục tiêu huyết áp do bác sĩ quyết định cho từng người. Hai văn bản của Bộ Y tế ghi khác nhau, xem bảng dưới.
+
+## Mục tiêu khi đang điều trị
+
+| Văn bản | Mục tiêu (mmHg) |
+|---|---|
+| Quyết định 5904/QĐ-BYT (2019), cho trạm y tế xã | số trên: từ 120 đến dưới 130 nếu dưới 65 tuổi, từ 130 đến dưới 140 nếu từ 65 tuổi; số dưới: từ 70 đến dưới 80 |
+| Quyết định 3192/QĐ-BYT (2010) | dưới 140/90; người bị tiểu đường, bệnh thận hoặc nguy cơ tim mạch cao: dưới 130/80 |
+
+Văn bản 2019 mới hơn và đặt mục tiêu thấp hơn. Không tự tăng thuốc để đạt số này; hãy hỏi bác sĩ mục tiêu của riêng bạn.
