@@ -1,0 +1,154 @@
+# Sources of the emergency page (content/guides/khan-cap.md).
+
+[[source]]
+id = "kc-cdc-dot-quy"
+title = "Signs and Symptoms of Stroke"
+publisher = "Centers for Disease Control and Prevention (CDC)"
+url = "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+date = "2026-05-19"
+accessed = "2026-12-23"
+kind = "official"
+
+[[source]]
+id = "kc-sja-dot-quy"
+title = "Stroke: symptoms and first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/stroke/"
+date = "2025-04-28"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-sja-nhoi-mau"
+title = "Heart attack: symptoms and first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/heart-attack/"
+date = "2025-04-28"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-qd636-so-cuu"
+title = "Tài liệu huấn luyện sơ cứu, cấp cứu tại nơi làm việc (ban hành kèm theo Quyết định 636/QĐ-BYT)"
+publisher = "Bộ Y tế"
+url = "https://cucgiamdinh.gov.vn/Portals/1/Quyt%20dnh%20636%20QD-BYT%20-%20ban%20hanh%20Tai%20liu%20so%20cu,%20cp%20cu%20%20ti%20noi%20lam%20vic_1.pdf"
+date = "2025-02-21"
+accessed = "2026-12-23"
+kind = "official"
+
+[[source]]
+id = "kc-rcuk-nguoi-lon"
+title = "Adult basic life support Guidelines"
+publisher = "Resuscitation Council UK"
+url = "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+date = "2025-10-27"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-rcuk-so-cuu"
+title = "First Aid Guidelines"
+publisher = "Resuscitation Council UK"
+url = "https://www.resus.org.uk/library/2025-resuscitation-guidelines/first-aid-guidelines"
+date = "2025-10-27"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-aha-hoc"
+title = "Updated CPR guidelines tackle choking response, opioid-related emergencies and a revised chain of survival"
+publisher = "American Heart Association"
+url = "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival"
+date = "2025-10-22"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-mayo-hoc"
+title = "Choking: First aid"
+publisher = "Mayo Clinic"
+url = "https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637.html"
+date = "2025-08-25"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-sja-hoc-tre"
+title = "Baby choking: first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/baby-choking/"
+date = "2026-10-05"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-sja-co-giat"
+title = "Seizure: symptoms and first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/seizure/"
+date = "2025-04-28"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-vinmec-co-giat"
+title = "Xử trí trẻ sốt cao co giật “Những điều nên làm”"
+publisher = "Vinmec"
+url = "https://www.vinmec.com/vie/bai-viet/xu-tri-tre-sot-cao-co-giat-nhung-dieu-nen-lam-vi"
+date = "2024-07-22"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-tt51-phan-ve"
+title = "Thông tư 51/2017/TT-BYT hướng dẫn phòng, chẩn đoán và xử trí phản vệ"
+publisher = "Bộ Y tế (đăng trên Thư Viện Pháp Luật)"
+url = "https://thuvienphapluat.vn/van-ban/the-thao-y-te/thong-tu-51-2017-tt-byt-huong-dan-phong-chan-doan-va-xu-tri-phan-ve-320095.aspx"
+date = "2017-12-29"
+accessed = "2026-12-23"
+kind = "law"
+
+[[source]]
+id = "kc-who-bong"
+title = "Burns (fact sheet)"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/burns"
+date = "2026-10-21"
+accessed = "2026-12-23"
+kind = "official"
+
+[[source]]
+id = "kc-sja-ngo-doc"
+title = "Poisoning: symptoms and first aid"
+publisher = "St John Ambulance"
+url = "https://www.sja.org.uk/first-aid-advice/poisoning/"
+date = "2025-04-28"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-bachmai-chong-doc"
+title = "Trung tâm Chống độc"
+publisher = "Bệnh viện Bạch Mai"
+url = "https://bachmai.gov.vn/don-vi/trung-tam-chong-doc/eaff97c4-121e-d4ef-3ba7-70a76002a867"
+date = "không ghi ngày"
+accessed = "2026-12-23"
+kind = "official"
+
+[[source]]
+id = "kc-vinmec-duoi-nuoc"
+title = "Đuối nước: Đừng vội xốc nước, hãy cấp cứu đúng cách"
+publisher = "Vinmec"
+url = "https://www.vinmec.com/vie/bai-viet/duoi-nuoc-dung-voi-xoc-nuoc-hay-cap-cuu-dung-cach"
+date = "2026-07-16"
+accessed = "2026-12-23"
+kind = "reference"
+
+[[source]]
+id = "kc-soha-115"
+title = "Tất cả người dân lưu ý quy trình cấp cứu mới nhất từ 1/11"
+publisher = "Soha"
+url = "https://soha.vn/tat-ca-nguoi-dan-luu-y-quy-trinh-cap-cuu-moi-nhat-tu-1-11-vi-sao-nen-goi-113-khi-nao-can-goi-115-198261102161342736.htm"
+date = "2026-11-02"
+accessed = "2026-12-23"
+kind = "news"

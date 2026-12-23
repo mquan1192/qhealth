@@ -1,0 +1,196 @@
+# English and Japanese for content/guides/khan-cap.md. The key is one block of the page; anchors {#...} stay the same.
+
+[[t]]
+vi = "Khẩn cấp và sơ cứu"
+en = "Emergencies and first aid"
+ja = "緊急時の対応と応急手当"
+
+[[t]]
+vi = "Việc cần làm ngay trong lúc chờ xe cấp cứu 115: đột quỵ, đau ngực, ngừng thở, hóc dị vật, co giật, phản vệ, bỏng, ngộ độc, chảy máu nhiều và đuối nước."
+en = "What to do right now while waiting for the 115 ambulance: stroke, chest pain, no breathing, choking, seizures, severe allergy, burns, poisoning, heavy bleeding and drowning."
+ja = "救急車（115）を待つ間にすぐすること：脳卒中、胸の痛み、呼吸停止、のどの詰まり、けいれん、アナフィラキシー、やけど、中毒、大量出血、溺水。"
+
+[[t]]
+vi = "dấu hiệu đột quỵ, dấu hiệu nhồi máu, cấp cứu, gọi cấp cứu, số cấp cứu, tai biến, nhồi máu cơ tim, đau tim, bất tỉnh, ngất, hô hấp nhân tạo, ép tim, sốc phản vệ, dị ứng nặng, hóc xương, sốt cao co giật, điện giật, cầm máu"
+en = "signs of a stroke, signs of a heart attack, emergency, ambulance, emergency number, heart attack, cardiac arrest, unconscious, fainting, CPR, anaphylaxis, choking, convulsion, electric shock, stop bleeding"
+ja = "脳卒中のサイン, 心筋梗塞の前兆, 救急, 救急車, 緊急番号, 心筋梗塞, 心停止, 意識がない, 失神, 心肺蘇生, 窒息, ひきつけ, 熱傷, 感電, 止血"
+
+[[t]]
+vi = "> **Gọi 115 trước, đọc sau.** Bật loa ngoài để vừa nghe hướng dẫn vừa làm. Nói rõ địa chỉ, chuyện gì đã xảy ra, người bệnh còn tỉnh và còn thở không."
+en = "> **Call 115 first, read later.** Put the phone on speaker so that you can listen and act at the same time. Say the address, what happened, and whether the person is awake and breathing."
+ja = "> **まず115（ベトナムの救急）に電話し、読むのはその後に。** スピーカーに切り替え、指示を聞きながら手当てをします。住所、何が起きたか、意識と呼吸があるかをはっきり伝えます。"
+
+[[t]]
+vi = "Các số 113, 114 và 115 đang được gộp dần về 113. Trong thời gian chuyển đổi, 115 vẫn dùng được (theo báo Soha ngày 02/11/2026)."
+en = "The numbers 113, 114 and 115 are being merged step by step into 113. During the change 115 still works (according to the news site Soha, 2 November 2026)."
+ja = "113、114、115の番号は段階的に113へ統合されています。移行期間中も115は使えます（ニュースサイトSoha、2026年11月2日）。"
+
+[[t]]
+vi = "## Đột quỵ {#dot-quy}"
+en = "## Stroke {#dot-quy}"
+ja = "## 脳卒中 {#dot-quy}"
+
+[[t]]
+vi = "Nghĩ tới đột quỵ khi có **một** dấu hiệu sau, xuất hiện **đột ngột**:"
+en = "Think of a stroke when **any one** of these signs appears **suddenly**:"
+ja = "次のうち**一つでも突然**現れたら、脳卒中を疑います。"
+
+[[t]]
+vi = "- Méo mặt; yếu hoặc tê mặt, tay, chân, nhất là ở một bên người\n- Nói khó, lú lẫn, không hiểu lời người khác\n- Nhìn mờ hoặc không nhìn thấy\n- Chóng mặt, mất thăng bằng, đi không vững\n- Đau đầu dữ dội không rõ vì sao"
+en = "- A drooping face; weakness or numbness of the face, arm or leg, especially on one side\n- Trouble speaking, confusion, not understanding others\n- Blurred vision or loss of sight\n- Dizziness, loss of balance, trouble walking\n- A severe headache with no known cause"
+ja = "- 顔のゆがみ、顔・腕・脚の力が入らない、しびれる（特に片側）\n- 話しにくい、混乱する、人の言うことが分からない\n- かすんで見える、見えない\n- めまい、ふらつき、うまく歩けない\n- 原因の分からない激しい頭痛"
+
+[[t]]
+vi = "**Việc cần làm:**"
+en = "**What to do:**"
+ja = "**すること：**"
+
+[[t]]
+vi = "- Gọi **115** ngay, kể cả khi dấu hiệu đã hết. Không tự lái xe đi viện.\n- Ghi lại **giờ bắt đầu có dấu hiệu**. Có cách điều trị chỉ dùng được trong vài giờ đầu.\n- Không cho ăn, uống hay uống thuốc. Ở bên người bệnh.\n- Nếu người bệnh không tỉnh và thở không bình thường: [ép tim](#ngung-tho)."
+en = "- Call **115** at once, even if the signs have gone. Do not drive yourself to hospital.\n- Note **the time the signs started**. Some treatments work only in the first few hours.\n- Give no food, drink or medicine. Stay with the person.\n- If the person does not respond and is not breathing normally: [chest compressions](#ngung-tho)."
+ja = "- 症状が消えていても、すぐに**115**に電話します。自分で運転して病院へ行かないでください。\n- **症状が始まった時刻**を書き留めます。最初の数時間しか使えない治療があります。\n- 食べ物、飲み物、薬を与えず、そばに付き添います。\n- 反応がなく、普段どおりの呼吸でないとき：[胸骨圧迫](#ngung-tho)。"
+
+[[t]]
+vi = "## Đau ngực, nghi nhồi máu cơ tim {#dau-nguc}"
+en = "## Chest pain, possible heart attack {#dau-nguc}"
+ja = "## 胸の痛み、心筋梗塞の疑い {#dau-nguc}"
+
+[[t]]
+vi = "Đau hoặc nặng ngực kéo dài, có thể lan lên hàm, cổ, xuống tay; kèm khó thở, vã mồ hôi, choáng váng."
+en = "Lasting chest pain or tightness that may spread to the jaw, neck or arm, with trouble breathing, sweating or dizziness."
+ja = "胸の痛みや圧迫感が続き、あご、首、腕に広がることがあります。息苦しさ、冷や汗、ふらつきを伴います。"
+
+[[t]]
+vi = "- Gọi **115** ngay.\n- Cho người bệnh ngồi xuống sàn, tựa lưng, co gối. Không để họ đi lại.\n- Người bệnh đã được kê thuốc đau thắt ngực thì giúp họ dùng thuốc của mình.\n- **Aspirin:** hỏi nhân viên 115 trước khi dùng. Không dùng khi người bệnh dị ứng aspirin, đang chảy máu, nghi đột quỵ hoặc dưới 16 tuổi. Xem [aspirin](/thuoc/aspirin).\n- Nếu người bệnh không tỉnh và thở không bình thường: [ép tim](#ngung-tho)."
+en = "- Call **115** at once.\n- Have the person sit on the floor, back supported and knees bent. Do not let them walk around.\n- If they have been prescribed angina medicine, help them take their own.\n- **Aspirin:** ask the 115 operator first. Not for anyone who is allergic to it, is bleeding, may be having a stroke or is under 16. See [aspirin](/thuoc/aspirin).\n- If the person does not respond and is not breathing normally: [chest compressions](#ngung-tho)."
+ja = "- すぐに**115**に電話します。\n- 床に座らせ、背中を支え、膝を曲げます。歩かせないでください。\n- 狭心症の薬を処方されている人には、本人の薬を使うのを手伝います。\n- **アスピリン：** 使う前に115の係員に確認します。アスピリンアレルギー、出血中、脳卒中の疑いがある人、16歳未満には使いません。[アスピリン](/thuoc/aspirin)を参照。\n- 反応がなく、普段どおりの呼吸でないとき：[胸骨圧迫](#ngung-tho)。"
+
+[[t]]
+vi = "## Bất tỉnh, ngừng thở {#ngung-tho}"
+en = "## Unconscious or not breathing {#ngung-tho}"
+ja = "## 意識がない、呼吸をしていない {#ngung-tho}"
+
+[[t]]
+vi = "1. Gọi to và lay vai. Không đáp lại: gọi **115**, bật loa ngoài.\n2. Nhìn ngực xem có thở không. Thở ngáp hoặc thở chậm, nặng nhọc **không phải** là thở bình thường.\n3. Không thở bình thường: đặt nằm ngửa trên mặt cứng, đặt gót bàn tay lên nửa dưới xương ức, tay kia chồng lên.\n4. Ép thẳng xuống sâu 5–6 cm, nhịp 100–120 lần mỗi phút, để ngực nở lại hết sau mỗi lần ép.\n5. Ép liên tục, thay người khi mệt, đến khi người bệnh thở lại hoặc nhân viên y tế tiếp nhận. Có máy sốc tim (AED) thì bật lên và làm theo lời máy."
+en = "1. Call out loudly and shake the shoulders. No answer: call **115** and put the phone on speaker.\n2. Look at the chest for breathing. Gasping or slow, laboured breaths are **not** normal breathing.\n3. Not breathing normally: lay the person on their back on a hard surface, put the heel of one hand on the lower half of the breastbone and the other hand on top.\n4. Press straight down 5–6 cm, 100–120 times a minute, and let the chest rise fully after each press.\n5. Keep pressing without a break, change over when tired, until the person breathes again or medical staff take over. If there is a defibrillator (AED), switch it on and follow its voice."
+ja = "1. 大声で呼びかけ、肩をたたきます。反応がなければ**115**に電話し、スピーカーにします。\n2. 胸の動きを見て呼吸を確かめます。あえぐような呼吸や、遅く苦しそうな呼吸は普段どおりの呼吸では**ありません**。\n3. 普段どおりの呼吸でなければ、硬い所にあおむけに寝かせ、胸骨の下半分に片手の付け根を置き、もう一方の手を重ねます。\n4. 真下に5～6 cm沈むまで、1分間に100～120回の速さで押し、毎回胸を完全に戻します。\n5. 休まず続け、疲れたら交代し、呼吸が戻るか医療者に引き継ぐまで続けます。AEDがあれば電源を入れ、音声に従います。"
+
+[[t]]
+vi = "Người đã học sơ cứu có thể xen kẽ 30 lần ép với 2 lần thổi ngạt. Cách trên dành cho người lớn; với trẻ em, làm theo lời nhân viên 115."
+en = "People trained in first aid can alternate 30 compressions with 2 rescue breaths. The steps above are for adults; for a child, follow the 115 operator."
+ja = "講習を受けた人は、圧迫30回と人工呼吸2回を交互に行えます。上の手順は大人向けです。子どもの場合は115の係員の指示に従ってください。"
+
+[[t]]
+vi = "**Còn thở bình thường nhưng không tỉnh:** đặt nằm nghiêng, theo dõi hơi thở cho đến khi xe tới."
+en = "**Breathing normally but not awake:** lay the person on their side and watch their breathing until help arrives."
+ja = "**普段どおり呼吸しているが意識がない：** 横向きに寝かせ、救急車が来るまで呼吸を見守ります。"
+
+[[t]]
+vi = "## Hóc dị vật {#hoc}"
+en = "## Choking {#hoc}"
+ja = "## のどに物が詰まった {#hoc}"
+
+[[t]]
+vi = "**Còn ho hoặc nói được:** để người đó tự ho, ở bên cạnh theo dõi."
+en = "**Still able to cough or speak:** let them cough, and stay beside them."
+ja = "**せきができる、話せる：** せきを続けさせ、そばで見守ります。"
+
+[[t]]
+vi = "**Không ho, không nói, không thở được:** nhờ người gọi **115** và làm ngay:"
+en = "**Cannot cough, speak or breathe:** have someone call **115** and start at once:"
+ja = "**せきも声も出ず、息ができない：** 誰かに**115**へ電話してもらい、すぐに始めます。"
+
+[[t]]
+vi = "| Người bị hóc | Cách làm, lặp lại đến khi dị vật ra |\n|---|---|\n| Người lớn, trẻ từ 1 tuổi | Vỗ mạnh 5 lần giữa hai bả vai, rồi ấn bụng 5 lần: đứng phía sau, đặt nắm tay trên rốn, giật vào trong và lên trên |\n| Trẻ dưới 1 tuổi | Đặt trẻ nằm sấp, đầu thấp, vỗ lưng 5 lần; lật ngửa, ấn ngực 5 lần bằng gót một bàn tay. **Không ấn bụng** |\n| Phụ nữ mang thai, người không vòng tay ôm được | Ấn ngực thay cho ấn bụng |"
+en = "| Who is choking | What to do, repeating until the object comes out |\n|---|---|\n| Adults, children from 1 year | 5 firm blows between the shoulder blades, then 5 abdominal thrusts: stand behind, put your fist above the navel, pull inwards and upwards |\n| Babies under 1 year | Face down with the head low, 5 back blows; turn face up, 5 chest thrusts with the heel of one hand. **No abdominal thrusts** |\n| Pregnant women, people you cannot reach around | Chest thrusts instead of abdominal thrusts |"
+ja = "| 詰まらせた人 | 手当て（物が出るまで繰り返す） |\n|---|---|\n| 大人、1歳以上の子ども | 肩甲骨の間を5回強くたたき、次に腹部を5回突き上げます。後ろに立ち、こぶしをへその上に当て、手前上方へ引きます |\n| 1歳未満の乳児 | うつぶせで頭を低くして背中を5回たたき、あおむけにして片手の付け根で胸を5回押します。**腹部は押さない** |\n| 妊婦、腕が回らない人 | 腹部の代わりに胸を押します |"
+
+[[t]]
+vi = "- Không móc họng khi không nhìn thấy dị vật.\n- Người bệnh bất tỉnh: gọi **115** nếu chưa gọi, rồi [ép tim](#ngung-tho).\n- Trẻ đã được ấn bụng hoặc ấn ngực cần đi khám, dù dị vật đã ra."
+en = "- Do not sweep the mouth with a finger if you cannot see the object.\n- If the person becomes unconscious: call **115** if nobody has, then start [chest compressions](#ngung-tho).\n- A child who was given abdominal or chest thrusts needs to see a doctor, even if the object came out."
+ja = "- 物が見えないときは、指で口の中を探らないでください。\n- 意識がなくなったら、まだなら**115**に電話し、[胸骨圧迫](#ngung-tho)を始めます。\n- 腹部や胸を押す手当てを受けた子どもは、物が出た後でも受診が必要です。"
+
+[[t]]
+vi = "## Co giật, sốt cao co giật {#co-giat}"
+en = "## Seizures, also with fever {#co-giat}"
+ja = "## けいれん、熱性けいれん {#co-giat}"
+
+[[t]]
+vi = "- Dọn vật cứng, sắc quanh người bệnh; kê vật mềm dưới đầu; nới áo ở cổ.\n- **Không đè giữ, không cho bất cứ thứ gì vào miệng**: không thìa, không ngón tay, không nước, không thuốc.\n- Xem đồng hồ để biết cơn kéo dài bao lâu.\n- Hết cơn: đặt nằm nghiêng, theo dõi hơi thở."
+en = "- Move hard and sharp objects away, put something soft under the head, loosen clothing at the neck.\n- **Do not hold the person down and put nothing in the mouth**: no spoon, no finger, no water, no medicine.\n- Check the clock to know how long it lasts.\n- When it stops: lay the person on their side and watch their breathing."
+ja = "- 硬い物や鋭い物をどけ、頭の下に柔らかい物を敷き、首元をゆるめます。\n- **押さえつけず、口に何も入れないでください**。スプーン、指、水、薬もいけません。\n- 時計を見て、続いた時間を確かめます。\n- おさまったら横向きに寝かせ、呼吸を見守ります。"
+
+[[t]]
+vi = "**Gọi 115 khi:** người bệnh là trẻ nhỏ; co giật lần đầu; cơn dài quá 5 phút hoặc lặp lại; sau cơn 10 phút vẫn chưa tỉnh; bị thương hoặc khó thở."
+en = "**Call 115 when:** the person is a small child; it is the first seizure; it lasts more than 5 minutes or comes back; they are not awake 10 minutes after it; they are hurt or have trouble breathing."
+ja = "**115に電話するとき：** 小さな子ども、初めてのけいれん、5分を超える、または繰り返す、おさまって10分たっても意識が戻らない、けがをした、呼吸が苦しそう。"
+
+[[t]]
+vi = "## Phản vệ (dị ứng nặng) {#phan-ve}"
+en = "## Anaphylaxis (severe allergy) {#phan-ve}"
+ja = "## アナフィラキシー（重いアレルギー） {#phan-ve}"
+
+[[t]]
+vi = "Thường xảy ra nhanh sau khi dùng thuốc, ăn hoặc bị côn trùng đốt: nổi mày đay, sưng mặt, sưng môi; khó thở, thở rít, tức ngực; đau bụng, nôn; choáng, ngất, lú lẫn."
+en = "It usually comes on fast after a medicine, food or an insect sting: hives, a swollen face or lips; trouble breathing, wheezing, a tight chest; belly pain, vomiting; dizziness, fainting, confusion."
+ja = "薬、食べ物、虫刺されの後に急に起こることが多く、じんましん、顔や唇の腫れ、息苦しさ、ぜいぜいする呼吸、胸の圧迫感、腹痛、嘔吐、ふらつき、失神、混乱が現れます。"
+
+[[t]]
+vi = "- Ngừng ngay thứ gây dị ứng. Gọi **115**.\n- Có bút tiêm adrenalin được bác sĩ kê thì tiêm ngay vào mặt ngoài đùi.\n- Cho nằm đầu thấp; nếu khó thở thì cho ngồi dậy; nếu nôn thì nằm nghiêng trái. Không để đứng dậy, đi lại.\n- Không chờ thuốc dị ứng dạng uống có tác dụng."
+en = "- Stop whatever caused it. Call **115**.\n- If a doctor has prescribed an adrenaline pen, inject it at once into the outer thigh.\n- Lay the person down with the head low; let them sit up if breathing is hard; turn them on the left side if they vomit. Do not let them stand or walk.\n- Do not wait for allergy tablets to work."
+ja = "- 原因となった物をすぐにやめ、**115**に電話します。\n- 医師から処方されたアドレナリン自己注射薬があれば、すぐに太ももの外側に注射します。\n- 頭を低くして寝かせます。息が苦しければ座らせ、吐くときは左向きに寝かせます。立たせたり歩かせたりしないでください。\n- アレルギーの飲み薬が効くのを待たないでください。"
+
+[[t]]
+vi = "## Bỏng {#bong}"
+en = "## Burns {#bong}"
+ja = "## やけど {#bong}"
+
+[[t]]
+vi = "- Xả **nước mát, sạch, đang chảy khoảng 20 phút** lên chỗ bỏng. Giữ ấm phần còn lại của cơ thể.\n- Tháo nhẫn, đồng hồ, quần áo quanh chỗ bỏng. Vải đã dính vào da thì để nguyên.\n- Che bằng gạc hoặc vải sạch không dính.\n- **Không** chườm đá; không bôi kem đánh răng, mỡ, dầu hay thuốc đắp dân gian; không chọc nốt phồng.\n- Bỏng hóa chất: cởi quần áo dính hóa chất, phủi bột khô rồi xả thật nhiều nước.\n- Bỏng điện: **ngắt điện trước**, chưa ngắt thì không chạm vào người bị nạn."
+en = "- Hold the burn under **cool, clean running water for about 20 minutes**. Keep the rest of the body warm.\n- Take off rings, watches and clothing around the burn. Leave cloth that sticks to the skin.\n- Cover with clean gauze or cloth that does not stick.\n- **No** ice; no toothpaste, grease, oil or traditional pastes; do not pop blisters.\n- Chemical burns: take off the soiled clothing, brush off dry powder, then rinse with plenty of water.\n- Electrical burns: **switch off the power first**; until then do not touch the person."
+ja = "- **冷たすぎないきれいな流水で約20分**冷やします。体のほかの部分は温かく保ちます。\n- やけどの周りの指輪、時計、衣服を外します。皮膚に張り付いた布はそのままにします。\n- くっつかない清潔なガーゼや布で覆います。\n- 氷で冷やすこと、歯みがき粉、油脂、民間療法の塗り薬を塗ること、水ぶくれをつぶすことは**しないでください**。\n- 化学薬品によるやけど：汚れた衣服を脱がせ、乾いた粉を払い落としてから大量の水で流します。\n- 電気によるやけど：**先に電源を切ります**。切るまでは本人に触れないでください。"
+
+[[t]]
+vi = "**Đi viện ngay khi:** bỏng sâu hoặc rộng; bỏng ở mặt, bàn tay, bàn chân, bộ phận sinh dục; bỏng điện, bỏng hóa chất; hít phải khói. Trẻ nhỏ bị bỏng cũng nên đi khám."
+en = "**Go to hospital at once when:** the burn is deep or large; it is on the face, hands, feet or genitals; it is electrical or chemical; smoke was breathed in. A small child with a burn should also see a doctor."
+ja = "**すぐに病院へ行くとき：** 深い、または広いやけど。顔、手、足、性器のやけど。電気や化学薬品によるやけど。煙を吸った場合。小さな子どものやけども受診しましょう。"
+
+[[t]]
+vi = "## Ngộ độc {#ngo-doc}"
+en = "## Poisoning {#ngo-doc}"
+ja = "## 中毒、誤飲 {#ngo-doc}"
+
+[[t]]
+vi = "- Gọi **115**. **Không gây nôn**, không cho ăn uống gì, trừ khi nhân viên y tế bảo làm.\n- Giữ lại vỏ thuốc, chai lọ, thức ăn nghi ngờ để đưa bác sĩ xem. Nhớ giờ và lượng đã uống.\n- Hóa chất dính vào da hoặc mắt: rửa bằng thật nhiều nước.\n- Hít phải khí độc, khói than: ra nơi thoáng khí nếu bạn làm được an toàn.\n- Trung tâm Chống độc, Bệnh viện Bạch Mai: [0869587705](https://bachmai.gov.vn/don-vi/trung-tam-chong-doc/eaff97c4-121e-d4ef-3ba7-70a76002a867). Trang của bệnh viện không ghi giờ trực, nên hãy gọi **115** trước."
+en = "- Call **115**. **Do not make the person vomit**, and give no food or drink unless medical staff tell you to.\n- Keep the medicine pack, bottle or suspected food to show the doctor. Remember the time and the amount taken.\n- Chemicals on the skin or in the eyes: rinse with plenty of water.\n- Toxic gas or charcoal fumes: move to fresh air if you can do so safely.\n- Poison Control Center, Bach Mai Hospital (Hanoi): [0869587705](https://bachmai.gov.vn/don-vi/trung-tam-chong-doc/eaff97c4-121e-d4ef-3ba7-70a76002a867). The hospital's page gives no opening hours, so call **115** first."
+ja = "- **115**に電話します。**吐かせないでください**。医療者の指示がない限り、飲食もさせません。\n- 薬の包装、瓶、疑わしい食べ物を取っておき、医師に見せます。飲んだ時刻と量を覚えておきます。\n- 化学薬品が皮膚や目に付いたとき：大量の水で洗い流します。\n- 有毒ガスや炭火の煙を吸ったとき：安全にできるなら、空気のよい所へ移します。\n- バックマイ病院 中毒センター（ハノイ）：[0869587705](https://bachmai.gov.vn/don-vi/trung-tam-chong-doc/eaff97c4-121e-d4ef-3ba7-70a76002a867)。病院のページに受付時間の記載がないため、先に**115**へ電話してください。"
+
+[[t]]
+vi = "## Chảy máu nhiều {#chay-mau}"
+en = "## Heavy bleeding {#chay-mau}"
+ja = "## 大量の出血 {#chay-mau}"
+
+[[t]]
+vi = "- Gọi **115**.\n- Dùng gạc hoặc vải sạch **ấn mạnh, trực tiếp** lên chỗ chảy máu và giữ liên tục.\n- Máu đã cầm: băng ép lại, không mở ra xem.\n- Máu ở tay, chân vẫn phun mạnh dù đã ấn: hỏi nhân viên 115 về cách buộc garô và ghi lại giờ buộc. Đã buộc thì không tự nới ra."
+en = "- Call **115**.\n- **Press hard and directly** on the wound with clean gauze or cloth, and keep pressing.\n- Once the bleeding is under control: put on a pressure bandage and do not open it to look.\n- If an arm or leg still bleeds heavily in spite of pressure: ask the 115 operator about a tourniquet and write down the time it was put on. Once it is on, do not loosen it yourself."
+ja = "- **115**に電話します。\n- 清潔なガーゼや布で出血部位を**直接強く押さえ**、押さえ続けます。\n- 血が止まったら圧迫包帯を巻き、外して見ないでください。\n- 押さえても腕や脚から激しく出血するとき：止血帯について115の係員に尋ね、巻いた時刻を書き留めます。巻いた後は自分で緩めないでください。"
+
+[[t]]
+vi = "## Đuối nước {#duoi-nuoc}"
+en = "## Drowning {#duoi-nuoc}"
+ja = "## 溺水 {#duoi-nuoc}"
+
+[[t]]
+vi = "- Chưa học cứu đuối thì **không nhảy xuống nước**: đưa sào, ném phao hoặc dây, gọi người giúp và gọi **115**.\n- **Không dốc ngược, không vác chạy, không ép bụng** để nước chảy ra. Việc này làm mất thời gian cứu.\n- Lên bờ mà không thở bình thường: đặt nằm ngửa trên mặt cứng, thổi ngạt 5 lần nếu bạn biết cách, rồi [ép tim](#ngung-tho) ngay.\n- Còn thở: đặt nằm nghiêng, giữ ấm, và vẫn đưa đi khám dù trông đã khỏe."
+en = "- If you are not trained in water rescue, **do not jump in**: reach with a pole, throw a float or rope, shout for help and call **115**.\n- **Do not hold the person upside down, run with them over your shoulder or press the belly** to drain water. It wastes time needed to save them.\n- Out of the water but not breathing normally: lay the person on their back on a hard surface, give 5 rescue breaths if you know how, then start [chest compressions](#ngung-tho) at once.\n- Still breathing: lay them on their side, keep them warm and have them seen by a doctor even if they look well."
+ja = "- 水難救助の訓練を受けていない人は**飛び込まないでください**。棒を差し出す、浮き輪やロープを投げる、助けを呼ぶ、**115**に電話します。\n- 水を出そうとして**逆さにする、担いで走る、腹を押す**ことはしないでください。救命の時間が失われます。\n- 引き上げて普段どおりの呼吸がないとき：硬い所にあおむけに寝かせ、できる人は人工呼吸を5回行い、すぐに[胸骨圧迫](#ngung-tho)を始めます。\n- 呼吸があるとき：横向きに寝かせて保温し、元気に見えても受診させます。"
+
+[[t]]
+vi = "## Chuẩn bị trước"
+en = "## Be prepared"
+ja = "## 日ごろの備え"
+
+[[t]]
+vi = "- Lưu số **115** và địa chỉ nhà vào chỗ cả nhà đều thấy.\n- Học một buổi sơ cứu có thực hành. Đọc trang này không thay được việc tập ép tim trên hình nộm.\n- Cất thuốc, hóa chất, vật nhỏ xa tầm tay trẻ."
+en = "- Keep the number **115** and your home address where the whole family can see them.\n- Take a first aid class with practice. Reading this page does not replace practising compressions on a manikin.\n- Keep medicines, chemicals and small objects out of children's reach."
+ja = "- **115**の番号と自宅の住所を、家族全員が見える所に貼っておきます。\n- 実技のある救急講習を一度受けましょう。このページを読んでも、人形を使った胸骨圧迫の練習の代わりにはなりません。\n- 薬、化学薬品、小さな物は子どもの手の届かない所に置きます。"

@@ -6,6 +6,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod emergency;
 pub mod i18n;
 pub mod model;
 mod search;
@@ -585,13 +586,17 @@ impl Library {
             // The introduction names every section; it answers no question.
             // A condition or question page names symptoms and medicines that
             // other pages are about: it is found by its title, summary and keywords.
-            if !matches!(g.meta.section.as_str(), "gioi-thieu" | "benh" | "hoi-dap") {
+            if !matches!(
+                g.meta.section.as_str(),
+                "gioi-thieu" | "benh" | "hoi-dap" | "khan-cap"
+            ) {
                 p.body.clone_from(&g.body);
             }
             push(
                 match g.meta.section.as_str() {
                     "benh" => "Bệnh thường gặp",
                     "hoi-dap" => "Hỏi đáp",
+                    "khan-cap" => "Khẩn cấp",
                     _ => "Hướng dẫn",
                 },
                 format!("/huong-dan/{}", g.meta.slug),

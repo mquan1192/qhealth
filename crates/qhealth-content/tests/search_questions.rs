@@ -85,6 +85,11 @@ trào ngược dạ dày nên ăn gì | /huong-dan/cau-hoi-hang-ngay
 bị mất ngủ | /huong-dan/cau-hoi-hang-ngay /thuc-pham-chuc-nang/melatonin
 uống chanh muối | /huong-dan/kiem-chung-loi-don
 thải độc cơ thể | /huong-dan/kiem-chung-loi-don
+dấu hiệu đột quỵ | /huong-dan/khan-cap
+hóc dị vật | /huong-dan/khan-cap
+sơ cứu bỏng | /huong-dan/khan-cap
+sốt cao co giật | /huong-dan/khan-cap
+số cấp cứu | /huong-dan/khan-cap
 ";
 
 /// Written before the ranking was coded and not used to tune it.

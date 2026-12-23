@@ -446,3 +446,12 @@ url = "https://vov.vn/suc-khoe/thuc-hu-chuyen-bo-an-muoi-iod-kem-danh-rang-chua-
 date = "2026-06-23"
 accessed = "2026-12-22"
 kind = "news"
+
+[[source]]
+id = "bn-qd5904-tram-y-te"
+title = "Quyết định 5904/QĐ-BYT: hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã"
+publisher = "Bộ Y tế (đăng trên LuatVietnam)"
+url = "https://luatvietnam.vn/y-te/quyet-dinh-5904-qd-byt-bo-y-te-179976-d1.html"
+date = "2019-12-20"
+accessed = "2026-12-23"
+kind = "official"

@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <div class="home">
+{% include "partials/sos.html" %}
 <section class="home-intro">
   <p class="eyebrow">{{ page.t("Có nguồn Bộ Y tế, Viện Dinh dưỡng, WHO") }}</p>
   <h1>{{ page.t("Bạn bao nhiêu tuổi, cần làm gì?") }}</h1>
@@ -40,28 +41,9 @@
 </section>
 {% endif %}
 
-<section class="home-tiles" aria-labelledby="sec-h">
-  <h2 id="sec-h" class="sr">{{ page.t("Các mục") }}</h2>
-  <div class="tiles">
-    <a class="tile t-nutri" href="{{ page.lang.base() }}/dinh-duong"><span class="tile-title">{{ page.t("Dinh dưỡng") }}</span><span class="tile-sub">{{ page.f("{0} chất", lib.nutrients.len()) }}</span></a>
-    <a class="tile t-food" href="{{ page.lang.base() }}/thuc-pham"><span class="tile-title">{{ page.t("Thực phẩm") }}</span><span class="tile-sub">{{ page.f("{0} loại", lib.foods.len()) }}</span></a>
-    <a class="tile t-food" href="{{ page.lang.base() }}/mon-an"><span class="tile-title">{{ page.t("Món ăn") }}</span><span class="tile-sub">{{ page.f("Calo của {0} món", lib.dishes.len()) }}</span></a>
-    <a class="tile t-med" href="{{ page.lang.base() }}/benh"><span class="tile-title">{{ page.t("Bệnh thường gặp") }}</span><span class="tile-sub">{{ page.t("Ăn gì, khi nào đi khám") }}</span></a>
-    <a class="tile t-age" href="{{ page.lang.base() }}/theo-tuoi"><span class="tile-title">{{ page.t("Theo độ tuổi") }}</span><span class="tile-sub">{{ page.f("{0} giai đoạn", stages.len()) }}</span></a>
-    <a class="tile t-med" href="{{ page.lang.base() }}/thuoc"><span class="tile-title">{{ page.t("Thuốc") }}</span><span class="tile-sub">{{ page.f("{0} hoạt chất", lib.medicines.len()) }}</span></a>
-    <a class="tile t-supp" href="{{ page.lang.base() }}/thuc-pham-chuc-nang"><span class="tile-title">{{ page.t("Thực phẩm chức năng") }}</span><span class="tile-sub">{{ page.f("{0} loại", lib.supplements.len()) }}</span></a>
-    <a class="tile t-moh" href="{{ page.lang.base() }}/bo-y-te"><span class="tile-title">{{ page.t("Bộ Y tế") }}</span><span class="tile-sub">{{ page.t("Hướng dẫn, tháp dinh dưỡng") }}</span></a>
-    <a class="tile t-doc" href="{{ page.lang.base() }}/bac-si"><span class="tile-title">{{ page.t("Kênh bác sĩ") }}</span><span class="tile-sub">{{ page.f("{0} kênh được chọn", lib.channels.len()) }}</span></a>
-    <a class="tile t-vault" href="{{ page.lang.base() }}/don-thuoc"><span class="tile-title">{{ page.t("Đơn thuốc") }}</span><span class="tile-sub">{{ page.t("Khoá bằng mã PIN") }}</span></a>
-  </div>
-</section>
+{% include "partials/tiles.html" %}
 
-<a class="home-bmi card-solid" href="{{ page.lang.base() }}/bmi">
-  <span class="eyebrow">{{ page.t("Công cụ") }}</span>
-  <span class="bmi-cta-title">{{ page.t("Tính BMI của bạn") }}</span>
-  <span class="muted">{{ page.t("Nhập chiều cao, cân nặng để biết thiếu cân, bình thường, thừa cân hay béo phì theo ngưỡng Bộ Y tế dùng cho người châu Á.") }}</span>
-  <span class="bmi-cta-btn">{{ page.t("Tính ngay") }}</span>
-</a>
+{% include "partials/bmi_card.html" %}
 </div>
 
 <section class="block note-block">

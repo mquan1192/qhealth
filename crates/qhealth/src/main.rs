@@ -85,13 +85,16 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
         ),
         None => None,
     };
-    let gate = gate::Gate::new(cfg.medicine_password.clone(), cfg.secure_cookies)?;
+    let secure = cfg.secure_cookies;
+    let gate = gate::Gate::new(&gate::MEDICINES, cfg.medicine_password.clone(), secure)?;
+    let vault_gate = gate::Gate::new(&gate::VAULT, cfg.vault_password.clone(), secure)?;
     Ok(Arc::new(AppState {
         libs,
         cfg,
         assets: assets::Assets::new(),
         vault,
         gate,
+        vault_gate,
     }))
 }
 
@@ -104,9 +107,15 @@ fn serve(args: &[String]) -> Result<(), String> {
         }
         _ => return Err("usage: qhealth serve [--config FILE]".into()),
     };
-    cfg.medicine_password = std::env::var(gate::ENV).ok();
+    cfg.medicine_password = std::env::var(gate::MEDICINES.env).ok();
+    cfg.vault_password = std::env::var(gate::VAULT.env).ok();
     let listen = cfg.listen;
     let state = state(cfg)?;
+    for g in [&state.gate, &state.vault_gate] {
+        if !g.configured() {
+            eprintln!("qhealth: {} is not set, that part stays closed", g.door.env);
+        }
+    }
     let rt = tokio::runtime::Builder::new_multi_thread()
         .enable_all()
         .build()
@@ -119,12 +128,15 @@ fn serve(args: &[String]) -> Result<(), String> {
             "qhealth {} listening on http://{listen}",
             env!("CARGO_PKG_VERSION")
         );
-        axum::serve(listener, app::router(state))
-            .with_graceful_shutdown(async {
-                let _ = tokio::signal::ctrl_c().await;
-            })
-            .await
-            .map_err(|e| e.to_string())
+        axum::serve(
+            listener,
+            app::router(state).into_make_service_with_connect_info::<std::net::SocketAddr>(),
+        )
+        .with_graceful_shutdown(async {
+            let _ = tokio::signal::ctrl_c().await;
+        })
+        .await
+        .map_err(|e| e.to_string())
     })
 }
 

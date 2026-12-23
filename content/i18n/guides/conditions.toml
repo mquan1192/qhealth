@@ -161,9 +161,9 @@ en = "- A bowl of [beef pho](/mon-an/pho-bo) or [Hue beef noodle soup](/mon-an/b
 ja = "- [牛肉のフォー](/mon-an/pho-bo)や[ブンボーフエ](/mon-an/bun-bo-hue)は、スープまで飲むと1日分近く、またはそれに達する塩分になることがあります。スープは残しましょう。\n- たれはかけずに軽くつけ、薄めて使います。\n- ヌクマム約25 gで塩分5 gになります。\n- [塩分の多い料理](/mon-an)と[減塩の方法](/huong-dan/muoi-duong-chat-beo)もご覧ください。"
 
 [[t]]
-vi = "- Đo nhiều lần vẫn từ 140/90 (tại nhà từ 135/85): đi khám để được chẩn đoán.\n- Đang dùng thuốc: uống đều và tái khám đúng hẹn, **không tự ngừng thuốc** khi số đo đã đẹp.\n- Mục tiêu chung là dưới 140/90; người bị tiểu đường, bệnh thận hoặc nguy cơ tim mạch cao thường là dưới 130/80, do bác sĩ quyết định."
-en = "- Repeated readings of 140/90 or more (135/85 at home): see a doctor for a diagnosis.\n- On medicine: take it regularly, keep your appointments and **do not stop on your own** when the readings look good.\n- The general goal is below 140/90; with diabetes, kidney disease or high cardiovascular risk it is usually below 130/80, as your doctor decides."
-ja = "- 何度測っても140/90以上（家庭では135/85以上）：受診して診断を受けましょう。\n- 薬を使っている方：毎日続けて予約どおり受診し、値が良くなっても**自分の判断でやめない**でください。\n- 一般的な目標は140/90未満。糖尿病、腎臓病、心血管リスクの高い人は多くの場合130/80未満で、医師が決めます。"
+vi = "- Đo nhiều lần vẫn từ 140/90 (tại nhà từ 135/85): đi khám để được chẩn đoán.\n- Đang dùng thuốc: uống đều và tái khám đúng hẹn, **không tự ngừng thuốc** khi số đo đã đẹp.\n- Mục tiêu huyết áp do bác sĩ quyết định cho từng người. Hai văn bản của Bộ Y tế ghi khác nhau, xem bảng dưới."
+en = "- Repeated readings of 140/90 or more (135/85 at home): see a doctor for a diagnosis.\n- On medicine: take it regularly, keep your appointments and **do not stop on your own** when the readings look good.\n- Your doctor sets your own blood pressure goal. Two Ministry of Health documents differ; see the table below."
+ja = "- 何度測っても140/90以上（家庭では135/85以上）：受診して診断を受けましょう。\n- 薬を使っている方：毎日続けて予約どおり受診し、値が良くなっても**自分の判断でやめない**でください。\n- 血圧の目標は医師が一人ひとりに合わせて決めます。保健省の二つの文書で値が異なります。下の表をご覧ください。"
 
 [[t]]
 vi = "Mỡ máu cao nên ăn gì, hạn chế gì"
@@ -984,3 +984,18 @@ ja = "## うわさを自分で確かめるには"
 vi = "- Hứa chữa khỏi nhiều bệnh cùng lúc, \"không tác dụng phụ\", hoặc bán kèm sản phẩm: hãy nghi ngờ.\n- Ai nói, ở đâu, có nguồn chính thức không? Tìm lại trên trang của Bộ Y tế, Viện Dinh dưỡng hoặc WHO.\n- Khuyên bỏ thuốc hoặc hoãn đi khám là dấu hiệu nguy hiểm."
 en = "- It promises to cure many illnesses at once, has \"no side effects\", or comes with something to buy: be suspicious.\n- Who says so, where, and is there an official source? Look it up at the Ministry of Health, the National Institute of Nutrition or WHO.\n- Advice to stop medicine or put off seeing a doctor is a danger sign."
 ja = "- 一度に多くの病気が治る、「副作用なし」、商品の販売がついてくる：疑いましょう。\n- 誰がどこで言っているか、公式の出典はあるか。保健省、国立栄養研究所、WHOのサイトで調べましょう。\n- 薬をやめる、受診を先延ばしにするよう勧めるのは危険なサインです。"
+
+[[t]]
+vi = "## Mục tiêu khi đang điều trị"
+en = "## Goals during treatment"
+ja = "## 治療中の目標"
+
+[[t]]
+vi = "| Văn bản | Mục tiêu (mmHg) |\n|---|---|\n| Quyết định 5904/QĐ-BYT (2019), cho trạm y tế xã | số trên: từ 120 đến dưới 130 nếu dưới 65 tuổi, từ 130 đến dưới 140 nếu từ 65 tuổi; số dưới: từ 70 đến dưới 80 |\n| Quyết định 3192/QĐ-BYT (2010) | dưới 140/90; người bị tiểu đường, bệnh thận hoặc nguy cơ tim mạch cao: dưới 130/80 |"
+en = "| Document | Goal (mmHg) |\n|---|---|\n| Decision 5904/QĐ-BYT (2019), for commune health stations | upper number: 120 to below 130 under age 65, 130 to below 140 from age 65; lower number: 70 to below 80 |\n| Decision 3192/QĐ-BYT (2010) | below 140/90; with diabetes, kidney disease or high cardiovascular risk: below 130/80 |"
+ja = "| 文書 | 目標（mmHg） |\n|---|---|\n| 決定5904/QĐ-BYT（2019年）、地域の保健所向け | 上の値：65歳未満は120以上130未満、65歳以上は130以上140未満。下の値：70以上80未満 |\n| 決定3192/QĐ-BYT（2010年） | 140/90未満。糖尿病、腎臓病、心血管リスクの高い人は130/80未満 |"
+
+[[t]]
+vi = "Văn bản 2019 mới hơn và đặt mục tiêu thấp hơn. Không tự tăng thuốc để đạt số này; hãy hỏi bác sĩ mục tiêu của riêng bạn."
+en = "The 2019 document is newer and sets lower goals. Do not raise your medicine on your own to reach these numbers; ask your doctor what your goal is."
+ja = "2019年の文書のほうが新しく、目標も低くなっています。この値に近づけるために自分の判断で薬を増やさず、ご自身の目標を医師に確認してください。"

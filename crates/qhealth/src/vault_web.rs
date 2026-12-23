@@ -25,6 +25,7 @@ use serde::Deserialize;
 
 use crate::app::{Shared, Site, cookie, html};
 use crate::config::VaultConfig;
+use crate::gate;
 use crate::pages::{Chrome, chrome};
 
 const NO_STORE: &str = "no-store";
@@ -201,6 +202,7 @@ struct OpenPage<'a> {
     page: Chrome<'a>,
     members: Vec<MemberView<'a>>,
     idle: u64,
+    max: u64,
 }
 
 impl OpenPage<'_> {
@@ -241,6 +243,9 @@ fn locked_page(s: &Site, status: StatusCode, message: String, locked: bool) -> R
 }
 
 pub async fn show(s: Site) -> Response {
+    if !s.vault_gate.open(&s.headers) {
+        return gate::ask(&s, &s.vault_gate, StatusCode::OK, "", "");
+    }
     let Some(v) = &s.vault else {
         return locked_page(&s, StatusCode::OK, String::new(), false);
     };
@@ -257,6 +262,7 @@ pub async fn show(s: Site) -> Response {
             page: vault_chrome(&s),
             members,
             idle: v.cfg.idle_minutes,
+            max: v.cfg.max_minutes,
         }
         .render();
         let mut res = html(StatusCode::OK, body, NO_STORE);
@@ -285,6 +291,9 @@ pub struct PinForm {
 pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
     if !same_origin(&s) {
         return forbidden(s.lib());
+    }
+    if !s.vault_gate.open(&s.headers) {
+        return gate::ask(&s, &s.vault_gate, StatusCode::UNAUTHORIZED, "", "");
     }
     let Some(v) = &s.vault else {
         return locked_page(&s, StatusCode::NOT_FOUND, String::new(), false);

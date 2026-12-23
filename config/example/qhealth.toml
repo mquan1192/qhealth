@@ -5,9 +5,9 @@ listen = "127.0.0.1:8095"
 public_origin = "https://qhealth.qhome.cloud"
 secure_cookies = true
 
-# Mật khẩu mục thuốc (/thuoc): không ghi ở đây. Đặt
-# QHEALTH_MEDICINE_PASSWORD=<mật khẩu> trong /etc/qhome/health.env; chưa đặt
-# thì mục thuốc đóng (deploy/README.md).
+# Hai mật khẩu không ghi ở đây mà đặt trong /etc/qhome/health.env (deploy/README.md):
+# QHEALTH_MEDICINE_PASSWORD (mục thuốc) và QHEALTH_VAULT_PASSWORD (đơn thuốc,
+# hỏi trước mã PIN). Chưa đặt thì mục đó đóng.
 
 [vault]
 # Tệp đơn thuốc đã mã hoá (kết quả của `qhealth vault seal`).

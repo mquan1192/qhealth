@@ -11,6 +11,7 @@ use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::gate;
+use qhealth_content::emergency::{self, Topic};
 
 const PAGE_CACHE: &str = "public, max-age=300";
 
@@ -246,6 +247,32 @@ pub async fn home(s: Site) -> Response {
             stages: &s.lib().stages,
         }
         .render(),
+        PAGE_CACHE,
+    )
+}
+
+#[derive(Template)]
+#[template(path = "sections.html")]
+struct SectionsPage<'a> {
+    page: Chrome<'a>,
+    lib: &'a Library,
+    stages: &'a [Stage],
+}
+
+/// Every section on one page, for the tab bar of phones.
+pub async fn sections(s: Site) -> Response {
+    let page = chrome(
+        &s,
+        "Tất cả các mục",
+        "Các mục của QHealth: khẩn cấp, dinh dưỡng, thực phẩm, món ăn, bệnh, thuốc, độ tuổi và công cụ.",
+        "",
+        "/muc",
+    );
+    let lib = s.lib();
+    let stages = &lib.stages;
+    html(
+        StatusCode::OK,
+        SectionsPage { page, lib, stages }.render(),
         PAGE_CACHE,
     )
 }
@@ -763,7 +790,7 @@ pub struct MedicinesQuery {
 
 pub async fn medicines(s: Site, Query(q): Query<MedicinesQuery>) -> Response {
     if !s.gate.open(&s.headers) {
-        return gate::ask(&s, StatusCode::OK, "", &q.ve);
+        return gate::ask(&s, &s.gate, StatusCode::OK, "", &q.ve);
     }
     let mut groups: Vec<(String, Vec<&Medicine>)> = Vec::new();
     for m in &s.lib().medicines {
@@ -795,9 +822,10 @@ struct MedicinePage<'a> {
 }
 
 pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
-    if !s.gate.open(&s.headers) {
+    let free = gate::OPEN_MEDICINES.contains(&slug.as_str());
+    if !free && !s.gate.open(&s.headers) {
         let back = format!("{}/thuoc/{slug}", s.lang.base());
-        return gate::ask(&s, StatusCode::OK, "", &back);
+        return gate::ask(&s, &s.gate, StatusCode::OK, "", &back);
     }
     let Some(m) = s.lib().medicine(&slug) else {
         return missing(&s);
@@ -809,16 +837,12 @@ pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
         "thuoc",
         format!("/thuoc/{}", m.slug),
     );
-    gate::noindex(html(
-        StatusCode::OK,
-        MedicinePage {
-            page,
-            m,
-            refs: s.lib().sources_of(&m.refs),
-        }
-        .render(),
-        gate::CACHE,
-    ))
+    let refs = s.lib().sources_of(&m.refs);
+    let body = MedicinePage { page, m, refs }.render();
+    if free {
+        return html(StatusCode::OK, body, PAGE_CACHE);
+    }
+    gate::noindex(html(StatusCode::OK, body, gate::CACHE))
 }
 
 // ---------------------------------------------------------------- supplements
@@ -998,6 +1022,8 @@ pub async fn conditions(s: Site) -> Response {
 struct GuidePage<'a> {
     page: Chrome<'a>,
     g: &'a Guide,
+    /// The parts of the emergency page, to jump to.
+    topics: &'static [Topic],
     refs: Vec<&'a Source>,
 }
 
@@ -1008,6 +1034,7 @@ pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
     let nav = match g.meta.section.as_str() {
         "bo-y-te" => "bo-y-te",
         "benh" | "hoi-dap" => "benh",
+        "khan-cap" => "khan-cap",
         _ => "",
     };
     let page = chrome(
@@ -1022,6 +1049,11 @@ pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
         GuidePage {
             page,
             g,
+            topics: if nav == "khan-cap" {
+                &emergency::TOPICS
+            } else {
+                &[]
+            },
             refs: s.lib().sources_of(&g.meta.refs),
         }
         .render(),
@@ -1039,7 +1071,8 @@ struct SourcesPage<'a> {
 }
 
 /// Source ids start with the section that cites them.
-const SOURCE_GROUPS: [(&str, &str); 7] = [
+const SOURCE_GROUPS: [(&str, &str); 8] = [
+    ("kc-", "Khẩn cấp và sơ cứu"),
     ("dd-", "Dinh dưỡng"),
     ("tp-", "Thực phẩm"),
     ("yt-", "Độ tuổi, tiêm chủng và hướng dẫn của Bộ Y tế"),
@@ -1227,6 +1260,7 @@ struct SearchPage<'a> {
     hits: Vec<&'a Entry>,
     /// Medicines match, but this visitor has not given the password.
     locked: bool,
+    urgent: Option<&'static Topic>,
     topics: &'static [&'static str],
 }
 
@@ -1261,6 +1295,7 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
         "/tim-kiem",
     );
     page.noindex = true;
+    let urgent = emergency::find(&query, s.lang);
     page.q = query;
     html(
         StatusCode::OK,
@@ -1268,6 +1303,7 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
             page,
             hits,
             locked,
+            urgent,
             topics: &TOPICS,
         }
         .render(),
@@ -1275,9 +1311,11 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
     )
 }
 
-/// Whether a search result is a medicine page.
+/// Whether a search result is a medicine page that needs the password.
 fn is_medicine(e: &Entry) -> bool {
-    e.url.contains("/thuoc/")
+    e.url
+        .split_once("/thuoc/")
+        .is_some_and(|(_, slug)| !gate::OPEN_MEDICINES.contains(&slug))
 }
 
 /// Takes the medicines out of search results for a visitor without the
@@ -1308,15 +1346,26 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let locked = hits[..few].iter().any(|e| is_medicine(e)) && !s.gate.open(&s.headers);
     hide_medicines(&s, &mut hits);
     let door = format!("{}/thuoc", s.lang.base());
-    let mut list: Vec<Suggestion> = hits
-        .into_iter()
-        .take(if locked { 7 } else { 8 })
-        .map(|e| Suggestion {
-            kind: &e.kind,
-            title: &e.title,
-            url: &e.url,
-        })
-        .collect();
+    let urgent = emergency::find(&query, s.lang).map(|t| {
+        let title = s.lib().f("Gọi 115. Sơ cứu: {0}", &[s.lib().t(t.name)]);
+        (title, format!("{}{}", s.lang.base(), t.path()))
+    });
+    let mut list: Vec<Suggestion> = Vec::new();
+    if let Some((title, url)) = &urgent {
+        // One line for the page is enough.
+        hits.retain(|e| !e.url.ends_with(emergency::PAGE));
+        list.push(Suggestion {
+            kind: s.lib().t("Khẩn cấp"),
+            title,
+            url,
+        });
+    }
+    let room = 8 - list.len() - usize::from(locked);
+    list.extend(hits.into_iter().take(room).map(|e| Suggestion {
+        kind: &e.kind,
+        title: &e.title,
+        url: &e.url,
+    }));
     if locked {
         list.push(Suggestion {
             kind: s.lib().t("Thuốc"),

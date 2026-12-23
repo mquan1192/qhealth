@@ -1721,3 +1721,133 @@ ja = "質問とうわさ"
 vi = "Hỏi đáp"
 en = "Questions"
 ja = "質問"
+
+[[t]]
+vi = "Khu vực riêng, cần mật khẩu và mã PIN."
+en = "Private area; needs a password and a PIN."
+ja = "非公開エリア。パスワードとPINが必要です。"
+
+[[t]]
+vi = "Khu vực riêng của gia đình. Nhập mật khẩu, rồi mã PIN ở bước sau."
+en = "Private family area. Enter the password, then the PIN in the next step."
+ja = "家族専用のエリアです。パスワードを入力し、次の画面でPINを入力します。"
+
+[[t]]
+vi = "Xem được ngay, không cần mật khẩu:"
+en = "Open without a password:"
+ja = "パスワードなしで見られるもの："
+
+[[t]]
+vi = "Khẩn cấp"
+en = "Emergency"
+ja = "緊急"
+
+[[t]]
+vi = "Khẩn cấp và sơ cứu"
+en = "Emergencies and first aid"
+ja = "緊急時の対応と応急手当"
+
+[[t]]
+vi = "Khẩn cấp? Gọi 115"
+en = "Emergency? Call 115"
+ja = "緊急のときは115へ"
+
+[[t]]
+vi = "Xem cách sơ cứu trong lúc chờ xe"
+en = "See first aid steps while you wait for the ambulance"
+ja = "救急車を待つ間の応急手当を見る"
+
+[[t]]
+vi = "Đang khẩn cấp? Gọi 115 ngay"
+en = "Is this an emergency? Call 115 now"
+ja = "緊急ですか。すぐに115（ベトナムの救急）へ"
+
+[[t]]
+vi = "Đừng chờ đọc xong. Gọi trước, rồi làm theo hướng dẫn sơ cứu."
+en = "Do not wait to finish reading. Call first, then follow the first aid steps."
+ja = "読み終わるのを待たず、先に電話してから応急手当の手順に従ってください。"
+
+[[t]]
+vi = "Gọi 115"
+en = "Call 115"
+ja = "115に電話"
+
+[[t]]
+vi = "Sơ cứu: {0}"
+en = "First aid: {0}"
+ja = "応急手当：{0}"
+
+[[t]]
+vi = "Gọi 115. Sơ cứu: {0}"
+en = "Call 115. First aid: {0}"
+ja = "115に電話。応急手当：{0}"
+
+[[t]]
+vi = "Chọn tình huống"
+en = "Choose a situation"
+ja = "状況を選ぶ"
+
+[[t]]
+vi = "Mục"
+en = "Sections"
+ja = "一覧"
+
+[[t]]
+vi = "Tất cả các mục"
+en = "All sections"
+ja = "すべての項目"
+
+[[t]]
+vi = "Các mục của QHealth: khẩn cấp, dinh dưỡng, thực phẩm, món ăn, bệnh, thuốc, độ tuổi và công cụ."
+en = "The sections of QHealth: emergencies, nutrition, foods, dishes, conditions, medicines, ages and tools."
+ja = "QHealthの項目：緊急時、栄養、食品、料理、病気、薬、年齢別、ツール。"
+
+[[t]]
+vi = "Đột quỵ"
+en = "Stroke"
+ja = "脳卒中"
+
+[[t]]
+vi = "Đau ngực"
+en = "Chest pain"
+ja = "胸の痛み"
+
+[[t]]
+vi = "Bất tỉnh, ngừng thở"
+en = "Unconscious or not breathing"
+ja = "意識がない、呼吸停止"
+
+[[t]]
+vi = "Hóc dị vật"
+en = "Choking"
+ja = "のどの詰まり"
+
+[[t]]
+vi = "Co giật"
+en = "Seizures"
+ja = "けいれん"
+
+[[t]]
+vi = "Phản vệ (dị ứng nặng)"
+en = "Anaphylaxis (severe allergy)"
+ja = "アナフィラキシー"
+
+[[t]]
+vi = "Bỏng"
+en = "Burns"
+ja = "やけど"
+
+[[t]]
+vi = "Ngộ độc"
+en = "Poisoning"
+ja = "中毒"
+
+[[t]]
+vi = "Chảy máu nhiều"
+en = "Heavy bleeding"
+ja = "大量出血"
+
+[[t]]
+vi = "Đuối nước"
+en = "Drowning"
+ja = "溺水"
