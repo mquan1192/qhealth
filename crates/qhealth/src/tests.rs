@@ -268,6 +268,27 @@ async fn theme_cookie_and_redirect() {
     assert!(body.contains("data-theme=\"dark\""));
 }
 
+/// Dark mode extensions and Chrome's Auto Dark Theme leave the page alone:
+/// the site has its own dark theme.
+#[tokio::test]
+async fn forced_dark_mode_is_locked_out() {
+    let f = fixture("darklock", false);
+    for (cookie, scheme) in [
+        ("", "light dark"),
+        ("qh_theme=light", "only light"),
+        ("qh_theme=dark", "only dark"),
+    ] {
+        let req = Request::get("/")
+            .header(header::COOKIE, cookie)
+            .body(Body::empty())
+            .unwrap();
+        let (_, _, body) = send(&f.app, req).await;
+        assert!(body.contains("<meta name=\"darkreader-lock\">"));
+        let meta = format!("<meta name=\"color-scheme\" content=\"{scheme}\">");
+        assert!(body.contains(&meta), "{cookie}: {meta}");
+    }
+}
+
 #[tokio::test]
 async fn vault_not_configured() {
     let f = fixture("novault", false);
