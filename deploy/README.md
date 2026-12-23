@@ -12,7 +12,7 @@ keeps the real files.
 | `/opt/health/releases/<tag>/` | an unpacked release archive | root, read-only |
 | `/opt/health/current` | symlink to the running release | root |
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
-| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc` | root, 0600 |
+| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc`; `QHEALTH_VAULT_PASSWORD=<text>`, the password asked for before the PIN on `/don-thuoc` | root, 0600 |
 | `/var/lib/health/vault.qhv` | the sealed prescription vault | health, 0600 |
 | `/var/lib/health/vault-guard.json` | failure counter, written by the server | health, 0600 |
 
@@ -23,7 +23,7 @@ only with both the PIN and the pepper.
 
 ```sh
 useradd --system --home-dir /var/lib/health --shell /usr/sbin/nologin health
-tag=v0.1.1
+tag=v0.1.2
 mkdir -p /opt/health/releases/$tag
 sha256sum -c SHA256SUMS                       # next to the downloaded archive
 gh attestation verify qhealth-x86_64-linux.tar.gz --repo mquan1192/qhealth   # optional
@@ -43,24 +43,33 @@ curl -fsS http://127.0.0.1:8095/healthz      # ok
 
 The vault file is read on every unlock, so replacing it needs no restart.
 
-## The password of the medicine pages
+## The two passwords
 
-`/thuoc` and its search results stay closed until a password is set, and ask
-for it afterwards. To set or change it, as root (the text is not shown and
-does not land in the shell history):
+- `QHEALTH_MEDICINE_PASSWORD`: `/thuoc` and its search results. Four pages stay
+  open without it: paracetamol, ibuprofen, aspirin and oresol.
+- `QHEALTH_VAULT_PASSWORD`: `/don-thuoc`, asked for before the PIN.
+
+A part stays closed until its password is set (the log says which one is
+missing). To set or change one, as root (the text is not shown and does not
+land in the shell history); put the name of the variable in the first line:
 
 ```sh
+name=QHEALTH_VAULT_PASSWORD   # or QHEALTH_MEDICINE_PASSWORD
 f=/etc/qhome/health.env
 [ -e "$f" ] || install -m 0600 -o root -g root /dev/null "$f"
 read -rsp 'Password: ' p; echo
-sed -i '/^QHEALTH_MEDICINE_PASSWORD=/d' "$f"
-printf 'QHEALTH_MEDICINE_PASSWORD=%s\n' "$p" >> "$f"; unset p
+sed -i "/^$name=/d" "$f"
+printf '%s=%s\n' "$name" "$p" >> "$f"; unset p
 systemctl restart qhealth
 ```
 
-Use letters and digits. A restart asks every visitor again. This is a light
-lock for passers-by, not a protection for private data: use another number
-than the PIN of the vault.
+Use letters and digits. A restart asks every visitor again. Wrong passwords
+are limited to 5 per address and 50 in all within 15 minutes, for each part;
+the address is `CF-Connecting-IP`, believed only from a proxy on this machine.
+Choose two different passwords, neither of them the PIN. The medicine password
+is a light lock for passers-by. The vault password keeps strangers away from
+the PIN form, so that they cannot lock the family out by guessing PINs; the
+prescriptions themselves are protected by the PIN and the pepper.
 
 ## Cloudflare Access
 
@@ -74,7 +83,7 @@ below it):
 
 They hold every route of the vault in `crates/qhealth/src/app.rs`: `GET
 /don-thuoc` (the only one that shows prescriptions), `POST
-/don-thuoc/mo-khoa`, `POST /don-thuoc/khoa`. No JSON endpoint returns vault
+/don-thuoc/mat-khau`, `POST /don-thuoc/mo-khoa`, `POST /don-thuoc/khoa`. No JSON endpoint returns vault
 data. Create the application before the host name goes public.
 
 ## Upgrade and roll back

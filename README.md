@@ -28,18 +28,19 @@
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
-| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu. |
+| 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
+| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
-| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, mở bằng mã PIN 6 số, tự khóa lại. |
+| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, hỏi mật khẩu rồi mã PIN 6 số, tự ẩn và khóa lại. |
 
 ## 🧠 Kỹ thuật nổi bật
 
 | Bài toán | Cách làm | Kết quả đo được | Mã nguồn |
 |---|---|---|---|
-| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 211/211 câu thử (Việt 100, Anh 58, Nhật 53) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
+| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 216/216 câu thử (Việt 105, Anh 58, Nhật 53) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
 | 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
 | 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
-| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 240 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
+| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 242 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
 | ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 18,8 KB (HTML, CSS, JS đã nén gzip); máy chủ trả trong 0,16 ms (p95) | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
 | 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
 
@@ -54,10 +55,10 @@ flowchart LR
 
 ## 🚦 Trạng thái
 
-| Mục | Hiện tại (đo ngày 22/12/2026) |
+| Mục | Hiện tại (đo ngày 23/12/2026) |
 |---|---|
-| Giai đoạn | Đã phát hành [0.1.0](https://github.com/mquan1192/qhealth/releases/tag/v0.1.0), chưa cài lên máy nhà. Phiên bản đang chạy ghi ở chân trang |
-| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, 7 kênh bác sĩ, 282 nguồn |
+| Giai đoạn | Đã phát hành [0.1.1](https://github.com/mquan1192/qhealth/releases/tag/v0.1.1), chưa cài lên máy nhà; bản 0.1.2 sẽ thay. Phiên bản đang chạy ghi ở chân trang |
+| Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 302 nguồn |
 | Chưa có | Dùng khi mất mạng |
 
 Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).
@@ -88,7 +89,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | Kiểm sống | `/healthz` trả `ok` |
 | Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
 | Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
-| Đặt, đổi mật khẩu mục thuốc | `QHEALTH_MEDICINE_PASSWORD` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
+| Đặt, đổi mật khẩu mục thuốc, đơn thuốc | `QHEALTH_MEDICINE_PASSWORD`, `QHEALTH_VAULT_PASSWORD` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
 | Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
 
 ## 📁 Cấu trúc
@@ -127,7 +128,8 @@ cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn 
 - Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
 - Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
-- Người cố tình nhập sai PIN nhiều lần có thể làm khu đơn thuốc bị khóa tạm thời.
+- Người đã biết mật khẩu đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
+- Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
 
 ## 📄 Giấy phép
 

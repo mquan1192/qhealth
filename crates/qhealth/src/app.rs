@@ -1,10 +1,11 @@
 //! Router, shared state and response helpers.
 
 use std::convert::Infallible;
+use std::net::{IpAddr, SocketAddr};
 use std::sync::Arc;
 
 use axum::Router;
-use axum::extract::{FromRequestParts, OriginalUri, Path, Query, Request, State};
+use axum::extract::{ConnectInfo, FromRequestParts, OriginalUri, Path, Query, Request, State};
 use axum::http::header::{CACHE_CONTROL, CONTENT_TYPE, COOKIE, LOCATION, SET_COOKIE};
 use axum::http::request::Parts;
 use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode};
@@ -33,7 +34,10 @@ pub struct AppState {
     pub cfg: Config,
     pub assets: Assets,
     pub vault: Option<VaultRuntime>,
+    /// The password of the medicine pages.
     pub gate: Gate,
+    /// The password in front of the vault, before its PIN.
+    pub vault_gate: Gate,
 }
 
 pub type Shared = Arc<AppState>;
@@ -44,6 +48,8 @@ pub struct Site {
     state: Shared,
     pub lang: Lang,
     pub headers: HeaderMap,
+    /// The visitor's address, only to slow down guessing.
+    pub client: Option<IpAddr>,
 }
 
 impl Site {
@@ -87,8 +93,29 @@ impl FromRequestParts<Shared> for Site {
             state: state.clone(),
             lang: Lang::of_path(uri.path()),
             headers: parts.headers.clone(),
+            client: client(
+                parts
+                    .extensions
+                    .get::<ConnectInfo<SocketAddr>>()
+                    .map(|c| c.0.ip()),
+                &parts.headers,
+            ),
         })
     }
+}
+
+/// The address of the visitor. The reverse proxy on this machine names it in
+/// `CF-Connecting-IP`; from anywhere else the header proves nothing.
+fn client(peer: Option<IpAddr>, headers: &HeaderMap) -> Option<IpAddr> {
+    let peer = peer?;
+    if !peer.to_canonical().is_loopback() {
+        return Some(peer);
+    }
+    headers
+        .get("cf-connecting-ip")
+        .and_then(|v| v.to_str().ok())
+        .and_then(|v| v.trim().parse().ok())
+        .or(Some(peer))
 }
 
 /// The pages, the same for every language.
@@ -101,11 +128,12 @@ fn site() -> Router<Shared> {
         .route("/mon-an", get(pages::dishes))
         .route("/mon-an/{slug}", get(pages::dish))
         .route("/benh", get(pages::conditions))
+        .route("/muc", get(pages::sections))
         .route("/theo-tuoi", get(pages::stages))
         .route("/theo-tuoi/{slug}", get(pages::stage))
         .route("/thuoc", get(pages::medicines))
         .route("/thuoc/{slug}", get(pages::medicine))
-        .route("/thuoc/mo-khoa", post(gate::unlock))
+        .route("/thuoc/mo-khoa", post(gate::unlock_medicines))
         .route("/thuc-pham-chuc-nang", get(pages::supplements))
         .route("/thuc-pham-chuc-nang/{slug}", get(pages::supplement))
         .route("/bac-si", get(pages::videos))
@@ -116,6 +144,7 @@ fn site() -> Router<Shared> {
         .route("/tim-kiem", get(pages::search))
         .route("/api/goi-y", get(pages::suggest))
         .route("/don-thuoc", get(vault_web::show))
+        .route("/don-thuoc/mat-khau", post(gate::unlock_vault))
         .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
         .route("/don-thuoc/khoa", post(vault_web::lock))
 }
@@ -271,5 +300,22 @@ pub fn html(
             )
                 .into_response()
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_the_proxy_names_the_visitor() {
+        let mut h = HeaderMap::new();
+        h.insert("cf-connecting-ip", "203.0.113.7".parse().unwrap());
+        let ip = |s: &str| Some(s.parse::<IpAddr>().unwrap());
+        assert_eq!(client(ip("127.0.0.1"), &h), ip("203.0.113.7"));
+        assert_eq!(client(ip("::1"), &h), ip("203.0.113.7"));
+        assert_eq!(client(ip("192.0.2.5"), &h), ip("192.0.2.5"));
+        assert_eq!(client(ip("127.0.0.1"), &HeaderMap::new()), ip("127.0.0.1"));
+        assert_eq!(client(None, &h), None);
     }
 }

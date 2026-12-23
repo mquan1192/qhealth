@@ -657,7 +657,8 @@ pub struct GuideMeta {
     /// Other words people search for, for search only.
     #[serde(default)]
     pub keywords: String,
-    /// Where it is listed (`bo-y-te`, `benh`, `gioi-thieu`).
+    /// Where it is listed (`bo-y-te`, `benh`, `hoi-dap`, `khan-cap`,
+    /// `gioi-thieu`).
     pub section: String,
     #[serde(default)]
     pub order: u32,

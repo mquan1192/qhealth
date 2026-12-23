@@ -1,6 +1,6 @@
 # qhealth status
-Updated: 2026-12-22 by Opus 5.6
-Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the operator installs it.
+Updated: 2026-12-23 by Opus 5.6
+Phase: v0.1.1 released 2026-12-22 (commit 0bf7ed5), its installation held by the owner. Next: v0.1.2, which replaces it, then the operator installs it.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -8,6 +8,7 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 - 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
 - 2026-12-22: approved the content plan from the search-demand survey: dishes with calories, then diet by condition, dengue and hand-foot-mouth, HPV; later flu and measles, weight loss, everyday questions, myth checks.
 - 2026-12-22: the site is public; the medicine section asks for a password for now (light lock, the owner enters it on the server); `/don-thuoc` stays behind Cloudflare Access; tag v0.1.1 and deploy through QHome-Network.
+- 2026-12-23: approved round 1 of the audit of v0.1.1 (T-026) before the first installation; `/don-thuoc` asks for a password first, the same way as QStock.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -32,14 +33,17 @@ Phase: v0.1.0 released 2026-12-22 (commit 4f779b3). Next: v0.1.1, then the opera
 | T-018 | English and Japanese: interface, all content, search (translated by Claude, not reviewed by a medical translator) | T2 | Opus 5.6 | content/i18n/, i18n.rs, words.rs, web/ | done (PR #2) |
 | T-019 | 30 Vietnamese dishes with estimated energy, protein and salt, computed from ingredients (21 foods added from SR28); page `/mon-an` | T2 | Opus 5.6 | content/dishes/, content/foods/, pages.rs | done (PR #4) |
 | T-020 | Condition pages at `/benh`: diabetes, hypertension, blood lipids, fatty liver, gout, dengue, hand-foot-mouth, HPV; fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P1-conditions.md | done (PR #4) |
-| T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | in PR |
+| T-021 | Flu, measles and safe weight loss at `/benh`; everyday questions and health claims (section `hoi-dap`); fact-check in a fresh context | T2 | Opus 5.6 | content/guides/, content/sources/conditions.toml, docs/reviews/P2-questions.md | done (PR #6) |
 | T-022 | Version of the build in the footer of every page (from the workspace `Cargo.toml`), in three languages; version 0.1.1 | T3 | Opus 5.6 | pages.rs, base.html, ui.toml | VERIFIED: fmt, clippy, 76 tests, check, footer in a browser at 390 and 1440 px, light and dark |
-| T-023 | Favicon from the new QHealth logo (gold magnifier Q, green cross, deep blue tile), with the script that draws the whole set | T3 | Opus 5.6 | tools/logo/, web/static/favicon.svg | in PR; VERIFIED: clippy, tests, check, favicon served by the running site and viewed at 16 and 32 px |
-| T-024 | Password in front of the medicine pages, search results and suggestions, in three languages; HSTS; vault paths for Cloudflare Access | T2 | Opus 5.6 | gate.rs, medicine_locked.html, pages.rs, deploy/README.md | in PR; VERIFIED: fmt, clippy, tests, check, browser at 390 and 1440 px, light and dark |
+| T-023 | Favicon from the new QHealth logo (gold magnifier Q, green cross, deep blue tile), with the script that draws the whole set | T3 | Opus 5.6 | tools/logo/, web/static/favicon.svg | done (PR #8); VERIFIED: clippy, tests, check, favicon served by the running site and viewed at 16 and 32 px |
+| T-024 | Password in front of the medicine pages, search results and suggestions, in three languages; HSTS; vault paths for Cloudflare Access | T2 | Opus 5.6 | gate.rs, medicine_locked.html, pages.rs, deploy/README.md | done (PR #9); VERIFIED: fmt, clippy, tests, check, browser at 390 and 1440 px, light and dark |
+| T-026 | Round 1 of the audit with Q Kit 4.0: emergency page and 115 card in search; four medicine pages open; password before the vault's PIN; prescriptions hide themselves; blood pressure goals of 2010 and 2019 side by side; `/muc` in the tab bar; version 0.1.2 | T2 | Opus 5.6 | emergency.rs, gate.rs, vault_web.rs, pages.rs, content/guides/khan-cap.md, web/, docs/reviews/P3-emergency.md | done in the PR; VERIFIED: fmt, clippy, tests, check, browser at 320, 390, 1024 and 1440 px in three languages, light and dark. Not read by a medical professional |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |
+| 2026-12-23 | No dose of aspirin on the emergency page: ask the 115 operator | Site rule "no dosage"; aspirin is dangerous in a bleeding stroke | Edit khan-cap.md |
 | 2026-12-19 | Rust Axum + Askama SSR, plain CSS/JS, no framework | Content site; fastest on phones; same stack as qdash (03-ARCHITECTURE) | Add islands later |
 | 2026-12-19 | Vault: Argon2id + server pepper + XChaCha20-Poly1305; persistent global guard; in-memory sessions | 6-digit PIN needs both online and offline protection (04-VAULT) | Raise KDF params in the file header |
 | 2026-12-19 | No dosage on public medicine pages | RQ-02 § 4.2; safety | — |

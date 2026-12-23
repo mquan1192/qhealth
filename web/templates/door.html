@@ -3,20 +3,24 @@
 <section class="vault">
   <div class="vault-card">
     <svg class="vault-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
-    <h1>{{ page.t("Tra cứu thuốc") }}</h1>
+    <h1>{{ page.t(door.heading) }}</h1>
     {% if configured %}
-    <p class="muted">{{ page.t("Mục này tạm khoá. Nhập mật khẩu để xem.") }}</p>
+    <p class="muted">{{ page.t(door.ask) }}</p>
     {% if !message.is_empty() %}<p class="callout error" role="alert">{{ message }}</p>{% endif %}
-    <form method="post" action="{{ page.lang.base() }}/thuoc/mo-khoa" class="pin-form word-form">
+    <form method="post" action="{{ page.lang.base() }}{{ door.action }}" class="pin-form word-form">
       <label for="mk">{{ page.t("Mật khẩu") }}</label>
-      <input id="mk" name="mat_khau" type="password" autocomplete="current-password" maxlength="100" required autofocus>
+      <input id="mk" name="mat_khau" type="password" autocomplete="current-password" maxlength="128" required autofocus>
       <input type="hidden" name="ve" value="{{ back }}">
       <button type="submit">{{ page.t("Mở khoá") }}</button>
     </form>
     {% else %}
-    <p class="muted">{{ page.t("Mục này đang khoá.") }}</p>
+    <p class="muted">{{ page.t(door.closed) }}</p>
     {% endif %}
+    {% if !open.is_empty() %}
+    <p class="fine">{{ page.t("Xem được ngay, không cần mật khẩu:") }}</p>
+    <ul class="topics">{% for m in open %}<li><a href="{{ page.lang.base() }}/thuoc/{{ m.slug }}">{{ m.name }}</a></li>{% endfor %}</ul>
     <p class="fine">{{ page.h("Cần thông tin về thuốc ngay? Hỏi bác sĩ, dược sĩ hoặc đọc tờ hướng dẫn trong hộp thuốc. Khẩn cấp: gọi <strong>115</strong>.")|safe }}</p>
+    {% endif %}
   </div>
 </section>
 {% endblock %}
