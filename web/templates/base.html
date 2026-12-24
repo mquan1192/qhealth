@@ -31,14 +31,11 @@
       <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
     </form>
     <nav class="langs" aria-label="{{ page.t("Ngôn ngữ") }}">{% for l in page.langs() %}<a href="{{ l.href }}" lang="{{ l.code }}" hreflang="{{ l.code }}" title="{{ l.name }}"{% if l.current %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="sr">{{ l.name }}</span></a>{% endfor %}</nav>
-    <form class="theme" action="/giao-dien" method="get" data-theme-switch>
+    <form class="theme" action="/giao-dien" method="get" role="group" aria-label="{{ page.t("Giao diện") }}" data-choice="{{ page.choice }}" data-theme-switch>
       <input type="hidden" name="ve" value="{{ page.here() }}">
-      <button class="theme-switch" name="chon" value="{% if page.theme == "dark" %}light{% else %}dark{% endif %}" role="switch" aria-checked="{{ page.theme == "dark" }}" aria-label="{{ page.t("Giao diện tối") }}" title="{{ page.t("Sáng ban ngày, tối ban đêm, tự đổi theo mặt trời. Gạt để đổi ngay.") }}">
-        <span class="theme-track" aria-hidden="true">
-          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
-          <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-        </span>
-      </button>
+      <button name="chon" value="auto" aria-pressed="{{ page.choice == "auto" }}" aria-label="{{ page.t("Tự động theo mặt trời") }}" title="{{ page.t("Tự động theo mặt trời") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 1.2v1.6M12 21.2v1.6M1.2 12h1.6M21.2 12h1.6M4.4 4.4l1.1 1.1M18.5 18.5l1.1 1.1M4.4 19.6l1.1-1.1M18.5 5.5l1.1-1.1"/><path class="a" d="m9.2 15.4 2.8-7 2.8 7M10.2 13.1h3.6"/></svg></button>
+      <button name="chon" value="light" aria-pressed="{{ page.choice == "light" }}" aria-label="{{ page.t("Sáng") }}" title="{{ page.t("Sáng") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>
+      <button name="chon" value="dark" aria-pressed="{{ page.choice == "dark" }}" aria-label="{{ page.t("Tối") }}" title="{{ page.t("Tối") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
     </form>
   </div>
   <nav class="nav" aria-label="{{ page.t("Mục chính") }}">

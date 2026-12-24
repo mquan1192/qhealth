@@ -32,7 +32,7 @@
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, hỏi mật khẩu rồi mã PIN 6 số, tự ẩn và khóa lại. |
-| 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Gạt công tắc để đổi ngay. |
+| 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
 
 ## 🧠 Kỹ thuật nổi bật
@@ -59,7 +59,7 @@ flowchart LR
 
 | Mục | Hiện tại (ngày 24/12/2026) |
 |---|---|
-| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.2](https://github.com/mquan1192/qhealth/releases/tag/v0.1.2) (cài 23/12/2026); bản kế tiếp là 0.1.4. Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.4](https://github.com/mquan1192/qhealth/releases/tag/v0.1.4) (cài 24/12/2026); bản kế tiếp là 0.1.5. Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 302 nguồn |
 | Chưa có | Dùng khi mất mạng |
 

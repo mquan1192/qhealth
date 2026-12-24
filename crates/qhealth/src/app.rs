@@ -64,12 +64,18 @@ impl Site {
         }
     }
 
-    /// The theme of this page, and today's sun for the script that changes it
-    /// while the page stays open.
-    pub fn theme(&self) -> (&'static str, Sun) {
+    /// The place of the switch, the theme it gives now, and today's sun for the
+    /// script that changes the theme while the page stays open.
+    pub fn theme(&self) -> (&'static str, &'static str, Sun) {
         let now = sun::now();
         let sun = Sun::on(now);
-        (theme_of(&self.headers, sun, now), sun)
+        let choice = choice_of(&self.headers);
+        let theme = if choice == "auto" {
+            sun.theme(now)
+        } else {
+            choice
+        };
+        (choice, theme, sun)
     }
 
     pub fn shared(&self) -> Shared {
@@ -222,17 +228,16 @@ pub struct ThemeQuery {
     ve: String,
 }
 
-/// `/giao-dien?chon=light|dark&ve=/path`: the switch, without JavaScript
-/// (`app.js` sets the same cookie). The choice lasts until the next sunrise or
-/// sunset; choosing what the sun already gives forgets it.
+/// `/giao-dien?chon=auto|light|dark&ve=/path`: the switch, without JavaScript
+/// (`app.js` sets the same cookie). Light and dark stay until the visitor
+/// changes them; auto forgets the choice, and the theme follows the sun.
 async fn theme(Query(q): Query<ThemeQuery>) -> Response {
     let back = if is_local_path(&q.ve) {
         q.ve.as_str()
     } else {
         "/"
     };
-    let now = sun::now();
-    let cookie = theme_cookie(&q.chon, Sun::on(now), now);
+    let cookie = theme_cookie(&q.chon);
     let mut res = StatusCode::SEE_OTHER.into_response();
     if let (Ok(c), Ok(l)) = (HeaderValue::from_str(&cookie), HeaderValue::from_str(back)) {
         res.headers_mut().insert(SET_COOKIE, c);
@@ -241,9 +246,9 @@ async fn theme(Query(q): Query<ThemeQuery>) -> Response {
     res
 }
 
-fn theme_cookie(choice: &str, sun: Sun, now: i64) -> String {
+fn theme_cookie(choice: &str) -> String {
     let (value, age) = match choice {
-        "light" | "dark" if choice != sun.theme(now) => (choice, sun.until_change(now)),
+        "light" | "dark" => (choice, 31_536_000),
         _ => ("", 0),
     };
     format!("{THEME_COOKIE}={value}; Path=/; Max-Age={age}; SameSite=Lax")
@@ -272,16 +277,16 @@ pub fn cookie<'a>(headers: &'a HeaderMap, name: &str) -> Option<&'a str> {
         .map(|(_, v)| v)
 }
 
-/// Not `qh_theme`: that one, up to 0.1.2, kept a choice for a year and would
-/// stop the page from following the sun.
+/// Not `qh_theme`: that one, up to 0.1.2, came from a button without "auto",
+/// and would keep old visitors from following the sun.
 const THEME_COOKIE: &str = "qh_giao_dien";
 
-/// The theme the visitor chose, otherwise the one of the sun.
-fn theme_of(headers: &HeaderMap, sun: Sun, now: i64) -> &'static str {
+/// The place of the switch: `light`, `dark`, or `auto` to follow the sun.
+fn choice_of(headers: &HeaderMap) -> &'static str {
     match cookie(headers, THEME_COOKIE) {
         Some("light") => "light",
         Some("dark") => "dark",
-        _ => sun.theme(now),
+        _ => "auto",
     }
 }
 
@@ -320,29 +325,22 @@ mod tests {
     use super::*;
 
     #[test]
-    fn a_choice_lasts_until_the_sun_changes() {
-        let day = 1_797_786_000; // 2026-12-21 00:00 in Vietnam
-        let sun = Sun::on(day);
-        let noon = day + 12 * 3600;
-        let left = sun.set * 60 - 12 * 3600;
-        let is = |choice, now, value: &str, age| {
+    fn a_choice_stays_until_auto() {
+        let is = |choice, value: &str, age| {
             let want = format!("qh_giao_dien={value}; Path=/; Max-Age={age}; SameSite=Lax");
-            assert_eq!(theme_cookie(choice, sun, now), want);
+            assert_eq!(theme_cookie(choice), want);
         };
-        is("dark", noon, "dark", left);
-        is("light", noon, "", 0);
-        is("light", day, "light", sun.rise * 60);
-        is("dark", day, "", 0);
-        is("auto", noon, "", 0);
-        is("dark; Domain=x", noon, "", 0);
+        is("dark", "dark", 31_536_000);
+        is("light", "light", 31_536_000);
+        is("auto", "", 0);
+        is("dark; Domain=x", "", 0);
 
         let mut h = HeaderMap::new();
-        assert_eq!(theme_of(&h, sun, noon), "light");
-        assert_eq!(theme_of(&h, sun, day), "dark");
+        assert_eq!(choice_of(&h), "auto");
         h.insert(COOKIE, HeaderValue::from_static("qh_theme=dark"));
-        assert_eq!(theme_of(&h, sun, noon), "light", "the old cookie");
+        assert_eq!(choice_of(&h), "auto", "the old cookie");
         h.insert(COOKIE, HeaderValue::from_static("qh_giao_dien=dark"));
-        assert_eq!(theme_of(&h, sun, noon), "dark");
+        assert_eq!(choice_of(&h), "dark");
     }
 
     #[test]

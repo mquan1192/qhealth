@@ -89,37 +89,37 @@ function setupSearch(form) {
 }
 
 // ---------------------------------------------------------------- theme
-// Light by day, dark by night. The server sends the right theme and today's
-// sunrise and sunset (data-sun: minutes of the day in Vietnam, sun.rs); this
-// changes it on time while the page stays open. The switch wins until the next
-// sunrise or sunset: that is how long its cookie lives.
+// Three places: auto, light, dark. On auto the page is light by day and dark by
+// night: the server sends the right theme and today's sunrise and sunset
+// (data-sun: minutes of the day in Vietnam, sun.rs), and this changes it on
+// time while the page stays open. Light and dark stay until changed.
 function setupTheme(form) {
   const root = document.documentElement;
-  const button = form.querySelector("button");
   const [rise, set] = root.dataset.sun.split(",").map((m) => Number(m) * 60);
   const DAY = 86400;
   const clock = () => (Date.now() / 1000 + 7 * 3600) % DAY;
   const bySun = () => { const t = clock(); return t >= rise && t < set ? "light" : "dark"; };
   const untilChange = () => { const t = clock(); return Math.ceil([rise, set, rise + DAY].find((at) => at > t) - t); };
-  const chosen = () => document.cookie.match(/(?:^|; )qh_giao_dien=(light|dark)(?:;|$)/)?.[1];
+  const saved = () => document.cookie.match(/(?:^|; )qh_giao_dien=(light|dark)(?:;|$)/)?.[1] ?? "auto";
   let timer = 0;
-  const show = (theme) => {
+  const show = (choice) => {
+    const theme = choice === "auto" ? bySun() : choice;
     root.dataset.theme = theme;
     // Same values as `color_scheme` in crates/qhealth/src/pages.rs.
     document.querySelector('meta[name="color-scheme"]').content = `only ${theme}`;
-    button.setAttribute("aria-checked", String(theme === "dark"));
-    button.value = theme === "dark" ? "light" : "dark";
-    // One second late, so that the cookie of a choice is gone.
+    form.dataset.choice = choice;
+    form.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.value === choice)));
     clearTimeout(timer);
-    timer = setTimeout(refresh, (untilChange() + 1) * 1000);
+    if (choice === "auto") timer = setTimeout(refresh, untilChange() * 1000);
   };
-  const refresh = () => show(chosen() ?? bySun());
+  const refresh = () => show(saved());
   form.addEventListener("submit", (ev) => {
+    const choice = ev.submitter?.value;
+    if (!choice) return;
     ev.preventDefault();
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
-    const [value, age] = next === bySun() ? ["", 0] : [next, untilChange()];
+    const [value, age] = choice === "auto" ? ["", 0] : [choice, 31536000];
     document.cookie = `qh_giao_dien=${value}; Path=/; Max-Age=${age}; SameSite=Lax`;
-    show(next);
+    show(choice);
   });
   // A timer sleeps with the device; another tab may have used the switch.
   document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });

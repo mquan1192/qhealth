@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-23 by Opus 5.6
-Phase: v0.1.2 runs at the owner's home since 2026-12-23. Next: v0.1.4 (theme by the sun, layout by screen size), approved for the deploy queue; 0.1.3 was never tagged.
+Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme switch with three places); 0.1.3 was never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -42,6 +42,7 @@ Phase: v0.1.2 runs at the owner's home since 2026-12-23. Next: v0.1.4 (theme by 
 | T-026 | Round 1 of the audit with Q Kit 4.0: emergency page and 115 card in search; four medicine pages open; password before the vault's PIN; prescriptions hide themselves; blood pressure goals of 2010 and 2019 side by side; `/muc` in the tab bar; version 0.1.2 | T2 | Opus 5.6 | emergency.rs, gate.rs, vault_web.rs, pages.rs, content/guides/khan-cap.md, web/, docs/reviews/P3-emergency.md | done in the PR; VERIFIED: fmt, clippy, tests, check, browser at 320, 390, 1024 and 1440 px in three languages, light and dark. Not read by a medical professional |
 | T-027 | Theme follows sunrise and sunset in Ho Chi Minh City (same rule as the owner's other site); sun and moon switch instead of one button; a choice lasts until the next sunrise or sunset; version 0.1.3 | T3 | Opus 5.6 | sun.rs, app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, the change at sunset on an open page, keyboard, no JavaScript |
 | T-028 | Layout by screen size: a rail (parts of the page, sources, pages of the same group) beside every article from 1200 px, two rails from 1600 px, food and dish tables in 2, 3 and 4 columns, content up to 1600 px on 1920 and 1920 px on 2560; thinner margins on phones; line height 1.7 for Vietnamese text, 1.65 for English and Japanese, 1.5 for tables, cards and buttons; version 0.1.4 | T2 | Opus 5.6 | rail.rs, pages.rs, app.css, web/templates/ | done in the PR; VERIFIED: fmt, clippy, tests, check; 227 pages at 9 widths from 320 to 2560 px (all in Vietnamese, a sample in English and Japanese) without sideways scrolling. UNKNOWN: Safari, Firefox, real devices |
+| T-029 | Theme switch with three places: auto by the sun, light, dark; light and dark stay until changed; version 0.1.5 | T3 | Opus 5.6 | app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, keyboard, no JavaScript |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
@@ -66,3 +67,4 @@ Phase: v0.1.2 runs at the owner's home since 2026-12-23. Next: v0.1.4 (theme by 
 | 2026-12-22 | "Đậu phụ xốt cà chua" is spelled with "xốt"; "sốt" is kept for fever | A search for fever found the tofu dish | Rename in dishes.toml |
 | 2026-12-22 | In Japanese, two whole katakana words side by side do not count as one more word | "バインミー カロリー" found nothing | `word` in search.rs |
 | 2026-12-24 | The theme follows the sun in Ho Chi Minh City, not the device; the switch is an exception until the next sunrise or sunset. Cookie `qh_giao_dien` replaces `qh_theme`, whose year-long choices would block it | Owner request | `theme_of` and `theme_cookie` in app.rs |
+| 2026-12-24 | The theme switch has three places (auto, light, dark), and light or dark stays until changed; replaces the exception until the next sunrise or sunset | Owner request | `theme_cookie` and `choice_of` in app.rs |
