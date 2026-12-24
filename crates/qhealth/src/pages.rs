@@ -11,6 +11,7 @@ use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::gate;
+use crate::rail::{Near, with_toc};
 use crate::sun::Sun;
 use qhealth_content::emergency::{self, Topic};
 
@@ -37,6 +38,8 @@ pub struct Chrome<'a> {
     pub icon: &'a str,
     pub noindex: bool,
     pub q: String,
+    /// Pages of the same group, for the rail.
+    pub near: Vec<Near>,
 }
 
 /// One entry of the language switch.
@@ -233,7 +236,34 @@ pub fn chrome<'a>(
         icon: s.assets.url("static/favicon.svg"),
         noindex: false,
         q: String::new(),
+        near: Vec::new(),
     }
+}
+
+impl Chrome<'_> {
+    /// Sets the pages of the same group: (slug, label) under `dir`.
+    fn set_near<'x>(&mut self, dir: &str, items: impl Iterator<Item = (&'x str, &'x str)>) {
+        self.near = items
+            .map(|(slug, label)| {
+                let href = format!("{dir}/{slug}");
+                Near {
+                    current: href == self.path,
+                    label: label.to_owned(),
+                    href,
+                }
+            })
+            .collect();
+        // Alone in its group: nothing to offer.
+        if self.near.iter().all(|n| n.current) {
+            self.near.clear();
+        }
+    }
+}
+
+/// Renders a page that has a rail.
+fn with_rail(s: &Site, page: impl Template) -> Result<String, askama::Error> {
+    page.render()
+        .map(|body| with_toc(body, s.lib().t("Trong trang này")))
 }
 
 // ---------------------------------------------------------------- home
@@ -367,12 +397,20 @@ pub async fn nutrient(s: Site, Path(slug): Path<String>) -> Response {
         .into_iter()
         .map(|(f, v)| (f, format!("{} {}", s.lang.num(v), n.unit)))
         .collect();
-    let page = chrome(
+    let mut page = chrome(
         &s,
         n.name.clone(),
         n.summary.clone(),
         "dinh-duong",
         format!("/dinh-duong/{}", n.slug),
+    );
+    page.set_near(
+        "/dinh-duong",
+        s.lib()
+            .nutrients
+            .iter()
+            .filter(|o| o.group == n.group)
+            .map(|o| (o.slug.as_str(), o.name.as_str())),
     );
     let p = NutrientPage {
         page,
@@ -383,7 +421,7 @@ pub async fn nutrient(s: Site, Path(slug): Path<String>) -> Response {
         refs: s.lib().sources_of(&n.refs),
         lib: s.lib(),
     };
-    html(StatusCode::OK, p.render(), PAGE_CACHE)
+    html(StatusCode::OK, with_rail(&s, p), PAGE_CACHE)
 }
 
 // ---------------------------------------------------------------- foods
@@ -544,24 +582,34 @@ pub async fn food(s: Site, Path(slug): Path<String>) -> Response {
     } else {
         f.summary.clone()
     };
-    let page = chrome(
+    let mut page = chrome(
         &s,
         f.name.clone(),
         summary,
         "thuc-pham",
         format!("/thuc-pham/{}", f.slug),
     );
+    page.set_near(
+        "/thuc-pham",
+        s.lib()
+            .foods
+            .iter()
+            .filter(|o| o.group == f.group)
+            .map(|o| (o.slug.as_str(), o.name.as_str())),
+    );
     html(
         StatusCode::OK,
-        FoodPage {
-            page,
-            f,
-            dishes: s.lib().dishes_with(&f.slug).collect(),
-            group: f.group.label(),
-            rows,
-            refs: s.lib().sources_of(&f.refs),
-        }
-        .render(),
+        with_rail(
+            &s,
+            FoodPage {
+                page,
+                f,
+                dishes: s.lib().dishes_with(&f.slug).collect(),
+                group: f.group.label(),
+                rows,
+                refs: s.lib().sources_of(&f.refs),
+            },
+        ),
         PAGE_CACHE,
     )
 }
@@ -702,20 +750,30 @@ pub async fn dish(s: Site, Path(slug): Path<String>) -> Response {
             &facts.salt,
         ],
     );
-    let page = chrome(&s, title, about, "thuc-pham", format!("/mon-an/{}", d.slug));
+    let mut page = chrome(&s, title, about, "thuc-pham", format!("/mon-an/{}", d.slug));
+    page.set_near(
+        "/mon-an",
+        s.lib()
+            .dishes
+            .iter()
+            .filter(|o| o.group == d.group)
+            .map(|o| (o.slug.as_str(), o.name.as_str())),
+    );
     html(
         StatusCode::OK,
-        DishPage {
-            page,
-            d,
-            group: d.group.label(),
-            top_energy: top("nang-luong"),
-            top_salt: (lib.dish_facts(d).salt >= 0.5).then(|| top("natri")),
-            facts,
-            rows,
-            refs: lib.sources_of(&d.refs),
-        }
-        .render(),
+        with_rail(
+            &s,
+            DishPage {
+                page,
+                d,
+                group: d.group.label(),
+                top_energy: top("nang-luong"),
+                top_salt: (lib.dish_facts(d).salt >= 0.5).then(|| top("natri")),
+                facts,
+                rows,
+                refs: lib.sources_of(&d.refs),
+            },
+        ),
         PAGE_CACHE,
     )
 }
@@ -755,6 +813,8 @@ struct StagePage<'a> {
     st: &'a Stage,
     prev: Option<&'a Stage>,
     next: Option<&'a Stage>,
+    /// Empty: each action names its own sources.
+    refs: Vec<&'a Source>,
     lib: &'a Library,
 }
 
@@ -770,21 +830,26 @@ pub async fn stage(s: Site, Path(slug): Path<String>) -> Response {
         return missing(&s);
     };
     let st = &list[pos];
-    let page = chrome(
+    let mut page = chrome(
         &s,
         format!("{} ({})", st.name, st.ages),
         st.summary.clone(),
         "theo-tuoi",
         format!("/theo-tuoi/{}", st.slug),
     );
+    page.set_near(
+        "/theo-tuoi",
+        list.iter().map(|o| (o.slug.as_str(), o.ages.as_str())),
+    );
     let p = StagePage {
         page,
         st,
         prev: pos.checked_sub(1).and_then(|i| list.get(i)),
         next: list.get(pos + 1),
+        refs: Vec::new(),
         lib: s.lib(),
     };
-    html(StatusCode::OK, p.render(), PAGE_CACHE)
+    html(StatusCode::OK, with_rail(&s, p), PAGE_CACHE)
 }
 
 // ---------------------------------------------------------------- medicines
@@ -845,15 +910,30 @@ pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
     let Some(m) = s.lib().medicine(&slug) else {
         return missing(&s);
     };
-    let page = chrome(
+    let mut page = chrome(
         &s,
         m.name.clone(),
         m.summary.clone(),
         "thuoc",
         format!("/thuoc/{}", m.slug),
     );
+    // An open page is the same for everyone, so it names only open medicines.
+    page.set_near(
+        "/thuoc",
+        s.lib()
+            .medicines
+            .iter()
+            .filter(|o| {
+                if free {
+                    gate::OPEN_MEDICINES.contains(&o.slug.as_str())
+                } else {
+                    o.group == m.group
+                }
+            })
+            .map(|o| (o.slug.as_str(), o.name.as_str())),
+    );
     let refs = s.lib().sources_of(&m.refs);
-    let body = MedicinePage { page, m, refs }.render();
+    let body = with_rail(&s, MedicinePage { page, m, refs });
     if free {
         return html(StatusCode::OK, body, PAGE_CACHE);
     }
@@ -903,22 +983,31 @@ pub async fn supplement(s: Site, Path(slug): Path<String>) -> Response {
     let Some(sp) = s.lib().supplement(&slug) else {
         return missing(&s);
     };
-    let page = chrome(
+    let mut page = chrome(
         &s,
         sp.name.clone(),
         sp.summary.clone(),
         "tpcn",
         format!("/thuc-pham-chuc-nang/{}", sp.slug),
     );
+    page.set_near(
+        "/thuc-pham-chuc-nang",
+        s.lib()
+            .supplements
+            .iter()
+            .map(|o| (o.slug.as_str(), o.name.as_str())),
+    );
     html(
         StatusCode::OK,
-        SupplementPage {
-            page,
-            sp,
-            nutrient: s.lib().nutrient(&sp.nutrient),
-            refs: s.lib().sources_of(&sp.refs),
-        }
-        .render(),
+        with_rail(
+            &s,
+            SupplementPage {
+                page,
+                sp,
+                nutrient: s.lib().nutrient(&sp.nutrient),
+                refs: s.lib().sources_of(&sp.refs),
+            },
+        ),
         PAGE_CACHE,
     )
 }
@@ -1052,26 +1141,36 @@ pub async fn guide(s: Site, Path(slug): Path<String>) -> Response {
         "khan-cap" => "khan-cap",
         _ => "",
     };
-    let page = chrome(
+    let mut page = chrome(
         &s,
         g.meta.title.clone(),
         g.meta.summary.clone(),
         nav,
         format!("/huong-dan/{}", g.meta.slug),
     );
+    page.set_near(
+        "/huong-dan",
+        s.lib()
+            .guides
+            .iter()
+            .filter(|o| o.meta.section == g.meta.section)
+            .map(|o| (o.meta.slug.as_str(), o.meta.title.as_str())),
+    );
     html(
         StatusCode::OK,
-        GuidePage {
-            page,
-            g,
-            topics: if nav == "khan-cap" {
-                &emergency::TOPICS
-            } else {
-                &[]
+        with_rail(
+            &s,
+            GuidePage {
+                page,
+                g,
+                topics: if nav == "khan-cap" {
+                    &emergency::TOPICS
+                } else {
+                    &[]
+                },
+                refs: s.lib().sources_of(&g.meta.refs),
             },
-            refs: s.lib().sources_of(&g.meta.refs),
-        }
-        .render(),
+        ),
         PAGE_CACHE,
     )
 }

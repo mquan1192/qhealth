@@ -6,7 +6,7 @@
   <p class="lead">{{ page.description }}</p>
 </header>
 {% for g in groups %}
-<section class="block" aria-labelledby="g-{{ g.key }}">
+<section class="block by-group" aria-labelledby="g-{{ g.key }}">
   <h2 id="g-{{ g.key }}">{{ page.t(g.label) }}</h2>
   <ul class="cards">
   {% for n in g.items %}
