@@ -6,6 +6,7 @@
   <p class="lead">{{ page.description }}</p>
 </header>
 <p class="muted">{{ page.t("Số liệu là ước tính của QHealth, tính từ khối lượng nguyên liệu giả định của một phần. Quán khác nhau, tô to nhỏ khác nhau, nên con số thật có thể chênh nhiều.") }} {{ page.t("Muối tính cả nước chấm và nước dùng, như khi ăn hết.") }}</p>
+<div class="cols">
 {% for g in groups %}
 <section class="block" aria-labelledby="dg-{{ loop.index }}">
   <h2 id="dg-{{ loop.index }}">{{ page.t(g.label) }}</h2>
@@ -17,4 +18,5 @@
   </div>
 </section>
 {% endfor %}
+</div>
 {% endblock %}

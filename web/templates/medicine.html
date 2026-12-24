@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuoc">{{ page.t("Thuốc") }}</a> › <span>{{ m.group }}</span></nav>
+<div class="doc">
 <article class="article">
 <header class="page-head t-med">
   <p class="eyebrow">{{ m.group }}{% if page.translated() && m.name_en != m.name %} · <span lang="vi">{{ m.name_en }}</span>{% endif %}</p>
@@ -12,10 +13,13 @@
 {% if !m.avoid.is_empty() %}<section class="panel panel-warn"><h2>{{ page.t("Không dùng hoặc hỏi bác sĩ trước") }}</h2><ul>{% for r in m.avoid %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
 {% if !m.warnings.is_empty() %}<section class="block"><h2>{{ page.t("Lưu ý an toàn") }}</h2><ul class="warns">{% for r in m.warnings %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
 <p class="callout warn">{{ page.h("<strong>Khẩn cấp</strong> (khó thở, sưng môi, lưỡi, uống quá liều, trẻ uống nhầm thuốc): gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất ngay.")|safe }}</p>
+<div class="duo even">
 {% if !m.uses.is_empty() %}<section class="block"><h2>{{ page.t("Dùng khi") }}</h2><ul>{% for r in m.uses %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
 {% if !m.interactions.is_empty() %}<section class="block"><h2>{{ page.t("Tương tác cần biết") }}</h2><ul>{% for r in m.interactions %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
+</div>
 <p class="callout">{{ page.h("Liều dùng: theo chỉ định của bác sĩ, dược sĩ và tờ hướng dẫn trong hộp thuốc. Tra cứu tờ hướng dẫn đã được duyệt trên <a href='https://dichvucong.dav.gov.vn/congbothuoc/index' rel='noopener' target='_blank'>cổng của Cục Quản lý Dược</a>.")|safe }}</p>
 {% if !m.status_note.is_empty() %}<details class="more"><summary>{{ page.f("Vì sao ghi “{0}”", page.t(m.status.label())) }}</summary><p>{{ m.status_note }}</p></details>{% endif %}
-{% include "partials/refs.html" %}
 </article>
+{% include "partials/rail.html" %}
+</div>
 {% endblock %}

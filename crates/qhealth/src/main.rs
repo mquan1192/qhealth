@@ -22,6 +22,7 @@ mod cli;
 mod config;
 mod gate;
 mod pages;
+mod rail;
 mod sun;
 mod vault_web;
 

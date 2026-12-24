@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/dinh-duong">{{ page.t("Dinh dưỡng") }}</a> › <span>{{ page.t(group) }}</span></nav>
+<div class="doc">
 <article class="article">
 <header class="page-head t-nutri">
   <p class="eyebrow">{{ page.t(group) }}{% if !n.name_en.is_empty() && n.name_en != n.name %} · <span lang="{{ page.other() }}">{{ n.name_en }}</span>{% endif %}</p>
@@ -59,6 +60,7 @@
 <section class="block"><h2>{{ page.t("Dạng bổ sung") }}</h2><ul class="cards">{% for sp in supplements %}<li><a class="card" href="{{ page.lang.base() }}/thuc-pham-chuc-nang/{{ sp.slug }}"><span class="card-title">{{ sp.name }}</span><span class="badge ev-{{ sp.evidence.key() }}">{{ page.t(sp.evidence.label()) }}</span></a></li>{% endfor %}</ul></section>
 {% endif %}
 
-{% include "partials/refs.html" %}
 </article>
+{% include "partials/rail.html" %}
+</div>
 {% endblock %}

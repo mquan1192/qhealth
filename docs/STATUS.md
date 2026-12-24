@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-23 by Opus 5.6
-Phase: v0.1.1 released 2026-12-22 (commit 0bf7ed5), its installation held by the owner. Next: v0.1.2, which replaces it, then the operator installs it.
+Phase: v0.1.2 runs at the owner's home since 2026-12-23. Next: v0.1.4 (theme by the sun, layout by screen size), approved for the deploy queue; 0.1.3 was never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -9,6 +9,7 @@ Phase: v0.1.1 released 2026-12-22 (commit 0bf7ed5), its installation held by the
 - 2026-12-22: approved the content plan from the search-demand survey: dishes with calories, then diet by condition, dengue and hand-foot-mouth, HPV; later flu and measles, weight loss, everyday questions, myth checks.
 - 2026-12-22: the site is public; the medicine section asks for a password for now (light lock, the owner enters it on the server); `/don-thuoc` stays behind Cloudflare Access; tag v0.1.1 and deploy through QHome-Network.
 - 2026-12-23: approved round 1 of the audit of v0.1.1 (T-026) before the first installation; `/don-thuoc` asks for a password first, the same way as QStock.
+- 2026-12-24: merge the theme and layout PRs (#12, #13) and queue the result for installation.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -40,10 +41,13 @@ Phase: v0.1.1 released 2026-12-22 (commit 0bf7ed5), its installation held by the
 | T-025 | Dark mode extensions and Chrome's Auto Dark Theme no longer repaint the site; dark comes only from the site's own theme | T3 | Opus 5.6 | base.html, app.css, app.js, pages.rs | in PR; VERIFIED: fmt, clippy, tests, check; `/dinh-duong` pixel-identical with and without Dark Reader 4.9.138 (all four modes) and Chromium's auto dark, in 6 theme/OS pairs. UNKNOWN: Night Eye, Samsung Internet, Firefox, Safari; an inline `!important` filter on `<html>` still wins |
 | T-026 | Round 1 of the audit with Q Kit 4.0: emergency page and 115 card in search; four medicine pages open; password before the vault's PIN; prescriptions hide themselves; blood pressure goals of 2010 and 2019 side by side; `/muc` in the tab bar; version 0.1.2 | T2 | Opus 5.6 | emergency.rs, gate.rs, vault_web.rs, pages.rs, content/guides/khan-cap.md, web/, docs/reviews/P3-emergency.md | done in the PR; VERIFIED: fmt, clippy, tests, check, browser at 320, 390, 1024 and 1440 px in three languages, light and dark. Not read by a medical professional |
 | T-027 | Theme follows sunrise and sunset in Ho Chi Minh City (same rule as the owner's other site); sun and moon switch instead of one button; a choice lasts until the next sunrise or sunset; version 0.1.3 | T3 | Opus 5.6 | sun.rs, app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, the change at sunset on an open page, keyboard, no JavaScript |
+| T-028 | Layout by screen size: a rail (parts of the page, sources, pages of the same group) beside every article from 1200 px, two rails from 1600 px, food and dish tables in 2, 3 and 4 columns, content up to 1600 px on 1920 and 1920 px on 2560; thinner margins on phones; line height 1.7 for Vietnamese text, 1.65 for English and Japanese, 1.5 for tables, cards and buttons; version 0.1.4 | T2 | Opus 5.6 | rail.rs, pages.rs, app.css, web/templates/ | done in the PR; VERIFIED: fmt, clippy, tests, check; 227 pages at 9 widths from 320 to 2560 px (all in Vietnamese, a sample in English and Japanese) without sideways scrolling. UNKNOWN: Safari, Firefox, real devices |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-24 | The rail of the four open medicines names only those four | The other names are behind the password, and an open page is the same for everyone | The filter in `medicine`, pages.rs |
+| 2026-12-24 | The list of parts is made on the server from the `<h2>` of the article, shown from three headings | Works without JavaScript, no layout shift | `with_toc` in rail.rs |
 | 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |
 | 2026-12-23 | No dose of aspirin on the emergency page: ask the 115 operator | Site rule "no dosage"; aspirin is dangerous in a bleeding stroke | Edit khan-cap.md |
 | 2026-12-19 | Rust Axum + Askama SSR, plain CSS/JS, no framework | Content site; fastest on phones; same stack as qdash (03-ARCHITECTURE) | Add islands later |

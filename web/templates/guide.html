@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 {% if g.meta.section == "bo-y-te" %}<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/bo-y-te">{{ page.t("Bộ Y tế") }}</a> › <span>{{ g.meta.title }}</span></nav>{% else if g.meta.section == "benh" || g.meta.section == "hoi-dap" %}<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/benh">{{ page.t("Bệnh thường gặp") }}</a> › <span>{{ g.meta.title }}</span></nav>{% endif %}
+<div class="doc">
 <article class="article prose{% if g.meta.section == "benh" || g.meta.section == "hoi-dap" || g.meta.section == "khan-cap" %} condition{% endif %}">
 <header class="page-head {% if g.meta.section == "benh" || g.meta.section == "hoi-dap" || g.meta.section == "khan-cap" %}t-med{% else %}t-moh{% endif %}">
   <h1>{{ g.meta.title }}</h1>
@@ -12,6 +13,7 @@
 <nav aria-label="{{ page.t("Chọn tình huống") }}"><ul class="topics">{% for t in topics %}<li><a href="#{{ t.anchor }}">{{ page.t(t.name) }}</a></li>{% endfor %}</ul></nav>
 {% endif %}
 {{ g.html|safe }}
-{% include "partials/refs.html" %}
 </article>
+{% include "partials/rail.html" %}
+</div>
 {% endblock %}

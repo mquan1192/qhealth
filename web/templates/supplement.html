@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuc-pham-chuc-nang">{{ page.t("Thực phẩm chức năng") }}</a> › <span>{{ sp.name }}</span></nav>
+<div class="doc">
 <article class="article">
 <header class="page-head t-supp">
   <p class="eyebrow">{{ page.t("Thực phẩm chức năng") }}{% if !sp.name_en.is_empty() %} · <span lang="{{ page.other() }}">{{ sp.name_en }}</span>{% endif %}</p>
@@ -16,6 +17,7 @@
 {% if !sp.food_first.is_empty() %}<p class="callout"><strong>{{ page.t("Ưu tiên thực phẩm:") }}</strong> {{ sp.food_first }}</p>{% endif %}
 {% if let Some(n) = nutrient %}<p>{{ page.t("Xem thêm:") }} <a href="{{ page.lang.base() }}/dinh-duong/{{ n.slug }}">{{ page.f("{0}: vai trò và nhu cầu khuyến nghị", n.name) }}</a></p>{% endif %}
 <p class="callout warn">{{ page.t("Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.") }}</p>
-{% include "partials/refs.html" %}
 </article>
+{% include "partials/rail.html" %}
+</div>
 {% endblock %}

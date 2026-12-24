@@ -1,12 +1,14 @@
 {% extends "base.html" %}
 {% block content %}
 <nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuc-pham">{{ page.t("Thực phẩm") }}</a> › <span>{{ page.t(group) }}</span></nav>
+<div class="doc">
 <article class="article">
 <header class="page-head t-food">
   <p class="eyebrow">{{ page.t(group) }}{% if !f.name_en.is_empty() %} · <span lang="{{ page.other() }}">{{ f.name_en }}</span>{% endif %}</p>
   <h1>{{ f.name }}</h1>
   {% if !f.summary.is_empty() %}<p class="lead">{{ f.summary }}</p>{% endif %}
 </header>
+<div class="duo">
 {% if !rows.is_empty() %}
 <section class="block">
   <h2>{{ page.t("Thành phần trong 100 g phần ăn được") }}</h2>
@@ -18,8 +20,12 @@
   </div>
 </section>
 {% endif %}
+<div>
 {% if !f.notes.is_empty() %}<section class="block"><h2>{{ page.t("Ghi chú") }}</h2><ul class="checks">{% for t in f.notes %}<li>{{ t }}</li>{% endfor %}</ul></section>{% endif %}
 {% if !dishes.is_empty() %}<section class="block"><h2>{{ page.t("Có trong món") }}</h2><ul class="dish-links">{% for d in dishes %}<li><a href="{{ page.lang.base() }}/mon-an/{{ d.slug }}">{{ d.name }}</a></li>{% endfor %}</ul></section>{% endif %}
-{% include "partials/refs.html" %}
+</div>
+</div>
 </article>
+{% include "partials/rail.html" %}
+</div>
 {% endblock %}

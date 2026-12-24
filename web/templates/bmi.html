@@ -6,6 +6,7 @@
   <p class="lead">{{ page.t("Dành cho người từ 18 tuổi. Kết quả tính ngay trong trình duyệt; QHealth không lưu số đo của bạn.") }}</p>
 </header>
 
+<div class="bmi-page">
 <div class="bmi" data-bmi data-point="{{ page.point() }}" data-msg-empty="{{ page.t("Nhập chiều cao và cân nặng để xem kết quả.") }}" data-msg-number="{{ page.t("Hãy nhập chiều cao (cm) và cân nặng (kg) bằng số.") }}" data-msg-height="{{ page.t("Chiều cao cần trong khoảng 100–230 cm.") }}" data-msg-weight="{{ page.t("Cân nặng cần trong khoảng 25–300 kg.") }}" data-bands="{{ bands_json }}" data-scale-lo="15" data-scale-hi="35" data-waist-nam="{{ waist_men }}" data-waist-nu="{{ waist_women }}">
   <form class="bmi-form" action="{{ page.lang.base() }}/bmi" method="get" novalidate>
     <div class="field">
@@ -57,5 +58,6 @@
   </ul>
   <p><a href="{{ page.lang.base() }}/theo-tuoi">{{ page.t("Xem việc nên làm theo độ tuổi") }}</a> · <a href="{{ page.lang.base() }}/dinh-duong/nang-luong">{{ page.t("Nhu cầu năng lượng") }}</a></p>
 </section>
+</div>
 {% include "partials/refs.html" %}
 {% endblock %}

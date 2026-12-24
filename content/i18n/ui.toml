@@ -1861,3 +1861,23 @@ ja = "溺水"
 vi = "Khi có ý nghĩ tự hại"
 en = "Thoughts of harming yourself"
 ja = "自分を傷つけたい気持ち"
+
+[[t]]
+vi = "Trong trang này"
+en = "On this page"
+ja = "このページの内容"
+
+[[t]]
+vi = "Cùng nhóm"
+en = "Related pages"
+ja = "関連ページ"
+
+[[t]]
+vi = "Nguồn và trang liên quan"
+en = "Sources and related pages"
+ja = "出典と関連ページ"
+
+[[t]]
+vi = "Xem ghi chú và nguồn"
+en = "See the notes and sources"
+ja = "注記と出典を見る"

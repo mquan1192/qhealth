@@ -1092,3 +1092,46 @@ async fn emergencies_come_first() {
         }
     }
 }
+
+#[tokio::test]
+async fn pages_have_a_rail_with_their_parts_and_neighbours() {
+    let f = fixture("rail", false);
+    let (_, _, body) = get(&f.app, "/dinh-duong/sat").await;
+    assert!(body.contains("class=\"toc\"") && !body.contains("<!--toc-->"));
+    assert!(body.contains("href=\"/dinh-duong/sat\" aria-current=\"page\""));
+    assert!(body.contains("href=\"/dinh-duong/canxi\""));
+    // Every link of the list of parts leads somewhere on the page.
+    let toc = body.split("class=\"toc\"").nth(1).unwrap();
+    for link in toc
+        .split("</nav>")
+        .next()
+        .unwrap()
+        .split("href=\"#")
+        .skip(1)
+    {
+        let id = link.split('"').next().unwrap();
+        assert_eq!(body.matches(&format!(" id=\"{id}\"")).count(), 1, "{id}");
+    }
+    let (_, _, body) = get(&f.app, "/en/theo-tuoi/50-64-tuoi").await;
+    assert!(body.contains("On this page") && body.contains("<li data-sex=\"nu\"><a href=\"#p"));
+}
+
+/// The rail of an open medicine must not name the ones behind the password.
+#[tokio::test]
+async fn the_rail_keeps_locked_medicines_out() {
+    let f = fixture("rail-lock", false);
+    let lib = qhealth_content::Library::load().unwrap();
+    for (_, _, body) in [
+        get(&f.app, "/thuoc/ibuprofen").await,
+        get_inside(&f, "/thuoc/ibuprofen").await,
+    ] {
+        assert!(body.contains("href=\"/thuoc/paracetamol\""));
+        for m in locked(&lib) {
+            assert!(
+                !body.contains(&format!("/thuoc/{}\"", m.slug)),
+                "{}",
+                m.slug
+            );
+        }
+    }
+}

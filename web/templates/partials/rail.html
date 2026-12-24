@@ -1,0 +1,12 @@
+<aside class="rail" aria-label="{{ page.t("Nguồn và trang liên quan") }}">
+<!--toc-->
+<div class="rail-more">
+{% include "partials/refs.html" %}
+{% if !page.near.is_empty() %}
+<nav class="near" aria-labelledby="near-h">
+  <h2 class="rail-title" id="near-h">{{ page.t("Cùng nhóm") }}</h2>
+  <ul>{% for n in page.near %}<li><a href="{{ page.lang.base() }}{{ n.href }}"{% if n.current %} aria-current="page"{% endif %}>{{ n.label }}</a></li>{% endfor %}</ul>
+</nav>
+{% endif %}
+</div>
+</aside>
