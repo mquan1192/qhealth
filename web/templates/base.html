@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ page.lang.code() }}" data-base="{{ page.lang.base() }}" data-theme="{{ page.theme }}">
+<html lang="{{ page.lang.code() }}" data-base="{{ page.lang.base() }}" data-theme="{{ page.theme }}" data-sun="{{ page.sun.rise }},{{ page.sun.set }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -31,9 +31,15 @@
       <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
     </form>
     <nav class="langs" aria-label="{{ page.t("Ngôn ngữ") }}">{% for l in page.langs() %}<a href="{{ l.href }}" lang="{{ l.code }}" hreflang="{{ l.code }}" title="{{ l.name }}"{% if l.current %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="sr">{{ l.name }}</span></a>{% endfor %}</nav>
-    <a class="theme-btn" href="/giao-dien?chon={% if page.theme == "dark" %}light{% else %}dark{% endif %}&amp;ve={{ page.here()|urlencode }}" data-theme-toggle aria-label="{{ page.t("Đổi giao diện sáng hoặc tối") }}">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-    </a>
+    <form class="theme" action="/giao-dien" method="get" data-theme-switch>
+      <input type="hidden" name="ve" value="{{ page.here() }}">
+      <button class="theme-switch" name="chon" value="{% if page.theme == "dark" %}light{% else %}dark{% endif %}" role="switch" aria-checked="{{ page.theme == "dark" }}" aria-label="{{ page.t("Giao diện tối") }}" title="{{ page.t("Sáng ban ngày, tối ban đêm, tự đổi theo mặt trời. Gạt để đổi ngay.") }}">
+        <span class="theme-track" aria-hidden="true">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </span>
+      </button>
+    </form>
   </div>
   <nav class="nav" aria-label="{{ page.t("Mục chính") }}">
     {% for item in page.nav_items() %}<a href="{{ page.lang.base() }}{{ item.href }}"{% if item.key == page.nav %} aria-current="page"{% endif %}>{{ page.t(item.label) }}</a>{% endfor %}

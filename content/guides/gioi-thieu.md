@@ -45,6 +45,10 @@ QHealth có một khu riêng lưu đơn thuốc mẫu của gia đình, khóa b�
 
 Đơn thuốc trong khu này là đơn bác sĩ đã kê cho một người cụ thể. Đừng dùng đơn của người này cho người khác.
 
+## Giao diện sáng và tối
+
+Trang sáng vào ban ngày và tối vào ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). Muốn đổi ngay, gạt công tắc mặt trời, mặt trăng ở đầu trang; lựa chọn giữ đến lần mặt trời mọc hoặc lặn kế tiếp.
+
 ## Lưu ý quan trọng
 
 QHealth cung cấp kiến thức chung để bạn hiểu và hỏi bác sĩ tốt hơn. QHealth **không thay thế** việc khám, chẩn đoán và điều trị của nhân viên y tế. Khi có dấu hiệu nặng hoặc cấp cứu, hãy gọi **115** hoặc đến cơ sở y tế gần nhất.

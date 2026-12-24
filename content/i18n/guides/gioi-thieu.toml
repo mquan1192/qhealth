@@ -117,6 +117,16 @@ en = "The prescriptions in this area were written by a doctor for one specific p
 ja = "このエリアの処方箋は、医師が特定の一人のために出したものです。ある人の処方箋をほかの人に使わないでください。"
 
 [[t]]
+vi = "## Giao diện sáng và tối"
+en = "## Light and dark"
+ja = "## 明るい表示と暗い表示"
+
+[[t]]
+vi = "Trang sáng vào ban ngày và tối vào ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). Muốn đổi ngay, gạt công tắc mặt trời, mặt trăng ở đầu trang; lựa chọn giữ đến lần mặt trời mọc hoặc lặn kế tiếp."
+en = "The site is light by day and dark by night, changing at sunrise and sunset (in Ho Chi Minh City). To change it at once, flip the sun and moon switch at the top of the page; your choice lasts until the next sunrise or sunset."
+ja = "サイトは昼は明るく、夜は暗く、日の出と日の入り（ホーチミン市の時刻）に自動で切り替わります。すぐに変えたいときは、ページ上部の太陽と月のスイッチを押してください。選んだ表示は次の日の出または日の入りまで続きます。"
+
+[[t]]
 vi = "## Lưu ý quan trọng"
 en = "## Important note"
 ja = "## 大切な注意"

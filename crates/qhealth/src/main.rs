@@ -22,6 +22,7 @@ mod cli;
 mod config;
 mod gate;
 mod pages;
+mod sun;
 mod vault_web;
 
 use std::process::ExitCode;

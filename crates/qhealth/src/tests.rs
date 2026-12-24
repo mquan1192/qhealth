@@ -256,16 +256,20 @@ async fn theme_cookie_and_redirect() {
             .unwrap()
             .to_str()
             .unwrap()
-            .starts_with("qh_theme=dark")
+            .starts_with("qh_giao_dien=")
     );
     let (_, headers, _) = get(&f.app, "/giao-dien?chon=dark&ve=//evil.example").await;
     assert_eq!(headers.get(header::LOCATION).unwrap(), "/");
     let req = Request::get("/")
-        .header(header::COOKIE, "qh_theme=dark")
+        .header(header::COOKIE, "qh_giao_dien=dark")
         .body(Body::empty())
         .unwrap();
     let (_, _, body) = send(&f.app, req).await;
     assert!(body.contains("data-theme=\"dark\""));
+    assert!(body.contains("value=\"light\" role=\"switch\" aria-checked=\"true\""));
+    // Without a choice: the sun's theme, never the device's.
+    let (_, _, body) = get(&f.app, "/").await;
+    assert!(!body.contains("data-theme=\"auto\"") && body.contains("data-sun=\""));
 }
 
 /// Dark mode extensions and Chrome's Auto Dark Theme leave the page alone:
@@ -274,9 +278,8 @@ async fn theme_cookie_and_redirect() {
 async fn forced_dark_mode_is_locked_out() {
     let f = fixture("darklock", false);
     for (cookie, scheme) in [
-        ("", "light dark"),
-        ("qh_theme=light", "only light"),
-        ("qh_theme=dark", "only dark"),
+        ("qh_giao_dien=light", "only light"),
+        ("qh_giao_dien=dark", "only dark"),
     ] {
         let req = Request::get("/")
             .header(header::COOKIE, cookie)
@@ -781,7 +784,7 @@ async fn languages_have_their_own_addresses() {
     for want in [
         "hreflang=\"en\" href=\"http://127.0.0.1:8095/en/thuoc/paracetamol\"",
         "rel=\"canonical\" href=\"http://127.0.0.1:8095/ja/thuoc/paracetamol\"",
-        "ve=/ja/thuoc/paracetamol",
+        "name=\"ve\" value=\"/ja/thuoc/paracetamol\"",
     ] {
         assert!(body.contains(want), "{want}");
     }

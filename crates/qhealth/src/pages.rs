@@ -1,5 +1,5 @@
 //! Public pages. Every page is server-rendered; JavaScript only adds instant
-//! search, the theme toggle and click-to-load videos.
+//! search, the theme switch and click-to-load videos.
 
 use askama::Template;
 use axum::extract::{Path, Query};
@@ -11,6 +11,7 @@ use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::gate;
+use crate::sun::Sun;
 use qhealth_content::emergency::{self, Topic};
 
 const PAGE_CACHE: &str = "public, max-age=300";
@@ -25,6 +26,8 @@ pub struct Chrome<'a> {
     /// Which top navigation item is current (`dinh-duong`, `thuoc`…).
     pub nav: &'static str,
     pub theme: &'static str,
+    /// Sunrise and sunset today, for `app.js`.
+    pub sun: Sun,
     pub origin: &'a str,
     pub canonical: String,
     /// The path without the language: `/thuoc`, never `/en/thuoc`.
@@ -52,13 +55,12 @@ impl Chrome<'_> {
     }
 
     /// `<meta name="color-scheme">` for the theme in use. "only" keeps Chrome's
-    /// Auto Dark Theme off the page; without a choice the page follows the OS
-    /// (`app.css` then adds "only"). The toggle in `app.js` writes the same values.
+    /// Auto Dark Theme off the page. `app.js` writes the same values.
     pub fn color_scheme(&self) -> &'static str {
-        match self.theme {
-            "dark" => "only dark",
-            "light" => "only light",
-            _ => "light dark",
+        if self.theme == "dark" {
+            "only dark"
+        } else {
+            "only light"
         }
     }
 
@@ -214,13 +216,15 @@ pub fn chrome<'a>(
 ) -> Chrome<'a> {
     let path = path.into();
     let lib = s.lib();
+    let (theme, sun) = s.theme();
     Chrome {
         lib,
         lang: s.lang,
         title: lib.t(title.as_ref()).to_owned(),
         description: lib.t(description.as_ref()).to_owned(),
         nav,
-        theme: s.theme(),
+        theme,
+        sun,
         origin: &s.cfg.public_origin,
         canonical: format!("{}{}{path}", s.cfg.public_origin, s.lang.base()),
         path,
