@@ -48,9 +48,14 @@ en = "Language"
 ja = "言語"
 
 [[t]]
-vi = "Đổi giao diện sáng hoặc tối"
-en = "Switch between light and dark"
-ja = "明るい表示と暗い表示を切り替える"
+vi = "Giao diện tối"
+en = "Dark theme"
+ja = "ダークテーマ"
+
+[[t]]
+vi = "Sáng ban ngày, tối ban đêm, tự đổi theo mặt trời. Gạt để đổi ngay."
+en = "Light by day, dark by night, following the sun. Flip to change it now."
+ja = "昼は明るく、夜は暗く、日の出と日の入りに合わせて自動で切り替わります。今すぐ変えるにはスイッチを押してください。"
 
 [[t]]
 vi = "Mục chính"

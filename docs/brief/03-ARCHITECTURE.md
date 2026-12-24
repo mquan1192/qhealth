@@ -15,7 +15,7 @@ crates/
 web/
   templates/         Askama templates
   css/app.css        one stylesheet, light + dark tokens
-  js/app.js          instant search, theme toggle, click-to-load video
+  js/app.js          instant search, theme switch, click-to-load video
   static/            favicon.svg, robots.txt (fixed names)
 content/             sources, nutrients, foods, life stages, medicines, supplements, videos, guides
 config/example/      qhealth.toml, vault-sample.toml (fake data)
@@ -35,7 +35,7 @@ One ranking, on the server (`crates/qhealth-content/src/search.rs`): whole words
 
 - CSP: `default-src 'self'`, `script-src 'self'`, `style-src 'self'`, `img-src 'self' data:`, `frame-src https://www.youtube-nocookie.com`, `frame-ancestors 'none'`, `form-action 'self'`, `base-uri 'none'`, `object-src 'none'`. Plus `nosniff`, `Referrer-Policy`, `X-Frame-Options: DENY`, `COOP`, `Permissions-Policy`.
 - Markdown raw HTML is escaped; templates escape by default; the only `|safe` is rendered guide Markdown.
-- Theme cookie `qh_theme` (no tracking). Vault: see [04-VAULT](04-VAULT.md).
+- Theme by sunrise and sunset in Ho Chi Minh City (`sun.rs`, no location asked); the switch overrides it in cookie `qh_giao_dien` until the next sunrise or sunset (no tracking). Vault: see [04-VAULT](04-VAULT.md).
 - Medicine pages (`gate.rs`): a light lock, because the site is public. Password from `QHEALTH_MEDICINE_PASSWORD`, closed when it is not set; one random key per process in a cookie for 30 days; wrong passwords in 15 minutes: 5 per address (IPv6 by /64), 50 in all, then the form closes until the oldest leaves the window (limits of the QHome site contract, rule 15a). Search and suggestions hide medicines and say that there are some. The texts themselves are in this public repository. Paracetamol, ibuprofen, aspirin and oresol are open (`OPEN_MEDICINES`): the pages on dengue, flu, measles and first aid send readers there.
 - Vault (`gate.rs`, then `vault_web.rs`): the same kind of door with its own password, `QHEALTH_VAULT_PASSWORD`, before the PIN form; see 04-VAULT.
 - HSTS when `public_origin` is `https://`.

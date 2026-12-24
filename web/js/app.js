@@ -1,6 +1,6 @@
 // QHealth page script. Every page works without it; this adds:
 // 1. suggestions while typing in every search box,
-// 2. the theme toggle without a page reload, and no repainting by Dark Reader,
+// 2. the theme by sunrise and sunset, its switch without a page reload, and no repainting by Dark Reader,
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
@@ -89,19 +89,42 @@ function setupSearch(form) {
 }
 
 // ---------------------------------------------------------------- theme
-function setupTheme(link) {
-  link.addEventListener("click", (ev) => {
-    ev.preventDefault();
-    const root = document.documentElement;
-    const current = root.dataset.theme === "auto"
-      ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
-      : root.dataset.theme;
-    const next = current === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
+// Light by day, dark by night. The server sends the right theme and today's
+// sunrise and sunset (data-sun: minutes of the day in Vietnam, sun.rs); this
+// changes it on time while the page stays open. The switch wins until the next
+// sunrise or sunset: that is how long its cookie lives.
+function setupTheme(form) {
+  const root = document.documentElement;
+  const button = form.querySelector("button");
+  const [rise, set] = root.dataset.sun.split(",").map((m) => Number(m) * 60);
+  const DAY = 86400;
+  const clock = () => (Date.now() / 1000 + 7 * 3600) % DAY;
+  const bySun = () => { const t = clock(); return t >= rise && t < set ? "light" : "dark"; };
+  const untilChange = () => { const t = clock(); return Math.ceil([rise, set, rise + DAY].find((at) => at > t) - t); };
+  const chosen = () => document.cookie.match(/(?:^|; )qh_giao_dien=(light|dark)(?:;|$)/)?.[1];
+  let timer = 0;
+  const show = (theme) => {
+    root.dataset.theme = theme;
     // Same values as `color_scheme` in crates/qhealth/src/pages.rs.
-    document.querySelector('meta[name="color-scheme"]').content = `only ${next}`;
-    document.cookie = `qh_theme=${next}; Path=/; Max-Age=31536000; SameSite=Lax`;
+    document.querySelector('meta[name="color-scheme"]').content = `only ${theme}`;
+    button.setAttribute("aria-checked", String(theme === "dark"));
+    button.value = theme === "dark" ? "light" : "dark";
+    // One second late, so that the cookie of a choice is gone.
+    clearTimeout(timer);
+    timer = setTimeout(refresh, (untilChange() + 1) * 1000);
+  };
+  const refresh = () => show(chosen() ?? bySun());
+  form.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    const [value, age] = next === bySun() ? ["", 0] : [next, untilChange()];
+    document.cookie = `qh_giao_dien=${value}; Path=/; Max-Age=${age}; SameSite=Lax`;
+    show(next);
   });
+  // A timer sleeps with the device; another tab may have used the switch.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+  window.addEventListener("pageshow", refresh);
+  refresh();
 }
 
 // Dark Reader's dynamic mode obeys <meta name="darkreader-lock">. Its filter and
@@ -275,7 +298,7 @@ function setupVault(box) {
 
 document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
-document.querySelectorAll("[data-theme-toggle]").forEach(setupTheme);
+document.querySelectorAll("[data-theme-switch]").forEach(setupTheme);
 ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
