@@ -48,14 +48,24 @@ en = "Language"
 ja = "言語"
 
 [[t]]
-vi = "Giao diện tối"
-en = "Dark theme"
-ja = "ダークテーマ"
+vi = "Giao diện"
+en = "Theme"
+ja = "表示テーマ"
 
 [[t]]
-vi = "Sáng ban ngày, tối ban đêm, tự đổi theo mặt trời. Gạt để đổi ngay."
-en = "Light by day, dark by night, following the sun. Flip to change it now."
-ja = "昼は明るく、夜は暗く、日の出と日の入りに合わせて自動で切り替わります。今すぐ変えるにはスイッチを押してください。"
+vi = "Tự động theo mặt trời"
+en = "Automatic, by the sun"
+ja = "日の出と日の入りに合わせて自動"
+
+[[t]]
+vi = "Sáng"
+en = "Light"
+ja = "ライト"
+
+[[t]]
+vi = "Tối"
+en = "Dark"
+ja = "ダーク"
 
 [[t]]
 vi = "Mục chính"

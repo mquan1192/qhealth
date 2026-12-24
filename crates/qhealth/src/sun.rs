@@ -55,17 +55,6 @@ impl Sun {
             "dark"
         }
     }
-
-    /// Seconds until the theme next changes. Tomorrow's sunrise is taken as
-    /// today's: they are less than a minute apart.
-    pub fn until_change(self, unix: i64) -> i64 {
-        let now = (unix + VN_OFFSET).rem_euclid(DAY);
-        [self.rise * 60, self.set * 60, self.rise * 60 + DAY]
-            .into_iter()
-            .find(|&at| at > now)
-            .unwrap_or(DAY)
-            - now
-    }
 }
 
 /// The server's clock, in seconds since the Unix epoch.
@@ -104,16 +93,15 @@ mod tests {
     fn light_from_sunrise_to_sunset() {
         let sun = Sun::on(MIDNIGHT);
         let (rise, set) = (MIDNIGHT + sun.rise * 60, MIDNIGHT + sun.set * 60);
-        for (at, theme, wait) in [
-            (MIDNIGHT, "dark", rise - MIDNIGHT),
-            (rise - 1, "dark", 1),
-            (rise, "light", set - rise),
-            (set - 1, "light", 1),
-            (set, "dark", rise + DAY - set),
-            (MIDNIGHT + DAY - 1, "dark", rise + 1 - MIDNIGHT),
+        for (at, theme) in [
+            (MIDNIGHT, "dark"),
+            (rise - 1, "dark"),
+            (rise, "light"),
+            (set - 1, "light"),
+            (set, "dark"),
+            (MIDNIGHT + DAY - 1, "dark"),
         ] {
             assert_eq!(sun.theme(at), theme, "{at}");
-            assert_eq!(sun.until_change(at), wait, "{at}");
         }
     }
 }

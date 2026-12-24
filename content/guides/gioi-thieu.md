@@ -47,7 +47,7 @@ QHealth có một khu riêng lưu đơn thuốc mẫu của gia đình, khóa b�
 
 ## Giao diện sáng và tối
 
-Trang sáng vào ban ngày và tối vào ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). Muốn đổi ngay, gạt công tắc mặt trời, mặt trăng ở đầu trang; lựa chọn giữ đến lần mặt trời mọc hoặc lặn kế tiếp.
+Công tắc ở đầu trang có ba nấc. **Tự động** (chữ A trong mặt trời): sáng ban ngày, tối ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). **Sáng** (mặt trời) và **Tối** (mặt trăng): giữ nguyên cho đến khi bạn đổi lại. Lựa chọn chỉ lưu trên máy của bạn.
 
 ## Lưu ý quan trọng
 

@@ -122,9 +122,9 @@ en = "## Light and dark"
 ja = "## 明るい表示と暗い表示"
 
 [[t]]
-vi = "Trang sáng vào ban ngày và tối vào ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). Muốn đổi ngay, gạt công tắc mặt trời, mặt trăng ở đầu trang; lựa chọn giữ đến lần mặt trời mọc hoặc lặn kế tiếp."
-en = "The site is light by day and dark by night, changing at sunrise and sunset (in Ho Chi Minh City). To change it at once, flip the sun and moon switch at the top of the page; your choice lasts until the next sunrise or sunset."
-ja = "サイトは昼は明るく、夜は暗く、日の出と日の入り（ホーチミン市の時刻）に自動で切り替わります。すぐに変えたいときは、ページ上部の太陽と月のスイッチを押してください。選んだ表示は次の日の出または日の入りまで続きます。"
+vi = "Công tắc ở đầu trang có ba nấc. **Tự động** (chữ A trong mặt trời): sáng ban ngày, tối ban đêm, tự đổi lúc mặt trời mọc và lặn (tính theo TP.HCM). **Sáng** (mặt trời) và **Tối** (mặt trăng): giữ nguyên cho đến khi bạn đổi lại. Lựa chọn chỉ lưu trên máy của bạn."
+en = "The switch at the top of the page has three places. **Automatic** (an A inside the sun): light by day and dark by night, changing at sunrise and sunset (in Ho Chi Minh City). **Light** (sun) and **Dark** (moon): stay until you change them. Your choice is kept on your device only."
+ja = "ページ上部のスイッチは3段階です。**自動**（太陽の中のA）は、昼は明るく、夜は暗く、日の出と日の入り（ホーチミン市の時刻）に切り替わります。**ライト**（太陽）と**ダーク**（月）は、変更するまでそのままです。選択はお使いの端末にだけ保存されます。"
 
 [[t]]
 vi = "## Lưu ý quan trọng"

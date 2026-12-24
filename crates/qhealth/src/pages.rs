@@ -26,6 +26,8 @@ pub struct Chrome<'a> {
     pub description: String,
     /// Which top navigation item is current (`dinh-duong`, `thuoc`…).
     pub nav: &'static str,
+    /// The place of the switch (`auto`, `light`, `dark`) and the theme in use.
+    pub choice: &'static str,
     pub theme: &'static str,
     /// Sunrise and sunset today, for `app.js`.
     pub sun: Sun,
@@ -219,13 +221,14 @@ pub fn chrome<'a>(
 ) -> Chrome<'a> {
     let path = path.into();
     let lib = s.lib();
-    let (theme, sun) = s.theme();
+    let (choice, theme, sun) = s.theme();
     Chrome {
         lib,
         lang: s.lang,
         title: lib.t(title.as_ref()).to_owned(),
         description: lib.t(description.as_ref()).to_owned(),
         nav,
+        choice,
         theme,
         sun,
         origin: &s.cfg.public_origin,
