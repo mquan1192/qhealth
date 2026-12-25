@@ -658,3 +658,369 @@ vitamin-a = 203.0
 vitamin-d = 0.0
 cholesterol = 0.0
 nuoc = 85.55
+
+[[food]]
+slug = "hanh-la"
+name = "Hành lá"
+name_en = "Spring onion, raw"
+aliases = ["hành hoa"]
+group = "vegetable"
+summary = "Hành lá thêm mùi thơm, gần như không có calo với lượng thường dùng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11291"]
+[food.per_100g]
+nang-luong = 32.0
+protein = 1.83
+lipid = 0.19
+glucid = 7.34
+chat-xo = 2.6
+duong = 2.33
+canxi = 72.0
+sat = 1.48
+magie = 20.0
+kali = 276.0
+natri = 16.0
+kem = 0.39
+vitamin-c = 18.8
+vitamin-b9 = 64.0
+vitamin-b12 = 0.0
+vitamin-a = 50.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 89.83
+
+[[food]]
+slug = "cai-thao"
+name = "Cải thảo"
+name_en = "Napa cabbage, raw"
+aliases = ["cải bắp thảo"]
+group = "vegetable"
+summary = "Cải thảo nhiều nước, rất ít calo; muối chua hay làm kim chi thì lượng muối tăng nhiều."
+notes = [
+  "Số liệu cho cải sống, chưa muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11119"]
+[food.per_100g]
+nang-luong = 16.0
+protein = 1.2
+lipid = 0.2
+glucid = 3.23
+chat-xo = 1.2
+duong = 1.41
+canxi = 77.0
+sat = 0.31
+magie = 13.0
+kali = 238.0
+natri = 9.0
+kem = 0.23
+vitamin-c = 27.0
+vitamin-b9 = 79.0
+vitamin-b12 = 0.0
+vitamin-a = 16.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 94.39
+
+[[food]]
+slug = "nam-so"
+name = "Nấm sò"
+name_en = "Oyster mushroom, raw"
+aliases = ["nấm bào ngư"]
+group = "vegetable"
+summary = "Nấm sò ít calo, có chất xơ và kali."
+notes = [
+  "Nấm đùi gà cùng chi với nấm sò và USDA SR28 không có bản ghi riêng, nên trang công thức dùng số liệu này.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11987"]
+[food.per_100g]
+nang-luong = 33.0
+protein = 3.31
+lipid = 0.41
+glucid = 6.09
+chat-xo = 2.3
+duong = 1.11
+canxi = 3.0
+sat = 1.33
+magie = 18.0
+kali = 420.0
+natri = 18.0
+kem = 0.77
+vitamin-c = 0.0
+vitamin-b9 = 38.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.7
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 89.18
+
+[[food]]
+slug = "nam-huong-kho"
+name = "Nấm hương khô"
+name_en = "Shiitake mushroom, dried"
+aliases = ["nấm đông cô khô"]
+group = "vegetable"
+summary = "Nấm hương khô đậm đặc vì đã mất nước; mỗi món chỉ dùng vài tai."
+notes = [
+  "Số liệu cho 100 g nấm khô, chưa ngâm.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11268"]
+[food.per_100g]
+nang-luong = 296.0
+protein = 9.58
+lipid = 0.99
+glucid = 75.37
+chat-xo = 11.5
+duong = 2.21
+canxi = 11.0
+sat = 1.72
+magie = 132.0
+kali = 1534.0
+natri = 13.0
+kem = 7.66
+vitamin-c = 3.5
+vitamin-b9 = 163.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 3.9
+acid-beo-bao-hoa = 0.23
+cholesterol = 0.0
+nuoc = 9.5
+
+[[food]]
+slug = "ot-chuong-do"
+name = "Ớt chuông đỏ"
+name_en = "Red bell pepper, raw"
+aliases = ["ớt ngọt đỏ", "ớt Đà Lạt"]
+group = "vegetable"
+summary = "Ớt chuông đỏ rất giàu vitamin C, vị ngọt, không cay."
+notes = [
+  "Nấu chín làm giảm vitamin C.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11821"]
+[food.per_100g]
+nang-luong = 31.0
+protein = 0.99
+lipid = 0.3
+glucid = 6.03
+chat-xo = 2.1
+duong = 4.2
+canxi = 7.0
+sat = 0.43
+magie = 12.0
+kali = 211.0
+natri = 4.0
+kem = 0.25
+vitamin-c = 127.7
+vitamin-b9 = 46.0
+vitamin-b12 = 0.0
+vitamin-a = 157.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 92.21
+
+[[food]]
+slug = "ot-chuong-xanh"
+name = "Ớt chuông xanh"
+name_en = "Green bell pepper, raw"
+aliases = ["ớt ngọt xanh"]
+group = "vegetable"
+summary = "Ớt chuông xanh giàu vitamin C, ít calo."
+notes = [
+  "Nấu chín làm giảm vitamin C.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11333"]
+[food.per_100g]
+nang-luong = 20.0
+protein = 0.86
+lipid = 0.17
+glucid = 4.64
+chat-xo = 1.7
+duong = 2.4
+canxi = 10.0
+sat = 0.34
+magie = 10.0
+kali = 175.0
+natri = 3.0
+kem = 0.13
+vitamin-c = 80.4
+vitamin-b9 = 10.0
+vitamin-b12 = 0.0
+vitamin-a = 18.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 93.89
+
+[[food]]
+slug = "ot-tuoi"
+name = "Ớt tươi"
+name_en = "Red hot chili pepper, raw"
+aliases = ["ớt đỏ", "ớt sừng", "ớt hiểm"]
+group = "vegetable"
+summary = "Ớt tươi giàu vitamin C nhưng mỗi bữa chỉ ăn vài gam."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11819"]
+[food.per_100g]
+nang-luong = 40.0
+protein = 1.87
+lipid = 0.44
+glucid = 8.81
+chat-xo = 1.5
+duong = 5.3
+canxi = 14.0
+sat = 1.03
+magie = 23.0
+kali = 322.0
+natri = 9.0
+kem = 0.26
+vitamin-c = 143.7
+vitamin-b9 = 23.0
+vitamin-b12 = 0.0
+vitamin-a = 48.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 88.02
+
+[[food]]
+slug = "dau-bap"
+name = "Đậu bắp"
+name_en = "Okra, raw"
+aliases = ["mướp tây"]
+group = "vegetable"
+summary = "Đậu bắp có chất xơ, folate và magie, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11278"]
+[food.per_100g]
+nang-luong = 33.0
+protein = 1.93
+lipid = 0.19
+glucid = 7.45
+chat-xo = 3.2
+duong = 1.48
+canxi = 82.0
+sat = 0.62
+magie = 57.0
+kali = 299.0
+natri = 7.0
+kem = 0.58
+vitamin-c = 23.0
+vitamin-b9 = 60.0
+vitamin-b12 = 0.0
+vitamin-a = 36.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 89.58
+
+[[food]]
+slug = "rau-mui"
+name = "Rau mùi"
+name_en = "Coriander leaves, raw"
+aliases = ["ngò", "ngò rí", "mùi ta"]
+group = "vegetable"
+summary = "Rau mùi thêm mùi thơm, gần như không có calo với lượng thường dùng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11165"]
+[food.per_100g]
+nang-luong = 23.0
+protein = 2.13
+lipid = 0.52
+glucid = 3.67
+chat-xo = 2.8
+duong = 0.87
+canxi = 67.0
+sat = 1.77
+magie = 26.0
+kali = 521.0
+natri = 46.0
+kem = 0.5
+vitamin-c = 27.0
+vitamin-b9 = 62.0
+vitamin-b12 = 0.0
+vitamin-a = 337.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 92.21
+
+[[food]]
+slug = "gung"
+name = "Gừng"
+name_en = "Ginger root, raw"
+aliases = ["gừng tươi"]
+group = "vegetable"
+summary = "Gừng tươi là gia vị, mỗi món chỉ dùng vài lát."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11216"]
+[food.per_100g]
+nang-luong = 80.0
+protein = 1.82
+lipid = 0.75
+glucid = 17.77
+chat-xo = 2.0
+duong = 1.7
+canxi = 16.0
+sat = 0.6
+magie = 43.0
+kali = 415.0
+natri = 13.0
+kem = 0.34
+vitamin-c = 5.0
+vitamin-b9 = 11.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.2
+cholesterol = 0.0
+nuoc = 78.89
+
+[[food]]
+slug = "sa"
+name = "Sả"
+name_en = "Lemongrass, raw"
+aliases = ["củ sả"]
+group = "vegetable"
+summary = "Sả là gia vị thơm, mỗi món chỉ dùng vài cây."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11972"]
+[food.per_100g]
+nang-luong = 99.0
+protein = 1.82
+lipid = 0.49
+glucid = 25.31
+canxi = 65.0
+sat = 8.17
+magie = 60.0
+kali = 723.0
+natri = 6.0
+kem = 2.23
+vitamin-c = 2.6
+vitamin-b9 = 75.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.12
+cholesterol = 0.0
+nuoc = 70.58

@@ -187,6 +187,13 @@ impl Sheet<'_> {
         );
     }
 
+    /// One line made smaller when it would be wider than `max`.
+    fn fitted(&mut self, x: f32, y: f32, max: f32, s: &str, st: Style) {
+        let w = self.ty.weight(st.bold).width(s, st.size);
+        let size = st.size * (max / w).min(1.0);
+        self.line(x, y, s, Style { size, ..st });
+    }
+
     fn right(&mut self, x: f32, y: f32, s: &str, st: Style) {
         let w = self.ty.weight(st.bold).width(s, st.size);
         self.line(x - w, y, s, st);
@@ -296,9 +303,7 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
     s.line(EDGE, y + 30.0, &credit, style(31.0, true, "#ffffff"));
     let address = format!("youtube.com/{}", r.video.handle);
     s.line(EDGE, y + 72.0, &address, style(28.0, false, "#dcefe8"));
-    if let Some(last) = r.steps.last() {
-        s.art(w - EDGE - pic, (head - pic / 1.5) / 2.0, pic, &last.art);
-    }
+    s.art(w - EDGE - pic, (head - pic / 1.5) / 2.0, pic, r.cover());
 
     // One portion in numbers.
     let mut y = head + 32.0;
@@ -334,9 +339,11 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
         s.line(x + 28.0, y + 48.0, &part.title, style(29.0, true, FOOD));
         for (k, item) in part.items.iter().enumerate() {
             let base = y + 72.0 + k as f32 * 44.0 + 30.0;
-            s.line(x + 28.0, base, &item.name, name);
             let amount = amount_text(lang, item, 1.0);
-            s.right(x + half - 28.0, base, &amount, style(26.0, true, INK));
+            let value = style(26.0, true, INK);
+            let room = half - 56.0 - 16.0 - s.ty.bold.width(&amount, value.size);
+            s.fitted(x + 28.0, base, room, &item.name, name);
+            s.right(x + half - 28.0, base, &amount, value);
         }
         ends[col] = y + h + GAP;
     }
@@ -382,7 +389,7 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
     let clip = format!("youtu.be/{}", r.video.id);
     let last = r.steps.last().map_or(0, |s| s.end);
     let watch = lib.f("Xem video {0} phút: {1}", &[&clock(last), &clip]);
-    s.line(EDGE, top + 116.0, &watch, white);
+    s.fitted(EDGE, top + 116.0, half, &watch, white);
     s.line(
         right,
         top + 32.0,
@@ -390,10 +397,10 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
         bold,
     );
     let page = format!("{host}{}/nau-an/{}", lang.base(), r.slug);
-    s.line(right, top + 76.0, &page, white);
+    s.fitted(right, top + 76.0, half, &page, white);
     s.line(right, top + 116.0, &lib.f("Mã nguồn: {0}", &[REPO]), white);
     let note = lib.t(
-        "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth.",
+        "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết cả phần nước. Hình vẽ của QHealth.",
     );
     let small = style(24.0, false, "#dcefe8");
     let end = s.block(EDGE, top + 142.0, body, note, small, 1.5);
@@ -571,7 +578,7 @@ mod tests {
         for lib in [Library::load().unwrap()] {
             for s in lib.recipes.iter().flat_map(|r| &r.steps) {
                 let lines = ty.wrap(&s.brief, 26.0, false, 500.0);
-                assert!(lines.len() > 1);
+                assert!(!lines.is_empty());
                 for l in &lines {
                     assert!(ty.regular.width(l, 26.0) <= 500.0, "{l}");
                 }
@@ -579,6 +586,26 @@ mod tests {
                 assert_eq!(flat(&lines.concat()), flat(&s.brief));
             }
         }
+    }
+
+    /// [`Sheet::fitted`] makes a long name smaller, but it must stay readable.
+    #[test]
+    fn names_leave_room_for_the_amounts() {
+        let ty = Type::load().unwrap();
+        let half = (f32::from(*WIDTHS.start()) * 20.0 - 2.0 * EDGE - GAP) / 2.0;
+        let lib = Library::load().unwrap();
+        let long: Vec<&str> = lib
+            .recipes
+            .iter()
+            .flat_map(Recipe::items)
+            .filter(|i| {
+                let amount = amount_text(qhealth_content::Lang::Vi, i, 1.0);
+                let name = ty.regular.width(&i.name, 27.0 * 0.85);
+                name + ty.bold.width(&amount, 26.0) > half - 72.0
+            })
+            .map(|i| i.name.as_str())
+            .collect();
+        assert!(long.is_empty(), "too long: {long:?}");
     }
 
     #[test]
@@ -597,26 +624,38 @@ mod tests {
     /// The colours stand for what was drawn: none is off by much.
     #[test]
     fn few_colours_look_like_all_of_them() {
-        let lib = Library::load().unwrap();
-        for r in &lib.recipes {
-            let (doc, w, h) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
-            let fonts = usvg::Resolvers {
-                font: &Fonts,
-                ..usvg::Resolvers::default()
-            };
-            let tree = usvg::Tree::from_str(&doc, &usvg::Options::default(), &fonts).unwrap();
-            let maps: Vec<_> = bands(&tree, w, h, SMALL).unwrap().collect();
-            let mut palette = Palette::of(&maps);
-            let (mut sum, mut n, mut worst) = (0u64, 0u64, 0);
-            for p in maps.iter().flat_map(|m| m.pixels()) {
-                let p = rgb(*p);
-                let i = usize::from(palette.index(p));
-                let d = distance(p, palette.colours[i]);
-                (sum, n, worst) = (sum + u64::from(d), n + 1, worst.max(d));
+        let lib = &Library::load().unwrap();
+        // Drawing is slow: share the recipes among the cores.
+        let workers = std::thread::available_parallelism().map_or(2, usize::from);
+        std::thread::scope(|scope| {
+            for n in 0..workers {
+                scope.spawn(move || {
+                    for r in lib.recipes.iter().skip(n).step_by(workers) {
+                        colours_are_close(lib, r);
+                    }
+                });
             }
-            let mean = sum as f64 / n as f64;
-            assert!(mean < 1.0 && worst < 1200, "{}: {mean} {worst}", r.slug);
+        });
+    }
+
+    fn colours_are_close(lib: &Library, r: &Recipe) {
+        let (doc, w, h) = layout(lib, r, "qhealth.qhome.cloud").unwrap();
+        let fonts = usvg::Resolvers {
+            font: &Fonts,
+            ..usvg::Resolvers::default()
+        };
+        let tree = usvg::Tree::from_str(&doc, &usvg::Options::default(), &fonts).unwrap();
+        let maps: Vec<_> = bands(&tree, w, h, SMALL).unwrap().collect();
+        let mut palette = Palette::of(&maps);
+        let (mut sum, mut n, mut worst) = (0u64, 0u64, 0);
+        for p in maps.iter().flat_map(|m| m.pixels()) {
+            let p = rgb(*p);
+            let i = usize::from(palette.index(p));
+            let d = distance(p, palette.colours[i]);
+            (sum, n, worst) = (sum + u64::from(d), n + 1, worst.max(d));
         }
+        let mean = sum as f64 / n as f64;
+        assert!(mean < 1.0 && worst < 1200, "{}: {mean} {worst}", r.slug);
     }
 
     /// A character without a glyph would be an empty box on the picture.

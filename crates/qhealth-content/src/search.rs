@@ -91,7 +91,7 @@ ngày những các làm sao thế ăn uống dùng nhất tôi mình con hay t�
 cách như độ phải loại chất thuốc thực phẩm bệnh nhiều giàu tuổi tháng tác dụng";
 
 /// Everyday phrase → the words the pages use.
-const PHRASES: [(&str, &str); 26] = [
+const PHRASES: [(&str, &str); 30] = [
     ("cao huyết áp", "tăng huyết áp"),
     ("huyết áp cao", "tăng huyết áp"),
     ("đái tháo đường", "tiểu đường"),
@@ -118,6 +118,11 @@ const PHRASES: [(&str, &str); 26] = [
     ("gout", "gút"),
     ("chân răng", "lợi"),
     ("bổ máu", "thiếu máu sắt"),
+    // A sauce, not a fever; see `Library::build_index`.
+    ("nước sốt", "nước xốt"),
+    ("sốt cà", "xốt cà"),
+    ("sốt dầu hào", "xốt dầu hào"),
+    ("sốt mận", "xốt mận"),
 ];
 
 /// Names of illnesses whose words mean something else apart: a page on

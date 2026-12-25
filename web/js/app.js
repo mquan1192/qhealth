@@ -181,7 +181,8 @@ function setupPortions(box) {
       const { g, qty, unit, about } = el.dataset;
       const q = Number(qty) * k;
       const measure = qty === undefined ? unit : unit.replace("{0}", Math.abs(q - 0.5) < 0.01 ? "½" : format.format(q));
-      const grams = g === undefined ? "" : `${about === undefined ? "" : "≈"}${format.format(Math.round(Number(g) * k))} g`;
+      const n = Number(g) * k;
+      const grams = g === undefined ? "" : `${about === undefined ? "" : "≈"}${format.format(n < 10 ? Math.round(n * 10) / 10 : Math.round(n))} g`;
       el.textContent = [grams, measure].filter(Boolean).join(" · ");
     }
   };

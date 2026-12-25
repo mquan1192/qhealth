@@ -4,20 +4,50 @@
 <header class="page-head t-food">
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
+  <form class="hero-search" action="{{ page.lang.base() }}/nau-an" method="get" role="search">
+    <label class="sr" for="rq">{{ page.t("Tìm món hoặc nguyên liệu") }}</label>
+    <input id="rq" name="q" type="search" value="{{ q }}" placeholder="{{ page.t("Tên món, nguyên liệu") }}" autocomplete="off" enterkeyhint="search" maxlength="100">
+    {% for h in hidden %}<input type="hidden" name="{{ h.0 }}" value="{{ h.1 }}">{% endfor %}
+    <button type="submit">{{ page.t("Tìm món") }}</button>
+  </form>
 </header>
-{% for g in groups %}
-<section class="block" aria-labelledby="rg-{{ loop.index }}">
-  <h2 id="rg-{{ loop.index }}">{{ page.t(g.label) }}</h2>
-  <ul class="cards recipe-cards">{% for c in g.items %}
+<section class="filters" aria-label="{{ page.t("Lọc món") }}">
+{% for row in rows %}
+  <div class="filter">
+    <h2 id="f-{{ loop.index }}">{{ page.t(row.label) }}</h2>
+    <ul class="age-chips" aria-labelledby="f-{{ loop.index }}">{% for c in row.chips %}
+      <li>{% if c.count == 0 && !c.on %}<span class="chip-off">{{ page.t(c.label) }} <span class="n">0</span></span>{% else %}<a href="{{ c.href }}"{% if c.on %} aria-current="true"{% endif %}>{{ page.t(c.label) }} <span class="n">{{ c.count }}</span>{% if c.on %} <span class="x" aria-hidden="true">×</span><span class="sr">{{ page.t("đang chọn, bấm để bỏ") }}</span>{% endif %}</a>{% endif %}</li>{% endfor %}
+    </ul>
+  </div>
+{% endfor %}
+</section>
+<section class="block" aria-labelledby="found">
+  <div class="found">
+    <h2 id="found">{% if q.is_empty() %}{{ page.f("{0} món", total) }}{% else %}{{ page.f2("{0} món cho “{1}”", total, q) }}{% endif %}</h2>
+    {% if any %}<a href="{{ clear }}">{{ page.t("Xem tất cả món") }}</a>{% endif %}
+  </div>
+{% if cards.is_empty() %}
+  {% if drops.is_empty() && hidden.is_empty() %}<p>{{ page.t("Chưa có món nào khớp. Thử tên khác, hoặc tên một nguyên liệu như “gà”, “nấm”.") }}</p>
+  {% else if drops.is_empty() %}<p>{{ page.t("Không món nào khớp hết các lựa chọn. Bấm vào lựa chọn đang bật ở trên để bỏ bớt.") }}</p>
+  {% else %}<p>{{ page.t("Không món nào khớp hết các lựa chọn. Bỏ bớt một lựa chọn:") }}</p>
+  <ul class="drops">{% for d in drops %}<li><a class="btn btn-line" href="{{ d.href }}">{{ page.f2("Bỏ “{0}”: {1} món", page.t(d.label), d.count) }}</a></li>{% endfor %}</ul>{% endif %}
+{% endif %}
+  <ul class="cards recipe-cards">{% for c in cards %}
     <li><a class="card recipe-card" href="{{ page.lang.base() }}/nau-an/{{ c.r.slug }}">
-      <img src="{{ c.photo }}" alt="{{ c.r.photo_alt }}" width="960" height="540">
+      <img src="{{ c.photo }}" alt="{{ c.r.photo_alt }}" width="480" height="270"{% if loop.index > 4 %} loading="lazy"{% endif %} decoding="async">
       <span class="card-title">{{ c.r.name }}</span>
       <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }}</span>
       <span class="card-sub">{{ c.r.summary }}</span>
-      <span class="tags">{% for t in c.r.tags %}<span>{{ t }}</span>{% endfor %}</span>
-      <span class="card-meta">{{ page.f("Theo kênh YouTube {0}", c.r.video.channel) }}</span>
+      <span class="card-meta">{{ page.f2("{0} · kênh {1}", page.t(c.r.group.label()), c.r.video.channel) }}</span>
     </a></li>{% endfor %}
   </ul>
+{% if last > 1 %}
+  <nav class="pager" aria-label="{{ page.t("Trang") }}">
+    {% if at > 1 %}<a rel="prev" href="{{ before }}">← {{ page.t("Trang trước") }}</a>{% else %}<span></span>{% endif %}
+    <span>{{ page.f2("Trang {0} / {1}", at, last) }}</span>
+    {% if at < last %}<a rel="next" href="{{ after }}">{{ page.t("Trang sau") }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+{% endif %}
+  <p class="muted">{{ page.t("Calo, đạm, muối là ước tính cho một phần. Món chay ở đây không có thịt, cá, nước mắm, dầu hào, nhưng có thể có trứng, sữa.") }}</p>
 </section>
-{% endfor %}
 {% endblock %}

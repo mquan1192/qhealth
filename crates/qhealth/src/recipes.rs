@@ -20,19 +20,69 @@ use crate::poster;
 /// `muoi-duong-chat-beo` cites it).
 const SALT_A_DAY: f64 = 5.0;
 
+/// The photo of the finished dish at 480 × 270, for the list.
+pub const SMALL_PHOTO: &str = "nho";
+
 /// The drawings of the steps, for the page and the picture. Without the
 /// `<svg>` around them, 240 × 160; the classes `a-…` move on the page.
 pub fn art(name: &str) -> &'static str {
-    match name {
-        "rua-rau" => include_str!("../../../web/art/rua-rau.svg"),
-        "che-rau" => include_str!("../../../web/art/che-rau.svg"),
-        "nuoc-tron" => include_str!("../../../web/art/nuoc-tron.svg"),
-        "thai-bo" => include_str!("../../../web/art/thai-bo.svg"),
-        "phi-thom" => include_str!("../../../web/art/phi-thom.svg"),
-        "xao-bo" => include_str!("../../../web/art/xao-bo.svg"),
-        "de-rao" => include_str!("../../../web/art/de-rao.svg"),
-        "tron-goi" => include_str!("../../../web/art/tron-goi.svg"),
-        _ => "",
+    macro_rules! drawings {
+        ($($n:literal)*) => {
+            match name {
+                $($n => include_str!(concat!("../../../web/art/", $n, ".svg")),)*
+                _ => "",
+            }
+        };
+    }
+    drawings! {
+        "bay-dia"
+        "ca-uop"
+        "cat-rau"
+        "che-rau"
+        "chien-ngap-dau"
+        "chien-thit"
+        "com-chien"
+        "de-rao"
+        "gia-coi"
+        "hap"
+        "hap-muc"
+        "kho-ca"
+        "kho-thit"
+        "khuay-bot"
+        "loc-nuoc"
+        "luoc-ga"
+        "luoc-trung"
+        "mien-rao"
+        "muc"
+        "nau-com"
+        "ngam-nuoc"
+        "noi-day-nap"
+        "noi-soi"
+        "nuoc-tron"
+        "nuong"
+        "phi-thom"
+        "rua-rau"
+        "ruoi-sot"
+        "sot-soi"
+        "thai-bo"
+        "to-canh"
+        "to-chao"
+        "tom"
+        "tron-do"
+        "tron-ga"
+        "tron-goi"
+        "trung-chao"
+        "tu-lanh"
+        "uop"
+        "uop-muoi"
+        "vo-vien"
+        "xao-bo"
+        "xao-mien"
+        "xao-rau"
+        "xao-tom"
+        "xay"
+        "xe-ga"
+        "xien-que"
     }
 }
 
@@ -71,7 +121,14 @@ pub fn clock(seconds: u32) -> String {
 pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
     let grams = i.g.map(|g| {
         let about = if i.assumed { "≈" } else { "" };
-        format!("{about}{} g", lang.num((g * scale).round()))
+        let g = g * scale;
+        // "1,5 g muối", but "24 g".
+        let g = if g < 10.0 {
+            (g * 10.0).round() / 10.0
+        } else {
+            g.round()
+        };
+        format!("{about}{} g", lang.num(g))
     });
     let measure = match i.qty {
         Some(q) if (q * scale - 0.5).abs() < 0.01 => i.unit.replace("{0}", "½"),
@@ -83,59 +140,6 @@ pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
         .filter(|s| !s.is_empty())
         .collect::<Vec<_>>()
         .join(" · ")
-}
-
-// ---------------------------------------------------------------- list
-
-pub struct RecipeCard<'a> {
-    pub r: &'a Recipe,
-    pub photo: &'a str,
-    pub facts: Facts,
-}
-
-pub struct RecipeGroupView<'a> {
-    pub label: &'static str,
-    pub items: Vec<RecipeCard<'a>>,
-}
-
-#[derive(Template)]
-#[template(path = "recipes.html")]
-struct RecipesPage<'a> {
-    page: Chrome<'a>,
-    groups: Vec<RecipeGroupView<'a>>,
-}
-
-pub async fn list(s: Site) -> Response {
-    let lib = s.lib();
-    let groups = RecipeGroup::ALL
-        .iter()
-        .map(|&g| RecipeGroupView {
-            label: g.label(),
-            items: lib
-                .recipes
-                .iter()
-                .filter(|r| r.group == g)
-                .map(|r| RecipeCard {
-                    r,
-                    photo: s.assets.url(&r.photo_file(&r.photo)),
-                    facts: Facts::of(lib, r),
-                })
-                .collect(),
-        })
-        .filter(|g| !g.items.is_empty())
-        .collect();
-    let page = chrome(
-        &s,
-        "Nấu ăn: công thức từng bước",
-        "Công thức có hình cho từng bước, calo và muối của mỗi phần, kèm ảnh tóm tắt để tải về.",
-        "thuc-pham",
-        "/nau-an",
-    );
-    html(
-        StatusCode::OK,
-        RecipesPage { page, groups }.render(),
-        PAGE_CACHE,
-    )
 }
 
 // ---------------------------------------------------------------- one recipe
@@ -219,7 +223,8 @@ fn bars(lib: &Library, r: &Recipe) -> Vec<Bar> {
         .map(|&(_, name, kcal)| (name, kcal))
         .chain((rest > 0.0).then_some((lib.t("Còn lại"), rest)))
         .map(|(name, kcal)| Bar {
-            name: name.to_owned(),
+            // "Thịt sườn (từ 1 kg sườn đã nấu chín)": the list says the rest.
+            name: name.split(" (").next().unwrap_or(name).to_owned(),
             kcal: lib.lang.num(kcal.round()),
             width: format!("{:.1}", kcal / longest * 100.0),
         })
@@ -393,9 +398,11 @@ mod tests {
             for s in &r.steps {
                 assert!(!art(&s.art).is_empty(), "{}: drawing {:?}", r.slug, s.art);
             }
+            assert!(!art(r.cover()).is_empty(), "{}: cover", r.slug);
             for p in r.photos() {
                 assets.url(&r.photo_file(p));
             }
+            assets.url(&r.photo_file(SMALL_PHOTO));
         }
     }
 
@@ -408,6 +415,7 @@ mod tests {
             qty,
             unit: unit.into(),
             assumed,
+            meatless: false,
         };
         let vi = |i: &RecipeItem, k| amount_text(Lang::Vi, i, k);
         let oil = item(Some(24.0), Some(2.0), "{0} muỗng canh", true);
@@ -415,6 +423,7 @@ mod tests {
         assert_eq!(vi(&oil, 0.25), "≈6 g · ½ muỗng canh");
         assert_eq!(vi(&oil, 0.75), "≈18 g · 1,5 muỗng canh");
         assert_eq!(vi(&item(None, None, "tùy thích", false), 1.0), "tùy thích");
+        assert_eq!(vi(&item(Some(1.5), None, "", false), 1.0), "1,5 g");
         assert_eq!(vi(&item(Some(200.0), None, "", false), 1.0), "200 g");
     }
 }

@@ -1,0 +1,598 @@
+# Cooking pages made from YouTube videos, with the channel owner's consent. See goi.toml for the fields.
+
+[[recipe]]
+slug = "ca-nuc-kho"
+name = "Cá nục kho"
+name_en = "Braised mackerel"
+aliases = ["cá kho", "cá thu kho", "cá saba kho", "cá nục Na Uy kho"]
+group = "braise"
+tags = ["Cá", "Kho", "Cơm nhà"]
+servings = 4
+summary = "Cá nục Na Uy kho với hành tây phi vàng, nên có màu đẹp mà không cần nước màu. Đậm vị, ăn với cơm trắng."
+photo = "xong"
+photo_alt = "Cá nục kho màu nâu đỏ với ớt khô trong chảo"
+lighter = [
+  { text = "Dùng 2 muỗng canh dầu thay vì 3", food = "dau-an", g = 12.0 },
+  { text = "Dùng 20 g nước mắm thay vì 30 g", food = "nuoc-mam", g = 10.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 4 phần.",
+  "Video dùng phi lê cá Na Uy, là cá thu Đại Tây Dương, béo hơn cá nục ở Việt Nam.",
+  "Tương ớt ngọt không có trong nguồn số liệu, nên tính tạm theo sốt mận; muối thật có thể cao hơn một ít.",
+  "Số liệu tính như khi ăn hết nước kho; chừa lại nước thì muối và dầu đều giảm.",
+  "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "DAsP_xJ_YEs"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Cá và gia vị ướp"
+items = [
+  { name = "Phi lê cá nục Na Uy", food = "ca-thu-dai-tay-duong", g = 400.0 },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Nước kho"
+items = [
+  { name = "Hành tây", food = "hanh-tay", g = 100.0, qty = 1.0, unit = "{0} củ nhỏ" },
+  { name = "Tỏi", food = "toi", g = 5.0, qty = 2.0, unit = "{0} tép" },
+  { name = "Dầu ăn", food = "dau-an", g = 36.0, qty = 3.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Nước", qty = 200.0, unit = "{0} ml" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Tương ớt ngọt", food = "sot-man", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Ớt khô", qty = 5.0, unit = "{0} trái" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.steps]]
+title = "Rửa cá, lau khô"
+art = "ca-uop"
+start = 38
+end = 60
+brief = "Cá đông lạnh thì để rã đông khoảng 2 giờ. Rửa sạch rồi lau thật khô."
+body = [
+  "Cá đông lạnh thì lấy ra rã đông khoảng 2 giờ.",
+  "Rửa sạch dưới vòi nước lạnh.",
+  "Dùng giấy bếp lau thật khô cả hai mặt.",
+]
+why = "Cá khô thì gia vị dễ bám và ít bắn dầu."
+photos = [
+  { file = "b1", alt = "Phi lê cá xếp trong hộp thủy tinh" },
+]
+
+[[recipe.steps]]
+title = "Ướp cá"
+art = "ca-uop"
+start = 60
+end = 87
+brief = "Rắc ½ muỗng cà phê muối và ½ muỗng cà phê tiêu đều hai mặt cá. Để 15 phút."
+body = [
+  "Rắc ½ muỗng cà phê muối và ½ muỗng cà phê tiêu.",
+  "Xoa đều hai mặt.",
+  "Để 15 phút cho thấm.",
+]
+photos = [
+  { file = "b1b", alt = "Phi lê cá đang ướp muối tiêu" },
+]
+
+[[recipe.steps]]
+title = "Băm hành tây, tỏi"
+art = "cat-rau"
+start = 94
+end = 125
+brief = "Băm nhỏ 100 g hành tây và 2 tép tỏi."
+body = [
+  "Bóc vỏ 1 củ hành tây nhỏ, băm nhỏ.",
+  "Băm nhỏ 2 tép tỏi.",
+]
+why = "Hành càng nhỏ càng nhanh vàng và tan vào nước kho."
+photos = [
+  { file = "b2", alt = "Băm hành tây trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Phi hành tỏi"
+art = "phi-thom"
+start = 134
+end = 170
+brief = "Làm nóng 3 muỗng canh dầu. Cho hành tây và tỏi vào, phi lửa lớn tới khi vàng nhạt."
+body = [
+  "Làm nóng 3 muỗng canh dầu trong chảo sâu lòng.",
+  "Cho hành tây và tỏi vào.",
+  "Đảo đều trên lửa lớn tới khi hành vàng nhạt.",
+]
+why = "Hành tây phi vàng tạo màu nâu đẹp, thay cho nước màu."
+photos = [
+  { file = "b3", alt = "Hành tây và tỏi đang phi trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Xếp cá vào chảo"
+art = "kho-ca"
+start = 170
+end = 198
+brief = "Hạ lửa vừa. Xếp cá vào, mặt da quay lên. Để tới khi hành chuyển vàng nâu."
+body = [
+  "Hạ xuống lửa vừa.",
+  "Xếp cá vào chảo, mặt da quay lên trên.",
+  "Để yên, thỉnh thoảng đảo hành quanh cá tới khi hành vàng nâu.",
+]
+photos = [
+  { file = "b4", alt = "Phi lê cá xếp trong chảo, da quay lên" },
+]
+
+[[recipe.steps]]
+title = "Cho nước và gia vị"
+art = "sot-soi"
+start = 198
+end = 237
+brief = "Đổ 200 ml nước. Thêm 2 muỗng canh nước mắm, 2 muỗng canh tương ớt ngọt và 5 trái ớt khô."
+body = [
+  "Đổ 200 ml nước quanh chảo.",
+  "Thêm 2 muỗng canh (30 g) nước mắm.",
+  "Thêm 2 muỗng canh (40 g) tương ớt ngọt.",
+  "Cho 5 trái ớt khô vào; không ăn cay thì bỏ ớt.",
+]
+photos = [
+  { file = "b5", alt = "Cho tương ớt ngọt vào chảo cá" },
+  { file = "b5b", alt = "Rưới nước kho lên cá" },
+]
+
+[[recipe.steps]]
+title = "Kho tới khi sệt"
+art = "kho-ca"
+start = 237
+end = 258
+brief = "Kho lửa vừa tới khi nước sệt lại và bám vào cá. Thỉnh thoảng múc nước rưới lên mặt cá."
+body = [
+  "Giữ lửa vừa cho nước sôi đều.",
+  "Thỉnh thoảng múc nước kho rưới lên mặt cá.",
+  "Nước sệt lại thì được. Định để hâm lại thì chừa nhiều nước hơn.",
+]
+photos = [
+  { file = "b6", alt = "Nước kho đã sệt quanh cá" },
+]
+
+[[recipe.steps]]
+title = "Rắc tiêu, dọn ra"
+art = "bay-dia"
+start = 258
+end = 275
+brief = "Rắc ½ muỗng cà phê tiêu rồi tắt bếp. Ăn nóng với cơm trắng."
+body = [
+  "Rắc thêm ½ muỗng cà phê tiêu, tắt bếp.",
+  "Dọn ra ăn nóng với cơm trắng và rau luộc.",
+]
+photos = [
+  { file = "b7", alt = "Gắp miếng cá kho bằng đũa" },
+]
+
+[[recipe]]
+slug = "thit-vien-kho-trung-cut"
+name = "Thịt viên kho trứng cút"
+name_en = "Braised pork meatballs with quail eggs"
+aliases = ["thịt viên kho", "xíu mại kho trứng cút", "thịt kho trứng cút"]
+group = "braise"
+tags = ["Thịt heo", "Trứng cút", "Kho", "Cơm nhà"]
+servings = 5
+summary = "Thịt vai heo xay, hấp sơ rồi kho với nước dừa và trứng cút. Viên thịt dai, không khô, màu nâu đẹp tự nhiên."
+photo = "xong"
+photo_alt = "Tô thịt viên kho trứng cút màu nâu bóng"
+lighter = [
+  { text = "Dùng 15 g đường thắng thay vì 30 g", food = "duong-kinh", g = 15.0 },
+  { text = "Nêm 2 muỗng canh nước mắm khi kho thay vì 3", food = "nuoc-mam", g = 18.0 },
+  { text = "Dùng 250 ml nước dừa và 250 ml nước lọc", food = "nuoc-dua", g = 250.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 5 phần, mỗi phần khoảng 6 viên.",
+  "Bột nêm tính theo bột nước dùng gà của Mỹ; hạt nêm nhà bạn có thể mặn khác, hãy xem nhãn.",
+  "Hành phi, bột nổi và tiêu không tính vào calo vì lượng nhỏ.",
+  "Số liệu tính như khi ăn hết nước kho; chừa lại nước thì muối và đường đều giảm.",
+  "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "1dRGeIiKtR0"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Thịt viên"
+items = [
+  { name = "Thịt vai heo", food = "thit-vai-lon", g = 500.0 },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 8.0 },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", g = 1.0 },
+  { name = "Nước", qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Vụn bánh mì", food = "vun-banh-mi", g = 20.0 },
+  { name = "Hành phi", g = 12.0 },
+  { name = "Tiêu", g = 1.0 },
+]
+
+[[recipe.parts]]
+title = "Nước mắm tỏi ớt"
+items = [
+  { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép", assumed = true },
+  { name = "Ớt đỏ", qty = 1.0, unit = "{0} trái" },
+  { name = "Đường", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 8.0, qty = 0.5, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Kho"
+items = [
+  { name = "Trứng cút", food = "trung-cut", g = 108.0, qty = 12.0, unit = "{0} quả", assumed = true },
+  { name = "Đường để thắng", food = "duong-kinh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn", food = "dau-an", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Hành tím", food = "hanh-tim", g = 20.0 },
+  { name = "Nước dừa", food = "nuoc-dua", g = 500.0 },
+  { name = "Nước mắm", food = "nuoc-mam", g = 54.0, qty = 3.0, unit = "{0} muỗng canh", assumed = true },
+]
+
+[[recipe.steps]]
+title = "Thái nhỏ thịt, ướp"
+art = "thai-bo"
+start = 40
+end = 110
+brief = "Thái 500 g thịt vai heo thành miếng nhỏ. Trộn với muối, đường, bột nêm, bột nổi và 1 muỗng canh nước."
+body = [
+  "Rửa thịt, lau khô, thái miếng nhỏ cho dễ xay.",
+  "Trộn với 3 g muối, 8 g đường, 4 g bột nêm, 1 g bột nổi và 15 g nước.",
+  "Cho vào túi, dàn mỏng ra.",
+]
+photos = [
+  { file = "b1", alt = "Thái thịt vai heo thành miếng nhỏ" },
+  { file = "b1b", alt = "Thịt ướp gia vị trong túi" },
+]
+
+[[recipe.steps]]
+title = "Để ngăn đá"
+art = "tu-lanh"
+start = 110
+end = 133
+brief = "Để thịt vào ngăn đá 90–120 phút cho thật lạnh, hơi cứng."
+body = [
+  "Dàn mỏng túi thịt cho mau lạnh.",
+  "Để ngăn đá 90–120 phút. Thịt hơi cứng nhưng chưa đông hẳn là được.",
+]
+why = "Thịt lạnh khi xay sẽ dai và mịn, không bị bở."
+photos = []
+
+[[recipe.steps]]
+title = "Luộc trứng cút"
+art = "luoc-trung"
+start = 135
+end = 196
+brief = "Luộc 12 trứng cút 5 phút. Ngâm nước lạnh rồi bóc vỏ."
+body = [
+  "Cho trứng vào nồi nước, luộc 5 phút.",
+  "Vớt ra ngâm nước lạnh.",
+  "Bóc vỏ, để riêng.",
+]
+why = "Ngâm nước lạnh thì vỏ dễ bóc."
+photos = [
+  { file = "b2", alt = "Trứng cút đang luộc trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Giã tỏi ớt"
+art = "gia-coi"
+start = 196
+end = 240
+brief = "Giã 2 tép tỏi, 1 trái ớt với 15 g đường. Thêm 18 g nước mắm và 8 g nước cốt chanh."
+body = [
+  "Giã nhuyễn tỏi, ớt với 15 g đường.",
+  "Thêm 1 muỗng canh nước mắm và ½ muỗng canh nước cốt chanh.",
+  "Khuấy cho tan đường, để riêng.",
+]
+photos = [
+  { file = "b3", alt = "Nước mắm tỏi ớt trong cối" },
+]
+
+[[recipe.steps]]
+title = "Xay thịt"
+art = "xay"
+start = 240
+end = 308
+brief = "Xay thịt lạnh khoảng 2 phút tới khi mịn và dẻo."
+body = [
+  "Cho thịt lạnh vào máy xay.",
+  "Xay khoảng 2 phút, dừng vài lần để vét thành cối.",
+  "Thịt mịn, dẻo và dính là được.",
+]
+photos = [
+  { file = "b4", alt = "Thịt đã xay mịn trong máy" },
+]
+
+[[recipe.steps]]
+title = "Trộn và vo viên"
+art = "vo-vien"
+start = 310
+end = 370
+brief = "Trộn thịt với 20 g vụn bánh mì, 12 g hành phi và 1 g tiêu. Vo thành khoảng 29 viên."
+body = [
+  "Cho 20 g vụn bánh mì, 12 g hành phi và 1 g tiêu vào thịt.",
+  "Trộn đều tay.",
+  "Thoa chút dầu lên tay, vo thành khoảng 29 viên bằng nhau.",
+]
+why = "Vụn bánh mì giữ nước nên viên thịt không bị khô."
+photos = [
+  { file = "b5", alt = "Trộn hành phi và vụn bánh mì vào thịt" },
+  { file = "b5b", alt = "Vo thịt thành viên" },
+]
+
+[[recipe.steps]]
+title = "Hấp sơ"
+art = "hap"
+start = 370
+end = 410
+brief = "Nước sôi thì cho thịt viên vào hấp 10 phút."
+body = [
+  "Đun sôi nước trong xửng.",
+  "Xếp thịt viên vào, hấp 10 phút.",
+]
+why = "Hấp trước thì viên thịt tròn, không vỡ khi kho."
+photos = [
+  { file = "b6", alt = "Xửng tre hấp thịt viên" },
+]
+
+[[recipe.steps]]
+title = "Thắng đường, phi hành"
+art = "phi-thom"
+start = 412
+end = 455
+brief = "Đun 30 g đường với 1 muỗng canh dầu tới khi vàng nâu. Cho 20 g hành tím vào đảo thơm."
+body = [
+  "Cho 2 muỗng canh đường và 1 muỗng canh dầu vào nồi.",
+  "Đun lửa vừa tới khi đường tan và có màu vàng nâu.",
+  "Cho hành tím thái lát vào, đảo nhanh cho thơm.",
+]
+why = "Đường cháy rất nhanh; vừa vàng nâu là phải cho hành vào ngay."
+photos = [
+  { file = "b7", alt = "Hành tím đảo trong đường thắng" },
+]
+
+[[recipe.steps]]
+title = "Đảo thịt với nước mắm tỏi ớt"
+art = "kho-thit"
+start = 455
+end = 487
+brief = "Cho thịt viên vào đảo đều. Rưới nước mắm tỏi ớt, đảo tới khi thịt bóng màu."
+body = [
+  "Cho thịt viên vào nồi, đảo nhẹ cho áo đều màu.",
+  "Rưới hết chén nước mắm tỏi ớt.",
+  "Đảo tới khi gia vị bám đều.",
+]
+photos = [
+  { file = "b7b", alt = "Thịt viên áo đều nước màu" },
+]
+
+[[recipe.steps]]
+title = "Kho với nước dừa"
+art = "kho-thit"
+start = 487
+end = 560
+brief = "Đổ 500 ml nước dừa, cho trứng cút và 3 muỗng canh nước mắm. Kho lửa nhỏ 45–60 phút tới khi nước sệt."
+body = [
+  "Đổ 500 ml nước dừa vào nồi.",
+  "Cho trứng cút đã bóc vỏ vào.",
+  "Nêm 3 muỗng canh nước mắm; ăn nhạt thì bắt đầu với 2 muỗng.",
+  "Kho lửa nhỏ 45–60 phút, thỉnh thoảng trở nhẹ, tới khi nước sệt và bóng.",
+]
+why = "Lửa nhỏ thì thịt thấm và trứng không bị cứng."
+photos = [
+  { file = "b8", alt = "Trứng cút và thịt viên trong nồi nước dừa" },
+  { file = "b8b", alt = "Nước kho đã sệt và bóng" },
+]
+
+[[recipe]]
+slug = "suon-sot-dau-hao"
+name = "Sườn sốt dầu hào"
+name_en = "Pork ribs in oyster sauce"
+aliases = ["sườn heo sốt dầu hào", "sườn rim dầu hào", "sườn xào dầu hào"]
+group = "braise"
+tags = ["Sườn heo", "Cơm nhà", "Tận dụng sườn nấu nước lèo"]
+servings = 5
+summary = "Sườn đã luộc nấu nước lèo, áo bột chiên giòn rồi đảo với nước tương, dầu hào và tương ớt ngọt. Cách hay để dùng hết sườn sau khi nấu phở, bún."
+photo = "xong"
+photo_alt = "Sườn sốt dầu hào với hành tây, ớt và hành lá trong chảo"
+lighter = [
+  { text = "Áp chảo với ít dầu thay vì chiên ngập", food = "dau-an", g = 15.0 },
+  { text = "Dùng 1 muỗng canh dầu để làm sốt thay vì 2", food = "dau-an", g = 12.0 },
+  { text = "Dùng 1 muỗng canh nước tương thay vì 2", food = "nuoc-tuong", g = 15.0 },
+]
+notes = [
+  "Kênh ghi món này cho 5 phần, dùng 1 kg sườn sụn đã nấu chín, tính cả xương.",
+  "QHealth tính phần thịt ăn được là 600 g và lượng dầu chiên ngấm vào sườn là 15 g; phần dầu còn lại đổ bỏ.",
+  "Sườn đã luộc nên một phần mỡ đã ra nước lèo; số liệu lấy theo sườn om nên có thể cao hơn thật.",
+  "Tương ớt ngọt không có trong nguồn số liệu, nên tính tạm theo sốt mận; muối thật có thể cao hơn một ít.",
+  "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "1Ef9qKBsLSg"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Sườn"
+items = [
+  { name = "Thịt sườn (từ 1 kg sườn chín)", food = "suon-lon-chin", g = 600.0, assumed = true },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột bắp", food = "bot-bap", g = 16.0, qty = 2.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Dầu chiên (phần ngấm vào)", food = "dau-an", g = 15.0, assumed = true },
+]
+
+[[recipe.parts]]
+title = "Nước sốt"
+items = [
+  { name = "Nước tương", food = "nuoc-tuong", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Dầu hào", food = "dau-hao", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Tương ớt ngọt", food = "sot-man", g = 45.0, qty = 3.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Rau và gia vị"
+items = [
+  { name = "Hành tây", food = "hanh-tay", g = 150.0, qty = 1.0, unit = "{0} củ" },
+  { name = "Ớt sừng", food = "ot-tuoi", g = 50.0, qty = 2.0, unit = "{0} trái" },
+  { name = "Tiêu, hành lá", unit = "tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Luộc sườn"
+art = "noi-soi"
+start = 28
+end = 83
+brief = "Dùng 1 kg sườn đã nấu nước lèo. Chưa có thì luộc sườn với hành tây và rễ ngò trong 2 lít nước tới khi mềm."
+body = [
+  "Có sườn nấu nước lèo còn dư thì dùng luôn.",
+  "Nếu chưa có: cho sườn vào 2 lít nước với hành tây và 5–6 rễ ngò, nấu tới khi mềm.",
+  "Vớt sườn ra; nước để dành nấu canh hoặc bún.",
+]
+photos = [
+  { file = "b1", alt = "Sườn luộc với hành tây và rễ ngò" },
+]
+
+[[recipe.steps]]
+title = "Để nguội, ướp bột nêm"
+art = "uop"
+start = 83
+end = 105
+brief = "Để sườn nguội. Trộn với 1 muỗng cà phê bột nêm, để 15 phút."
+body = [
+  "Cắt sườn thành miếng vừa ăn, để nguội.",
+  "Trộn đều với 1 muỗng cà phê bột nêm gà.",
+  "Để 15 phút.",
+]
+photos = [
+  { file = "b2", alt = "Sườn đã luộc cắt miếng nhỏ" },
+]
+
+[[recipe.steps]]
+title = "Pha nước sốt"
+art = "nuoc-tron"
+start = 105
+end = 152
+brief = "Khuấy đều 2 muỗng canh nước tương, 1 muỗng canh dầu hào và 3 muỗng canh tương ớt ngọt."
+body = [
+  "Cho 2 muỗng canh nước tương, 1 muỗng canh dầu hào và 3 muỗng canh tương ớt ngọt vào chén.",
+  "Khuấy đều, nếm thử cho vừa miệng.",
+]
+why = "Pha sẵn thì khi xào không phải nêm vội."
+photos = [
+  { file = "b3", alt = "Pha dầu hào với nước tương" },
+]
+
+[[recipe.steps]]
+title = "Cắt ớt, hành tây, tỏi"
+art = "cat-rau"
+start = 152
+end = 178
+brief = "Cắt xéo 2 trái ớt dày 3–4 mm. Cắt hành tây thành múi. Băm nhỏ 2 tép tỏi."
+body = [
+  "Cắt xéo 2 trái ớt, dày 3–4 mm.",
+  "Cắt 1 củ hành tây thành múi.",
+  "Băm nhỏ 2 tép tỏi.",
+]
+photos = [
+  { file = "b4", alt = "Cắt ớt đỏ trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Áo bột bắp"
+art = "uop"
+start = 178
+end = 198
+brief = "Rắc 2 muỗng canh bột bắp lên sườn, trộn đều rồi chiên ngay."
+body = [
+  "Rắc 2 muỗng canh bột bắp lên sườn.",
+  "Trộn nhanh cho bột bám đều.",
+  "Chiên ngay, đừng để lâu.",
+]
+why = "Để lâu thì bột hút ẩm, chiên không giòn."
+photos = [
+  { file = "b5", alt = "Rắc bột bắp lên sườn" },
+]
+
+[[recipe.steps]]
+title = "Chiên sườn lửa lớn"
+art = "chien-thit"
+start = 198
+end = 235
+brief = "Làm nóng 50 ml dầu. Cho sườn vào chiên lửa lớn 45–60 giây tới khi vàng. Vớt ra, đổ bỏ dầu."
+body = [
+  "Làm thật nóng 50 ml dầu.",
+  "Cho sườn vào, chiên lửa lớn 45–60 giây, đảo đều.",
+  "Mặt ngoài vàng thì vớt ra, đổ bỏ phần dầu cũ.",
+]
+why = "Sườn đã chín nên chỉ cần chiên nhanh cho giòn mặt ngoài."
+photos = [
+  { file = "b6", alt = "Chiên sườn trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước sốt"
+art = "sot-soi"
+start = 235
+end = 268
+brief = "Cho 2 muỗng canh dầu mới và tỏi vào chảo. Tỏi vừa thơm thì đổ nước sốt, nấu sôi."
+body = [
+  "Cho 2 muỗng canh dầu mới vào chảo cùng tỏi băm.",
+  "Tỏi vừa sôi lăn tăn và thơm thì đổ chén sốt vào.",
+  "Nấu cho sốt sôi lên.",
+]
+photos = [
+  { file = "b7", alt = "Nước sốt đang sôi trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Xào hành tây"
+art = "xao-rau"
+start = 268
+end = 284
+brief = "Cho hành tây vào đảo 45–60 giây. Thích giòn thì chỉ 20 giây."
+body = [
+  "Cho hành tây vào chảo sốt.",
+  "Đảo 45–60 giây cho hành ngấm sốt; thích giòn thì 20 giây.",
+]
+photos = [
+  { file = "b7b", alt = "Hành tây đảo trong nước sốt" },
+]
+
+[[recipe.steps]]
+title = "Cho sườn vào, đảo nhanh"
+art = "chien-thit"
+start = 284
+end = 322
+brief = "Cho sườn vào đảo 30–45 giây cho áo đều sốt. Thêm ớt, đảo 10 giây. Rắc tiêu, hành lá, ăn nóng."
+body = [
+  "Cho sườn chiên vào, đảo 30–45 giây.",
+  "Thêm ớt, đảo 10 giây rồi tắt bếp.",
+  "Rắc tiêu và hành lá, ăn ngay khi còn nóng.",
+]
+why = "Đảo lâu thì lớp bột bị mềm."
+photos = [
+  { file = "b8", alt = "Đảo sườn với nước sốt" },
+]

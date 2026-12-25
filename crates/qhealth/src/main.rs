@@ -24,6 +24,7 @@ mod gate;
 mod pages;
 mod poster;
 mod rail;
+mod recipe_list;
 mod recipes;
 mod sun;
 mod vault_web;

@@ -1,0 +1,217 @@
+# Cooking pages made from YouTube videos, with the channel owner's consent. See goi.toml for the fields.
+
+[[recipe]]
+slug = "ga-xien-nuong-kieu-thai"
+name = "Gà xiên nướng kiểu Thái"
+name_en = "Thai grilled chicken skewers"
+aliases = ["gà nướng kiểu Thái", "gà xiên que", "gà nướng nước cốt dừa"]
+group = "fry_grill"
+tags = ["Thịt gà", "Nướng", "Kiểu Thái", "Đãi khách"]
+servings = 8
+summary = "Đùi gà ướp sả, lá chanh, rễ ngò và nước cốt dừa, nướng than cho thơm mà vẫn mềm. Ăn kèm gỏi bắp cải cà rốt chua ngọt."
+photo = "xong"
+photo_alt = "Gà xiên nướng trên lá chuối, bên cạnh là gỏi bắp cải"
+cover = "nuong"
+warning = "Video dùng nước ướp phết lên gà lúc nướng. Nước ướp đã chạm gà sống có thể mang vi khuẩn. Hãy múc riêng một chén nước ướp trước khi cho gà vào để phết, và nướng tới khi gà chín hẳn: Tổ chức Y tế Thế giới khuyên ít nhất 70 °C và nước thịt trong, không hồng."
+warning_more = "Dùng đũa, đĩa riêng cho gà sống và gà chín. Lời nhắc về nước ướp là QHealth suy ra từ khuyến cáo để riêng thực phẩm sống và chín; nguồn không nhắc riêng nước ướp."
+lighter = [
+  { text = "Dùng 20 g đường ướp thay vì 40 g", food = "duong-kinh", g = 20.0 },
+  { text = "Dùng 15 g nước mắm thay vì 30 g", food = "nuoc-mam", g = 15.0 },
+  { text = "Dùng 50 ml nước cốt dừa thay vì 100 ml", food = "nuoc-cot-dua", g = 50.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 8 phần, mỗi phần khoảng 4 que kèm gỏi.",
+  "Đường thốt nốt tính theo đường cát, dầu màu điều tính theo dầu ăn.",
+  "Bột nêm tính theo bột nước dùng gà của Mỹ; hạt nêm nhà bạn có thể mặn khác, hãy xem nhãn.",
+  "Số liệu tính như khi ăn hết nước ướp; phần chảy xuống than và còn trong hộp không trừ ra, nên calo và muối thật thấp hơn.",
+  "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
+]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+
+[recipe.video]
+id = "WC_pEWxfrtI"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Gà và nước ướp"
+items = [
+  { name = "Thịt đùi gà bỏ da, xương", food = "dui-ga", g = 1000.0 },
+  { name = "Tỏi", food = "toi", g = 30.0 },
+  { name = "Hành tím", food = "hanh-tim", g = 30.0 },
+  { name = "Đầu hành trắng", qty = 3.0, unit = "{0} cây" },
+  { name = "Rễ ngò", qty = 4.0, unit = "{0} rễ" },
+  { name = "Lá chanh", qty = 5.0, unit = "{0} lá" },
+  { name = "Sả", food = "sa", g = 15.0 },
+  { name = "Ớt", food = "ot-tuoi", g = 60.0 },
+  { name = "Đường thốt nốt", food = "duong-kinh", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu hào", food = "dau-hao", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 30.0 },
+  { name = "Dầu màu điều", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 100.0 },
+]
+
+[[recipe.parts]]
+title = "Gỏi ăn kèm"
+items = [
+  { name = "Bắp cải", food = "cai-bap", g = 160.0 },
+  { name = "Cà rốt", food = "ca-rot", g = 80.0 },
+  { name = "Ớt sừng", food = "ot-tuoi", g = 20.0 },
+  { name = "Dầu ô liu", food = "dau-oliu", g = 12.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Mật ong", food = "mat-ong", g = 20.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 1.5, assumed = true },
+  { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Đậu phộng rang", food = "lac", g = 10.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Rau thơm", g = 5.0 },
+  { name = "Hành phi", qty = 1.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.steps]]
+title = "Cắt nhỏ gia vị"
+art = "cat-rau"
+start = 31
+end = 92
+brief = "Cắt nhỏ tỏi, hành tím, đầu hành, rễ ngò, lá chanh, sả và 60 g ớt."
+body = [
+  "Bóc vỏ, cắt nhỏ 30 g tỏi và 30 g hành tím.",
+  "Rửa kỹ rễ ngò, cắt nhỏ cùng 3 đầu hành trắng.",
+  "Lá chanh bỏ gân giữa, cắt nhỏ.",
+  "Sả thái lát mỏng; ớt cắt khúc. Thích cay thì đổi một phần sang ớt cay.",
+]
+photos = [
+  { file = "b1", alt = "Cắt ớt đỏ thành khúc" },
+]
+
+[[recipe.steps]]
+title = "Xay nước ướp"
+art = "xay"
+start = 92
+end = 147
+brief = "Cho gia vị vào máy xay cùng đường thốt nốt, bột nêm, dầu hào, nước mắm và dầu màu điều. Xay nhuyễn."
+body = [
+  "Cho hết gia vị đã cắt vào máy xay.",
+  "Thêm 40 g đường thốt nốt, 12 g bột nêm, 20 g dầu hào, 30 g nước mắm và 24 g dầu màu điều.",
+  "Xay nhuyễn. Máy xay sinh tố thì thêm chút nước cốt dừa cho dễ chạy.",
+]
+why = "Dầu màu điều cho màu cam đẹp; không có thì dùng dầu ăn."
+photos = [
+  { file = "b2", alt = "Gia vị trong máy xay" },
+  { file = "b2b", alt = "Nước ướp đã xay nhuyễn" },
+]
+
+[[recipe.steps]]
+title = "Thêm nước cốt dừa"
+art = "nuoc-tron"
+start = 147
+end = 168
+brief = "Khuấy 100 ml nước cốt dừa vào nước ướp. Múc riêng một chén để phết lúc nướng."
+body = [
+  "Đổ 100 ml nước cốt dừa vào, khuấy đều.",
+  "QHealth thêm: múc riêng một chén nước ướp, cất tủ lạnh để phết lúc nướng.",
+]
+why = "Nước cốt dừa giữ cho thịt không khô khi nướng."
+photos = [
+  { file = "b3", alt = "Khuấy nước cốt dừa vào nước ướp" },
+]
+
+[[recipe.steps]]
+title = "Cắt thịt gà"
+art = "thai-bo"
+start = 168
+end = 199
+brief = "Cắt 1 kg thịt đùi gà theo chiều dọc thớ, dày 2–3 cm, không cắt quá nhỏ."
+body = [
+  "Lọc các miếng nhỏ, mỡ thừa.",
+  "Cắt thịt theo chiều dọc thớ, dày khoảng 2–3 cm.",
+  "Rửa sạch dao, thớt và tay sau khi cắt gà sống.",
+]
+why = "Cắt ngang thớ thì gà dễ khô khi nướng."
+photos = [
+  { file = "b4", alt = "Thịt đùi gà trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Ướp gà"
+art = "uop"
+start = 199
+end = 224
+brief = "Trộn gà với nước ướp cho đều. Đậy kín, để tủ lạnh ít nhất 30 phút."
+body = [
+  "Đổ nước ướp vào gà, trộn đều.",
+  "Đậy kín, để ngăn mát ít nhất 30 phút. Để lâu hơn cũng được.",
+]
+photos = [
+  { file = "b5", alt = "Rưới nước ướp lên thịt gà" },
+]
+
+[[recipe.steps]]
+title = "Ngâm que, xiên gà"
+art = "xien-que"
+start = 224
+end = 266
+brief = "Ngâm khoảng 30 que tre trong nước 30–60 phút. Xiên 2–3 miếng gà mỗi que, đừng xiên quá dày."
+body = [
+  "Ngâm que tre trong nước 30 phút tới 1 giờ.",
+  "Xiên 2–3 miếng gà vào mỗi que.",
+  "Chưa nướng thì đậy kín, để tủ lạnh.",
+]
+why = "Que ngâm nước thì không cháy và thịt không dính que."
+photos = [
+  { file = "b6", alt = "Que tre chuẩn bị ngâm nước" },
+]
+
+[[recipe.steps]]
+title = "Nướng trên than hồng"
+art = "nuong"
+start = 266
+end = 299
+brief = "Thoa dầu lên vỉ. Chờ than hết ngọn lửa mới nướng. Trở đều tay tới khi mặt ngoài săn lại."
+body = [
+  "Thoa dầu lên vỉ cho khỏi dính.",
+  "Đốt than, chờ lửa tàn chỉ còn than hồng.",
+  "Xếp gà lên, trở đều các mặt tới khi thịt săn lại.",
+]
+why = "Còn ngọn lửa thì đường cháy đen bên ngoài mà bên trong chưa chín."
+photos = [
+  { file = "b7", alt = "Gà xiên trên vỉ nướng" },
+]
+
+[[recipe.steps]]
+title = "Phết nước ướp, nướng chín"
+art = "nuong"
+start = 299
+end = 329
+brief = "Phết chén nước ướp để riêng lên gà, trở mặt rồi phết tiếp. Nướng tổng cộng khoảng 15 phút tới khi chín hẳn."
+body = [
+  "Phết nước ướp (phần để riêng, chưa chạm gà sống) lên một mặt.",
+  "Trở mặt, phết mặt kia.",
+  "Mỗi que nướng khoảng 15 phút. Cắt thử miếng dày nhất, thịt không còn hồng là chín.",
+]
+why = "Phết thêm giúp gà không khô và đậm vị hơn."
+photos = [
+  { file = "b7b", alt = "Phết nước ướp lên gà đang nướng" },
+  { file = "b8", alt = "Gà nướng đã chín vàng" },
+]
+
+[[recipe.steps]]
+title = "Trộn gỏi ăn kèm"
+art = "tron-goi"
+start = 329
+end = 427
+brief = "Khuấy dầu ô liu, mật ong, muối và nước cốt chanh. Trộn với bắp cải, cà rốt, ớt cắt sợi ngay trước khi ăn. Rắc rau thơm, đậu phộng."
+body = [
+  "Khuấy 1 muỗng canh dầu ô liu, 1 muỗng canh mật ong và ¼ muỗng cà phê muối.",
+  "Thêm 2/3–1 muỗng canh nước cốt chanh, nếm cho vừa.",
+  "Cắt sợi 160 g bắp cải, 80 g cà rốt và 1 trái ớt.",
+  "Sắp ăn mới rưới nước trộn, trộn đều.",
+  "Rắc rau thơm, đậu phộng rang và hành phi.",
+]
+why = "Trộn sớm thì bắp cải ra nước và mềm."
+photos = [
+  { file = "b9", alt = "Rưới nước trộn lên rau củ cắt sợi" },
+  { file = "b9b", alt = "Trộn gỏi với rau thơm" },
+]

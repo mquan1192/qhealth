@@ -2013,7 +2013,7 @@ en = "Salt against the daily limit"
 ja = "1日の上限に対する食塩"
 
 [[t]]
-vi = "Tính như khi ăn hết nước trộn."
+vi = "Tính như khi ăn hết cả phần nước."
 en = "Counted as if all the dressing is eaten."
 ja = "たれをすべて食べた場合の値です。"
 
@@ -2123,7 +2123,7 @@ en = "Salt per portion"
 ja = "食塩/1人分"
 
 [[t]]
-vi = "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth."
+vi = "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết cả phần nước. Hình vẽ của QHealth."
 en = "≈ marks an estimate by QHealth. Calories, protein and salt are worked out by QHealth from the ingredients, as if all the dressing is eaten. Drawings by QHealth."
 ja = "≈はQHealthの推定です。カロリー、たんぱく質、食塩は、たれをすべて食べた場合としてQHealthが材料から計算しました。イラスト：QHealth。"
 

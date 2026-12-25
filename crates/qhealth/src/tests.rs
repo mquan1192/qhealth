@@ -209,15 +209,47 @@ async fn every_listed_page_renders() {
 /// The owner of the videos allows them on this condition: the name and the
 /// link of the channel, for everyone to see.
 #[tokio::test]
+async fn recipe_filters() {
+    let f = fixture("recipe-filters", false);
+    let page = async |q: &str| {
+        let (status, _, body) = get(&f.app, &format!("/nau-an{q}")).await;
+        assert_eq!(status, StatusCode::OK, "{q}");
+        body
+    };
+    let soup = "/nau-an/sup-nam-chay";
+    let beef = "/nau-an/bo-luc-lac";
+    let all = page("").await;
+    assert!(all.contains(soup) && all.contains(beef));
+    let some = page("?nhom=canh").await;
+    assert!(some.contains(soup) && !some.contains(beef));
+    let some = page("?q=thit+bo").await;
+    assert!(some.contains(beef) && !some.contains(soup));
+    // A wish in the text turns its filter on and leaves the box.
+    let some = page("?q=mon+chay").await;
+    assert!(some.contains(soup) && !some.contains(beef));
+    assert!(some.contains(r#"name="chay" value="1""#) && some.contains(r#"value="" "#));
+    // Nothing fits both: the page says what to drop.
+    let none = page("?nhom=canh&chinh=bo").await;
+    assert!(!none.contains(soup) && none.contains("Bỏ “"));
+    // Nonsense in the address is ignored, and text is escaped.
+    let odd = page("?nhom=x&chinh=,&trang=999&q=%3Cscript%3E").await;
+    assert!(!odd.contains("<script>&") && !odd.contains("“<script>"));
+}
+
+#[tokio::test]
 async fn recipes_credit_the_channel() {
     let f = fixture("recipes", false);
     let state = crate::state(Config::local()).unwrap();
-    for r in &state.libs[0].recipes {
+    for (n, r) in state.libs[0].recipes.iter().enumerate() {
         let (status, _, body) = get(&f.app, &format!("/nau-an/{}", r.slug)).await;
         assert_eq!(status, StatusCode::OK);
         assert!(body.contains(&r.video.channel));
         assert!(body.contains(&format!("href=\"{}\"", r.video.channel_url)));
         assert!(body.contains(&format!("watch?v={}", r.video.id)));
+        // Every picture is drawn small in `poster`; full size is slow.
+        if n >= 3 {
+            continue;
+        }
         let uri = format!("/nau-an/{}/cong-thuc.png", r.slug);
         let (status, headers, body) = get(&f.app, &uri).await;
         assert_eq!(status, StatusCode::OK);

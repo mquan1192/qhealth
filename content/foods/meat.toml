@@ -265,3 +265,138 @@ vitamin-d = 0.5
 acid-beo-bao-hoa = 10.79
 cholesterol = 62.0
 nuoc = 51.5
+
+[[food]]
+slug = "thit-vai-lon"
+name = "Thịt vai lợn"
+name_en = "Pork shoulder, lean and fat, raw"
+aliases = ["thịt vai heo", "nạc dăm"]
+group = "meat"
+summary = "Thịt vai lợn có cả nạc lẫn mỡ, nên nhiều chất béo hơn thịt thăn."
+notes = [
+  "Số liệu cho cả nạc và mỡ, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10070"]
+[food.per_100g]
+nang-luong = 236.0
+protein = 17.18
+lipid = 17.99
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 15.0
+sat = 1.05
+magie = 18.0
+kali = 302.0
+natri = 65.0
+kem = 2.7
+vitamin-c = 0.7
+vitamin-b9 = 5.0
+vitamin-b12 = 0.74
+vitamin-a = 2.0
+vitamin-d = 1.7
+acid-beo-bao-hoa = 6.24
+cholesterol = 71.0
+nuoc = 64.02
+
+[[food]]
+slug = "suon-lon-chin"
+name = "Sườn lợn nấu chín"
+name_en = "Pork spareribs, braised"
+aliases = ["sườn heo luộc", "sườn heo nấu chín"]
+group = "meat"
+summary = "Sườn lợn đã nấu chín nhiều đạm nhưng cũng nhiều mỡ."
+notes = [
+  "Số liệu cho 100 g phần thịt ăn được đã om chín, không tính xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10089"]
+[food.per_100g]
+nang-luong = 397.0
+protein = 29.06
+lipid = 30.3
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 47.0
+sat = 1.85
+magie = 24.0
+kali = 320.0
+natri = 93.0
+kem = 4.6
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 1.08
+vitamin-a = 3.0
+vitamin-d = 2.6
+acid-beo-bao-hoa = 11.12
+cholesterol = 121.0
+nuoc = 40.42
+
+[[food]]
+slug = "dui-ga"
+name = "Thịt đùi gà bỏ da"
+name_en = "Chicken thigh, meat only, raw"
+aliases = ["đùi gà rút xương", "má đùi gà"]
+group = "meat"
+summary = "Đùi gà bỏ da nhiều đạm, hơi nhiều chất béo hơn ức gà."
+notes = [
+  "Số liệu cho thịt sống, không da, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05096"]
+[food.per_100g]
+nang-luong = 121.0
+protein = 19.66
+lipid = 4.12
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 7.0
+sat = 0.81
+magie = 23.0
+kali = 242.0
+natri = 95.0
+kem = 1.58
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 0.61
+vitamin-a = 7.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.1
+cholesterol = 94.0
+nuoc = 76.22
+
+[[food]]
+slug = "ga-mai-gia"
+name = "Thịt gà mái già"
+name_en = "Stewing hen, meat and skin, raw"
+aliases = ["gà dai", "gà già"]
+group = "meat"
+summary = "Gà mái già có nhiều mỡ dưới da; hầm lâu thì mỡ nổi lên nước, có thể vớt bớt."
+notes = [
+  "Số liệu cho thịt và da sống, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05123"]
+[food.per_100g]
+nang-luong = 258.0
+protein = 17.55
+lipid = 20.33
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 10.0
+sat = 1.04
+magie = 20.0
+kali = 204.0
+natri = 71.0
+kem = 1.19
+vitamin-c = 0.0
+vitamin-b9 = 6.0
+vitamin-b12 = 0.32
+vitamin-a = 52.0
+acid-beo-bao-hoa = 5.71
+cholesterol = 71.0
+nuoc = 61.84
