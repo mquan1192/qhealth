@@ -8,6 +8,21 @@ aliases = ["gà nướng kiểu Thái", "gà xiên que", "gà nướng nước c
 group = "fry_grill"
 tags = ["Thịt gà", "Nướng", "Kiểu Thái", "Đãi khách"]
 servings = 8
+work = 60
+wait = 60
+tools = [
+  "Máy xay thịt nhỏ hoặc máy xay sinh tố",
+  "Khoảng 30 que tre",
+  "Bếp than và vỉ nướng",
+  "Cọ phết",
+]
+tips = [
+  { title = "Chọn thịt", text = "Dùng đùi gà lọc xương, bỏ da vì thịt đùi mềm và khó khô. Thích vị nhẹ thì tăng lên 1,2 kg gà cho cùng lượng nước ướp." },
+  { title = "Thay thế", text = "Không có dầu màu điều thì dùng dầu ăn, chỉ kém màu. Gỏi không có dầu ô liu thì dùng dầu ăn. Đậu phộng đổi thành mè rang cũng được." },
+  { title = "Làm trước", text = "Gà ướp hoặc đã xiên sẵn thì đậy kín, cất ngăn mát tới khi nướng." },
+  { title = "Ăn kèm", text = "Gỏi bắp cải, bún tươi hoặc xôi." },
+  { title = "Lỗi hay gặp", text = "Nướng lúc than còn ngọn lửa thì ngoài cháy, trong sống, vì nước ướp có đường. Nướng quá lâu thì thịt khô." },
+]
 summary = "Đùi gà ướp sả, lá chanh, rễ ngò và nước cốt dừa, nướng than cho thơm mà vẫn mềm. Ăn kèm gỏi bắp cải cà rốt chua ngọt."
 photo = "xong"
 photo_alt = "Gà xiên nướng trên lá chuối, bên cạnh là gỏi bắp cải"
@@ -76,11 +91,19 @@ art = "cat-rau"
 start = 31
 end = 92
 brief = "Cắt nhỏ tỏi, hành tím, đầu hành, rễ ngò, lá chanh, sả và 60 g ớt."
+time = "15 phút"
+uses = [
+  "30 g tỏi, 30 g hành tím",
+  "3 đầu hành trắng, 4 rễ ngò",
+  "5 lá chanh, 15 g sả (1 cây)",
+  "60 g ớt",
+]
 body = [
-  "Bóc vỏ, cắt nhỏ 30 g tỏi và 30 g hành tím.",
-  "Rửa kỹ rễ ngò, cắt nhỏ cùng 3 đầu hành trắng.",
-  "Lá chanh bỏ gân giữa, cắt nhỏ.",
-  "Sả thái lát mỏng; ớt cắt khúc. Thích cay thì đổi một phần sang ớt cay.",
+  "Tỏi và hành tím bóc vỏ rồi mới cân, cắt nhỏ.",
+  "Rễ ngò rửa thật kỹ cho hết đất, cắt nhỏ cùng đầu hành trắng.",
+  "Lá chanh bỏ gân giữa vì gân cứng, cắt nhỏ.",
+  "Sả thái lát mỏng cho dễ xay.",
+  "Ớt cắt khúc. Thích cay thì đổi một phần sang ớt cay, tổng cộng vẫn 60 g.",
 ]
 photos = [
   { file = "b1", alt = "Cắt ớt đỏ thành khúc" },
@@ -92,11 +115,19 @@ art = "xay"
 start = 92
 end = 147
 brief = "Cho gia vị vào máy xay cùng đường thốt nốt, bột nêm, dầu hào, nước mắm và dầu màu điều. Xay nhuyễn."
-body = [
-  "Cho hết gia vị đã cắt vào máy xay.",
-  "Thêm 40 g đường thốt nốt, 12 g bột nêm, 20 g dầu hào, 30 g nước mắm và 24 g dầu màu điều.",
-  "Xay nhuyễn. Máy xay sinh tố thì thêm chút nước cốt dừa cho dễ chạy.",
+time = "3–5 phút"
+uses = [
+  "40 g đường thốt nốt, 12 g bột nêm gà",
+  "20 g dầu hào, 30 g nước mắm",
+  "24 g dầu màu điều",
 ]
+body = [
+  "Cho hết gia vị đã cắt vào cối xay.",
+  "Thêm đường thốt nốt, bột nêm, dầu hào, nước mắm và dầu màu điều.",
+  "Xay, dừng lại vét thành cối, rồi xay tiếp tới khi nhuyễn.",
+  "Dùng máy xay sinh tố thì cho luôn nước cốt dừa vào để lưỡi dao dễ chạy.",
+]
+done = "Hỗn hợp nhuyễn mịn, màu cam, thơm mùi sả và lá chanh."
 why = "Dầu màu điều cho màu cam đẹp; không có thì dùng dầu ăn."
 photos = [
   { file = "b2", alt = "Gia vị trong máy xay" },
@@ -109,10 +140,15 @@ art = "nuoc-tron"
 start = 147
 end = 168
 brief = "Khuấy 100 ml nước cốt dừa vào nước ướp. Múc riêng một chén để phết lúc nướng."
-body = [
-  "Đổ 100 ml nước cốt dừa vào, khuấy đều.",
-  "QHealth thêm: múc riêng một chén nước ướp, cất tủ lạnh để phết lúc nướng.",
+time = "2 phút"
+uses = [
+  "100 ml nước cốt dừa",
 ]
+body = [
+  "Đổ 100 ml nước cốt dừa vào hỗn hợp đã xay, khuấy đều.",
+  "QHealth nhắc thêm: múc riêng một chén nước ướp, đậy lại, cất tủ lạnh để phết lúc nướng. Chén này không được chạm gà sống.",
+]
+done = "Nước ướp sánh, màu cam nhạt."
 why = "Nước cốt dừa giữ cho thịt không khô khi nướng."
 photos = [
   { file = "b3", alt = "Khuấy nước cốt dừa vào nước ướp" },
@@ -124,11 +160,17 @@ art = "thai-bo"
 start = 168
 end = 199
 brief = "Cắt 1 kg thịt đùi gà theo chiều dọc thớ, dày 2–3 cm, không cắt quá nhỏ."
+time = "15 phút"
+uses = [
+  "1 kg thịt đùi gà bỏ da, xương",
+]
 body = [
-  "Lọc các miếng nhỏ, mỡ thừa.",
-  "Cắt thịt theo chiều dọc thớ, dày khoảng 2–3 cm.",
+  "Lọc riêng các miếng nhỏ và mỡ thừa.",
+  "Nhìn thớ thịt, cắt dọc theo thớ, khác với cách cắt thịt bò.",
+  "Mỗi miếng dày khoảng 2–3 cm, đừng cắt nhỏ quá.",
   "Rửa sạch dao, thớt và tay sau khi cắt gà sống.",
 ]
+done = "Các miếng dày đều nhau để chín cùng lúc."
 why = "Cắt ngang thớ thì gà dễ khô khi nướng."
 photos = [
   { file = "b4", alt = "Thịt đùi gà trên thớt" },
@@ -140,9 +182,16 @@ art = "uop"
 start = 199
 end = 224
 brief = "Trộn gà với nước ướp cho đều. Đậy kín, để tủ lạnh ít nhất 30 phút."
+time = "Ướp từ 30 phút"
+uses = [
+  "Gà đã cắt",
+  "Nước ướp",
+]
 body = [
-  "Đổ nước ướp vào gà, trộn đều.",
-  "Đậy kín, để ngăn mát ít nhất 30 phút. Để lâu hơn cũng được.",
+  "Đổ nước ướp vào gà, trừ chén đã để riêng.",
+  "Đeo găng, trộn tới khi miếng nào cũng áo đều.",
+  "Đậy kín, để ngăn mát ít nhất 30 phút.",
+  "Chưa kịp nướng thì cứ để trong tủ lạnh, ướp lâu hơn càng thấm.",
 ]
 photos = [
   { file = "b5", alt = "Rưới nước ướp lên thịt gà" },
@@ -154,10 +203,15 @@ art = "xien-que"
 start = 224
 end = 266
 brief = "Ngâm khoảng 30 que tre trong nước 30–60 phút. Xiên 2–3 miếng gà mỗi que, đừng xiên quá dày."
+time = "20 phút"
+uses = [
+  "Khoảng 30 que tre",
+]
 body = [
-  "Ngâm que tre trong nước 30 phút tới 1 giờ.",
-  "Xiên 2–3 miếng gà vào mỗi que.",
-  "Chưa nướng thì đậy kín, để tủ lạnh.",
+  "Ngâm que tre ngập nước 30 phút tới 1 giờ. Nên ngâm cùng lúc với ướp gà.",
+  "Xiên 2–3 miếng gà mỗi que, căng miếng thịt cho phẳng.",
+  "Đừng ép các miếng sát nhau, vì xiên dày thì lâu chín.",
+  "Chưa nướng thì đậy kín, cất tủ lạnh.",
 ]
 why = "Que ngâm nước thì không cháy và thịt không dính que."
 photos = [
@@ -170,11 +224,18 @@ art = "nuong"
 start = 266
 end = 299
 brief = "Thoa dầu lên vỉ. Chờ than hết ngọn lửa mới nướng. Trở đều tay tới khi mặt ngoài săn lại."
-body = [
-  "Thoa dầu lên vỉ cho khỏi dính.",
-  "Đốt than, chờ lửa tàn chỉ còn than hồng.",
-  "Xếp gà lên, trở đều các mặt tới khi thịt săn lại.",
+time = "Vài phút"
+heat = "Than hồng"
+uses = [
+  "Dầu ăn để thoa vỉ",
 ]
+body = [
+  "Thoa dầu lên vỉ cho gà không dính.",
+  "Đốt than, chờ ngọn lửa tàn hẳn, chỉ còn than hồng.",
+  "Xếp gà lên vỉ, trở đều các mặt.",
+]
+done = "Mặt ngoài săn lại và co nhẹ, chưa có vết cháy đen."
+tip = "Thấy lửa bùng lên thì dời xiên gà sang chỗ khác ngay."
 why = "Còn ngọn lửa thì đường cháy đen bên ngoài mà bên trong chưa chín."
 photos = [
   { file = "b7", alt = "Gà xiên trên vỉ nướng" },
@@ -186,11 +247,19 @@ art = "nuong"
 start = 299
 end = 329
 brief = "Phết chén nước ướp để riêng lên gà, trở mặt rồi phết tiếp. Nướng tổng cộng khoảng 15 phút tới khi chín hẳn."
-body = [
-  "Phết nước ướp (phần để riêng, chưa chạm gà sống) lên một mặt.",
-  "Trở mặt, phết mặt kia.",
-  "Mỗi que nướng khoảng 15 phút. Cắt thử miếng dày nhất, thịt không còn hồng là chín.",
+time = "Tổng 15 phút"
+heat = "Than hồng"
+uses = [
+  "Chén nước ướp để riêng",
 ]
+body = [
+  "Khi mặt ngoài đã săn, phết nước ướp để riêng lên một mặt.",
+  "Trở mặt, phết mặt còn lại.",
+  "Tiếp tục trở đều tay. Mỗi que nướng tổng cộng khoảng 15 phút.",
+  "Cắt thử miếng dày nhất để kiểm tra trước khi lấy ra.",
+]
+done = "Thịt không còn hồng, nước chảy ra trong, cạnh hơi xém."
+tip = "Chín rồi thì lấy ra ngay, để lâu trên than thịt sẽ khô."
 why = "Phết thêm giúp gà không khô và đậm vị hơn."
 photos = [
   { file = "b7b", alt = "Phết nước ướp lên gà đang nướng" },
@@ -203,13 +272,22 @@ art = "tron-goi"
 start = 329
 end = 427
 brief = "Khuấy dầu ô liu, mật ong, muối và nước cốt chanh. Trộn với bắp cải, cà rốt, ớt cắt sợi ngay trước khi ăn. Rắc rau thơm, đậu phộng."
-body = [
-  "Khuấy 1 muỗng canh dầu ô liu, 1 muỗng canh mật ong và ¼ muỗng cà phê muối.",
-  "Thêm 2/3–1 muỗng canh nước cốt chanh, nếm cho vừa.",
-  "Cắt sợi 160 g bắp cải, 80 g cà rốt và 1 trái ớt.",
-  "Sắp ăn mới rưới nước trộn, trộn đều.",
-  "Rắc rau thơm, đậu phộng rang và hành phi.",
+time = "10 phút"
+uses = [
+  "160 g bắp cải, 80 g cà rốt, 20 g ớt sừng",
+  "1 muỗng canh dầu ô liu, 1 muỗng canh mật ong",
+  "¼ muỗng cà phê muối, 1 muỗng canh nước cốt chanh",
+  "Rau thơm, đậu phộng rang, hành phi",
 ]
+body = [
+  "Khuấy dầu ô liu, mật ong và muối trong chén.",
+  "Cho trước 2/3 muỗng canh nước cốt chanh, nếm, rồi thêm dần tới 1 muỗng.",
+  "Bắp cải, cà rốt và ớt cắt sợi nhỏ.",
+  "Sắp ăn mới rưới nước trộn lên rau, trộn đều.",
+  "Rắc rau răm hoặc húng, đậu phộng rang và hành phi.",
+]
+done = "Rau còn giòn, vị chua ngọt, mặn nhẹ."
+tip = "Con trai chủ kênh không thích bắp cải mà vẫn thích món gỏi này."
 why = "Trộn sớm thì bắp cải ra nước và mềm."
 photos = [
   { file = "b9", alt = "Rưới nước trộn lên rau củ cắt sợi" },

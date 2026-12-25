@@ -246,6 +246,12 @@ async fn recipes_credit_the_channel() {
         assert!(body.contains(&r.video.channel));
         assert!(body.contains(&format!("href=\"{}\"", r.video.channel_url)));
         assert!(body.contains(&format!("watch?v={}", r.video.id)));
+        assert!(r.steps.iter().all(|s| !s.time.is_empty()), "{}", r.slug);
+        let count = |what: &str| body.matches(what).count();
+        assert_eq!(count(r#"class="step-how""#), r.steps.len(), "{}", r.slug);
+        let done = r.steps.iter().filter(|s| !s.done.is_empty()).count();
+        assert_eq!(count(r#"class="step-done""#), done, "{}", r.slug);
+        assert!(body.contains(r#"id="rt-h""#));
         // Every picture is drawn small in `poster`; full size is slow.
         if n >= 3 {
             continue;
@@ -256,6 +262,18 @@ async fn recipes_credit_the_channel() {
         assert_eq!(headers.get(header::CONTENT_TYPE).unwrap(), "image/png");
         assert!(body.contains("PNG") && body.len() > 100_000);
     }
+}
+
+/// The owner wants the recipes easy to find: menu, phone bar and home page.
+#[tokio::test]
+async fn recipes_are_in_the_menu() {
+    let f = fixture("recipe-menu", false);
+    let (_, _, home) = get(&f.app, "/").await;
+    assert!(home.matches(r#"href="/nau-an""#).count() >= 4);
+    assert_eq!(home.matches(r#"href="/nau-an/"#).count(), 4);
+    let (_, _, list) = get(&f.app, "/nau-an").await;
+    let current = r#"href="/nau-an" aria-current="page""#;
+    assert_eq!(list.matches(current).count(), 2);
 }
 
 #[tokio::test]

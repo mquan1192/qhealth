@@ -14,6 +14,17 @@
   </form>
 </section>
 
+<section class="home-cook" aria-labelledby="cook-h">
+  <div class="block-head"><h2 id="cook-h">{{ page.t("Công thức nấu ăn") }}</h2><a href="{{ page.lang.base() }}/nau-an">{{ page.f("Xem cả {0} món", lib.recipes.len()) }}</a></div>
+  <ul class="cook-row">{% for c in recipes %}
+    <li><a class="card recipe-card" href="{{ page.lang.base() }}/nau-an/{{ c.r.slug }}">
+      <img src="{{ c.photo }}" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="card-title">{{ c.r.name }}</span>
+      <span class="card-meta">≈{{ c.facts.kcal }} kcal · {{ c.time }}</span>
+    </a></li>{% endfor %}
+  </ul>
+</section>
+
 {% if !stages.is_empty() %}
 <section class="home-ages" aria-labelledby="ages-h">
   <div class="block-head"><h2 id="ages-h">{{ page.t("Theo độ tuổi") }}</h2><a href="{{ page.lang.base() }}/theo-tuoi">{{ page.t("Xem cả hành trình") }}</a></div>

@@ -1,13 +1,19 @@
 {% extends "base.html" %}
 {% block content %}
-<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/nau-an">{{ page.t("Nấu ăn") }}</a> › <span>{{ page.t(group) }}</span></nav>
+<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/nau-an">{{ page.t("Công thức nấu ăn") }}</a> › <span>{{ page.t(group) }}</span></nav>
 <article class="recipe">
 <header class="page-head t-food recipe-head">
   <div>
     <p class="eyebrow">{{ page.t(group) }}{% if !r.name_en.is_empty() %} · <span lang="{{ page.other() }}">{{ r.name_en }}</span>{% endif %}</p>
     <h1>{{ r.name }}</h1>
     <p class="lead">{{ r.summary }}</p>
-    <p class="recipe-short">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", facts.kcal, facts.salt) }}</p>
+    <dl class="recipe-glance">
+      <div><dt>{{ page.t("Đứng bếp") }}</dt><dd>≈{{ work }}</dd></div>
+      {% if !wait.is_empty() %}<div><dt>{{ page.t("Chờ, ngâm, ướp") }}</dt><dd>≈{{ wait }}</dd></div>{% endif %}
+      <div><dt>{{ page.t("Lượng nấu") }}</dt><dd>{{ page.f("{0} phần", r.servings) }}</dd></div>
+      <div><dt>{{ page.t("Mỗi phần") }}</dt><dd>≈{{ facts.kcal }} kcal</dd></div>
+      <div><dt>{{ page.t("Muối mỗi phần") }}</dt><dd>{{ facts.salt }} g</dd></div>
+    </dl>
     <p class="credit">{{ page.t("Công thức và ảnh chụp từ video của kênh YouTube") }} <a href="{{ r.video.channel_url }}" rel="noopener" target="_blank"><strong lang="vi">{{ r.video.channel }}</strong></a>, {{ page.t("đăng lại với sự đồng ý của chủ kênh.") }}</p>
     <p class="recipe-acts">
       <a class="btn" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" download="{{ r.slug }}.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Tải ảnh công thức") }}</a>
@@ -20,7 +26,7 @@
 {% if !r.warning.is_empty() %}<div class="callout warn recipe-warn" role="note"><p><strong>{{ page.t("Lưu ý an toàn") }}.</strong> {{ r.warning }}</p>{% if !r.warning_more.is_empty() %}<p>{{ r.warning_more }}</p>{% endif %}</div>{% endif %}
 
 
-<nav class="recipe-jump" aria-label="{{ page.t("Trong trang này") }}"><a href="#ri-h">{{ page.t("Nguyên liệu") }}</a><a href="#rs-h">{{ page.t("Cách làm") }}</a><a href="#rn-h">{{ page.t("Dinh dưỡng") }}</a></nav>
+<nav class="recipe-jump" aria-label="{{ page.t("Trong trang này") }}"><a href="#ri-h">{{ page.t("Nguyên liệu") }}</a><a href="#rs-h">{{ page.t("Cách làm") }}</a><a href="#rt-h">{{ page.t("Mẹo") }}</a><a href="#rn-h">{{ page.t("Dinh dưỡng") }}</a></nav>
 <div class="recipe-cols">
 <section class="block recipe-need" aria-labelledby="ri-h" data-portions="{{ r.servings }}" data-lang="{{ page.lang.code() }}">
   <div class="block-head">
@@ -36,6 +42,7 @@
     <fieldset class="panel part"><legend>{{ p.title }}</legend>
       <ul>{% for i in p.items %}<li><label><input type="checkbox"><span class="part-name">{{ i.item.name }}</span><span class="part-amount" data-unit="{{ i.item.unit }}"{% if let Some(g) = i.item.g %} data-g="{{ g }}"{% endif %}{% if let Some(q) = i.item.qty %} data-qty="{{ q }}"{% endif %}{% if i.item.assumed %} data-about{% endif %}>{{ i.amount }}</span></label></li>{% endfor %}</ul>
     </fieldset>{% endfor %}
+    <div class="panel part tools"><h3>{{ page.t("Dụng cụ") }}</h3><ul>{% for t in r.tools %}<li>{{ t }}</li>{% endfor %}</ul></div>
   </div>
 </section>
 
@@ -52,12 +59,20 @@
       </div>
       <div class="step-text">
         <h3><span class="step-no" aria-hidden="true">{{ loop.index }}</span>{{ s.step.title }}</h3>
-        <ul>{% for b in s.step.body %}<li>{{ b }}</li>{% endfor %}</ul>
+        {% if !s.step.time.is_empty() || !s.step.heat.is_empty() %}<p class="step-how">{% if !s.step.time.is_empty() %}<span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="sr">{{ page.t("Thời gian") }}: </span>{{ s.step.time }}</span>{% endif %}{% if !s.step.heat.is_empty() %}<span class="hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5.5 6 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2.2-4.5.3 1.5 1 2.3 1.8 2.5C10.5 9 10.5 6 12 3Z"/></svg><span class="sr">{{ page.t("Mức lửa") }}: </span>{{ s.step.heat }}</span>{% endif %}</p>{% endif %}
+        {% if !s.step.uses.is_empty() %}<p class="step-uses"><strong>{{ page.t("Cần có") }}:</strong> {{ s.step.uses.join("; ") }}</p>{% endif %}
+        <ol class="step-do">{% for b in s.step.body %}<li>{{ b }}</li>{% endfor %}</ol>
+        {% if !s.step.done.is_empty() %}<p class="step-done"><strong>{{ page.t("Đạt khi") }}:</strong> {{ s.step.done }}</p>{% endif %}
+        {% if !s.step.tip.is_empty() %}<p class="step-tip"><strong>{{ page.t("Mẹo") }}:</strong> {{ s.step.tip }}</p>{% endif %}
         {% if !s.step.why.is_empty() %}<p class="why"><strong>{{ page.t("Vì sao?") }}</strong> {{ s.step.why }}</p>{% endif %}
         <p><a class="clip" href="https://www.youtube.com/watch?v={{ r.video.id }}&amp;t={{ s.step.start }}s" rel="noopener" target="_blank" data-clip="{{ r.video.id }}" data-start="{{ s.step.start }}" data-end="{{ s.step.end }}" data-title="{{ s.step.title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z"/></svg>{{ page.f2("Xem đoạn này trong video ({0} đến {1})", s.from, s.to) }}</a></p>
       </div>
     </li>{% endfor %}
   </ol>
+  <section class="recipe-tips" aria-labelledby="rt-h">
+    <h2 id="rt-h">{{ page.t("Mẹo và lỗi hay gặp") }}</h2>
+    <dl>{% for t in r.tips %}<div><dt>{{ t.title }}</dt><dd>{{ t.text }}</dd></div>{% endfor %}</dl>
+  </section>
 </section>
 
 <section class="block panel recipe-food" aria-labelledby="rn-h">
@@ -81,7 +96,7 @@
 <section class="block panel recipe-from" aria-labelledby="rc-h">
   <h2 id="rc-h">{{ page.t("Công thức của ai") }}</h2>
   <p>{{ page.t("Món này do kênh YouTube") }} <a href="{{ r.video.channel_url }}" rel="noopener" target="_blank"><strong lang="vi">{{ r.video.channel }}</strong> ({{ r.video.handle }})</a> {{ page.t("nấu và hướng dẫn. Mời bạn xem và ủng hộ kênh.") }} <a href="https://www.youtube.com/watch?v={{ r.video.id }}" rel="noopener" target="_blank">{{ page.t("Xem video gốc") }}</a>.</p>
-  <p><a href="{{ page.lang.base() }}/"><strong>QHealth</strong></a> {{ page.t("viết lại các bước từ video, vẽ hình minh họa và tính dinh dưỡng. Mã nguồn:") }} <a href="https://github.com/mquan1192/qhealth" rel="noopener" target="_blank">github.com/mquan1192/qhealth</a>.</p>
+  <p><a href="{{ page.lang.base() }}/"><strong>QHealth</strong></a> {{ page.t("viết lại các bước từ video, thêm dấu hiệu nhận biết và vài mẹo bếp, ước lượng thời gian, vẽ hình minh họa và tính dinh dưỡng. Mã nguồn:") }} <a href="https://github.com/mquan1192/qhealth" rel="noopener" target="_blank">github.com/mquan1192/qhealth</a>.</p>
   {% if !r.notes.is_empty() %}<h3>{{ page.t("Cách tính") }}</h3><ul>{% for n in r.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
   {% include "partials/refs.html" %}
 </section>

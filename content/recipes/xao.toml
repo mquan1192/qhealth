@@ -8,6 +8,23 @@ aliases = ["bò lúc lắc", "bò xào lúc lắc", "shaking beef"]
 group = "stir_fry"
 tags = ["Thịt bò", "Khoai tây", "Xào nhanh", "Đãi khách"]
 servings = 3
+work = 70
+wait = 45
+tools = [
+  "Nồi đáy dày để chiên",
+  "Tô nước đá",
+  "Rây lọc dầu",
+  "Dao bén",
+  "Nhiệt kế dầu (nếu có)",
+]
+tips = [
+  { title = "Chọn khoai", text = "Loại nhiều bột, củ dài. Khoai dẻo chiên không giòn." },
+  { title = "Chọn thịt", text = "Phần mềm như thăn nội, thăn ngoại hoặc thăn lưng." },
+  { title = "Chọn dầu", text = "Dầu chịu được nhiệt cao, kênh dùng dầu hướng dương. Dầu còn trong sau khi chiên thịt thì chiên khoai tiếp được." },
+  { title = "Làm trước", text = "Khoai chiên lần một để nguội hẳn, cất ngăn đá thì lần hai càng giòn. Không cần rã đông." },
+  { title = "Bớt dầu", text = "Lần hai dùng nồi chiên không dầu thay vì chiên ngập." },
+  { title = "Lỗi hay gặp", text = "Bỏ bước luộc và ngâm nước đá thì khoai ỉu. Ướp thịt bằng muối hoặc chiên quá lâu thì thịt khô, dai." },
+]
 summary = "Thịt bò phi lê cắt khối, chiên thật nhanh trên lửa lớn rồi đảo với ớt chuông và hành tây. Ăn cùng khoai tây chiên hai lần cho giòn."
 photo = "xong"
 photo_alt = "Đĩa bò lúc lắc với ớt chuông và khoai tây chiên"
@@ -74,12 +91,17 @@ art = "cat-rau"
 start = 31
 end = 98
 brief = "Gọt vỏ 3 củ khoai loại nhiều bột. Cắt thành thanh đều nhau, thả ngay vào nước lạnh."
-body = [
-  "Chọn khoai nhiều bột và dài củ.",
-  "Gọt vỏ tới đâu, ngâm nước tới đó.",
-  "Cắt dọc mỗi củ làm bốn, rồi cắt mỗi phần thành 4 thanh đều nhau.",
-  "Ngâm nước lạnh rồi rửa lại.",
+time = "10 phút"
+uses = [
+  "3 củ khoai tây",
 ]
+body = [
+  "Gọt vỏ tới đâu, thả vào nước tới đó cho khoai không thâm.",
+  "Cắt đôi củ khoai theo chiều dọc, rồi cắt đôi lần nữa.",
+  "Úp mặt phẳng xuống thớt, cắt mỗi phần thành 4 thanh đều nhau.",
+  "Ngâm nước lạnh rồi rửa lại cho bớt bột.",
+]
+done = "Các thanh khoai to đều nhau."
 why = "Ngâm nước thì khoai không bị thâm, thanh đều thì chín đều."
 photos = [
   { file = "b1", alt = "Cắt khoai tây trên thớt" },
@@ -91,12 +113,21 @@ art = "noi-soi"
 start = 98
 end = 178
 brief = "Cho khoai vào nồi nước lạnh, đun lửa lớn tới khi sôi mạnh thì vớt ra. Ngâm nước đá 30 phút."
-body = [
-  "Cho khoai vào nồi, đổ nước lạnh ngập.",
-  "Đun lửa lớn, gần sôi thì khuấy nhẹ.",
-  "Nước vừa sôi mạnh thì vớt khoai ra ngay.",
-  "Ngâm vào tô nước đá khoảng 30 phút.",
+time = "Ngâm 30 phút"
+heat = "Lửa lớn"
+uses = [
+  "Nước lạnh ngập khoai",
+  "Tô nước đá",
 ]
+body = [
+  "Cho khoai vào nồi, đổ nước lạnh ngập khoai.",
+  "Bật lửa lớn. Trong lúc chờ, chuẩn bị tô nước có đá viên.",
+  "Gần sôi thì khuấy nhẹ cho khoai chín đều.",
+  "Nước vừa sôi mạnh thì nhấc nồi xuống ngay.",
+  "Vớt khoai thả vào nước đá, ngâm khoảng 30 phút.",
+]
+done = "Khoai chỉ chín mặt ngoài, cầm lên vẫn cứng."
+tip = "Luộc quá thì khoai nát khi chiên."
 why = "Luộc sơ rồi làm lạnh nhanh giúp khoai mềm bên trong, giòn bên ngoài."
 photos = [
   { file = "b2", alt = "Khoai tây luộc trong nồi" },
@@ -109,13 +140,21 @@ art = "chien-ngap-dau"
 start = 178
 end = 330
 brief = "Để ráo và lau thật khô khoai. Cho khoai và dầu nguội vào nồi, đun lửa lớn tới khi sôi. Hạ lửa vừa, chiên 10–12 phút. Vớt ra để nguội hẳn."
-body = [
-  "Để ráo khoai, dùng giấy bếp lau thật khô.",
-  "Cho khoai vào nồi, đổ dầu ngập khoai.",
-  "Đun lửa lớn, khuấy nhẹ đáy nồi cho khỏi dính.",
-  "Dầu sôi thì hạ lửa vừa, chiên 10–12 phút; trong lúc này hạn chế khuấy vì khoai mềm dễ gãy.",
-  "Vớt ra, để nguội hẳn. Có thể cất ngăn đá để chiên sau.",
+time = "10–12 phút"
+heat = "Lửa lớn, rồi vừa"
+uses = [
+  "Dầu ngập khoai (kênh dùng 1 lít)",
 ]
+body = [
+  "Vớt khoai ra rổ, dùng giấy bếp lau thật khô.",
+  "Xếp khoai vào nồi dày, đổ dầu nguội ngập khoai.",
+  "Bật lửa lớn, dùng đũa đẩy nhẹ sát đáy cho khoai không dính.",
+  "Dầu sôi (trong video đo được khoảng 120 °C) thì hạ lửa vừa.",
+  "Chiên 10–12 phút, 10 phút đầu không khuấy vì khoai đang mềm, dễ gãy.",
+  "Vớt ra, để nguội hẳn.",
+]
+done = "Khoai cứng cáp hơn, mặt ngoài hơi giòn nhưng chưa vàng."
+tip = "Khoai ướt gặp dầu nóng sẽ bắn, nên lau khô thật kỹ."
 why = "Khoai chưa vàng ở lần này là đúng; lần hai mới tạo màu và độ giòn."
 photos = [
   { file = "b3", alt = "Vớt khoai sau lần chiên thứ nhất" },
@@ -127,12 +166,17 @@ art = "thai-bo"
 start = 330
 end = 421
 brief = "Thịt đông lạnh thì rã đông trong ngăn mát. Lọc bỏ gân. Cắt khối vuông 1,5–2 cm; muốn chín hẳn thì cắt nhỏ hơn."
+time = "10 phút"
+uses = [
+  "300 g thịt bò phi lê",
+]
 body = [
-  "Rã đông thịt trong ngăn mát tủ lạnh.",
-  "Dùng dao bén lọc bỏ gân và màng trắng.",
-  "Cắt khối vuông 1,5–2 cm. Cắt nhỏ hơn nếu muốn thịt chín hẳn.",
+  "Thịt đông lạnh thì rã đông trong ngăn mát để giữ độ ngọt.",
+  "Luồn mũi dao dưới lớp màng trắng, lóc bỏ màng và gân.",
+  "Cắt khối vuông 1,5–2 cm. Muốn thịt chín hẳn thì cắt nhỏ hơn.",
   "QHealth nhắc thêm: rửa sạch dao, thớt và tay sau khi cắt thịt sống.",
 ]
+done = "Các khối bằng nhau, không còn gân."
 photos = [
   { file = "b4", alt = "Thịt bò cắt khối vuông" },
 ]
@@ -143,10 +187,17 @@ art = "uop"
 start = 421
 end = 475
 brief = "Ướp 300 g thịt với 5 g đường, 4 g bột nêm, 15 g dầu hào, 3 g bột bắp và 1 tép tỏi. Để 15 phút."
+time = "Ướp 15 phút"
+uses = [
+  "5 g đường, 4 g bột nêm",
+  "15 g dầu hào, 3 g bột bắp",
+  "1 tép tỏi",
+]
 body = [
-  "Cho 5 g đường, 4 g bột nêm và 15 g dầu hào vào thịt.",
-  "Thêm 3 g bột bắp và 1 tép tỏi băm.",
-  "Trộn đều, để 15 phút. Không thêm muối.",
+  "Cho đường, bột nêm và dầu hào vào thịt.",
+  "Thêm bột bắp và tỏi băm.",
+  "Đeo găng, trộn cho thịt áo đều.",
+  "Để 15 phút. Không thêm muối.",
 ]
 why = "Bột bắp giữ nước cho thịt mềm."
 photos = [
@@ -159,11 +210,19 @@ art = "cat-rau"
 start = 475
 end = 512
 brief = "Cắt 100 g ớt chuông và 50 g hành tây thành miếng vuông bằng cỡ miếng thịt."
+time = "5 phút"
+uses = [
+  "50 g ớt chuông xanh, 50 g ớt chuông đỏ",
+  "50 g hành tây",
+  "1 tép tỏi",
+]
 body = [
-  "Bỏ hột ớt chuông, cắt miếng vuông.",
-  "Cắt hành tây cùng cỡ.",
+  "Ớt chuông rửa sạch, bỏ hột và phần trắng bên trong.",
+  "Cắt miếng vuông bằng cỡ khối thịt.",
+  "Hành tây cắt cùng cỡ, tách rời các lớp.",
   "Băm thêm 1 tép tỏi.",
 ]
+tip = "Thêm ớt chuông vàng thì đĩa thức ăn đẹp hơn."
 photos = [
   { file = "b5", alt = "Cắt hành tây thành miếng vuông" },
 ]
@@ -174,12 +233,21 @@ art = "chien-ngap-dau"
 start = 512
 end = 589
 brief = "Đun dầu tới 165–180 °C. Chiên khoai 3–5 phút tới khi vàng giòn. Vớt ra, rắc ¼ muỗng cà phê muối."
-body = [
-  "Sắp ăn mới làm bước này.",
-  "Đun dầu nóng 165–180 °C.",
-  "Cho khoai vào chiên 3–5 phút tới khi vàng. Khoai cất ngăn đá thì không cần rã đông.",
-  "Vớt ra để ráo, rắc khoảng ¼ muỗng cà phê muối.",
+time = "3–5 phút"
+heat = "Dầu 165–180 °C"
+uses = [
+  "Khoai đã chiên lần một",
+  "¼ muỗng cà phê muối",
 ]
+body = [
+  "Sắp dọn cơm mới làm bước này.",
+  "Đun dầu tới 165–180 °C.",
+  "Cho hết khoai vào, chiên 3–5 phút.",
+  "Vớt ra, để ráo dầu.",
+  "Rắc khoảng ¼ muỗng cà phê muối ngay khi còn nóng, nếm rồi mới thêm.",
+]
+done = "Khoai vàng đều, gõ vào nhau nghe tiếng giòn."
+tip = "Chiên càng lâu càng giòn, nhưng bên trong dễ khô."
 photos = [
   { file = "b6", alt = "Khoai tây chiên vàng trong vợt" },
 ]
@@ -190,12 +258,19 @@ art = "chien-thit"
 start = 589
 end = 626
 brief = "Dầu còn nóng, cho thịt vào đảo nhanh khoảng 15 giây rồi đổ ra rây cho ráo dầu. Muốn chín hẳn thì chiên lâu hơn."
-body = [
-  "Dùng luôn chảo dầu còn nóng.",
-  "Cho thịt vào, đảo nhanh khoảng 15 giây như trong video.",
-  "Đổ ra rây cho ráo dầu.",
-  "Muốn thịt chín hẳn: chiên tới khi cắt thử không còn hồng.",
+time = "Từ 15 giây"
+heat = "Dầu thật nóng"
+uses = [
+  "Thịt bò đã ướp",
 ]
+body = [
+  "Dầu còn nóng thì cho hết thịt vào.",
+  "Đảo nhanh khoảng 15 giây như trong video, thịt còn hồng bên trong.",
+  "Muốn chín hẳn như QHealth khuyên thì chiên lâu hơn, cắt thử một khối để kiểm tra.",
+  "Đổ thịt ra rây đặt trên tô cho ráo dầu.",
+]
+done = "Mặt ngoài vàng nâu. Chín hẳn thì bên trong không còn hồng."
+tip = "Đứng xa một chút, vì nước ướp gặp dầu nóng sẽ bắn."
 why = "Dầu thật nóng làm mặt ngoài săn lại, giữ nước bên trong."
 photos = [
   { file = "b7", alt = "Cho thịt bò vào chảo dầu nóng" },
@@ -208,11 +283,20 @@ art = "xao-rau"
 start = 626
 end = 657
 brief = "Phi 1 tép tỏi trên lửa lớn. Cho ớt chuông vào đảo 10 giây, thêm hành tây đảo 20 giây rồi tắt bếp."
-body = [
-  "Đặt lại nồi lên bếp, cho tỏi băm và ớt chuông vào cùng thịt.",
-  "Đảo lửa lớn 10 giây.",
-  "Thêm hành tây, đảo thêm 20 giây rồi tắt bếp.",
+time = "30 giây"
+heat = "Lửa lớn nhất"
+uses = [
+  "Tỏi băm",
+  "Ớt chuông",
+  "Hành tây",
 ]
+body = [
+  "Đặt lại nồi lên bếp cùng thịt, vặn lửa lớn nhất.",
+  "Cho tỏi băm và ớt chuông vào, đảo 10 giây.",
+  "Thêm hành tây, đảo 20 giây.",
+  "Nhấc nồi khỏi bếp ngay.",
+]
+done = "Rau bóng, còn giòn và giữ màu tươi."
 why = "Đảo nhanh thì rau còn giòn và thịt không khô."
 photos = [
   { file = "b8", alt = "Đảo thịt bò với ớt chuông" },
@@ -224,10 +308,15 @@ art = "bay-dia"
 start = 657
 end = 690
 brief = "Bày thịt bò ra đĩa cùng khoai tây chiên. Rắc ngò và tiêu. Ăn ngay lúc nóng."
+time = "2 phút"
+uses = [
+  "Ngò, tiêu, tương cà, tương ớt",
+]
 body = [
-  "Bày thịt bò và rau ra đĩa.",
+  "Trút thịt và rau ra đĩa.",
   "Xếp khoai tây chiên bên cạnh.",
-  "Rắc ngò và tiêu, chấm với tương cà hoặc tương ớt.",
+  "Rắc ngò và tiêu.",
+  "Dọn cùng tương cà hoặc tương ớt, ăn ngay khi khoai còn giòn.",
 ]
 photos = [
   { file = "b9", alt = "Đĩa bò lúc lắc rắc ngò" },
@@ -241,6 +330,21 @@ aliases = ["miến xào", "miến xào chay", "miến xào rau củ"]
 group = "stir_fry"
 tags = ["Miến", "Nấm", "Nhanh dưới 30 phút"]
 servings = 2
+work = 30
+wait = 5
+tools = [
+  "Chảo lớn",
+  "Tô lớn để trộn miến",
+  "Kéo",
+  "Đũa dài",
+]
+tips = [
+  { title = "Chọn nấm", text = "Nấm đùi gà ít co và dai ngon. Trộn thêm nấm hương tươi, nấm sò cho thơm." },
+  { title = "Thay thế", text = "Không ăn hành thì đổi hành lá, hành tím thành boa rô. Thích cay thì đổi ớt chuông thành ớt đỏ. Không có hạt nêm nấm thì dùng chút muối." },
+  { title = "Ngọt hơn", text = "Đổi 150 ml nước thành nước dùng rau củ." },
+  { title = "Đãi tiệc", text = "Miến nguội vẫn ngon và không dính, nên làm trước được." },
+  { title = "Lỗi hay gặp", text = "Ngâm nước nóng, không để ráo hoặc xào lửa nhỏ thì miến nát và bết." },
+]
 summary = "Miến ngâm nước thường, trộn sốt trước rồi mới xào lửa lớn, nên sợi dai, thấm vị và không bết. Để nguội ăn vẫn ngon."
 photo = "xong"
 photo_alt = "Tô miến xào nấm với ớt chuông và ngò"
@@ -303,11 +407,19 @@ art = "cat-rau"
 start = 28
 end = 122
 brief = "Cắt nấm, cà rốt, ớt chuông thành sợi dài bằng nhau. Cắt hành tây, hành lá. Thái mỏng 1 củ hành tím."
+time = "10–15 phút"
+uses = [
+  "100 g nấm các loại",
+  "30 g cà rốt, 20 g hành tây (1/6 củ)",
+  "20 g ớt chuông, 2 cây hành lá",
+  "1 củ hành tím",
+]
 body = [
-  "Cà rốt gọt vỏ, cắt thanh dày 0,3–0,5 cm.",
-  "Ớt chuông bỏ hột, cắt cùng cỡ.",
-  "Nấm (nấm hương tươi, nấm sò, nấm đùi gà) cắt cùng cỡ.",
-  "Hành tây cắt múi nhỏ, hành lá cắt khúc, hành tím thái mỏng.",
+  "Cà rốt gọt vỏ, cắt đôi rồi cắt thanh dày 0,3–0,5 cm.",
+  "Ớt chuông bỏ hột, cắt cùng cỡ cà rốt.",
+  "Nấm cắt thành miếng dài cùng cỡ.",
+  "Hành tây cắt miếng nhỏ. Hành lá cắt khúc, lấy phần xanh là chính.",
+  "Hành tím thái lát mỏng.",
 ]
 why = "Cắt cùng cỡ thì chín đều và dễ gắp với miến."
 photos = [
@@ -319,11 +431,18 @@ title = "Ngâm miến"
 art = "ngam-nuoc"
 start = 134
 end = 152
-brief = "Ngâm 80 g miến trong nước thường 2–5 phút. Không dùng nước nóng."
-body = [
-  "Cho miến vào tô, đổ nước ở nhiệt độ phòng ngập miến.",
-  "Ngâm 2–5 phút tới khi vừa mềm.",
+brief = "Ngâm 80 g miến ngập trong nước thường 2–5 phút. Không dùng nước nóng. Vớt ra khi sợi vừa mềm."
+time = "2–5 phút"
+uses = [
+  "80 g miến đậu xanh (1 bó)",
+  "Nước thường",
 ]
+body = [
+  "Cho miến vào tô, đổ nước ở nhiệt độ phòng cho ngập hết.",
+  "Ngâm 2–5 phút. Trong video khoảng 3 phút.",
+  "Trong lúc chờ thì pha sốt.",
+]
+done = "Sợi miến uốn cong được nhưng vẫn còn hơi cứng."
 why = "Nước nóng làm miến nở quá, khi xào dễ nát."
 photos = [
   { file = "b2", alt = "Miến ngâm trong tô nước" },
@@ -335,11 +454,19 @@ art = "nuoc-tron"
 start = 150
 end = 190
 brief = "Trộn 1 muỗng canh nước tương, ½ muỗng canh dầu hào, 1 muỗng canh tương ớt ngọt và 1 muỗng canh dầu ăn."
-body = [
-  "Cho nước tương, dầu hào và tương ớt ngọt vào tô lớn.",
-  "Thêm 1 muỗng canh dầu ăn.",
-  "Khuấy đều.",
+time = "2 phút"
+uses = [
+  "1 muỗng canh nước tương",
+  "½ muỗng canh dầu hào",
+  "1 muỗng canh tương ớt ngọt",
+  "1 muỗng canh dầu ăn",
 ]
+body = [
+  "Lấy tô đủ lớn để trộn cả miến.",
+  "Cho nước tương, dầu hào và tương ớt ngọt vào.",
+  "Thêm 1 muỗng canh dầu ăn, khuấy đều.",
+]
+tip = "Ăn chay thì dùng dầu hào chay làm từ nấm."
 why = "Dầu trong sốt giúp sợi miến không dính vào nhau."
 photos = [
   { file = "b3", alt = "Pha sốt trong tô" },
@@ -351,11 +478,18 @@ art = "mien-rao"
 start = 190
 end = 240
 brief = "Vớt miến ra rổ, để thật ráo. Dùng kéo cắt ngắn. Trộn đều với sốt."
-body = [
-  "Vớt miến ra rổ, xóc cho thật ráo.",
-  "Cắt ngắn bằng kéo, gỡ các sợi dính nhau.",
-  "Cho vào tô sốt, dùng đũa trộn đều.",
+time = "5 phút"
+uses = [
+  "Miến đã ngâm",
+  "Tô sốt",
 ]
+body = [
+  "Vớt miến ra rổ, xóc nhiều lần cho thật ráo, vì lát nữa sẽ thêm nước theo đúng lượng.",
+  "Dùng kéo cắt ngắn cho dễ xào.",
+  "Gỡ những sợi dính nhau.",
+  "Cho miến vào tô sốt, dùng đũa trộn tới khi sợi nào cũng thấm.",
+]
+done = "Miến ngả màu nâu nhạt đều."
 why = "Miến thấm sốt trước nên khi xào đậm vị từ trong ra."
 photos = [
   { file = "b4", alt = "Miến để ráo trên rổ" },
@@ -368,11 +502,18 @@ art = "phi-thom"
 start = 240
 end = 262
 brief = "Làm nóng 1 muỗng canh dầu. Phi hành tím lửa vừa tới khi vàng thơm."
+time = "1–2 phút"
+heat = "Lửa vừa"
+uses = [
+  "1 muỗng canh dầu ăn",
+  "Hành tím",
+]
 body = [
   "Làm nóng 1 muỗng canh dầu trong chảo.",
-  "Cho hành tím vào, hạ lửa vừa.",
-  "Phi tới khi vàng và thơm.",
+  "Cho hành tím vào, hạ xuống lửa vừa.",
+  "Đảo tới khi hành vàng và thơm.",
 ]
+done = "Hành vàng, chưa ngả nâu."
 photos = [
   { file = "b5", alt = "Phi hành tím trong chảo" },
 ]
@@ -383,12 +524,20 @@ art = "xao-rau"
 start = 262
 end = 302
 brief = "Cho cà rốt vào xào 10 giây. Thêm nấm và 1 muỗng cà phê hạt nêm nấm, xào tới khi nấm xẹp còn một nửa."
-body = [
-  "Cho cà rốt vào, xào lửa vừa 10 giây.",
-  "Cho hết 100 g nấm vào, xào đều tay.",
-  "Nêm 1 muỗng cà phê hạt nêm nấm và một chút đường.",
-  "Xào tới khi nấm xẹp còn khoảng một nửa.",
+time = "Vài phút"
+heat = "Lửa vừa"
+uses = [
+  "Cà rốt, nấm",
+  "1 muỗng cà phê hạt nêm nấm",
+  "Một chút đường",
 ]
+body = [
+  "Cho cà rốt vào trước, đảo 10 giây.",
+  "Cho hết nấm vào, đảo thêm 10 giây.",
+  "Nêm hạt nêm nấm và một chút đường.",
+  "Xào tiếp, đảo đều cho đáy chảo không cháy.",
+]
+done = "Nấm xẹp còn khoảng một nửa."
 photos = [
   { file = "b5b", alt = "Xào nấm và cà rốt" },
 ]
@@ -399,11 +548,17 @@ art = "xao-rau"
 start = 302
 end = 340
 brief = "Cho ớt chuông xào 10 giây, thêm hành tây. Vặn lửa lớn, xào 5 giây rồi đổ 150 ml nước, chờ sôi."
+time = "Dưới 1 phút"
+heat = "Lửa vừa, rồi lớn"
+uses = [
+  "Ớt chuông, hành tây",
+  "150 ml nước",
+]
 body = [
-  "Cho ớt chuông vào, xào 10 giây.",
-  "Cho hành tây vào.",
-  "Vặn lửa lớn, xào thêm 5 giây.",
-  "Đổ 150 ml nước, chờ sôi. Có nước dùng rau thì càng ngọt.",
+  "Cho ớt chuông vào, đảo 10 giây.",
+  "Cho hành tây vào. Thích hành giòn thì để tới cuối hãy cho.",
+  "Vặn lửa lớn, đảo 5 giây.",
+  "Đổ 150 ml nước, chờ sôi.",
 ]
 photos = [
   { file = "b6", alt = "Xào thêm ớt chuông đỏ" },
@@ -415,11 +570,17 @@ art = "xao-mien"
 start = 340
 end = 377
 brief = "Nước sôi thì cho miến và phần sốt còn lại vào. Đảo lửa lớn khoảng 1 phút tới khi gần cạn nước."
+time = "Khoảng 1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Miến đã trộn sốt",
+]
 body = [
   "Nước sôi thì cho miến và hết phần sốt còn trong tô vào.",
-  "Giữ lửa lớn, đảo liên tục.",
-  "Khoảng 1 phút, nước gần cạn là được.",
+  "Giữ lửa lớn, dùng đũa đảo liên tục.",
+  "Đảo khoảng 1 phút cho miến hút nước.",
 ]
+done = "Chảo gần cạn, chỉ còn một ít nước dưới đáy."
 why = "Lửa lớn giúp miến hút nước nhanh mà không nát."
 photos = [
   { file = "b7", alt = "Cho miến vào chảo" },
@@ -432,10 +593,17 @@ art = "xao-mien"
 start = 363
 end = 404
 brief = "Rắc tiêu, rưới ½ muỗng canh dầu mè, đảo 5 giây. Cho hành lá vào rồi tắt bếp."
+time = "Dưới 1 phút"
+heat = "Lửa lớn"
+uses = [
+  "1/3 muỗng cà phê tiêu",
+  "½ muỗng canh dầu mè",
+  "Hành lá",
+]
 body = [
-  "Rắc khoảng 1/3 muỗng cà phê tiêu; nấu cho trẻ thì bớt.",
-  "Rưới ½ muỗng canh dầu mè, đảo nhanh 5 giây.",
-  "Cho hành lá vào, đảo nhanh rồi tắt bếp.",
+  "Rắc khoảng 1/3 muỗng cà phê tiêu. Nấu cho trẻ thì bớt.",
+  "Rưới dầu mè, đảo nhanh 5 giây cho áo đều sợi miến.",
+  "Cho hành lá vào, đảo nhanh tay rồi tắt bếp.",
 ]
 photos = [
   { file = "b8", alt = "Đảo hành lá với miến" },
@@ -447,11 +615,16 @@ art = "xao-mien"
 start = 404
 end = 440
 brief = "Để miến nghỉ 3–5 phút cho sợi tơi và ráo. Rắc ngò rồi dọn ra."
-body = [
-  "Dùng đũa gom rau quanh miến.",
-  "Để nghỉ 3–5 phút.",
-  "Sợi miến tơi và ráo thì rắc ngò, dọn ra.",
+time = "Nghỉ 3–5 phút"
+uses = [
+  "Ngò",
 ]
+body = [
+  "Dùng đũa gom nấm và rau quanh miến.",
+  "Để nghỉ 3–5 phút. Miến vừa xào rất nóng và còn hơi dính, đó là bình thường.",
+  "Rắc ngò, dọn ra đĩa lớn hoặc nồi đất nhỏ.",
+]
+done = "Sợi miến tơi, ráo, mềm mà vẫn dai."
 why = "Vừa xào xong miến hơi dính là bình thường, để nghỉ sẽ tơi ra."
 photos = [
   { file = "b9", alt = "Miến xào đã tơi sợi" },
