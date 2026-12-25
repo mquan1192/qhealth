@@ -10,9 +10,10 @@
   <summary>{{ page.t(label) }} <span class="muted">· {{ page.f("{0} nguồn", list.len()) }}</span></summary>
   <ul class="src-list">
   {% for s in list %}
-    <li id="src-{{ s.id }}"><a href="{{ s.url }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a>
-      <span class="muted"><span{{ page.mark(s.publisher)|safe }}>{{ s.publisher }}</span> · {{ page.t(s.kind.label()) }}{% if !s.date.is_empty() %} · {{ s.date }}{% endif %} · {{ page.f("đọc {0}", s.accessed) }}</span>
-      {% if !s.note.is_empty() %}<span class="muted">{{ s.note }}</span>{% endif %}</li>
+    <li id="src-{{ s.id }}">{% if let Some(l) = page.on_qlaw(s) %}<a href="{{ l.url(None) }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a>
+      <span class="muted">QLaw · {{ page.t("Bản đã đọc:") }} <a href="{{ s.url }}"{{ page.mark(s.publisher)|safe }} rel="noopener" target="_blank">{{ s.publisher }}</a>{% else %}<a href="{{ s.url }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a>
+      <span class="muted"><span{{ page.mark(s.publisher)|safe }}>{{ s.publisher }}</span>{% if let Some(l) = page.about_law(s) %} · <a href="{{ l.url(None) }}" rel="noopener" target="_blank">{{ page.t("Văn bản trên QLaw") }}</a>{% endif %}{% endif %} · {{ page.t(s.kind.label()) }}{% if !s.date.is_empty() %} · {{ s.date }}{% endif %} · {{ page.f("đọc {0}", s.accessed) }}</span>
+      {% if !s.note.is_empty() %}<span class="muted">{{ page.law(s.note)|safe }}</span>{% endif %}</li>
   {% endfor %}
   </ul>
 </details>

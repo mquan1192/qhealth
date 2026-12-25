@@ -626,6 +626,39 @@ async fn foods_rank_by_a_nutrient() {
 }
 
 #[tokio::test]
+async fn legal_documents_lead_to_qlaw() {
+    let f = fixture("qlaw", false);
+    let at = |number: &str| format!("href=\"https://qlaw.qhome.cloud/tim?q={number}\"");
+
+    // In the text of a guide and in its sources; the copy we read stays.
+    let (_, _, body) = get(&f.app, "/huong-dan/tiem-chung-mo-rong").await;
+    assert!(body.contains(&at("13/2026/TT-BYT")));
+    assert!(
+        body.contains(&at("%C4%90i%E1%BB%81u%203%2013/2026/TT-BYT")),
+        "article"
+    );
+    assert!(body.contains("Bản đã đọc:") && body.contains("https://thuvienphapluat.vn/"));
+    // QLaw does not hold this one: plain text.
+    assert!(body.contains("<td>Thông tư 10/2024/TT-BYT</td>"));
+
+    // In an action of a life stage and as its source.
+    let (_, _, body) = get(&f.app, "/theo-tuoi/65-tuoi-tro-len").await;
+    assert!(body.matches(&at("35/2011/TT-BYT")).count() >= 2);
+    assert!(body.contains(&at("114/2025/QH15")));
+
+    // News about a document keeps its own address and names the document too.
+    let (_, _, body) = get(&f.app, "/nguon").await;
+    assert!(body.contains("https://luatvietnam.vn/tin-van-ban-moi/"));
+    assert!(body.contains("Văn bản trên QLaw") && body.contains(&at("36/2024/QH15")));
+
+    // The label of a medicine and the list.
+    for uri in ["/thuoc/paracetamol", "/thuoc"] {
+        let (_, _, body) = get_inside(&f, uri).await;
+        assert!(body.contains(&at("07/2017/TT-BYT")), "{uri}");
+    }
+}
+
+#[tokio::test]
 async fn medicine_page_puts_safety_first() {
     let f = fixture("safety", false);
     let (_, _, body) = get_inside(&f, "/thuoc/paracetamol").await;

@@ -2,6 +2,8 @@
 
 use pulldown_cmark::{CowStr, Event, Options, Parser, Tag, TagEnd, html};
 
+use crate::law::Laws;
+
 /// Lower-cases and removes Vietnamese diacritics so `Sắt` matches `sat` and
 /// `đậu` matches `dau`. Handles precomposed letters and combining marks.
 pub fn fold(s: &str) -> String {
@@ -147,7 +149,9 @@ pub fn safe_link(url: &str) -> bool {
 /// with an unsafe scheme lose their target, and images become their alt text
 /// (no third-party request), so a content file can never inject markup,
 /// script or tracking. A heading may name its anchor: `## Bỏng {#bong}`.
-pub fn markdown(src: &str) -> String {
+/// The first mention of a legal document outside links, headings and code
+/// becomes a link to QLaw.
+pub fn markdown(src: &str, laws: &Laws) -> String {
     let mut opts = Options::empty();
     opts.insert(Options::ENABLE_TABLES);
     opts.insert(Options::ENABLE_STRIKETHROUGH);
@@ -183,6 +187,22 @@ pub fn markdown(src: &str) -> String {
         Event::Start(Tag::Image { .. }) | Event::End(TagEnd::Image) => None,
         other => Some(other),
     });
+    let mut plain = 0u32;
+    let mut done = Vec::new();
+    let parser = parser.map(|ev| match ev {
+        Event::Start(Tag::Link { .. } | Tag::Heading { .. } | Tag::CodeBlock(_)) => {
+            plain += 1;
+            ev
+        }
+        Event::End(TagEnd::Link | TagEnd::Heading(_) | TagEnd::CodeBlock) => {
+            plain -= 1;
+            ev
+        }
+        Event::Text(t) if plain == 0 && !laws.mentions(&t).is_empty() => {
+            Event::InlineHtml(laws.html_once(&t, &mut done).into())
+        }
+        ev => ev,
+    });
     let mut out = String::new();
     html::push_html(&mut out, parser);
     out
@@ -204,7 +224,10 @@ mod tests {
 
     #[test]
     fn markdown_escapes_html() {
-        let html = markdown("# Tiêu đề\n\n<script>alert(1)</script>\n\nchữ <b>đậm</b>");
+        let html = markdown(
+            "# Tiêu đề\n\n<script>alert(1)</script>\n\nchữ <b>đậm</b>",
+            &Laws::default(),
+        );
         assert!(html.contains("<h1>Tiêu đề</h1>"));
         assert!(!html.contains("<script>"));
         assert!(html.contains("&lt;script&gt;"));
@@ -215,6 +238,7 @@ mod tests {
     fn markdown_links_and_images() {
         let html = markdown(
             "[a](javascript:alert(1)) [b](https://moh.gov.vn) ![ảnh](https://x.example/p.png)",
+            &Laws::default(),
         );
         assert!(!html.contains("javascript:"), "{html}");
         assert!(html.contains("href=\"https://moh.gov.vn\""));
@@ -225,7 +249,7 @@ mod tests {
 
     #[test]
     fn headings_keep_only_their_anchor() {
-        let html = markdown("## Bỏng {#bong .x onclick=alert(1)}");
+        let html = markdown("## Bỏng {#bong .x onclick=alert(1)}", &Laws::default());
         assert_eq!(html, "<h2 id=\"bong\">Bỏng</h2>\n");
     }
 

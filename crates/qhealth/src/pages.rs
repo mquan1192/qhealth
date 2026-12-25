@@ -6,6 +6,7 @@ use axum::extract::{Path, Query};
 use axum::http::StatusCode;
 use axum::http::header::CACHE_CONTROL;
 use axum::response::{IntoResponse, Response};
+use qhealth_content::law::Law;
 use qhealth_content::*;
 use serde::Deserialize;
 
@@ -127,6 +128,22 @@ impl Chrome<'_> {
     pub fn h(&self, vi: &str) -> String {
         self.t(vi)
             .replace("href='/", &format!("href='{}/", self.lang.base()))
+    }
+
+    /// A text of ours as HTML, with links to QLaw where it names a legal
+    /// document.
+    pub fn law(&self, text: &str) -> String {
+        self.lib.laws.html(text)
+    }
+
+    /// The document on QLaw that a source is a copy of.
+    pub fn on_qlaw(&self, s: &Source) -> Option<&Law> {
+        self.lib.laws.is_source(s)
+    }
+
+    /// The document on QLaw that a news article is about.
+    pub fn about_law(&self, s: &Source) -> Option<&Law> {
+        self.lib.laws.of_source(s)
     }
 
     /// A name inside a sentence.

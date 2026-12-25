@@ -6,7 +6,7 @@
   <p class="lead">{{ page.description }}</p>
 </header>
 <p class="callout warn">{{ page.h("<strong>QHealth không ghi liều dùng.</strong> Liều phụ thuộc tuổi, cân nặng, bệnh kèm theo và dạng thuốc: hãy làm theo chỉ định của bác sĩ, dược sĩ và tờ hướng dẫn sử dụng trong hộp thuốc.")|safe }}</p>
-<details class="more"><summary>{{ page.t("Nhãn “kê đơn / không kê đơn” lấy từ đâu") }}</summary><p>{{ page.t("Nhãn trên QHealth dựa trên danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Danh mục này đã hết hiệu lực từ 01/07/2025; nay mỗi sản phẩm được xếp loại theo tiêu chí khi đăng ký (từ 01/10/2026 theo Thông tư 32/2026/TT-BYT), nên cùng một hoạt chất có thể khác nhau giữa các sản phẩm. Hãy xem nhãn hộp thuốc hoặc hỏi dược sĩ.") }}</p></details>
+<details class="more"><summary>{{ page.t("Nhãn “kê đơn / không kê đơn” lấy từ đâu") }}</summary><p>{{ page.law(page.t("Nhãn trên QHealth dựa trên danh mục thuốc không kê đơn kèm Thông tư 07/2017/TT-BYT. Danh mục này đã hết hiệu lực từ 01/07/2025; nay mỗi sản phẩm được xếp loại theo tiêu chí khi đăng ký (từ 01/10/2026 theo Thông tư 32/2026/TT-BYT), nên cùng một hoạt chất có thể khác nhau giữa các sản phẩm. Hãy xem nhãn hộp thuốc hoặc hỏi dược sĩ."))|safe }}</p></details>
 {% for (g, list) in groups %}
 <section class="block by-group" aria-labelledby="mg-{{ loop.index }}">
   <h2 id="mg-{{ loop.index }}">{{ g }}</h2>

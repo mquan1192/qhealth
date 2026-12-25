@@ -8,6 +8,7 @@
 
 pub mod emergency;
 pub mod i18n;
+pub mod law;
 pub mod model;
 mod search;
 pub mod text;
@@ -37,6 +38,7 @@ pub struct Library {
     pub channels: Vec<Channel>,
     pub videos: Vec<Video>,
     pub guides: Vec<Guide>,
+    pub laws: law::Laws,
     entries: Vec<Entry>,
     index: search::Index,
     source_pos: HashMap<String, usize>,
@@ -93,6 +95,7 @@ impl Library {
     ) -> Result<Self, Vec<String>> {
         let mut lib = Self::default();
         let mut errors = Vec::new();
+        let mut laws = Vec::new();
         for (path, text) in files {
             // Translations are read by `i18n::Catalog`.
             if path.starts_with("i18n/") {
@@ -111,6 +114,7 @@ impl Library {
                         lib.supplements.extend(doc.supplement);
                         lib.channels.extend(doc.channel);
                         lib.videos.extend(doc.video);
+                        laws.extend(doc.law);
                     }
                     Err(e) => errors.push(format!("{path}: {e}")),
                 }
@@ -123,6 +127,10 @@ impl Library {
         }
         if !errors.is_empty() {
             return Err(errors);
+        }
+        lib.laws = law::Laws::new(laws);
+        for g in &mut lib.guides {
+            g.html = text::markdown(&g.body, &lib.laws);
         }
         for i in lib.nutrients.iter_mut().flat_map(|n| &mut n.intake) {
             i.sex = Intake::sex_of(&i.who);
@@ -337,6 +345,16 @@ impl Library {
                 }
             }
         };
+
+        let mut numbers = HashSet::new();
+        for l in self.laws.list() {
+            if !numbers.insert(l.number.as_str()) {
+                errors.push(format!("law {}: duplicate number", l.number));
+            }
+            if !is_day(&l.checked) {
+                errors.push(format!("law {}: checked must be YYYY-MM-DD", l.number));
+            }
+        }
 
         let mut slugs: BTreeMap<&str, HashSet<String>> = BTreeMap::new();
         let mut unique = |kind: &'static str, slug: &'_ str, errors: &mut Vec<String>| {
@@ -774,7 +792,8 @@ fn parse_guide(text: &str) -> Result<Guide, String> {
     let body = &rest[end + 5..];
     Ok(Guide {
         meta,
-        html: text::markdown(body),
+        // Made once the documents on QLaw are known.
+        html: String::new(),
         body: body.to_owned(),
     })
 }

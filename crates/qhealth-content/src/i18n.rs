@@ -315,6 +315,7 @@ impl Library {
             channels: self.channels.clone(),
             videos: self.videos.clone(),
             guides: self.guides.clone(),
+            laws: self.laws.clone(),
             source_pos: self.source_pos.clone(),
             ..Self::default()
         };
@@ -448,7 +449,7 @@ impl Library {
             g.body = blocks
                 .join("\n\n")
                 .replace("](/", &format!("]({}/", lang.base()));
-            g.html = text::markdown(&g.body);
+            g.html = text::markdown(&g.body, &lib.laws);
         }
 
         let mut errors = run.missing.into_inner();

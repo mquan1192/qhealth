@@ -6,6 +6,8 @@ use std::collections::BTreeMap;
 
 use serde::{Deserialize, Serialize};
 
+use crate::law::Law;
+
 /// One TOML content file.
 #[derive(Debug, Default, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -30,6 +32,9 @@ pub struct FileDoc {
     pub channel: Vec<Channel>,
     #[serde(default)]
     pub video: Vec<Video>,
+    /// Legal documents that QLaw holds.
+    #[serde(default)]
+    pub law: Vec<Law>,
 }
 
 /// Where a statement comes from. Every item cites at least one source id.
