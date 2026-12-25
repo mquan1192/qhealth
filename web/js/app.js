@@ -218,6 +218,20 @@ function setupClip(link) {
   });
 }
 
+// The picture of a recipe in a dialog; without this the link opens it.
+function setupPreview(link) {
+  const box = document.getElementById(link.dataset.preview);
+  if (!box?.showModal) return;
+  link.setAttribute("aria-haspopup", "dialog");
+  link.addEventListener("click", (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    box.showModal();
+  });
+  // A click beside the box closes it.
+  box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
+}
+
 // ---------------------------------------------------------------- BMI
 // Mirrors crates/qhealth/src/bmi.rs; the bands come from the page, so the
 // thresholds live in one place. Numbers never leave the browser here.
@@ -363,6 +377,7 @@ ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
 document.querySelectorAll("[data-portions]").forEach(setupPortions);
 document.querySelectorAll("a[data-clip]").forEach(setupClip);
+document.querySelectorAll("a[data-preview]").forEach(setupPreview);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
 document.querySelectorAll("[data-peeks]").forEach(setupPeeks);
 setupSexFilters([...document.querySelectorAll("[data-sex-filter]")]);

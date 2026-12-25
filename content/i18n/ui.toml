@@ -2068,26 +2068,6 @@ en = "The whole recipe in one picture"
 ja = "レシピを1枚の画像で"
 
 [[t]]
-vi = "Ảnh có đủ nguyên liệu, {0} bước làm và dinh dưỡng, dùng khi không có mạng hoặc gửi cho người nhà."
-en = "The picture has all the ingredients, the {0} steps and the nutrition, for use offline or to send to family."
-ja = "材料、{0}つの手順、栄養をすべて収めた画像です。オフラインで見たり、家族に送ったりできます。"
-
-[[t]]
-vi = "Calo đến từ đâu, cách ăn nhẹ hơn"
-en = "Where the calories come from, and how to eat lighter"
-ja = "カロリーの内訳と、軽くする方法"
-
-[[t]]
-vi = "Dinh dưỡng của một phần"
-en = "Nutrition of one portion"
-ja = "1人分の栄養"
-
-[[t]]
-vi = "Trên iPhone: chạm vào ảnh nhỏ bên dưới để mở, nhấn giữ ảnh rồi chọn lưu vào Ảnh."
-en = "On an iPhone: tap the small picture below to open it, press and hold it, then save it to Photos."
-ja = "iPhoneの場合：下の小さい画像をタップして開き、長押しして「写真」に保存します。"
-
-[[t]]
 vi = "Ảnh công thức {0}"
 en = "Recipe picture: {0}"
 ja = "レシピ画像：{0}"
@@ -2106,11 +2086,6 @@ ja = "この料理を紹介しているのは、YouTubeチャンネル"
 vi = "nấu và hướng dẫn. Mời bạn xem và ủng hộ kênh."
 en = ". Please watch and support it."
 ja = "です。ぜひチャンネルをご覧になり、応援してください。"
-
-[[t]]
-vi = "QHealth viết lại các bước từ video, vẽ hình minh họa và tính dinh dưỡng."
-en = "QHealth wrote out the steps from the video, drew the illustrations and worked out the nutrition."
-ja = "QHealthは動画をもとに手順を書き起こし、イラストを描き、栄養を計算しました。"
 
 [[t]]
 vi = "Cách tính"
@@ -2151,3 +2126,33 @@ ja = "チャンネル：{0}"
 vi = "Xem video {0} phút: {1}"
 en = "Watch the video ({0}): {1}"
 ja = "動画を見る（{0}）：{1}"
+
+[[t]]
+vi = "Xem trước ảnh"
+en = "Preview the picture"
+ja = "画像のプレビュー"
+
+[[t]]
+vi = "Đóng"
+en = "Close"
+ja = "閉じる"
+
+[[t]]
+vi = "Trên iPhone: chạm vào ảnh để mở bản lớn, nhấn giữ ảnh rồi chọn lưu vào Ảnh."
+en = "On an iPhone: tap the picture to open the large one, press and hold it, then save it to Photos."
+ja = "iPhoneの場合：画像をタップして大きい画像を開き、長押しして「写真」に保存します。"
+
+[[t]]
+vi = "viết lại các bước từ video, vẽ hình minh họa và tính dinh dưỡng. Mã nguồn:"
+en = "wrote down the steps from the video, drew the pictures and worked out the nutrition. Source code:"
+ja = "が動画をもとに手順を書き起こし、イラストと栄養計算を担当しました。ソースコード："
+
+[[t]]
+vi = "Trình bày và tính dinh dưỡng: QHealth"
+en = "Layout and nutrition: QHealth"
+ja = "制作・栄養計算：QHealth"
+
+[[t]]
+vi = "Mã nguồn: {0}"
+en = "Source code: {0}"
+ja = "ソースコード：{0}"

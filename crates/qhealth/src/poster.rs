@@ -31,6 +31,8 @@ pub const FULL: f32 = 2.0;
 pub const SMALL: f32 = 0.5;
 const EDGE: f32 = 56.0;
 
+const REPO: &str = "github.com/mquan1192/qhealth";
+
 const PAPER: &str = "#f6f4ee";
 const INK: &str = "#18231f";
 const MUTED: &str = "#56625d";
@@ -131,6 +133,16 @@ fn ends_in_number(s: &str) -> bool {
         .ends_with(|c: char| c.is_ascii_digit() || c == '½')
 }
 
+/// A sentence per line of a list: easier to follow at the stove than a block.
+fn sentences(s: &str) -> impl Iterator<Item = &str> {
+    s.split_inclusive(". ").map(str::trim)
+}
+
+/// Lists: height of a line, room for the dot, space between two points.
+const LEADING: f32 = 1.42;
+const BULLET: f32 = 26.0;
+const BETWEEN: f32 = 5.0;
+
 fn escape(s: &str) -> String {
     s.replace('&', "&amp;")
         .replace('<', "&lt;")
@@ -195,6 +207,29 @@ impl Sheet<'_> {
             self.line(x, y, l, st);
         }
         y + step * lines.len() as f32
+    }
+
+    /// The sentences of a text as a list; returns where it ends.
+    fn list(&mut self, x: f32, y: f32, max: f32, s: &str, st: Style) -> f32 {
+        let mut y = y;
+        for one in sentences(s) {
+            let middle = y + st.size * LEADING / 2.0;
+            let _ = write!(
+                self.svg,
+                r#"<circle cx="{}" cy="{middle}" r="4.5" fill="{}"/>"#,
+                x + 6.0,
+                st.fill
+            );
+            y = self.block(x + BULLET, y, max - BULLET, one, st, LEADING) + BETWEEN;
+        }
+        y - BETWEEN
+    }
+
+    fn list_height(&self, max: f32, s: &str, st: Style) -> f32 {
+        sentences(s)
+            .map(|one| self.height(max - BULLET, one, st, LEADING) + BETWEEN)
+            .sum::<f32>()
+            - BETWEEN
     }
 
     fn height(&self, max: f32, s: &str, st: Style, leading: f32) -> f32 {
@@ -309,12 +344,12 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
 
     if !r.warning.is_empty() {
         let st = style(27.0, false, "#6f3a00");
-        let h = s.height(body - 64.0, &r.warning, st, 1.5) + 64.0 + 24.0;
+        let h = s.list_height(body - 64.0, &r.warning, st) + 64.0 + 24.0;
         s.rect(EDGE, y, body, h, 18.0, "#fff3df");
         s.rect(EDGE, y, 8.0, h, 4.0, "#f1c27d");
         let title = style(29.0, true, "#6f3a00");
         s.line(EDGE + 32.0, y + 48.0, lib.t("Lưu ý an toàn"), title);
-        s.block(EDGE + 32.0, y + 64.0, body - 64.0, &r.warning, st, 1.5);
+        s.list(EDGE + 32.0, y + 64.0, body - 64.0, &r.warning, st);
         y += h + GAP;
     }
 
@@ -338,22 +373,31 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
     y += 12.0;
     s.rect(0.0, y, w, 1000.0, 0.0, GREEN);
     let white = style(27.0, false, "#ffffff");
+    let bold = style(33.0, true, "#ffffff");
+    let right = EDGE + half + GAP;
     let top = y + 32.0;
-    s.line(EDGE, top + 32.0, &credit, style(33.0, true, "#ffffff"));
+    // Two credits: whose recipe it is, and who made this sheet.
+    s.line(EDGE, top + 32.0, &credit, bold);
     s.line(EDGE, top + 76.0, &lib.f("Kênh: {0}", &[&address]), white);
     let clip = format!("youtu.be/{}", r.video.id);
     let last = r.steps.last().map_or(0, |s| s.end);
     let watch = lib.f("Xem video {0} phút: {1}", &[&clock(last), &clip]);
     s.line(EDGE, top + 116.0, &watch, white);
+    s.line(
+        right,
+        top + 32.0,
+        lib.t("Trình bày và tính dinh dưỡng: QHealth"),
+        bold,
+    );
     let page = format!("{host}{}/nau-an/{}", lang.base(), r.slug);
-    s.line(EDGE, top + 156.0, &page, white);
+    s.line(right, top + 76.0, &page, white);
+    s.line(right, top + 116.0, &lib.f("Mã nguồn: {0}", &[REPO]), white);
     let note = lib.t(
         "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth.",
     );
     let small = style(24.0, false, "#dcefe8");
-    let note_x = EDGE + half + GAP;
-    let end = s.block(note_x, top + 4.0, half, note, small, 1.5);
-    Ok((s.svg, (top + 156.0).max(end) + 40.0))
+    let end = s.block(EDGE, top + 142.0, body, note, small, 1.5);
+    Ok((s.svg, end + 36.0))
 }
 
 /// Space between cards, the drawing of a step, and the space inside a card.
@@ -366,7 +410,7 @@ const BRIEF: Style = style(27.0, false, INK);
 /// Height of the card of a step: the drawing with the title beside it, and
 /// the text below.
 fn step_card(s: &Sheet, w: f32, step: &RecipeStep) -> f32 {
-    PAD + ART / 1.5 + 14.0 + s.height(w - 2.0 * PAD, &step.brief, BRIEF, 1.5) + PAD - 4.0
+    PAD + ART / 1.5 + 14.0 + s.list_height(w - 2.0 * PAD, &step.brief, BRIEF) + PAD
 }
 
 impl Sheet<'_> {
@@ -387,7 +431,7 @@ impl Sheet<'_> {
         self.centre(tx + 28.0, top + 39.5, &number.to_string(), white);
         self.block(tx, top + 70.0, tw, &step.title, STEP, 1.3);
         let below = y + PAD + ART / 1.5 + 14.0;
-        self.block(x + PAD, below, w - 2.0 * PAD, &step.brief, BRIEF, 1.5);
+        self.list(x + PAD, below, w - 2.0 * PAD, &step.brief, BRIEF);
     }
 }
 
@@ -538,6 +582,13 @@ mod tests {
     }
 
     #[test]
+    fn a_point_per_sentence() {
+        let s = "Rửa rau. Để ráo 1.5 giờ. Trộn đều.";
+        let all: Vec<_> = sentences(s).collect();
+        assert_eq!(all, ["Rửa rau.", "Để ráo 1.5 giờ.", "Trộn đều."]);
+    }
+
+    #[test]
     fn breaks_where_a_line_may_break() {
         assert_eq!(pieces("Cho 50 g đường"), ["Cho ", "50 g ", "đường"]);
         assert_eq!(pieces("thêm ½ muỗng"), ["thêm ", "½ muỗng"]);
@@ -590,6 +641,7 @@ mod tests {
             for r in &lib.recipes {
                 let (doc, w, h) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
                 assert!(doc.contains(&r.video.channel) && doc.contains(&r.video.handle));
+                assert!(doc.contains("QHealth") && doc.contains(REPO));
                 // One screen of a phone, without cutting anything off.
                 assert!((h / w - SHAPE).abs() < 0.01, "{}: {w} x {h}", r.slug);
             }

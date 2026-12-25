@@ -107,7 +107,7 @@ title = "Pha nước trộn"
 art = "nuoc-tron"
 start = 90
 end = 137
-brief = "Cho vào tô 50 g đường, 40 g nước mắm, 30 g nước cốt chanh và 3 g tương ớt. Khuấy tới khi đường tan hết, rồi thêm 1 tép tỏi và 1 trái ớt băm nhỏ."
+brief = "Cho vào tô 50 g đường, 40 g nước mắm, 30 g nước cốt chanh và 3 g tương ớt. Khuấy tới khi đường tan hết. Thêm 1 tép tỏi và 1 trái ớt băm nhỏ."
 body = [
   "Cho 50 g đường, 40 g nước mắm và 30 g nước cốt chanh vào tô.",
   "Thêm 3 g tương ớt. Chỉ một chút để nước trộn đậm vị hơn.",
@@ -136,7 +136,7 @@ title = "Phi thơm hành, tỏi, rễ ngò"
 art = "phi-thom"
 start = 162
 end = 221
-brief = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Làm nóng 2 muỗng canh dầu trong chảo lớn, cho tất cả vào xào tới khi thơm, rồi thêm ½ muỗng canh dầu hào."
+brief = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Làm nóng 2 muỗng canh dầu trong chảo lớn. Cho tất cả vào xào tới khi thơm. Thêm ½ muỗng canh dầu hào."
 body = [
   "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Không có rễ ngò thì dùng lá ngò hoặc hạt ngò.",
   "Lấy chảo lớn, làm nóng 2 muỗng canh dầu ăn.",
@@ -169,7 +169,7 @@ title = "Vớt rau, để thật ráo"
 art = "de-rao"
 start = 268
 end = 286
-brief = "Vớt rau ra rổ và để thật ráo. Rau còn nước sẽ làm nhạt nước trộn. Nếu theo cách an toàn, luộc chín rau, thả vào nước đun sôi để nguội, rồi mới để ráo."
+brief = "Vớt rau ra rổ và để thật ráo. Rau còn nước sẽ làm nhạt nước trộn. Theo cách an toàn: luộc chín rau, thả vào nước đun sôi để nguội, rồi mới để ráo."
 body = [
   "Vớt rau muống ra rổ, xóc nhẹ vài lần.",
   "Để rau thật ráo.",
@@ -183,7 +183,7 @@ title = "Trộn và dọn ra đĩa"
 art = "tron-goi"
 start = 288
 end = 317
-brief = "Sắp ăn mới trộn. Bày rau ra đĩa, xếp thịt bò cùng hành tỏi lên trên, rưới nước trộn. Rắc húng lủi, đậu phộng rang và hành phi. Phần nước trộn còn lại để riêng cho ai muốn thêm."
+brief = "Sắp ăn mới trộn. Bày rau ra đĩa, xếp thịt bò cùng hành tỏi lên trên. Rưới nước trộn. Rắc húng lủi, đậu phộng rang và hành phi. Phần nước trộn còn lại để riêng cho ai muốn thêm."
 body = [
   "Chờ tới lúc sắp ăn mới làm bước này.",
   "Bày rau muống ra đĩa, xếp thịt bò lên trên, lấy cả hành tỏi đã phi trong chảo.",
