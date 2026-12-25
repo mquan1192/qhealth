@@ -115,14 +115,11 @@ jobs:
         run: |
           stage=$RUNNER_TEMP/stage/qhealth-$VERSION
           dist=$RUNNER_TEMP/dist
-          mkdir -p "$stage/deploy" "$stage/config" "$stage/recipes" "$dist"
+          mkdir -p "$stage/deploy" "$stage/config" "$dist"
           install -m 0755 "$BIN" "$stage/qhealth"
           install -m 0644 LICENSE README.md "$stage/"
           install -m 0644 deploy/qhealth.service deploy/README.md "$stage/deploy/"
           install -m 0644 config/example/qhealth.toml "$stage/config/qhealth.toml"
-          # Recipe photos: the server reads them from the folder beside the binary.
-          install -m 0644 web/recipes/*.webp "$stage/recipes/"
-          (cd / && "$stage/qhealth" check)
           tar --sort=name --mtime="@$SOURCE_DATE_EPOCH" --owner=0 --group=0 --numeric-owner \
             -C "$RUNNER_TEMP/stage" -cf - "qhealth-$VERSION" | gzip -9n >"$dist/$ARCHIVE"
           (cd "$dist" && sha256sum "$ARCHIVE" >SHA256SUMS && cat SHA256SUMS)

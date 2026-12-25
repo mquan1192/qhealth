@@ -393,7 +393,7 @@ mod tests {
 
     #[test]
     fn every_drawing_and_photo_is_there() {
-        let assets = crate::assets::Assets::load().unwrap();
+        let assets = crate::assets::Assets::new();
         for r in &Library::load().unwrap().recipes {
             for s in &r.steps {
                 assert!(!art(&s.art).is_empty(), "{}: drawing {:?}", r.slug, s.art);

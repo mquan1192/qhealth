@@ -241,7 +241,7 @@ async fn security_headers(https: bool, req: Request, next: Next) -> Response {
 }
 
 async fn asset(State(s): State<Shared>, Path(name): Path<String>, headers: HeaderMap) -> Response {
-    s.assets.hashed(&name, &headers).await
+    s.assets.hashed(&name, &headers)
 }
 
 async fn fixed_file(s: Site, Path(name): Path<String>) -> Response {

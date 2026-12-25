@@ -80,8 +80,6 @@ fn check() -> Result<(), String> {
         lib.guides.len(),
         langs.join(", ")
     );
-    assets::Assets::load()?;
-    println!("photos ok: {}", assets::PHOTOS.len());
     Ok(())
 }
 
@@ -101,7 +99,7 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
     Ok(Arc::new(AppState {
         libs,
         cfg,
-        assets: assets::Assets::load()?,
+        assets: assets::Assets::new(),
         vault,
         gate,
         vault_gate,
