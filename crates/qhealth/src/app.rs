@@ -22,7 +22,7 @@ use crate::gate::{self, Gate};
 use crate::recipes::Pictures;
 use crate::sun::{self, Sun};
 use crate::vault_web::VaultRuntime;
-use crate::{pages, recipes, vault_web};
+use crate::{pages, recipe_list, recipes, vault_web};
 
 /// Content Security Policy for every response. No inline script or style;
 /// the only third party is the YouTube no-cookie player, loaded on click.
@@ -144,7 +144,7 @@ fn site() -> Router<Shared> {
         .route("/thuc-pham/{slug}", get(pages::food))
         .route("/mon-an", get(pages::dishes))
         .route("/mon-an/{slug}", get(pages::dish))
-        .route("/nau-an", get(recipes::list))
+        .route("/nau-an", get(recipe_list::list))
         .route("/nau-an/{slug}", get(recipes::show))
         .route("/nau-an/{slug}/cong-thuc.png", get(recipes::picture))
         .route("/nau-an/{slug}/xem-truoc.png", get(recipes::preview))

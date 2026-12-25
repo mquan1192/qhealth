@@ -385,6 +385,9 @@ pub struct Recipe {
     /// The finished dish: a file of `web/recipes/`, see [`Recipe::photo_file`].
     pub photo: String,
     pub photo_alt: String,
+    /// The drawing at the top of the picture; the last step's when empty.
+    #[serde(default)]
+    pub cover: String,
     /// A health risk of the recipe as the video shows it; also on the picture.
     #[serde(default)]
     pub warning: String,
@@ -403,6 +406,13 @@ pub struct Recipe {
 impl Recipe {
     pub fn items(&self) -> impl Iterator<Item = &RecipeItem> + Clone {
         self.parts.iter().flat_map(|p| &p.items)
+    }
+
+    pub fn cover(&self) -> &str {
+        match self.steps.last() {
+            Some(last) if self.cover.is_empty() => &last.art,
+            _ => &self.cover,
+        }
     }
 
     /// The logical name of a photo, for the assets.
@@ -458,6 +468,10 @@ pub struct RecipeItem {
     /// The grams are our estimate, the video gives none.
     #[serde(default)]
     pub assumed: bool,
+    /// The figures are borrowed from an animal food (mushroom seasoning
+    /// counted as chicken powder), but the ingredient itself has none.
+    #[serde(default)]
+    pub meatless: bool,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -498,15 +512,60 @@ pub struct Lighter {
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum RecipeGroup {
+    Soup,
+    Braise,
+    StirFry,
+    FryGrill,
+    Steam,
     Salad,
+    Noodle,
+    Rice,
+    Cake,
+    Condiment,
 }
 
 impl RecipeGroup {
-    pub const ALL: [Self; 1] = [Self::Salad];
+    pub const ALL: [Self; 10] = [
+        Self::Soup,
+        Self::Braise,
+        Self::StirFry,
+        Self::FryGrill,
+        Self::Steam,
+        Self::Salad,
+        Self::Noodle,
+        Self::Rice,
+        Self::Cake,
+        Self::Condiment,
+    ];
 
     pub fn label(self) -> &'static str {
         match self {
+            Self::Soup => "Canh, lẩu",
+            Self::Braise => "Kho, rim",
+            Self::StirFry => "Xào",
+            Self::FryGrill => "Chiên, nướng",
+            Self::Steam => "Hấp, luộc",
             Self::Salad => "Gỏi, nộm",
+            Self::Noodle => "Bún, phở, cháo",
+            Self::Rice => "Cơm, xôi",
+            Self::Cake => "Bánh, chè",
+            Self::Condiment => "Nước chấm, đồ chua",
+        }
+    }
+
+    /// In the address: `/nau-an?nhom=canh`.
+    pub fn key(self) -> &'static str {
+        match self {
+            Self::Soup => "canh",
+            Self::Braise => "kho",
+            Self::StirFry => "xao",
+            Self::FryGrill => "chien-nuong",
+            Self::Steam => "hap-luoc",
+            Self::Salad => "goi",
+            Self::Noodle => "bun-pho-chao",
+            Self::Rice => "com-xoi",
+            Self::Cake => "banh-che",
+            Self::Condiment => "nuoc-cham-do-chua",
         }
     }
 }

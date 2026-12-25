@@ -1,0 +1,224 @@
+# Cooking pages made from YouTube videos, with the channel owner's consent. See goi.toml for the fields.
+
+[[recipe]]
+slug = "com-chien-tom"
+name = "Cơm chiên tôm trứng"
+name_en = "Shrimp and egg fried rice"
+aliases = ["cơm chiên", "cơm rang", "cơm chiên tôm", "cơm rang tôm", "cơm chiên kiểu Thái"]
+group = "rice"
+tags = ["Tôm", "Trứng", "Cơm", "Bữa trưa"]
+servings = 3
+summary = "Trộn hai loại gạo để hạt cơm tơi mà vẫn dẻo, chiên với bơ, tỏi, tôm và trứng. Không cần nước tương hay nước mắm."
+photo = "xong"
+photo_alt = "Đĩa cơm chiên tôm trứng trên lá chuối, có ớt và chanh"
+cover = "com-chien"
+lighter = [
+  { text = "Dùng 15 g bơ thay vì 30 g", food = "bo", g = 15.0 },
+  { text = "Bớt muỗng cà phê bột nêm", food = "bot-nem-ga", g = 4.0 },
+  { text = "Dùng 3 g muối thay vì 5,4 g", food = "muoi-an", g = 2.4 },
+]
+notes = [
+  "Kênh ghi món này cho 3 phần.",
+  "Danh sách của kênh quên ghi trứng; trong video dùng 3 quả.",
+  "Gạo basmati tính theo gạo tẻ. Số liệu cho gạo sống, đã đủ cho cơm nấu ra.",
+  "Bột nêm tính theo bột nước dùng gà của Mỹ; hạt nêm nhà bạn có thể mặn khác, hãy xem nhãn.",
+  "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "ZSLwLbzx3pY"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Cơm"
+items = [
+  { name = "Gạo dẻo (jasmine)", food = "gao-te-kho", g = 160.0 },
+  { name = "Gạo khô xốp (basmati)", food = "gao-te-kho", g = 80.0 },
+  { name = "Nước", qty = 280.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Tôm, trứng, rau"
+items = [
+  { name = "Tôm đã bóc vỏ", food = "tom", g = 130.0, qty = 12.0, unit = "{0} con" },
+  { name = "Trứng gà", food = "trung-ga", g = 150.0, qty = 3.0, unit = "{0} quả", assumed = true },
+  { name = "Cà rốt", food = "ca-rot", g = 80.0 },
+  { name = "Hành tây", food = "hanh-tay", g = 50.0 },
+  { name = "Hành lá", food = "hanh-la", g = 20.0 },
+]
+
+[[recipe.parts]]
+title = "Khi chiên"
+items = [
+  { name = "Bơ", food = "bo", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn", food = "dau-an", g = 18.0, qty = 1.5, unit = "{0} muỗng canh" },
+  { name = "Tỏi", food = "toi", g = 15.0 },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 5.4, assumed = true },
+  { name = "Tiêu, ớt, chanh", unit = "tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Vo gạo, nấu cơm"
+art = "nau-com"
+start = 49
+end = 144
+brief = "Vo sạch 160 g gạo dẻo và 80 g gạo khô xốp, để ráo. Nấu với 280 ml nước như nấu cơm thường."
+body = [
+  "Trộn 2 phần gạo dẻo với 1 phần gạo khô xốp.",
+  "Vo sạch, để ráo nước cho dễ canh lượng.",
+  "Cho vào nồi với 280 ml nước, nấu như thường.",
+]
+why = "Hai loại gạo trộn lại thì hạt cơm tơi mà vẫn dẻo."
+photos = [
+  { file = "b1", alt = "Gạo đã vo để ráo trên rây" },
+]
+
+[[recipe.steps]]
+title = "Cắt rau củ"
+art = "cat-rau"
+start = 144
+end = 211
+brief = "Cắt hạt lựu 80 g cà rốt và 50 g hành tây. Cắt nhỏ 20 g hành lá. Băm 15 g tỏi."
+body = [
+  "Gọt vỏ cà rốt, cắt hạt lựu nhỏ.",
+  "Cắt hành tây cùng cỡ.",
+  "Hành lá lấy phần xanh, cắt nhỏ.",
+  "Băm nhỏ 15 g tỏi.",
+]
+photos = [
+  { file = "b2", alt = "Cắt cà rốt thành thanh rồi hạt lựu" },
+]
+
+[[recipe.steps]]
+title = "Sơ chế tôm"
+art = "tom"
+start = 211
+end = 245
+brief = "Bóc vỏ tôm, rút chỉ lưng. Chẻ đôi theo chiều dọc. Đập sẵn 3 quả trứng ra chén."
+body = [
+  "Tôm đông lạnh thì rã đông trong nước lạnh.",
+  "Rửa sạch, bóc vỏ, rút chỉ đen trên lưng.",
+  "Chẻ đôi con tôm theo chiều dọc.",
+  "Đập sẵn 3 quả trứng ra chén.",
+]
+why = "Tôm chẻ đôi chín nhanh và dễ ăn chung với cơm."
+photos = [
+  { file = "b3", alt = "Chẻ đôi con tôm trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Xới tơi cơm"
+art = "nau-com"
+start = 261
+end = 276
+brief = "Cơm chín thì lấy ra, xới tơi. Không cần để nguội."
+body = [
+  "Cơm vừa chín thì mở nắp, xới tơi bằng muỗng cơm.",
+  "Chiên được ngay, không cần chờ nguội.",
+]
+photos = [
+  { file = "b4", alt = "Cơm đã xới tơi" },
+]
+
+[[recipe.steps]]
+title = "Xào tôm"
+art = "xao-tom"
+start = 276
+end = 360
+brief = "Đun 15 g bơ và 1 muỗng canh dầu với hai phần ba số tỏi, lửa lớn. Tỏi thơm thì cho tôm vào. Nêm 1 muỗng cà phê bột nêm và 1/3 muỗng cà phê tiêu. Xào khoảng 1 phút, múc ra."
+body = [
+  "Cho 15 g bơ, 1 muỗng canh dầu và hai phần ba số tỏi vào chảo lớn.",
+  "Đảo lửa lớn tới khi bơ tan và tỏi thơm.",
+  "Cho tôm vào, nêm 1 muỗng cà phê bột nêm và 1/3 muỗng cà phê tiêu.",
+  "Xào khoảng 1 phút, tôm hồng đều thì múc ra tô.",
+]
+why = "Xào lâu thì tôm co lại và dai."
+photos = [
+  { file = "b5", alt = "Xào tôm với bơ tỏi" },
+  { file = "b5b", alt = "Tôm đã chín hồng" },
+]
+
+[[recipe.steps]]
+title = "Xào cà rốt, hành tây"
+art = "xao-rau"
+start = 360
+end = 424
+brief = "Chảo nóng lại, cho cà rốt và 1/5 muỗng cà phê muối, xào 45 giây. Thêm hành tây xào 30 giây. Múc ra."
+body = [
+  "Vặn lửa lớn, cho cà rốt vào với 1/5 muỗng cà phê muối.",
+  "Đảo nhanh 45 giây tới khi cà rốt trong lại.",
+  "Thêm hành tây, đảo 30 giây; thích giòn thì 15 giây.",
+  "Múc hết ra tô, kể cả phần dầu.",
+]
+photos = [
+  { file = "b6", alt = "Xào cà rốt hạt lựu" },
+  { file = "b6b", alt = "Xào thêm hành tây" },
+]
+
+[[recipe.steps]]
+title = "Chiên trứng"
+art = "trung-chao"
+start = 424
+end = 490
+brief = "Cho 15 g bơ, ½ muỗng canh dầu và phần tỏi còn lại vào chảo. Tỏi thơm thì đổ trứng, thêm 1/5 muỗng cà phê muối, khuấy nhanh."
+body = [
+  "Cho phần bơ, dầu và tỏi còn lại vào chảo, phi thơm trên lửa lớn.",
+  "Đổ trứng vào, đánh tan lòng đỏ ngay trong chảo.",
+  "Rắc 1/5 muỗng cà phê muối, khuấy nhanh.",
+]
+photos = [
+  { file = "b7", alt = "Đổ trứng vào chảo bơ tỏi" },
+  { file = "b7b", alt = "Trứng đảo vừa chín tới" },
+]
+
+[[recipe.steps]]
+title = "Cho cơm vào chiên"
+art = "com-chien"
+start = 490
+end = 538
+brief = "Trứng gần chín thì cho hết cơm vào. Đảo lửa lớn, thêm ½ muỗng cà phê muối. Chiên tới khi hạt cơm rời nhau."
+body = [
+  "Trứng còn hơi ướt thì cho hết cơm vào.",
+  "Đảo đều, vét đáy chảo cho khỏi cháy.",
+  "Thêm ½ muỗng cà phê muối, đảo thêm 30 giây tới khi hạt cơm rời nhau.",
+]
+why = "Trứng còn ướt sẽ bám quanh hạt cơm."
+photos = [
+  { file = "b8", alt = "Chiên cơm với trứng" },
+]
+
+[[recipe.steps]]
+title = "Trộn tôm, rau, hành lá"
+art = "com-chien"
+start = 538
+end = 575
+brief = "Cho tôm và nước tôm vào đảo 15–20 giây. Thêm rau củ và hành lá, đảo thêm 15–20 giây rồi tắt bếp."
+body = [
+  "Cho tôm và phần nước tôm vào, đảo 15–20 giây.",
+  "Thêm cà rốt, hành tây và hành lá.",
+  "Đảo thêm 15–20 giây rồi tắt bếp.",
+]
+photos = [
+  { file = "b9", alt = "Cho hành lá và cà rốt vào cơm chiên" },
+]
+
+[[recipe.steps]]
+title = "Dọn ra đĩa"
+art = "bay-dia"
+start = 575
+end = 625
+brief = "Dọn ăn ngay khi nóng. Rắc tiêu, ớt lát, vắt thêm chút chanh."
+body = [
+  "Xới cơm ra đĩa.",
+  "Rắc tiêu và ớt lát.",
+  "Vắt chút chanh khi ăn cho đỡ ngấy.",
+]
+photos = [
+  { file = "b9b", alt = "Cơm chiên hạt tơi trong muỗng" },
+]

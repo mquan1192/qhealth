@@ -6,6 +6,7 @@
 
 #![forbid(unsafe_code)]
 
+pub mod cook;
 pub mod emergency;
 pub mod i18n;
 pub mod law;
@@ -41,6 +42,8 @@ pub struct Library {
     pub laws: law::Laws,
     entries: Vec<Entry>,
     index: search::Index,
+    recipe_index: search::Index,
+    recipe_traits: Vec<cook::Traits>,
     source_pos: HashMap<String, usize>,
 }
 
@@ -561,13 +564,25 @@ impl Library {
         let mut entries = Vec::new();
         let mut pages = Vec::new();
         let base = self.lang.base();
-        let mut push = |kind: &str, url: String, summary: &str, page: search::Page| {
+        let mut push = |kind: &str, url: String, summary: &str, mut page: search::Page| {
             entries.push(Entry {
                 kind: self.t(kind).to_owned(),
                 title: page.title.clone(),
                 url: format!("{base}{url}"),
                 summary: summary.to_owned(),
             });
+            // In the kitchen "sốt" is a sauce: spelt "xốt" here, it does not
+            // answer a question about a fever.
+            if matches!(kind, "Thực phẩm" | "Món ăn" | "Nấu ăn") {
+                for text in [
+                    &mut page.title,
+                    &mut page.names,
+                    &mut page.summary,
+                    &mut page.body,
+                ] {
+                    *text = text.replace("sốt", "xốt").replace("Sốt", "Xốt");
+                }
+            }
             pages.push(page);
         };
         for n in &self.nutrients {
@@ -606,17 +621,7 @@ impl Library {
             push("Món ăn", format!("/mon-an/{}", d.slug), &d.summary, p);
         }
         for r in &self.recipes {
-            let mut names = r.aliases.clone();
-            names.push(r.name_en.clone());
-            let mut p = page(&r.name, names, &r.summary);
-            // "cách làm gỏi", "nấu món thịt bò".
-            p.body = format!(
-                "{} {} {} {}",
-                self.t("cách làm cách nấu công thức nấu ăn món ăn nguyên liệu"),
-                self.t(r.group.label()),
-                r.tags.join(" "),
-                r.video.channel
-            );
+            let p = self.recipe_page(r);
             push("Nấu ăn", format!("/nau-an/{}", r.slug), &r.summary, p);
         }
         let ranked: Vec<(String, &Nutrient)> = self
@@ -742,6 +747,22 @@ impl Library {
         let index = search::Index::build(&pages, self.lang);
         self.index = index;
         self.entries = entries;
+        self.build_cook();
+    }
+
+    fn recipe_page(&self, r: &Recipe) -> search::Page {
+        let mut names = r.aliases.clone();
+        names.push(r.name_en.clone());
+        let mut p = page(&r.name, names, &r.summary);
+        // "cách làm gỏi", "nấu món thịt bò".
+        p.body = format!(
+            "{} {} {} {}",
+            self.t("cách làm cách nấu công thức nấu ăn món ăn nguyên liệu"),
+            self.t(r.group.label()),
+            r.tags.join(" "),
+            r.video.channel
+        );
+        p
     }
 }
 

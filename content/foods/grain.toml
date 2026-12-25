@@ -336,3 +336,104 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.15
 cholesterol = 0.0
 nuoc = 11.92
+
+[[food]]
+slug = "bot-bap"
+name = "Bột bắp"
+name_en = "Cornstarch"
+aliases = ["bột ngô", "tinh bột bắp", "bột năng"]
+group = "grain"
+summary = "Bột bắp gần như chỉ có tinh bột, dùng để làm sánh hoặc áo ngoài trước khi chiên."
+notes = [
+  "Số liệu là tinh bột bắp. Bột năng (từ củ sắn) có lượng tinh bột tương tự nhưng không phải bản ghi này.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20027"]
+[food.per_100g]
+nang-luong = 381.0
+protein = 0.26
+lipid = 0.05
+glucid = 91.27
+chat-xo = 0.9
+duong = 0.0
+canxi = 2.0
+sat = 0.47
+magie = 3.0
+kali = 3.0
+natri = 9.0
+kem = 0.06
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 8.32
+
+[[food]]
+slug = "vun-banh-mi"
+name = "Vụn bánh mì"
+name_en = "Bread crumbs, dry, plain"
+aliases = ["bột chiên xù"]
+group = "grain"
+summary = "Vụn bánh mì khô có tinh bột và khá nhiều muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-18079"]
+[food.per_100g]
+nang-luong = 395.0
+protein = 13.35
+lipid = 5.3
+glucid = 71.98
+chat-xo = 4.5
+duong = 6.2
+canxi = 183.0
+sat = 4.83
+magie = 43.0
+kali = 196.0
+natri = 732.0
+kem = 1.45
+vitamin-c = 0.0
+vitamin-b9 = 164.0
+vitamin-b12 = 0.35
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.2
+cholesterol = 0.0
+nuoc = 6.51
+
+[[food]]
+slug = "gao-te-kho"
+name = "Gạo tẻ (hạt khô)"
+name_en = "White rice, raw"
+aliases = ["gạo sống", "gạo thơm", "gạo jasmine", "gạo basmati"]
+group = "grain"
+summary = "Gạo tẻ chưa nấu; nấu thành cơm thì nặng thêm vì ngấm nước, nên 100 g gạo cho nhiều calo hơn 100 g cơm."
+notes = [
+  "Số liệu cho gạo hạt dài chưa nấu, không tăng cường vi chất. Cơm đã nấu xem trang Gạo tẻ (cơm trắng).",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20444"]
+[food.per_100g]
+nang-luong = 365.0
+protein = 7.13
+lipid = 0.66
+glucid = 79.95
+chat-xo = 1.3
+duong = 0.12
+canxi = 28.0
+sat = 0.8
+magie = 25.0
+kali = 115.0
+natri = 5.0
+kem = 1.09
+vitamin-c = 0.0
+vitamin-b9 = 8.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.18
+cholesterol = 0.0
+nuoc = 11.62

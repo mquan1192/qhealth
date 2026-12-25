@@ -333,3 +333,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.01
 cholesterol = 0.0
 nuoc = 90.79
+
+[[food]]
+slug = "me"
+name = "Me"
+name_en = "Tamarind, raw"
+aliases = ["me chín", "me vắt"]
+group = "fruit"
+summary = "Me chua ngọt, nhiều đường tự nhiên."
+notes = [
+  "Số liệu cho 100 g cơm me, không tính hạt.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09322"]
+[food.per_100g]
+nang-luong = 239.0
+protein = 2.8
+lipid = 0.6
+glucid = 62.5
+chat-xo = 5.1
+duong = 38.8
+canxi = 74.0
+sat = 2.8
+magie = 92.0
+kali = 628.0
+natri = 28.0
+kem = 0.1
+vitamin-c = 3.5
+vitamin-b9 = 14.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.27
+cholesterol = 0.0
+nuoc = 31.4

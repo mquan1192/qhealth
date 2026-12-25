@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-25 by Opus 5.6
-Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.7 (0.1.6 Vietnamese only, cooking section, legal documents linked to QLaw); 0.1.3 and 0.1.6 were never tagged.
+Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.8 (Vietnamese only, cooking section with 13 recipes, legal documents linked to QLaw); 0.1.3, 0.1.6 and 0.1.7 were never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -46,10 +46,14 @@ Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.7 (0.1.6 Viet
 | T-029 | Theme switch with three places: auto by the sun, light, dark; light and dark stay until changed; version 0.1.5 | T3 | Opus 5.6 | app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, keyboard, no JavaScript |
 | T-030 | English and Japanese hidden: no language switch, `/en` and `/ja` lead to the Vietnamese page, checks no longer ask for translations; translations and code stay; version 0.1.6 | T3 | Opus 5.6 | i18n.rs, lib.rs, app.rs, pages.rs, base.html | in PR; VERIFIED: fmt, clippy, tests, check; the same tests with all three languages shown; browser at 320 to 1440 px, light and dark |
 | T-031 | Cooking section `/nau-an`, first recipe (water spinach salad with beef, YouTube channel Diễm Nauy): photos from the video, eight animated drawings, energy by ingredient, portions, parts of the video in place, and the whole recipe as one PNG drawn by the server; 4 foods added from SR28; version 0.1.7 | T2 | Opus 5.6 | recipes.rs, poster.rs, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 2560 px, light and dark at 390 and 1440, no JavaScript, reduced motion. UNKNOWN: Safari, Firefox, real devices, the real YouTube player (blocked here) |
+| T-032 | Cooking, batch 1 of the channel: 12 savoury recipes written from the videos, 40 drawings, 30 foods from SR28; ten groups, computed filters (main ingredient, energy, protein, salt, meatless) as links in the address, a search box for recipes; version 0.1.8 | T2 | Opus 5.6 | cook.rs, recipe_list.rs, recipes.html, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; every recipe page at 390 and 1920 px, the list at 320 to 2560 px, every picture looked at. UNKNOWN: Safari, Firefox, real devices, the real YouTube player |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-25 | In the site search "sốt" next to food is indexed as "xốt" (sauce) | With "sườn sốt dầu hào" added, "thuoc ha sot cho tre em" no longer found paracetamol; a test keeps it | `build_index` in lib.rs and `PHRASES` in search.rs |
+| 2026-12-25 | Recipes whose video leaves beef pink, or brushes used marinade on chicken, carry a warning | WHO: cook to 70 °C, keep raw and cooked food apart. The source does not name marinades; the page says that this step is our reading | `warning` in the recipe |
+| 2026-12-25 | Portions, oil taken up in frying, meat on the bone and salt left in washed cabbage are our estimates where the video gives none | The page marks them ≈ and explains them | `assumed` and `notes` of the recipe |
 | 2026-12-25 | Frames of the channel Diễm Nauy are in this public repository | The owner of this site reports that the channel's owner agreed, on the condition that the name and link are shown; a test checks it | Delete `web/recipes/` and `content/recipes/` |
 | 2026-12-25 | The recipe page and picture warn against raw water spinach, which the video uses, and offer boiling it | The Ministry of Health's Decision 1203/QĐ-BYT names it as a source of liver fluke | `warning` in goi.toml |
 | 2026-12-25 | The recipe picture has the shape of a phone screen (19.5 : 9), about 3440 x 7450 px, and 256 colours | Owner's request: fits a phone, stays sharp when zoomed, small file (0.5 MB); drawn in bands, so memory falls from 102 to 50 MB | `SHAPE`, `FULL` and `Palette` in poster.rs |

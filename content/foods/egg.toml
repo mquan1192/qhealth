@@ -67,3 +67,37 @@ vitamin-d = 1.7
 acid-beo-bao-hoa = 3.68
 cholesterol = 884.0
 nuoc = 70.83
+
+[[food]]
+slug = "trung-cut"
+name = "Trứng cút"
+name_en = "Quail egg, raw"
+aliases = ["trứng chim cút"]
+group = "egg"
+summary = "Trứng cút giàu đạm và cholesterol như trứng gà; mỗi quả khoảng 9 g."
+notes = [
+  "USDA ghi 1 quả nặng 9 g, không tính vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01140"]
+[food.per_100g]
+nang-luong = 158.0
+protein = 13.05
+lipid = 11.09
+glucid = 0.41
+chat-xo = 0.0
+duong = 0.4
+canxi = 64.0
+sat = 3.65
+magie = 13.0
+kali = 132.0
+natri = 141.0
+kem = 1.47
+vitamin-c = 0.0
+vitamin-b9 = 66.0
+vitamin-b12 = 1.58
+vitamin-a = 156.0
+vitamin-d = 1.4
+acid-beo-bao-hoa = 3.56
+cholesterol = 844.0
+nuoc = 74.35

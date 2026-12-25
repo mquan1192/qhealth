@@ -168,3 +168,203 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.04
 cholesterol = 0.0
 nuoc = 80.0
+
+[[food]]
+slug = "nuoc-tuong"
+name = "Nước tương"
+name_en = "Soy sauce"
+aliases = ["xì dầu"]
+group = "other"
+summary = "Nước tương rất mặn; đã nêm nước tương thì bớt muối."
+notes = [
+  "100 g nước tương trong bản ghi có 5.493 mg natri; độ mặn mỗi nhãn khác nhau.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16123"]
+[food.per_100g]
+nang-luong = 53.0
+protein = 8.14
+lipid = 0.57
+glucid = 4.93
+chat-xo = 0.8
+duong = 0.4
+canxi = 33.0
+sat = 1.45
+magie = 74.0
+kali = 435.0
+natri = 5493.0
+kem = 0.87
+vitamin-c = 0.0
+vitamin-b9 = 14.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.07
+cholesterol = 0.0
+nuoc = 71.15
+
+[[food]]
+slug = "bot-nem-ga"
+name = "Bột nêm gà"
+name_en = "Chicken bouillon, dry"
+aliases = ["hạt nêm", "bột canh gà"]
+group = "other"
+summary = "Bột nêm rất mặn; đã nêm bột nêm thì bớt muối và nước mắm."
+notes = [
+  "Bản ghi là bột nước dùng gà khô ở Mỹ: 100 g có 23.875 mg natri. Hạt nêm Việt Nam mỗi nhãn một khác, hãy đọc nhãn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06080"]
+[food.per_100g]
+nang-luong = 267.0
+protein = 16.66
+lipid = 13.88
+glucid = 18.01
+chat-xo = 0.0
+duong = 17.36
+canxi = 187.0
+sat = 1.03
+magie = 56.0
+kali = 309.0
+natri = 23875.0
+kem = 0.09
+vitamin-c = 1.1
+vitamin-b9 = 32.0
+vitamin-b12 = 0.3
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 3.43
+cholesterol = 13.0
+nuoc = 2.27
+
+[[food]]
+slug = "giam"
+name = "Giấm"
+name_en = "Distilled vinegar"
+aliases = ["dấm", "giấm gạo"]
+group = "other"
+summary = "Giấm tạo vị chua, gần như không có calo và muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-02053"]
+[food.per_100g]
+nang-luong = 18.0
+protein = 0.0
+lipid = 0.0
+glucid = 0.04
+chat-xo = 0.0
+duong = 0.04
+canxi = 6.0
+sat = 0.03
+magie = 1.0
+kali = 2.0
+natri = 2.0
+kem = 0.01
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 94.78
+
+[[food]]
+slug = "mat-ong"
+name = "Mật ong"
+name_en = "Honey"
+aliases = []
+group = "other"
+summary = "Mật ong chủ yếu là đường; tính như đường khi muốn ăn ít ngọt."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19296"]
+[food.per_100g]
+nang-luong = 304.0
+protein = 0.3
+lipid = 0.0
+glucid = 82.4
+chat-xo = 0.2
+duong = 82.12
+canxi = 6.0
+sat = 0.42
+magie = 2.0
+kali = 52.0
+natri = 4.0
+kem = 0.22
+vitamin-c = 0.5
+vitamin-b9 = 2.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 17.1
+
+[[food]]
+slug = "sot-man"
+name = "Sốt mận"
+name_en = "Plum sauce"
+aliases = ["tương xí muội"]
+group = "other"
+summary = "Sốt mận nhiều đường và có muối."
+notes = [
+  "Tương ớt ngọt không có bản ghi trong USDA SR28, nên trang công thức tính tạm theo sốt mận; tương ớt ngọt ngoài chợ có thể mặn hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06151"]
+[food.per_100g]
+nang-luong = 184.0
+protein = 0.89
+lipid = 1.04
+glucid = 42.81
+chat-xo = 0.7
+canxi = 12.0
+sat = 1.43
+magie = 12.0
+kali = 259.0
+natri = 538.0
+kem = 0.19
+vitamin-c = 0.5
+vitamin-b9 = 6.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+acid-beo-bao-hoa = 0.15
+cholesterol = 0.0
+nuoc = 53.71
+
+[[food]]
+slug = "ot-bot"
+name = "Ớt bột"
+name_en = "Paprika"
+aliases = ["bột ớt", "ớt bột Hàn Quốc"]
+group = "other"
+summary = "Ớt bột khô nên đậm đặc; mỗi phần ăn chỉ có vài gam."
+notes = [
+  "Bản ghi là ớt bột paprika, gần với ớt bột Hàn Quốc nhất trong nguồn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-02028"]
+[food.per_100g]
+nang-luong = 282.0
+protein = 14.14
+lipid = 12.89
+glucid = 53.99
+chat-xo = 34.9
+duong = 10.34
+canxi = 229.0
+sat = 21.14
+magie = 178.0
+kali = 2280.0
+natri = 68.0
+kem = 4.33
+vitamin-c = 0.9
+vitamin-b9 = 49.0
+vitamin-b12 = 0.0
+vitamin-a = 2463.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 2.14
+cholesterol = 0.0
+nuoc = 11.24

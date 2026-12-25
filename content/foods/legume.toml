@@ -134,3 +134,34 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.37
 cholesterol = 0.0
 nuoc = 11.02
+
+[[food]]
+slug = "dau-phu-non"
+name = "Đậu phụ non"
+name_en = "Silken tofu, soft"
+aliases = ["đậu hũ non", "đậu hủ non", "tàu hũ non"]
+group = "legume"
+summary = "Đậu phụ non mềm, nhiều nước, ít calo hơn đậu phụ cứng."
+notes = [
+  "Bản ghi là đậu phụ non đóng hộp ở Mỹ.",
+]
+refs = ["tp-usda-sr28-16161"]
+[food.per_100g]
+nang-luong = 55.0
+protein = 4.8
+lipid = 2.7
+glucid = 2.9
+chat-xo = 0.1
+duong = 1.31
+canxi = 31.0
+sat = 0.82
+magie = 29.0
+kali = 180.0
+natri = 5.0
+kem = 0.52
+vitamin-c = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+acid-beo-bao-hoa = 0.36
+cholesterol = 0.0
+nuoc = 89.0
