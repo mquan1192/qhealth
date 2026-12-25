@@ -45,11 +45,12 @@ function Test-Tool([string]$Name) {
     [bool](Get-ChildItem $dir -Recurse -Filter $Name | Select-Object -First 1)
 }
 
-# FFmpeg, bản dựng của gyan.dev mà ffmpeg.org dẫn tới.
+# FFmpeg, bản dựng của gyan.dev (ffmpeg.org dẫn tới), lấy ở GitHub của họ.
 if (-not (Test-Tool 'ffmpeg.exe')) {
-    $url = 'https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip'
-    $sha = (& curl.exe -fsSL "$url.sha256") -join ''
-    Get-Checked $url "$dir\ffmpeg.zip" $sha
+    $r = Invoke-RestMethod 'https://api.github.com/repos/GyanD/codexffmpeg/releases/latest'
+    $pick = $r.assets | Where-Object { $_.name -match '^ffmpeg-.*essentials_build\.zip$' } | Select-Object -First 1
+    if (-not $pick) { throw 'Không thấy bản FFmpeg essentials.' }
+    Get-Checked $pick.browser_download_url "$dir\ffmpeg.zip" ($pick.digest -replace '^sha256:', '')
     Expand-Into "$dir\ffmpeg.zip" 'ffmpeg'
 }
 
