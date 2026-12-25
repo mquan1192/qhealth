@@ -62,14 +62,16 @@ impl Main {
     pub fn of(f: &Food) -> Option<Self> {
         Some(match f.group {
             FoodGroup::Meat => match f.slug.as_str() {
-                "thit-bo" => Self::Beef,
-                "thit-ga" | "dui-ga" | "ga-mai-gia" => Self::Chicken,
+                "thit-bo" | "thit-bo-xay" => Self::Beef,
+                "thit-ga" | "dui-ga" | "canh-ga" | "ga-mai-gia" => Self::Chicken,
                 "thit-lon-nac" | "thit-ba-chi" | "thit-vai-lon" | "suon-lon" | "suon-lon-chin"
-                | "gan-lon" | "pate-gan" | "thit-nguoi" => Self::Pork,
+                | "thit-lon-xay" | "gan-lon" | "pate-gan" | "thit-nguoi" => Self::Pork,
                 _ => return None,
             },
             FoodGroup::Fish => match f.slug.as_str() {
-                "tom" | "muc" | "cua" | "ngao" => Self::Seafood,
+                "tom" | "tom-chien-bot" | "muc" | "cua" | "ngao" | "thanh-cua" | "trung-ca" => {
+                    Self::Seafood
+                }
                 s if s.starts_with("ca-") => Self::Fish,
                 _ => return None,
             },

@@ -303,3 +303,104 @@ vitamin-d = 16.1
 acid-beo-bao-hoa = 3.26
 cholesterol = 70.0
 nuoc = 63.55
+
+[[food]]
+slug = "thanh-cua"
+name = "Thanh cua"
+name_en = "Imitation crab, made from surimi"
+aliases = ["thanh giả cua", "surimi"]
+group = "fish"
+summary = "Thanh cua làm từ cá xay, có thêm tinh bột, đường và muối; không phải thịt cua."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15138"]
+[food.per_100g]
+nang-luong = 95.0
+protein = 7.62
+lipid = 0.46
+glucid = 15.0
+chat-xo = 0.5
+duong = 6.25
+canxi = 13.0
+sat = 0.39
+magie = 43.0
+kali = 90.0
+natri = 529.0
+kem = 0.33
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.57
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.22
+cholesterol = 20.0
+nuoc = 74.66
+
+[[food]]
+slug = "trung-ca"
+name = "Trứng cá"
+name_en = "Fish roe, raw"
+aliases = ["trứng cá chuồn", "tobiko"]
+group = "fish"
+summary = "Trứng cá giàu đạm, vitamin B12 và cholesterol."
+notes = [
+  "Số liệu cho trứng cá tươi nhiều loài, chưa muối; trứng cá muối mặn hơn nhiều.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15072"]
+[food.per_100g]
+nang-luong = 143.0
+protein = 22.32
+lipid = 6.42
+glucid = 1.5
+chat-xo = 0.0
+duong = 0.0
+canxi = 22.0
+sat = 0.6
+magie = 20.0
+kali = 221.0
+natri = 91.0
+kem = 1.0
+vitamin-c = 16.0
+vitamin-b9 = 80.0
+vitamin-b12 = 10.0
+vitamin-a = 90.0
+vitamin-d = 12.1
+acid-beo-bao-hoa = 1.46
+cholesterol = 374.0
+nuoc = 67.73
+
+[[food]]
+slug = "tom-chien-bot"
+name = "Tôm chiên bột"
+name_en = "Shrimp, breaded and fried"
+aliases = ["tôm tempura"]
+group = "fish"
+summary = "Tôm áo bột chiên ngấm dầu nên nhiều calo hơn tôm hấp."
+notes = [
+  "Bản ghi là tôm tẩm bột chiên, không phải đúng tempura.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15150"]
+[food.per_100g]
+nang-luong = 242.0
+protein = 21.39
+lipid = 12.28
+glucid = 11.47
+chat-xo = 0.4
+duong = 0.8
+canxi = 67.0
+sat = 1.26
+magie = 40.0
+kali = 225.0
+natri = 344.0
+kem = 1.38
+vitamin-c = 1.5
+vitamin-b9 = 39.0
+vitamin-b12 = 1.87
+vitamin-a = 56.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 2.09
+cholesterol = 138.0
+nuoc = 52.86

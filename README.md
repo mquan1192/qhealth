@@ -27,7 +27,7 @@
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
-| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Có 13 món, lọc theo nhóm, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
+| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Có 40 món, lọc theo nhóm, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |

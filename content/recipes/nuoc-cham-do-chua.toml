@@ -231,3 +231,228 @@ body = [
 photos = [
   { file = "b8", alt = "Gắp kim chi ra đĩa" },
 ]
+
+[[recipe]]
+slug = "rau-muong-chua-ngot"
+name = "Rau muống ngâm chua ngọt"
+name_en = "Sweet and sour pickled water spinach"
+aliases = ["rau muống chua ngọt", "rau muống ngâm", "dưa rau muống"]
+group = "condiment"
+tags = ["Rau muống", "Ngâm chua", "Ăn kèm", "Cơm nhà"]
+servings = 6
+work = 35
+wait = 270
+tools = [
+  "Nồi",
+  "Thau nước đá",
+  "Rổ",
+  "Hũ thủy tinh hoặc sành 1 lít",
+]
+tips = [
+  { title = "Chọn giấm", text = "Giấm gạo hay giấm táo đều được, độ chua 5–7%." },
+  { title = "Làm nhiều", text = "300 ml nước giấm đủ cho 200 g rau muống, làm thêm thì nhân đều lên." },
+  { title = "Tỏi không xanh", text = "Rửa lát tỏi vài lần cho bớt nhựa, hoặc ngâm nước vo gạo." },
+  { title = "Bảo quản", text = "Cất ngăn mát, gắp bằng đũa sạch khô. Có mùi lạ, nổi váng thì bỏ." },
+]
+summary = "Cọng rau muống trần nhanh rồi ngâm nước giấm đường cùng tỏi và ớt. Giòn, chua ngọt, ăn kèm món kho, món nướng."
+photo = "xong"
+photo_alt = "Tô rau muống ngâm chua ngọt với tỏi lát và ớt đỏ"
+warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, trong đó có rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Video chỉ trần rau rất nhanh. Để an toàn, QHealth khuyên luộc rau chín hẳn trong nước sôi rồi mới ngâm; rau sẽ bớt giòn."
+warning_more = "Trong các nguồn QHealth đã đọc, không có chỗ nào nói ngâm giấm là đủ để ăn rau sống an toàn."
+lighter = [
+  { text = "Dùng 100 g đường thay vì 150 g, phần ăn vào giảm khoảng", food = "duong-kinh", g = 10.0 },
+]
+notes = [
+  "Kênh không ghi số người ăn. QHealth chia 6 phần ăn kèm.",
+  "Nước ngâm phần lớn bỏ lại. Gam đường, muối, giấm ở bảng là phần QHealth ước lượng ăn vào, lượng để pha ghi ở cột bên cạnh.",
+]
+refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
+
+[recipe.video]
+id = "jsUwjJL6NJc"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Rau ngâm"
+items = [
+  { name = "Rau muống", food = "rau-muong", g = 200.0, qty = 1.0, unit = "{0} bó" },
+  { name = "Tỏi", food = "toi", g = 15.0, qty = 5.0, unit = "{0} tép", assumed = true },
+  { name = "Ớt", food = "ot-tuoi", g = 30.0, qty = 10.0, unit = "{0} trái", assumed = true },
+  { name = "Nước trần rau", qty = 2.0, unit = "{0} lít" },
+  { name = "Muối trần rau", food = "muoi-an", g = 0.5, unit = "pha 6 g", assumed = true },
+  { name = "Nước đá lạnh", qty = 1.0, unit = "{0} thau" },
+]
+
+[[recipe.parts]]
+title = "Nước giấm"
+items = [
+  { name = "Nước", qty = 300.0, unit = "{0} ml" },
+  { name = "Đường", food = "duong-kinh", g = 30.0, unit = "pha 150 g", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 1.0, unit = "pha 4 g", assumed = true },
+  { name = "Giấm", food = "giam", g = 45.0, unit = "pha 225 ml", assumed = true },
+]
+
+[[recipe.steps]]
+title = "Sơ chế rau"
+art = "cat-rau"
+start = 15
+end = 54
+brief = "Bỏ lá và một đoạn gốc của 200 g rau muống, rửa nguyên cọng thật kỹ rồi cắt khúc dài cỡ ngón tay út."
+time = "15 phút"
+uses = [
+  "200 g rau muống",
+]
+body = [
+  "Ngắt bỏ lá, lá ngâm sẽ bị úng.",
+  "Cắt bỏ một ít phần gốc.",
+  "Rửa nguyên cọng dưới nước cho sạch.",
+  "Cắt khúc.",
+]
+done = "Cọng rau sạch, khúc đều nhau."
+photos = [
+  { file = "b1", alt = "Rửa cọng rau muống" },
+]
+
+[[recipe.steps]]
+title = "Ngâm nước lạnh"
+art = "ngam-nuoc"
+start = 54
+end = 60
+brief = "Ngâm rau trong nước lạnh khoảng 30 phút cho giòn, rồi vớt ra để ráo. Trong lúc đó nấu nước giấm."
+time = "30 phút"
+uses = [
+  "Rau muống đã cắt",
+]
+body = [
+  "Đổ nước lạnh ngập rau.",
+  "Để yên 30 phút.",
+  "Vớt ra rổ cho ráo.",
+]
+done = "Cọng rau căng, cứng."
+photos = [
+  { file = "b2", alt = "Rau muống cắt khúc trong thau" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước giấm"
+art = "sot-soi"
+start = 60
+end = 120
+brief = "Đun 300 ml nước với 150 g đường, 4 g muối đến sôi bùng, thêm 225 ml giấm, sôi lại thì nhắc xuống, để nguội hẳn."
+time = "10 phút"
+heat = "Lửa lớn"
+uses = [
+  "Nước",
+  "đường",
+  "muối",
+  "giấm",
+]
+body = [
+  "Khuấy cho đường tan.",
+  "Sôi bùng thì đổ giấm vào.",
+  "Sôi trở lại thì tắt bếp.",
+  "Để nguội hoàn toàn.",
+]
+done = "Nước trong, đường tan hết."
+photos = [
+  { file = "b3", alt = "Rót giấm vào nồi nước đường" },
+]
+
+[[recipe.steps]]
+title = "Rửa tỏi"
+art = "rua-rau"
+start = 125
+end = 170
+brief = "Cắt 5 tép tỏi thành lát dày 1–2 mm, xả và rửa 2–3 lần nước lạnh cho sạch nhựa, để ráo."
+time = "5 phút"
+uses = [
+  "5 tép tỏi",
+]
+body = [
+  "Lột vỏ, rửa tỏi.",
+  "Cắt lát dày 1–2 mm.",
+  "Rửa 2–3 lần nước.",
+  "Vớt ra để ráo.",
+]
+done = "Lát tỏi bớt nhớt, nước rửa trong hơn."
+why = "Sạch nhựa thì tỏi ngâm ít bị xanh."
+photos = [
+  { file = "b4", alt = "Rửa tỏi lát trong tô" },
+]
+
+[[recipe.steps]]
+title = "Trần tỏi"
+art = "noi-soi"
+start = 185
+end = 233
+brief = "Nấu sôi gần 2 lít nước với 1 muỗng cà phê muối, trần tỏi trong rây 15–20 giây rồi thả ngay vào nước đá."
+time = "20 giây"
+heat = "Lửa lớn"
+uses = [
+  "Tỏi lát",
+  "nước",
+  "muối",
+]
+body = [
+  "Chuẩn bị sẵn thau nước đá.",
+  "Nước sôi mới nhúng rây tỏi.",
+  "Đếm 15–20 giây rồi nhấc ra.",
+  "Ngâm ngay vào nước đá.",
+]
+done = "Tỏi vẫn trắng, giòn."
+photos = [
+  { file = "b5", alt = "Trần tỏi lát bằng rây" },
+]
+
+[[recipe.steps]]
+title = "Trần rau muống"
+art = "rua-rau"
+start = 233
+end = 265
+brief = "Giữ lửa lớn, cho rau vào nồi đang sôi, vừa chuyển xanh đậm là đổ ra rổ, ngâm ngay nước đá đến nguội, để ráo."
+time = "Vài chục giây"
+heat = "Lửa lớn"
+uses = [
+  "Rau muống",
+  "nước sôi",
+  "nước đá",
+]
+body = [
+  "Cho rau vào nước sôi.",
+  "Đảo nhanh cho ngập đều.",
+  "Rau đổi màu là vớt liền.",
+  "Ngâm nước đá rồi vớt, để thật ráo.",
+]
+done = "Rau xanh đậm, còn giòn."
+photos = [
+  { file = "b6", alt = "Trần rau muống trong nồi nước sôi" },
+]
+
+[[recipe.steps]]
+title = "Ngâm vào hũ"
+art = "tron-goi"
+start = 265
+end = 310
+brief = "Xếp rau, tỏi, ớt vào hũ sạch khô, chế nước giấm nguội cho ngập. Sau 3–4 tiếng ăn được, để qua đêm ngon hơn."
+time = "3 tiếng đến qua đêm"
+uses = [
+  "Rau",
+  "tỏi",
+  "ớt",
+  "nước giấm nguội",
+]
+body = [
+  "Dùng hũ thủy tinh hoặc đồ sành.",
+  "Ớt để nguyên trái hoặc cắt lát.",
+  "Đổ nước giấm ngập rau.",
+  "Cất hũ vào ngăn mát.",
+]
+done = "Rau đổi màu vàng xanh, giòn, thấm chua ngọt."
+tip = "Cất ngăn mát và ăn sớm; có mùi lạ thì bỏ."
+photos = [
+  { file = "b7", alt = "Hũ rau muống ngâm tỏi ớt" },
+]

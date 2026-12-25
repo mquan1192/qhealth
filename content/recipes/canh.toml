@@ -594,3 +594,243 @@ tip = "Nếm lại trước khi dọn. Thiếu ngọt thì thêm chút đường
 photos = [
   { file = "b9b", alt = "Tô canh chua cá với giá và rau thơm" },
 ]
+
+[[recipe]]
+slug = "sup-cua"
+name = "Súp cua"
+name_en = "Vietnamese crab soup"
+aliases = ["súp cua", "súp cua trứng", "súp cua đãi tiệc"]
+group = "soup"
+tags = ["Cua", "Súp", "Khai vị", "Tiệc"]
+servings = 15
+work = 45
+wait = 90
+tools = [
+  "Nồi lớn",
+  "Rổ",
+  "Vá",
+]
+tips = [
+  { title = "Chọn bột", text = "Bột khoai tây cho súp trong và lâu chảy nước; bột năng sánh đặc hơn; bột bắp mềm và đục hơn." },
+  { title = "Làm trước", text = "Hầm nước xương từ hôm trước, hôm đãi tiệc nấu súp rất nhanh. Cất trong ngăn mát." },
+  { title = "Đổi món", text = "Bỏ cua, thêm gà xé hoặc nấm là thành súp gà hay súp nấm." },
+  { title = "Lỗi hay gặp", text = "Súp bị chảy nước thường do bột chưa sôi đủ lâu. Đừng trộn đồ rắc mặt vào nồi trên bếp." },
+]
+summary = "Súp cua nấu từ nước hầm xương heo, sánh bột khoai tây, có trứng, ức gà, thịt cua và bắp. Để lâu khó chảy nước."
+photo = "xong"
+photo_alt = "Nồi súp cua sánh với thịt cua, thanh cua, bắp và ngò"
+lighter = [
+  { text = "Nêm 10 g muối thay vì 15 g", food = "muoi-an", g = 5.0 },
+  { text = "Nêm 8 g bột nêm thay vì 16 g", food = "bot-nem-ga", g = 8.0 },
+]
+notes = [
+  "Công thức ra 15 phần theo kênh.",
+  "Xương, hành tây, gừng chỉ để lấy nước nên không tính dinh dưỡng.",
+  "Gam thanh cua và bắp do QHealth ước lượng vì kênh không ghi.",
+  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+
+[recipe.video]
+id = "1m9CmdWTSXU"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Nước hầm xương"
+items = [
+  { name = "Xương heo", qty = 800.0, unit = "{0} g đến 1 kg" },
+  { name = "Nước", qty = 2.2, unit = "{0} lít" },
+  { name = "Hành tây", qty = 2.0, unit = "{0} củ" },
+  { name = "Gừng", qty = 1.0, unit = "{0} lát (khoảng 5 g)" },
+]
+
+[[recipe.parts]]
+title = "Súp"
+items = [
+  { name = "Nước hầm xương", food = "nuoc-dung-bo", g = 2000.0, qty = 2.0, unit = "{0} lít" },
+  { name = "Muối", food = "muoi-an", g = 15.0, qty = 2.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường phèn", food = "duong-kinh", g = 15.0, qty = 3.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 16.0, qty = 4.0, unit = "{0} muỗng cà phê" },
+  { name = "Thịt cua nấu chung", food = "cua", g = 100.0, unit = "tùy thích" },
+  { name = "Ức gà", food = "thit-ga", g = 150.0, qty = 1.0, unit = "{0} cái" },
+  { name = "Tinh bột khoai tây", food = "bot-bap", g = 65.0 },
+  { name = "Nước pha bột", qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả" },
+]
+
+[[recipe.parts]]
+title = "Ăn kèm"
+items = [
+  { name = "Thịt cua rắc mặt", food = "cua", g = 100.0, unit = "tùy thích", assumed = true },
+  { name = "Thanh giả cua", food = "thanh-cua", g = 150.0, assumed = true },
+  { name = "Bắp ngọt đóng hộp", food = "ngo", g = 150.0, assumed = true },
+  { name = "Hành lá", food = "hanh-la", g = 50.0, unit = "phần xanh" },
+  { name = "Ngò", food = "rau-mui", g = 25.0 },
+  { name = "Tiêu", qty = 1.0, unit = "{0} ít" },
+  { name = "Dầu mè", unit = "vài giọt, tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Trần xương"
+art = "noi-soi"
+start = 45
+end = 100
+brief = "Chặt nhỏ 800 g đến 1 kg xương, cho ngập nước, đun lửa lớn đến sôi thì đổ ra rổ, rửa lại cho sạch."
+time = "15 phút"
+heat = "Lửa lớn"
+uses = [
+  "Xương heo",
+  "nước",
+]
+body = [
+  "Cho xương vào nồi, đổ nước ngập.",
+  "Đun lớn, đảo nhẹ cho chất bẩn nổi ra.",
+  "Vừa sôi thì đổ ra rổ.",
+  "Rửa xương sạch.",
+]
+done = "Xương sạch bọt bẩn."
+photos = [
+  { file = "b1", alt = "Trần xương trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Hầm nước xương"
+art = "noi-day-nap"
+start = 100
+end = 220
+brief = "Cho xương, 2 củ hành tây, 1 lát gừng vào 2,2 lít nước. Sôi thì hớt bọt, đậy nắp hầm lửa nhỏ 60–90 phút, lấy 2 lít."
+time = "60–90 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "Xương đã trần",
+  "hành tây",
+  "gừng",
+  "2,2 lít nước",
+]
+body = [
+  "Đun sôi, hớt bọt cho sạch.",
+  "Đậy nắp, giữ sôi lăn tăn.",
+  "Hớt bớt mỡ nếu thích.",
+  "Đong lấy 2 lít nước.",
+]
+done = "Nước thơm, ngọt."
+tip = "Muốn nước trong hơn thì đợi nước sủi tăm mới cho xương vào."
+photos = [
+  { file = "b2", alt = "Nồi hầm xương với hành tây" },
+]
+
+[[recipe.steps]]
+title = "Nêm và cho cua"
+art = "to-canh"
+start = 225
+end = 300
+brief = "Đun sôi 2 lít nước hầm với 15 g muối, 15 g đường phèn, 16 g bột nêm, hớt bọt rồi cho 100 g thịt cua."
+time = "10 phút"
+heat = "Lửa lớn"
+uses = [
+  "Nước hầm",
+  "gia vị",
+  "thịt cua",
+]
+body = [
+  "Cho gia vị vào, nấu sôi.",
+  "Hớt bọt.",
+  "Thêm thịt cua, nước sẽ đục hơn nhưng đậm hơn.",
+]
+done = "Nước sôi, thơm mùi cua."
+photos = [
+  { file = "b3", alt = "Nêm gia vị vào nước hầm" },
+]
+
+[[recipe.steps]]
+title = "Luộc và xé ức gà"
+art = "luoc-ga"
+start = 465
+end = 510
+brief = "Luộc 1 ức gà 150 g trong nồi nước hầm ở lửa nhỏ 15 phút, để nguội bớt rồi xé sợi, cất ngăn mát."
+time = "25 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "Ức gà",
+]
+body = [
+  "Nước sôi thì cho gà vào, đậy nắp.",
+  "Luộc lửa nhỏ 15 phút.",
+  "Để nguội 5–10 phút rồi xé sợi vừa.",
+]
+done = "Gà nổi lên, ruột trắng, không còn hồng."
+tip = "Đừng cắt hạt lựu hay xé quá to, ăn với súp kém ngon."
+photos = [
+  { file = "b4", alt = "Ức gà đã xé sợi" },
+]
+
+[[recipe.steps]]
+title = "Làm sánh súp"
+art = "khuay-bot"
+start = 300
+end = 380
+brief = "Khuấy 65 g bột khoai tây với 60 ml nước. Hạ nước súp sôi nhẹ, rót bột vào, khuấy một chiều, rồi nấu ít nhất 5 phút."
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Bột khoai tây",
+  "60 ml nước",
+]
+body = [
+  "Khuấy bột tan đều.",
+  "Rót từ từ, khuấy một chiều.",
+  "Bật lớn cho sôi rồi hạ lửa vừa.",
+  "Giữ sôi nhẹ ít nhất 5 phút.",
+]
+done = "Súp sánh vừa, trong, không đặc quá."
+why = "Bột chín thật kỹ thì súp để nguội không chảy nước."
+photos = [
+  { file = "b5", alt = "Pha bột với nước" },
+]
+
+[[recipe.steps]]
+title = "Đổ trứng"
+art = "to-canh"
+start = 380
+end = 445
+brief = "Đánh tan 2 trứng, rót từ từ vào nồi đang sôi nhẹ, khuấy nhẹ một chiều, nấu thêm ít nhất 5 phút."
+time = "7 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "2 quả trứng",
+]
+body = [
+  "Đánh trứng cho tan đều.",
+  "Rót chậm, khuấy nhẹ tay.",
+  "Giữ sôi nhẹ thêm 5 phút.",
+]
+done = "Vân trứng chín hẳn, rải đều."
+photos = [
+  { file = "b6", alt = "Khuấy trứng vào súp" },
+]
+
+[[recipe.steps]]
+title = "Múc và rắc mặt"
+art = "to-canh"
+start = 585
+end = 670
+brief = "Cắt nhỏ hành, ngò. Múc súp nóng ra tô, cho gà, cua, thanh cua, bắp, hành ngò lên mặt, rắc tiêu, thêm dầu mè."
+time = "10 phút"
+uses = [
+  "Súp",
+  "đồ ăn kèm",
+]
+body = [
+  "Bóp thanh cua đã rã đông cho tơi.",
+  "Múc súp còn nóng.",
+  "Cho đồ ăn kèm lên trên, không trộn vào nồi.",
+]
+done = "Chén súp đủ màu, nóng, sánh."
+photos = [
+  { file = "b7", alt = "Cho đồ ăn kèm lên tô súp" },
+]

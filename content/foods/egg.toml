@@ -101,3 +101,36 @@ vitamin-d = 1.4
 acid-beo-bao-hoa = 3.56
 cholesterol = 844.0
 nuoc = 74.35
+
+[[food]]
+slug = "long-do-trung"
+name = "Lòng đỏ trứng gà"
+name_en = "Egg yolk, raw"
+aliases = ["lòng đỏ"]
+group = "egg"
+summary = "Lòng đỏ giữ gần hết chất béo, cholesterol và vitamin tan trong dầu của quả trứng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01125"]
+[food.per_100g]
+nang-luong = 322.0
+protein = 15.86
+lipid = 26.54
+glucid = 3.59
+chat-xo = 0.0
+duong = 0.56
+canxi = 129.0
+sat = 2.73
+magie = 5.0
+kali = 109.0
+natri = 48.0
+kem = 2.3
+vitamin-c = 0.0
+vitamin-b9 = 146.0
+vitamin-b12 = 1.95
+vitamin-a = 381.0
+vitamin-d = 5.4
+acid-beo-bao-hoa = 9.55
+cholesterol = 1085.0
+nuoc = 52.31

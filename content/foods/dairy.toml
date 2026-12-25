@@ -134,3 +134,37 @@ vitamin-d = 0.2
 acid-beo-bao-hoa = 5.49
 cholesterol = 34.0
 nuoc = 27.16
+
+[[food]]
+slug = "kem-tuoi"
+name = "Kem tươi"
+name_en = "Heavy whipping cream"
+aliases = ["heavy cream", "whipping cream", "kem béo"]
+group = "dairy"
+summary = "Kem tươi là phần béo của sữa, nên nhiều calo và chất béo bão hòa."
+notes = [
+  "Số liệu cho kem lỏng chưa đánh, không đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01053"]
+[food.per_100g]
+nang-luong = 340.0
+protein = 2.84
+lipid = 36.08
+glucid = 2.74
+chat-xo = 0.0
+duong = 2.92
+canxi = 66.0
+sat = 0.1
+magie = 7.0
+kali = 95.0
+natri = 27.0
+kem = 0.24
+vitamin-c = 0.6
+vitamin-b9 = 4.0
+vitamin-b12 = 0.16
+vitamin-a = 411.0
+vitamin-d = 1.6
+acid-beo-bao-hoa = 23.03
+cholesterol = 113.0
+nuoc = 57.81

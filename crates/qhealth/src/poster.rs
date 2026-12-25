@@ -623,7 +623,7 @@ mod tests {
         let ty = Type::load().unwrap();
         let half = (f32::from(*WIDTHS.start()) * 20.0 - 2.0 * EDGE - GAP) / 2.0;
         let lib = Library::load().unwrap();
-        let long: Vec<&str> = lib
+        let long: Vec<String> = lib
             .recipes
             .iter()
             .flat_map(Recipe::items)
@@ -632,7 +632,10 @@ mod tests {
                 let name = ty.regular.width(&i.name, 27.0 * 0.85);
                 name + ty.bold.width(&amount, 26.0) > half - 72.0
             })
-            .map(|i| i.name.as_str())
+            .map(|i| {
+                let amount = amount_text(qhealth_content::Lang::Vi, i, 1.0);
+                format!("{} | {amount}", i.name)
+            })
             .collect();
         assert!(long.is_empty(), "too long: {long:?}");
     }

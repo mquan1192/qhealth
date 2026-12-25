@@ -835,3 +835,232 @@ why = "Đảo lâu thì lớp bột bị mềm."
 photos = [
   { file = "b8", alt = "Đảo sườn với nước sốt" },
 ]
+
+[[recipe]]
+slug = "ga-sot-bo-an-do"
+name = "Gà sốt bơ kiểu Ấn Độ"
+name_en = "Indian butter chicken"
+aliases = ["gà sốt bơ", "butter chicken", "cà ri gà sốt bơ"]
+group = "braise"
+tags = ["Thịt gà", "Cà ri", "Món Ấn", "Lò nướng", "Tiệc"]
+servings = 5
+work = 45
+wait = 180
+tools = [
+  "Lò nướng",
+  "Khuôn nướng",
+  "Giấy nhôm",
+  "Chảo sâu",
+  "Máy xay cầm tay",
+]
+tips = [
+  { title = "Chọn gà", text = "Thịt đùi mềm và mọng; thích thì dùng ức." },
+  { title = "Ướp trước", text = "Ướp qua đêm trong ngăn mát thì gà mềm và thấm hơn." },
+  { title = "Đổi kem", text = "Thay bằng whipping cream hoặc kem béo thực vật; nước cốt dừa cho vị khác hẳn." },
+  { title = "Hạt điều sống", text = "Rang chín trước khi luộc cho thơm." },
+]
+summary = "Đùi gà ướp sữa chua và bột cà ri, nướng mềm, chan sốt cà chua, hạt điều, bơ và kem xay mịn."
+photo = "xong"
+photo_alt = "Tô gà sốt bơ màu cam, rắc ngò"
+lighter = [
+  { text = "Cho 20 g mật ong thay vì 40 g", food = "mat-ong", g = 20.0 },
+  { text = "Nêm sốt 6 g muối thay vì 10 g", food = "muoi-an", g = 4.0 },
+]
+notes = [
+  "Kênh không ghi số người ăn. QHealth chia 5 phần.",
+  "Cơm và bánh naan ăn kèm chưa tính vào số dinh dưỡng.",
+]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+
+[recipe.video]
+id = "XVZJTR5jFq4"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Gà"
+items = [
+  { name = "Thịt đùi gà phi lê", food = "dui-ga", g = 600.0, unit = "5–6 miếng" },
+  { name = "Sữa chua không đường", food = "sua-chua", g = 100.0 },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột cà ri", food = "bot-ca-ri", g = 7.0, qty = 1.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Sốt bơ"
+items = [
+  { name = "Hạt điều rang", food = "hat-dieu", g = 100.0 },
+  { name = "Nước luộc hạt điều", qty = 500.0, unit = "{0} ml" },
+  { name = "Cà chua", food = "ca-chua", g = 400.0, qty = 4.0, unit = "{0} trái, bỏ hạt" },
+  { name = "Tỏi", food = "toi", g = 12.0, qty = 4.0, unit = "{0} tép" },
+  { name = "Hành tây", food = "hanh-tay", g = 170.0, qty = 1.0, unit = "{0} củ" },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Bột cà ri", food = "bot-ca-ri", g = 7.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Muối", food = "muoi-an", g = 10.0 },
+  { name = "Bơ mặn", food = "bo", g = 50.0 },
+  { name = "Kem tươi", food = "kem-tuoi", g = 300.0, qty = 300.0, unit = "{0} ml" },
+  { name = "Mật ong", food = "mat-ong", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Ngò trang trí", qty = 1.0, unit = "{0} ít" },
+]
+
+[[recipe.steps]]
+title = "Ướp gà"
+art = "uop"
+start = 28
+end = 100
+brief = "Ướp 600 g đùi gà với 3 g muối, 1 muỗng canh bột cà ri, 100 g sữa chua. Đậy kín, để ngăn mát ít nhất 2–3 tiếng."
+time = "3 tiếng đến qua đêm"
+uses = [
+  "Gà",
+  "muối",
+  "cà ri",
+  "sữa chua",
+]
+body = [
+  "Xoa bóp cho thấm đều.",
+  "Đậy kín, cất ngăn mát.",
+  "Rửa tay và dụng cụ sau khi đụng gà sống.",
+]
+done = "Gia vị bám đều quanh miếng gà."
+photos = [
+  { file = "b1", alt = "Cho sữa chua vào tô gà" },
+]
+
+[[recipe.steps]]
+title = "Luộc hạt điều"
+art = "noi-soi"
+start = 145
+end = 185
+brief = "Đun sôi 500 ml nước, cho 100 g hạt điều, luộc lửa vừa 10 phút, đổ ra rây."
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Hạt điều",
+  "nước",
+]
+body = [
+  "Nước sôi mới cho hạt.",
+  "Luộc tới mềm.",
+  "Để ráo.",
+]
+done = "Hạt điều mềm."
+why = "Hạt mềm thì xay sốt mịn hơn."
+photos = [
+  { file = "b2", alt = "Hạt điều sôi trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Xào hành, cà chua"
+art = "xao-rau"
+start = 215
+end = 285
+brief = "Xào tỏi, hành tây với dầu tới trong, thêm cà ri đảo 15–20 giây, cho cà chua và 10 g muối, đảo tới nhừ."
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Tỏi",
+  "hành",
+  "cà ri",
+  "cà chua",
+  "muối",
+]
+body = [
+  "Xào hành tỏi cho thơm.",
+  "Đảo nhanh cà ri để không cháy.",
+  "Cho cà chua hạt lựu và muối.",
+]
+done = "Cà chua mềm nhừ."
+photos = [
+  { file = "b3", alt = "Cà chua xào với hành và cà ri" },
+]
+
+[[recipe.steps]]
+title = "Nấu sốt bơ kem"
+art = "noi-soi"
+start = 285
+end = 365
+brief = "Thêm 50 g bơ, hạt điều, 300 ml kem, đun sôi rồi hạ lửa vừa, cho 40 g mật ong, khuấy tan."
+time = "10 phút"
+heat = "Lớn rồi vừa"
+uses = [
+  "Bơ",
+  "hạt điều",
+  "kem",
+  "mật ong",
+]
+body = [
+  "Đảo cho bơ tan.",
+  "Đổ kem, đảo đáy liên tục.",
+  "Sôi thì hạ lửa, thêm mật ong.",
+]
+done = "Sốt sôi đều, màu cam."
+photos = [
+  { file = "b4", alt = "Đổ kem tươi vào chảo" },
+]
+
+[[recipe.steps]]
+title = "Xay sốt"
+art = "xay"
+start = 365
+end = 380
+brief = "Xay sốt bằng máy cầm tay hoặc máy xay sinh tố tới vừa mịn."
+time = "3 phút"
+uses = [
+  "Sốt trong chảo",
+]
+body = [
+  "Xay ngay khi vừa nấu xong.",
+  "Máy xay sinh tố thì chờ bớt nóng, mở lỗ thoát hơi.",
+]
+done = "Sốt mịn, sánh."
+photos = [
+  { file = "b5", alt = "Xay sốt bằng máy cầm tay" },
+]
+
+[[recipe.steps]]
+title = "Nướng gà"
+art = "nuong"
+start = 385
+end = 426
+brief = "Xếp gà vào khuôn, bọc giấy nhôm, nướng 180°C rãnh giữa 30–35 phút, để nghỉ 30 phút."
+time = "30–35 phút"
+heat = "180°C"
+uses = [
+  "Gà đã ướp",
+]
+body = [
+  "Xếp gà một lớp.",
+  "Bọc kín giấy nhôm.",
+  "Xiên chỗ dày, nước phải trong.",
+  "Để yên 30 phút cho giữ nước.",
+]
+done = "Gà chín mềm, không còn hồng."
+tip = "Áp chảo hoặc nướng xém sơ sau đó thì thơm hơn."
+photos = [
+  { file = "b6", alt = "Khuôn gà bọc giấy nhôm" },
+]
+
+[[recipe.steps]]
+title = "Cắt gà, chan sốt"
+art = "ruoi-sot"
+start = 458
+end = 485
+brief = "Cắt gà miếng 1,5–2 cm, chan sốt nóng, rắc ngò. Ăn với bánh naan hoặc cơm."
+time = "5 phút"
+uses = [
+  "Gà",
+  "sốt",
+  "ngò",
+]
+body = [
+  "Cắt gà vừa ăn.",
+  "Cho gà vào tô, chan sốt, hoặc đun chung cho thấm.",
+  "Rắc ngò.",
+]
+done = "Gà mềm mọng, sốt phủ đều."
+photos = [
+  { file = "b7", alt = "Thái miếng gà đã nướng" },
+]

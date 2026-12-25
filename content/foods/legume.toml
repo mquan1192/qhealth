@@ -165,3 +165,37 @@ vitamin-a = 0.0
 acid-beo-bao-hoa = 0.36
 cholesterol = 0.0
 nuoc = 89.0
+
+[[food]]
+slug = "sua-dau-nanh"
+name = "Sữa đậu nành"
+name_en = "Soymilk, original and vanilla, unfortified"
+aliases = ["sữa đậu"]
+group = "legume"
+summary = "Sữa đậu nành có đạm thực vật, không có cholesterol."
+notes = [
+  "Bản ghi là loại đóng hộp, không tăng cường vi chất; loại ngọt có nhiều đường hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16120"]
+[food.per_100g]
+nang-luong = 54.0
+protein = 3.27
+lipid = 1.75
+glucid = 6.28
+chat-xo = 0.6
+duong = 3.99
+canxi = 25.0
+sat = 0.64
+magie = 25.0
+kali = 118.0
+natri = 51.0
+kem = 0.12
+vitamin-c = 0.0
+vitamin-b9 = 18.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.2
+cholesterol = 0.0
+nuoc = 88.05
