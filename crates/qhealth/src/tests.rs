@@ -680,7 +680,7 @@ fn readable(html: &str) -> Vec<String> {
 
 /// Vietnamese a translated page may hold: numbers of documents, people,
 /// newspapers, provinces and two seasonings, named beside their translation.
-const NAMES: [&str; 26] = [
+const NAMES: [&str; 28] = [
     "/QĐ-",
     "Nguyễn Thị Ngọc Hương",
     "Trần Văn Phúc",
