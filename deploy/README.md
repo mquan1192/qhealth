@@ -10,6 +10,7 @@ keeps the real files.
 | Path | What | Owner, mode |
 |---|---|---|
 | `/opt/health/releases/<tag>/` | an unpacked release archive | root, read-only |
+| `/opt/health/releases/<tag>/recipes/` | the recipe photos, read by the server; must stay beside the `qhealth` file of the same release (it does not start without them) | root, read-only |
 | `/opt/health/current` | symlink to the running release | root |
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
 | `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc`; `QHEALTH_VAULT_PASSWORD=<text>`, the password asked for before the PIN on `/don-thuoc` | root, 0600 |
