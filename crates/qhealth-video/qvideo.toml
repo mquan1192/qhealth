@@ -1,0 +1,27 @@
+# Cấu hình của qvideo. Đường dẫn tính từ thư mục chứa file này.
+# Trên Windows, viết đường dẫn trong dấu nháy đơn: 'D:\Video\kenh'.
+
+# Thư mục chứa video chị Diễm gửi (tìm cả thư mục con). Để nguyên thư mục
+# Google Takeout đã giải nén cũng được: file CSV trong đó có mô tả video.
+video = 'video'
+
+# Nơi ghi kết quả: mỗi video một thư mục, tên là mã video.
+ket_qua = 'ket-qua'
+
+# Danh sách video của kênh (tên, độ dài, link).
+danh_sach = 'danh-sach-video.csv'
+
+# Ghép bằng tay các file máy không tự ghép được: mỗi dòng "tên file,mã video".
+ghep_tay = 'ghep-tay.csv'
+
+# Tiếng nói trong video.
+ngon_ngu = 'vi'
+
+# Số luồng CPU cho Whisper; 0 là để Whisper tự chọn.
+so_luong = 0
+
+# Bốn dòng dưới chỉ cần khi công cụ không nằm trong thư mục cong-cu.
+# ffmpeg = 'C:\ffmpeg\bin\ffmpeg.exe'
+# whisper = 'C:\whisper\whisper-cli.exe'
+# mo_hinh = 'C:\whisper\ggml-large-v3-turbo-q5_0.bin'
+# vad = 'C:\whisper\ggml-silero-v6.2.0.bin'

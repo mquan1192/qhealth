@@ -4,6 +4,7 @@ members = [
     "crates/qhealth",
     "crates/qhealth-content",
     "crates/qhealth-vault",
+    "crates/qhealth-video",
 ]
 
 [workspace.package]

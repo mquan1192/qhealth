@@ -950,6 +950,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "qhealth-video"
+version = "0.1.7"
+dependencies = [
+ "qhealth-content",
+ "serde",
+ "serde_json",
+ "toml",
+]
+
+[[package]]
 name = "quote"
 version = "1.0.47"
 source = "registry+https://github.com/rust-lang/crates.io-index"
