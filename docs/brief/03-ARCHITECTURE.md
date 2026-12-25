@@ -23,7 +23,7 @@ config/example/      qhealth.toml, vault-sample.toml (fake data)
 
 ## Routes (Vietnamese slugs)
 
-Every page is also at `/en/…` and `/ja/…` with the same slug. The address alone decides the language: no cookie, no redirect by browser language. At start-up `Library::load_all` builds one library with its own search index per language; a missing or stale translation stops the build in tests and in `qhealth check`.
+Only Vietnamese is shown (`Lang::SHOWN`, since 2026-12-25): `/en/…` and `/ja/…` redirect (307) to the Vietnamese page, and translations are not read. With those languages shown, every page is also at `/en/…` and `/ja/…` with the same slug. The address alone decides the language: no cookie, no redirect by browser language. At start-up `Library::load_all` builds one library with its own search index per language; a missing or stale translation stops the build in tests and in `qhealth check`.
 
 `/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/muc` (every section, for the tab bar of phones) · `/thuoc[/<slug>]` (password, except four pages), `/thuoc/mo-khoa` (POST) · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mat-khau`, `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
 
