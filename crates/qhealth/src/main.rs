@@ -59,10 +59,11 @@ fn main() -> ExitCode {
 }
 
 fn check() -> Result<(), String> {
-    let [lib, _, _] =
-        Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
+    let libs = Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
+    let lib = &libs[0];
+    let langs: Vec<&str> = libs.iter().map(|l| l.lang.name()).collect();
     println!(
-        "content ok: {} sources, {} nutrients, {} foods, {} dishes, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
+        "content ok: {} sources, {} nutrients, {} foods, {} dishes, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, in {}",
         lib.sources.len(),
         lib.nutrients.len(),
         lib.foods.len(),
@@ -72,7 +73,8 @@ fn check() -> Result<(), String> {
         lib.supplements.len(),
         lib.channels.len(),
         lib.videos.len(),
-        lib.guides.len()
+        lib.guides.len(),
+        langs.join(", ")
     );
     Ok(())
 }

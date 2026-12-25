@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ page.title }}{% if page.path != "/" %} · QHealth{% endif %}</title>
 {% if !page.description.is_empty() %}<meta name="description" content="{{ page.description }}">{% endif %}
-{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% for l in page.langs() %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ page.origin }}{{ l.href }}">{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ page.origin }}{{ page.path }}">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<link rel="canonical" href="{{ page.canonical }}">{% for l in page.langs() %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ page.origin }}{{ l.href }}">{% if loop.last %}<link rel="alternate" hreflang="x-default" href="{{ page.origin }}{{ page.path }}">{% endif %}{% endfor %}{% endif %}
 <meta name="color-scheme" content="{{ page.color_scheme() }}">
 <meta name="darkreader-lock">
 <meta name="theme-color" content="#0e6b55">
@@ -30,7 +30,7 @@
       <button type="submit" aria-label="{{ page.t("Tìm") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
       <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
     </form>
-    <nav class="langs" aria-label="{{ page.t("Ngôn ngữ") }}">{% for l in page.langs() %}<a href="{{ l.href }}" lang="{{ l.code }}" hreflang="{{ l.code }}" title="{{ l.name }}"{% if l.current %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="sr">{{ l.name }}</span></a>{% endfor %}</nav>
+    {% if !page.langs().is_empty() %}<nav class="langs" aria-label="{{ page.t("Ngôn ngữ") }}">{% for l in page.langs() %}<a href="{{ l.href }}" lang="{{ l.code }}" hreflang="{{ l.code }}" title="{{ l.name }}"{% if l.current %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="sr">{{ l.name }}</span></a>{% endfor %}</nav>{% endif %}
     <form class="theme" action="/giao-dien" method="get" role="group" aria-label="{{ page.t("Giao diện") }}" data-choice="{{ page.choice }}" data-theme-switch>
       <input type="hidden" name="ve" value="{{ page.here() }}">
       <button name="chon" value="auto" aria-pressed="{{ page.choice == "auto" }}" aria-label="{{ page.t("Tự động theo mặt trời") }}" title="{{ page.t("Tự động theo mặt trời") }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 1.2v1.6M12 21.2v1.6M1.2 12h1.6M21.2 12h1.6M4.4 4.4l1.1 1.1M18.5 18.5l1.1 1.1M4.4 19.6l1.1-1.1M18.5 5.5l1.1-1.1"/><path class="a" d="m9.2 15.4 2.8-7 2.8 7M10.2 13.1h3.6"/></svg></button>

@@ -161,6 +161,7 @@ fn share_found(lib: &Library, set: &str) -> (usize, Vec<String>) {
 }
 
 #[test]
+#[ignore = "hidden language"]
 fn english_questions_find_their_page() {
     let lib = library(Lang::En);
     let (tuned, m1) = share_found(&lib, EN);
@@ -170,6 +171,7 @@ fn english_questions_find_their_page() {
 }
 
 #[test]
+#[ignore = "hidden language"]
 fn japanese_questions_find_their_page() {
     let lib = library(Lang::Ja);
     let (tuned, m1) = share_found(&lib, JA);
@@ -179,6 +181,7 @@ fn japanese_questions_find_their_page() {
 }
 
 #[test]
+#[ignore = "hidden language"]
 fn child_fever_never_offers_aspirin() {
     for (lang, questions, by_name) in [
         (
@@ -214,6 +217,7 @@ fn child_fever_never_offers_aspirin() {
 }
 
 #[test]
+#[ignore = "hidden language"]
 fn unknown_topics_give_nothing() {
     let en = library(Lang::En);
     for q in ["sinusitis", "vertigo", "football results", " ?! "] {
@@ -226,6 +230,7 @@ fn unknown_topics_give_nothing() {
 }
 
 #[test]
+#[ignore = "hidden language"]
 fn suggestions_complete_the_last_word() {
     let first = |lang, q: &str| library(lang).suggest(q, 8).first().map(|h| h.url.clone());
     assert_eq!(

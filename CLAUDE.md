@@ -9,7 +9,7 @@ QHealth is the family health knowledge site of QHome (proposed host `https://qhe
 3. **No secrets, no private infrastructure.** No tokens, internal IPs or host names, reverse-proxy or hypervisor details. Public URLs only.
 4. **No deploy.** Never deploy, never touch the home network, never edit other repositories.
 5. **Clean room.** Write code yourself; never copy GPL code. Content in our own words (quote at most one sentence); legal documents may be quoted.
-6. **Vietnamese first.** UI and content are written in Vietnamese, then translated to English and Japanese in `content/i18n/`: a new or changed Vietnamese text needs both translations in the same PR (`qhealth check` names the missing and stale ones). Code, comments and docs in English.
+6. **Vietnamese only for now.** The owner hid English and Japanese on 2026-12-25 (`Lang::SHOWN` in `crates/qhealth-content/src/i18n.rs`). New or changed texts need no translation; leave `content/i18n/` as it is. When a language is shown again, every text needs its translation and `qhealth check` names the missing and stale ones. Code, comments and docs in English.
 
 ## Roles and models
 

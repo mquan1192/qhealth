@@ -1,6 +1,6 @@
 # qhealth status
-Updated: 2026-12-23 by Opus 5.6
-Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme switch with three places); 0.1.3 was never tagged.
+Updated: 2026-12-25 by Opus 5.6
+Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.6 (Vietnamese only); 0.1.3 was never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -10,6 +10,7 @@ Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme swit
 - 2026-12-22: the site is public; the medicine section asks for a password for now (light lock, the owner enters it on the server); `/don-thuoc` stays behind Cloudflare Access; tag v0.1.1 and deploy through QHome-Network.
 - 2026-12-23: approved round 1 of the audit of v0.1.1 (T-026) before the first installation; `/don-thuoc` asks for a password first, the same way as QStock.
 - 2026-12-24: merge the theme and layout PRs (#12, #13) and queue the result for installation.
+- 2026-12-25: the site is in Vietnamese only for now; English and Japanese are hidden and need no work.
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -43,6 +44,7 @@ Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme swit
 | T-027 | Theme follows sunrise and sunset in Ho Chi Minh City (same rule as the owner's other site); sun and moon switch instead of one button; a choice lasts until the next sunrise or sunset; version 0.1.3 | T3 | Opus 5.6 | sun.rs, app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, the change at sunset on an open page, keyboard, no JavaScript |
 | T-028 | Layout by screen size: a rail (parts of the page, sources, pages of the same group) beside every article from 1200 px, two rails from 1600 px, food and dish tables in 2, 3 and 4 columns, content up to 1600 px on 1920 and 1920 px on 2560; thinner margins on phones; line height 1.7 for Vietnamese text, 1.65 for English and Japanese, 1.5 for tables, cards and buttons; version 0.1.4 | T2 | Opus 5.6 | rail.rs, pages.rs, app.css, web/templates/ | done in the PR; VERIFIED: fmt, clippy, tests, check; 227 pages at 9 widths from 320 to 2560 px (all in Vietnamese, a sample in English and Japanese) without sideways scrolling. UNKNOWN: Safari, Firefox, real devices |
 | T-029 | Theme switch with three places: auto by the sun, light, dark; light and dark stay until changed; version 0.1.5 | T3 | Opus 5.6 | app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, keyboard, no JavaScript |
+| T-030 | English and Japanese hidden: no language switch, `/en` and `/ja` lead to the Vietnamese page, checks no longer ask for translations; translations and code stay; version 0.1.6 | T3 | Opus 5.6 | i18n.rs, lib.rs, app.rs, pages.rs, base.html | in PR; VERIFIED: fmt, clippy, tests, check; the same tests with all three languages shown; browser at 320 to 1440 px, light and dark |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
@@ -68,3 +70,4 @@ Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme swit
 | 2026-12-22 | In Japanese, two whole katakana words side by side do not count as one more word | "バインミー カロリー" found nothing | `word` in search.rs |
 | 2026-12-24 | The theme follows the sun in Ho Chi Minh City, not the device; the switch is an exception until the next sunrise or sunset. Cookie `qh_giao_dien` replaces `qh_theme`, whose year-long choices would block it | Owner request | `theme_of` and `theme_cookie` in app.rs |
 | 2026-12-24 | The theme switch has three places (auto, light, dark), and light or dark stays until changed; replaces the exception until the next sunrise or sunset | Owner request | `theme_cookie` and `choice_of` in app.rs |
+| 2026-12-25 | Hidden languages redirect with 307 and their files stay; nine tests that need them are marked `#[ignore = "hidden language"]` | Owner request ("tạm ẩn"); easy to bring back, old links and bookmarks still work | Put `Self::ALL` in `Lang::SHOWN`, remove the marks, translate what `qhealth check` lists |
