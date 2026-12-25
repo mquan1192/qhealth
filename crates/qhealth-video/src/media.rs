@@ -121,22 +121,58 @@ pub fn probe(c: &Config, file: &Path) -> Result<Probe, String> {
     }
 }
 
+/// Who made the small copy.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Way {
+    /// The card reads, scales and compresses.
+    Card,
+    /// The card reads and compresses, the processor scales.
+    Shared,
+    Processor,
+}
+
+impl Way {
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Card => "card đọc, thu nhỏ và nén",
+            Self::Shared => "card đọc và nén, CPU thu nhỏ",
+            Self::Processor => "CPU",
+        }
+    }
+}
+
 /// One reading of the big file makes both the small copy (800 × 450, 30
 /// frames a second, no sound) and the sound for Whisper.
-pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Result<(), String> {
+pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Result<Way, String> {
     let small_part = part_of(small);
     let sound_part = sound.map(part_of);
-    let make = |card: bool| {
+    let make = |way: Way| {
+        // Only the scaling differs: on the card, or in memory.
+        let scale = if way == Way::Card {
+            "scale_cuda"
+        } else {
+            "scale"
+        };
+        let format = if way == Way::Card {
+            ":format=yuv420p,setsar=1"
+        } else {
+            ",setsar=1,format=yuv420p"
+        };
         let filter = format!(
-            "fps={FPS}:start_time=0,scale=800:450:force_original_aspect_ratio=increase:\
-             force_divisible_by=2,setsar=1,format=yuv420p"
+            "fps={FPS}:start_time=0,{scale}=800:450:force_original_aspect_ratio=increase:\
+             force_divisible_by=2{format}"
         );
         let mut a = args!["-nostdin", "-v", "error", "-y"];
-        if card {
+        if way != Way::Processor {
             a.extend(args!["-hwaccel", "cuda"]);
         }
+        if way == Way::Card {
+            a.extend(args!["-hwaccel_output_format", "cuda"]);
+        }
         a.extend(args!["-i", file, "-map", "0:v:0", "-an", "-vf", filter]);
-        a.extend(if card {
+        a.extend(if way == Way::Processor {
+            args!["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
+        } else {
             args![
                 "-c:v",
                 "h264_nvenc",
@@ -149,8 +185,6 @@ pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Res
                 "-b:v",
                 "0"
             ]
-        } else {
-            args!["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
         });
         a.extend(args!["-movflags", "+faststart", &small_part]);
         if let Some(p) = &sound_part {
@@ -169,14 +203,26 @@ pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Res
         }
         run(&c.ffmpeg(), &a, None)
     };
-    // The card may lack the codec or the memory: then the processor does it.
-    if !c.card || make(true).is_err() {
-        make(false)?;
+    // The card may lack the codec or the memory, and cannot turn a video
+    // filmed upright: each way gives in to the next.
+    let ways: &[Way] = if c.card {
+        &[Way::Card, Way::Shared, Way::Processor]
+    } else {
+        &[Way::Processor]
+    };
+    let mut used = Err(String::new());
+    for &way in ways {
+        used = make(way).map(|_| way);
+        if used.is_ok() {
+            break;
+        }
     }
+    let used = used?;
     if let (Some(part), Some(sound)) = (&sound_part, sound) {
         settle(part, sound)?;
     }
-    settle(&small_part, small)
+    settle(&small_part, small)?;
+    Ok(used)
 }
 
 /// The sharpest frames of a stretch of the small copy.
@@ -356,7 +402,8 @@ pub fn picture(
 
 /// Speech to `out` (SRT). Whisper runs in the folder of the sound, with bare
 /// file names: its Windows build may not take a path with Vietnamese letters.
-pub fn listen(c: &Config, sound: &Path, out: &Path) -> Result<(), String> {
+/// True when its log, kept in `whisper.log`, names the card.
+pub fn listen(c: &Config, sound: &Path, out: &Path) -> Result<bool, String> {
     let model = c.mo_hinh.as_ref().ok_or("chưa có mô hình Whisper")?;
     let (Some(dir), Some(name)) = (sound.parent(), sound.file_name()) else {
         return Err("đường dẫn âm thanh sai".into());
@@ -371,7 +418,6 @@ pub fn listen(c: &Config, sound: &Path, out: &Path) -> Result<(), String> {
         "-osrt",
         "-of",
         "dang-nghe",
-        "-np",
         // Without the text before, one wrong sentence does not repeat for
         // minutes.
         "-mc",
@@ -385,10 +431,22 @@ pub fn listen(c: &Config, sound: &Path, out: &Path) -> Result<(), String> {
     }
     let part = dir.join("dang-nghe.srt");
     let _ = std::fs::remove_file(&part);
-    run(&c.whisper(), &a, Some(dir))?;
+    let program = c.whisper();
+    let done = Command::new(&program)
+        .args(&a)
+        .current_dir(dir)
+        .stdin(Stdio::null())
+        .output()
+        .map_err(|e| missing(&program, &e))?;
+    let log = String::from_utf8_lossy(&done.stderr);
+    write(&dir.join("whisper.log"), &log)?;
+    if !done.status.success() {
+        return Err(failed(&program, &done.stderr));
+    }
     if !part.exists() {
         return Err("Whisper chạy xong nhưng không ghi file phụ đề".into());
     }
     // Empty is an answer too: nobody speaks.
-    std::fs::rename(&part, out).map_err(|e| e.to_string())
+    std::fs::rename(&part, out).map_err(|e| e.to_string())?;
+    Ok(log.lines().any(|l| l.contains("using CUDA")))
 }

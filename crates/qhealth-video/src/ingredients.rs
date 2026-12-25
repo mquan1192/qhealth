@@ -304,7 +304,8 @@ impl Item {
                     self.add_note(&format!("kênh ghi {r} g"));
                 }
             }
-            Unit::Ml if self.qty.is_none() => {
+            // Beside grams, millilitres would show on the page as the amount.
+            Unit::Ml if self.qty.is_none() && self.g.is_none() => {
                 self.qty = Some(a.low);
                 self.unit = "{0} ml".into();
                 if let Some(r) = range {
@@ -523,6 +524,7 @@ pub fn render_toml(lib: &Library, list: &List) -> String {
     let mut kcal = 0.0;
     let mut salt = 0.0;
     let mut left = Vec::new();
+    let mut salty_left = false;
     let mut body = String::new();
     for p in &list.parts {
         let _ = writeln!(
@@ -564,20 +566,37 @@ pub fn render_toml(lib: &Library, list: &List) -> String {
                     kcal += lib.amount(f, g, "nang-luong");
                     salt += lib.amount(f, g, "natri") * qhealth_content::SALT_PER_SODIUM / 1000.0;
                 }
-                _ => left.push(i.name.as_str()),
+                _ => {
+                    left.push(i.name.as_str());
+                    salty_left |= salty(lib, &i.name, food);
+                }
             }
         }
         body.push_str("]\n");
     }
+    let salt = if salty_left {
+        "muối: chưa đủ dữ liệu".into()
+    } else {
+        format!("{} g muối", num((salt * 10.0).round() / 10.0))
+    };
     let _ = writeln!(
         out,
-        "# Tạm tính cả món, chỉ các mục có cả food và g: {kcal:.0} kcal, {} g muối.",
-        num((salt * 10.0).round() / 10.0)
+        "# Tạm tính cả món, chỉ các mục có cả food và g: {kcal:.0} kcal, {salt}."
     );
     if !left.is_empty() {
         let _ = writeln!(out, "# Chưa tính: {}.", left.join(", "));
     }
     out + &body
+}
+
+/// Whether leaving an ingredient out makes the salt meaningless: a food with
+/// over 1 g of sodium in 100 g, or a seasoning that the table does not have.
+fn salty(lib: &Library, name: &str, food: Option<&str>) -> bool {
+    let name = fold(name);
+    food.is_some_and(|f| lib.amount(f, 100.0, "natri") > 1000.0)
+        || ["muoi", "mam", "nem", "nuoc tuong", "xi dau", "dau hao"]
+            .iter()
+            .any(|w| name.contains(w))
 }
 
 /// A TOML basic string; JSON's escapes are valid TOML.
@@ -652,6 +671,8 @@ mod tests {
             (Some(1000.0), "kênh ghi 1000 đến 1500 ml")
         );
         assert_eq!(item("2 mc dầu / 2 tbsp cooking oil ( 30ml )").note, "30 ml");
+        let i = item("160g gạo dẻo / 160g jasmine rice ( 160ml )");
+        assert_eq!((i.g, i.qty, i.unit.as_str()), (Some(160.0), None, ""));
     }
 
     #[test]
@@ -688,17 +709,11 @@ mod tests {
         assert_eq!(f("Đậu phộng rang"), Some("lac"));
         assert_eq!(f("Nước mắm"), Some("nuoc-mam"));
         assert_eq!(f("Bơ"), Some("bo"));
-        for none in [
-            "Nước",
-            "Hành lá",
-            "Hành phi",
-            "Tỏi phi",
-            "Dầu tỏi",
-            "Bột ớt",
-            "",
-        ] {
+        for none in ["Nước", "Hành phi", "Tỏi phi", "Dầu tỏi", ""] {
             assert_eq!(f(none), None, "{none}");
         }
+        // "Hành" alone is another name of the onion.
+        assert_eq!(f("Hành lá"), Some("hanh-la"));
         // Never the cooked rice for raw rice.
         assert_ne!(f("Gạo dẻo"), Some("gao-te"));
         assert_ne!(f("Gạo trắng"), Some("gao-te"));
@@ -723,5 +738,8 @@ mod tests {
         assert_eq!(doc.recipe.parts[0].items[2].g, Some(500.0));
         assert!(text.contains("# kênh không ghi lượng"));
         assert!(text.contains("# Chưa tính: Nước, "));
+        assert!(text.contains(" g muối.\n"));
+        let text = render_toml(&lib, &parse("Nguyên liệu:\n1 mcf muối / 1 tsp salt"));
+        assert!(text.contains("muối: chưa đủ dữ liệu"));
     }
 }

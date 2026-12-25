@@ -14,6 +14,7 @@ mod sheet;
 
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
+use std::time::Instant;
 
 use catalog::{Catalog, File, Matched, file_name};
 use config::{Config, files_under};
@@ -155,7 +156,7 @@ fn check(c: &Config) -> Result<bool, String> {
     match media::version(&c.whisper(), "-h") {
         Ok(help) => {
             say(true, false, format!("Whisper: {}", c.whisper().display()));
-            for o in ["-osrt", "-mc", "-np"] {
+            for o in ["-osrt", "-mc"] {
                 if !help.contains(o) {
                     say(
                         false,
@@ -473,10 +474,28 @@ fn one(
     let can_listen = c.mo_hinh.is_some() && media::version(&c.whisper(), "-h").is_ok();
     let listen = captions.is_empty() && audio && can_listen && !heard.exists();
     if !small.exists() || (listen && !sound.exists()) {
-        media::split(c, &f.path, &small, listen.then_some(sound.as_path()))?;
+        let clock = Instant::now();
+        let way = media::split(c, &f.path, &small, listen.then_some(sound.as_path()))?;
+        println!(
+            "      bản nhỏ: {:.1} giây, {}",
+            clock.elapsed().as_secs_f64(),
+            way.label()
+        );
+        if c.card && way == media::Way::Processor {
+            notes.push("FFmpeg không dùng được card, đã làm bằng CPU".into());
+        }
     }
     if listen {
-        media::listen(c, &sound, &heard)?;
+        let clock = Instant::now();
+        let card = media::listen(c, &sound, &heard)?;
+        println!(
+            "      Whisper: {:.1} giây, {}",
+            clock.elapsed().as_secs_f64(),
+            if card { "card" } else { "CPU" }
+        );
+        if c.card && !card {
+            notes.push("Whisper không dùng card, xem goc/whisper.log".into());
+        }
     }
     remove(&sound)?;
 
