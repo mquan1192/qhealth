@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
-<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuc-pham">{{ page.t("Thực phẩm") }}</a> › <span>{{ page.t("Nấu ăn") }}</span></nav>
+<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/">{{ page.t("Trang chủ") }}</a> › <span>{{ page.t("Công thức nấu ăn") }}</span></nav>
 <header class="page-head t-food">
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
@@ -36,7 +36,7 @@
     <li><a class="card recipe-card" href="{{ page.lang.base() }}/nau-an/{{ c.r.slug }}">
       <img src="{{ c.photo }}" alt="{{ c.r.photo_alt }}" width="480" height="270"{% if loop.index > 4 %} loading="lazy"{% endif %} decoding="async">
       <span class="card-title">{{ c.r.name }}</span>
-      <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }}</span>
+      <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }} · {{ c.time }}</span>
       <span class="card-sub">{{ c.r.summary }}</span>
       <span class="card-meta">{{ page.f2("{0} · kênh {1}", page.t(c.r.group.label()), c.r.video.channel) }}</span>
     </a></li>{% endfor %}

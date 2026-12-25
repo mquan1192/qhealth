@@ -381,6 +381,13 @@ pub struct Recipe {
     pub tags: Vec<String>,
     /// How many portions the amounts make.
     pub servings: u32,
+    /// Minutes at the stove, and minutes of waiting (soaking, simmering,
+    /// chilling) in which something else can be done. Our estimates.
+    pub work: u32,
+    pub wait: u32,
+    pub tools: Vec<String>,
+    /// Choosing, swapping, preparing ahead, what goes wrong.
+    pub tips: Vec<Tip>,
     pub summary: String,
     /// The finished dish: a file of `web/recipes/`, see [`Recipe::photo_file`].
     pub photo: String,
@@ -485,12 +492,33 @@ pub struct RecipeStep {
     pub end: u32,
     /// The whole step in a few sentences, for the picture.
     pub brief: String,
+    /// How long, "90–120 phút", and how hot, "Lửa nhỏ"; short, both are also
+    /// on the picture.
+    #[serde(default)]
+    pub time: String,
+    #[serde(default)]
+    pub heat: String,
+    /// What the step needs, with the amounts of the whole recipe.
+    #[serde(default)]
+    pub uses: Vec<String>,
     /// The step slowly, one action at a time, for the page.
     pub body: Vec<String>,
+    /// How to see that the step is done.
+    #[serde(default)]
+    pub done: String,
+    #[serde(default)]
+    pub tip: String,
     #[serde(default)]
     pub why: String,
     #[serde(default)]
     pub photos: Vec<Photo>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Tip {
+    pub title: String,
+    pub text: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

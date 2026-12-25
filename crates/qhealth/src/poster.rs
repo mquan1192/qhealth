@@ -8,13 +8,13 @@
 use std::collections::HashMap;
 use std::fmt::Write as _;
 
-use qhealth_content::{Library, Recipe, RecipeStep};
+use qhealth_content::{Library, Recipe, RecipeStep, lower_first};
 use resvg::usvg::{Font, FontData, FontKey, FontResolver};
 use resvg::{tiny_skia, usvg};
 use skrifa::instance::{LocationRef, Size};
 use skrifa::{FontRef, MetadataProvider};
 
-use crate::recipes::{Facts, amount_text, art, clock};
+use crate::recipes::{Facts, amount_text, art, clock, duration};
 
 const REGULAR: &[u8] = include_bytes!("../fonts/BeVietnamPro-Regular.ttf");
 const BOLD: &[u8] = include_bytes!("../fonts/BeVietnamPro-Bold.ttf");
@@ -22,7 +22,7 @@ const BOLD: &[u8] = include_bytes!("../fonts/BeVietnamPro-Bold.ttf");
 /// Height by width of a phone's screen (19.5 : 9). [`layout`] finds the
 /// narrowest width, in steps of 20 units, that gives this shape.
 const SHAPE: f32 = 19.5 / 9.0;
-const WIDTHS: std::ops::RangeInclusive<u16> = 65..=100;
+const WIDTHS: std::ops::RangeInclusive<u16> = 65..=110;
 /// Pixels per unit. Body text of 27 units is then 54 pixels high, as much as
 /// text of 18 points on a phone with three pixels per point: whoever zooms in
 /// until it reads like a page still sees one pixel for one pixel.
@@ -363,6 +363,11 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
     // The steps, two per row, read left to right.
     y += 16.0;
     s.line(EDGE, y + 32.0, lib.t("Cách làm"), style(42.0, true, INK));
+    let mut time = lib.f("Đứng bếp ≈{0}", &[&duration(lib, r.work)]);
+    if r.wait > 0 {
+        time += &lib.f(", chờ ≈{0}", &[&duration(lib, r.wait)]);
+    }
+    s.right(w - EDGE, y + 32.0, &time, style(29.0, true, FOOD));
     y += 58.0;
     for (i, pair) in r.steps.chunks(2).enumerate() {
         let h = pair
@@ -400,7 +405,7 @@ fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32),
     s.fitted(right, top + 76.0, half, &page, white);
     s.line(right, top + 116.0, &lib.f("Mã nguồn: {0}", &[REPO]), white);
     let note = lib.t(
-        "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết cả phần nước. Hình vẽ của QHealth.",
+        "Số có dấu ≈ và thời gian sơ chế là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết cả phần nước. Hình vẽ của QHealth.",
     );
     let small = style(24.0, false, "#dcefe8");
     let end = s.block(EDGE, top + 142.0, body, note, small, 1.5);
@@ -413,11 +418,29 @@ const ART: f32 = 276.0;
 const PAD: f32 = 24.0;
 const STEP: Style = style(33.0, true, INK);
 const BRIEF: Style = style(27.0, false, INK);
+const DONE: Style = style(26.0, true, GREEN);
+const HOW: Style = style(26.0, true, FOOD);
 
 /// Height of the card of a step: the drawing with the title beside it, and
 /// the text below.
 fn step_card(s: &Sheet, w: f32, step: &RecipeStep) -> f32 {
-    PAD + ART / 1.5 + 14.0 + s.list_height(w - 2.0 * PAD, &step.brief, BRIEF) + PAD
+    let max = w - 2.0 * PAD;
+    let done = done_text(step).map_or(0.0, |d| 10.0 + s.height(max, &d, DONE, LEADING));
+    PAD + ART / 1.5 + 14.0 + s.list_height(max, &step.brief, BRIEF) + done + PAD
+}
+
+/// The last line of a card: how to see that the step is done.
+fn done_text(step: &RecipeStep) -> Option<String> {
+    (!step.done.is_empty()).then(|| format!("Đạt khi: {}", lower_first(&step.done)))
+}
+
+/// Time and heat, below the title.
+fn how(step: &RecipeStep) -> String {
+    [step.time.as_str(), step.heat.as_str()]
+        .into_iter()
+        .filter(|s| !s.is_empty())
+        .collect::<Vec<_>>()
+        .join(" · ")
 }
 
 impl Sheet<'_> {
@@ -426,7 +449,8 @@ impl Sheet<'_> {
         self.art(x + PAD, y + PAD, ART, &step.art);
         let tx = x + PAD + ART + 26.0;
         let tw = x + w - PAD - tx;
-        let title = self.height(tw, &step.title, STEP, 1.3);
+        let how = how(step);
+        let title = self.height(tw, &step.title, STEP, 1.3) + self.height(tw, &how, HOW, 1.35);
         let top = y + PAD + (ART / 1.5 - 56.0 - 14.0 - title) / 2.0;
         let _ = write!(
             self.svg,
@@ -436,9 +460,14 @@ impl Sheet<'_> {
         );
         let white = style(32.0, true, "#ffffff");
         self.centre(tx + 28.0, top + 39.5, &number.to_string(), white);
-        self.block(tx, top + 70.0, tw, &step.title, STEP, 1.3);
+        let next = self.block(tx, top + 70.0, tw, &step.title, STEP, 1.3);
+        self.block(tx, next, tw, &how, HOW, 1.35);
         let below = y + PAD + ART / 1.5 + 14.0;
-        self.list(x + PAD, below, w - 2.0 * PAD, &step.brief, BRIEF);
+        let max = w - 2.0 * PAD;
+        let end = self.list(x + PAD, below, max, &step.brief, BRIEF);
+        if let Some(done) = done_text(step) {
+            self.block(x + PAD, end + 10.0, max, &done, DONE, LEADING);
+        }
     }
 }
 

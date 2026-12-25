@@ -8,6 +8,21 @@ aliases = ["kim chi", "kimchi", "kim chi cải thảo", "kim chi ăn liền"]
 group = "condiment"
 tags = ["Cải thảo", "Ăn kèm", "Kiểu Hàn"]
 servings = 10
+work = 30
+wait = 90
+tools = [
+  "Tô thật lớn",
+  "Rổ để ráo",
+  "Găng tay",
+]
+tips = [
+  { title = "Chọn cải", text = "Một cây cải thảo 800 g tới 1 kg." },
+  { title = "Thay thế", text = "Sốt mận đổi thành mứt mận hoặc mứt táo, khi đó thêm một chút nước mắm vì sốt mận vốn hơi mặn. Giấm táo đổi thành giấm gạo." },
+  { title = "Độ cay", text = "Ớt bột Hàn Quốc cay nhẹ. Thích cay thì thêm ít ớt bột cay." },
+  { title = "Cất giữ", text = "Đậy kín, để ngăn mát. Kênh nói giữ được 5–7 ngày." },
+  { title = "Ăn kèm", text = "Cơm trắng hoặc thịt nướng." },
+  { title = "Lỗi hay gặp", text = "Bóp hoặc vắt mạnh thì lá cải dập, kim chi mất giòn. Rửa không kỹ thì kim chi mặn." },
+]
 summary = "Kim chi cải thảo không cần ủ, trộn xong khoảng 2 giờ là ăn được. Giòn, chua ngọt, để tủ lạnh 5–7 ngày."
 photo = "xong"
 photo_alt = "Đĩa kim chi tươi trộn hành lá và mè rang"
@@ -58,10 +73,15 @@ art = "cat-rau"
 start = 31
 end = 67
 brief = "Cắt đôi cây cải 800 g–1 kg, bỏ cùi. Tách lá, cắt khúc dài hai đến ba lóng tay."
+time = "5 phút"
+uses = [
+  "1 cây cải thảo 800 g–1 kg",
+]
 body = [
-  "Chọn cây cải thảo nặng 800 g tới 1 kg.",
-  "Cắt đôi theo chiều dọc, bỏ cùi.",
-  "Tách lá ra, cắt khúc dài khoảng hai đến ba lóng tay.",
+  "Cắt đôi cây cải theo chiều dọc.",
+  "Dùng tay tách lá, cắt bỏ phần cùi.",
+  "Rạch một đường nhỏ ở gốc để tách tiếp phần còn lại.",
+  "Cắt khúc dài khoảng hai tới ba lóng tay.",
 ]
 photos = [
   { file = "b1", alt = "Cải thảo cắt khúc trên thớt" },
@@ -73,10 +93,11 @@ art = "rua-rau"
 start = 67
 end = 86
 brief = "Rửa cải hai lần dưới vòi nước lạnh. Đảo nhẹ tay rồi để ráo."
+time = "5 phút"
 body = [
-  "Rửa cải hai lần dưới vòi nước lạnh.",
-  "Đảo nhẹ, đừng bóp mạnh.",
-  "Vớt ra rổ để ráo.",
+  "Cho cải vào thau, xả nước lạnh.",
+  "Đảo nhẹ cho sạch, vớt ra. Làm hai lần.",
+  "Để cải trên rổ cho ráo.",
 ]
 why = "Bóp mạnh thì lá cải bị dập."
 photos = [
@@ -89,12 +110,18 @@ art = "uop-muoi"
 start = 86
 end = 132
 brief = "Chia cải làm 4 lớp. Mỗi lớp rắc ½ muỗng canh muối biển. Để 15 phút rồi đảo nhẹ. Cứ 10–15 phút đảo một lần tới khi cải mềm, khoảng 1,5 giờ."
-body = [
-  "Chia cải và 2 muỗng canh muối biển làm 4 phần.",
-  "Xếp một lớp cải, rắc ½ muỗng canh muối, rồi lặp lại.",
-  "Để 15 phút, đảo nhẹ cho muối đều.",
-  "Cứ 10–15 phút đảo một lần tới khi cải mềm và xẹp, trong video khoảng 1,5 giờ.",
+time = "Khoảng 1,5 giờ"
+uses = [
+  "2 muỗng canh muối biển",
 ]
+body = [
+  "Chia cải và muối thành 4 phần bằng nhau.",
+  "Trải một phần cải vào tô lớn, rắc ½ muỗng canh muối cho đều.",
+  "Lặp lại từng lớp, lớp muối cuối cùng nằm trên mặt.",
+  "Để yên 15 phút rồi đảo nhẹ cho muối đều.",
+  "Cứ 10–15 phút đảo một lần tới khi cải mềm. Trong video hết khoảng 1,5 giờ.",
+]
+done = "Lá cải mềm, xẹp hẳn, dưới tô có nhiều nước. Bẻ cọng cải thấy cong mà không gãy."
 why = "Xếp lớp thì muối thấm đều, cải mềm mà vẫn giòn."
 photos = [
   { file = "b3", alt = "Rắc muối lên lớp cải thảo" },
@@ -107,12 +134,21 @@ art = "nuoc-tron"
 start = 138
 end = 199
 brief = "Trộn 40 g ớt bột Hàn Quốc, 65 g sốt mận, 50 g nước mắm, 20 g giấm táo và 15 g tỏi băm."
-body = [
-  "Cho 40 g ớt bột Hàn Quốc vào tô.",
-  "Thêm 65 g sốt mận, 50 g nước mắm và 20 g giấm táo.",
-  "Băm nhỏ 15 g tỏi, cho vào.",
-  "Trộn đều thành sốt sệt. Không có sốt mận thì dùng mứt mận hoặc mứt táo.",
+time = "10 phút"
+uses = [
+  "40 g ớt bột Hàn Quốc",
+  "65 g sốt mận",
+  "50 g nước mắm",
+  "20 g giấm táo",
+  "15 g tỏi (4–5 tép)",
 ]
+body = [
+  "Làm trong lúc chờ cải mềm.",
+  "Cho ớt bột, sốt mận, nước mắm và giấm táo vào tô.",
+  "Tỏi băm nhuyễn, cho vào.",
+  "Trộn đều thành sốt sệt.",
+]
+done = "Sốt đỏ, sánh, bám được vào muỗng."
 photos = [
   { file = "b4", alt = "Thêm sốt mận vào ớt bột" },
   { file = "b4b", alt = "Sốt kim chi đã trộn đều" },
@@ -124,11 +160,14 @@ art = "de-rao"
 start = 199
 end = 226
 brief = "Rửa cải hai lần bằng nước lạnh. Vớt ra để thật ráo, không vắt."
+time = "10 phút"
 body = [
-  "Đổ nước lạnh vào, đảo nhẹ rồi vớt ra; làm hai lần.",
-  "Để cải thật ráo trên rổ.",
-  "Không vắt vì cải sẽ dập.",
+  "Đổ nước lạnh vào tô cải, đảo nhẹ rồi vớt cải ra.",
+  "Thay nước, làm lại lần nữa. Hai lần là đủ.",
+  "Để cải trên rổ cho thật ráo, không vắt.",
 ]
+done = "Nếm một miếng cải thấy mặn vừa, không gắt."
+tip = "Còn mặn thì rửa thêm một lần."
 why = "Rửa kỹ thì kim chi bớt mặn."
 photos = [
   { file = "b5", alt = "Rửa cải thảo đã muối" },
@@ -140,8 +179,12 @@ art = "cat-rau"
 start = 226
 end = 240
 brief = "Cắt 50 g hành lá thành khúc dài khoảng ba lóng tay."
+time = "2 phút"
+uses = [
+  "50 g hành lá",
+]
 body = [
-  "Rửa sạch 50 g hành lá.",
+  "Hành lá rửa sạch, để ráo.",
   "Cắt khúc dài khoảng ba lóng tay.",
 ]
 photos = [
@@ -154,12 +197,19 @@ art = "tron-do"
 start = 240
 end = 261
 brief = "Cho cải, hành lá và hết sốt vào tô lớn. Đeo găng, trộn đều. Thêm 2 muỗng canh mè rang, trộn lần nữa."
-body = [
-  "Cho cải đã ráo và hành lá vào tô lớn.",
-  "Đổ hết sốt vào.",
-  "Đeo găng tay, trộn tới khi cải áo đều sốt.",
-  "Thêm 2 muỗng canh mè rang, trộn lại lần nữa.",
+time = "5 phút"
+uses = [
+  "Cải đã ráo, hành lá",
+  "Toàn bộ sốt",
+  "2 muỗng canh mè rang",
 ]
+body = [
+  "Cho cải và hành lá vào tô thật lớn.",
+  "Đổ hết sốt lên.",
+  "Đeo găng, trộn từ dưới lên cho sốt bám đều từng lá.",
+  "Rắc mè rang, trộn lại lần nữa.",
+]
+done = "Lá nào cũng đỏ đều, không còn chỗ trắng."
 photos = [
   { file = "b7", alt = "Đeo găng trộn cải với sốt" },
   { file = "b7b", alt = "Kim chi đã trộn đều" },
@@ -171,10 +221,12 @@ art = "tu-lanh"
 start = 261
 end = 284
 brief = "Ăn được ngay. Để tủ lạnh 2–3 giờ thì giòn và ngon hơn. Phần còn lại cất ngăn mát 5–7 ngày."
+time = "2–3 giờ (nếu muốn)"
 body = [
-  "Trộn xong là ăn được.",
-  "Để ngăn mát 2–3 giờ thì giòn, mát và đậm vị hơn.",
-  "Phần còn lại đậy kín, để ngăn mát, dùng trong 5–7 ngày.",
+  "Trộn xong là ăn được ngay, không cần chờ lên men.",
+  "Để ngăn mát 2–3 giờ thì kim chi lạnh, giòn và đậm vị hơn.",
+  "Phần còn lại cho vào hộp sạch, đậy kín, để ngăn mát.",
+  "Lấy ra bằng đũa sạch, dùng trong 5–7 ngày.",
 ]
 photos = [
   { file = "b8", alt = "Gắp kim chi ra đĩa" },

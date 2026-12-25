@@ -188,7 +188,7 @@ pub struct NavItem {
 }
 
 /// The top navigation, in order.
-pub const NAV: [NavItem; 8] = [
+pub const NAV: [NavItem; 9] = [
     NavItem {
         key: "dinh-duong",
         href: "/dinh-duong",
@@ -198,6 +198,11 @@ pub const NAV: [NavItem; 8] = [
         key: "thuc-pham",
         href: "/thuc-pham",
         label: "Thực phẩm",
+    },
+    NavItem {
+        key: "nau-an",
+        href: "/nau-an",
+        label: "Công thức nấu ăn",
     },
     NavItem {
         key: "theo-tuoi",
@@ -298,7 +303,11 @@ struct HomePage<'a> {
     page: Chrome<'a>,
     lib: &'a Library,
     stages: &'a [Stage],
+    recipes: Vec<crate::recipe_list::RecipeCard<'a>>,
 }
+
+/// Recipes shown on the home page.
+const HOME_RECIPES: usize = 4;
 
 pub async fn home(s: Site) -> Response {
     let page = chrome(
@@ -314,6 +323,7 @@ pub async fn home(s: Site) -> Response {
             page,
             lib: s.lib(),
             stages: &s.lib().stages,
+            recipes: crate::recipe_list::sample(&s, HOME_RECIPES),
         }
         .render(),
         PAGE_CACHE,

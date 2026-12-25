@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-25 by Opus 5.6
-Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.8 (Vietnamese only, cooking section with 13 recipes, legal documents linked to QLaw); 0.1.3, 0.1.6 and 0.1.7 were never tagged.
+Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.9 (Vietnamese only, cooking section with 13 detailed recipes in the main menu, legal documents linked to QLaw); 0.1.3, 0.1.6 and 0.1.7 were never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -47,6 +47,7 @@ Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.8 (Vietnamese
 | T-030 | English and Japanese hidden: no language switch, `/en` and `/ja` lead to the Vietnamese page, checks no longer ask for translations; translations and code stay; version 0.1.6 | T3 | Opus 5.6 | i18n.rs, lib.rs, app.rs, pages.rs, base.html | in PR; VERIFIED: fmt, clippy, tests, check; the same tests with all three languages shown; browser at 320 to 1440 px, light and dark |
 | T-031 | Cooking section `/nau-an`, first recipe (water spinach salad with beef, YouTube channel Diễm Nauy): photos from the video, eight animated drawings, energy by ingredient, portions, parts of the video in place, and the whole recipe as one PNG drawn by the server; 4 foods added from SR28; version 0.1.7 | T2 | Opus 5.6 | recipes.rs, poster.rs, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 2560 px, light and dark at 390 and 1440, no JavaScript, reduced motion. UNKNOWN: Safari, Firefox, real devices, the real YouTube player (blocked here) |
 | T-032 | Cooking, batch 1 of the channel: 12 savoury recipes written from the videos, 40 drawings, 30 foods from SR28; ten groups, computed filters (main ingredient, energy, protein, salt, meatless) as links in the address, a search box for recipes; version 0.1.8 | T2 | Opus 5.6 | cook.rs, recipe_list.rs, recipes.html, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; every recipe page at 390 and 1920 px, the list at 320 to 2560 px, every picture looked at. UNKNOWN: Safari, Firefox, real devices, the real YouTube player |
+| T-034 | Cooking recipes easy to find (main menu, phone bar, first tile and a row of dishes on the home page) and written in more detail: per step the time, heat, ingredients, sign that it is done and a tip; per recipe the time, tools and tips. The picture shows time, heat and the sign; version 0.1.9 | T2 | Opus 5.6 | model.rs, content/recipes/, recipe.html, home.html, base.html, poster.rs | in PR; from the transcripts of the same videos; preparation times, part of the signs and tips are ours and the page says so. UNKNOWN: Safari, Firefox, real devices |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

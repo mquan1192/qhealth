@@ -12,7 +12,7 @@ use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::pages::{Chrome, PAGE_CACHE, chrome};
-use crate::recipes::{Facts, SMALL_PHOTO};
+use crate::recipes::{Facts, SMALL_PHOTO, duration};
 
 const PER_PAGE: usize = 24;
 /// Grams of protein in one portion for the filter. Label texts carry the
@@ -274,7 +274,36 @@ pub struct ChipRow {
 pub struct RecipeCard<'a> {
     pub r: &'a Recipe,
     pub photo: &'a str,
+    /// From the first step to the plate, waiting included.
+    pub time: String,
     pub facts: Facts,
+}
+
+fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
+    let lib = s.lib();
+    RecipeCard {
+        r,
+        photo: s.assets.url(&r.photo_file(SMALL_PHOTO)),
+        time: lib.f("≈{0}", &[&duration(lib, r.work + r.wait)]),
+        facts: Facts::of(lib, r),
+    }
+}
+
+/// `n` dishes for the home page, each of another group.
+pub fn sample(s: &Site, n: usize) -> Vec<RecipeCard<'_>> {
+    let mut groups = Vec::new();
+    s.lib()
+        .recipes
+        .iter()
+        .filter(|r| {
+            !groups.contains(&r.group) && {
+                groups.push(r.group);
+                true
+            }
+        })
+        .take(n)
+        .map(|r| card(s, r))
+        .collect()
 }
 
 #[derive(Template)]
@@ -373,20 +402,13 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
         .iter()
         .skip((at - 1) * PER_PAGE)
         .take(PER_PAGE)
-        .map(|&i| {
-            let r = &lib.recipes[i];
-            RecipeCard {
-                r,
-                photo: s.assets.url(&r.photo_file(SMALL_PHOTO)),
-                facts: Facts::of(lib, r),
-            }
-        })
+        .map(|&i| card(&s, &lib.recipes[i]))
         .collect();
     let page = chrome(
         &s,
-        "Nấu ăn: công thức từng bước",
+        "Công thức nấu ăn",
         "Công thức có hình cho từng bước, calo và muối của mỗi phần, kèm ảnh tóm tắt để tải về.",
-        "thuc-pham",
+        "nau-an",
         "/nau-an",
     );
     let mut hidden = pick.pairs();

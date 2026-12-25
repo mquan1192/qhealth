@@ -8,6 +8,19 @@ aliases = ["cá kho", "cá thu kho", "cá saba kho", "cá nục Na Uy kho"]
 group = "braise"
 tags = ["Cá", "Kho", "Cơm nhà"]
 servings = 4
+work = 35
+wait = 15
+tools = [
+  "Nồi gang, nồi đất hoặc chảo sâu lòng đáy dày",
+  "Giấy bếp",
+]
+tips = [
+  { title = "Chọn cá", text = "Kênh dùng phi lê cá thu Na Uy còn da. Cá nguyên con thì ngon hơn, các loại cá biển khác cũng làm được." },
+  { title = "Chọn nồi", text = "Nồi càng dày và nặng càng giữ nhiệt tốt, cá kho càng ngon. Người Việt hay dùng nồi đất." },
+  { title = "Thay thế", text = "Tương ớt ngọt loại nào cũng được. Ớt khô đổi thành ớt tươi, kém thơm hơn. Thích ngọt thì thêm ½ muỗng canh mật ong." },
+  { title = "Để dành", text = "Định hâm lại thì tắt bếp sớm, chừa nhiều nước kho, để lúc hâm cá không bị mặn." },
+  { title = "Lỗi hay gặp", text = "Phi hành tới nâu sẫm thì nước kho đắng. Ướp nhiều muối quá thì cá mặn." },
+]
 summary = "Cá nục Na Uy kho với hành tây phi vàng, nên có màu đẹp mà không cần nước màu. Đậm vị, ăn với cơm trắng."
 photo = "xong"
 photo_alt = "Cá nục kho màu nâu đỏ với ớt khô trong chảo"
@@ -59,11 +72,16 @@ art = "ca-uop"
 start = 38
 end = 60
 brief = "Cá đông lạnh thì để rã đông khoảng 2 giờ. Rửa sạch rồi lau thật khô."
-body = [
-  "Cá đông lạnh thì lấy ra rã đông khoảng 2 giờ.",
-  "Rửa sạch dưới vòi nước lạnh.",
-  "Dùng giấy bếp lau thật khô cả hai mặt.",
+time = "10 phút"
+uses = [
+  "400 g phi lê cá",
 ]
+body = [
+  "Cá đông lạnh thì lấy ra để tan đá, trong video mất khoảng 2 giờ.",
+  "Rửa sạch dưới vòi nước lạnh.",
+  "Dùng giấy bếp thấm thật khô cả hai mặt.",
+]
+done = "Mặt cá khô, sờ không còn nước."
 why = "Cá khô thì gia vị dễ bám và ít bắn dầu."
 photos = [
   { file = "b1", alt = "Phi lê cá xếp trong hộp thủy tinh" },
@@ -75,11 +93,18 @@ art = "ca-uop"
 start = 60
 end = 87
 brief = "Rắc ½ muỗng cà phê muối và ½ muỗng cà phê tiêu đều hai mặt cá. Để 15 phút."
-body = [
-  "Rắc ½ muỗng cà phê muối và ½ muỗng cà phê tiêu.",
-  "Xoa đều hai mặt.",
-  "Để 15 phút cho thấm.",
+time = "Ướp 15 phút"
+uses = [
+  "½ muỗng cà phê muối",
+  "½ muỗng cà phê tiêu",
 ]
+body = [
+  "Đặt cá, mặt thịt quay lên.",
+  "Rắc đều muối và tiêu.",
+  "Đeo găng, xoa nhẹ cho gia vị thấm, đừng làm nát thịt.",
+  "Để 15 phút. Trong lúc này băm hành tỏi.",
+]
+tip = "Muối giúp thịt cá săn lại, nhưng ½ muỗng là đủ."
 photos = [
   { file = "b1b", alt = "Phi lê cá đang ướp muối tiêu" },
 ]
@@ -90,9 +115,15 @@ art = "cat-rau"
 start = 94
 end = 125
 brief = "Băm nhỏ 100 g hành tây và 2 tép tỏi."
+time = "5 phút"
+uses = [
+  "100 g hành tây (1 củ nhỏ)",
+  "5 g tỏi (2 tép)",
+]
 body = [
-  "Bóc vỏ 1 củ hành tây nhỏ, băm nhỏ.",
-  "Băm nhỏ 2 tép tỏi.",
+  "Bóc vỏ hành tây, băm nhỏ đều tay.",
+  "Đặt bản dao lên tép tỏi, ấn mạnh cho dập rồi bóc vỏ.",
+  "Băm nhỏ tỏi.",
 ]
 why = "Hành càng nhỏ càng nhanh vàng và tan vào nước kho."
 photos = [
@@ -105,11 +136,19 @@ art = "phi-thom"
 start = 134
 end = 170
 brief = "Làm nóng 3 muỗng canh dầu. Cho hành tây và tỏi vào, phi lửa lớn tới khi vàng nhạt."
-body = [
-  "Làm nóng 3 muỗng canh dầu trong chảo sâu lòng.",
-  "Cho hành tây và tỏi vào.",
-  "Đảo đều trên lửa lớn tới khi hành vàng nhạt.",
+time = "3–5 phút"
+heat = "Lửa lớn"
+uses = [
+  "3 muỗng canh dầu ăn",
+  "Hành tây và tỏi băm",
 ]
+body = [
+  "Đặt nồi dày lên bếp, cho 3 muỗng canh dầu.",
+  "Cho hành tây và tỏi vào cùng lúc.",
+  "Đảo nhẹ nhưng liên tục trên lửa lớn.",
+  "Chưa quen thì để lửa vừa, lâu hơn một chút nhưng khó cháy.",
+]
+done = "Hành ngả vàng nhạt và thơm."
 why = "Hành tây phi vàng tạo màu nâu đẹp, thay cho nước màu."
 photos = [
   { file = "b3", alt = "Hành tây và tỏi đang phi trong chảo" },
@@ -121,11 +160,19 @@ art = "kho-ca"
 start = 170
 end = 198
 brief = "Hạ lửa vừa. Xếp cá vào, mặt da quay lên. Để tới khi hành chuyển vàng nâu."
-body = [
-  "Hạ xuống lửa vừa.",
-  "Xếp cá vào chảo, mặt da quay lên trên.",
-  "Để yên, thỉnh thoảng đảo hành quanh cá tới khi hành vàng nâu.",
+time = "1–2 phút"
+heat = "Lửa vừa"
+uses = [
+  "Cá đã ướp",
 ]
+body = [
+  "Hành vừa vàng thì hạ xuống lửa vừa.",
+  "Xếp cá vào, mặt da quay lên trên.",
+  "Đứng canh bếp. Lúc này hành sậm màu rất nhanh.",
+  "Đảo nhẹ phần hành quanh miếng cá.",
+]
+done = "Hành có màu vàng nâu như cánh gián nhạt."
+tip = "Chuẩn bị sẵn 200 ml nước bên cạnh để đổ vào đúng lúc."
 photos = [
   { file = "b4", alt = "Phi lê cá xếp trong chảo, da quay lên" },
 ]
@@ -136,11 +183,19 @@ art = "sot-soi"
 start = 198
 end = 237
 brief = "Đổ 200 ml nước. Thêm 2 muỗng canh nước mắm, 2 muỗng canh tương ớt ngọt và 5 trái ớt khô."
+time = "1 phút"
+heat = "Lửa vừa"
+uses = [
+  "200 ml nước",
+  "2 muỗng canh nước mắm",
+  "2 muỗng canh tương ớt ngọt",
+  "5 trái ớt khô",
+]
 body = [
-  "Đổ 200 ml nước quanh chảo.",
-  "Thêm 2 muỗng canh (30 g) nước mắm.",
-  "Thêm 2 muỗng canh (40 g) tương ớt ngọt.",
-  "Cho 5 trái ớt khô vào; không ăn cay thì bỏ ớt.",
+  "Hành vừa đúng màu thì đổ ngay 200 ml nước vào. Nồi rộng thì thêm chút nước cho cá ngập lưng chừng.",
+  "Thêm 2 muỗng canh nước mắm.",
+  "Thêm 2 muỗng canh tương ớt ngọt. Tỏi và giấm trong tương giúp bớt mùi tanh.",
+  "Thả 5 trái ớt khô vào. Không ăn cay thì bỏ ớt.",
 ]
 photos = [
   { file = "b5", alt = "Cho tương ớt ngọt vào chảo cá" },
@@ -152,12 +207,16 @@ title = "Kho tới khi sệt"
 art = "kho-ca"
 start = 237
 end = 258
-brief = "Kho lửa vừa tới khi nước sệt lại và bám vào cá. Thỉnh thoảng múc nước rưới lên mặt cá."
+brief = "Kho lửa vừa, không đậy nắp. Thỉnh thoảng múc nước rưới lên mặt cá, không lật cá."
+time = "Tới khi sệt"
+heat = "Lửa vừa"
 body = [
-  "Giữ lửa vừa cho nước sôi đều.",
-  "Thỉnh thoảng múc nước kho rưới lên mặt cá.",
-  "Nước sệt lại thì được. Định để hâm lại thì chừa nhiều nước hơn.",
+  "Giữ nước sôi đều, không đậy nắp.",
+  "Thỉnh thoảng múc nước kho rưới lên mặt cá. Không lật cá để khỏi nát.",
+  "Kho chậm tới khi nước cạn dần và đặc lại.",
+  "Thích ngọt hơn thì cho ½ muỗng canh mật ong vào lúc này.",
 ]
+done = "Nước kho sánh, bóng, bám vào mặt cá."
 photos = [
   { file = "b6", alt = "Nước kho đã sệt quanh cá" },
 ]
@@ -168,9 +227,13 @@ art = "bay-dia"
 start = 258
 end = 275
 brief = "Rắc ½ muỗng cà phê tiêu rồi tắt bếp. Ăn nóng với cơm trắng."
+time = "2 phút"
+uses = [
+  "½ muỗng cà phê tiêu",
+]
 body = [
-  "Rắc thêm ½ muỗng cà phê tiêu, tắt bếp.",
-  "Dọn ra ăn nóng với cơm trắng và rau luộc.",
+  "Rắc ½ muỗng cà phê tiêu, nhấc nồi khỏi bếp.",
+  "Dọn ngay với cơm trắng nóng và rau luộc.",
 ]
 photos = [
   { file = "b7", alt = "Gắp miếng cá kho bằng đũa" },
@@ -184,6 +247,22 @@ aliases = ["thịt viên kho", "xíu mại kho trứng cút", "thịt kho trứn
 group = "braise"
 tags = ["Thịt heo", "Trứng cút", "Kho", "Cơm nhà"]
 servings = 5
+work = 70
+wait = 150
+tools = [
+  "Máy xay thịt lưỡi kim loại (hoặc dao, thớt)",
+  "Xửng hấp",
+  "Nồi đáy dày",
+  "Cối giã",
+]
+tips = [
+  { title = "Chọn thịt", text = "Thịt vai heo vừa nạc vừa mỡ. Ba chỉ cũng được nhưng béo hơn. Mua thịt xay sẵn cho nhanh cũng được." },
+  { title = "Muốn viên thịt mềm", text = "Bỏ bước để ngăn đá và xay. Băm nhỏ thịt bằng dao rồi vo viên luôn." },
+  { title = "Nấu cho trẻ nhỏ", text = "Bỏ bột nổi, đổi ớt thành ớt ngọt không cay." },
+  { title = "Nước dừa", text = "Dừa tươi là ngon nhất, nước dừa hộp cũng được. Nếm trước: nước dừa ngọt nhiều thì bớt đường khi thắng." },
+  { title = "Ăn kèm", text = "Cơm trắng, xôi hoặc bánh mì." },
+  { title = "Lỗi hay gặp", text = "Thắng đường quá sậm thì nước kho đắng. Xay thịt mịn quá thì viên thịt bở như chả, mất độ dai." },
+]
 summary = "Thịt vai heo xay, hấp sơ rồi kho với nước dừa và trứng cút. Viên thịt dai, không khô, màu nâu đẹp tự nhiên."
 photo = "xong"
 photo_alt = "Tô thịt viên kho trứng cút màu nâu bóng"
@@ -250,11 +329,21 @@ art = "thai-bo"
 start = 40
 end = 110
 brief = "Thái 500 g thịt vai heo thành miếng nhỏ. Trộn với muối, đường, bột nêm, bột nổi và 1 muỗng canh nước."
-body = [
-  "Rửa thịt, lau khô, thái miếng nhỏ cho dễ xay.",
-  "Trộn với 3 g muối, 8 g đường, 4 g bột nêm, 1 g bột nổi và 15 g nước.",
-  "Cho vào túi, dàn mỏng ra.",
+time = "15 phút"
+uses = [
+  "500 g thịt vai heo",
+  "3 g muối, 8 g đường, 4 g bột nêm",
+  "1 g bột nổi (không bắt buộc)",
+  "1 muỗng canh nước",
 ]
+body = [
+  "Rửa thịt, thấm khô, cắt miếng nhỏ rồi băm sơ cho dễ xay.",
+  "Cho thịt vào túi thực phẩm để trộn cho gọn.",
+  "Thêm muối, đường, bột nêm, bột nổi và nước.",
+  "Bóp nhẹ bên ngoài túi cho gia vị thấm đều.",
+  "Dàn thịt thành lớp mỏng khoảng 1–2 cm.",
+]
+tip = "Bột nổi giúp thịt giữ nước. Không có thì bỏ qua."
 photos = [
   { file = "b1", alt = "Thái thịt vai heo thành miếng nhỏ" },
   { file = "b1b", alt = "Thịt ướp gia vị trong túi" },
@@ -266,10 +355,14 @@ art = "tu-lanh"
 start = 110
 end = 133
 brief = "Để thịt vào ngăn đá 90–120 phút cho thật lạnh, hơi cứng."
+time = "90–120 phút"
 body = [
-  "Dàn mỏng túi thịt cho mau lạnh.",
-  "Để ngăn đá 90–120 phút. Thịt hơi cứng nhưng chưa đông hẳn là được.",
+  "Đặt túi thịt nằm phẳng trong ngăn đá.",
+  "Để 90–120 phút.",
+  "Tranh thủ luộc trứng cút và giã nước mắm tỏi ớt.",
 ]
+done = "Thịt rất lạnh, hơi cứng nhưng còn uốn được."
+tip = "Đừng để đông cứng, vì máy sẽ khó xay."
 why = "Thịt lạnh khi xay sẽ dai và mịn, không bị bở."
 photos = []
 
@@ -278,12 +371,21 @@ title = "Luộc trứng cút"
 art = "luoc-trung"
 start = 135
 end = 196
-brief = "Luộc 12 trứng cút 5 phút. Ngâm nước lạnh rồi bóc vỏ."
-body = [
-  "Cho trứng vào nồi nước, luộc 5 phút.",
-  "Vớt ra ngâm nước lạnh.",
-  "Bóc vỏ, để riêng.",
+brief = "Cho 12 trứng cút vào nước lạnh rồi đun. Vừa sôi thì hạ lửa nhỏ, luộc 5 phút. Ngâm nước lạnh rồi bóc vỏ."
+time = "5 phút luộc"
+heat = "Lửa nhỏ"
+uses = [
+  "12 quả trứng cút",
 ]
+body = [
+  "Cho trứng vào nồi nước lạnh rồi mới bật bếp.",
+  "Nước vừa sôi thì hạ ngay lửa nhỏ, vì vỏ trứng cút rất mỏng.",
+  "Tính từ lúc đó, luộc 5 phút.",
+  "Vớt ra tô nước lạnh cho nguội.",
+  "Đập nhẹ cho vỏ rạn đều cả 12 quả, thả lại vào nước một lúc rồi bóc.",
+]
+done = "Trứng chín, bóc ra láng, không rỗ."
+tip = "Nước len vào dưới lớp vỏ rạn nên bóc rất dễ."
 why = "Ngâm nước lạnh thì vỏ dễ bóc."
 photos = [
   { file = "b2", alt = "Trứng cút đang luộc trong nồi" },
@@ -295,11 +397,19 @@ art = "gia-coi"
 start = 196
 end = 240
 brief = "Giã 2 tép tỏi, 1 trái ớt với 15 g đường. Thêm 18 g nước mắm và 8 g nước cốt chanh."
-body = [
-  "Giã nhuyễn tỏi, ớt với 15 g đường.",
-  "Thêm 1 muỗng canh nước mắm và ½ muỗng canh nước cốt chanh.",
-  "Khuấy cho tan đường, để riêng.",
+time = "5 phút"
+uses = [
+  "2 tép tỏi, 1 trái ớt đỏ",
+  "15 g đường (1 muỗng canh)",
+  "18 g nước mắm (1 muỗng canh)",
+  "½ muỗng canh nước cốt chanh",
 ]
+body = [
+  "Cho tỏi, ớt và đường vào cối.",
+  "Giã tới khi nhuyễn. Đường giúp tỏi ớt nát nhanh và không văng.",
+  "Thêm nước mắm và nước cốt chanh, khuấy tan.",
+]
+tip = "Chanh giúp thịt có màu đẹp, phần mỡ trong hơn khi kho."
 photos = [
   { file = "b3", alt = "Nước mắm tỏi ớt trong cối" },
 ]
@@ -309,12 +419,19 @@ title = "Xay thịt"
 art = "xay"
 start = 240
 end = 308
-brief = "Xay thịt lạnh khoảng 2 phút tới khi mịn và dẻo."
-body = [
-  "Cho thịt lạnh vào máy xay.",
-  "Xay khoảng 2 phút, dừng vài lần để vét thành cối.",
-  "Thịt mịn, dẻo và dính là được.",
+brief = "Xay thịt lạnh ở tốc độ thấp 30 giây. Gỡ tơi, xay tiếp 1–1,5 phút tới khi dính và dẻo."
+time = "Khoảng 2 phút"
+uses = [
+  "Thịt đã làm lạnh",
 ]
+body = [
+  "Cho thịt lạnh vào máy xay lưỡi kim loại.",
+  "Xay tốc độ thấp 30 giây.",
+  "Dừng máy, gỡ tơi thịt cho đều.",
+  "Xay tiếp 1–1,5 phút tùy máy, tổng cộng không quá 3 phút.",
+]
+done = "Thịt dính và dẻo, nhưng chưa mịn hẳn như giò sống."
+tip = "Thích viên thịt bớt dai thì xay ngắn hơn."
 photos = [
   { file = "b4", alt = "Thịt đã xay mịn trong máy" },
 ]
@@ -325,11 +442,20 @@ art = "vo-vien"
 start = 310
 end = 370
 brief = "Trộn thịt với 20 g vụn bánh mì, 12 g hành phi và 1 g tiêu. Vo thành khoảng 29 viên."
-body = [
-  "Cho 20 g vụn bánh mì, 12 g hành phi và 1 g tiêu vào thịt.",
-  "Trộn đều tay.",
-  "Thoa chút dầu lên tay, vo thành khoảng 29 viên bằng nhau.",
+time = "20 phút"
+uses = [
+  "12 g hành phi",
+  "20 g vụn bánh mì",
+  "½ muỗng cà phê tiêu",
 ]
+body = [
+  "Cho hành phi, vụn bánh mì và tiêu vào thịt.",
+  "Trộn thật đều tay. Thịt lạnh quá khó trộn thì để ngoài khoảng 30 phút.",
+  "Thoa chút dầu lên tay cho khỏi dính.",
+  "Vo thành khoảng 29 viên bằng nhau. Có thể múc bằng muỗng rồi vo tròn.",
+]
+done = "Viên thịt tròn, mặt láng, không nứt."
+tip = "Vụn bánh mì cũng giúp viên thịt ít co lại khi kho."
 why = "Vụn bánh mì giữ nước nên viên thịt không bị khô."
 photos = [
   { file = "b5", alt = "Trộn hành phi và vụn bánh mì vào thịt" },
@@ -341,11 +467,19 @@ title = "Hấp sơ"
 art = "hap"
 start = 370
 end = 410
-brief = "Nước sôi thì cho thịt viên vào hấp 10 phút."
-body = [
-  "Đun sôi nước trong xửng.",
-  "Xếp thịt viên vào, hấp 10 phút.",
+brief = "Xếp thịt viên vào xửng khi nước còn lạnh. Bật lửa lớn. Nước sôi thì hạ lửa vừa, hấp 10 phút."
+time = "10 phút từ lúc sôi"
+heat = "Lửa lớn, rồi vừa"
+uses = [
+  "Thịt viên",
 ]
+body = [
+  "Xếp thịt viên vào xửng khi nước còn lạnh.",
+  "Đậy nắp, bật lửa lớn, chờ nước sôi.",
+  "Nước sôi thì hạ lửa vừa, hấp 10 phút.",
+  "Lấy ra. Chưa kho ngay thì đậy kín cho thịt không khô và sậm màu.",
+]
+done = "Viên thịt săn, trắng đều, bẻ đôi không còn hồng."
 why = "Hấp trước thì viên thịt tròn, không vỡ khi kho."
 photos = [
   { file = "b6", alt = "Xửng tre hấp thịt viên" },
@@ -357,11 +491,21 @@ art = "phi-thom"
 start = 412
 end = 455
 brief = "Đun 30 g đường với 1 muỗng canh dầu tới khi vàng nâu. Cho 20 g hành tím vào đảo thơm."
-body = [
-  "Cho 2 muỗng canh đường và 1 muỗng canh dầu vào nồi.",
-  "Đun lửa vừa tới khi đường tan và có màu vàng nâu.",
-  "Cho hành tím thái lát vào, đảo nhanh cho thơm.",
+time = "3–5 phút"
+heat = "Lửa lớn, rồi nhỏ"
+uses = [
+  "2 muỗng canh đường cát",
+  "1 muỗng canh dầu ăn",
+  "20 g hành tím thái lát",
 ]
+body = [
+  "Cho đường và dầu vào nồi, bật lửa lớn.",
+  "Đường bắt đầu tan thì hạ lửa vừa hoặc nhỏ.",
+  "Đường ngả vàng nhạt thì đứng canh, không rời bếp.",
+  "Vừa có màu nâu cánh gián thì cho hành tím vào ngay, đảo nhanh.",
+]
+done = "Màu nâu đỏ trong, mùi thơm, không khét."
+tip = "Dùng đường cát trắng để dễ nhìn màu."
 why = "Đường cháy rất nhanh; vừa vàng nâu là phải cho hành vào ngay."
 photos = [
   { file = "b7", alt = "Hành tím đảo trong đường thắng" },
@@ -373,11 +517,20 @@ art = "kho-thit"
 start = 455
 end = 487
 brief = "Cho thịt viên vào đảo đều. Rưới nước mắm tỏi ớt, đảo tới khi thịt bóng màu."
-body = [
-  "Cho thịt viên vào nồi, đảo nhẹ cho áo đều màu.",
-  "Rưới hết chén nước mắm tỏi ớt.",
-  "Đảo tới khi gia vị bám đều.",
+time = "1–2 phút"
+heat = "Lửa vừa"
+uses = [
+  "Thịt viên đã hấp",
+  "Nước mắm tỏi ớt đã giã",
 ]
+body = [
+  "Hành thơm thì cho hết thịt viên vào.",
+  "Lắc và đảo nhẹ cho viên nào cũng áo đều màu.",
+  "Rưới hết chén nước mắm tỏi ớt.",
+  "Đảo thêm 30–45 giây.",
+]
+done = "Thịt bóng, thơm mùi tỏi ớt."
+tip = "Kênh kể đây là cách bà của chủ kênh hay kho thịt."
 photos = [
   { file = "b7b", alt = "Thịt viên áo đều nước màu" },
 ]
@@ -388,12 +541,22 @@ art = "kho-thit"
 start = 487
 end = 560
 brief = "Đổ 500 ml nước dừa, cho trứng cút và 3 muỗng canh nước mắm. Kho lửa nhỏ 45–60 phút tới khi nước sệt."
+time = "45–60 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "500 ml nước dừa",
+  "12 trứng cút",
+  "3 muỗng canh nước mắm",
+]
 body = [
   "Đổ 500 ml nước dừa vào nồi.",
   "Cho trứng cút đã bóc vỏ vào.",
-  "Nêm 3 muỗng canh nước mắm; ăn nhạt thì bắt đầu với 2 muỗng.",
-  "Kho lửa nhỏ 45–60 phút, thỉnh thoảng trở nhẹ, tới khi nước sệt và bóng.",
+  "Nêm 3 muỗng canh nước mắm. Ăn nhạt thì bắt đầu với 2 muỗng.",
+  "Chờ sôi, hạ lửa nhỏ, kho 45–60 phút. Trong video là 55 phút.",
+  "Thỉnh thoảng lắc nồi hoặc trở nhẹ cho thấm đều.",
+  "Thích nước sệt và đậm màu thì kho thêm một lúc.",
 ]
+done = "Nước nâu bóng, còn đủ để chan cơm, trứng ngả vàng."
 why = "Lửa nhỏ thì thịt thấm và trứng không bị cứng."
 photos = [
   { file = "b8", alt = "Trứng cút và thịt viên trong nồi nước dừa" },
@@ -408,6 +571,19 @@ aliases = ["sườn heo sốt dầu hào", "sườn rim dầu hào", "sườn x�
 group = "braise"
 tags = ["Sườn heo", "Cơm nhà", "Tận dụng sườn nấu nước lèo"]
 servings = 5
+work = 30
+wait = 15
+tools = [
+  "Chảo lớn",
+  "Chén pha sốt",
+  "Đũa để thử dầu",
+]
+tips = [
+  { title = "Chọn sườn", text = "Dùng sườn sụn, chọn loại nhiều thịt. Đây là cách dùng hết sườn sau khi nấu nước lèo." },
+  { title = "Thay thế", text = "Bột bắp đổi thành bột năng hoặc bột khoai tây. Thích ngọt hơn thì chọn loại nước tương ngọt." },
+  { title = "Làm trước", text = "Sườn luộc xong cất tủ lạnh, khi nào nấu mới lấy ra. Bước chiên và xào chỉ làm ngay trước bữa ăn." },
+  { title = "Lỗi hay gặp", text = "Chiên lâu thì thịt khô. Đảo sốt lâu thì lớp bột mềm. Đợi tỏi vàng mới đổ sốt thì tỏi bị đắng." },
+]
 summary = "Sườn đã luộc nấu nước lèo, áo bột chiên giòn rồi đảo với nước tương, dầu hào và tương ớt ngọt. Cách hay để dùng hết sườn sau khi nấu phở, bún."
 photo = "xong"
 photo_alt = "Sườn sốt dầu hào với hành tây, ớt và hành lá trong chảo"
@@ -466,11 +642,21 @@ art = "noi-soi"
 start = 28
 end = 83
 brief = "Dùng 1 kg sườn đã nấu nước lèo. Chưa có thì luộc sườn với hành tây và rễ ngò trong 2 lít nước tới khi mềm."
-body = [
-  "Có sườn nấu nước lèo còn dư thì dùng luôn.",
-  "Nếu chưa có: cho sườn vào 2 lít nước với hành tây và 5–6 rễ ngò, nấu tới khi mềm.",
-  "Vớt sườn ra; nước để dành nấu canh hoặc bún.",
+time = "Tới khi mềm"
+heat = "Lửa nhỏ"
+uses = [
+  "1 kg sườn sụn",
+  "2 lít nước",
+  "Hành tây, 5–6 rễ ngò",
 ]
+body = [
+  "Có sẵn sườn nấu nước lèo thì dùng luôn, bỏ qua bước này.",
+  "Chưa có thì cắt sườn miếng nhỏ, cho vào nồi với 2 lít nước.",
+  "Thêm hành tây và 5–6 rễ ngò cho nước thơm. Nấu tới khi sườn mềm.",
+  "Nấu chung với khô mực hoặc tôm khô thì dùng 2,5 lít nước.",
+  "Vớt sườn ra. Nước để dành nấu canh, bún hoặc cất ngăn đá.",
+]
+done = "Thịt sườn mềm nhưng chưa rời khỏi sụn."
 photos = [
   { file = "b1", alt = "Sườn luộc với hành tây và rễ ngò" },
 ]
@@ -481,11 +667,16 @@ art = "uop"
 start = 83
 end = 105
 brief = "Để sườn nguội. Trộn với 1 muỗng cà phê bột nêm, để 15 phút."
-body = [
-  "Cắt sườn thành miếng vừa ăn, để nguội.",
-  "Trộn đều với 1 muỗng cà phê bột nêm gà.",
-  "Để 15 phút.",
+time = "Ướp 15 phút"
+uses = [
+  "1 muỗng cà phê bột nêm gà",
 ]
+body = [
+  "Để sườn nguội hẳn, hoặc cất tủ lạnh.",
+  "Cho sườn vào tô lớn, rắc bột nêm.",
+  "Trộn đều, để 15 phút.",
+]
+done = "Mặt sườn khô ráo."
 photos = [
   { file = "b2", alt = "Sườn đã luộc cắt miếng nhỏ" },
 ]
@@ -496,9 +687,16 @@ art = "nuoc-tron"
 start = 105
 end = 152
 brief = "Khuấy đều 2 muỗng canh nước tương, 1 muỗng canh dầu hào và 3 muỗng canh tương ớt ngọt."
+time = "3 phút"
+uses = [
+  "2 muỗng canh nước tương (30 ml)",
+  "1 muỗng canh dầu hào (15 ml)",
+  "3 muỗng canh tương ớt ngọt (45 ml)",
+]
 body = [
-  "Cho 2 muỗng canh nước tương, 1 muỗng canh dầu hào và 3 muỗng canh tương ớt ngọt vào chén.",
-  "Khuấy đều, nếm thử cho vừa miệng.",
+  "Cho nước tương, dầu hào và tương ớt ngọt vào chén.",
+  "Khuấy đều.",
+  "Nếm thử, chỉnh ngọt mặn ngay lúc này.",
 ]
 why = "Pha sẵn thì khi xào không phải nêm vội."
 photos = [
@@ -511,10 +709,16 @@ art = "cat-rau"
 start = 152
 end = 178
 brief = "Cắt xéo 2 trái ớt dày 3–4 mm. Cắt hành tây thành múi. Băm nhỏ 2 tép tỏi."
+time = "5 phút"
+uses = [
+  "2 trái ớt sừng (50 g)",
+  "1 củ hành tây (150 g)",
+  "2 tép tỏi",
+]
 body = [
-  "Cắt xéo 2 trái ớt, dày 3–4 mm.",
-  "Cắt 1 củ hành tây thành múi.",
-  "Băm nhỏ 2 tép tỏi.",
+  "Ớt cắt xéo thành lát dày 3–4 mm.",
+  "Hành tây cắt múi như múi cam, tách rời các lớp.",
+  "Tỏi băm nhỏ.",
 ]
 photos = [
   { file = "b4", alt = "Cắt ớt đỏ trên thớt" },
@@ -526,11 +730,16 @@ art = "uop"
 start = 178
 end = 198
 brief = "Rắc 2 muỗng canh bột bắp lên sườn, trộn đều rồi chiên ngay."
-body = [
-  "Rắc 2 muỗng canh bột bắp lên sườn.",
-  "Trộn nhanh cho bột bám đều.",
-  "Chiên ngay, đừng để lâu.",
+time = "1 phút"
+uses = [
+  "2 muỗng canh bột bắp",
 ]
+body = [
+  "Đặt chảo dầu lên bếp trước, rồi mới áo bột.",
+  "Rắc bột bắp lên sườn.",
+  "Xóc tô cho bột bám đều các mặt.",
+]
+done = "Miếng sườn phủ một lớp bột mỏng, khô."
 why = "Để lâu thì bột hút ẩm, chiên không giòn."
 photos = [
   { file = "b5", alt = "Rắc bột bắp lên sườn" },
@@ -542,11 +751,18 @@ art = "chien-thit"
 start = 198
 end = 235
 brief = "Làm nóng 50 ml dầu. Cho sườn vào chiên lửa lớn 45–60 giây tới khi vàng. Vớt ra, đổ bỏ dầu."
-body = [
-  "Làm thật nóng 50 ml dầu.",
-  "Cho sườn vào, chiên lửa lớn 45–60 giây, đảo đều.",
-  "Mặt ngoài vàng thì vớt ra, đổ bỏ phần dầu cũ.",
+time = "45–60 giây"
+heat = "Lửa lớn"
+uses = [
+  "50 ml dầu ăn",
 ]
+body = [
+  "Làm nóng 50 ml dầu. Nhúng đầu đũa vào, thấy sủi bọt nhẹ quanh đũa là được.",
+  "Cho sườn vào, để lửa lớn.",
+  "Chiên nhanh 45–60 giây, đảo cho vàng đều.",
+  "Vớt ra để ráo dầu. Đổ bỏ phần dầu này.",
+]
+done = "Mặt ngoài vàng nhạt và thơm."
 why = "Sườn đã chín nên chỉ cần chiên nhanh cho giòn mặt ngoài."
 photos = [
   { file = "b6", alt = "Chiên sườn trong chảo" },
@@ -558,11 +774,19 @@ art = "sot-soi"
 start = 235
 end = 268
 brief = "Cho 2 muỗng canh dầu mới và tỏi vào chảo. Tỏi vừa thơm thì đổ nước sốt, nấu sôi."
-body = [
-  "Cho 2 muỗng canh dầu mới vào chảo cùng tỏi băm.",
-  "Tỏi vừa sôi lăn tăn và thơm thì đổ chén sốt vào.",
-  "Nấu cho sốt sôi lên.",
+time = "1–2 phút"
+heat = "Lửa vừa"
+uses = [
+  "2 muỗng canh dầu mới",
+  "Tỏi băm",
+  "Chén sốt đã pha",
 ]
+body = [
+  "Cho 2 muỗng canh dầu mới và tỏi vào chảo rồi mới bật bếp.",
+  "Tỏi vừa sôi lăn tăn và thơm thì đổ sốt vào ngay, đừng đợi vàng.",
+  "Khuấy đều tới khi sốt sôi.",
+]
+done = "Sốt sôi, bóng và hơi sánh."
 photos = [
   { file = "b7", alt = "Nước sốt đang sôi trong chảo" },
 ]
@@ -573,9 +797,15 @@ art = "xao-rau"
 start = 268
 end = 284
 brief = "Cho hành tây vào đảo 45–60 giây. Thích giòn thì chỉ 20 giây."
+time = "20–60 giây"
+heat = "Lửa vừa"
+uses = [
+  "Hành tây",
+]
 body = [
-  "Cho hành tây vào chảo sốt.",
-  "Đảo 45–60 giây cho hành ngấm sốt; thích giòn thì 20 giây.",
+  "Cho hành tây vào chảo sốt, đảo đều.",
+  "Thích hành mềm thì đảo 45–60 giây.",
+  "Thích hành giòn thì chỉ 20 giây.",
 ]
 photos = [
   { file = "b7b", alt = "Hành tây đảo trong nước sốt" },
@@ -587,11 +817,20 @@ art = "chien-thit"
 start = 284
 end = 322
 brief = "Cho sườn vào đảo 30–45 giây cho áo đều sốt. Thêm ớt, đảo 10 giây. Rắc tiêu, hành lá, ăn nóng."
-body = [
-  "Cho sườn chiên vào, đảo 30–45 giây.",
-  "Thêm ớt, đảo 10 giây rồi tắt bếp.",
-  "Rắc tiêu và hành lá, ăn ngay khi còn nóng.",
+time = "Dưới 1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Sườn đã chiên",
+  "Ớt",
+  "Tiêu, hành lá",
 ]
+body = [
+  "Cho sườn vào, đảo nhanh 30–45 giây cho sốt bám đều.",
+  "Thêm ớt, đảo 10 giây rồi nhấc chảo khỏi bếp.",
+  "Trút ra đĩa, rắc tiêu và hành lá.",
+  "Ăn ngay với cơm nóng.",
+]
+done = "Miếng sườn bóng, sốt bám hết vào sườn, gần như không đọng trong chảo."
 why = "Đảo lâu thì lớp bột bị mềm."
 photos = [
   { file = "b8", alt = "Đảo sườn với nước sốt" },
