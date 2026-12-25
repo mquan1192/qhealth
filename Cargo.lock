@@ -912,6 +912,7 @@ dependencies = [
  "askama",
  "axum",
  "getrandom",
+ "png",
  "qhealth-content",
  "qhealth-vault",
  "resvg",

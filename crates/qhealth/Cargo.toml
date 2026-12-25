@@ -22,6 +22,7 @@ sha2.workspace = true
 getrandom.workspace = true
 resvg.workspace = true
 skrifa.workspace = true
+png.workspace = true
 
 [build-dependencies]
 sha2.workspace = true

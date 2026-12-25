@@ -149,6 +149,7 @@ fn site() -> Router<Shared> {
         .route("/nau-an", get(recipes::list))
         .route("/nau-an/{slug}", get(recipes::show))
         .route("/nau-an/{slug}/cong-thuc.png", get(recipes::picture))
+        .route("/nau-an/{slug}/xem-truoc.png", get(recipes::preview))
         .route("/benh", get(pages::conditions))
         .route("/muc", get(pages::sections))
         .route("/theo-tuoi", get(pages::stages))

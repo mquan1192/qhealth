@@ -38,6 +38,7 @@ sha2 = "0.11.3"
 # measures the text.
 resvg = { version = "0.51.0", default-features = false, features = ["text"] }
 skrifa = "0.50.0"
+png = "0.18.1"
 # Vault cryptography (RustCrypto, MIT OR Apache-2.0).
 argon2 = { version = "0.6.0", default-features = false, features = ["alloc"] }
 chacha20poly1305 = { version = "0.11.0", default-features = false, features = ["alloc"] }

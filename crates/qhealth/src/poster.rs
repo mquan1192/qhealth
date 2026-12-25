@@ -1,12 +1,14 @@
 //! The downloadable picture of a recipe: the whole recipe, from the
-//! ingredients to the plate, on one long PNG. The layout is written as SVG
-//! here and turned into pixels by resvg, with the fonts of `fonts/`.
+//! ingredients to the plate, on one PNG in the shape of a phone's screen. The
+//! layout is written as SVG here and turned into pixels by resvg, with the
+//! fonts of `fonts/`; [`png`] keeps the file and the memory small.
 //!
 //! SVG does not wrap text, so [`Type::wrap`] measures it with the same fonts.
 
+use std::collections::HashMap;
 use std::fmt::Write as _;
 
-use qhealth_content::{Library, Recipe};
+use qhealth_content::{Library, Recipe, RecipeStep};
 use resvg::usvg::{Font, FontData, FontKey, FontResolver};
 use resvg::{tiny_skia, usvg};
 use skrifa::instance::{LocationRef, Size};
@@ -17,9 +19,16 @@ use crate::recipes::{Facts, amount_text, art, clock};
 const REGULAR: &[u8] = include_bytes!("../fonts/BeVietnamPro-Regular.ttf");
 const BOLD: &[u8] = include_bytes!("../fonts/BeVietnamPro-Bold.ttf");
 
-/// Width of the drawing in its own units, and pixels per unit.
-const W: f32 = 1080.0;
-const SCALE: f32 = 1.25;
+/// Height by width of a phone's screen (19.5 : 9). [`layout`] finds the
+/// narrowest width, in steps of 20 units, that gives this shape.
+const SHAPE: f32 = 19.5 / 9.0;
+const WIDTHS: std::ops::RangeInclusive<u16> = 65..=100;
+/// Pixels per unit. Body text of 27 units is then 54 pixels high, as much as
+/// text of 18 points on a phone with three pixels per point: whoever zooms in
+/// until it reads like a page still sees one pixel for one pixel.
+pub const FULL: f32 = 2.0;
+/// For the preview on the page.
+pub const SMALL: f32 = 0.5;
 const EDGE: f32 = 56.0;
 
 const PAPER: &str = "#f6f4ee";
@@ -202,41 +211,62 @@ impl Sheet<'_> {
     }
 }
 
-/// The whole picture as SVG, with its height.
-fn svg(lib: &Library, r: &Recipe, host: &str) -> Result<(String, f32), String> {
+/// The whole picture as SVG, with its width and height.
+fn layout(lib: &Library, r: &Recipe, host: &str) -> Result<(String, f32, f32), String> {
+    let mut last = None;
+    for w in WIDTHS.map(|w| f32::from(w) * 20.0) {
+        let (body, h) = sheet(lib, r, host, w)?;
+        let fits = h <= w * SHAPE;
+        last = Some((body, w, h));
+        if fits {
+            break;
+        }
+    }
+    let (body, w, h) = last.ok_or("poster: no width")?;
+    // What is left goes above and below, in the colours of head and foot.
+    let full = h.max(w * SHAPE).round();
+    let top = ((full - h) / 2.0).round();
+    let doc = format!(
+        r#"<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{full}" viewBox="0 0 {w} {full}" font-family="Be Vietnam Pro"><rect width="{w}" height="{full}" fill="{GREEN}"/><g transform="translate(0 {top})"><rect width="{w}" height="{h}" fill="{PAPER}"/>{body}</g></svg>"#
+    );
+    Ok((doc, w, full))
+}
+
+/// Everything on a sheet `w` wide, with its height.
+fn sheet(lib: &Library, r: &Recipe, host: &str, w: f32) -> Result<(String, f32), String> {
     let lang = lib.lang;
     let facts = Facts::of(lib, r);
     let mut s = Sheet {
         ty: Type::load()?,
         svg: String::new(),
     };
-    let body = W - 2.0 * EDGE;
+    let body = w - 2.0 * EDGE;
+    let half = (body - GAP) / 2.0;
 
     // Title, with the finished dish.
-    let title = style(62.0, true, "#ffffff");
-    let lead = style(28.0, false, "#dcefe8");
-    let left = 560.0;
-    let head = 60.0
-        + s.height(left, &r.name, title, 1.2)
-        + 18.0
+    let title = style(76.0, true, "#ffffff");
+    let lead = style(31.0, false, "#dcefe8");
+    let pic = 480.0;
+    let left = body - pic - 48.0;
+    let text = s.height(left, &r.name, title, 1.2)
+        + 16.0
         + s.height(left, &r.summary, lead, 1.5)
-        + 26.0
-        + 76.0
-        + 48.0;
-    let head = head.max(390.0);
-    s.rect(0.0, 0.0, W, head, 0.0, GREEN);
-    let mut y = s.block(EDGE, 60.0, left, &r.name, title, 1.2) + 18.0;
-    y = s.block(EDGE, y, left, &r.summary, lead, 1.5) + 26.0;
+        + 24.0
+        + 80.0;
+    let head = (text + 104.0).max(pic / 1.5 + 88.0);
+    s.rect(0.0, 0.0, w, head, 0.0, GREEN);
+    let mut y = s.block(EDGE, (head - text) / 2.0, left, &r.name, title, 1.2) + 16.0;
+    y = s.block(EDGE, y, left, &r.summary, lead, 1.5) + 24.0;
     let credit = lib.f("Theo kênh YouTube {0}", &[&r.video.channel]);
-    s.line(EDGE, y + 28.0, &credit, style(28.0, true, "#ffffff"));
+    s.line(EDGE, y + 30.0, &credit, style(31.0, true, "#ffffff"));
     let address = format!("youtube.com/{}", r.video.handle);
-    s.line(EDGE, y + 66.0, &address, style(26.0, false, "#dcefe8"));
+    s.line(EDGE, y + 72.0, &address, style(28.0, false, "#dcefe8"));
     if let Some(last) = r.steps.last() {
-        s.art(W - EDGE - 372.0, (head - 248.0) / 2.0, 372.0, &last.art);
+        s.art(w - EDGE - pic, (head - pic / 1.5) / 2.0, pic, &last.art);
     }
 
     // One portion in numbers.
-    let mut y = head + 36.0;
+    let mut y = head + 32.0;
     let cells = [
         (
             lib.f("{0} phần", &[&r.servings.to_string()]),
@@ -246,142 +276,245 @@ fn svg(lib: &Library, r: &Recipe, host: &str) -> Result<(String, f32), String> {
         (format!("{} g", facts.protein), "Đạm mỗi phần"),
         (format!("{} g", facts.salt), "Muối mỗi phần"),
     ];
-    let cell = (body - 3.0 * 18.0) / 4.0;
+    let cell = (body - 3.0 * GAP) / 4.0;
     for (i, (value, label)) in cells.iter().enumerate() {
-        let x = EDGE + i as f32 * (cell + 18.0);
+        let x = EDGE + i as f32 * (cell + GAP);
         s.rect(x, y, cell, 116.0, 18.0, "#ffffff");
         let mid = x + cell / 2.0;
-        s.centre(mid, y + 54.0, value, style(36.0, true, INK));
-        s.centre(mid, y + 92.0, lib.t(label), style(23.0, false, MUTED));
+        s.centre(mid, y + 54.0, value, style(38.0, true, INK));
+        s.centre(mid, y + 94.0, lib.t(label), style(25.0, false, MUTED));
     }
-    y += 116.0 + 48.0;
+    y += 116.0 + 40.0;
 
-    // Ingredients, two parts per row.
-    s.line(EDGE, y + 30.0, lib.t("Nguyên liệu"), style(40.0, true, INK));
+    // Ingredients: each part goes to the shorter of two columns.
+    s.line(EDGE, y + 32.0, lib.t("Nguyên liệu"), style(42.0, true, INK));
     y += 58.0;
-    // The second column is wider: the longest names and amounts are there.
-    let cols = [440.0, body - 24.0 - 440.0];
-    let name = style(26.0, false, INK);
-    for pair in r.parts.chunks(2) {
-        let rows = pair.iter().map(|p| p.items.len()).max().unwrap_or(0);
-        let h = 78.0 + rows as f32 * 44.0 + 12.0;
-        for (i, part) in pair.iter().enumerate() {
-            let col = cols[i];
-            let x = EDGE + i as f32 * (cols[0] + 24.0);
-            s.rect(x, y, col, h, 18.0, "#ffffff");
-            s.line(x + 26.0, y + 50.0, &part.title, style(28.0, true, FOOD));
-            for (k, item) in part.items.iter().enumerate() {
-                let base = y + 78.0 + k as f32 * 44.0 + 30.0;
-                s.line(x + 26.0, base, &item.name, name);
-                let amount = amount_text(lang, item, 1.0);
-                s.right(x + col - 26.0, base, &amount, style(23.0, true, INK));
-            }
+    let mut ends = [y, y];
+    let name = style(27.0, false, INK);
+    for part in &r.parts {
+        let col = usize::from(ends[1] < ends[0]);
+        let (x, y) = (EDGE + col as f32 * (half + GAP), ends[col]);
+        let h = 72.0 + part.items.len() as f32 * 44.0 + 14.0;
+        s.rect(x, y, half, h, 18.0, "#ffffff");
+        s.line(x + 28.0, y + 48.0, &part.title, style(29.0, true, FOOD));
+        for (k, item) in part.items.iter().enumerate() {
+            let base = y + 72.0 + k as f32 * 44.0 + 30.0;
+            s.line(x + 28.0, base, &item.name, name);
+            let amount = amount_text(lang, item, 1.0);
+            s.right(x + half - 28.0, base, &amount, style(26.0, true, INK));
         }
-        y += h + 24.0;
+        ends[col] = y + h + GAP;
     }
+    y = ends[0].max(ends[1]);
 
     if !r.warning.is_empty() {
-        let st = style(25.0, false, "#6f3a00");
-        let h = s.height(body - 60.0, &r.warning, st, 1.5) + 48.0 + 40.0;
+        let st = style(27.0, false, "#6f3a00");
+        let h = s.height(body - 64.0, &r.warning, st, 1.5) + 64.0 + 24.0;
         s.rect(EDGE, y, body, h, 18.0, "#fff3df");
         s.rect(EDGE, y, 8.0, h, 4.0, "#f1c27d");
-        let title = style(28.0, true, "#6f3a00");
-        s.line(EDGE + 32.0, y + 50.0, lib.t("Lưu ý an toàn"), title);
-        s.block(EDGE + 32.0, y + 64.0, body - 60.0, &r.warning, st, 1.5);
-        y += h + 24.0;
+        let title = style(29.0, true, "#6f3a00");
+        s.line(EDGE + 32.0, y + 48.0, lib.t("Lưu ý an toàn"), title);
+        s.block(EDGE + 32.0, y + 64.0, body - 64.0, &r.warning, st, 1.5);
+        y += h + GAP;
     }
 
-    // The steps, drawing on the left.
-    y += 24.0;
-    s.line(EDGE, y + 30.0, lib.t("Cách làm"), style(40.0, true, INK));
-    y += 62.0;
-    let pic = 330.0;
-    let text_x = EDGE + 24.0 + pic + 30.0;
-    let text_w = W - EDGE - 28.0 - text_x;
-    let head_st = style(31.0, true, INK);
-    let brief = style(26.0, false, INK);
-    for (i, step) in r.steps.iter().enumerate() {
-        let title_h = s.height(text_w - 62.0, &step.title, head_st, 1.3).max(48.0);
-        let h = title_h + 12.0 + s.height(text_w, &step.brief, brief, 1.5);
-        let art_h = pic * 160.0 / 240.0;
-        let card = h.max(art_h) + 48.0;
-        s.rect(EDGE, y, body, card, 20.0, "#ffffff");
-        s.art(EDGE + 24.0, y + (card - art_h) / 2.0, pic, &step.art);
-        let top = y + (card - h) / 2.0;
-        let _ = write!(
-            s.svg,
-            r#"<circle cx="{}" cy="{}" r="24" fill="{GREEN}"/>"#,
-            text_x + 24.0,
-            top + 24.0
-        );
-        let number = style(28.0, true, "#ffffff");
-        s.centre(text_x + 24.0, top + 34.0, &(i + 1).to_string(), number);
-        let one = (48.0 - 31.0 * 1.3) / 2.0;
-        s.block(
-            text_x + 62.0,
-            top + one,
-            text_w - 62.0,
-            &step.title,
-            head_st,
-            1.3,
-        );
-        s.block(
-            text_x,
-            top + title_h + 12.0,
-            text_w,
-            &step.brief,
-            brief,
-            1.5,
-        );
-        y += card + 20.0;
+    // The steps, two per row, read left to right.
+    y += 16.0;
+    s.line(EDGE, y + 32.0, lib.t("Cách làm"), style(42.0, true, INK));
+    y += 58.0;
+    for (i, pair) in r.steps.chunks(2).enumerate() {
+        let h = pair
+            .iter()
+            .map(|step| step_card(&s, half, step))
+            .fold(0.0, f32::max);
+        for (k, step) in pair.iter().enumerate() {
+            let x = EDGE + k as f32 * (half + GAP);
+            s.step(x, y, half, h, i * 2 + k + 1, step);
+        }
+        y += h + GAP;
     }
 
     // Where it comes from.
-    y += 24.0;
-    let small = style(23.0, false, "#dcefe8");
-    let note = lib.t(
-        "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth.",
-    );
-    let foot = 40.0 + 44.0 + 40.0 + 40.0 + 14.0 + s.height(body, note, small, 1.5) + 50.0 + 24.0;
-    s.rect(0.0, y, W, foot, 0.0, GREEN);
-    y += 40.0;
-    s.line(EDGE, y + 32.0, &credit, style(32.0, true, "#ffffff"));
-    y += 44.0;
-    let white = style(26.0, false, "#ffffff");
-    s.line(EDGE, y + 30.0, &lib.f("Kênh: {0}", &[&address]), white);
-    y += 40.0;
+    y += 12.0;
+    s.rect(0.0, y, w, 1000.0, 0.0, GREEN);
+    let white = style(27.0, false, "#ffffff");
+    let top = y + 32.0;
+    s.line(EDGE, top + 32.0, &credit, style(33.0, true, "#ffffff"));
+    s.line(EDGE, top + 76.0, &lib.f("Kênh: {0}", &[&address]), white);
     let clip = format!("youtu.be/{}", r.video.id);
     let last = r.steps.last().map_or(0, |s| s.end);
     let watch = lib.f("Xem video {0} phút: {1}", &[&clock(last), &clip]);
-    s.line(EDGE, y + 30.0, &watch, white);
-    y += 54.0;
-    y = s.block(EDGE, y, body, note, small, 1.5);
+    s.line(EDGE, top + 116.0, &watch, white);
     let page = format!("{host}{}/nau-an/{}", lang.base(), r.slug);
-    s.line(EDGE, y + 32.0, &page, style(23.0, true, "#ffffff"));
-    y += 50.0 + 24.0;
-
-    let doc = format!(
-        r#"<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBox="0 0 {W} {y}" font-family="Be Vietnam Pro"><rect width="{W}" height="{y}" fill="{PAPER}"/>{}</svg>"#,
-        s.svg
+    s.line(EDGE, top + 156.0, &page, white);
+    let note = lib.t(
+        "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth.",
     );
-    Ok((doc, y))
+    let small = style(24.0, false, "#dcefe8");
+    let note_x = EDGE + half + GAP;
+    let end = s.block(note_x, top + 4.0, half, note, small, 1.5);
+    Ok((s.svg, (top + 156.0).max(end) + 40.0))
 }
 
-/// Renders the picture. Takes about 70 MB for a moment:
-/// call it from a blocking thread, one at a time.
-pub fn png(lib: &Library, r: &Recipe, host: &str) -> Result<Vec<u8>, String> {
-    let (doc, height) = svg(lib, r, host)?;
+/// Space between cards, the drawing of a step, and the space inside a card.
+const GAP: f32 = 22.0;
+const ART: f32 = 276.0;
+const PAD: f32 = 24.0;
+const STEP: Style = style(33.0, true, INK);
+const BRIEF: Style = style(27.0, false, INK);
+
+/// Height of the card of a step: the drawing with the title beside it, and
+/// the text below.
+fn step_card(s: &Sheet, w: f32, step: &RecipeStep) -> f32 {
+    PAD + ART / 1.5 + 14.0 + s.height(w - 2.0 * PAD, &step.brief, BRIEF, 1.5) + PAD - 4.0
+}
+
+impl Sheet<'_> {
+    fn step(&mut self, x: f32, y: f32, w: f32, h: f32, number: usize, step: &RecipeStep) {
+        self.rect(x, y, w, h, 20.0, "#ffffff");
+        self.art(x + PAD, y + PAD, ART, &step.art);
+        let tx = x + PAD + ART + 26.0;
+        let tw = x + w - PAD - tx;
+        let title = self.height(tw, &step.title, STEP, 1.3);
+        let top = y + PAD + (ART / 1.5 - 56.0 - 14.0 - title) / 2.0;
+        let _ = write!(
+            self.svg,
+            r#"<circle cx="{}" cy="{}" r="28" fill="{GREEN}"/>"#,
+            tx + 28.0,
+            top + 28.0
+        );
+        let white = style(32.0, true, "#ffffff");
+        self.centre(tx + 28.0, top + 39.5, &number.to_string(), white);
+        self.block(tx, top + 70.0, tw, &step.title, STEP, 1.3);
+        let below = y + PAD + ART / 1.5 + 14.0;
+        self.block(x + PAD, below, w - 2.0 * PAD, &step.brief, BRIEF, 1.5);
+    }
+}
+
+/// Renders the picture. Call it from a blocking thread, one at a time.
+///
+/// The drawing has flat colours, so 256 of them are enough: one byte per
+/// pixel instead of four, and a much smaller file for a difference nobody
+/// sees. They are picked from a small rendering first. The large one is drawn
+/// in bands, so that it never is in memory as a whole.
+pub fn png(lib: &Library, r: &Recipe, host: &str, scale: f32) -> Result<Vec<u8>, String> {
+    let (doc, w, h) = layout(lib, r, host)?;
     let fonts = usvg::Resolvers {
         font: &Fonts,
         ..usvg::Resolvers::default()
     };
     let tree = usvg::Tree::from_str(&doc, &usvg::Options::default(), &fonts)
         .map_err(|e| format!("poster: {e}"))?;
-    let mut map = tiny_skia::Pixmap::new((W * SCALE) as u32, (height * SCALE).ceil() as u32)
-        .ok_or("poster: too large")?;
-    let zoom = tiny_skia::Transform::from_scale(SCALE, SCALE);
-    resvg::render(&tree, zoom, &mut map.as_mut());
-    map.encode_png().map_err(|e| format!("poster: {e}"))
+    let mut palette = Palette::of(&bands(&tree, w, h, SMALL)?.collect::<Vec<_>>());
+
+    let failed = |e: png::EncodingError| format!("poster: {e}");
+    let (width, height) = ((w * scale) as u32, (h * scale) as u32);
+    let mut out = Vec::new();
+    let mut encoder = png::Encoder::new(&mut out, width, height);
+    encoder.set_color(png::ColorType::Indexed);
+    encoder.set_palette(palette.colours.concat());
+    encoder.set_compression(png::Compression::High);
+    encoder.set_filter(png::Filter::NoFilter);
+    let mut writer = encoder.write_header().map_err(failed)?;
+    let mut stream = writer.stream_writer().map_err(failed)?;
+    for band in bands(&tree, w, h, scale)? {
+        let row: Vec<u8> = band
+            .pixels()
+            .iter()
+            .map(|p| palette.index(rgb(*p)))
+            .collect();
+        std::io::Write::write_all(&mut stream, &row).map_err(|e| format!("poster: {e}"))?;
+    }
+    stream.finish().map_err(failed)?;
+    writer.finish().map_err(failed)?;
+    Ok(out)
+}
+
+/// Rows drawn at a time.
+const BAND: u32 = 512;
+
+/// The drawing from top to bottom, in pieces.
+fn bands(
+    tree: &usvg::Tree,
+    w: f32,
+    h: f32,
+    scale: f32,
+) -> Result<impl Iterator<Item = tiny_skia::Pixmap>, String> {
+    let (width, height) = ((w * scale) as u32, (h * scale) as u32);
+    if width == 0 || height == 0 {
+        return Err("poster: empty".into());
+    }
+    Ok((0..height).step_by(BAND as usize).filter_map(move |top| {
+        let mut map = tiny_skia::Pixmap::new(width, BAND.min(height - top))?;
+        let at = tiny_skia::Transform::from_scale(scale, scale).post_translate(0.0, -(top as f32));
+        resvg::render(tree, at, &mut map.as_mut());
+        Some(map)
+    }))
+}
+
+type Rgb = [u8; 3];
+
+/// The sheet is opaque, so the colours are as they are stored.
+fn rgb(p: tiny_skia::PremultipliedColorU8) -> Rgb {
+    [p.red(), p.green(), p.blue()]
+}
+
+fn distance(a: Rgb, b: Rgb) -> u32 {
+    a.iter()
+        .zip(b)
+        .map(|(&a, b)| u32::from(a.abs_diff(b)).pow(2))
+        .sum()
+}
+
+struct Palette {
+    colours: Vec<Rgb>,
+    known: HashMap<Rgb, u8>,
+}
+
+impl Palette {
+    /// The colour of the most pixels first; then, again and again, the one
+    /// that is worst served by those there are, by its number of pixels.
+    fn of(maps: &[tiny_skia::Pixmap]) -> Self {
+        let mut count = HashMap::<Rgb, u32>::new();
+        for p in maps.iter().flat_map(|m| m.pixels()) {
+            *count.entry(rgb(*p)).or_default() += 1;
+        }
+        // Sorted, so that the same recipe always gives the same file.
+        let mut left: Vec<(Rgb, f64, u32)> = count
+            .into_iter()
+            .map(|(c, n)| (c, f64::from(n).sqrt(), u32::MAX))
+            .collect();
+        left.sort_by(|a, b| b.1.total_cmp(&a.1).then(a.0.cmp(&b.0)));
+        let mut colours = Vec::new();
+        let mut next = left.first().map(|x| x.0);
+        while let Some(c) = next.filter(|_| colours.len() < 256) {
+            colours.push(c);
+            let mut worst = 0.0;
+            next = None;
+            for (other, weight, d) in &mut left {
+                *d = distance(c, *other).min(*d);
+                let cost = f64::from(*d) * *weight;
+                if cost > worst {
+                    worst = cost;
+                    next = Some(*other);
+                }
+            }
+        }
+        Self {
+            colours,
+            known: HashMap::new(),
+        }
+    }
+
+    /// The nearest colour of the palette.
+    fn index(&mut self, c: Rgb) -> u8 {
+        *self.known.entry(c).or_insert_with(|| {
+            let nearest = (0u8..=255)
+                .zip(&self.colours)
+                .min_by_key(|(_, p)| distance(c, **p));
+            nearest.map_or(0, |(i, _)| i)
+        })
+    }
 }
 
 #[cfg(test)]
@@ -410,13 +543,38 @@ mod tests {
         assert_eq!(pieces("thêm ½ muỗng"), ["thêm ", "½ muỗng"]);
     }
 
+    /// The colours stand for what was drawn: none is off by much.
+    #[test]
+    fn few_colours_look_like_all_of_them() {
+        let lib = Library::load().unwrap();
+        for r in &lib.recipes {
+            let (doc, w, h) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
+            let fonts = usvg::Resolvers {
+                font: &Fonts,
+                ..usvg::Resolvers::default()
+            };
+            let tree = usvg::Tree::from_str(&doc, &usvg::Options::default(), &fonts).unwrap();
+            let maps: Vec<_> = bands(&tree, w, h, SMALL).unwrap().collect();
+            let mut palette = Palette::of(&maps);
+            let (mut sum, mut n, mut worst) = (0u64, 0u64, 0);
+            for p in maps.iter().flat_map(|m| m.pixels()) {
+                let p = rgb(*p);
+                let i = usize::from(palette.index(p));
+                let d = distance(p, palette.colours[i]);
+                (sum, n, worst) = (sum + u64::from(d), n + 1, worst.max(d));
+            }
+            let mean = sum as f64 / n as f64;
+            assert!(mean < 1.0 && worst < 1200, "{}: {mean} {worst}", r.slug);
+        }
+    }
+
     /// A character without a glyph would be an empty box on the picture.
     #[test]
     fn the_fonts_have_every_character() {
         let ty = Type::load().unwrap();
         for lib in [Library::load().unwrap()] {
             for r in &lib.recipes {
-                let (doc, _) = svg(&lib, r, "qhealth.qhome.cloud").unwrap();
+                let (doc, ..) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
                 for c in doc.chars().filter(|c| !c.is_control()) {
                     for w in [&ty.regular, &ty.bold] {
                         assert!(w.advance(c).is_some(), "{:?}: {c:?}", lib.lang);
@@ -430,9 +588,10 @@ mod tests {
     fn the_picture_names_the_channel() {
         for lib in [Library::load().unwrap()] {
             for r in &lib.recipes {
-                let (doc, height) = svg(&lib, r, "qhealth.qhome.cloud").unwrap();
+                let (doc, w, h) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
                 assert!(doc.contains(&r.video.channel) && doc.contains(&r.video.handle));
-                assert!(height < 8000.0, "{height}");
+                // One screen of a phone, without cutting anything off.
+                assert!((h / w - SHAPE).abs() < 0.01, "{}: {w} x {h}", r.slug);
             }
         }
     }

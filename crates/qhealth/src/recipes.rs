@@ -13,7 +13,7 @@ use qhealth_content::*;
 use tokio::sync::Mutex;
 
 use crate::app::{Site, html};
-use crate::pages::{Chrome, PAGE_CACHE, chrome, missing, with_rail};
+use crate::pages::{Chrome, PAGE_CACHE, chrome, missing};
 use crate::poster;
 
 /// The most salt an adult should eat in a day, in grams (the guide
@@ -251,13 +251,7 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
     );
     let title = lib.f("Cách làm {0}", &[&lower_first(&r.name)]);
     let path = format!("/nau-an/{}", r.slug);
-    let mut page = chrome(&s, title, about, "thuc-pham", path);
-    page.set_near(
-        "/nau-an",
-        lib.recipes
-            .iter()
-            .map(|o| (o.slug.as_str(), o.name.as_str())),
-    );
+    let page = chrome(&s, title, about, "thuc-pham", path);
     // From the salt as printed, so that the page adds up.
     let salt = (lib.recipe_facts(r).salt * 10.0).round() / 10.0;
     let share = salt / SALT_A_DAY * 100.0;
@@ -316,7 +310,7 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
         lighter,
         refs: lib.sources_of(&r.refs),
     };
-    html(StatusCode::OK, with_rail(&s, view), PAGE_CACHE)
+    html(StatusCode::OK, view.render(), PAGE_CACHE)
 }
 
 // ---------------------------------------------------------------- picture
@@ -326,29 +320,36 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
 #[derive(Default)]
 pub struct Pictures(Mutex<VecDeque<(String, Bytes)>>);
 
-/// Each is one or two megabytes.
-const KEEP: usize = 12;
+/// Each is well under a megabyte.
+const KEEP: usize = 24;
 
 /// `/nau-an/{slug}/cong-thuc.png`, in Vietnamese only.
 pub async fn picture(s: Site, Path(slug): Path<String>) -> Response {
+    draw(s, slug, poster::FULL).await
+}
+
+/// `/nau-an/{slug}/xem-truoc.png`: the same, small, for the page.
+pub async fn preview(s: Site, Path(slug): Path<String>) -> Response {
+    draw(s, slug, poster::SMALL).await
+}
+
+async fn draw(s: Site, slug: String, scale: f32) -> Response {
     if s.lib().recipe(&slug).is_none() {
         return missing(&s);
     }
+    let key = format!("{slug} {scale}");
     let mut kept = s.pictures.0.lock().await;
-    let found = kept
-        .iter()
-        .find(|(k, _)| *k == slug)
-        .map(|(_, b)| b.clone());
+    let found = kept.iter().find(|(k, _)| *k == key).map(|(_, b)| b.clone());
     let bytes = if let Some(b) = found {
         b
     } else {
         let host = s.cfg.public_origin.clone();
-        let (state, key) = (s.shared(), slug.clone());
+        let state = s.shared();
         let drawn = tokio::task::spawn_blocking(move || {
             let lib = state.lib(Lang::Vi);
             let r = lib.recipe(&slug).ok_or("no such recipe")?;
             let host = host.split_once("://").map_or(host.as_str(), |(_, h)| h);
-            poster::png(lib, r, host)
+            poster::png(lib, r, host, scale)
         })
         .await;
         match drawn {

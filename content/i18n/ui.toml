@@ -2073,9 +2073,19 @@ en = "The picture has all the ingredients, the {0} steps and the nutrition, for 
 ja = "材料、{0}つの手順、栄養をすべて収めた画像です。オフラインで見たり、家族に送ったりできます。"
 
 [[t]]
-vi = "Xem trước ảnh"
-en = "Preview the picture"
-ja = "画像のプレビュー"
+vi = "Calo đến từ đâu, cách ăn nhẹ hơn"
+en = "Where the calories come from, and how to eat lighter"
+ja = "カロリーの内訳と、軽くする方法"
+
+[[t]]
+vi = "Dinh dưỡng của một phần"
+en = "Nutrition of one portion"
+ja = "1人分の栄養"
+
+[[t]]
+vi = "Trên iPhone: chạm vào ảnh nhỏ bên dưới để mở, nhấn giữ ảnh rồi chọn lưu vào Ảnh."
+en = "On an iPhone: tap the small picture below to open it, press and hold it, then save it to Photos."
+ja = "iPhoneの場合：下の小さい画像をタップして開き、長押しして「写真」に保存します。"
 
 [[t]]
 vi = "Ảnh công thức {0}"

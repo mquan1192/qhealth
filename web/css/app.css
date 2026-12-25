@@ -600,20 +600,77 @@ thead th.num { text-align: right; }
 
 .motion { display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-weight: 600; cursor: pointer; }
 .steps { list-style: none; padding: 0; display: grid; gap: 1.25rem; }
-.step { margin: 0; display: grid; gap: 1rem; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; scroll-margin-top: 9rem; }
-.step-media { display: grid; gap: .6rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.step-media > * { width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: left; border-radius: var(--radius-s); }
-.step-media-0 > *, .step-media-2 > :first-child, .step .frame { grid-column: 1 / -1; }
-.step .frame { aspect-ratio: 16 / 9; }
+.step { margin: 0; display: grid; gap: 1rem; align-content: start; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; scroll-margin-top: 9rem; }
+/* Phones: large pictures side by side, moved with the finger; the edge of the
+   next one shows that there is more. */
+.step-media { display: flex; gap: .6rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 1rem; margin: -1rem -1rem 0; padding: 1rem 1rem 0; scrollbar-width: none; overscroll-behavior-x: contain; }
+.step-media > * { flex: 0 0 84%; width: 84%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; object-position: left; border-radius: var(--radius-s); scroll-snap-align: start; }
+.step-media > .art { order: 1; }
+.step-media-2 > img:nth-of-type(2) { order: 2; }
+.step-media-0 > * { flex-basis: 100%; }
+.step .frame { flex: 0 0 100%; aspect-ratio: 16 / 9; }
 .step h3 { display: flex; align-items: center; gap: .7rem; font-size: 1.25rem; margin-bottom: .75rem; }
 .step-no { display: grid; place-items: center; flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--brand); color: var(--brand-ink); font-size: 1.1rem; }
 .step ul { margin-bottom: .9rem; }
 .step li { max-width: 62ch; }
+.step-text > :last-child { margin-bottom: 0; }
 .why { background: var(--c-food-soft); border-radius: var(--radius-s); padding: .65rem .9rem; max-width: 62ch; }
 .clip { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; font-weight: 600; line-height: 1.35; }
 .clip svg { fill: currentColor; stroke: none; }
-.poster { display: block; width: 100%; max-width: 40rem; margin: .5rem auto 1rem; border-radius: var(--radius-s); }
-@media (min-width: 52rem) { .recipe-head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 2rem; } .step { grid-template-columns: minmax(0, 11fr) minmax(0, 12fr); gap: 1.5rem; padding: 1.25rem; } .step-media-1 > * { grid-column: 1 / -1; } }
+.poster { display: block; width: fit-content; margin-inline: auto; }
+.poster img { display: block; width: min(100%, 15rem); height: auto; margin-inline: auto; border-radius: var(--radius-s); }
+.recipe-jump { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
+.recipe-jump a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .3rem .75rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: .95rem; font-weight: 600; text-decoration: none; }
+.recipe-facts h2 { margin: 0 0 .6rem; font-size: 1.25rem; }
+.recipe-facts dl { grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: .6rem; margin-bottom: .6rem; }
+.bars-salt + p { margin-top: .5rem; }
+@media (max-width: 40rem) { .recipe-acts { gap: .5rem; } .recipe-acts .btn { padding-inline: .8rem; font-size: .93rem; } }
+.recipe-facts p { margin: 0; }
+.recipe-warn { max-width: none; }
+.recipe-cols > .block, .recipe-more > .block { margin-top: 1.75rem; }
+.recipe-more h3 { margin-top: 1.1rem; }
+
+/* Wider than a phone: all pictures of a step at once. */
+@media (min-width: 40rem) {
+  .step-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; margin: 0; padding: 0; }
+  .step-media > * { width: 100%; }
+  .step .frame { grid-column: 1 / -1; }
+  .step-media-0 > * { justify-self: center; grid-column: 1 / -1; width: 50%; }
+  /* Two photos: the first is large, the drawing and the second stand beside. */
+  .step-media-2 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .step-media-2 > img:nth-of-type(1) { grid-row: span 2; height: 100%; }
+}
+@media (min-width: 52rem) {
+  .recipe-head { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 1.5rem 2rem; }
+  .recipe-facts { grid-column: 1 / -1; }
+  .step { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem; align-items: start; }
+  .recipe-more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.25rem; align-items: start; }
+}
+/* Ingredients stay in sight beside the steps, which go two per row. */
+@media (min-width: 75rem) {
+  .recipe-jump { display: none; }
+  .recipe-cols { display: grid; grid-template-columns: 21rem minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+  .recipe-need { position: sticky; top: 8.5rem; max-height: calc(100vh - 9.5rem); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .recipe-need .parts { grid-template-columns: 1fr; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .4rem 1rem .6rem; }
+  .recipe-need .part { border: 0; background: none; box-shadow: none; padding: .1rem 0; }
+  .recipe-need legend { padding: .3rem 0 .2rem; }
+  .recipe-need .muted { font-size: .88rem; margin-bottom: .6rem; line-height: var(--lh-ui); }
+  .recipe-need label { min-height: 1.85rem; padding-block: 0; font-size: .95rem; gap: .1rem .55rem; }
+  .recipe-need .part input { width: 1.1rem; height: 1.1rem; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+}
+/* 1920 and wider: dish, photo and numbers in one row. */
+@media (min-width: 100rem) {
+  .recipe-head { grid-template-columns: minmax(0, 7fr) minmax(0, 8fr) minmax(0, 5fr); }
+  .recipe-facts { grid-column: auto; align-self: stretch; }
+  .recipe-facts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .recipe-warn { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 2rem; }
+  .recipe-warn p { margin-bottom: 0; }
+  .recipe-cols { grid-template-columns: 23rem minmax(0, 1fr); }
+  .recipe-more { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 137.5rem) { .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* The photos are cut on the right only: the channel's name is at the left. */
 

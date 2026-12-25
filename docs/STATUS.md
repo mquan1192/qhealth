@@ -50,7 +50,9 @@ Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme swit
 |---|---|---|---|
 | 2026-12-25 | Frames of the channel Diễm Nauy are in this public repository | The owner of this site reports that the channel's owner agreed, on the condition that the name and link are shown; a test checks it | Delete `web/recipes/` and `content/recipes/` |
 | 2026-12-25 | The recipe page and picture warn against raw water spinach, which the video uses, and offer boiling it | The Ministry of Health's Decision 1203/QĐ-BYT names it as a source of liver fluke | `warning` in goi.toml |
-| 2026-12-25 | The picture is drawn with resvg (pure Rust) on request, one at a time, and the last 12 are kept in memory | No picture files to keep in step with the text | Commit the PNG and drop poster.rs |
+| 2026-12-25 | The recipe picture has the shape of a phone screen (19.5 : 9), about 3240 x 7020 px, and 256 colours | Owner's request: fits a phone, stays sharp when zoomed, small file (0.5 MB); drawn in bands, so memory falls from 102 to 50 MB | `SHAPE`, `FULL` and `Palette` in poster.rs |
+| 2026-12-25 | The recipe page is laid out for 1920 px and iPhone first, then 2560 px, without the rail of the other pages | Owner's request | recipes block in app.css |
+| 2026-12-25 | The picture is drawn with resvg (pure Rust) on request, one at a time, and the last 24 are kept in memory | No picture files to keep in step with the text | Commit the PNG and drop poster.rs |
 | 2026-12-24 | The rail of the four open medicines names only those four | The other names are behind the password, and an open page is the same for everyone | The filter in `medicine`, pages.rs |
 | 2026-12-24 | The list of parts is made on the server from the `<h2>` of the article, shown from three headings | Works without JavaScript, no layout shift | `with_toc` in rail.rs |
 | 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |
