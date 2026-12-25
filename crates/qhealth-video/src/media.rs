@@ -83,6 +83,14 @@ pub fn version(program: &Path, arg: &str) -> Result<String, String> {
     Ok(String::from_utf8_lossy(&all).into_owned())
 }
 
+/// The first NVIDIA card, by name.
+pub fn card() -> Option<String> {
+    let list = version(Path::new("nvidia-smi"), "-L").ok()?;
+    list.lines()
+        .find(|l| l.starts_with("GPU"))
+        .map(str::to_owned)
+}
+
 pub fn probe(c: &Config, file: &Path) -> Result<Probe, String> {
     let a = args![
         "-v",
@@ -117,48 +125,54 @@ pub fn probe(c: &Config, file: &Path) -> Result<Probe, String> {
 /// frames a second, no sound) and the sound for Whisper.
 pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Result<(), String> {
     let small_part = part_of(small);
-    let filter = format!(
-        "fps={FPS}:start_time=0,scale=800:450:force_original_aspect_ratio=increase:\
-         force_divisible_by=2,setsar=1,format=yuv420p"
-    );
-    let mut a = args![
-        "-nostdin",
-        "-v",
-        "error",
-        "-y",
-        "-i",
-        file,
-        "-map",
-        "0:v:0",
-        "-an",
-        "-vf",
-        filter,
-        "-c:v",
-        "libx264",
-        "-preset",
-        "veryfast",
-        "-crf",
-        "20",
-        "-movflags",
-        "+faststart",
-        &small_part,
-    ];
     let sound_part = sound.map(part_of);
-    if let Some(p) = &sound_part {
-        a.extend(args![
-            "-map",
-            "0:a:0",
-            "-vn",
-            "-ac",
-            "1",
-            "-ar",
-            "16000",
-            "-c:a",
-            "pcm_s16le",
-            p,
-        ]);
+    let make = |card: bool| {
+        let filter = format!(
+            "fps={FPS}:start_time=0,scale=800:450:force_original_aspect_ratio=increase:\
+             force_divisible_by=2,setsar=1,format=yuv420p"
+        );
+        let mut a = args!["-nostdin", "-v", "error", "-y"];
+        if card {
+            a.extend(args!["-hwaccel", "cuda"]);
+        }
+        a.extend(args!["-i", file, "-map", "0:v:0", "-an", "-vf", filter]);
+        a.extend(if card {
+            args![
+                "-c:v",
+                "h264_nvenc",
+                "-preset",
+                "p5",
+                "-rc",
+                "vbr",
+                "-cq",
+                "21",
+                "-b:v",
+                "0"
+            ]
+        } else {
+            args!["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
+        });
+        a.extend(args!["-movflags", "+faststart", &small_part]);
+        if let Some(p) = &sound_part {
+            a.extend(args![
+                "-map",
+                "0:a:0",
+                "-vn",
+                "-ac",
+                "1",
+                "-ar",
+                "16000",
+                "-c:a",
+                "pcm_s16le",
+                p
+            ]);
+        }
+        run(&c.ffmpeg(), &a, None)
+    };
+    // The card may lack the codec or the memory: then the processor does it.
+    if !c.card || make(true).is_err() {
+        make(false)?;
     }
-    run(&c.ffmpeg(), &a, None)?;
     if let (Some(part), Some(sound)) = (&sound_part, sound) {
         settle(part, sound)?;
     }

@@ -23,6 +23,8 @@ pub struct Config {
     /// Voice detection model for Whisper; optional.
     pub vad: Option<PathBuf>,
     pub ngon_ngu: String,
+    /// Let an NVIDIA card, when there is one, read and compress the video.
+    pub card: bool,
     /// Threads for Whisper; 0 leaves it to Whisper.
     pub so_luong: u32,
 }
@@ -39,6 +41,7 @@ impl Default for Config {
             mo_hinh: None,
             vad: None,
             ngon_ngu: "vi".into(),
+            card: true,
             so_luong: 0,
         }
     }

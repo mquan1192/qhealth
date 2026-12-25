@@ -187,9 +187,28 @@ fn check(c: &Config) -> Result<bool, String> {
             "chưa có mô hình VAD: Whisper dễ bịa câu ở đoạn chỉ có nhạc".into(),
         );
     }
-    match media::version(Path::new("nvidia-smi"), "-L") {
-        Ok(v) if v.contains("GPU") => say(true, false, first(v)),
-        _ => say(
+    match media::card() {
+        // Without the serial number that follows the name.
+        Some(name) => {
+            say(
+                true,
+                false,
+                name.split(" (").next().unwrap_or("").to_owned(),
+            );
+            if c.card {
+                let ok = media::version(&c.ffmpeg(), "-encoders")
+                    .is_ok_and(|v| v.contains("h264_nvenc"));
+                say(
+                    ok,
+                    false,
+                    format!(
+                        "FFmpeg dùng card để nén: {}",
+                        if ok { "có" } else { "không, sẽ dùng CPU" }
+                    ),
+                );
+            }
+        }
+        None => say(
             false,
             false,
             "không thấy card NVIDIA, Whisper sẽ chạy bằng CPU, chậm hơn nhiều".into(),
@@ -360,6 +379,9 @@ fn process(c: &Config, only: Option<&str>, again: bool) -> Result<bool, String> 
                 .ok_or_else(|| format!("{s} không phải file có sẵn, cũng không phải mã video"))?,
         ),
     };
+    let mut c = c.clone();
+    c.card = c.card && media::card().is_some();
+    let c = &c;
     let (cat, _) = catalog(c)?;
     let lib = Library::load().map_err(|e| e.join("\n"))?;
     let m = matches(c, &cat)?;

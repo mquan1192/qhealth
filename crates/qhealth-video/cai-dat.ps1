@@ -3,10 +3,13 @@
 # quản trị; muốn gỡ thì xóa thư mục cong-cu. Chạy lại thì bỏ qua phần đã có.
 #
 #   powershell -ExecutionPolicy Bypass -File cai-dat.ps1
-#   ... -MoHinh large-v3     nghe kỹ hơn, chậm hơn, file khoảng 3 GB
-#   ... -KhongGpu            dùng bản CPU dù máy có card NVIDIA
+# Có card NVIDIA thì lấy whisper.cpp bản CUDA và mô hình lớn large-v3 (khoảng
+# 3 GB, nghe kỹ nhất). Không có card thì lấy bản CPU và mô hình rút gọn.
+#
+#   ... -MoHinh large-v3-turbo-q5_0   mô hình rút gọn, nhanh hơn
+#   ... -KhongGpu                     coi như máy không có card
 param(
-    [string]$MoHinh = 'large-v3-turbo-q5_0',
+    [string]$MoHinh = '',
     [switch]$KhongGpu
 )
 $ErrorActionPreference = 'Stop'
@@ -15,6 +18,8 @@ $ProgressPreference = 'SilentlyContinue'
 
 $dir = Join-Path $PSScriptRoot 'cong-cu'
 New-Item -ItemType Directory -Force $dir | Out-Null
+$gpu = (-not $KhongGpu) -and [bool](Get-Command nvidia-smi -ErrorAction SilentlyContinue)
+if (-not $MoHinh) { $MoHinh = if ($gpu) { 'large-v3' } else { 'large-v3-turbo-q5_0' } }
 
 # Tải về tên tạm, so SHA-256 rồi mới đặt tên thật.
 function Get-Checked([string]$Url, [string]$Path, [string]$Sha256) {
@@ -50,7 +55,6 @@ if (-not (Test-Tool 'ffmpeg.exe')) {
 
 # whisper.cpp: bản phát hành mới nhất có file dựng sẵn cho Windows x64.
 if (-not (Test-Tool 'whisper-cli.exe')) {
-    $gpu = (-not $KhongGpu) -and [bool](Get-Command nvidia-smi -ErrorAction SilentlyContinue)
     $releases = Invoke-RestMethod 'https://api.github.com/repos/ggml-org/whisper.cpp/releases?per_page=30'
     $pick = $null
     foreach ($r in $releases) {

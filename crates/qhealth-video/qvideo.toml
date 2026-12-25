@@ -17,6 +17,10 @@ ghep_tay = 'ghep-tay.csv'
 # Tiếng nói trong video.
 ngon_ngu = 'vi'
 
+# Dùng card NVIDIA để đọc và nén video. Không có card, hoặc card báo lỗi, thì
+# chương trình tự làm bằng CPU. Whisper dùng card hay không là do bản đã tải.
+card = true
+
 # Số luồng CPU cho Whisper; 0 là để Whisper tự chọn.
 so_luong = 0
 
