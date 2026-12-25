@@ -183,6 +183,15 @@ fn guess(cat: &Catalog, f: &File) -> Result<String, String> {
     if let Some(id) = cat.keys().find(|id| stem.contains(id.as_str())) {
         return Ok(id.clone());
     }
+    // `Tên món [2Z03XJ3ezzI].webm`, also when the list does not have it.
+    if let Some(id) = stem
+        .rsplit_once('[')
+        .and_then(|(_, r)| r.split_once(']'))
+        .map(|(id, _)| id)
+        .filter(|id| is_id(id))
+    {
+        return Ok(id.to_owned());
+    }
     let words = words(&stem);
     let mut scored: Vec<(f64, bool, &String, &Entry)> = cat
         .iter()
@@ -318,6 +327,15 @@ mod tests {
         );
         assert!(m.found.is_empty());
         assert_eq!(m.open.len(), 3);
+    }
+
+    #[test]
+    fn an_id_in_brackets_needs_no_list() {
+        let f = file("Gỏi tôm [keVr9TrwY1Q].f398.mp4", 548.0);
+        let m = match_files(&Catalog::new(), vec![f], &[]);
+        assert!(m.found.contains_key("keVr9TrwY1Q"));
+        let m = match_files(&Catalog::new(), vec![file("Gỏi [2026].mp4", 5.0)], &[]);
+        assert_eq!(m.open.len(), 1);
     }
 
     #[test]

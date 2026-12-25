@@ -394,7 +394,13 @@ fn process(c: &Config, only: Option<&str>, again: bool) -> Result<bool, String> 
     let around = files_under(&c.video);
     let mut failures = Vec::new();
     for (n, (id, f)) in todo.iter().enumerate() {
-        let entry = cat.get(*id).cloned().unwrap_or_default();
+        let mut entry = cat.get(*id).cloned().unwrap_or_default();
+        if entry.titles.is_empty() {
+            let name = file_name(&f.path);
+            entry
+                .titles
+                .push(name.split(" [").next().unwrap_or("").to_owned());
+        }
         println!(
             "[{}/{}] {id} {}",
             n + 1,
