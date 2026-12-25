@@ -743,6 +743,16 @@ en = "When:"
 ja = "時期："
 
 [[t]]
+vi = "Bản đã đọc:"
+en = "Copy we read:"
+ja = "参照した版："
+
+[[t]]
+vi = "Văn bản trên QLaw"
+en = "The document on QLaw"
+ja = "QLawで原文を見る"
+
+[[t]]
 vi = "Nguồn:"
 en = "Source:"
 ja = "出典："

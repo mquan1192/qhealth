@@ -7,6 +7,7 @@ All content lives in `content/` as TOML (structured items) or Markdown with TOML
 | Path | Holds | Page |
 |---|---|---|
 | `content/sources.toml` | `[[source]]`: every cited document | `/nguon` |
+| `content/qlaw.toml` | `[[law]]`: legal documents that QLaw holds | links to QLaw on every page |
 | `content/nutrients/*.toml` | `[[nutrient]]` | `/dinh-duong/<slug>` |
 | `content/foods/*.toml` | `[[food]]` with `per_100g` keyed by nutrient slug | `/thuc-pham/<slug>` |
 | `content/dishes/*.toml` | `[[dish]]`: an assumed portion as grams of foods; energy, protein and salt are computed, never typed in | `/mon-an/<slug>` |
@@ -32,6 +33,7 @@ Slugs: lower-case ASCII without diacritics, digits and `-` (`vitamin-b12`, `rau-
 8. **Translations**: Vietnamese is the original. `content/i18n/` maps each exact Vietnamese text to English and Japanese, `names.toml` holds names and search words, `ui.toml` the interface. Numbers must match the Vietnamese (tested). Titles and publishers of sources stay as printed.
 9. **Tone**: Vietnamese, plain, kind, concrete; short sentences; "bạn" for the reader. No fear-mongering, no miracle words ("thần dược", "chữa khỏi"). Medical terms get a plain gloss once.
 10. **Mark uncertainty** in the text ("theo khuyến nghị của WHO", "bằng chứng còn hạn chế"); never turn an inference into a fact.
+11. **Legal documents lead to QLaw** (`https://qlaw.qhome.cloud`). Name a document by its number (`Thông tư 13/2026/TT-BYT`); when `content/qlaw.toml` lists it, guides, life stages, medicine labels and source lists link it by themselves, to the article when the text says `Điều 3 Thông tư …`. In source lists the page we actually read stays next to it: the copy on QLaw may lack an annex. List a document only after `https://qlaw.qhome.cloud/tim?q=<number>` opened it. Do not list one that QLaw lacks (most `QĐ-BYT` on 25/12/2026): it stays plain text with its own source.
 
 ## Review
 

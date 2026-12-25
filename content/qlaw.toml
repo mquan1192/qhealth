@@ -1,0 +1,76 @@
+# Văn bản luật có trên QLaw (https://qlaw.qhome.cloud). Trang nào nhắc tới các văn bản này thì
+# tự có liên kết sang QLaw. Chỉ ghi văn bản đã mở được trên QLaw; quy tắc ở docs/brief/02-CONTENT.md.
+# Legal documents that QLaw holds. `number` exactly as QLaw writes it; `also` = other ways our
+# texts name the document.
+
+[[law]]
+number = "114/2025/QH15"
+kind = "Luật"
+also = ["Luật Phòng bệnh số 114/2025/QH15", "Luật Phòng bệnh 2025", "Luật Phòng bệnh"]
+checked = "2026-12-25"
+
+[[law]]
+number = "36/2024/QH15"
+kind = "Luật"
+also = ["Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15", "Luật Trật tự, an toàn giao thông đường bộ"]
+checked = "2026-12-25"
+
+[[law]]
+number = "25/2008/QH12"
+kind = "Luật"
+also = ["Luật Bảo hiểm y tế"]
+checked = "2026-12-25"
+
+[[law]]
+number = "35/2011/TT-BYT"
+kind = "Thông tư"
+checked = "2026-12-25"
+
+[[law]]
+number = "13/2016/TTLT-BYT-BGDĐT"
+kind = "Thông tư liên tịch"
+checked = "2026-12-25"
+
+[[law]]
+number = "07/2017/TT-BYT"
+kind = "Thông tư"
+also = ["Thông tư 07/2017"]
+checked = "2026-12-25"
+
+[[law]]
+number = "51/2017/TT-BYT"
+kind = "Thông tư"
+checked = "2026-12-25"
+
+[[law]]
+number = "32/2023/TT-BYT"
+kind = "Thông tư"
+checked = "2026-12-25"
+
+[[law]]
+number = "12/2025/TT-BYT"
+kind = "Thông tư"
+checked = "2026-12-25"
+
+[[law]]
+number = "52/2025/TT-BYT"
+kind = "Thông tư"
+also = ["Thông tư 52/2025"]
+checked = "2026-12-25"
+
+[[law]]
+number = "12/2026/TT-BYT"
+kind = "Thông tư"
+checked = "2026-12-25"
+
+[[law]]
+number = "13/2026/TT-BYT"
+kind = "Thông tư"
+also = ["Thông tư 13/2026"]
+checked = "2026-12-25"
+
+[[law]]
+number = "34/2026/TT-BYT"
+kind = "Thông tư"
+also = ["Thông tư 34 của Bộ Y tế, 2026"]
+checked = "2026-12-25"

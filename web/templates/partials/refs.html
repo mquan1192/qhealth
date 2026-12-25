@@ -3,7 +3,7 @@
   <h2 id="refs-h">{{ page.t("Nguồn") }}</h2>
   <ol>
   {% for s in refs %}
-    <li><a href="{{ s.url }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a> <span class="muted">· <span{{ page.mark(s.publisher)|safe }}>{{ s.publisher }}</span> · {{ s.date }}</span></li>
+    <li>{% if let Some(l) = page.on_qlaw(s) %}<a href="{{ l.url(None) }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a> <span class="muted">· QLaw · {{ s.date }} · {{ page.t("Bản đã đọc:") }} <a href="{{ s.url }}"{{ page.mark(s.publisher)|safe }} rel="noopener" target="_blank">{{ s.publisher }}</a></span>{% else %}<a href="{{ s.url }}"{{ page.mark(s.title)|safe }} rel="noopener" target="_blank">{{ s.title }}</a> <span class="muted">· <span{{ page.mark(s.publisher)|safe }}>{{ s.publisher }}</span> · {{ s.date }}{% if let Some(l) = page.about_law(s) %} · <a href="{{ l.url(None) }}" rel="noopener" target="_blank">{{ page.t("Văn bản trên QLaw") }}</a>{% endif %}</span>{% endif %}</li>
   {% endfor %}
   </ol>
 </section>

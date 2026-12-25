@@ -15,8 +15,8 @@
     <span class="badge">{{ page.t(a.kind.label()) }}</span>
     <h2>{% let sex = a.sex %}{% include "partials/sex_mark.html" %}{{ a.title }}</h2>
     {% if !a.when.is_empty() %}<p class="when"><strong>{{ page.t("Khi nào:") }}</strong> {{ a.when }}</p>{% endif %}
-    {% if !a.detail.is_empty() %}<p>{{ a.detail }}</p>{% endif %}
-    <p class="src">{{ page.t("Nguồn:") }} {% for s in self.action_sources(a) %}{% if !loop.first %}; {% endif %}<a href="{{ s.url }}"{{ page.mark(s.publisher)|safe }} rel="noopener" target="_blank">{{ s.publisher }}</a>{% endfor %}</p>
+    {% if !a.detail.is_empty() %}<p>{{ page.law(a.detail)|safe }}</p>{% endif %}
+    <p class="src">{{ page.t("Nguồn:") }} {% for s in self.action_sources(a) %}{% if !loop.first %}; {% endif %}{% if let Some(l) = page.on_qlaw(s) %}<a href="{{ l.url(None) }}"{{ page.vi_attr()|safe }} rel="noopener" target="_blank">{{ l.label() }}</a>{% else %}<a href="{{ s.url }}"{{ page.mark(s.publisher)|safe }} rel="noopener" target="_blank">{{ s.publisher }}</a>{% endif %}{% endfor %}</p>
   </li>
 {% endfor %}
 </ul>
