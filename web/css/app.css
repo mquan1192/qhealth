@@ -158,7 +158,7 @@ main :is(td, th) :is(p, li), main :is(.eyebrow, .tags, .badges, .fine, .rail-tit
 /* Narrow phones: name, languages and switch stay on one row. */
 @media (max-width: 27rem) { .head-glass { padding-inline: .7rem; } .head-row { column-gap: .35rem; } .langs a { min-width: 2.1rem; padding-inline: 0; } }
 @media (max-width: 24rem) { .theme { --knob: 1.85rem; } .langs a { min-width: 1.9rem; font-size: .8rem; } .brand { gap: .35rem; } .brand-name { font-size: 1.05rem; } }
-@media (max-width: 21.5rem) { .brand-name { display: none; } }
+@media (max-width: 21.5rem) { .head-row:has(.langs) .brand-name { display: none; } }
 
 .instant { position: absolute; top: calc(100% + .35rem); left: 0; right: 0; z-index: 20; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: .35rem; max-height: 70vh; overflow: auto; }
 .instant a { display: flex; gap: .6rem; align-items: baseline; padding: .55rem .7rem; border-radius: var(--radius-s); color: var(--ink); text-decoration: none; }

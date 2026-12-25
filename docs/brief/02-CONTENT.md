@@ -30,7 +30,7 @@ Slugs: lower-case ASCII without diacritics, digits and `-` (`vitamin-b12`, `rau-
    Condition pages follow the same rule: name the medicine to use or avoid, link its page, give no dose. Danger signs come first, in a block quote.
 6. **Supplements** always carry the legal warning (shown by the template) and an evidence level: `strong` (clear benefit for a defined group, e.g. folic acid before and in early pregnancy), `moderate`, `limited`, `against`. Name the group that may benefit; do not promise effects.
 7. **Videos**: only channels on the allow-list (`[[channel]]` with a verified `channel_id`); a doctor whose credentials are not confirmed by an independent source is `trust = "opinion"`. Summaries in our own words, or none.
-8. **Translations**: Vietnamese is the original. `content/i18n/` maps each exact Vietnamese text to English and Japanese, `names.toml` holds names and search words, `ui.toml` the interface. Numbers must match the Vietnamese (tested). Titles and publishers of sources stay as printed.
+8. **Translations** (hidden since 2026-12-25, not needed for new texts): Vietnamese is the original. `content/i18n/` maps each exact Vietnamese text to English and Japanese, `names.toml` holds names and search words, `ui.toml` the interface. Numbers must match the Vietnamese (tested). Titles and publishers of sources stay as printed.
 9. **Tone**: Vietnamese, plain, kind, concrete; short sentences; "bạn" for the reader. No fear-mongering, no miracle words ("thần dược", "chữa khỏi"). Medical terms get a plain gloss once.
 10. **Mark uncertainty** in the text ("theo khuyến nghị của WHO", "bằng chứng còn hạn chế"); never turn an inference into a fact.
 

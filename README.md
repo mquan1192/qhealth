@@ -2,15 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3b2e,55:0f6b52,100:2563a8&height=190&section=header&text=QHealth&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=S%E1%BB%95%20tay%20s%E1%BB%A9c%20kh%E1%BB%8Fe%20gia%20%C4%91%C3%ACnh%20%C2%B7%20m%E1%BB%8Di%20%C4%91i%E1%BB%81u%20%C4%91%E1%BB%81u%20c%C3%B3%20ngu%E1%BB%93n&descSize=18&descAlignY=58" width="100%" alt="QHealth · sổ tay sức khỏe gia đình, mọi điều đều có nguồn" />
 
-**QHealth** là web giúp cả nhà tra dinh dưỡng, thực phẩm, việc cần làm theo tuổi, thuốc và thực phẩm chức năng, kèm nguồn. Có ba thứ tiếng Việt, Anh, Nhật. Viết bằng Rust, chạy trên máy chủ gia đình bằng một file duy nhất.
+**QHealth** là web giúp cả nhà tra dinh dưỡng, thực phẩm, việc cần làm theo tuổi, thuốc và thực phẩm chức năng, kèm nguồn. Trang dùng tiếng Việt; bản tiếng Anh và tiếng Nhật tạm ẩn. Viết bằng Rust, chạy trên máy chủ gia đình bằng một file duy nhất.
 
 [![Rust](https://img.shields.io/badge/Rust-axum-8a1c12?style=for-the-badge&logo=rust&logoColor=white)](#-kỹ-thuật-nổi-bật)
 [![CI](https://img.shields.io/github/actions/workflow/status/mquan1192/qhealth/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/mquan1192/qhealth/actions/workflows/ci.yml)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở trang Paracetamol rồi đổi sang tiếng Nhật" />
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt rồi mở trang Paracetamol" />
 
-<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước.</sub>
+<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước của bản 0.1.0; nút chọn ngôn ngữ trong ảnh nay đã ẩn.</sub>
 
 </div>
 
@@ -40,10 +40,10 @@
 
 | Bài toán | Cách làm | Kết quả đo được | Mã nguồn |
 |---|---|---|---|
-| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 216/216 câu thử (Việt 105, Anh 58, Nhật 53) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
+| 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 216/216 câu thử (Việt 105, Anh 58, Nhật 53; Anh và Nhật nay tạm ẩn) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
 | 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
 | 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
-| 🌏 **Ba thứ tiếng không lệch nhau** | Bản dịch gắn với đúng câu tiếng Việt gốc; thiếu hoặc cũ là báo lỗi | Đủ 242 địa chỉ ở mỗi thứ tiếng, không có liên kết hỏng | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
+| 🌏 **Bật, ẩn một thứ tiếng ở một chỗ** | Bản dịch gắn với đúng câu tiếng Việt gốc; thứ tiếng đang bật mà thiếu bản dịch là báo lỗi | Anh và Nhật đang ẩn (`Lang::SHOWN`): địa chỉ `/en`, `/ja` dẫn về trang tiếng Việt | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
 | ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 18,8 KB (HTML, CSS, JS đã nén gzip); máy chủ trả trong 0,16 ms (p95) | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
 | 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
 
@@ -53,15 +53,16 @@
 flowchart LR
     C["📚 content/<br/>TOML, Markdown, nguồn"] -->|"qhealth check<br/>rồi biên dịch"| S["🦀 qhealth<br/>một file chạy"]
     V["🔒 Tệp đơn thuốc<br/>đã mã hóa, ngoài repo"] -->|"PIN + khóa máy chủ"| S
-    S -->|"HTML dựng sẵn"| B["📱 Trình duyệt<br/>Việt · Anh · Nhật"]
+    S -->|"HTML dựng sẵn"| B["📱 Trình duyệt"]
 ```
 
 ## 🚦 Trạng thái
 
-| Mục | Hiện tại (ngày 24/12/2026) |
+| Mục | Hiện tại (ngày 25/12/2026) |
 |---|---|
-| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.4](https://github.com/mquan1192/qhealth/releases/tag/v0.1.4) (cài 24/12/2026); bản kế tiếp là 0.1.5. Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.5](https://github.com/mquan1192/qhealth/releases/tag/v0.1.5) (cài 24/12/2026); bản kế tiếp là 0.1.7. Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 302 nguồn |
+| Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |
 
 Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).
@@ -112,7 +113,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 cargo fmt --all --check
 cargo clippy --workspace --all-targets --locked -- -D warnings
 cargo test --workspace --locked
-cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn bộ nội dung
+cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, bản dịch của thứ tiếng đang bật
 ```
 
 ## 📚 Tài liệu
@@ -127,7 +128,7 @@ cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn 
 
 ## ⚠️ Giới hạn
 
-- Bản tiếng Anh và tiếng Nhật do Claude dịch, chưa có người có chuyên môn y khoa đọc lại. Tiếng Việt là bản gốc.
+- Bản tiếng Anh và tiếng Nhật đang ẩn, do Claude dịch, chưa có người có chuyên môn y khoa đọc lại và có thể cũ hơn bản tiếng Việt.
 - Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
 - Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.

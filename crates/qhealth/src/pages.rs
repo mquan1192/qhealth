@@ -74,10 +74,14 @@ impl Chrome<'_> {
         env!("CARGO_PKG_VERSION")
     }
 
-    /// This page in every language. A missing page leads to the home pages.
+    /// This page in every shown language, nothing when there is only one.
+    /// A missing page leads to the home pages.
     pub fn langs(&self) -> Vec<LangLink> {
         let path = if self.path == "/404" { "/" } else { &self.path };
-        Lang::ALL
+        if Lang::SHOWN.len() < 2 {
+            return Vec::new();
+        }
+        Lang::SHOWN
             .iter()
             .map(|&l| LangLink {
                 code: l.code(),

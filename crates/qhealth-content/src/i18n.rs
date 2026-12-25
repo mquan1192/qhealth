@@ -3,6 +3,7 @@
 //! [`Library::localized`] makes a whole library in the other language from it.
 //! A text without a translation, or a translation whose Vietnamese text is
 //! gone, is an error, so a page never mixes languages and never goes stale.
+//! All of this holds only for the languages in [`Lang::SHOWN`].
 
 use std::cell::RefCell;
 use std::collections::{BTreeMap, HashMap, HashSet};
@@ -21,6 +22,13 @@ pub enum Lang {
 
 impl Lang {
     pub const ALL: [Self; 3] = [Self::Vi, Self::En, Self::Ja];
+
+    /// The languages visitors get, Vietnamese first. English and Japanese are
+    /// hidden for now (owner, 2026-12-25): their addresses lead to the
+    /// Vietnamese page and new texts need no translation. To bring them back,
+    /// put `Self::ALL` here, remove the `#[ignore = "hidden language"]` marks
+    /// and translate what `qhealth check` lists.
+    pub const SHOWN: &[Self] = &[Self::Vi];
 
     /// The `lang` attribute.
     pub fn code(self) -> &'static str {

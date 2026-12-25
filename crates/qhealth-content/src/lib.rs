@@ -74,13 +74,17 @@ impl Library {
         Self::from_files(FILES.iter().copied())
     }
 
-    /// The library in every language, in the order of [`Lang::ALL`].
-    pub fn load_all() -> Result<[Self; 3], Vec<String>> {
-        let vi = Self::load()?;
-        let cat = i18n::Catalog::from_files(FILES)?;
-        let en = vi.localized(Lang::En, &cat)?;
-        let ja = vi.localized(Lang::Ja, &cat)?;
-        Ok([vi, en, ja])
+    /// The library in every shown language, in the order of [`Lang::SHOWN`].
+    /// Translations of a hidden language are not read.
+    pub fn load_all() -> Result<Vec<Self>, Vec<String>> {
+        let mut libs = vec![Self::load()?];
+        if Lang::SHOWN.len() > 1 {
+            let cat = i18n::Catalog::from_files(FILES)?;
+            for &lang in &Lang::SHOWN[1..] {
+                libs.push(libs[0].localized(lang, &cat)?);
+            }
+        }
+        Ok(libs)
     }
 
     /// Loads from (path, text) pairs; used by [`Self::load`] and tests.

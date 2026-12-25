@@ -8,10 +8,10 @@ use axum::Router;
 use axum::extract::{ConnectInfo, FromRequestParts, OriginalUri, Path, Query, Request, State};
 use axum::http::header::{CACHE_CONTROL, CONTENT_TYPE, COOKIE, LOCATION, SET_COOKIE};
 use axum::http::request::Parts;
-use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode};
+use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode, Uri};
 use axum::middleware::{self, Next};
 use axum::response::{IntoResponse, Redirect, Response};
-use axum::routing::{get, post};
+use axum::routing::{any, get, post};
 use qhealth_content::{Lang, Library};
 use serde::Deserialize;
 use tower_http::compression::CompressionLayer;
@@ -31,8 +31,8 @@ font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com;
 base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 
 pub struct AppState {
-    /// The content in every language, in the order of [`Lang::ALL`].
-    pub libs: [Library; 3],
+    /// The content in every shown language, in the order of [`Lang::SHOWN`].
+    pub libs: Vec<Library>,
     pub cfg: Config,
     pub assets: Assets,
     pub vault: Option<VaultRuntime>,
@@ -45,12 +45,10 @@ pub struct AppState {
 
 impl AppState {
     pub fn lib(&self, lang: Lang) -> &Library {
-        let [vi, en, ja] = &self.libs;
-        match lang {
-            Lang::Vi => vi,
-            Lang::En => en,
-            Lang::Ja => ja,
-        }
+        self.libs
+            .iter()
+            .find(|l| l.lang == lang)
+            .unwrap_or(&self.libs[0])
     }
 }
 
@@ -174,15 +172,25 @@ fn site() -> Router<Shared> {
 
 pub fn router(state: Shared) -> Router {
     let https = state.cfg.public_origin.starts_with("https://");
-    Router::new()
-        .route("/", get(pages::home))
-        .route("/en/", get(pages::home))
-        .route("/ja/", get(pages::home))
-        .route("/en", get(|| async { Redirect::permanent("/en/") }))
-        .route("/ja", get(|| async { Redirect::permanent("/ja/") }))
-        .merge(site())
-        .nest("/en", site())
-        .nest("/ja", site())
+    let mut router = Router::new().route("/", get(pages::home)).merge(site());
+    for lang in Lang::ALL.into_iter().filter(|&l| l != Lang::Vi) {
+        let base = lang.base();
+        let home = format!("{base}/");
+        router = if Lang::SHOWN.contains(&lang) {
+            let to = home.clone();
+            router
+                .route(&home, get(pages::home))
+                .route(base, get(|| async move { Redirect::permanent(&to) }))
+                .nest(base, site())
+        } else {
+            let hidden = any(move |uri: Uri| async move { to_vietnamese(base, &uri) });
+            router
+                .route(base, hidden.clone())
+                .route(&home, hidden.clone())
+                .route(&format!("{base}/{{*rest}}"), hidden)
+        };
+    }
+    router
         .route("/giao-dien", get(theme))
         .route(
             "/healthz",
@@ -196,6 +204,17 @@ pub fn router(state: Shared) -> Router {
             security_headers(https, req, next)
         }))
         .with_state(state)
+}
+
+/// An address of a hidden language leads to the same page in Vietnamese. The
+/// redirect is temporary, since the language may come back, and keeps the
+/// method, so a form sent from a page that was still open works.
+fn to_vietnamese(base: &str, uri: &Uri) -> Redirect {
+    let all = uri.path_and_query().map_or("/", |p| p.as_str());
+    match all.strip_prefix(base) {
+        Some(rest) if is_local_path(rest) => Redirect::temporary(rest),
+        _ => Redirect::temporary("/"),
+    }
 }
 
 async fn security_headers(https: bool, req: Request, next: Next) -> Response {

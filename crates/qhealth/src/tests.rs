@@ -7,6 +7,7 @@ use axum::http::{Request, StatusCode, header};
 use tower::ServiceExt;
 
 use crate::config::{Config, VaultConfig};
+use qhealth_content::Lang;
 use qhealth_vault::{KdfParams, Pepper, seal};
 
 const SAMPLE: &str = include_str!("../../../config/example/vault-sample.toml");
@@ -712,6 +713,7 @@ const NAMES: [&str; 28] = [
 ];
 
 #[tokio::test]
+#[ignore = "hidden language"]
 async fn translated_pages_hold_no_vietnamese() {
     let f = fixture("i18n", false);
     let mut left = std::collections::BTreeMap::<String, String>::new();
@@ -759,6 +761,7 @@ async fn translated_pages_hold_no_vietnamese() {
 /// Every text the templates ask for is in `ui.toml`, and every one there is
 /// still used in a template or in the code.
 #[test]
+#[ignore = "hidden language"]
 fn interface_texts_match_the_code() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
     let read = |p: &std::path::Path| std::fs::read_to_string(p).unwrap();
@@ -807,6 +810,7 @@ fn interface_texts_match_the_code() {
 }
 
 #[tokio::test]
+#[ignore = "hidden language"]
 async fn languages_have_their_own_addresses() {
     let f = fixture("langs", false);
     let (status, headers, _) = get(&f.app, "/en").await;
@@ -823,12 +827,15 @@ async fn languages_have_their_own_addresses() {
     let (_, _, body) = get(&f.app, "/en/dinh-duong/nang-luong").await;
     assert!(body.contains("2,200 kcal") && !body.contains("2.200"));
     assert!(body.contains("data-sex=\"nu\""), "rows keep their sex");
+    let (_, _, body) = get(&f.app, "/en/theo-tuoi/50-64-tuoi").await;
+    assert!(body.contains("On this page") && body.contains("<li data-sex=\"nu\"><a href=\"#p"));
     let (status, _, body) = get(&f.app, "/en/khong-co").await;
     assert_eq!(status, StatusCode::NOT_FOUND);
     assert!(body.contains("This page was not found"));
 }
 
 #[tokio::test]
+#[ignore = "hidden language"]
 async fn vault_speaks_the_language_of_the_page() {
     let f = fixture("vaultlang", true);
     let post = |pin: &str| {
@@ -856,9 +863,46 @@ async fn the_footer_shows_the_version_of_the_build() {
         ("/en/", "Version"),
         ("/ja/", "バージョン"),
     ] {
+        if !Lang::SHOWN.contains(&Lang::of_path(uri)) {
+            continue;
+        }
         let (_, _, body) = get(&f.app, uri).await;
         let want = format!("{label} {}</span>", env!("CARGO_PKG_VERSION"));
         assert!(body.contains(&want), "{uri} lacks {want}");
+    }
+}
+
+/// Hidden languages: their addresses lead to the Vietnamese page, never to
+/// another site, and no page offers them.
+#[tokio::test]
+async fn hidden_languages_lead_to_vietnamese() {
+    let f = fixture("hidden", false);
+    for lang in Lang::ALL.into_iter().filter(|l| !Lang::SHOWN.contains(l)) {
+        let base = lang.base();
+        for (rest, to) in [
+            ("", "/"),
+            ("/", "/"),
+            ("/thuoc/paracetamol", "/thuoc/paracetamol"),
+            ("/tim-kiem?q=s%E1%BA%AFt", "/tim-kiem?q=s%E1%BA%AFt"),
+            ("?q=1", "/"),
+            ("//evil.example/a", "/"),
+        ] {
+            let uri = format!("{base}{rest}");
+            let (status, h, _) = get(&f.app, &uri).await;
+            assert_eq!(status, StatusCode::TEMPORARY_REDIRECT, "{uri}");
+            assert_eq!(h[header::LOCATION], to, "{uri}");
+        }
+        let mut req = post_password(VAULT_PASSWORD, "");
+        *req.uri_mut() = format!("{base}/don-thuoc/mat-khau").parse().unwrap();
+        let (status, h, _) = send(&f.app, req).await;
+        assert_eq!(status, StatusCode::TEMPORARY_REDIRECT);
+        assert_eq!(h[header::LOCATION], "/don-thuoc/mat-khau");
+        assert!(h.get(header::SET_COOKIE).is_none());
+        for uri in all_pages() {
+            let (_, _, body) = get_inside(&f, &uri).await;
+            assert!(!body.contains(&format!("\"{base}/")), "{uri}");
+            assert!(!body.contains(&format!("8095{base}/")), "{uri}");
+        }
     }
 }
 
@@ -872,7 +916,7 @@ fn locked(lib: &qhealth_content::Library) -> impl Iterator<Item = &qhealth_conte
 #[tokio::test]
 async fn four_medicines_are_open() {
     let f = fixture("open", false);
-    for base in ["", "/en", "/ja"] {
+    for base in Lang::SHOWN.iter().map(|l| l.base()) {
         for slug in crate::gate::OPEN_MEDICINES {
             let uri = format!("{base}/thuoc/{slug}");
             let (status, h, body) = get(&f.app, &uri).await;
@@ -893,7 +937,8 @@ async fn four_medicines_are_open() {
 async fn medicines_need_the_password() {
     let f = fixture("gate", false);
     let state = crate::state(Config::local()).unwrap();
-    for (base, lib) in ["", "/en", "/ja"].iter().zip(&state.libs) {
+    for lib in &state.libs {
+        let base = lib.lang.base();
         let mut uris = vec![format!("{base}/thuoc"), format!("{base}/thuoc/khong-co")];
         uris.extend(locked(lib).map(|m| format!("{base}/thuoc/{}", m.slug)));
         for uri in uris {
@@ -941,9 +986,9 @@ async fn medicines_need_the_password() {
 #[tokio::test]
 async fn the_password_opens_the_medicines() {
     let f = fixture("gateopen", false);
-    let (status, h, _) = send(&f.app, post_password(PASSWORD, "/en/thuoc/omeprazol")).await;
+    let (status, h, _) = send(&f.app, post_password(PASSWORD, "/thuoc/omeprazol")).await;
     assert_eq!(status, StatusCode::SEE_OTHER);
-    assert_eq!(h[header::LOCATION], "/en/thuoc/omeprazol");
+    assert_eq!(h[header::LOCATION], "/thuoc/omeprazol");
     let set = h[header::SET_COOKIE].to_str().unwrap();
     assert!(set.contains("HttpOnly") && set.contains("SameSite=Lax"));
     assert!(!set.contains(PASSWORD));
@@ -1030,7 +1075,7 @@ async fn https_sites_ask_for_https_only() {
 #[tokio::test]
 async fn the_vault_has_a_door_before_the_pin() {
     let f = fixture("door", true);
-    for base in ["", "/en", "/ja"] {
+    for base in Lang::SHOWN.iter().map(|l| l.base()) {
         let (status, h, body) = get(&f.app, &format!("{base}/don-thuoc")).await;
         assert_eq!(status, StatusCode::OK);
         assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
@@ -1048,7 +1093,7 @@ async fn the_vault_has_a_door_before_the_pin() {
 
     let post = |word: &str| {
         let mut req = post_password(word, "");
-        *req.uri_mut() = "/en/don-thuoc/mat-khau".parse().unwrap();
+        *req.uri_mut() = "/don-thuoc/mat-khau".parse().unwrap();
         req
     };
     // The medicine password opens the medicines only, and the other way round.
@@ -1058,7 +1103,7 @@ async fn the_vault_has_a_door_before_the_pin() {
     assert_eq!(status, StatusCode::UNAUTHORIZED);
     let (status, h, _) = send(&f.app, post(VAULT_PASSWORD)).await;
     assert_eq!(status, StatusCode::SEE_OTHER);
-    assert_eq!(h[header::LOCATION], "/en/don-thuoc");
+    assert_eq!(h[header::LOCATION], "/don-thuoc");
     let set = h[header::SET_COOKIE].to_str().unwrap();
     assert_eq!(set.split(';').next().unwrap(), f.door);
     let (_, _, body) = get_inside(&f, "/don-thuoc").await;
@@ -1100,6 +1145,9 @@ async fn emergencies_come_first() {
         ("/en/tim-kiem?q=heart+attack", "dau-nguc"),
         ("/ja/tim-kiem?q=%E3%82%84%E3%81%91%E3%81%A9", "bong"),
     ] {
+        if !Lang::SHOWN.contains(&Lang::of_path(uri)) {
+            continue;
+        }
         let (_, _, body) = get(&f.app, uri).await;
         let call = body.find("href=\"tel:115\"").expect("a way to call");
         assert!(call < body.find("class=\"results\"").unwrap_or(usize::MAX));
@@ -1113,7 +1161,7 @@ async fn emergencies_come_first() {
     let (_, _, body) = get(&f.app, "/tim-kiem?q=vitamin").await;
     assert!(!body.contains("tel:115"));
     // Every topic has its part on the page, in every language.
-    for base in ["", "/en", "/ja"] {
+    for base in Lang::SHOWN.iter().map(|l| l.base()) {
         let (_, _, body) = get(&f.app, &format!("{base}/huong-dan/khan-cap")).await;
         for t in &qhealth_content::emergency::TOPICS {
             assert!(
@@ -1144,8 +1192,8 @@ async fn pages_have_a_rail_with_their_parts_and_neighbours() {
         let id = link.split('"').next().unwrap();
         assert_eq!(body.matches(&format!(" id=\"{id}\"")).count(), 1, "{id}");
     }
-    let (_, _, body) = get(&f.app, "/en/theo-tuoi/50-64-tuoi").await;
-    assert!(body.contains("On this page") && body.contains("<li data-sex=\"nu\"><a href=\"#p"));
+    let (_, _, body) = get(&f.app, "/theo-tuoi/50-64-tuoi").await;
+    assert!(body.contains("Trong trang này") && body.contains("<li data-sex=\"nu\"><a href=\"#p"));
 }
 
 /// The rail of an open medicine must not name the ones behind the password.
