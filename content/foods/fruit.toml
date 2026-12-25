@@ -367,3 +367,133 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.27
 cholesterol = 0.0
 nuoc = 31.4
+
+[[food]]
+slug = "tao"
+name = "Táo"
+name_en = "Apple, raw, with skin"
+aliases = ["táo tây", "bom", "táo xanh"]
+group = "fruit"
+summary = "Táo có chất xơ, nhất là khi ăn cả vỏ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09003"]
+[food.per_100g]
+nang-luong = 52.0
+protein = 0.26
+lipid = 0.17
+glucid = 13.81
+chat-xo = 2.4
+duong = 10.39
+canxi = 6.0
+sat = 0.12
+magie = 5.0
+kali = 107.0
+natri = 1.0
+kem = 0.04
+vitamin-c = 4.6
+vitamin-b9 = 3.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 85.56
+
+[[food]]
+slug = "sau-rieng"
+name = "Sầu riêng"
+name_en = "Durian, raw or frozen"
+aliases = ["cơm sầu riêng"]
+group = "fruit"
+summary = "Sầu riêng nhiều đường và chất béo hơn phần lớn trái cây, nên nhiều calo."
+notes = [
+  "Số liệu cho 100 g cơm, không tính hạt.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09422"]
+[food.per_100g]
+nang-luong = 147.0
+protein = 1.47
+lipid = 5.33
+glucid = 27.09
+chat-xo = 3.8
+canxi = 6.0
+sat = 0.43
+magie = 30.0
+kali = 436.0
+natri = 2.0
+kem = 0.28
+vitamin-c = 19.7
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+cholesterol = 0.0
+nuoc = 64.99
+
+[[food]]
+slug = "nuoc-cam"
+name = "Nước cam"
+name_en = "Orange juice, raw"
+aliases = ["nước cam vắt"]
+group = "fruit"
+summary = "Nước cam vắt giàu vitamin C nhưng ít chất xơ hơn ăn cả quả."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09206"]
+[food.per_100g]
+nang-luong = 45.0
+protein = 0.7
+lipid = 0.2
+glucid = 10.4
+chat-xo = 0.2
+duong = 8.4
+canxi = 11.0
+sat = 0.2
+magie = 11.0
+kali = 200.0
+natri = 1.0
+kem = 0.05
+vitamin-c = 50.0
+vitamin-b9 = 30.0
+vitamin-b12 = 0.0
+vitamin-a = 10.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 88.3
+
+[[food]]
+slug = "com-dua"
+name = "Cơm dừa"
+name_en = "Coconut meat, raw"
+aliases = ["dừa nạo", "dừa sợi", "cùi dừa"]
+group = "fruit"
+summary = "Cơm dừa nhiều chất béo bão hòa, nên nhiều calo."
+notes = [
+  "Số liệu cho cơm dừa tươi, không thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12104"]
+[food.per_100g]
+nang-luong = 354.0
+protein = 3.33
+lipid = 33.49
+glucid = 15.23
+chat-xo = 9.0
+duong = 6.23
+canxi = 14.0
+sat = 2.43
+magie = 32.0
+kali = 356.0
+natri = 20.0
+kem = 1.1
+vitamin-c = 3.3
+vitamin-b9 = 26.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 29.7
+cholesterol = 0.0
+nuoc = 46.99

@@ -197,3 +197,36 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 13.81
 cholesterol = 0.0
 nuoc = 0.0
+
+[[food]]
+slug = "mayonnaise"
+name = "Sốt mayonnaise"
+name_en = "Mayonnaise, regular"
+aliases = ["xốt mai ô ne", "mayo"]
+group = "fat"
+summary = "Mayonnaise phần lớn là dầu, nên rất nhiều calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-04025"]
+[food.per_100g]
+nang-luong = 680.0
+protein = 0.96
+lipid = 74.85
+glucid = 0.57
+chat-xo = 0.0
+duong = 0.57
+canxi = 8.0
+sat = 0.21
+magie = 1.0
+kali = 20.0
+natri = 635.0
+kem = 0.15
+vitamin-c = 0.0
+vitamin-b9 = 5.0
+vitamin-b12 = 0.12
+vitamin-a = 16.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 11.7
+cholesterol = 42.0
+nuoc = 21.65

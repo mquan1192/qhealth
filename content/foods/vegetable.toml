@@ -1024,3 +1024,237 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.12
 cholesterol = 0.0
 nuoc = 70.58
+
+[[food]]
+slug = "cai-thia"
+name = "Cải thìa"
+name_en = "Bok choy, raw"
+aliases = ["cải chíp", "cải bẹ trắng"]
+group = "vegetable"
+summary = "Cải thìa ít calo, có canxi, vitamin C và vitamin A."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11116"]
+[food.per_100g]
+nang-luong = 13.0
+protein = 1.5
+lipid = 0.2
+glucid = 2.18
+chat-xo = 1.0
+duong = 1.18
+canxi = 105.0
+sat = 0.8
+magie = 19.0
+kali = 252.0
+natri = 65.0
+kem = 0.19
+vitamin-c = 45.0
+vitamin-b9 = 66.0
+vitamin-b12 = 0.0
+vitamin-a = 223.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 95.32
+
+[[food]]
+slug = "nam-mo"
+name = "Nấm mỡ"
+name_en = "White mushroom, raw"
+aliases = ["nấm mỡ trắng", "nấm mỡ nâu", "nấm nút"]
+group = "vegetable"
+summary = "Nấm mỡ nhiều nước, rất ít calo."
+notes = [
+  "Số liệu là nấm mỡ trắng; nấm mỡ nâu gần tương tự.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11260"]
+[food.per_100g]
+nang-luong = 22.0
+protein = 3.09
+lipid = 0.34
+glucid = 3.26
+chat-xo = 1.0
+duong = 1.98
+canxi = 3.0
+sat = 0.5
+magie = 9.0
+kali = 318.0
+natri = 5.0
+kem = 0.52
+vitamin-c = 2.1
+vitamin-b9 = 17.0
+vitamin-b12 = 0.04
+vitamin-a = 0.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 0.05
+cholesterol = 0.0
+nuoc = 92.45
+
+[[food]]
+slug = "boa-ro"
+name = "Boa rô"
+name_en = "Leek, raw"
+aliases = ["tỏi tây", "hành boa rô"]
+group = "vegetable"
+summary = "Boa rô có vị ngọt nhẹ, dùng thay hành trong món chay và nước dùng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11246"]
+[food.per_100g]
+nang-luong = 61.0
+protein = 1.5
+lipid = 0.3
+glucid = 14.15
+chat-xo = 1.8
+duong = 3.9
+canxi = 59.0
+sat = 2.1
+magie = 28.0
+kali = 180.0
+natri = 20.0
+kem = 0.12
+vitamin-c = 12.0
+vitamin-b9 = 64.0
+vitamin-b12 = 0.0
+vitamin-a = 83.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 83.0
+
+[[food]]
+slug = "rau-chan-vit"
+name = "Rau chân vịt"
+name_en = "Spinach, raw"
+aliases = ["cải bó xôi", "rau bina"]
+group = "vegetable"
+summary = "Rau chân vịt giàu folate, vitamin A và kali, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11457"]
+[food.per_100g]
+nang-luong = 23.0
+protein = 2.86
+lipid = 0.39
+glucid = 3.63
+chat-xo = 2.2
+duong = 0.42
+canxi = 99.0
+sat = 2.71
+magie = 79.0
+kali = 558.0
+natri = 79.0
+kem = 0.53
+vitamin-c = 28.1
+vitamin-b9 = 194.0
+vitamin-b12 = 0.0
+vitamin-a = 469.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 91.4
+
+[[food]]
+slug = "bi-ngoi"
+name = "Bí ngòi"
+name_en = "Zucchini, raw"
+aliases = ["bí ngòi xanh", "bí nụ"]
+group = "vegetable"
+summary = "Bí ngòi nhiều nước, rất ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11477"]
+[food.per_100g]
+nang-luong = 17.0
+protein = 1.21
+lipid = 0.32
+glucid = 3.11
+chat-xo = 1.0
+duong = 2.5
+canxi = 16.0
+sat = 0.37
+magie = 18.0
+kali = 261.0
+natri = 8.0
+kem = 0.32
+vitamin-c = 17.9
+vitamin-b9 = 24.0
+vitamin-b12 = 0.0
+vitamin-a = 10.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.08
+cholesterol = 0.0
+nuoc = 94.79
+
+[[food]]
+slug = "cu-nang"
+name = "Củ năng"
+name_en = "Water chestnut, raw"
+aliases = ["củ mã thầy"]
+group = "vegetable"
+summary = "Củ năng giòn, ngọt, có tinh bột nên nhiều calo hơn rau lá."
+notes = [
+  "Số liệu cho củ tươi. Củ năng đóng hộp ít calo hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11588"]
+[food.per_100g]
+nang-luong = 97.0
+protein = 1.4
+lipid = 0.1
+glucid = 23.94
+chat-xo = 3.0
+duong = 4.8
+canxi = 11.0
+sat = 0.06
+magie = 22.0
+kali = 584.0
+natri = 14.0
+kem = 0.5
+vitamin-c = 4.0
+vitamin-b9 = 16.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 73.46
+
+[[food]]
+slug = "ca-chua-co-dac"
+name = "Cà chua cô đặc"
+name_en = "Tomato paste, no salt added"
+aliases = ["tomato paste", "sốt cà chua cô đặc"]
+group = "vegetable"
+summary = "Cà chua cô đặc đã bay bớt nước nên đậm vị, nhiều kali hơn cà chua tươi."
+notes = [
+  "Số liệu cho loại đóng hộp không thêm muối; loại có muối mặn hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11546"]
+[food.per_100g]
+nang-luong = 82.0
+protein = 4.32
+lipid = 0.47
+glucid = 18.91
+chat-xo = 4.1
+duong = 12.18
+canxi = 36.0
+sat = 2.98
+magie = 42.0
+kali = 1014.0
+natri = 59.0
+kem = 0.63
+vitamin-c = 21.9
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 76.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.1
+cholesterol = 0.0
+nuoc = 73.5

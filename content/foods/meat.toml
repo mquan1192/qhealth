@@ -400,3 +400,103 @@ vitamin-a = 52.0
 acid-beo-bao-hoa = 5.71
 cholesterol = 71.0
 nuoc = 61.84
+
+[[food]]
+slug = "canh-ga"
+name = "Cánh gà"
+name_en = "Chicken wing, meat and skin, raw"
+aliases = ["cánh gà có da"]
+group = "meat"
+summary = "Cánh gà nhiều da nên béo hơn ức và đùi bỏ da."
+notes = [
+  "Số liệu cho thịt và da sống, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05100"]
+[food.per_100g]
+nang-luong = 191.0
+protein = 17.52
+lipid = 12.85
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 11.0
+sat = 0.46
+magie = 16.0
+kali = 187.0
+natri = 84.0
+kem = 1.21
+vitamin-c = 0.0
+vitamin-b9 = 7.0
+vitamin-b12 = 0.25
+vitamin-a = 9.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 3.54
+cholesterol = 111.0
+nuoc = 69.19
+
+[[food]]
+slug = "thit-lon-xay"
+name = "Thịt lợn xay"
+name_en = "Ground pork, raw"
+aliases = ["thịt heo xay", "thịt heo bằm"]
+group = "meat"
+summary = "Thịt lợn xay thường có cả mỡ, nên béo hơn thịt nạc."
+notes = [
+  "Số liệu cho thịt sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10219"]
+[food.per_100g]
+nang-luong = 263.0
+protein = 16.88
+lipid = 21.19
+glucid = 0.0
+chat-xo = 0.0
+canxi = 14.0
+sat = 0.88
+magie = 19.0
+kali = 287.0
+natri = 56.0
+kem = 2.2
+vitamin-c = 0.7
+vitamin-b9 = 5.0
+vitamin-b12 = 0.7
+vitamin-a = 2.0
+acid-beo-bao-hoa = 7.87
+cholesterol = 72.0
+nuoc = 61.06
+
+[[food]]
+slug = "thit-bo-xay"
+name = "Thịt bò xay"
+name_en = "Ground beef, 80% lean, raw"
+aliases = ["thịt bò bằm"]
+group = "meat"
+summary = "Thịt bò xay loại 80% nạc có khoảng một phần năm là mỡ."
+notes = [
+  "Số liệu cho loại 80% nạc, 20% mỡ, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-23572"]
+[food.per_100g]
+nang-luong = 254.0
+protein = 17.17
+lipid = 20.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 18.0
+sat = 1.94
+magie = 17.0
+kali = 270.0
+natri = 66.0
+kem = 4.18
+vitamin-c = 0.0
+vitamin-b9 = 7.0
+vitamin-b12 = 2.14
+vitamin-a = 4.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 7.58
+cholesterol = 71.0
+nuoc = 61.87
