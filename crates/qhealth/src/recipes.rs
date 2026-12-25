@@ -116,6 +116,18 @@ pub fn clock(seconds: u32) -> String {
     format!("{}:{:02}", seconds / 60, seconds % 60)
 }
 
+/// "45 phút", "2 giờ", "1 giờ 30 phút".
+pub fn duration(lib: &Library, minutes: u32) -> String {
+    let (h, m) = (minutes / 60, minutes % 60);
+    let hours = lib.f("{0} giờ", &[&h.to_string()]);
+    let rest = lib.f("{0} phút", &[&m.to_string()]);
+    match (h, m) {
+        (0, _) => rest,
+        (_, 0) => hours,
+        _ => format!("{hours} {rest}"),
+    }
+}
+
 /// The amount of an ingredient for `scale` times the recipe, `≈24 g · 2
 /// muỗng canh`. `setupPortions` in `app.js` writes the same.
 pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
@@ -187,6 +199,9 @@ struct RecipePage<'a> {
     r: &'a Recipe,
     group: &'static str,
     photo: &'a str,
+    work: String,
+    /// Empty when nothing has to wait.
+    wait: String,
     facts: Facts,
     bars: Vec<Bar>,
     salt_share: String,
@@ -256,7 +271,7 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
     );
     let title = lib.f("Cách làm {0}", &[&lower_first(&r.name)]);
     let path = format!("/nau-an/{}", r.slug);
-    let page = chrome(&s, title, about, "thuc-pham", path);
+    let page = chrome(&s, title, about, "nau-an", path);
     // From the salt as printed, so that the page adds up.
     let salt = (lib.recipe_facts(r).salt * 10.0).round() / 10.0;
     let share = salt / SALT_A_DAY * 100.0;
@@ -306,6 +321,12 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
         r,
         group: r.group.label(),
         photo: s.assets.url(&r.photo_file(&r.photo)),
+        work: duration(lib, r.work),
+        wait: if r.wait > 0 {
+            duration(lib, r.wait)
+        } else {
+            String::new()
+        },
         facts,
         bars: bars(lib, r),
         salt_share: lib.lang.num(share.round()),

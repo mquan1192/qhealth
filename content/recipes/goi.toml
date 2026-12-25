@@ -10,6 +10,19 @@ aliases = ["nộm rau muống thịt bò", "gỏi rau muống bò", "gỏi rau m
 group = "salad"
 tags = ["Thịt bò", "Rau", "Trộn", "Xào nhanh"]
 servings = 4
+work = 35
+wait = 15
+tools = [
+  "Đồ chẻ rau muống hoặc dao bén",
+  "Chảo lớn",
+  "Thau nước lạnh và rổ",
+]
+tips = [
+  { title = "Chọn thịt", text = "Dùng thăn bò, lọc hết gân thì xào mới mềm." },
+  { title = "Thay thế", text = "Không có rễ ngò thì dùng lá ngò hoặc hạt ngò. Ớt nhiều hay ít tùy nhà." },
+  { title = "Chuẩn bị trước", text = "Rau, nước trộn và thịt xào làm trước được, để riêng từng thứ. Chỉ trộn lúc sắp ăn." },
+  { title = "Lỗi hay gặp", text = "Rau còn đọng nước thì gỏi nhạt. Cho thịt còn nóng lên rau thì rau héo, mất giòn." },
+]
 summary = "Rau muống chẻ giòn, thịt bò xào nhanh trên lửa lớn, rưới nước trộn chua ngọt có chanh, tỏi và ớt. Hợp làm món khai vị."
 photo = "xong"
 photo_alt = "Đĩa gỏi rau muống thịt bò rắc đậu phộng, ớt đỏ và húng lủi"
@@ -78,10 +91,15 @@ art = "rua-rau"
 start = 41
 end = 63
 brief = "Cắt bỏ lá và phần gốc già, chỉ lấy cọng (lá để dành nấu canh). Rửa cọng rau thật sạch, có thể tráng qua nước muối loãng."
+time = "10 phút"
+uses = [
+  "200 g rau muống",
+]
 body = [
   "Ngắt hết lá, chỉ giữ phần cọng. Lá đừng bỏ, để dành nấu canh.",
   "Cắt bỏ đoạn gốc già.",
-  "Rửa cọng rau dưới vòi nước cho sạch, rồi có thể tráng thêm qua nước muối loãng.",
+  "Rửa cọng rau nhiều lần dưới vòi nước cho thật sạch.",
+  "Muốn kỹ hơn thì tráng lại một lần với nước muối loãng.",
 ]
 photos = [{ file = "b1", alt = "Rửa cọng rau muống dưới vòi nước" }]
 
@@ -91,11 +109,17 @@ art = "che-rau"
 start = 64
 end = 86
 brief = "Chẻ cọng rau thành sợi bằng dao chẻ, hoặc thái vát thật mỏng bằng tay cho giòn hơn. Chẻ tới đâu thả vào nước lạnh tới đó để rau không thâm và giữ độ giòn."
-body = [
-  "Dùng đồ chẻ rau muống để ra sợi nhanh.",
-  "Không có đồ chẻ thì đặt cọng rau lên thớt, thái vát thật mỏng bằng dao. Cách này lâu hơn nhưng rau giòn hơn.",
-  "Chẻ tới đâu, thả ngay vào thau nước lạnh tới đó.",
+time = "10 phút"
+uses = [
+  "Thau nước lạnh",
 ]
+body = [
+  "Có đồ chẻ rau muống thì đẩy từng cọng qua để ra sợi nhanh.",
+  "Không có thì xếp cọng rau lên thớt, thái vát thật mỏng. Cách này lâu hơn nhưng rau giòn hơn.",
+  "Chẻ tới đâu, thả ngay vào thau nước lạnh tới đó.",
+  "Để rau ngâm trong lúc làm các bước tiếp theo.",
+]
+done = "Sợi rau cong lại, bẻ thấy giòn."
 why = "Nước lạnh giữ cho rau giòn và không bị thâm."
 photos = [
   { file = "b2", alt = "Thái vát cọng rau muống trên thớt" },
@@ -108,12 +132,21 @@ art = "nuoc-tron"
 start = 90
 end = 137
 brief = "Cho vào tô 50 g đường, 40 g nước mắm, 30 g nước cốt chanh và 3 g tương ớt. Khuấy tới khi đường tan hết. Thêm 1 tép tỏi và 1 trái ớt băm nhỏ."
-body = [
-  "Cho 50 g đường, 40 g nước mắm và 30 g nước cốt chanh vào tô.",
-  "Thêm 3 g tương ớt. Chỉ một chút để nước trộn đậm vị hơn.",
-  "Khuấy đều tới khi không còn thấy hạt đường dưới đáy tô.",
-  "Băm nhỏ 1 tép tỏi và 1 trái ớt đỏ, cho vào sau cùng.",
+time = "5 phút"
+uses = [
+  "50 g đường",
+  "40 g nước mắm (2 muỗng canh)",
+  "30 g nước cốt chanh (2 muỗng canh)",
+  "3 g tương ớt",
+  "1 tép tỏi, 1 trái ớt",
 ]
+body = [
+  "Cho đường, nước mắm và nước cốt chanh vào tô.",
+  "Thêm 3 g tương ớt. Chỉ một chút để nước trộn đậm và thơm hơn.",
+  "Khuấy tới khi không còn thấy hạt đường dưới đáy tô.",
+  "Băm nhỏ 1 tép tỏi (khoảng 5 g) và 1 trái ớt đỏ, cho vào sau cùng.",
+]
+done = "Nước trong, chua ngọt rõ, tỏi ớt nổi trên mặt."
 why = "Đường tan hết trước thì tỏi và ớt nổi đều trên mặt, nước trộn đẹp mắt."
 photos = [{ file = "b3", alt = "Tô nước trộn màu đỏ cam có tỏi và ớt băm" }]
 
@@ -123,11 +156,17 @@ art = "thai-bo"
 start = 139
 end = 159
 brief = "Lọc bỏ gân trên 200 g thịt thăn bò. Thái lát mỏng 1–2 mm để khi xào thịt chín nhanh và mềm."
+time = "10 phút"
+uses = [
+  "200 g thịt thăn bò",
+]
 body = [
-  "Lọc bỏ phần gân trắng trên miếng thịt thăn.",
-  "Thái thịt thành lát mỏng 1–2 mm.",
+  "Lọc bỏ phần gân trắng trên miếng thịt.",
+  "Thái thành lát mỏng 1–2 mm.",
   "QHealth nhắc thêm: rửa sạch dao, thớt và tay sau khi thái thịt sống, trước khi chạm vào rau.",
 ]
+done = "Lát thịt mỏng đều, không còn gân."
+tip = "Thịt hơi đông thì dễ thái mỏng hơn (mẹo của QHealth)."
 why = "Lát mỏng chín rất nhanh, nên thịt giữ được nước và mềm."
 photos = [{ file = "b4", alt = "Thái thịt thăn bò thành lát mỏng" }]
 
@@ -137,12 +176,20 @@ art = "phi-thom"
 start = 162
 end = 221
 brief = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Làm nóng 2 muỗng canh dầu trong chảo lớn. Cho tất cả vào xào tới khi thơm. Thêm ½ muỗng canh dầu hào."
-body = [
-  "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Không có rễ ngò thì dùng lá ngò hoặc hạt ngò.",
-  "Lấy chảo lớn, làm nóng 2 muỗng canh dầu ăn.",
-  "Cho hành, tỏi, rễ ngò vào, đảo đều tới khi dậy mùi thơm.",
-  "Thêm ½ muỗng canh dầu hào, đảo thêm vài lượt.",
+time = "3–4 phút"
+heat = "Lửa lớn"
+uses = [
+  "2 muỗng canh dầu ăn",
+  "80 g hành tím, 2 tép tỏi (8 g), 1 rễ ngò",
+  "½ muỗng canh dầu hào",
 ]
+body = [
+  "Băm nhỏ hành tím, tỏi và rễ ngò.",
+  "Lấy chảo lớn, làm nóng 2 muỗng canh dầu ăn.",
+  "Cho hành, tỏi, rễ ngò vào, đảo đều tới khi mềm.",
+  "Dậy mùi thơm rõ thì thêm ½ muỗng canh dầu hào, đảo thêm vài lượt.",
+]
+done = "Hành mềm, trong và rất thơm, chưa cháy cạnh."
 why = "Chảo lớn thì thịt không chồng lên nhau, bước sau xào sẽ nhanh và ráo."
 photos = [{ file = "b5", alt = "Hành tím và tỏi băm đang phi trong chảo" }]
 
@@ -152,12 +199,18 @@ art = "xao-bo"
 start = 227
 end = 266
 brief = "Để lửa lớn, cho thịt bò vào đảo thật nhanh. Thịt vừa chín thì tắt bếp ngay để không ra nước và không dai. Để thịt nguội rồi mới trộn."
+time = "1–2 phút"
+heat = "Lửa thật lớn"
+uses = [
+  "Thịt bò đã thái",
+]
 body = [
   "Giữ lửa lớn, cho hết thịt bò vào chảo.",
-  "Đảo nhanh và liên tục cho thịt tơi ra, chín đều.",
+  "Trải mỏng thịt rồi đảo nhanh, liên tục cho tơi ra.",
   "Thịt vừa đổi màu hết thì nhấc chảo khỏi bếp ngay.",
   "Để thịt nguội trong chảo hoặc trút ra tô.",
 ]
+done = "Không còn chỗ đỏ, chảo gần như không có nước."
 why = "Lửa nhỏ hoặc xào lâu thì thịt ra nước và dai. Thịt còn nóng mà trộn thì rau bị héo."
 photos = [
   { file = "b6", alt = "Đảo thịt bò bằng đũa trên lửa lớn" },
@@ -170,11 +223,16 @@ art = "de-rao"
 start = 268
 end = 286
 brief = "Vớt rau ra rổ và để thật ráo. Rau còn nước sẽ làm nhạt nước trộn. Theo cách an toàn: luộc chín rau, thả vào nước đun sôi để nguội, rồi mới để ráo."
-body = [
-  "Vớt rau muống ra rổ, xóc nhẹ vài lần.",
-  "Để rau thật ráo.",
-  "Theo cách an toàn của QHealth: luộc chín rau đã chẻ, thả vào nước đun sôi để nguội, rồi mới vớt ra để ráo.",
+time = "10 phút"
+uses = [
+  "Rau muống đã ngâm",
 ]
+body = [
+  "Vớt rau muống ra rổ, xóc mạnh vài lần.",
+  "Để rau thật ráo.",
+  "Theo cách an toàn của QHealth: luộc chín rau đã chẻ, thả vào nước đun sôi để nguội cho giòn, rồi mới vớt ra để ráo.",
+]
+done = "Cầm lên không còn nước nhỏ giọt."
 why = "Rau còn đọng nước sẽ làm nước trộn bị loãng và nhạt."
 photos = []
 
@@ -184,12 +242,16 @@ art = "tron-goi"
 start = 288
 end = 317
 brief = "Sắp ăn mới trộn. Bày rau ra đĩa, xếp thịt bò cùng hành tỏi lên trên. Rưới nước trộn. Rắc húng lủi, đậu phộng rang và hành phi. Phần nước trộn còn lại để riêng cho ai muốn thêm."
+time = "3 phút"
+uses = [
+  "Húng lủi, 20 g đậu phộng rang, hành phi",
+]
 body = [
   "Chờ tới lúc sắp ăn mới làm bước này.",
   "Bày rau muống ra đĩa, xếp thịt bò lên trên, lấy cả hành tỏi đã phi trong chảo.",
-  "Rưới nước trộn đều khắp đĩa.",
+  "Rưới nước trộn đều khắp đĩa, chừa lại một ít.",
   "Rắc húng lủi, đậu phộng rang và hành phi.",
-  "Để phần nước trộn còn lại ra chén riêng, ai thích đậm thì thêm.",
+  "Phần nước trộn còn lại để ra chén riêng, ai thích đậm thì thêm.",
 ]
 why = "Trộn sớm quá thì rau ra nước và mềm đi."
 photos = [

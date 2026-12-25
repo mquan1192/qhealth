@@ -8,6 +8,19 @@ aliases = ["mực hấp", "mực hấp kiểu Thái", "mực hấp chanh ớt"]
 group = "steam"
 tags = ["Mực", "Hấp", "Kiểu Thái", "Ít béo", "Khai vị"]
 servings = 4
+work = 30
+wait = 0
+tools = [
+  "Xửng hấp",
+  "Dao bén để khía mực",
+  "Kéo sạch",
+]
+tips = [
+  { title = "Thay thế", text = "Đường thốt nốt đổi thành đường cát. Chanh xanh đổi thành chanh vàng. Rễ ngò không có thì dùng lá, kém thơm hơn." },
+  { title = "Độ cay", text = "Người Thái dùng ớt rất cay. Kênh chọn ớt cay vừa để còn nếm được vị sốt. Nên dùng cả ớt xanh và ớt đỏ cho đẹp." },
+  { title = "Đãi khách", text = "Làm sạch mực, cất tủ lạnh trước. Khách tới mới pha sốt và hấp, chỉ mất 5 phút." },
+  { title = "Lỗi hay gặp", text = "Cho mực vào khi nước chưa sôi mạnh, hoặc hấp quá giờ, thì mực dai và ra nhiều nước." },
+]
 summary = "Mực hấp đúng 5 phút cho giòn ngọt, rưới sốt nước mắm, chanh, tỏi, ớt và ngò. Làm nhanh, rất ít chất béo."
 photo = "xong"
 photo_alt = "Đĩa mực hấp phủ tỏi, ớt xanh, ớt đỏ và ngò băm"
@@ -57,13 +70,20 @@ art = "muc"
 start = 27
 end = 74
 brief = "Rút đầu mực, bỏ sống lưng và túi mực đen. Lột da. Bỏ hai mắt và răng mực. Rửa sạch, để ráo."
-body = [
-  "Mực đông lạnh thì rã đông trước.",
-  "Rút đầu ra khỏi thân, lấy bỏ sống lưng trong suốt.",
-  "Bỏ phần đen trong thân; phần trứng màu trắng thì giữ lại.",
-  "Lột da, bỏ hai mắt và phần răng cứng ở đầu.",
-  "Rửa sạch, để ráo.",
+time = "10 phút"
+uses = [
+  "500 g mực ống",
 ]
+body = [
+  "Mực đông lạnh thì để tan đá cho mềm rồi mới làm.",
+  "Một tay giữ thân, một tay nắm đầu mực kéo nhẹ ra.",
+  "Rút bỏ miếng sống lưng trong và cứng nằm trong thân.",
+  "Nhìn vào trong thân, có phần đen thì lấy ra. Phần trắng là trứng mực, giữ lại.",
+  "Lột lớp da bên ngoài.",
+  "Ở phần đầu, bỏ hai mắt và cái răng cứng ở giữa.",
+  "Rửa sạch trong ngoài, để ráo.",
+]
+done = "Mực trắng, trong thân sạch, không còn màu đen."
 photos = [
   { file = "b1", alt = "Rút đầu và làm sạch thân mực" },
   { file = "b1b", alt = "Bỏ mắt và răng mực" },
@@ -75,12 +95,20 @@ art = "nuoc-tron"
 start = 74
 end = 119
 brief = "Hòa tan 40 g đường thốt nốt với 30 ml nước sôi. Thêm 40 g nước mắm và 40 ml nước cốt chanh."
-body = [
-  "Cho đường vào tô, đổ 30 ml nước sôi, khuấy tan.",
-  "Thêm 40 g nước mắm.",
-  "Vắt chanh lấy 40 ml, cho vào.",
-  "Nếm thử: sốt phải chua ngọt rõ, mặn vừa.",
+time = "5 phút"
+uses = [
+  "40 g đường thốt nốt",
+  "30 ml nước sôi",
+  "40 g nước mắm",
+  "40 ml nước cốt chanh",
 ]
+body = [
+  "Cho đường vào tô, đổ 30 ml nước sôi, khuấy tới khi tan hết.",
+  "Thêm 40 g nước mắm. Nước mắm nhiều đạm thì sốt đậm đà hơn.",
+  "Vắt chanh lấy 40 ml, cho vào, khuấy đều.",
+  "Nếm và chỉnh trước khi cho tỏi ớt.",
+]
+done = "Vị chua ngọt rõ, không mặn gắt."
 photos = [
   { file = "b2", alt = "Tô sốt chua ngọt" },
 ]
@@ -91,11 +119,19 @@ art = "cat-rau"
 start = 119
 end = 179
 brief = "Băm nhỏ 15 g tỏi, 25 g ớt xanh, 25 g ớt đỏ và 10 g ngò cả rễ. Không băm quá nhuyễn."
-body = [
-  "Băm nhỏ 15 g tỏi bằng dao.",
-  "Bỏ cuống ớt; không ăn cay thì bỏ hột. Băm nhỏ.",
-  "Rửa kỹ rễ ngò, băm cả rễ và lá.",
+time = "5–10 phút"
+uses = [
+  "15 g tỏi",
+  "25 g ớt xanh, 25 g ớt đỏ",
+  "10 g ngò cả rễ",
 ]
+body = [
+  "Băm nhỏ tỏi bằng dao, đừng băm tới mức nhão.",
+  "Ớt bỏ cuống. Không ăn cay thì bỏ hột. Băm nhỏ.",
+  "Rửa kỹ rễ ngò, băm nhỏ cả rễ và lá.",
+  "Để riêng, tới lúc rưới mới trộn vào sốt.",
+]
+done = "Hạt tỏi ớt rời nhau, còn thấy rõ từng miếng."
 why = "Băm bằng dao thì tỏi thơm và không nát như khi ép."
 photos = [
   { file = "b3", alt = "Băm tỏi trên thớt" },
@@ -108,11 +144,17 @@ art = "muc"
 start = 179
 end = 201
 brief = "Khía ngang thân mực thành từng khoanh, đừng cắt đứt hẳn. Mỗi khoanh khoảng một lóng tay."
-body = [
-  "Đặt mực lên thớt, khía ngang từng đường, giữ một cạnh còn dính.",
-  "Mỗi khoanh khoảng một lóng tay vì mực co lại khi hấp.",
-  "Thích ăn miếng rời thì cắt khoanh luôn.",
+time = "3 phút"
+uses = [
+  "Mực đã làm sạch",
 ]
+body = [
+  "Đặt thân mực nằm ngang trên thớt.",
+  "Khía từng đường song song, giữ một cạnh còn dính để mực nguyên con.",
+  "Mỗi khoanh rộng khoảng một lóng tay, vì mực co lại khi hấp.",
+  "Thích ăn miếng rời thì cắt đứt hẳn thành khoanh.",
+]
+tip = "Lót một chiếc đũa bên dưới thì dao không cắt đứt hẳn (mẹo của QHealth)."
 why = "Để nguyên con thì bày ra đĩa đẹp hơn."
 photos = [
   { file = "b4", alt = "Khía thân mực trên thớt" },
@@ -124,11 +166,18 @@ art = "hap-muc"
 start = 201
 end = 223
 brief = "Nước thật sôi mới cho mực vào. Hấp lửa lớn đúng 5 phút. Mực có trứng thì thêm 1 phút."
-body = [
-  "Đun nước sôi mạnh.",
-  "Xếp mực vào xửng, đậy nắp.",
-  "Hấp lửa lớn 5 phút; mực có trứng thì 6 phút.",
+time = "5–6 phút"
+heat = "Lửa lớn"
+uses = [
+  "Mực, cả phần đầu",
 ]
+body = [
+  "Đun nước trong xửng tới khi sôi thật mạnh.",
+  "Xếp thân và đầu mực vào, đậy kín nắp.",
+  "Bấm giờ đúng 5 phút. Mực có trứng bên trong thì thêm 1 phút.",
+  "Hết giờ thì lấy ra ngay.",
+]
+done = "Mực trắng đục, săn tròn, cắn giòn và ngọt."
 why = "Hấp lâu thì mực dai và ra nước."
 photos = [
   { file = "b5", alt = "Mực xếp trong xửng tre" },
@@ -140,10 +189,12 @@ title = "Cắt rời khoanh mực"
 art = "bay-dia"
 start = 223
 end = 235
-brief = "Lấy mực ra đĩa sâu. Dùng kéo cắt rời các khoanh cho dễ gắp."
+brief = "Gắp mực ra đĩa sâu. Dùng kéo cắt rời các khoanh theo đường đã khía cho dễ gắp."
+time = "2 phút"
 body = [
-  "Cho mực ra đĩa sâu lòng.",
-  "Dùng kéo sạch cắt rời từng khoanh.",
+  "Gắp mực ra đĩa sâu lòng hoặc tô lớn.",
+  "Dùng kéo sạch cắt rời từng khoanh theo đường đã khía.",
+  "Xếp lại thành hình con mực cho đẹp.",
 ]
 photos = [
   { file = "b6", alt = "Cắt rời khoanh mực bằng kéo" },
@@ -155,10 +206,15 @@ art = "ruoi-sot"
 start = 235
 end = 268
 brief = "Trộn tỏi, ớt, ngò vào sốt. Rưới đều lên mực rồi ăn ngay."
+time = "1 phút"
+uses = [
+  "Tô sốt",
+  "Tỏi, ớt, ngò đã băm",
+]
 body = [
   "Cho tỏi, ớt, ngò vào tô sốt, khuấy đều.",
-  "Rưới sốt lên mực còn nóng.",
-  "Khi ăn, gắp mực kèm cả tỏi ớt.",
+  "Rưới hết sốt lên mực còn nóng.",
+  "Dọn ăn ngay. Khi ăn, gắp mực kèm cả tỏi ớt và nước sốt.",
 ]
 why = "Trộn sau cùng thì ngò còn xanh và thơm."
 photos = [

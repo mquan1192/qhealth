@@ -434,6 +434,11 @@ impl Library {
             let v = &r.video;
             fail(r.servings > 0, "servings must be > 0".into());
             fail(!r.steps.is_empty(), "no steps".into());
+            fail(r.work > 0, "work must be > 0 minutes".into());
+            fail(
+                !r.tools.is_empty() && !r.tips.is_empty(),
+                "needs tools and tips".into(),
+            );
             fail(
                 is_video_id(&v.id),
                 format!("video {:?} is not a YouTube id", v.id),

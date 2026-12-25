@@ -8,6 +8,19 @@ aliases = ["súp nấm", "súp chay", "soup nấm"]
 group = "soup"
 tags = ["Nấm", "Đậu hũ non", "Món chay", "Khai vị"]
 servings = 10
+work = 35
+wait = 240
+tools = [
+  "Nồi khoảng 3 lít có nắp",
+  "Vá lỗ hoặc rây",
+  "Chén nhỏ để khuấy bột",
+]
+tips = [
+  { title = "Chọn nấm", text = "Kênh nói dùng loại nấm nào cũng được: nấm rơm thay nấm đùi gà, nấm ngọc châm nâu thay loại trắng." },
+  { title = "Làm trước", text = "Ngâm nấm hương từ sáng hoặc trưa, vì nấm khô cần 3–4 giờ mới mềm. Nước dùng rau củ nấu trước rồi đun sôi lại cũng được." },
+  { title = "Nêm cho đúng", text = "Kênh nêm khoảng 1 muỗng cà phê hạt nêm nấm cho mỗi 500 ml nước, muối cho vào từng chút." },
+  { title = "Lỗi hay gặp", text = "Rót bột một lần hoặc quên khuấy thì bột vón cục. Cắt nấm to quá thì miếng nấm dai, khó ăn chung với súp." },
+]
 summary = "Nước dùng ngọt từ củ cải, cà rốt và boa rô, thêm ba loại nấm, bắp và đậu hũ non. Hợp làm món khai vị cho bữa tiệc."
 photo = "xong"
 photo_alt = "Tô súp nấm có đậu hũ non, bắp và ngò"
@@ -67,11 +80,16 @@ art = "ngam-nuoc"
 start = 27
 end = 45
 brief = "Ngâm 4 tai nấm hương khô trong nước 3–4 giờ. Nấm nở mềm thì vắt ráo."
-body = [
-  "Cho nấm hương khô vào tô, đổ nước ngập.",
-  "Ngâm 3–4 giờ cho nấm nở mềm hẳn.",
-  "Rửa lại, vắt ráo nước.",
+time = "3–4 giờ"
+uses = [
+  "4 tai nấm hương khô",
 ]
+body = [
+  "Cho nấm hương khô vào tô, đổ nước ấm ngập nấm.",
+  "Ngâm 3–4 giờ. Thỉnh thoảng bóp thử, có loại mềm nhanh hơn.",
+  "Nấm nở thì rửa lại cho sạch cát ở mặt dưới, vắt ráo.",
+]
+done = "Bóp thấy mềm đều, giữa tai nấm không còn chỗ cứng."
 photos = [
   { file = "b1", alt = "Nấm hương khô đang ngâm trong tô nước" },
 ]
@@ -82,12 +100,22 @@ art = "noi-day-nap"
 start = 45
 end = 90
 brief = "Cho củ cải, boa rô, cà rốt vào nồi với 1,5 lít nước. Nấu sôi, đậy nắp, để lửa nhỏ 45 phút."
+time = "45 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "500 g củ cải trắng",
+  "300 g boa rô",
+  "200 g cà rốt",
+  "1,5 lít nước",
+]
 body = [
-  "Gọt vỏ, cắt khúc 500 g củ cải trắng và 200 g cà rốt.",
-  "Rửa kỹ 300 g boa rô, cắt khúc.",
-  "Cho hết vào nồi với 1,5 lít nước, nấu lửa lớn tới khi sôi.",
+  "Củ cải và cà rốt gọt vỏ, rửa sạch, cắt khúc.",
+  "Tách từng bẹ boa rô để rửa, vì cát hay kẹt giữa các lá. Cắt khúc.",
+  "Cho hết rau củ vào nồi với 1,5 lít nước, bật bếp cho sôi.",
+  "Sôi rồi thì dùng vá nhấn rau củ xuống cho ngập nước.",
   "Đậy nắp, hạ lửa nhỏ, nấu 45 phút.",
 ]
+done = "Củ cải trong lại và mềm, nước có vị ngọt rõ."
 why = "Nấu lửa nhỏ và đậy nắp thì nước trong, ngọt mà không cạn nhiều."
 photos = [
   { file = "b2", alt = "Củ cải, cà rốt và boa rô trong nồi" },
@@ -100,11 +128,18 @@ art = "cat-rau"
 start = 96
 end = 134
 brief = "Cắt bỏ cuống nấm hương, thái lát mỏng. Cắt gốc nấm ngọc châm, tách rời. Nấm đùi gà cắt nhỏ vừa ăn."
-body = [
-  "Nấm hương: bỏ phần cuống cứng, thái lát mỏng.",
-  "Nấm ngọc châm: cắt gốc, tách ra từng cây.",
-  "Nấm đùi gà: cắt miếng nhỏ vừa ăn.",
+time = "10 phút"
+uses = [
+  "Nấm hương đã ngâm",
+  "200 g nấm đùi gà",
+  "200 g nấm ngọc châm trắng",
 ]
+body = [
+  "Nấm hương: cắt bỏ cuống vì cuống rất cứng, phần mũ thái lát mỏng.",
+  "Nấm ngọc châm: cắt bỏ gốc, tách rời thành từng cây nhỏ.",
+  "Nấm đùi gà: cắt thành miếng nhỏ, cỡ một muỗng múc vừa.",
+]
+done = "Các miếng nấm nhỏ, múc một muỗng có đủ loại."
 photos = [
   { file = "b3", alt = "Các loại nấm đã cắt nhỏ" },
 ]
@@ -115,11 +150,20 @@ art = "khuay-bot"
 start = 134
 end = 178
 brief = "Cắt 300 g đậu hũ non thành khối nhỏ. Để ráo 100 g bắp ngọt. Khuấy 4 muỗng canh bột bắp với 4 muỗng canh nước."
-body = [
-  "Cắt đậu hũ non thành khối vuông nhỏ, nhẹ tay vì dễ vỡ.",
-  "Đổ bắp ra rổ cho ráo nước.",
-  "Khuấy bột bắp với nước tới khi không còn cục.",
+time = "10 phút"
+uses = [
+  "300 g đậu hũ non",
+  "100 g bắp ngọt đóng hộp",
+  "4 muỗng canh bột bắp",
+  "4 muỗng canh nước",
 ]
+body = [
+  "Đậu hũ non cắt khối vuông nhỏ. Đỡ bằng sống dao cho khỏi vỡ.",
+  "Bắp hộp đổ ra rổ, bỏ phần nước trong hộp.",
+  "Cho 4 muỗng canh bột bắp và 4 muỗng canh nước vào chén, khuấy tới khi mịn.",
+]
+done = "Chén bột lỏng như sữa, không còn hạt bột."
+tip = "Đậu hũ non thay cho trứng trong súp thường, làm súp béo và mềm."
 photos = [
   { file = "b4", alt = "Đậu hũ non cắt khối nhỏ" },
 ]
@@ -130,10 +174,14 @@ art = "loc-nuoc"
 start = 178
 end = 190
 brief = "Sau 45 phút, vớt hết rau củ ra, chỉ giữ nước dùng."
+time = "3 phút"
 body = [
-  "Dùng vá lỗ vớt củ cải, cà rốt và boa rô ra.",
-  "Giữ lại phần nước trong nồi.",
+  "Đủ 45 phút thì tắt bếp.",
+  "Dùng vá lỗ vớt hết củ cải, cà rốt và boa rô.",
+  "Để rau củ trên rổ cho nước chảy hết xuống nồi, vì phần nước này rất ngọt.",
 ]
+done = "Trong nồi chỉ còn nước trong, màu vàng nhạt."
+tip = "Rau củ vớt ra vẫn ăn được, chấm nước tương."
 photos = [
   { file = "b5", alt = "Vớt rau củ ra khỏi nồi nước dùng" },
 ]
@@ -144,13 +192,25 @@ art = "noi-soi"
 start = 190
 end = 237
 brief = "Nấu sôi lại. Cho nấm hương, nấm đùi gà, bắp, rồi nấm ngọc châm. Nêm 2 muỗng cà phê muối trước, nếm rồi mới thêm. Cho đậu hũ non vào sau."
-body = [
-  "Nấu nước dùng sôi trở lại.",
-  "Cho nấm hương, nấm đùi gà và bắp vào trước.",
-  "Cho nấm ngọc châm vào sau.",
-  "Nêm 2 muỗng cà phê muối và 3 muỗng cà phê hạt nêm nấm, nếm thử rồi mới thêm phần muối còn lại.",
-  "Cho đậu hũ non vào, khuấy nhẹ.",
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Các loại nấm",
+  "Bắp",
+  "Đậu hũ non",
+  "2–2,5 muỗng cà phê muối",
+  "3 muỗng cà phê hạt nêm nấm",
 ]
+body = [
+  "Đun nước dùng sôi trở lại.",
+  "Cho nấm hương vào trước, rồi tới nấm đùi gà. Hai loại này nấu lâu vẫn không nát.",
+  "Cho bắp vào, khuấy đều.",
+  "Cho nấm ngọc châm vào sau.",
+  "Nêm 2 muỗng cà phê muối và 3 muỗng cà phê hạt nêm nấm. Nếm thử, nhạt mới thêm ½ muỗng muối còn lại.",
+  "Cho đậu hũ non vào cuối cùng, khuấy thật nhẹ.",
+]
+done = "Nấm chín mềm, nước ngọt và vừa miệng."
+tip = "Khuấy mạnh sau khi cho đậu hũ thì đậu hũ nát."
 why = "Nêm từ từ thì không bị lỡ tay mặn."
 photos = [
   { file = "b6", alt = "Nồi súp có nấm, bắp và đậu hũ non" },
@@ -162,12 +222,20 @@ art = "khuay-bot"
 start = 237
 end = 283
 brief = "Để lửa vừa. Khuấy lại chén bột rồi rót từ từ, vừa rót vừa khuấy. Nấu sôi thêm 1–2 phút. Thêm 1 muỗng canh dầu mè."
-body = [
-  "Khuấy lại chén bột bắp vì bột hay lắng xuống đáy.",
-  "Rót từ từ vào nồi, tay kia khuấy đều.",
-  "Nấu sôi thêm 1–2 phút cho bột chín.",
-  "Tắt bếp, thêm 1 muỗng canh dầu mè.",
+time = "1–2 phút sôi"
+heat = "Lửa vừa"
+uses = [
+  "Chén bột bắp đã khuấy",
+  "1 muỗng canh dầu mè",
 ]
+body = [
+  "Khuấy lại chén bột, vì bột lắng xuống đáy rất nhanh.",
+  "Một tay rót bột từ từ thành dòng nhỏ, tay kia khuấy súp liên tục theo một chiều.",
+  "Thấy súp vừa sánh thì ngừng rót.",
+  "Đun sôi thêm 1–2 phút cho bột chín.",
+  "Tắt bếp, cho 1 muỗng canh dầu mè nguyên chất vào.",
+]
+done = "Súp trong lại và sánh, không còn màu trắng đục của bột sống."
 why = "Rót hết một lần thì bột vón cục."
 photos = [
   { file = "b7", alt = "Rót bột bắp vào nồi súp" },
@@ -179,9 +247,13 @@ art = "to-canh"
 start = 290
 end = 305
 brief = "Múc súp ra tô. Rắc ngò, hành lá và tiêu. Ăn lúc còn nóng."
+time = "3 phút"
+uses = [
+  "Hành lá, ngò, tiêu",
+]
 body = [
-  "Múc súp ra tô.",
-  "Rắc ngò, hành lá và tiêu.",
+  "Múc súp ra chén nhỏ. Lượng này được hơn 10 chén.",
+  "Rắc ngò, hành lá cắt nhỏ và tiêu.",
   "Dọn ăn ngay khi còn nóng.",
 ]
 photos = []
@@ -194,6 +266,21 @@ aliases = ["canh chua", "canh chua miền Nam", "canh chua cá hồi", "canh chu
 group = "soup"
 tags = ["Cá", "Rau", "Miền Nam", "Cơm nhà"]
 servings = 4
+work = 45
+wait = 15
+tools = [
+  "Nồi khoảng 2 lít",
+  "Chảo nhỏ để phi tỏi",
+  "Rây lọc",
+  "Cân nhỏ (nếu có)",
+]
+tips = [
+  { title = "Chọn nguyên liệu", text = "Thơm vừa chín tới, mắt to thì chua ngọt cân bằng. Cà chua chín nhưng còn cứng. Cá phải thật tươi." },
+  { title = "Thay thế", text = "Không có ngò om thì dùng ngò gai. Không thích tỏi phi thì dùng hành phi. Loại cá nào cũng được, kênh hay dùng đầu cá vì nước ngọt hơn." },
+  { title = "Cách thứ hai trong video", text = "Nấu 50 g thơm, 100 g cà chua, 70 g me với 1 lít nước trên lửa vừa khoảng 45 phút, còn 200 g nước cốt thì lọc. Kênh nói nước cốt để tủ lạnh được 1–2 tuần." },
+  { title = "Lỗi hay gặp", text = "Thả cá khi nước chưa sôi, hoặc còn sót mang và máu bầm, thì canh tanh. Cho rau sớm quá thì rau mềm nhũn." },
+  { title = "Khi nào nấu", text = "Nấu xong ăn ngay là ngon nhất." },
+]
 summary = "Canh chua miền Nam nấu với me, thơm và cà chua, cá không tanh, rau còn giòn. Đây là cách nấu nhanh hằng ngày trong hai cách ở video."
 photo = "xong"
 photo_alt = "Tô canh chua cá có thơm, cà chua, đậu bắp, giá và tỏi phi"
@@ -263,12 +350,19 @@ art = "cat-rau"
 start = 71
 end = 120
 brief = "Gọt vỏ thơm, cắt theo đường chéo để bỏ mắt. Lấy 100 g, thái lát dày. Cắt cà chua thành múi."
-body = [
-  "Cắt đầu, gọt vỏ trái thơm.",
-  "Mắt thơm nằm theo đường chéo; cắt rãnh theo các đường đó để bỏ mắt.",
-  "Rửa sạch, cân 100 g (khoảng ¼ trái), thái lát hơi dày.",
-  "Cắt 1 trái cà chua (100 g) thành 6 múi.",
+time = "10 phút"
+uses = [
+  "100 g thơm (khoảng ¼ trái)",
+  "100 g cà chua (1 trái)",
 ]
+body = [
+  "Cắt bỏ đầu trái thơm, gọt vỏ từ trên xuống.",
+  "Mắt thơm nằm theo đường chéo. Cắt rãnh chữ V dọc theo các đường đó để bỏ mắt.",
+  "Rửa sạch, cân 100 g, thái lát hơi dày, khoảng hơn nửa phân.",
+  "Cà chua bỏ cuống, cắt thành 6 múi.",
+  "Chia thơm và cà chua làm hai phần bằng nhau: một phần xào trước, một phần cho vào sau.",
+]
+done = "Miếng thơm sạch mắt, các miếng dày đều nhau."
 photos = [
   { file = "b1", alt = "Trái thơm đã gọt vỏ và bỏ mắt" },
 ]
@@ -279,12 +373,21 @@ art = "phi-thom"
 start = 262
 end = 289
 brief = "Cho tỏi băm vào chảo, đổ dầu vừa ngập. Phi lửa vừa tới khi vàng nhạt. Đổ qua rây, giữ cả tỏi và dầu."
-body = [
-  "Băm tỏi, cho vào chảo với dầu vừa ngập.",
-  "Phi trên lửa vừa, đảo đều.",
-  "Tỏi vừa vàng nhạt thì đổ ngay qua rây.",
-  "Để riêng tỏi giòn và dầu tỏi.",
+time = "5 phút"
+heat = "Lửa vừa"
+uses = [
+  "Tỏi băm",
+  "Dầu ăn vừa ngập tỏi",
 ]
+body = [
+  "Băm tỏi đều tay cho chín cùng lúc.",
+  "Cho tỏi vào chảo nhỏ, đổ dầu vừa ngập.",
+  "Bật lửa vừa, đảo đều tay.",
+  "Tỏi vừa ngả vàng nhạt thì đổ ngay qua rây đặt trên chén.",
+  "Để riêng tỏi giòn và dầu tỏi, cả hai đều dùng tới.",
+]
+done = "Tỏi vàng nhạt, rời nhau. Để nguội thì giòn."
+tip = "Đừng đợi tỏi vàng đậm trong chảo, vì tỏi còn chín thêm sau khi vớt."
 why = "Tỏi còn chín thêm nhờ dầu nóng, đợi vàng đậm mới đổ ra thì bị đắng."
 photos = [
   { file = "b2", alt = "Tỏi phi vàng để ráo dầu trên rây" },
@@ -296,13 +399,21 @@ art = "ca-uop"
 start = 301
 end = 399
 brief = "Chọn cá thật tươi. Bỏ mang và máu bầm, cạo vảy và nhớt. Xát 2 muỗng cà phê đường lên cá, để 15 phút rồi rửa sạch."
-body = [
-  "Chọn cá mắt trong, thân trơn, không có mùi nặng.",
-  "Bỏ mang và các cục máu đỏ sẫm trong đầu cá.",
-  "Cạo vảy và lớp nhớt, rửa bằng nước lạnh rồi để ráo.",
-  "Xát 2 muỗng cà phê đường lên cá tới khi đường tan.",
-  "Để 15 phút, thấy cá ra nước thì rửa lại dưới vòi.",
+time = "15 phút ướp"
+uses = [
+  "Đầu cá hoặc khúc cá hồi",
+  "2 muỗng cà phê đường",
 ]
+body = [
+  "Khi mua, chọn cá mắt trong, thân trơn, không có mùi nặng.",
+  "Kiểm tra trong đầu cá: còn mang thì cắt bỏ, thấy cục máu đỏ sẫm cũng lấy ra hết.",
+  "Cạo sạch vảy và lớp nhớt bên ngoài.",
+  "Rửa bằng nước lạnh. Không ngâm giấm hay muối, vì dễ làm thịt cá đổi vị.",
+  "Đeo găng, xát 2 muỗng cà phê đường lên cá tới khi đường tan hết. Để 15 phút.",
+  "Rửa lại dưới vòi nước lạnh, để ráo.",
+]
+done = "Cá hết trơn, thịt săn hơn và gần như không còn mùi tanh."
+tip = "Cá thật tươi thì có thể bỏ bước xát đường."
 why = "Đường kéo bớt nước và nhớt ra, thịt cá săn lại và bớt tanh."
 photos = [
   { file = "b3", alt = "Rửa đầu cá dưới vòi nước" },
@@ -315,12 +426,20 @@ art = "cat-rau"
 start = 399
 end = 460
 brief = "Cắt đôi 40 g đậu bắp. Cắt 20 g bạc hà, rửa 50 g giá. Cắt 10 g ngò om dài 2 cm."
-body = [
-  "Đậu bắp cắt đôi; cắt nhỏ quá thì canh bị nhớt.",
-  "Bạc hà tước vỏ, cắt lát xéo.",
-  "Rửa sạch giá.",
-  "Ngò om cắt khúc khoảng 2 cm, không băm nhuyễn. Không có thì dùng ngò gai.",
+time = "5 phút"
+uses = [
+  "40 g đậu bắp",
+  "20 g bạc hà",
+  "50 g giá",
+  "10 g ngò om",
 ]
+body = [
+  "Đậu bắp rửa sạch, chỉ cắt đôi.",
+  "Bạc hà tước vỏ, cắt lát xéo.",
+  "Giá rửa sạch, để ráo. Thích ăn nhiều thì thêm.",
+  "Ngò om cắt khúc khoảng 2 cm, không băm nhỏ. Chia hai phần.",
+]
+tip = "Cắt đậu bắp mỏng quá thì canh bị nhớt."
 photos = [
   { file = "b4", alt = "Đĩa rau gồm cà chua, đậu bắp, giá và thơm" },
   { file = "b4b", alt = "Cắt ngò om trên thớt" },
@@ -332,11 +451,18 @@ art = "loc-nuoc"
 start = 562
 end = 595
 brief = "Đổ 200 ml nước sôi vào 70 g me. Dầm cho tan rồi lọc qua rây, chỉ lấy nước."
-body = [
-  "Cho 70 g me vào tô, đổ 200 ml nước sôi.",
-  "Dùng muỗng dầm tới khi me tan.",
-  "Lọc qua rây, bỏ hột và xơ.",
+time = "5 phút"
+uses = [
+  "70 g me vắt",
+  "200 ml nước sôi",
 ]
+body = [
+  "Cho me vào tô, đổ 200 ml nước sôi.",
+  "Chờ một lúc cho me mềm, rồi dùng muỗng dầm tới khi me tan.",
+  "Đổ qua rây, ép nhẹ bằng muỗng để lấy hết nước.",
+  "Bỏ phần hột và xơ.",
+]
+done = "Nước me nâu, hơi sánh, không lẫn hột."
 why = "Nước sôi làm me mềm ngay, dầm nhanh hơn nước nguội."
 photos = [
   { file = "b5", alt = "Dầm me trong tô nước nóng" },
@@ -348,11 +474,20 @@ art = "xao-rau"
 start = 595
 end = 634
 brief = "Làm nóng 1 muỗng canh dầu tỏi. Cho một nửa thơm và một nửa cà chua vào, xào lửa vừa tới khi mềm và thơm."
-body = [
-  "Làm nóng 1 muỗng canh dầu tỏi trong nồi.",
-  "Cho 50 g thơm và 50 g cà chua vào.",
-  "Xào lửa vừa tới khi mềm và dậy mùi.",
+time = "3 phút"
+heat = "Lửa vừa"
+uses = [
+  "1 muỗng canh dầu tỏi",
+  "50 g thơm",
+  "50 g cà chua",
 ]
+body = [
+  "Làm nóng 1 muỗng canh dầu tỏi trong nồi nấu canh.",
+  "Chưa có dầu tỏi thì phi 2 tép tỏi băm với 1 muỗng canh dầu, vàng thì vớt tỏi ra.",
+  "Cho 50 g thơm và 50 g cà chua vào.",
+  "Xào tới khi cả hai mềm và dậy mùi.",
+]
+done = "Cà chua mềm, dầu ngả màu cam đỏ."
 why = "Xào trước thì nước canh có màu đẹp và thơm hơn."
 photos = [
   { file = "b6", alt = "Xào thơm và cà chua trong nồi" },
@@ -364,12 +499,22 @@ art = "noi-soi"
 start = 628
 end = 679
 brief = "Đổ 800 ml nước và nước me vào. Nấu lửa lớn tới khi sôi. Nêm 45 g đường, 10 g muối. Vớt bọt."
-body = [
-  "Đổ 800 ml nước vào nồi, thêm nước me đã lọc.",
-  "Nấu lửa lớn tới khi sôi.",
-  "Nêm 45 g đường và 10 g muối.",
-  "Vớt bọt cho nước trong.",
+time = "5 phút"
+heat = "Lửa lớn"
+uses = [
+  "800 ml nước",
+  "Nước me đã lọc",
+  "45 g đường (3 muỗng canh)",
+  "10 g muối",
 ]
+body = [
+  "Đổ 800 ml nước vào nồi, thêm hết nước me.",
+  "Vặn lửa lớn cho sôi.",
+  "Nêm 45 g đường và 10 g muối, khuấy tan.",
+  "Bọt nổi lên thì vớt bỏ.",
+]
+done = "Nước sôi mạnh, trong, vị chua ngọt đã rõ nhưng còn hơi nhạt."
+tip = "Bắt đầu với 45 g đường. Có công thức dùng 60 g, kênh thấy ngọt quá."
 why = "Nêm ít đường trước, thiếu thì thêm; lỡ ngọt quá thì khó sửa."
 photos = [
   { file = "b7", alt = "Nồi nước canh đang sôi với thơm và cà chua" },
@@ -381,13 +526,20 @@ art = "noi-soi"
 start = 679
 end = 711
 brief = "Nước sôi mạnh mới thả cá. Nấu khoảng 15 phút, trở cá một lần. Cá chín thì nêm 20 g nước mắm, rồi vớt cá ra."
-body = [
-  "Chờ nước sôi mạnh rồi mới thả cá.",
-  "Không đậy nắp, nấu khoảng 15 phút với đầu cá lớn; miếng nhỏ thì nhanh hơn.",
-  "Trở cá một lần cho chín đều.",
-  "Nêm 20 g nước mắm, nếm lại.",
-  "Nhẹ tay vớt cá ra tô.",
+time = "12–15 phút"
+heat = "Sôi, không đậy nắp"
+uses = [
+  "Cá đã làm sạch",
+  "20 g nước mắm (1 muỗng canh)",
 ]
+body = [
+  "Chờ nước sôi thật mạnh rồi mới thả cá.",
+  "Giữ nước sôi đều, không đậy nắp. Có bọt thì vớt.",
+  "Đầu cá lớn nấu khoảng 15 phút, giữa chừng nhẹ tay trở một lần. Miếng nhỏ hơn thì khoảng 12 phút.",
+  "Cá chín thì nêm 20 g nước mắm, nếm lại.",
+  "Dùng vá lớn nhẹ tay vớt cá ra đĩa hoặc tô.",
+]
+done = "Thịt cá đục màu, tách thớ dễ khi dùng đũa ấn nhẹ."
 why = "Thả cá lúc nước chưa sôi thì canh dễ bị tanh."
 photos = [
   { file = "b8", alt = "Đầu cá đang nấu trong nồi canh" },
@@ -399,12 +551,20 @@ art = "noi-soi"
 start = 711
 end = 741
 brief = "Để lửa lớn. Cho phần thơm, cà chua còn lại, bạc hà và đậu bắp vào. Canh sôi lại thì tắt bếp ngay. Thêm nửa phần ngò om."
+time = "2 phút"
+heat = "Lửa lớn"
+uses = [
+  "Phần thơm, cà chua còn lại",
+  "Đậu bắp, bạc hà",
+  "5 g ngò om",
+]
 body = [
-  "Vặn lửa lớn cho nước sôi lại.",
-  "Cho phần thơm và cà chua còn lại, bạc hà, đậu bắp vào.",
-  "Canh vừa sôi mạnh trở lại thì tắt bếp.",
+  "Vớt cá xong thì vặn lửa lớn cho nước sôi lại.",
+  "Cho thơm, cà chua còn lại, bạc hà và đậu bắp vào cùng lúc.",
+  "Canh vừa sôi mạnh trở lại thì tắt bếp ngay.",
   "Cho nửa phần ngò om vào nồi.",
 ]
+done = "Đậu bắp xanh tươi, rau còn giòn."
 why = "Rau chín nhanh thì còn giòn và xanh."
 photos = [
   { file = "b9", alt = "Cho rau thơm vào nồi canh" },
@@ -416,12 +576,21 @@ art = "to-canh"
 start = 741
 end = 772
 brief = "Xếp giá vào tô cùng cá. Chan canh thật nóng lên cho giá vừa chín. Rưới dầu tỏi, rắc ngò om, tỏi phi và tiêu."
-body = [
-  "Xếp giá sống vào tô cùng với cá.",
-  "Chan nước canh thật nóng lên trên.",
-  "Rưới ½ muỗng canh dầu tỏi.",
-  "Rắc phần ngò om còn lại, 1 muỗng canh tỏi phi và chút tiêu.",
+time = "3 phút"
+uses = [
+  "50 g giá",
+  "½ muỗng canh dầu tỏi",
+  "1 muỗng canh tỏi phi",
+  "5 g ngò om, tiêu",
 ]
+body = [
+  "Xếp giá sống vào tô lớn, đặt cá lên trên.",
+  "Chan canh thật nóng vào cho giá vừa chín tới.",
+  "Rưới ½ muỗng canh dầu tỏi.",
+  "Rắc ngò om còn lại, 1 muỗng canh tỏi phi và chút tiêu.",
+]
+done = "Vị hơi nghiêng về ngọt, chua dịu và đậm."
+tip = "Nếm lại trước khi dọn. Thiếu ngọt thì thêm chút đường lúc này vẫn kịp."
 photos = [
   { file = "b9b", alt = "Tô canh chua cá với giá và rau thơm" },
 ]

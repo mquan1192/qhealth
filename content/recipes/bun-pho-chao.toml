@@ -8,6 +8,21 @@ aliases = ["cháo gà", "gỏi gà", "gỏi gà rau răm", "gà xé phay"]
 group = "noodle"
 tags = ["Thịt gà", "Cháo", "Gỏi", "Bữa gia đình"]
 servings = 4
+work = 60
+wait = 120
+tools = [
+  "Nồi lớn từ 5 lít để luộc gà",
+  "Nồi đáy dày để nấu cháo",
+  "Máy xay cầm tay hoặc vá",
+  "Vá vớt bọt",
+]
+tips = [
+  { title = "Chọn gà", text = "Gà mái già cho nước ngọt nhưng phải nấu lâu. Gà ta thả vườn còn ngon hơn và chỉ cần 40–60 phút." },
+  { title = "Thay thế", text = "Không có rễ ngò thì bỏ qua, nước dùng chỉ kém thơm một chút. Không có dầu hành thì dùng dầu ăn thường." },
+  { title = "Sắp xếp thời gian", text = "Ngâm hành tây ngay khi gà vừa sôi, vì hành cần ít nhất 1 giờ. Gà gần chín thì bắt đầu rang gạo." },
+  { title = "Dùng hết nước dùng", text = "Nấu cháo chỉ hết khoảng 1,5 lít. Phần còn lại dùng nấu bún, miến hoặc hủ tiếu." },
+  { title = "Lỗi hay gặp", text = "Trộn gỏi quá sớm thì gỏi ra nước và nhạt. Nêm gà quá mặn thì khi chấm thêm muối tiêu chanh sẽ gắt." },
+]
 summary = "Một con gà làm hai món: nước luộc nấu cháo với gạo và nếp, thịt xé trộn gỏi với hành tây chua ngọt và rau răm."
 photo = "xong"
 photo_alt = "Tô cháo gà rắc hành phi, hành lá và gừng sợi"
@@ -82,12 +97,23 @@ art = "luoc-ga"
 start = 31
 end = 83
 brief = "Rửa sạch gà, bỏ phao câu. Cho vào nồi với 2 củ hành tây, 50 g tỏi, rễ ngò, 2,5 lít nước và 2 muỗng cà phê muối."
-body = [
-  "Gà đông lạnh thì rã đông trong ngăn mát từ tối hôm trước.",
-  "Rửa sạch, nhổ lông còn sót, cắt bỏ phao câu.",
-  "Cho gà, 2 củ hành tây, 50 g tỏi và 10 g rễ ngò vào nồi.",
-  "Đổ 2,5 lít nước, thêm 2 muỗng cà phê muối.",
+time = "10 phút"
+uses = [
+  "1 con gà mái già 1,3 kg",
+  "400 g hành tây (2 củ lớn)",
+  "50 g tỏi (khoảng 4 tép lớn)",
+  "10 g rễ ngò",
+  "2,5 lít nước",
+  "2 muỗng cà phê muối",
 ]
+body = [
+  "Gà đông lạnh thì lấy ra từ tối hôm trước, để ngăn mát cho tan đá hẳn.",
+  "Rửa gà thật kỹ, nhổ hết lông còn sót. Cắt bỏ phao câu.",
+  "Bóc vỏ 2 củ hành tây, để nguyên củ. Bóc vỏ tỏi. Rửa rễ ngò cho sạch đất.",
+  "Đặt gà vào nồi lớn, thêm hành tây, tỏi và rễ ngò.",
+  "Đổ 2,5 lít nước, cho 2 muỗng cà phê muối. Nhà ăn mặn hơn thì kênh dùng 2,5 muỗng.",
+]
+done = "Nước ngập gần hết con gà."
 photos = [
   { file = "b1", alt = "Gà, hành tây và rễ ngò trong nồi" },
 ]
@@ -97,14 +123,19 @@ title = "Luộc gà"
 art = "luoc-ga"
 start = 83
 end = 112
-brief = "Đun lửa lớn tới khi sôi, vớt bọt. Đậy nắp nấu 90–120 phút, giữa chừng trở gà. Gà ta thả vườn chỉ cần 40–60 phút."
+brief = "Đun lửa lớn tới khi sôi, vớt sạch bọt. Hạ lửa, đậy nắp nấu 90–120 phút. Sau 45 phút thì trở gà. Gà ta thả vườn chỉ cần 40–60 phút."
+time = "90–120 phút"
+heat = "Lửa lớn, rồi nhỏ"
 body = [
-  "Đun lửa lớn tới khi sôi.",
-  "Vớt sạch bọt.",
-  "Đậy nắp, nấu 90–120 phút với gà mái già.",
-  "Khoảng 45 phút thì trở gà cho chín đều.",
-  "Dùng gà ta thả vườn thì 40–60 phút là đủ.",
+  "Đậy nồi, để lửa lớn nhất cho mau sôi.",
+  "Khi sôi, bọt nổi lên thì dùng vá vớt sạch. Vớt vài lần cho nước trong.",
+  "Hạ lửa cho nước sôi nhẹ, đậy nắp.",
+  "Sau khoảng 45 phút, trở gà một lần. Nồi ít nước nên phần nổi lên trên chín chậm hơn.",
+  "Nấu tiếp cho đủ 90–120 phút. Trong video, gà mái già chín mềm sau 1 giờ 40 phút.",
+  "Dùng gà ta thả vườn thì chỉ nấu 40–60 phút.",
 ]
+done = "Đâm đũa vào chỗ dày nhất của đùi thấy mềm, nước chảy ra trong, không còn hồng."
+tip = "Thích thịt dai thì dừng ở 90 phút, thích mềm thì nấu đủ 120 phút."
 why = "Gà già cần nấu lâu mới mềm, đổi lại nước rất ngọt."
 photos = [
   { file = "b2", alt = "Nồi gà đang sôi, vớt bọt" },
@@ -117,11 +148,21 @@ art = "ngam-nuoc"
 start = 112
 end = 146
 brief = "Khuấy 50 ml đường, 50 ml giấm và 100 ml nước lạnh. Thái mỏng 100 g hành tây, ngâm ít nhất 1 giờ."
-body = [
-  "Khuấy đường, giấm và nước lạnh tới khi tan đường.",
-  "Thái mỏng 100 g hành tây.",
-  "Ngâm ít nhất 1 giờ; ngâm lâu hơn thì bớt hăng.",
+time = "Ngâm từ 1 giờ"
+uses = [
+  "100 g hành tây",
+  "50 ml đường",
+  "50 ml giấm",
+  "100 ml nước lạnh",
 ]
+body = [
+  "Làm bước này trong lúc chờ gà chín.",
+  "Cho đường, giấm và nước lạnh vào tô, khuấy tới khi đường tan hết.",
+  "Bóc vỏ hành tây, thái lát thật mỏng.",
+  "Thả hành vào nước giấm đường, nhấn cho ngập.",
+  "Ngâm ít nhất 1 giờ. Không thích mùi hăng thì ngâm lâu hơn.",
+]
+done = "Hành trong lại, ăn thử thấy giòn, chua ngọt và gần hết hăng."
 photos = [
   { file = "b3", alt = "Thái mỏng hành tây" },
 ]
@@ -132,11 +173,19 @@ art = "xe-ga"
 start = 146
 end = 213
 brief = "Trộn 1,5 muỗng canh dầu hành nóng với ½ muỗng cà phê bột nghệ. Vớt gà ra, phết lên da cho vàng."
-body = [
-  "Trộn dầu hành còn nóng với bột nghệ.",
-  "Gà chín thì vớt ra.",
-  "Gạn phần dầu trong phía trên, phết đều lên da gà.",
+time = "5 phút"
+uses = [
+  "1,5 muỗng canh dầu hành còn nóng",
+  "½ muỗng cà phê bột nghệ",
 ]
+body = [
+  "Phi hành xong, lấy ngay 1,5 muỗng canh dầu còn nóng.",
+  "Cho bột nghệ vào dầu, khuấy đều rồi để lắng.",
+  "Gà chín thì vớt ra, để ráo nước.",
+  "Chỉ lấy phần dầu trong phía trên, phết đều lên da gà.",
+]
+done = "Da gà bóng và vàng đều, không dính cặn nghệ."
+tip = "Xé gỏi thì có thể bỏ qua. Bước này đáng làm khi bày gà nguyên miếng cho phở, hủ tiếu."
 why = "Bước này chỉ để da gà vàng đẹp, làm gỏi thì bỏ qua cũng được."
 photos = [
   { file = "b4", alt = "Phết dầu nghệ lên da gà" },
@@ -148,11 +197,22 @@ art = "nau-com"
 start = 213
 end = 259
 brief = "Vo 75 g gạo thơm và 75 g nếp. Phi đầu hành với 1 muỗng canh dầu tới khi vàng nhạt. Cho gạo vào rang lửa vừa 1 phút."
-body = [
-  "Vo sạch gạo thơm và nếp, để ráo.",
-  "Phi 3 đầu hành trắng với 1 muỗng canh dầu tới khi thơm và vàng nhạt.",
-  "Cho gạo và nếp vào, đảo nhanh trên lửa vừa khoảng 1 phút.",
+time = "1 phút rang"
+heat = "Lửa vừa"
+uses = [
+  "75 g gạo thơm",
+  "75 g gạo nếp",
+  "1 muỗng canh dầu hành",
+  "3 đầu hành trắng",
 ]
+body = [
+  "Trộn gạo thơm với nếp (tổng cộng khoảng 1 chén cơm gạo), vo sạch, để ráo.",
+  "Làm nóng 1 muỗng canh dầu trong nồi nấu cháo, lửa vừa.",
+  "Cho 3 đầu hành trắng vào, đảo tới khi thơm và vàng nhạt.",
+  "Đổ hết gạo vào, đảo nhanh và liên tục khoảng 1 phút cho hạt nào cũng áo dầu.",
+]
+done = "Gạo khô, hơi trong ở rìa và có mùi thơm, chưa ngả màu."
+tip = "Đảo liên tục, vì gạo dưới đáy cháy rất nhanh."
 why = "Rang gạo thì cháo thơm hơn. Nếp làm cháo sánh."
 photos = [
   { file = "b5", alt = "Rang gạo với đầu hành" },
@@ -164,11 +224,18 @@ art = "noi-day-nap"
 start = 259
 end = 297
 brief = "Đổ 500 ml nước dùng gà vào, gỡ gạo dính đáy. Sôi thì đậy nắp, để lửa nhỏ 15 phút."
+time = "15 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "500 ml nước dùng gà",
+]
 body = [
   "Đổ 500 ml nước dùng gà vào nồi gạo.",
-  "Dùng muỗng gỡ nhẹ gạo dính đáy nồi.",
-  "Sôi lại thì đậy nắp, hạ lửa nhỏ, nấu 15 phút.",
+  "Dùng vá đẩy nhẹ sát đáy để gỡ những hạt gạo dính.",
+  "Chờ nước sôi lại thì đậy nắp.",
+  "Hạ lửa nhỏ (bếp trong video để mức 3 trên 9), nấu 15 phút, không mở nắp nhiều lần.",
 ]
+done = "Nước rút xuống ngang mặt gạo, hạt gạo chín và nở."
 why = "Nấu ít nước trước thì gạo nở nhanh, cháo mau xong."
 photos = [
   { file = "b6", alt = "Gạo nấu với nước dùng gà" },
@@ -180,11 +247,15 @@ art = "xay"
 start = 297
 end = 313
 brief = "Lấy đầu hành ra. Dùng máy xay cầm tay xay sơ cho cháo mịn vừa."
+time = "1 phút"
 body = [
-  "Vớt đầu hành ra.",
-  "Xay sơ vài nhịp, để còn hạt.",
+  "Nhấc nồi ra khỏi bếp.",
+  "Vớt 3 đầu hành trắng ra, chỉ xay phần gạo.",
+  "Dùng máy xay cầm tay xay sơ vài nhịp, để còn lẫn hạt gạo vỡ.",
   "Không có máy thì dùng vá đánh mạnh tay cho hạt vỡ bớt.",
 ]
+done = "Gạo vỡ khoảng một nửa, hỗn hợp đặc và sánh."
+tip = "Xay kỹ quá thì cháo thành hồ, mất cảm giác có hạt."
 photos = [
   { file = "b7", alt = "Xay sơ gạo bằng máy cầm tay" },
 ]
@@ -195,11 +266,19 @@ art = "noi-soi"
 start = 313
 end = 340
 brief = "Đổ thêm 1 lít nước dùng, khuấy đều. Nấu lửa nhỏ 15 phút. Thích loãng thì dùng 1,2–1,5 lít."
-body = [
-  "Đổ thêm 1 lít nước dùng, khuấy cho gạo tan đều.",
-  "Nấu lửa nhỏ, sôi lăn tăn khoảng 15 phút.",
-  "Thích loãng thì thêm nước dùng.",
+time = "15 phút"
+heat = "Lửa nhỏ"
+uses = [
+  "1 lít nước dùng gà",
 ]
+body = [
+  "Đặt nồi lại lên bếp, đổ 1 lít nước dùng vào.",
+  "Khuấy từ đáy lên cho gạo tan đều, không còn vón.",
+  "Đun tới khi sôi lăn tăn, giữ lửa nhỏ 15 phút.",
+  "Thỉnh thoảng khuấy sát đáy cho khỏi khét.",
+  "Thích cháo loãng thì dùng 1,2–1,5 lít nước dùng.",
+]
+done = "Cháo sánh, múc lên chảy chậm và đều, không tách nước."
 photos = [
   { file = "b8", alt = "Nồi cháo đang nấu lửa nhỏ" },
 ]
@@ -210,12 +289,21 @@ art = "xe-ga"
 start = 340
 end = 381
 brief = "Xé thịt gà thành miếng. Trộn với 5 g muối, 1 muỗng cà phê tiêu và 1 muỗng canh nước cốt chanh."
-body = [
-  "Tách cánh và đùi bằng dao để da còn đẹp.",
-  "Xé thịt thành miếng to nhỏ tùy thích.",
-  "Trộn với 5 g muối và 1 muỗng cà phê tiêu.",
-  "Thêm 1 muỗng canh nước cốt chanh.",
+time = "10 phút"
+uses = [
+  "Gà đã luộc",
+  "5 g muối",
+  "1 muỗng cà phê tiêu",
+  "1 muỗng canh nước cốt chanh",
 ]
+body = [
+  "Chờ gà bớt nóng. Dùng dao tách cánh và đùi trước để da không rách.",
+  "Xé phần thịt còn lại theo thớ, miếng to nhỏ tùy thích.",
+  "Rắc 5 g muối và 1 muỗng cà phê tiêu, trộn đều.",
+  "Thêm 1 muỗng canh nước cốt chanh, trộn lại rồi nếm.",
+]
+done = "Vị mặn nhẹ, hơi chua, không ngọt như các món gỏi khác."
+tip = "Nêm nhạt tay, vì khi ăn còn chấm muối tiêu chanh."
 why = "Nêm vừa thôi vì khi ăn còn chấm muối tiêu chanh."
 photos = [
   { file = "b9", alt = "Thịt gà xé trong tô" },
@@ -227,12 +315,19 @@ art = "tron-ga"
 start = 381
 end = 429
 brief = "Vớt hành tây để ráo, cho vào gà. Thêm 15 g rau răm cắt nhỏ, trộn đều. Sắp ăn mới trộn."
-body = [
-  "Vớt hành tây ra khỏi nước ngâm, để ráo.",
-  "Cho hành vào thịt gà.",
-  "Thêm 15 g rau răm cắt vừa, trộn đều.",
-  "Ăn ngay sau khi trộn.",
+time = "5 phút"
+uses = [
+  "Hành tây đã ngâm",
+  "15 g rau răm",
 ]
+body = [
+  "Vớt hành tây ra rổ cho ráo. Thích gỏi hơi ướt thì chừa lại một ít nước ngâm.",
+  "Rau răm rửa sạch, cắt vừa, đừng cắt quá nhỏ kẻo mất mùi.",
+  "Cho hành vào thịt gà, trộn đều.",
+  "Cho rau răm vào sau cùng, trộn nhẹ thêm vài lượt.",
+]
+done = "Gỏi ráo, rau răm còn xanh."
+tip = "Chỉ trộn ngay trước khi ăn."
 photos = [
   { file = "b9b", alt = "Trộn gỏi gà với rau răm" },
 ]
@@ -243,12 +338,19 @@ art = "to-chao"
 start = 429
 end = 485
 brief = "Nêm 2 muỗng cà phê bột nêm vào cháo. Múc ra tô, rắc hành phi, hành lá, ngò, gừng sợi và tiêu. Ăn với gỏi gà."
-body = [
-  "Khuấy cháo, nêm 2 muỗng cà phê bột nêm.",
-  "Múc ra tô.",
-  "Rắc hành phi, hành lá, ngò, gừng non cắt sợi và tiêu.",
-  "Ăn kèm gỏi gà, bắp cải hoặc giá.",
+time = "5 phút"
+uses = [
+  "2 muỗng cà phê bột nêm gà",
+  "Hành phi, hành lá, ngò, gừng non, tiêu",
 ]
+body = [
+  "Khuấy cháo từ đáy lên, xem độ đặc. Đặc quá thì thêm nước dùng.",
+  "Nêm 2 muỗng cà phê bột nêm, nếm lại. Ai thích đậm thì thêm chút nước mắm trong tô.",
+  "Gừng non cắt sợi thật nhỏ. Cắt nhỏ hành lá và ngò.",
+  "Múc cháo ra tô, rắc hành phi, hành lá, ngò, gừng và tiêu.",
+  "Dọn cùng gỏi gà, bắp cải hoặc giá, và chén muối tiêu chanh.",
+]
+tip = "Gừng và tiêu làm tô cháo ấm và thơm hơn, hợp ngày lạnh."
 photos = [
   { file = "b10", alt = "Rắc rau lên tô cháo gà" },
 ]

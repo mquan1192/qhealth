@@ -8,6 +8,19 @@ aliases = ["cơm chiên", "cơm rang", "cơm chiên tôm", "cơm rang tôm", "c�
 group = "rice"
 tags = ["Tôm", "Trứng", "Cơm", "Bữa trưa"]
 servings = 3
+work = 35
+wait = 20
+tools = [
+  "Nồi cơm điện",
+  "Chảo lớn",
+  "Vá xới cơm",
+]
+tips = [
+  { title = "Tỉ lệ gạo", text = "Nấu nhiều người thì giữ 2 phần gạo dẻo với 1 phần gạo khô xốp." },
+  { title = "Thay thế", text = "Tôm đổi thành thịt gà. Rau có thể thêm bông cải xanh hoặc đậu Hà Lan." },
+  { title = "Chuẩn bị trước", text = "Cắt rau, bóc tôm, đập trứng xong hết rồi mới bật bếp, vì các bước chiên nối nhau rất nhanh." },
+  { title = "Lỗi hay gặp", text = "Lửa nhỏ hoặc nấu cơm nhiều nước thì cơm bết. Xào tôm lâu thì tôm co và dai. Không cần thêm nước tương hay nước mắm." },
+]
 summary = "Trộn hai loại gạo để hạt cơm tơi mà vẫn dẻo, chiên với bơ, tỏi, tôm và trứng. Không cần nước tương hay nước mắm."
 photo = "xong"
 photo_alt = "Đĩa cơm chiên tôm trứng trên lá chuối, có ớt và chanh"
@@ -69,11 +82,19 @@ art = "nau-com"
 start = 49
 end = 144
 brief = "Vo sạch 160 g gạo dẻo và 80 g gạo khô xốp, để ráo. Nấu với 280 ml nước như nấu cơm thường."
-body = [
-  "Trộn 2 phần gạo dẻo với 1 phần gạo khô xốp.",
-  "Vo sạch, để ráo nước cho dễ canh lượng.",
-  "Cho vào nồi với 280 ml nước, nấu như thường.",
+time = "Nấu như thường"
+uses = [
+  "160 g gạo dẻo (jasmine)",
+  "80 g gạo khô xốp (basmati)",
+  "280 ml nước",
 ]
+body = [
+  "Trộn hai loại gạo. Tổng cộng khoảng 1,5 cốc đong của nồi cơm điện.",
+  "Vo sạch, đổ ra rây cho thật ráo để lượng nước được đúng.",
+  "Cho gạo vào nồi với 280 ml nước, tức khoảng 1,5 cốc đong.",
+  "Bấm nút nấu cơm thường.",
+]
+done = "Cơm chín, hạt khô và rời, vẫn dẻo."
 why = "Hai loại gạo trộn lại thì hạt cơm tơi mà vẫn dẻo."
 photos = [
   { file = "b1", alt = "Gạo đã vo để ráo trên rây" },
@@ -85,11 +106,19 @@ art = "cat-rau"
 start = 144
 end = 211
 brief = "Cắt hạt lựu 80 g cà rốt và 50 g hành tây. Cắt nhỏ 20 g hành lá. Băm 15 g tỏi."
+time = "10 phút"
+uses = [
+  "80 g cà rốt (1 củ)",
+  "50 g hành tây (½ củ)",
+  "20 g hành lá",
+  "15 g tỏi",
+]
 body = [
-  "Gọt vỏ cà rốt, cắt hạt lựu nhỏ.",
-  "Cắt hành tây cùng cỡ.",
-  "Hành lá lấy phần xanh, cắt nhỏ.",
-  "Băm nhỏ 15 g tỏi.",
+  "Làm trong lúc chờ cơm chín.",
+  "Cà rốt gọt vỏ, cắt hạt lựu nhỏ.",
+  "Hành tây cắt hạt lựu cùng cỡ với cà rốt.",
+  "Hành lá chỉ lấy phần xanh, cắt nhỏ.",
+  "Tỏi đập dập rồi băm nhỏ. Chia ba, hai phần để xào tôm, một phần để chiên trứng.",
 ]
 photos = [
   { file = "b2", alt = "Cắt cà rốt thành thanh rồi hạt lựu" },
@@ -101,12 +130,18 @@ art = "tom"
 start = 211
 end = 245
 brief = "Bóc vỏ tôm, rút chỉ lưng. Chẻ đôi theo chiều dọc. Đập sẵn 3 quả trứng ra chén."
+time = "10 phút"
+uses = [
+  "12 con tôm (130 g sau khi bóc vỏ)",
+  "3 quả trứng gà",
+]
 body = [
-  "Tôm đông lạnh thì rã đông trong nước lạnh.",
+  "Tôm đông lạnh thì ngâm nước lạnh cho tan đá.",
   "Rửa sạch, bóc vỏ, rút chỉ đen trên lưng.",
   "Chẻ đôi con tôm theo chiều dọc.",
-  "Đập sẵn 3 quả trứng ra chén.",
+  "Đập sẵn 3 quả trứng ra chén, để nguyên lòng đỏ, chưa cần đánh.",
 ]
+tip = "Rửa sạch tay, dao và thớt sau khi làm tôm sống."
 why = "Tôm chẻ đôi chín nhanh và dễ ăn chung với cơm."
 photos = [
   { file = "b3", alt = "Chẻ đôi con tôm trên thớt" },
@@ -117,11 +152,17 @@ title = "Xới tơi cơm"
 art = "nau-com"
 start = 261
 end = 276
-brief = "Cơm chín thì lấy ra, xới tơi. Không cần để nguội."
-body = [
-  "Cơm vừa chín thì mở nắp, xới tơi bằng muỗng cơm.",
-  "Chiên được ngay, không cần chờ nguội.",
+brief = "Cơm vừa chín thì lấy ra, xới từ đáy lên cho tơi. Chiên luôn, không cần để nguội."
+time = "2 phút"
+uses = [
+  "Cơm vừa chín",
 ]
+body = [
+  "Lấy lòng nồi ra khỏi nồi cơm điện.",
+  "Dùng vá xới từ đáy lên cho cơm tơi và bay bớt hơi nước.",
+  "Chiên luôn, không cần chờ nguội hay để qua đêm.",
+]
+done = "Hạt cơm ráo, tách rời nhau."
 photos = [
   { file = "b4", alt = "Cơm đã xới tơi" },
 ]
@@ -132,12 +173,22 @@ art = "xao-tom"
 start = 276
 end = 360
 brief = "Đun 15 g bơ và 1 muỗng canh dầu với hai phần ba số tỏi, lửa lớn. Tỏi thơm thì cho tôm vào. Nêm 1 muỗng cà phê bột nêm và 1/3 muỗng cà phê tiêu. Xào khoảng 1 phút, múc ra."
-body = [
-  "Cho 15 g bơ, 1 muỗng canh dầu và hai phần ba số tỏi vào chảo lớn.",
-  "Đảo lửa lớn tới khi bơ tan và tỏi thơm.",
-  "Cho tôm vào, nêm 1 muỗng cà phê bột nêm và 1/3 muỗng cà phê tiêu.",
-  "Xào khoảng 1 phút, tôm hồng đều thì múc ra tô.",
+time = "1 phút xào"
+heat = "Lửa lớn"
+uses = [
+  "15 g bơ, 1 muỗng canh dầu",
+  "2/3 lượng tỏi băm",
+  "Tôm",
+  "1 muỗng cà phê bột nêm, 1/3 muỗng cà phê tiêu",
 ]
+body = [
+  "Đặt chảo lớn lên bếp, cho bơ, dầu và hai phần ba số tỏi vào.",
+  "Bật lửa lớn, đảo liên tục cho bơ tan hết.",
+  "Tỏi vừa thơm thì cho tôm vào.",
+  "Nêm bột nêm và tiêu, đảo đều, vét đáy chảo cho khỏi cháy.",
+  "Xào khoảng 1 phút rồi trút hết ra tô, kể cả phần nước tôm.",
+]
+done = "Tôm vừa chuyển hồng đều, chưa cuộn tròn."
 why = "Xào lâu thì tôm co lại và dai."
 photos = [
   { file = "b5", alt = "Xào tôm với bơ tỏi" },
@@ -150,12 +201,20 @@ art = "xao-rau"
 start = 360
 end = 424
 brief = "Chảo nóng lại, cho cà rốt và 1/5 muỗng cà phê muối, xào 45 giây. Thêm hành tây xào 30 giây. Múc ra."
-body = [
-  "Vặn lửa lớn, cho cà rốt vào với 1/5 muỗng cà phê muối.",
-  "Đảo nhanh 45 giây tới khi cà rốt trong lại.",
-  "Thêm hành tây, đảo 30 giây; thích giòn thì 15 giây.",
-  "Múc hết ra tô, kể cả phần dầu.",
+time = "Hơn 1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Cà rốt",
+  "1/5 muỗng cà phê muối",
+  "Hành tây",
 ]
+body = [
+  "Đặt lại chảo lên lửa lớn, chờ phần dầu còn lại nóng lên.",
+  "Cho cà rốt và 1/5 muỗng cà phê muối vào, đảo nhanh 45 giây.",
+  "Thêm hành tây, đảo tiếp 30 giây. Thích hành giòn thì chỉ 15 giây.",
+  "Trút hết ra tô riêng, cả phần dầu màu cam.",
+]
+done = "Cà rốt trong lại, hành còn hơi giòn."
 photos = [
   { file = "b6", alt = "Xào cà rốt hạt lựu" },
   { file = "b6b", alt = "Xào thêm hành tây" },
@@ -167,11 +226,22 @@ art = "trung-chao"
 start = 424
 end = 490
 brief = "Cho 15 g bơ, ½ muỗng canh dầu và phần tỏi còn lại vào chảo. Tỏi thơm thì đổ trứng, thêm 1/5 muỗng cà phê muối, khuấy nhanh."
-body = [
-  "Cho phần bơ, dầu và tỏi còn lại vào chảo, phi thơm trên lửa lớn.",
-  "Đổ trứng vào, đánh tan lòng đỏ ngay trong chảo.",
-  "Rắc 1/5 muỗng cà phê muối, khuấy nhanh.",
+time = "Dưới 1 phút"
+heat = "Lửa lớn"
+uses = [
+  "15 g bơ, ½ muỗng canh dầu",
+  "Tỏi còn lại",
+  "3 quả trứng",
+  "1/5 muỗng cà phê muối",
 ]
+body = [
+  "Cho bơ, dầu và phần tỏi còn lại vào chảo, bật lửa lớn.",
+  "Tỏi thơm thì đổ trứng vào.",
+  "Dùng vá chọc vỡ lòng đỏ, khuấy nhanh cho lẫn lòng trắng.",
+  "Rắc 1/5 muỗng cà phê muối, khuấy tiếp.",
+]
+done = "Trứng đông thành mảng nhỏ nhưng mặt còn ướt."
+tip = "Đảo liên tục để tỏi dưới đáy không cháy."
 photos = [
   { file = "b7", alt = "Đổ trứng vào chảo bơ tỏi" },
   { file = "b7b", alt = "Trứng đảo vừa chín tới" },
@@ -183,11 +253,19 @@ art = "com-chien"
 start = 490
 end = 538
 brief = "Trứng gần chín thì cho hết cơm vào. Đảo lửa lớn, thêm ½ muỗng cà phê muối. Chiên tới khi hạt cơm rời nhau."
+time = "1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Toàn bộ cơm",
+  "½ muỗng cà phê muối",
+]
 body = [
   "Trứng còn hơi ướt thì cho hết cơm vào.",
-  "Đảo đều, vét đáy chảo cho khỏi cháy.",
-  "Thêm ½ muỗng cà phê muối, đảo thêm 30 giây tới khi hạt cơm rời nhau.",
+  "Đảo từ đáy lên cho trứng bám đều hạt cơm, vét đáy chảo thường xuyên.",
+  "Rắc ½ muỗng cà phê muối, giữ lửa lớn.",
+  "Đảo thêm khoảng 30 giây.",
 ]
+done = "Hạt cơm bóng, rời nhau, trứng đã chín hẳn."
 why = "Trứng còn ướt sẽ bám quanh hạt cơm."
 photos = [
   { file = "b8", alt = "Chiên cơm với trứng" },
@@ -199,11 +277,19 @@ art = "com-chien"
 start = 538
 end = 575
 brief = "Cho tôm và nước tôm vào đảo 15–20 giây. Thêm rau củ và hành lá, đảo thêm 15–20 giây rồi tắt bếp."
-body = [
-  "Cho tôm và phần nước tôm vào, đảo 15–20 giây.",
-  "Thêm cà rốt, hành tây và hành lá.",
-  "Đảo thêm 15–20 giây rồi tắt bếp.",
+time = "30–40 giây"
+heat = "Lửa lớn"
+uses = [
+  "Tôm và nước tôm",
+  "Cà rốt, hành tây",
+  "20 g hành lá",
 ]
+body = [
+  "Cho tôm và cả phần nước tôm vào, đảo 15–20 giây.",
+  "Cho cà rốt, hành tây và hành lá vào.",
+  "Đảo thêm 15–20 giây rồi nhấc chảo ra khỏi bếp.",
+]
+done = "Cơm khô ráo, hành lá còn xanh."
 photos = [
   { file = "b9", alt = "Cho hành lá và cà rốt vào cơm chiên" },
 ]
@@ -214,10 +300,14 @@ art = "bay-dia"
 start = 575
 end = 625
 brief = "Dọn ăn ngay khi nóng. Rắc tiêu, ớt lát, vắt thêm chút chanh."
+time = "2 phút"
+uses = [
+  "Tiêu, ớt lát, chanh",
+]
 body = [
-  "Xới cơm ra đĩa.",
-  "Rắc tiêu và ớt lát.",
-  "Vắt chút chanh khi ăn cho đỡ ngấy.",
+  "Xới cơm ra đĩa, dọn ngay lúc nóng.",
+  "Rắc tiêu, thích cay thì thêm vài lát ớt.",
+  "Đặt một miếng chanh bên cạnh như người Thái, vắt lên cho đỡ ngấy.",
 ]
 photos = [
   { file = "b9b", alt = "Cơm chiên hạt tơi trong muỗng" },
