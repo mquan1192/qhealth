@@ -19,7 +19,7 @@ powershell -ExecutionPolicy Bypass -File cai-dat.ps1
 .\qvideo.exe kiem
 ```
 
-`cai-dat.ps1` tải FFmpeg, whisper.cpp và mô hình nghe vào thư mục con `cong-cu`, có so SHA-256. Có card NVIDIA (máy nhà dùng RTX 3070, 8 GB) thì lấy bản CUDA và mô hình lớn `large-v3` khoảng 3 GB; không có card thì lấy bản CPU và mô hình rút gọn. `kiem` báo còn thiếu gì.
+`cai-dat.ps1` tải FFmpeg, whisper.cpp và mô hình nghe vào thư mục con `cong-cu`, có so SHA-256. Có card NVIDIA (đã thử với RTX 3070 Ti, 8 GB) thì lấy bản CUDA và mô hình lớn `large-v3` khoảng 3 GB; không có card thì lấy bản CPU và mô hình rút gọn. `kiem` báo còn thiếu gì.
 
 Việc đọc và nén video cũng giao cho card; card báo lỗi thì chương trình tự làm bằng CPU. Nghe chậm quá thì chạy lại `cai-dat.ps1 -MoHinh large-v3-turbo-q5_0`, rồi ghi file mô hình đó vào dòng `mo_hinh` của `qvideo.toml`.
 
@@ -35,7 +35,7 @@ Chép video vào thư mục `video` (thư mục con cũng được, Takeout gi�
 .\qvideo.exe chay --chi 12-mon.csv      # chỉ các video có link trong file này
 ```
 
-- File được ghép theo mã video trong tên, hoặc theo tên cộng độ dài. File nào chưa chắc thì chương trình không đoán: ghi `tên file,mã video` vào `ghep-tay.csv` rồi chạy lại.
+- File được ghép theo mã video trong tên (mã đặt trong ngoặc vuông như `Tên món [mã video].mp4` thì không cần có trong danh sách), hoặc theo tên cộng độ dài. File nào chưa chắc thì chương trình không đoán: ghi `tên file,mã video` vào `ghep-tay.csv` rồi chạy lại.
 - Tắt giữa chừng không sao. Chạy lại thì video đã xong chỉ mất vài giây; thêm phụ đề hay mô tả sau cũng được nhận. `--lam-lai` để làm lại từ đầu.
 
 ## Kết quả

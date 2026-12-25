@@ -16,6 +16,8 @@ const FPS: u32 = 30;
 pub struct Probe {
     pub seconds: f64,
     pub audio: bool,
+    /// Stored on its side with a note to turn it, as phones do.
+    pub turned: bool,
 }
 
 /// Runs a program; the error has the end of what it said.
@@ -98,7 +100,7 @@ pub fn probe(c: &Config, file: &Path) -> Result<Probe, String> {
         "-of",
         "json",
         "-show_entries",
-        "format=duration:stream=codec_type",
+        "format=duration:stream=codec_type:stream_side_data=rotation",
         file,
     ];
     let out = run(&c.ffprobe(), &a, None)?;
@@ -116,6 +118,12 @@ pub fn probe(c: &Config, file: &Path) -> Result<Probe, String> {
         Some(seconds) if has("video") => Ok(Probe {
             seconds,
             audio: has("audio"),
+            turned: v["streams"].as_array().is_some_and(|s| {
+                s.iter()
+                    .flat_map(|s| s["side_data_list"].as_array().into_iter().flatten())
+                    .filter_map(|d| d["rotation"].as_f64())
+                    .any(|r| r % 180.0 != 0.0)
+            }),
         }),
         _ => Err("không phải file video, hoặc file hỏng".into()),
     }
@@ -143,7 +151,13 @@ impl Way {
 
 /// One reading of the big file makes both the small copy (800 × 450, 30
 /// frames a second, no sound) and the sound for Whisper.
-pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Result<Way, String> {
+pub fn split(
+    c: &Config,
+    file: &Path,
+    small: &Path,
+    sound: Option<&Path>,
+    turned: bool,
+) -> Result<Way, String> {
     let small_part = part_of(small);
     let sound_part = sound.map(part_of);
     let make = |way: Way| {
@@ -171,7 +185,7 @@ pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Res
         }
         a.extend(args!["-i", file, "-map", "0:v:0", "-an", "-vf", filter]);
         a.extend(if way == Way::Processor {
-            args!["-c:v", "libx264", "-preset", "veryfast", "-crf", "20"]
+            args!["-c:v", "libx264", "-preset", "veryfast", "-crf", "23"]
         } else {
             args![
                 "-c:v",
@@ -181,7 +195,7 @@ pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Res
                 "-rc",
                 "vbr",
                 "-cq",
-                "21",
+                "27",
                 "-b:v",
                 "0"
             ]
@@ -203,9 +217,12 @@ pub fn split(c: &Config, file: &Path, small: &Path, sound: Option<&Path>) -> Res
         }
         run(&c.ffmpeg(), &a, None)
     };
-    // The card may lack the codec or the memory, and cannot turn a video
-    // filmed upright: each way gives in to the next.
-    let ways: &[Way] = if c.card {
+    // The card may lack the codec or the memory: each way gives in to the
+    // next. It scales before the turn of a video filmed upright, so that one
+    // would come out too small.
+    let ways: &[Way] = if c.card && turned {
+        &[Way::Shared, Way::Processor]
+    } else if c.card {
         &[Way::Card, Way::Shared, Way::Processor]
     } else {
         &[Way::Processor]

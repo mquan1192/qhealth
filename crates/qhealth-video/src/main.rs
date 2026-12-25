@@ -476,12 +476,18 @@ fn one(
     });
     // Vietnamese first when there are several.
     captions.sort_by_key(|p| !file_name(p).to_ascii_lowercase().contains(".vi"));
-    let audio = media::probe(c, &f.path)?.audio;
+    let media::Probe { audio, turned, .. } = media::probe(c, &f.path)?;
     let can_listen = c.mo_hinh.is_some() && media::version(&c.whisper(), "-h").is_ok();
     let listen = captions.is_empty() && audio && can_listen && !heard.exists();
     if !small.exists() || (listen && !sound.exists()) {
         let clock = Instant::now();
-        let way = media::split(c, &f.path, &small, listen.then_some(sound.as_path()))?;
+        let way = media::split(
+            c,
+            &f.path,
+            &small,
+            listen.then_some(sound.as_path()),
+            turned,
+        )?;
         println!(
             "      bản nhỏ: {:.1} giây, {}",
             clock.elapsed().as_secs_f64(),
