@@ -166,6 +166,22 @@ fn child_fever_never_leads_with_aspirin() {
     assert_eq!(lib.search("aspirin cho trẻ em", 1)[0].url, "/thuoc/aspirin");
 }
 
+/// "Sốt" is a fever on this site, and a sauce only next to food.
+#[test]
+fn a_sauce_is_no_fever() {
+    let lib = Library::load().expect("content");
+    for q in ["sốt", "sot", "trẻ bị sốt", "sốt cao"] {
+        for h in lib.search(q, 10) {
+            let food = h.url.starts_with("/nau-an") || h.url.starts_with("/thuc-pham/");
+            assert!(!food, "{q}: {}", h.url);
+        }
+    }
+    for q in ["sườn sốt dầu hào", "suon sot dau hao"] {
+        assert_eq!(lib.search(q, 1)[0].url, "/nau-an/suon-sot-dau-hao", "{q}");
+    }
+    assert_eq!(lib.search("sốt mận", 1)[0].url, "/thuc-pham/sot-man");
+}
+
 #[test]
 fn whole_words_and_diacritics() {
     let lib = Library::load().expect("content");

@@ -557,6 +557,21 @@ thead th.num { text-align: right; }
 .condition :is(td, th) { min-width: 5.5rem; }
 
 /* ---------- recipes */
+.filters { display: grid; gap: .75rem; margin-block: 1.25rem 0; }
+.filter { min-width: 0; }
+.filter h2 { margin: 0 0 .35rem; font-size: .95rem; font-weight: 650; }
+.filter .age-chips a, .chip-off { gap: .45rem; padding: 0 .95rem; font-weight: 600; }
+.filter .age-chips a { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.filter .age-chips a:hover { box-shadow: inset 0 0 0 1px var(--c-food); }
+.filter .age-chips a[aria-current="true"] { background: var(--c-food); color: var(--bg); box-shadow: none; }
+.filter .n { font-weight: 500; font-variant-numeric: tabular-nums; color: var(--muted); }
+.filter [aria-current="true"] .n { color: inherit; }
+.chip-off { display: flex; align-items: center; min-height: 2.75rem; border-radius: 999px; border: 1px dashed var(--line); color: var(--muted); white-space: nowrap; }
+.found { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.25rem; margin-bottom: 1rem; }
+.found h2 { margin: 0; }
+.drops { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.drops li { margin: 0; }
+@media (min-width: 60rem) { .filter { display: grid; grid-template-columns: 9.5rem 1fr; align-items: start; } .filter h2 { margin: 0; line-height: 2.75rem; } }
 .tile-wide { grid-column: 1 / -1; }
 @media (min-width: 40rem) and (max-width: 47.99rem), (min-width: 60rem) and (max-width: 79.99rem) { .home-tiles .tile-wide { grid-column: span 2; } }
 .home .tile-wide { min-height: 4.5rem; }
@@ -575,7 +590,7 @@ thead th.num { text-align: right; }
 .btn-line { background: transparent; color: var(--ink); border-color: var(--muted); }
 .btn-line:hover { background: var(--surface-2); filter: none; }
 .recipe-warn p:last-child { margin-bottom: 0; }
-.bars { list-style: none; padding: 0; display: grid; grid-template-columns: max-content minmax(4rem, 1fr) max-content; gap: .5rem .75rem; align-items: center; font-size: .95rem; }
+.bars { list-style: none; padding: 0; display: grid; grid-template-columns: fit-content(50%) minmax(4rem, 1fr) max-content; gap: .5rem .75rem; align-items: center; font-size: .95rem; }
 .bars li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; margin: 0; line-height: 1.3; }
 .bars svg { width: 100%; height: 1rem; stroke: none; }
 .bars rect { fill: var(--surface-2); }
@@ -590,7 +605,7 @@ thead th.num { text-align: right; }
 .part label { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .7rem; min-height: 2.75rem; padding-block: .3rem; cursor: pointer; }
 .part input, .motion input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--brand); flex: none; }
 .part-name { flex: 1 1 6rem; }
-.part-amount { font-weight: 650; font-variant-numeric: tabular-nums; }
+.part-amount { margin-left: auto; font-weight: 650; font-variant-numeric: tabular-nums; }
 .part label:has(:checked) :is(.part-name, .part-amount) { color: var(--muted); text-decoration: line-through; }
 .portions { display: flex; align-items: center; gap: .35rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); padding: .15rem; }
 .portions[hidden] { display: none; }

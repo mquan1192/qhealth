@@ -73,7 +73,7 @@
   <ul class="bars">{% for b in bars %}<li><span>{{ b.name }}</span><svg aria-hidden="true"><rect width="100%" height="100%" rx="5"/><rect class="v" width="{{ b.width }}%" height="100%" rx="5"/></svg><span class="num">{{ b.kcal }} kcal</span></li>{% endfor %}</ul>
       <h3>{{ page.t("Muối so với mức một ngày") }}</h3>
       <ul class="bars bars-salt"><li><span>{{ facts.salt }} g / 5 g</span><svg aria-hidden="true"><rect width="100%" height="100%" rx="5"/><rect class="v" width="{{ salt_width }}%" height="100%" rx="5"/></svg><span class="num">{{ salt_share }} %</span></li></ul>
-      <p class="muted">{{ page.t("Tính như khi ăn hết nước trộn.") }} <a href="{{ page.lang.base() }}/huong-dan/muoi-duong-chat-beo">{{ page.t("Người lớn nên ăn không quá 5 g muối mỗi ngày") }}</a>.</p>
+      <p class="muted">{{ page.t("Tính như khi ăn hết cả phần nước.") }} <a href="{{ page.lang.base() }}/huong-dan/muoi-duong-chat-beo">{{ page.t("Người lớn nên ăn không quá 5 g muối mỗi ngày") }}</a>.</p>
       <h3>{{ page.t("Muốn nhẹ hơn") }}</h3>
       <ul class="checks">{% for l in lighter %}<li>{{ l.text }}: <strong>{{ l.saves }}</strong></li>{% endfor %}</ul>
 </section>

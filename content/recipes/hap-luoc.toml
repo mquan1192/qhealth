@@ -1,0 +1,167 @@
+# Cooking pages made from YouTube videos, with the channel owner's consent. See goi.toml for the fields.
+
+[[recipe]]
+slug = "muc-hap-chua-ngot-kieu-thai"
+name = "Mực hấp chua ngọt kiểu Thái"
+name_en = "Thai steamed squid with lime and chili"
+aliases = ["mực hấp", "mực hấp kiểu Thái", "mực hấp chanh ớt"]
+group = "steam"
+tags = ["Mực", "Hấp", "Kiểu Thái", "Ít béo", "Khai vị"]
+servings = 4
+summary = "Mực hấp đúng 5 phút cho giòn ngọt, rưới sốt nước mắm, chanh, tỏi, ớt và ngò. Làm nhanh, rất ít chất béo."
+photo = "xong"
+photo_alt = "Đĩa mực hấp phủ tỏi, ớt xanh, ớt đỏ và ngò băm"
+lighter = [
+  { text = "Dùng 20 g nước mắm thay vì 40 g, thêm chanh", food = "nuoc-mam", g = 20.0 },
+  { text = "Dùng 20 g đường thay vì 40 g", food = "duong-kinh", g = 20.0 },
+]
+notes = [
+  "Kênh ghi món này cho 4 phần, như món khai vị.",
+  "Mực nhiều cholesterol dù ít béo; xem trang thực phẩm Mực để biết số liệu.",
+  "Đường thốt nốt tính theo đường cát.",
+  "500 g là mực chưa làm sạch; phần bỏ đi vẫn được tính, nên đạm thật thấp hơn một chút.",
+  "Số liệu tính như khi ăn hết sốt; chừa lại sốt thì muối giảm nhiều.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "9e441N66eo0"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Mực"
+items = [
+  { name = "Mực ống", food = "muc", g = 500.0 },
+]
+
+[[recipe.parts]]
+title = "Sốt chua ngọt"
+items = [
+  { name = "Đường thốt nốt", food = "duong-kinh", g = 40.0 },
+  { name = "Nước sôi", qty = 30.0, unit = "{0} ml" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 40.0 },
+  { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 40.0 },
+  { name = "Tỏi", food = "toi", g = 15.0 },
+  { name = "Ớt xanh", food = "ot-tuoi", g = 25.0 },
+  { name = "Ớt đỏ", food = "ot-tuoi", g = 25.0 },
+  { name = "Ngò cả rễ", food = "rau-mui", g = 10.0 },
+]
+
+[[recipe.steps]]
+title = "Làm sạch mực"
+art = "muc"
+start = 27
+end = 74
+brief = "Rút đầu mực, bỏ sống lưng và túi mực đen. Lột da. Bỏ hai mắt và răng mực. Rửa sạch, để ráo."
+body = [
+  "Mực đông lạnh thì rã đông trước.",
+  "Rút đầu ra khỏi thân, lấy bỏ sống lưng trong suốt.",
+  "Bỏ phần đen trong thân; phần trứng màu trắng thì giữ lại.",
+  "Lột da, bỏ hai mắt và phần răng cứng ở đầu.",
+  "Rửa sạch, để ráo.",
+]
+photos = [
+  { file = "b1", alt = "Rút đầu và làm sạch thân mực" },
+  { file = "b1b", alt = "Bỏ mắt và răng mực" },
+]
+
+[[recipe.steps]]
+title = "Pha sốt"
+art = "nuoc-tron"
+start = 74
+end = 119
+brief = "Hòa tan 40 g đường thốt nốt với 30 ml nước sôi. Thêm 40 g nước mắm và 40 ml nước cốt chanh."
+body = [
+  "Cho đường vào tô, đổ 30 ml nước sôi, khuấy tan.",
+  "Thêm 40 g nước mắm.",
+  "Vắt chanh lấy 40 ml, cho vào.",
+  "Nếm thử: sốt phải chua ngọt rõ, mặn vừa.",
+]
+photos = [
+  { file = "b2", alt = "Tô sốt chua ngọt" },
+]
+
+[[recipe.steps]]
+title = "Băm tỏi, ớt, ngò"
+art = "cat-rau"
+start = 119
+end = 179
+brief = "Băm nhỏ 15 g tỏi, 25 g ớt xanh, 25 g ớt đỏ và 10 g ngò cả rễ. Không băm quá nhuyễn."
+body = [
+  "Băm nhỏ 15 g tỏi bằng dao.",
+  "Bỏ cuống ớt; không ăn cay thì bỏ hột. Băm nhỏ.",
+  "Rửa kỹ rễ ngò, băm cả rễ và lá.",
+]
+why = "Băm bằng dao thì tỏi thơm và không nát như khi ép."
+photos = [
+  { file = "b3", alt = "Băm tỏi trên thớt" },
+  { file = "b3b", alt = "Ớt đỏ băm nhỏ" },
+]
+
+[[recipe.steps]]
+title = "Khía mực"
+art = "muc"
+start = 179
+end = 201
+brief = "Khía ngang thân mực thành từng khoanh, đừng cắt đứt hẳn. Mỗi khoanh khoảng một lóng tay."
+body = [
+  "Đặt mực lên thớt, khía ngang từng đường, giữ một cạnh còn dính.",
+  "Mỗi khoanh khoảng một lóng tay vì mực co lại khi hấp.",
+  "Thích ăn miếng rời thì cắt khoanh luôn.",
+]
+why = "Để nguyên con thì bày ra đĩa đẹp hơn."
+photos = [
+  { file = "b4", alt = "Khía thân mực trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Hấp 5 phút"
+art = "hap-muc"
+start = 201
+end = 223
+brief = "Nước thật sôi mới cho mực vào. Hấp lửa lớn đúng 5 phút. Mực có trứng thì thêm 1 phút."
+body = [
+  "Đun nước sôi mạnh.",
+  "Xếp mực vào xửng, đậy nắp.",
+  "Hấp lửa lớn 5 phút; mực có trứng thì 6 phút.",
+]
+why = "Hấp lâu thì mực dai và ra nước."
+photos = [
+  { file = "b5", alt = "Mực xếp trong xửng tre" },
+  { file = "b5b", alt = "Xửng tre đang hấp" },
+]
+
+[[recipe.steps]]
+title = "Cắt rời khoanh mực"
+art = "bay-dia"
+start = 223
+end = 235
+brief = "Lấy mực ra đĩa sâu. Dùng kéo cắt rời các khoanh cho dễ gắp."
+body = [
+  "Cho mực ra đĩa sâu lòng.",
+  "Dùng kéo sạch cắt rời từng khoanh.",
+]
+photos = [
+  { file = "b6", alt = "Cắt rời khoanh mực bằng kéo" },
+]
+
+[[recipe.steps]]
+title = "Rưới sốt"
+art = "ruoi-sot"
+start = 235
+end = 268
+brief = "Trộn tỏi, ớt, ngò vào sốt. Rưới đều lên mực rồi ăn ngay."
+body = [
+  "Cho tỏi, ớt, ngò vào tô sốt, khuấy đều.",
+  "Rưới sốt lên mực còn nóng.",
+  "Khi ăn, gắp mực kèm cả tỏi ớt.",
+]
+why = "Trộn sau cùng thì ngò còn xanh và thơm."
+photos = [
+  { file = "b7", alt = "Sốt tỏi ớt ngò" },
+  { file = "b7b", alt = "Rưới sốt lên mực" },
+]

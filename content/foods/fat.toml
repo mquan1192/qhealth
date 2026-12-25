@@ -131,3 +131,69 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 21.14
 cholesterol = 0.0
 nuoc = 67.62
+
+[[food]]
+slug = "dau-me"
+name = "Dầu mè"
+name_en = "Sesame oil"
+aliases = ["dầu vừng"]
+group = "fat"
+summary = "Dầu mè là chất béo gần như nguyên chất; chỉ cần vài giọt để thơm."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-04058"]
+[food.per_100g]
+nang-luong = 884.0
+protein = 0.0
+lipid = 100.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 0.0
+sat = 0.0
+magie = 0.0
+kali = 0.0
+natri = 0.0
+kem = 0.0
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 14.2
+cholesterol = 0.0
+nuoc = 0.0
+
+[[food]]
+slug = "dau-oliu"
+name = "Dầu ô liu"
+name_en = "Olive oil"
+aliases = ["dầu oliu"]
+group = "fat"
+summary = "Dầu ô liu chủ yếu là chất béo không bão hòa; calo như các loại dầu khác."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-04053"]
+[food.per_100g]
+nang-luong = 884.0
+protein = 0.0
+lipid = 100.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 1.0
+sat = 0.56
+magie = 0.0
+kali = 1.0
+natri = 2.0
+kem = 0.0
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 13.81
+cholesterol = 0.0
+nuoc = 0.0
