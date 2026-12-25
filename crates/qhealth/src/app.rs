@@ -19,9 +19,10 @@ use tower_http::compression::CompressionLayer;
 use crate::assets::Assets;
 use crate::config::Config;
 use crate::gate::{self, Gate};
+use crate::recipes::Pictures;
 use crate::sun::{self, Sun};
 use crate::vault_web::VaultRuntime;
-use crate::{pages, vault_web};
+use crate::{pages, recipes, vault_web};
 
 /// Content Security Policy for every response. No inline script or style;
 /// the only third party is the YouTube no-cookie player, loaded on click.
@@ -39,6 +40,18 @@ pub struct AppState {
     pub gate: Gate,
     /// The password in front of the vault, before its PIN.
     pub vault_gate: Gate,
+    pub pictures: Pictures,
+}
+
+impl AppState {
+    pub fn lib(&self, lang: Lang) -> &Library {
+        let [vi, en, ja] = &self.libs;
+        match lang {
+            Lang::Vi => vi,
+            Lang::En => en,
+            Lang::Ja => ja,
+        }
+    }
 }
 
 pub type Shared = Arc<AppState>;
@@ -56,12 +69,7 @@ pub struct Site {
 impl Site {
     /// The content in the language of the page.
     pub fn lib(&self) -> &Library {
-        let [vi, en, ja] = &self.state.libs;
-        match self.lang {
-            Lang::Vi => vi,
-            Lang::En => en,
-            Lang::Ja => ja,
-        }
+        self.state.lib(self.lang)
     }
 
     /// The place of the switch, the theme it gives now, and today's sun for the
@@ -138,6 +146,9 @@ fn site() -> Router<Shared> {
         .route("/thuc-pham/{slug}", get(pages::food))
         .route("/mon-an", get(pages::dishes))
         .route("/mon-an/{slug}", get(pages::dish))
+        .route("/nau-an", get(recipes::list))
+        .route("/nau-an/{slug}", get(recipes::show))
+        .route("/nau-an/{slug}/cong-thuc.png", get(recipes::picture))
         .route("/benh", get(pages::conditions))
         .route("/muc", get(pages::sections))
         .route("/theo-tuoi", get(pages::stages))

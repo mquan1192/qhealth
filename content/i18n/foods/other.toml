@@ -34,3 +34,13 @@ ja = "スープはカロリーが低いものの、味付けを足す前から�
 vi = "Số liệu cho nước dùng bò nấu tại nhà theo công thức Mỹ."
 en = "Figures are for home-made beef stock from a US recipe."
 ja = "数値は米国のレシピによる自家製牛だしのもの。"
+
+[[t]]
+vi = "Dầu hào mặn và có đường; đã nêm dầu hào thì bớt nước mắm và muối."
+en = "Oyster sauce is salty and contains sugar; when you use it, cut back on fish sauce and salt."
+ja = "オイスターソースは塩辛く糖分も含みます。使うときはヌクマムや塩を減らしましょう。"
+
+[[t]]
+vi = "Nguồn ghi 1 thìa canh dầu hào nặng 18 g; 100 g có 2.733 mg natri."
+en = "The source gives 18 g for 1 tablespoon of oyster sauce; 100 g has 2,733 mg of sodium."
+ja = "出典ではオイスターソース大さじ1は18 g、100 gあたりナトリウム2,733 mgです。"

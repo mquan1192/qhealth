@@ -312,6 +312,26 @@ ja = ["カシューナッツ"]
 en = ["Walnuts", "walnut"]
 ja = ["くるみ", "クルミ"]
 
+[food.dau-hao]
+en = ["Oyster sauce"]
+ja = ["オイスターソース", "牡蠣油"]
+
+[food.hanh-tim]
+en = ["Shallot", "shallots", "red onion"]
+ja = ["エシャロット（赤小玉ねぎ）", "エシャロット", "赤小玉ねぎ"]
+
+[food.hung-lui]
+en = ["Spearmint", "mint"]
+ja = ["スペアミント", "ミント"]
+
+[food.nuoc-cot-chanh]
+en = ["Lime juice", "lime"]
+ja = ["ライム果汁", "ライム"]
+
+[recipe.goi-rau-muong-thit-bo]
+en = ["Water spinach salad with beef", "morning glory salad with beef", "goi rau muong", "Vietnamese beef salad"]
+ja = ["空芯菜と牛肉のサラダ（ゴイ）", "空芯菜サラダ", "牛肉サラダ", "ゴイ"]
+
 [food.nuoc-mam]
 en = ["Fish sauce", "nuoc mam"]
 ja = ["ヌクマム（魚醤）", "ヌクマム", "魚醤"]

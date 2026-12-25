@@ -299,3 +299,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.01
 cholesterol = 0.0
 nuoc = 86.0
+
+[[food]]
+slug = "nuoc-cot-chanh"
+name = "Nước cốt chanh"
+name_en = "Lime juice, raw"
+aliases = ["chanh", "chanh ta", "nước chanh"]
+group = "fruit"
+summary = "Nước cốt chanh có vitamin C và gần như không có muối; vị chua giúp món ăn bớt cần nước mắm."
+notes = [
+  "Bản ghi là nước cốt chanh xanh (lime) tươi, chưa pha nước và đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09160"]
+[food.per_100g]
+nang-luong = 25.0
+protein = 0.42
+lipid = 0.07
+glucid = 8.42
+chat-xo = 0.4
+duong = 1.69
+canxi = 14.0
+sat = 0.09
+magie = 8.0
+kali = 117.0
+natri = 2.0
+kem = 0.08
+vitamin-c = 30.0
+vitamin-b9 = 10.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 90.79

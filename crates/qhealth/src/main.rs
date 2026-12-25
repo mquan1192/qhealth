@@ -22,7 +22,9 @@ mod cli;
 mod config;
 mod gate;
 mod pages;
+mod poster;
 mod rail;
+mod recipes;
 mod sun;
 mod vault_web;
 
@@ -62,11 +64,12 @@ fn check() -> Result<(), String> {
     let [lib, _, _] =
         Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
     println!(
-        "content ok: {} sources, {} nutrients, {} foods, {} dishes, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
+        "content ok: {} sources, {} nutrients, {} foods, {} dishes, {} recipes, {} life stages, {} medicines, {} supplements, {} channels, {} videos, {} guides, each in Vietnamese, English and Japanese",
         lib.sources.len(),
         lib.nutrients.len(),
         lib.foods.len(),
         lib.dishes.len(),
+        lib.recipes.len(),
         lib.stages.len(),
         lib.medicines.len(),
         lib.supplements.len(),
@@ -97,6 +100,7 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
         vault,
         gate,
         vault_gate,
+        pictures: recipes::Pictures::default(),
     }))
 }
 

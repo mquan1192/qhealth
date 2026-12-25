@@ -595,3 +595,66 @@ kem = 1.03
 vitamin-b9 = 13.0
 vitamin-d = 0.4
 nuoc = 89.74
+
+[[food]]
+slug = "hanh-tim"
+name = "Hành tím"
+name_en = "Shallot, raw"
+aliases = ["hành củ", "hành ta"]
+group = "vegetable"
+summary = "Hành tím làm món ăn thơm mà gần như không thêm muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11677"]
+[food.per_100g]
+nang-luong = 72.0
+protein = 2.5
+lipid = 0.1
+glucid = 16.8
+chat-xo = 3.2
+duong = 7.87
+canxi = 37.0
+sat = 1.2
+magie = 21.0
+kali = 334.0
+natri = 12.0
+kem = 0.4
+vitamin-c = 8.0
+vitamin-b9 = 34.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+cholesterol = 0.0
+nuoc = 79.8
+
+[[food]]
+slug = "hung-lui"
+name = "Húng lủi"
+name_en = "Spearmint, fresh"
+aliases = ["húng nhủi", "bạc hà lục", "rau thơm"]
+group = "vegetable"
+summary = "Húng lủi thường ăn vài lá cho thơm, nên lượng chất dinh dưỡng thêm vào bữa ăn rất nhỏ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-02065"]
+[food.per_100g]
+nang-luong = 44.0
+protein = 3.29
+lipid = 0.73
+glucid = 8.41
+chat-xo = 6.8
+canxi = 199.0
+sat = 11.87
+magie = 63.0
+kali = 458.0
+natri = 30.0
+kem = 1.09
+vitamin-c = 13.3
+vitamin-b9 = 105.0
+vitamin-b12 = 0.0
+vitamin-a = 203.0
+vitamin-d = 0.0
+cholesterol = 0.0
+nuoc = 85.55

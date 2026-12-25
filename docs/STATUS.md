@@ -1,5 +1,5 @@
 # qhealth status
-Updated: 2026-12-23 by Opus 5.6
+Updated: 2026-12-25 by Opus 5.6
 Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme switch with three places); 0.1.3 was never tagged.
 
 ## Owner decisions
@@ -43,10 +43,14 @@ Phase: v0.1.4 runs at the owner's home since 2026-12-24. Next: 0.1.5 (theme swit
 | T-027 | Theme follows sunrise and sunset in Ho Chi Minh City (same rule as the owner's other site); sun and moon switch instead of one button; a choice lasts until the next sunrise or sunset; version 0.1.3 | T3 | Opus 5.6 | sun.rs, app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, the change at sunset on an open page, keyboard, no JavaScript |
 | T-028 | Layout by screen size: a rail (parts of the page, sources, pages of the same group) beside every article from 1200 px, two rails from 1600 px, food and dish tables in 2, 3 and 4 columns, content up to 1600 px on 1920 and 1920 px on 2560; thinner margins on phones; line height 1.7 for Vietnamese text, 1.65 for English and Japanese, 1.5 for tables, cards and buttons; version 0.1.4 | T2 | Opus 5.6 | rail.rs, pages.rs, app.css, web/templates/ | done in the PR; VERIFIED: fmt, clippy, tests, check; 227 pages at 9 widths from 320 to 2560 px (all in Vietnamese, a sample in English and Japanese) without sideways scrolling. UNKNOWN: Safari, Firefox, real devices |
 | T-029 | Theme switch with three places: auto by the sun, light, dark; light and dark stay until changed; version 0.1.5 | T3 | Opus 5.6 | app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, keyboard, no JavaScript |
+| T-030 | Cooking section `/nau-an`, first recipe (water spinach salad with beef, YouTube channel Diễm Nauy): photos from the video, eight animated drawings, energy by ingredient, portions, parts of the video in place, and the whole recipe as one PNG drawn by the server; 4 foods added from SR28; version 0.1.6 | T2 | Opus 5.6 | recipes.rs, poster.rs, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 2560 px, light and dark at 390 and 1440, no JavaScript, reduced motion. UNKNOWN: Safari, Firefox, real devices, the real YouTube player (blocked here) |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-25 | Frames of the channel Diễm Nauy are in this public repository | The owner of this site reports that the channel's owner agreed, on the condition that the name and link are shown; a test checks it | Delete `web/recipes/` and `content/recipes/` |
+| 2026-12-25 | The recipe page and picture warn against raw water spinach, which the video uses, and offer boiling it | The Ministry of Health's Decision 1203/QĐ-BYT names it as a source of liver fluke | `warning` in goi.toml |
+| 2026-12-25 | The picture is drawn with resvg (pure Rust) on request, one at a time, and the last 12 are kept in memory | No picture files to keep in step with the text | Commit the PNG and drop poster.rs |
 | 2026-12-24 | The rail of the four open medicines names only those four | The other names are behind the password, and an open page is the same for everyone | The filter in `medicine`, pages.rs |
 | 2026-12-24 | The list of parts is made on the server from the `<h2>` of the article, shown from three headings | Works without JavaScript, no layout shift | `with_toc` in rail.rs |
 | 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |

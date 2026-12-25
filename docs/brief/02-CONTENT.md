@@ -10,6 +10,7 @@ All content lives in `content/` as TOML (structured items) or Markdown with TOML
 | `content/nutrients/*.toml` | `[[nutrient]]` | `/dinh-duong/<slug>` |
 | `content/foods/*.toml` | `[[food]]` with `per_100g` keyed by nutrient slug | `/thuc-pham/<slug>` |
 | `content/dishes/*.toml` | `[[dish]]`: an assumed portion as grams of foods; energy, protein and salt are computed, never typed in | `/mon-an/<slug>` |
+| `content/recipes/*.toml` | `[[recipe]]`: how to cook a dish, from a video whose owner agreed. The channel's name and link are required and shown on the page and on the picture. `brief` goes on the picture, `body` on the page; grams the video does not give are `assumed = true`. Photos in `web/recipes/`, drawings in `web/art/` | `/nau-an/<slug>`, picture at `/nau-an/<slug>/cong-thuc.png` |
 | `content/life-stages.toml` | `[[stage]]` with `[[stage.actions]]` | `/theo-tuoi/<slug>` |
 | `content/medicines/*.toml` | `[[medicine]]` | `/thuoc/<slug>` |
 | `content/supplements/*.toml` | `[[supplement]]` | `/thuc-pham-chuc-nang/<slug>` |

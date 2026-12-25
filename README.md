@@ -27,6 +27,7 @@
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
+| 👩‍🍳 **Nấu ăn** | Công thức từng bước có ảnh thật và hình động, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Món đầu tiên theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
@@ -132,7 +133,11 @@ cargo run -p qhealth --locked -- check   # nguồn và bản dịch của toàn 
 - Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
 - Người đã biết mật khẩu đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
+- Calo của công thức nấu ăn là ước tính; vài lượng kênh không ghi do QHealth tự ước lượng, có dấu ≈.
 
 ## 📄 Giấy phép
 
-Mã nguồn: Apache-2.0, xem [LICENSE](LICENSE).
+Mã nguồn: Apache-2.0, xem [LICENSE](LICENSE). Hai phần không theo giấy phép này:
+
+- Ảnh trong `web/recipes/` cắt từ video của kênh [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy), thuộc về chủ kênh, dùng ở đây với sự đồng ý của chủ kênh. Muốn dùng lại, hãy hỏi chủ kênh.
+- Phông chữ Be Vietnam Pro trong `crates/qhealth/fonts/` theo SIL Open Font License 1.1 (đã rút gọn và thêm dấu ≈).

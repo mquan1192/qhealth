@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuc-pham">{{ page.t("Thực phẩm") }}</a> › <span>{{ page.t("Nấu ăn") }}</span></nav>
+<header class="page-head t-food">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+</header>
+{% for g in groups %}
+<section class="block" aria-labelledby="rg-{{ loop.index }}">
+  <h2 id="rg-{{ loop.index }}">{{ page.t(g.label) }}</h2>
+  <ul class="cards recipe-cards">{% for c in g.items %}
+    <li><a class="card recipe-card" href="{{ page.lang.base() }}/nau-an/{{ c.r.slug }}">
+      <img src="{{ c.photo }}" alt="{{ c.r.photo_alt }}" width="960" height="540">
+      <span class="card-title">{{ c.r.name }}</span>
+      <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }}</span>
+      <span class="card-sub">{{ c.r.summary }}</span>
+      <span class="tags">{% for t in c.r.tags %}<span>{{ t }}</span>{% endfor %}</span>
+      <span class="card-meta">{{ page.f("Theo kênh YouTube {0}", c.r.video.channel) }}</span>
+    </a></li>{% endfor %}
+  </ul>
+</section>
+{% endfor %}
+{% endblock %}

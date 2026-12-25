@@ -158,6 +158,66 @@ function setupVideo(btn) {
   });
 }
 
+// ---------------------------------------------------------------- recipes
+// Amounts for another number of portions; the texts are those of
+// `amount_text` in crates/qhealth/src/recipes.rs.
+function setupPortions(box) {
+  const made = Number(box.dataset.portions);
+  const bar = box.querySelector(".portions");
+  if (!bar || !(made > 0)) return;
+  const count = bar.querySelector("[data-count]");
+  const scaled = box.querySelector("[data-scaled]");
+  const format = new Intl.NumberFormat({ vi: "vi-VN", en: "en-US", ja: "ja-JP" }[box.dataset.lang], { maximumFractionDigits: 2 });
+  let portions = made;
+  const show = () => {
+    const k = portions / made;
+    count.textContent = count.dataset.text.replace("{0}", format.format(portions));
+    scaled.hidden = portions === made;
+    for (const b of bar.querySelectorAll("button")) {
+      const next = portions + Number(b.dataset.step);
+      b.disabled = next < 1 || next > 20;
+    }
+    for (const el of box.querySelectorAll(".part-amount")) {
+      const { g, qty, unit, about } = el.dataset;
+      const q = Number(qty) * k;
+      const measure = qty === undefined ? unit : unit.replace("{0}", Math.abs(q - 0.5) < 0.01 ? "½" : format.format(q));
+      const grams = g === undefined ? "" : `${about === undefined ? "" : "≈"}${format.format(Math.round(Number(g) * k))} g`;
+      el.textContent = [grams, measure].filter(Boolean).join(" · ");
+    }
+  };
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    portions += Number(b.dataset.step);
+    show();
+  });
+  show();
+  bar.hidden = false;
+}
+
+// A step's part of the video plays inside the step, one at a time. Without
+// JavaScript, or with a modifier key, the link opens YouTube.
+function setupClip(link) {
+  link.addEventListener("click", (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const { clip, start, end, title } = link.dataset;
+    if (!/^[A-Za-z0-9_-]{11}$/.test(clip)) return;
+    e.preventDefault();
+    document.querySelectorAll(".step .frame").forEach((f) => f.remove());
+    const frame = document.createElement("div");
+    frame.className = "frame";
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${clip}?autoplay=1&rel=0&start=${Number(start)}&end=${Number(end)}`;
+    iframe.title = title;
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    frame.append(iframe);
+    link.closest(".step").querySelector(".step-media").prepend(frame);
+    frame.scrollIntoView({ block: "nearest" });
+    iframe.focus({ preventScroll: true });
+  });
+}
+
 // ---------------------------------------------------------------- BMI
 // Mirrors crates/qhealth/src/bmi.rs; the bands come from the page, so the
 // thresholds live in one place. Numbers never leave the browser here.
@@ -301,6 +361,8 @@ document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-switch]").forEach(setupTheme);
 ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);
+document.querySelectorAll("[data-portions]").forEach(setupPortions);
+document.querySelectorAll("a[data-clip]").forEach(setupClip);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
 document.querySelectorAll("[data-peeks]").forEach(setupPeeks);
 setupSexFilters([...document.querySelectorAll("[data-sex-filter]")]);

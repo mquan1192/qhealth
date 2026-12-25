@@ -1,0 +1,521 @@
+# Translations of content/recipes/goi.toml.
+
+[[t]]
+vi = "Thịt bò"
+en = "Beef"
+ja = "牛肉"
+
+[[t]]
+vi = "Rau"
+en = "Vegetables"
+ja = "野菜"
+
+[[t]]
+vi = "Trộn"
+en = "Tossed"
+ja = "和え物"
+
+[[t]]
+vi = "Xào nhanh"
+en = "Quick stir-fry"
+ja = "強火炒め"
+
+[[t]]
+vi = "Rau muống chẻ giòn, thịt bò xào nhanh trên lửa lớn, rưới nước trộn chua ngọt có chanh, tỏi và ớt. Hợp làm món khai vị."
+en = "Crisp shredded water spinach and beef stir-fried fast over high heat, dressed with a sweet and sour sauce of lime, garlic and chilli. Good as a starter."
+ja = "シャキシャキに裂いた空芯菜と強火でさっと炒めた牛肉に、ライム、にんにく、唐辛子の甘酸っぱいたれをかけます。前菜にぴったりです。"
+
+[[t]]
+vi = "Đĩa gỏi rau muống thịt bò rắc đậu phộng, ớt đỏ và húng lủi"
+en = "A plate of water spinach salad with beef, topped with peanuts, red chilli and mint"
+ja = "ピーナッツ、赤唐辛子、ミントを散らした空芯菜と牛肉のサラダ"
+
+[[t]]
+vi = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, trong đó có rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Video trộn rau sống. Để an toàn, QHealth khuyên luộc chín phần rau đã chẻ, thả vào nước đun sôi để nguội rồi để thật ráo trước khi trộn; rau sẽ bớt giòn."
+en = "Vietnam's Ministry of Health advises against eating raw vegetables that grow in water, water spinach included, because they can carry liver fluke larvae. The video uses raw water spinach. To be safe, QHealth suggests boiling the shredded stems until cooked, dropping them into cooled boiled water and draining them well before mixing; they will be less crunchy."
+ja = "ベトナム保健省は、空芯菜を含む水中で育つ野菜を生で食べないよう勧めています。肝蛭の幼虫が付いていることがあるためです。動画では生の空芯菜を使っています。安全のため、裂いた茎を中まで火が通るようにゆで、湯冷ましに取り、よく水気を切ってから和えることをQHealthは勧めます。歯ごたえは少し弱くなります。"
+
+[[t]]
+vi = "Trong hai nguồn QHealth đã đọc, không có chỗ nào nói rửa hay ngâm nước muối là đủ để ăn rau sống an toàn."
+en = "Neither of the two sources QHealth read says that washing or soaking in salt water is enough to make the raw stems safe."
+ja = "QHealthが読んだ2つの出典には、洗ったり塩水に浸したりすれば生でも安全だという記述はありませんでした。"
+
+[[t]]
+vi = "Dùng 25 g đường thay vì 50 g"
+en = "Use 25 g of sugar instead of 50 g"
+ja = "砂糖を50 gから25 gにする"
+
+[[t]]
+vi = "Dùng 1 muỗng canh dầu thay vì 2"
+en = "Use 1 tablespoon of oil instead of 2"
+ja = "油を大さじ2から1にする"
+
+[[t]]
+vi = "Dùng 20 g nước mắm thay vì 40 g, thêm chanh và nước đun sôi để nguội"
+en = "Use 20 g of fish sauce instead of 40 g, with more lime and some cooled boiled water"
+ja = "ヌクマムを40 gから20 gにし、ライムと湯冷ましを足す"
+
+[[t]]
+vi = "Kênh không ghi món này cho mấy người ăn. QHealth chia 4 phần, như món khai vị."
+en = "The channel does not say how many people this serves. QHealth divides it into 4 portions, as a starter."
+ja = "チャンネルには何人分かの記載がありません。QHealthは前菜として4人分に分けています。"
+
+[[t]]
+vi = "Kênh không cân dầu ăn, dầu hào, đậu phộng và rau thơm; số gam có dấu ≈ là QHealth ước lượng."
+en = "The channel gives no weight for the oil, oyster sauce, peanuts and herbs; amounts marked ≈ are QHealth's estimates."
+ja = "油、オイスターソース、ピーナッツ、ハーブの重さはチャンネルに記載がありません。≈の付いたグラム数はQHealthの推定です。"
+
+[[t]]
+vi = "Tương ớt, ớt, rễ ngò và hành phi không tính vào calo vì lượng nhỏ hoặc kênh không ghi."
+en = "Chilli sauce, chilli, coriander root and fried shallots are not counted, because the amounts are small or not given."
+ja = "チリソース、唐辛子、パクチーの根、フライドエシャロットは、少量または分量の記載がないため計算に入れていません。"
+
+[[t]]
+vi = "Số liệu tính như khi ăn hết nước trộn; chừa lại nước trộn thì muối và đường đều giảm."
+en = "The figures assume all the dressing is eaten; leave some behind and you get less salt and sugar."
+ja = "たれをすべて食べた場合の値です。たれを残せば塩分も糖分も減ります。"
+
+[[t]]
+vi = "Rau và thịt"
+en = "Vegetable and meat"
+ja = "野菜と肉"
+
+[[t]]
+vi = "Nước trộn"
+en = "Dressing"
+ja = "たれ"
+
+[[t]]
+vi = "Xào thịt bò"
+en = "For the beef"
+ja = "牛肉炒め"
+
+[[t]]
+vi = "Rắc lên trên"
+en = "Toppings"
+ja = "トッピング"
+
+[[t]]
+vi = "Rau muống"
+en = "Water spinach"
+ja = "空芯菜"
+
+[[t]]
+vi = "Thịt thăn bò"
+en = "Beef tenderloin"
+ja = "牛ヒレ肉"
+
+[[t]]
+vi = "Đường"
+en = "Sugar"
+ja = "砂糖"
+
+[[t]]
+vi = "Nước mắm"
+en = "Fish sauce"
+ja = "ヌクマム（魚醤）"
+
+[[t]]
+vi = "Nước cốt chanh"
+en = "Lime juice"
+ja = "ライム果汁"
+
+[[t]]
+vi = "Tương ớt"
+en = "Chilli sauce"
+ja = "チリソース"
+
+[[t]]
+vi = "Tỏi băm"
+en = "Minced garlic"
+ja = "にんにく（みじん切り）"
+
+[[t]]
+vi = "Ớt đỏ không cay"
+en = "Mild red chilli"
+ja = "辛くない赤唐辛子"
+
+[[t]]
+vi = "Dầu ăn"
+en = "Cooking oil"
+ja = "食用油"
+
+[[t]]
+vi = "Hành tím"
+en = "Shallot"
+ja = "エシャロット"
+
+[[t]]
+vi = "Tỏi"
+en = "Garlic"
+ja = "にんにく"
+
+[[t]]
+vi = "Rễ ngò"
+en = "Coriander root"
+ja = "パクチーの根"
+
+[[t]]
+vi = "Dầu hào"
+en = "Oyster sauce"
+ja = "オイスターソース"
+
+[[t]]
+vi = "Đậu phộng rang"
+en = "Roasted peanuts"
+ja = "炒りピーナッツ"
+
+[[t]]
+vi = "Húng lủi"
+en = "Mint"
+ja = "ミント"
+
+[[t]]
+vi = "Hành phi"
+en = "Fried shallots"
+ja = "フライドエシャロット"
+
+[[t]]
+vi = "{0} muỗng canh"
+en = "{0} tbsp"
+ja = "大さじ{0}"
+
+[[t]]
+vi = "{0} muỗng cà phê"
+en = "{0} tsp"
+ja = "小さじ{0}"
+
+[[t]]
+vi = "{0} tép"
+en = "{0} clove(s)"
+ja = "{0}片"
+
+[[t]]
+vi = "{0} trái"
+en = "{0} whole"
+ja = "{0}本"
+
+[[t]]
+vi = "{0} củ"
+en = "{0} whole"
+ja = "{0}個"
+
+[[t]]
+vi = "{0} rễ"
+en = "{0} root(s)"
+ja = "{0}本"
+
+[[t]]
+vi = "tùy thích"
+en = "to taste"
+ja = "お好みで"
+
+[[t]]
+vi = "Nhặt và rửa rau"
+en = "Trim and wash the water spinach"
+ja = "空芯菜の下ごしらえ"
+
+[[t]]
+vi = "Cắt bỏ lá và phần gốc già, chỉ lấy cọng (lá để dành nấu canh). Rửa cọng rau thật sạch, có thể tráng qua nước muối loãng."
+en = "Cut off the leaves and the tough ends and keep only the stems (save the leaves for soup). Wash the stems well; you can rinse them in light salt water."
+ja = "葉と固い根元を切り落とし、茎だけを使います（葉はスープに）。茎をよく洗います。薄い塩水ですすいでもかまいません。"
+
+[[t]]
+vi = "Ngắt hết lá, chỉ giữ phần cọng. Lá đừng bỏ, để dành nấu canh."
+en = "Pick off all the leaves and keep the stems. Do not throw the leaves away: save them for soup."
+ja = "葉をすべて取り、茎だけを残します。葉は捨てずにスープに使いましょう。"
+
+[[t]]
+vi = "Cắt bỏ đoạn gốc già."
+en = "Cut off the tough stem ends."
+ja = "固い根元を切り落とします。"
+
+[[t]]
+vi = "Rửa cọng rau dưới vòi nước cho sạch, rồi có thể tráng thêm qua nước muối loãng."
+en = "Wash the stems under running water, then rinse them in light salt water if you like."
+ja = "茎を流水でよく洗い、好みで薄い塩水ですすぎます。"
+
+[[t]]
+vi = "Rửa cọng rau muống dưới vòi nước"
+en = "Washing water spinach stems under the tap"
+ja = "空芯菜の茎を流水で洗う"
+
+[[t]]
+vi = "Chẻ rau, ngâm nước lạnh"
+en = "Shred the stems into cold water"
+ja = "茎を裂いて冷水に取る"
+
+[[t]]
+vi = "Chẻ cọng rau thành sợi bằng dao chẻ, hoặc thái vát thật mỏng bằng tay cho giòn hơn. Chẻ tới đâu thả vào nước lạnh tới đó để rau không thâm và giữ độ giòn."
+en = "Shred the stems with a shredder, or slice them very thinly on the slant by hand for more crunch. Drop them into cold water as you go, so they do not brown and stay crisp."
+ja = "茎を専用の道具で細く裂くか、包丁でごく薄い斜め切りにします（包丁のほうが歯ごたえが残ります）。切ったそばから冷水に入れ、変色を防いで歯ごたえを保ちます。"
+
+[[t]]
+vi = "Dùng đồ chẻ rau muống để ra sợi nhanh."
+en = "Use a water spinach shredder for quick, even strands."
+ja = "空芯菜用の裂き器を使うと手早く細くできます。"
+
+[[t]]
+vi = "Không có đồ chẻ thì đặt cọng rau lên thớt, thái vát thật mỏng bằng dao. Cách này lâu hơn nhưng rau giòn hơn."
+en = "Without one, lay the stems on a board and slice them very thinly on the slant. It takes longer, but they are crunchier."
+ja = "なければ、まな板に茎を並べて包丁でごく薄く斜め切りにします。時間はかかりますが、歯ごたえはよくなります。"
+
+[[t]]
+vi = "Chẻ tới đâu, thả ngay vào thau nước lạnh tới đó."
+en = "Drop them straight into a basin of cold water as you go."
+ja = "切ったそばから、すぐに冷水を張ったボウルに入れます。"
+
+[[t]]
+vi = "Nước lạnh giữ cho rau giòn và không bị thâm."
+en = "Cold water keeps the stems crisp and stops them browning."
+ja = "冷水に入れると歯ごたえが保たれ、変色しません。"
+
+[[t]]
+vi = "Thái vát cọng rau muống trên thớt"
+en = "Slicing water spinach stems on a board"
+ja = "まな板で空芯菜の茎を斜め切りにする"
+
+[[t]]
+vi = "Rau muống chẻ ngâm trong thau nước lạnh"
+en = "Shredded water spinach in a basin of cold water"
+ja = "冷水に浸した細切りの空芯菜"
+
+[[t]]
+vi = "Pha nước trộn"
+en = "Mix the dressing"
+ja = "たれを作る"
+
+[[t]]
+vi = "Cho vào tô 50 g đường, 40 g nước mắm, 30 g nước cốt chanh và 3 g tương ớt. Khuấy tới khi đường tan hết, rồi thêm 1 tép tỏi và 1 trái ớt băm nhỏ."
+en = "Put 50 g of sugar, 40 g of fish sauce, 30 g of lime juice and 3 g of chilli sauce in a bowl. Stir until the sugar has dissolved, then add 1 clove of garlic and 1 chilli, finely chopped."
+ja = "ボウルに砂糖50 g、ヌクマム40 g、ライム果汁30 g、チリソース3 gを入れます。砂糖が溶けきるまで混ぜ、みじん切りのにんにく1片と唐辛子1本を加えます。"
+
+[[t]]
+vi = "Cho 50 g đường, 40 g nước mắm và 30 g nước cốt chanh vào tô."
+en = "Put 50 g of sugar, 40 g of fish sauce and 30 g of lime juice in a bowl."
+ja = "砂糖50 g、ヌクマム40 g、ライム果汁30 gをボウルに入れます。"
+
+[[t]]
+vi = "Thêm 3 g tương ớt. Chỉ một chút để nước trộn đậm vị hơn."
+en = "Add 3 g of chilli sauce. Just a little gives the dressing a fuller flavour."
+ja = "チリソース3 gを加えます。少しだけでたれの味に深みが出ます。"
+
+[[t]]
+vi = "Khuấy đều tới khi không còn thấy hạt đường dưới đáy tô."
+en = "Stir until you see no more sugar at the bottom of the bowl."
+ja = "ボウルの底に砂糖の粒が見えなくなるまで混ぜます。"
+
+[[t]]
+vi = "Băm nhỏ 1 tép tỏi và 1 trái ớt đỏ, cho vào sau cùng."
+en = "Finely chop 1 clove of garlic and 1 red chilli and add them last."
+ja = "にんにく1片と赤唐辛子1本をみじん切りにし、最後に加えます。"
+
+[[t]]
+vi = "Đường tan hết trước thì tỏi và ớt nổi đều trên mặt, nước trộn đẹp mắt."
+en = "When the sugar has dissolved first, the garlic and chilli float on top and the dressing looks good."
+ja = "先に砂糖を溶かしきると、にんにくと唐辛子が表面に浮き、見た目がきれいになります。"
+
+[[t]]
+vi = "Tô nước trộn màu đỏ cam có tỏi và ớt băm"
+en = "A bowl of orange-red dressing with chopped garlic and chilli"
+ja = "刻んだにんにくと唐辛子が入った赤いたれ"
+
+[[t]]
+vi = "Thái thịt bò"
+en = "Slice the beef"
+ja = "牛肉を切る"
+
+[[t]]
+vi = "Lọc bỏ gân trên 200 g thịt thăn bò. Thái lát mỏng 1–2 mm để khi xào thịt chín nhanh và mềm."
+en = "Trim the sinew from 200 g of beef tenderloin. Slice it thinly, 1–2 mm, so that it cooks fast and stays tender."
+ja = "牛ヒレ肉200 gの筋を取り除きます。厚さ1～2 mmに薄く切ると、炒めたときに早く火が通り、やわらかく仕上がります。"
+
+[[t]]
+vi = "Lọc bỏ phần gân trắng trên miếng thịt thăn."
+en = "Trim off the white sinew."
+ja = "ヒレ肉の白い筋を取り除きます。"
+
+[[t]]
+vi = "Thái thịt thành lát mỏng 1–2 mm."
+en = "Cut the meat into thin slices, 1–2 mm."
+ja = "肉を厚さ1～2 mmの薄切りにします。"
+
+[[t]]
+vi = "QHealth nhắc thêm: rửa sạch dao, thớt và tay sau khi thái thịt sống, trước khi chạm vào rau."
+en = "A reminder from QHealth: wash the knife, the board and your hands after cutting raw meat, before you touch the vegetables."
+ja = "QHealthからひとこと：生肉を切ったあとは、野菜に触る前に包丁、まな板、手をよく洗いましょう。"
+
+[[t]]
+vi = "Lát mỏng chín rất nhanh, nên thịt giữ được nước và mềm."
+en = "Thin slices cook very fast, so the meat keeps its juice and stays tender."
+ja = "薄切りは火の通りが早いので、肉汁が残ってやわらかくなります。"
+
+[[t]]
+vi = "Thái thịt thăn bò thành lát mỏng"
+en = "Cutting beef tenderloin into thin slices"
+ja = "牛ヒレ肉を薄切りにする"
+
+[[t]]
+vi = "Phi thơm hành, tỏi, rễ ngò"
+en = "Fry the shallot, garlic and coriander root"
+ja = "香味野菜を炒める"
+
+[[t]]
+vi = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Làm nóng 2 muỗng canh dầu trong chảo lớn, cho tất cả vào xào tới khi thơm, rồi thêm ½ muỗng canh dầu hào."
+en = "Finely chop 80 g of shallot, 2 cloves of garlic and 1 coriander root. Heat 2 tablespoons of oil in a large pan, add them all and fry until fragrant, then add ½ tablespoon of oyster sauce."
+ja = "エシャロット80 g、にんにく2片、パクチーの根1本をみじん切りにします。大きめのフライパンに油大さじ2を熱し、すべて入れて香りが立つまで炒め、オイスターソース大さじ½を加えます。"
+
+[[t]]
+vi = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Không có rễ ngò thì dùng lá ngò hoặc hạt ngò."
+en = "Finely chop 80 g of shallot, 2 cloves of garlic and 1 coriander root. No root? Use coriander leaves or seeds."
+ja = "エシャロット80 g、にんにく2片、パクチーの根1本をみじん切りにします。根がなければ、パクチーの葉やコリアンダーシードで代用できます。"
+
+[[t]]
+vi = "Lấy chảo lớn, làm nóng 2 muỗng canh dầu ăn."
+en = "Take a large pan and heat 2 tablespoons of cooking oil."
+ja = "大きめのフライパンに油大さじ2を熱します。"
+
+[[t]]
+vi = "Cho hành, tỏi, rễ ngò vào, đảo đều tới khi dậy mùi thơm."
+en = "Add the shallot, garlic and coriander root and stir until fragrant."
+ja = "エシャロット、にんにく、パクチーの根を入れ、香りが立つまで混ぜながら炒めます。"
+
+[[t]]
+vi = "Thêm ½ muỗng canh dầu hào, đảo thêm vài lượt."
+en = "Add ½ tablespoon of oyster sauce and stir a few more times."
+ja = "オイスターソース大さじ½を加え、さっと混ぜます。"
+
+[[t]]
+vi = "Chảo lớn thì thịt không chồng lên nhau, bước sau xào sẽ nhanh và ráo."
+en = "In a large pan the meat does not pile up, so the next step is quick and dry."
+ja = "大きいフライパンなら肉が重ならず、次の工程で水っぽくならずに手早く炒められます。"
+
+[[t]]
+vi = "Hành tím và tỏi băm đang phi trong chảo"
+en = "Chopped shallot and garlic frying in a pan"
+ja = "フライパンで炒めているエシャロットとにんにく"
+
+[[t]]
+vi = "Xào thịt bò lửa lớn"
+en = "Stir-fry the beef over high heat"
+ja = "強火で牛肉を炒める"
+
+[[t]]
+vi = "Để lửa lớn, cho thịt bò vào đảo thật nhanh. Thịt vừa chín thì tắt bếp ngay để không ra nước và không dai. Để thịt nguội rồi mới trộn."
+en = "Keep the heat high, add the beef and stir fast. Take it off the heat as soon as it is cooked, so that it does not release water or turn tough. Let it cool before mixing."
+ja = "強火のまま牛肉を入れ、手早く炒めます。火が通ったらすぐに火を止め、水分が出たり固くなったりするのを防ぎます。冷ましてから和えます。"
+
+[[t]]
+vi = "Giữ lửa lớn, cho hết thịt bò vào chảo."
+en = "Keep the heat high and add all the beef."
+ja = "強火のまま、牛肉をすべて入れます。"
+
+[[t]]
+vi = "Đảo nhanh và liên tục cho thịt tơi ra, chín đều."
+en = "Stir fast and without stopping, so the slices separate and cook evenly."
+ja = "休まず手早く混ぜ、肉をほぐしながら均一に火を通します。"
+
+[[t]]
+vi = "Thịt vừa đổi màu hết thì nhấc chảo khỏi bếp ngay."
+en = "As soon as all the meat has changed colour, take the pan off the heat."
+ja = "肉の色がすべて変わったら、すぐにフライパンを火から下ろします。"
+
+[[t]]
+vi = "Để thịt nguội trong chảo hoặc trút ra tô."
+en = "Let the beef cool in the pan or in a bowl."
+ja = "フライパンのまま、またはボウルに移して冷まします。"
+
+[[t]]
+vi = "Lửa nhỏ hoặc xào lâu thì thịt ra nước và dai. Thịt còn nóng mà trộn thì rau bị héo."
+en = "Over low heat, or for too long, the beef releases water and turns tough. Hot beef wilts the vegetable."
+ja = "弱火で炒めたり炒めすぎたりすると、水分が出て固くなります。熱いまま和えると野菜がしんなりします。"
+
+[[t]]
+vi = "Đảo thịt bò bằng đũa trên lửa lớn"
+en = "Stirring beef with chopsticks over high heat"
+ja = "強火で牛肉を箸で炒める"
+
+[[t]]
+vi = "Thịt bò đã xào chín để nguội trong chảo"
+en = "Cooked beef cooling in the pan"
+ja = "フライパンで冷ましている炒めた牛肉"
+
+[[t]]
+vi = "Vớt rau, để thật ráo"
+en = "Lift out and drain well"
+ja = "野菜の水気をよく切る"
+
+[[t]]
+vi = "Vớt rau ra rổ và để thật ráo. Rau còn nước sẽ làm nhạt nước trộn. Nếu theo cách an toàn, luộc chín rau, thả vào nước đun sôi để nguội, rồi mới để ráo."
+en = "Lift the stems into a colander and drain them well; water left on them thins the dressing. For the safe way, boil them until cooked, drop them into cooled boiled water, then drain."
+ja = "野菜をざるに上げ、水気をよく切ります。水が残るとたれが薄まります。安全な作り方では、中まで火が通るようにゆで、湯冷ましに取ってから水気を切ります。"
+
+[[t]]
+vi = "Vớt rau muống ra rổ, xóc nhẹ vài lần."
+en = "Lift the water spinach into a colander and shake it gently a few times."
+ja = "空芯菜をざるに上げ、軽く数回振ります。"
+
+[[t]]
+vi = "Để rau thật ráo."
+en = "Let it drain completely."
+ja = "水気を完全に切ります。"
+
+[[t]]
+vi = "Theo cách an toàn của QHealth: luộc chín rau đã chẻ, thả vào nước đun sôi để nguội, rồi mới vớt ra để ráo."
+en = "QHealth's safe way: boil the shredded stems until cooked, drop them into cooled boiled water, then lift them out to drain."
+ja = "QHealthの安全な作り方：裂いた茎を中まで火が通るようにゆで、湯冷ましに取ってから、ざるに上げて水気を切ります。"
+
+[[t]]
+vi = "Rau còn đọng nước sẽ làm nước trộn bị loãng và nhạt."
+en = "Water left on the stems makes the dressing thin and weak."
+ja = "水が残っていると、たれが薄まって味がぼやけます。"
+
+[[t]]
+vi = "Trộn và dọn ra đĩa"
+en = "Dress and serve"
+ja = "盛り付けて仕上げる"
+
+[[t]]
+vi = "Sắp ăn mới trộn. Bày rau ra đĩa, xếp thịt bò cùng hành tỏi lên trên, rưới nước trộn. Rắc húng lủi, đậu phộng rang và hành phi. Phần nước trộn còn lại để riêng cho ai muốn thêm."
+en = "Do this just before eating. Put the water spinach on a plate, the beef with its shallot and garlic on top, and pour over the dressing. Scatter with mint, roasted peanuts and fried shallots. Serve the rest of the dressing on the side."
+ja = "食べる直前に仕上げます。皿に空芯菜を盛り、牛肉を香味野菜ごとのせ、たれをかけます。ミント、炒りピーナッツ、フライドエシャロットを散らします。残ったたれは別の器で添えます。"
+
+[[t]]
+vi = "Chờ tới lúc sắp ăn mới làm bước này."
+en = "Leave this step until you are about to eat."
+ja = "この工程は食べる直前に行います。"
+
+[[t]]
+vi = "Bày rau muống ra đĩa, xếp thịt bò lên trên, lấy cả hành tỏi đã phi trong chảo."
+en = "Put the water spinach on a plate and the beef on top, with the fried shallot and garlic from the pan."
+ja = "皿に空芯菜を盛り、牛肉をフライパンの香味野菜ごとのせます。"
+
+[[t]]
+vi = "Rưới nước trộn đều khắp đĩa."
+en = "Pour the dressing evenly over the plate."
+ja = "たれを全体にまんべんなくかけます。"
+
+[[t]]
+vi = "Rắc húng lủi, đậu phộng rang và hành phi."
+en = "Scatter with mint, roasted peanuts and fried shallots."
+ja = "ミント、炒りピーナッツ、フライドエシャロットを散らします。"
+
+[[t]]
+vi = "Để phần nước trộn còn lại ra chén riêng, ai thích đậm thì thêm."
+en = "Serve the rest of the dressing in a small bowl for those who want more."
+ja = "残ったたれは小鉢に入れ、好みで足してもらいます。"
+
+[[t]]
+vi = "Trộn sớm quá thì rau ra nước và mềm đi."
+en = "Dressed too early, the stems release water and go soft."
+ja = "早く和えすぎると、野菜から水が出てしんなりします。"
+
+[[t]]
+vi = "Rưới nước trộn lên đĩa rau muống và thịt bò"
+en = "Spooning dressing over water spinach and beef"
+ja = "空芯菜と牛肉にたれをかける"
+
+[[t]]
+vi = "Đĩa gỏi hoàn thành với đậu phộng và húng lủi"
+en = "The finished salad with peanuts and mint"
+ja = "ピーナッツとミントをのせた完成したサラダ"

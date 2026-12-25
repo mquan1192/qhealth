@@ -150,6 +150,8 @@ struct NamesFile {
     food: BTreeMap<String, Names>,
     #[serde(default)]
     dish: BTreeMap<String, Names>,
+    #[serde(default)]
+    recipe: BTreeMap<String, Names>,
     supplement: BTreeMap<String, Names>,
 }
 
@@ -170,6 +172,7 @@ impl Catalog {
                 nutrient: BTreeMap::new(),
                 food: BTreeMap::new(),
                 dish: BTreeMap::new(),
+                recipe: BTreeMap::new(),
                 supplement: BTreeMap::new(),
             },
         };
@@ -297,6 +300,7 @@ impl Library {
             nutrients: self.nutrients.clone(),
             foods: self.foods.clone(),
             dishes: self.dishes.clone(),
+            recipes: self.recipes.clone(),
             stages: self.stages.clone(),
             medicines: self.medicines.clone(),
             supplements: self.supplements.clone(),
@@ -347,6 +351,35 @@ impl Library {
             run.list(&mut d.notes);
             for i in &mut d.ingredients {
                 run.text(&mut i.label);
+            }
+        }
+        for r in &mut lib.recipes {
+            let t = &cat.names.recipe;
+            run.names(t, &r.slug, &mut r.name, &mut r.name_en, &mut r.aliases);
+            run.list(&mut r.tags);
+            run.text(&mut r.summary);
+            run.text(&mut r.photo_alt);
+            run.text(&mut r.warning);
+            run.text(&mut r.warning_more);
+            run.list(&mut r.notes);
+            for p in &mut r.parts {
+                run.text(&mut p.title);
+                for i in &mut p.items {
+                    run.text(&mut i.name);
+                    run.text(&mut i.unit);
+                }
+            }
+            for s in &mut r.steps {
+                run.text(&mut s.title);
+                run.text(&mut s.brief);
+                run.list(&mut s.body);
+                run.text(&mut s.why);
+                for p in &mut s.photos {
+                    run.text(&mut p.alt);
+                }
+            }
+            for l in &mut r.lighter {
+                run.text(&mut l.text);
             }
         }
         for s in &mut lib.stages {
