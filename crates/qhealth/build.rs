@@ -1,4 +1,4 @@
-//! Embeds `web/css`, `web/js` and `web/static` into the binary with
+//! Embeds `web/css`, `web/js`, `web/recipes` and `web/static` into the binary with
 //! content-hashed names (`app.3f2a9c0d1e2b4a5c.css`), so assets can be cached
 //! for a year and a new release never serves a stale file.
 
@@ -14,11 +14,11 @@ fn main() {
         .canonicalize()
         .expect("web/ exists at the repository root");
     let mut out = String::from(
-        "/// (logical name, served name, content type, bytes). Hashed names for css/js;\n\
+        "/// (logical name, served name, content type, bytes). Hashed names for css, js and recipes;\n\
          /// fixed names for files in web/static.\n\
          pub static ASSETS: &[(&str, &str, &str, &[u8])] = &[\n",
     );
-    for dir in ["css", "js", "static"] {
+    for dir in ["css", "js", "recipes", "static"] {
         let base = web.join(dir);
         println!("cargo:rerun-if-changed={}", base.display());
         let Ok(read) = std::fs::read_dir(&base) else {
@@ -71,6 +71,7 @@ fn content_type(name: &str) -> &'static str {
         Some("css") => "text/css; charset=utf-8",
         Some("js") => "text/javascript; charset=utf-8",
         Some("svg") => "image/svg+xml",
+        Some("webp") => "image/webp",
         Some("png") => "image/png",
         Some("ico") => "image/x-icon",
         Some("webmanifest") => "application/manifest+json",

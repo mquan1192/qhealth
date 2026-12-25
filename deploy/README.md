@@ -107,3 +107,4 @@ ln -sfn /opt/health/releases/<old tag> /opt/health/current && systemctl restart 
   from YouTube only in the visitor's browser, after a click.
 - Peak memory measured 2026-12-20: about 7 MB idle, 29 MB after serving every
   page, 92 MB during an unlock (Argon2id uses 64 MiB). `MemoryMax=192M`.
+  2026-12-25: 50 MB at most while a recipe picture is drawn (one at a time).

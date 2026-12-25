@@ -455,3 +455,21 @@ url = "https://luatvietnam.vn/y-te/quyet-dinh-5904-qd-byt-bo-y-te-179976-d1.html
 date = "2019-12-20"
 accessed = "2026-12-23"
 kind = "official"
+
+[[source]]
+id = "bn-qd1203-san-la-gan-lon"
+title = "Quyết định 1203/QĐ-BYT 2022: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan lớn"
+publisher = "Bộ Y tế (đăng trên LuatVietnam)"
+url = "https://luatvietnam.vn/y-te/quyet-dinh-1203-qd-byt-221143-d1.html"
+date = "2022-05-16"
+accessed = "2026-12-25"
+kind = "official"
+
+[[source]]
+id = "bn-who-san-la"
+title = "Foodborne trematode infections"
+publisher = "World Health Organization (WHO)"
+url = "https://www.who.int/news-room/fact-sheets/detail/foodborne-trematode-infections"
+date = "2026-11-25"
+accessed = "2026-12-25"
+kind = "official"

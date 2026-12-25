@@ -132,6 +132,7 @@ fn all_pages() -> Vec<String> {
         "/dinh-duong",
         "/thuc-pham",
         "/mon-an",
+        "/nau-an",
         "/benh",
         "/theo-tuoi",
         "/thuoc",
@@ -161,6 +162,7 @@ fn all_pages() -> Vec<String> {
     );
     uris.extend(lib.foods.iter().map(|x| format!("/thuc-pham/{}", x.slug)));
     uris.extend(lib.dishes.iter().map(|x| format!("/mon-an/{}", x.slug)));
+    uris.extend(lib.recipes.iter().map(|x| format!("/nau-an/{}", x.slug)));
     uris.extend(lib.stages.iter().map(|x| format!("/theo-tuoi/{}", x.slug)));
     uris.extend(lib.medicines.iter().map(|x| format!("/thuoc/{}", x.slug)));
     uris.extend(
@@ -204,6 +206,26 @@ async fn every_listed_page_renders() {
     }
 }
 
+/// The owner of the videos allows them on this condition: the name and the
+/// link of the channel, for everyone to see.
+#[tokio::test]
+async fn recipes_credit_the_channel() {
+    let f = fixture("recipes", false);
+    let state = crate::state(Config::local()).unwrap();
+    for r in &state.libs[0].recipes {
+        let (status, _, body) = get(&f.app, &format!("/nau-an/{}", r.slug)).await;
+        assert_eq!(status, StatusCode::OK);
+        assert!(body.contains(&r.video.channel));
+        assert!(body.contains(&format!("href=\"{}\"", r.video.channel_url)));
+        assert!(body.contains(&format!("watch?v={}", r.video.id)));
+        let uri = format!("/nau-an/{}/cong-thuc.png", r.slug);
+        let (status, headers, body) = get(&f.app, &uri).await;
+        assert_eq!(status, StatusCode::OK);
+        assert_eq!(headers.get(header::CONTENT_TYPE).unwrap(), "image/png");
+        assert!(body.contains("PNG") && body.len() > 100_000);
+    }
+}
+
 #[tokio::test]
 async fn unknown_pages_are_404() {
     let f = fixture("404", false);
@@ -211,6 +233,8 @@ async fn unknown_pages_are_404() {
         "/khong-co",
         "/dinh-duong/khong-co",
         "/thuc-pham/x",
+        "/nau-an/x",
+        "/nau-an/x/cong-thuc.png",
         "/thuoc/x",
         "/assets/app.css",
         "/huong-dan/x",
@@ -657,7 +681,7 @@ fn readable(html: &str) -> Vec<String> {
 
 /// Vietnamese a translated page may hold: numbers of documents, people,
 /// newspapers, provinces and two seasonings, named beside their translation.
-const NAMES: [&str; 26] = [
+const NAMES: [&str; 28] = [
     "/QĐ-",
     "Nguyễn Thị Ngọc Hương",
     "Trần Văn Phúc",
@@ -684,6 +708,8 @@ const NAMES: [&str; 26] = [
     "Phú Thọ",
     "Nghệ An",
     "Lai Châu",
+    "Diễm Nauy",
+    "DiễmNauy",
 ];
 
 #[tokio::test]
@@ -765,6 +791,8 @@ fn interface_texts_match_the_code() {
     for f in [
         "qhealth/src/pages.rs",
         "qhealth/src/bmi.rs",
+        "qhealth/src/recipes.rs",
+        "qhealth/src/poster.rs",
         "qhealth/src/vault_web.rs",
         "qhealth/src/gate.rs",
         "qhealth-content/src/model.rs",

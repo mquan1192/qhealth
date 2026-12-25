@@ -27,6 +27,7 @@
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
+| 👩‍🍳 **Nấu ăn** | Công thức từng bước có ảnh thật và hình động, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Món đầu tiên theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
@@ -59,7 +60,7 @@ flowchart LR
 
 | Mục | Hiện tại (ngày 25/12/2026) |
 |---|---|
-| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.5](https://github.com/mquan1192/qhealth/releases/tag/v0.1.5) (cài 24/12/2026); bản kế tiếp là 0.1.6. Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [qhealth.qhome.cloud](https://qhealth.qhome.cloud) bản [0.1.5](https://github.com/mquan1192/qhealth/releases/tag/v0.1.5) (cài 24/12/2026); bản kế tiếp là 0.1.7. Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 81 thực phẩm, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 302 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |
@@ -133,7 +134,11 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
 - Người đã biết mật khẩu đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
+- Calo của công thức nấu ăn là ước tính; vài lượng kênh không ghi do QHealth tự ước lượng, có dấu ≈.
 
 ## 📄 Giấy phép
 
-Mã nguồn: Apache-2.0, xem [LICENSE](LICENSE).
+Mã nguồn: Apache-2.0, xem [LICENSE](LICENSE). Hai phần không theo giấy phép này:
+
+- Ảnh trong `web/recipes/` cắt từ video của kênh [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy), thuộc về chủ kênh, dùng ở đây với sự đồng ý của chủ kênh. Muốn dùng lại, hãy hỏi chủ kênh.
+- Phông chữ Be Vietnam Pro trong `crates/qhealth/fonts/` theo SIL Open Font License 1.1 (đã rút gọn và thêm dấu ≈).

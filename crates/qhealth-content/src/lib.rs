@@ -30,6 +30,7 @@ pub struct Library {
     pub nutrients: Vec<Nutrient>,
     pub foods: Vec<Food>,
     pub dishes: Vec<Dish>,
+    pub recipes: Vec<Recipe>,
     pub stages: Vec<Stage>,
     pub medicines: Vec<Medicine>,
     pub supplements: Vec<Supplement>,
@@ -104,6 +105,7 @@ impl Library {
                         lib.nutrients.extend(doc.nutrient);
                         lib.foods.extend(doc.food);
                         lib.dishes.extend(doc.dish);
+                        lib.recipes.extend(doc.recipe);
                         lib.stages.extend(doc.stage);
                         lib.medicines.extend(doc.medicine);
                         lib.supplements.extend(doc.supplement);
@@ -172,31 +174,61 @@ impl Library {
         self.dishes.iter().find(|d| d.slug == slug)
     }
 
+    pub fn recipe(&self, slug: &str) -> Option<&Recipe> {
+        self.recipes.iter().find(|r| r.slug == slug)
+    }
+
     /// Nutrition of one portion: the sum over the ingredients of grams times
     /// the food's figures per 100 g.
     pub fn dish_facts(&self, d: &Dish) -> DishFacts {
-        DishFacts {
-            kcal: self.dish_total(d, "nang-luong"),
-            protein: self.dish_total(d, "protein"),
-            fat: self.dish_total(d, "lipid"),
-            carb: self.dish_total(d, "glucid"),
-            fibre: self.dish_total(d, "chat-xo"),
-            salt: self.dish_total(d, "natri") * SALT_PER_SODIUM / 1000.0,
-        }
+        self.facts(d.ingredients.iter().map(|i| (i.food.as_str(), i.g)), 1.0)
     }
 
-    fn dish_total(&self, d: &Dish, nutrient: &str) -> f64 {
-        d.ingredients
-            .iter()
-            .map(|i| self.ingredient_amount(i, nutrient))
-            .sum()
+    /// Nutrition of one portion of a recipe.
+    pub fn recipe_facts(&self, r: &Recipe) -> DishFacts {
+        let eaten = r.items().filter_map(|i| Some((i.food.as_str(), i.g?)));
+        self.facts(eaten, f64::from(r.servings))
+    }
+
+    fn facts<'a>(
+        &self,
+        eaten: impl Iterator<Item = (&'a str, f64)> + Clone,
+        portions: f64,
+    ) -> DishFacts {
+        let total = |nutrient: &str| {
+            let sum: f64 = eaten
+                .clone()
+                .map(|(food, g)| self.amount(food, g, nutrient))
+                .sum();
+            sum / portions
+        };
+        DishFacts {
+            kcal: total("nang-luong"),
+            protein: total("protein"),
+            fat: total("lipid"),
+            carb: total("glucid"),
+            fibre: total("chat-xo"),
+            salt: total("natri") * SALT_PER_SODIUM / 1000.0,
+        }
     }
 
     /// How much of a nutrient one ingredient brings, in the nutrient's unit.
     pub fn ingredient_amount(&self, i: &Ingredient, nutrient: &str) -> f64 {
-        self.food(&i.food)
+        self.amount(&i.food, i.g, nutrient)
+    }
+
+    /// How much of a nutrient some grams of a food bring.
+    pub fn amount(&self, food: &str, g: f64, nutrient: &str) -> f64 {
+        self.food(food)
             .and_then(|f| f.per_100g.get(nutrient))
-            .map_or(0.0, |per| per * i.g / 100.0)
+            .map_or(0.0, |per| per * g / 100.0)
+    }
+
+    /// Recipes made with a food, in the order of the list.
+    pub fn recipes_with<'a>(&'a self, food: &'a str) -> impl Iterator<Item = &'a Recipe> {
+        self.recipes
+            .iter()
+            .filter(move |r| r.items().any(|i| i.food == food))
     }
 
     /// Dishes made with a food, in the order of the list.
@@ -369,6 +401,58 @@ impl Library {
                 }
             }
         }
+        for r in &self.recipes {
+            unique("recipe", &r.slug, &mut errors);
+            let what = format!("recipe {}", r.slug);
+            check_refs(&what, &r.refs, &mut errors);
+            let mut fail = |ok: bool, why: String| {
+                if !ok {
+                    errors.push(format!("{what}: {why}"));
+                }
+            };
+            let v = &r.video;
+            fail(r.servings > 0, "servings must be > 0".into());
+            fail(!r.steps.is_empty(), "no steps".into());
+            fail(
+                is_video_id(&v.id),
+                format!("video {:?} is not a YouTube id", v.id),
+            );
+            // The owner of the videos agreed on this condition.
+            fail(
+                !v.channel.is_empty() && !v.handle.is_empty(),
+                "needs the channel's name".into(),
+            );
+            fail(
+                v.channel_url.starts_with("https://www.youtube.com/"),
+                "channel_url must start with https://www.youtube.com/".into(),
+            );
+            fail(
+                v.channel_id.starts_with("UC") && v.channel_id.len() == 24,
+                "channel_id must be a 24-character UC… id".into(),
+            );
+            fail(is_day(&v.viewed), "viewed must be YYYY-MM-DD".into());
+            for i in r.items() {
+                let known = i.food.is_empty() || foods.contains(i.food.as_str());
+                fail(known, format!("unknown food {:?}", i.food));
+                let g = i.g.map_or(i.food.is_empty(), |g| g.is_finite() && g > 0.0);
+                fail(g, format!("{} needs grams > 0", i.name));
+            }
+            for l in &r.lighter {
+                let used: f64 = r
+                    .items()
+                    .filter(|i| i.food == l.food)
+                    .filter_map(|i| i.g)
+                    .sum();
+                fail(
+                    l.g > 0.0 && l.g <= used,
+                    format!("{:?} takes out more than there is", l.text),
+                );
+            }
+            for s in &r.steps {
+                fail(s.start < s.end, format!("step {:?}: start >= end", s.title));
+                fail(!s.body.is_empty(), format!("step {:?}: no body", s.title));
+            }
+        }
         for s in &self.stages {
             unique("stage", &s.slug, &mut errors);
             if s.actions.is_empty() {
@@ -422,12 +506,7 @@ impl Library {
         }
         let mut video_ids = HashSet::new();
         for v in &self.videos {
-            if v.id.len() != 11
-                || !v
-                    .id
-                    .bytes()
-                    .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_')
-            {
+            if !is_video_id(&v.id) {
                 errors.push(format!(
                     "video {:?}: id must be 11 characters [A-Za-z0-9_-]",
                     v.id
@@ -507,6 +586,20 @@ impl Library {
                 .t("calo kcal năng lượng món ăn khẩu phần bao nhiêu")
                 .to_owned();
             push("Món ăn", format!("/mon-an/{}", d.slug), &d.summary, p);
+        }
+        for r in &self.recipes {
+            let mut names = r.aliases.clone();
+            names.push(r.name_en.clone());
+            let mut p = page(&r.name, names, &r.summary);
+            // "cách làm gỏi", "nấu món thịt bò".
+            p.body = format!(
+                "{} {} {} {}",
+                self.t("cách làm cách nấu công thức nấu ăn món ăn nguyên liệu"),
+                self.t(r.group.label()),
+                r.tags.join(" "),
+                r.video.channel
+            );
+            push("Nấu ăn", format!("/nau-an/{}", r.slug), &r.summary, p);
         }
         let ranked: Vec<(String, &Nutrient)> = self
             .ranked_nutrients()
@@ -692,6 +785,12 @@ fn is_slug(s: &str) -> bool {
         && !s.ends_with('-')
         && s.bytes()
             .all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'-')
+}
+
+fn is_video_id(s: &str) -> bool {
+    s.len() == 11
+        && s.bytes()
+            .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_')
 }
 
 fn is_day(s: &str) -> bool {

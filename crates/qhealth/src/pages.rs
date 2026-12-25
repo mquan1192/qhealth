@@ -15,7 +15,7 @@ use crate::rail::{Near, with_toc};
 use crate::sun::Sun;
 use qhealth_content::emergency::{self, Topic};
 
-const PAGE_CACHE: &str = "public, max-age=300";
+pub const PAGE_CACHE: &str = "public, max-age=300";
 
 /// What the layout needs on every page. Texts in the code and the templates
 /// are Vietnamese; `t`, `f`, `f2` and `h` give them in the page's language.
@@ -249,7 +249,7 @@ pub fn chrome<'a>(
 
 impl Chrome<'_> {
     /// Sets the pages of the same group: (slug, label) under `dir`.
-    fn set_near<'x>(&mut self, dir: &str, items: impl Iterator<Item = (&'x str, &'x str)>) {
+    pub fn set_near<'x>(&mut self, dir: &str, items: impl Iterator<Item = (&'x str, &'x str)>) {
         self.near = items
             .map(|(slug, label)| {
                 let href = format!("{dir}/{slug}");
@@ -268,7 +268,7 @@ impl Chrome<'_> {
 }
 
 /// Renders a page that has a rail.
-fn with_rail(s: &Site, page: impl Template) -> Result<String, askama::Error> {
+pub fn with_rail(s: &Site, page: impl Template) -> Result<String, askama::Error> {
     page.render()
         .map(|body| with_toc(body, s.lib().t("Trong trang này")))
 }
@@ -562,6 +562,7 @@ struct FoodPage<'a> {
     page: Chrome<'a>,
     f: &'a Food,
     dishes: Vec<&'a Dish>,
+    recipes: Vec<&'a Recipe>,
     group: &'static str,
     rows: Vec<CompositionRow<'a>>,
     refs: Vec<&'a Source>,
@@ -612,6 +613,7 @@ pub async fn food(s: Site, Path(slug): Path<String>) -> Response {
                 page,
                 f,
                 dishes: s.lib().dishes_with(&f.slug).collect(),
+                recipes: s.lib().recipes_with(&f.slug).collect(),
                 group: f.group.label(),
                 rows,
                 refs: s.lib().sources_of(&f.refs),

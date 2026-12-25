@@ -22,6 +22,7 @@
 {% endif %}
 <div>
 {% if !f.notes.is_empty() %}<section class="block"><h2>{{ page.t("Ghi chú") }}</h2><ul class="checks">{% for t in f.notes %}<li>{{ t }}</li>{% endfor %}</ul></section>{% endif %}
+{% if !recipes.is_empty() %}<section class="block"><h2>{{ page.t("Nấu với nguyên liệu này") }}</h2><ul class="dish-links">{% for r in recipes %}<li><a href="{{ page.lang.base() }}/nau-an/{{ r.slug }}">{{ r.name }}</a></li>{% endfor %}</ul></section>{% endif %}
 {% if !dishes.is_empty() %}<section class="block"><h2>{{ page.t("Có trong món") }}</h2><ul class="dish-links">{% for d in dishes %}<li><a href="{{ page.lang.base() }}/mon-an/{{ d.slug }}">{{ d.name }}</a></li>{% endfor %}</ul></section>{% endif %}
 </div>
 </div>

@@ -1891,3 +1891,268 @@ ja = "出典と関連ページ"
 vi = "Xem ghi chú và nguồn"
 en = "See the notes and sources"
 ja = "注記と出典を見る"
+
+[[t]]
+vi = "Gỏi, nộm"
+en = "Vietnamese salads"
+ja = "和え物・サラダ"
+
+[[t]]
+vi = "Nấu ăn"
+en = "Cooking"
+ja = "料理"
+
+[[t]]
+vi = "cách làm cách nấu công thức nấu ăn món ăn nguyên liệu"
+en = "how to make how to cook recipe cooking dish ingredients"
+ja = "作り方 レシピ 料理 材料"
+
+[[t]]
+vi = "Nấu với nguyên liệu này"
+en = "Cook with this ingredient"
+ja = "この食材で作る料理"
+
+[[t]]
+vi = "Muốn tự nấu? Xem công thức từng bước"
+en = "Want to cook at home? See the step-by-step recipes"
+ja = "自分で作るなら、手順つきのレシピへ"
+
+[[t]]
+vi = "Công thức từng bước, có hình và calo"
+en = "Step by step, with pictures and calories"
+ja = "写真とカロリーつきの手順"
+
+[[t]]
+vi = "Nấu ăn: công thức từng bước"
+en = "Cooking: step-by-step recipes"
+ja = "料理：手順つきレシピ"
+
+[[t]]
+vi = "Công thức có hình cho từng bước, calo và muối của mỗi phần, kèm ảnh tóm tắt để tải về."
+en = "Recipes with a picture for every step, calories and salt per portion, and the whole recipe as one picture to download."
+ja = "各手順の写真、1人分のカロリーと食塩、ダウンロードできる1枚のまとめ画像つきのレシピです。"
+
+[[t]]
+vi = "Mỗi phần khoảng {0} kcal, {1} g muối"
+en = "About {0} kcal and {1} g of salt per portion"
+ja = "1人分 約{0} kcal、食塩{1} g"
+
+[[t]]
+vi = "Mỗi phần khoảng {0} kcal"
+en = "About {0} kcal per portion"
+ja = "1人分 約{0} kcal"
+
+[[t]]
+vi = "Theo kênh YouTube {0}"
+en = "From the YouTube channel {0}"
+ja = "YouTubeチャンネル {0} より"
+
+[[t]]
+vi = "Cách làm {0} từng bước có hình, theo kênh YouTube {1}. Mỗi phần khoảng {2} kcal."
+en = "How to make {0}, step by step with pictures, from the YouTube channel {1}. About {2} kcal per portion."
+ja = "{0}の作り方を写真つきの手順で紹介。YouTubeチャンネル {1} より。1人分 約{2} kcal。"
+
+[[t]]
+vi = "Cách làm {0}"
+en = "How to make {0}"
+ja = "{0}の作り方"
+
+[[t]]
+vi = "Còn lại"
+en = "Everything else"
+ja = "その他"
+
+[[t]]
+vi = "bớt khoảng {0} g muối mỗi phần"
+en = "about {0} g less salt per portion"
+ja = "1人分の食塩が約{0} g減"
+
+[[t]]
+vi = "bớt khoảng {0} kcal mỗi phần"
+en = "about {0} kcal less per portion"
+ja = "1人分 約{0} kcal減"
+
+[[t]]
+vi = "Công thức và ảnh chụp từ video của kênh YouTube"
+en = "Recipe and photos from the videos of the YouTube channel"
+ja = "レシピと写真の出典はYouTubeチャンネル"
+
+[[t]]
+vi = "đăng lại với sự đồng ý của chủ kênh."
+en = "shown here with the owner's permission."
+ja = "チャンネル主の許可を得て掲載しています。"
+
+[[t]]
+vi = "Tải ảnh công thức"
+en = "Download the recipe picture"
+ja = "レシピ画像をダウンロード"
+
+[[t]]
+vi = "Xem video gốc"
+en = "Watch the original video"
+ja = "元の動画を見る"
+
+[[t]]
+vi = "Calo đến từ đâu"
+en = "Where the calories come from"
+ja = "カロリーの内訳"
+
+[[t]]
+vi = "Muối so với mức một ngày"
+en = "Salt against the daily limit"
+ja = "1日の上限に対する食塩"
+
+[[t]]
+vi = "Tính như khi ăn hết nước trộn."
+en = "Counted as if all the dressing is eaten."
+ja = "たれをすべて食べた場合の値です。"
+
+[[t]]
+vi = "Muốn nhẹ hơn"
+en = "For a lighter version"
+ja = "もっと軽くするなら"
+
+[[t]]
+vi = "Số phần"
+en = "Number of portions"
+ja = "人数"
+
+[[t]]
+vi = "Bớt một phần"
+en = "One portion fewer"
+ja = "1人分減らす"
+
+[[t]]
+vi = "Thêm một phần"
+en = "One portion more"
+ja = "1人分増やす"
+
+[[t]]
+vi = "{0} phần"
+en = "{0} portions"
+ja = "{0}人分"
+
+[[t]]
+vi = "Lượng cho {0} phần. Chạm vào từng món để đánh dấu đã chuẩn bị xong."
+en = "Amounts for {0} portions. Tap an item to mark it as ready."
+ja = "{0}人分の分量です。準備できたものはタップして印を付けられます。"
+
+[[t]]
+vi = "Danh sách này đã đổi theo số phần; các bước bên dưới vẫn ghi lượng gốc."
+en = "This list now follows the number of portions; the steps below keep the original amounts."
+ja = "この一覧は人数に合わせて変わりました。下の手順は元の分量のままです。"
+
+[[t]]
+vi = "Cách làm"
+en = "Method"
+ja = "作り方"
+
+[[t]]
+vi = "Hình động"
+en = "Moving pictures"
+ja = "動くイラスト"
+
+[[t]]
+vi = "Vì sao?"
+en = "Why?"
+ja = "なぜ？"
+
+[[t]]
+vi = "Xem đoạn này trong video ({0} đến {1})"
+en = "Watch this part of the video ({0} to {1})"
+ja = "動画のこの部分を見る（{0}～{1}）"
+
+[[t]]
+vi = "Cả công thức trong một ảnh"
+en = "The whole recipe in one picture"
+ja = "レシピを1枚の画像で"
+
+[[t]]
+vi = "Ảnh công thức {0}"
+en = "Recipe picture: {0}"
+ja = "レシピ画像：{0}"
+
+[[t]]
+vi = "Công thức của ai"
+en = "Whose recipe this is"
+ja = "レシピの出典"
+
+[[t]]
+vi = "Món này do kênh YouTube"
+en = "This dish was cooked and explained by the YouTube channel"
+ja = "この料理を紹介しているのは、YouTubeチャンネル"
+
+[[t]]
+vi = "nấu và hướng dẫn. Mời bạn xem và ủng hộ kênh."
+en = ". Please watch and support it."
+ja = "です。ぜひチャンネルをご覧になり、応援してください。"
+
+[[t]]
+vi = "Cách tính"
+en = "How we counted"
+ja = "計算方法"
+
+[[t]]
+vi = "Cả công thức"
+en = "Whole recipe"
+ja = "レシピ全体"
+
+[[t]]
+vi = "Mỗi phần"
+en = "Per portion"
+ja = "1人分"
+
+[[t]]
+vi = "Đạm mỗi phần"
+en = "Protein per portion"
+ja = "たんぱく質/1人分"
+
+[[t]]
+vi = "Muối mỗi phần"
+en = "Salt per portion"
+ja = "食塩/1人分"
+
+[[t]]
+vi = "Dấu ≈ là QHealth ước lượng. Calo, đạm và muối do QHealth tính từ nguyên liệu, như khi ăn hết nước trộn. Hình vẽ của QHealth."
+en = "≈ marks an estimate by QHealth. Calories, protein and salt are worked out by QHealth from the ingredients, as if all the dressing is eaten. Drawings by QHealth."
+ja = "≈はQHealthの推定です。カロリー、たんぱく質、食塩は、たれをすべて食べた場合としてQHealthが材料から計算しました。イラスト：QHealth。"
+
+[[t]]
+vi = "Kênh: {0}"
+en = "Channel: {0}"
+ja = "チャンネル：{0}"
+
+[[t]]
+vi = "Xem video {0} phút: {1}"
+en = "Watch the video ({0}): {1}"
+ja = "動画を見る（{0}）：{1}"
+
+[[t]]
+vi = "Xem trước ảnh"
+en = "Preview the picture"
+ja = "画像のプレビュー"
+
+[[t]]
+vi = "Đóng"
+en = "Close"
+ja = "閉じる"
+
+[[t]]
+vi = "Trên iPhone: chạm vào ảnh để mở bản lớn, nhấn giữ ảnh rồi chọn lưu vào Ảnh."
+en = "On an iPhone: tap the picture to open the large one, press and hold it, then save it to Photos."
+ja = "iPhoneの場合：画像をタップして大きい画像を開き、長押しして「写真」に保存します。"
+
+[[t]]
+vi = "viết lại các bước từ video, vẽ hình minh họa và tính dinh dưỡng. Mã nguồn:"
+en = "wrote down the steps from the video, drew the pictures and worked out the nutrition. Source code:"
+ja = "が動画をもとに手順を書き起こし、イラストと栄養計算を担当しました。ソースコード："
+
+[[t]]
+vi = "Trình bày và tính dinh dưỡng: QHealth"
+en = "Layout and nutrition: QHealth"
+ja = "制作・栄養計算：QHealth"
+
+[[t]]
+vi = "Mã nguồn: {0}"
+en = "Source code: {0}"
+ja = "ソースコード：{0}"

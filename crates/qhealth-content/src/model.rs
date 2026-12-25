@@ -19,6 +19,8 @@ pub struct FileDoc {
     #[serde(default)]
     pub dish: Vec<Dish>,
     #[serde(default)]
+    pub recipe: Vec<Recipe>,
+    #[serde(default)]
     pub stage: Vec<Stage>,
     #[serde(default)]
     pub medicine: Vec<Medicine>,
@@ -353,6 +355,153 @@ impl DishGroup {
             Self::Cake => "Bánh và món cuốn",
             Self::Savoury => "Món ăn với cơm",
             Self::Sweet => "Đồ ngọt, đồ uống",
+        }
+    }
+}
+
+/// How to cook a dish, taken from a video with its owner's consent. Like a
+/// [`Dish`], it carries no nutrition figures: they are computed.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Recipe {
+    pub slug: String,
+    pub name: String,
+    #[serde(default)]
+    pub name_en: String,
+    #[serde(default)]
+    pub aliases: Vec<String>,
+    pub group: RecipeGroup,
+    /// What people look for it by: the main food, the way of cooking.
+    #[serde(default)]
+    pub tags: Vec<String>,
+    /// How many portions the amounts make.
+    pub servings: u32,
+    pub summary: String,
+    /// The finished dish: a file of `web/recipes/`, see [`Recipe::photo_file`].
+    pub photo: String,
+    pub photo_alt: String,
+    /// A health risk of the recipe as the video shows it; also on the picture.
+    #[serde(default)]
+    pub warning: String,
+    #[serde(default)]
+    pub warning_more: String,
+    pub video: RecipeVideo,
+    pub parts: Vec<RecipePart>,
+    pub steps: Vec<RecipeStep>,
+    #[serde(default)]
+    pub lighter: Vec<Lighter>,
+    #[serde(default)]
+    pub notes: Vec<String>,
+    pub refs: Vec<String>,
+}
+
+impl Recipe {
+    pub fn items(&self) -> impl Iterator<Item = &RecipeItem> + Clone {
+        self.parts.iter().flat_map(|p| &p.items)
+    }
+
+    /// The logical name of a photo, for the assets.
+    pub fn photo_file(&self, name: &str) -> String {
+        format!("recipes/{}-{name}.webp", self.slug)
+    }
+
+    /// Every photo of the page: the dish first, then the steps.
+    pub fn photos(&self) -> impl Iterator<Item = &str> {
+        std::iter::once(self.photo.as_str()).chain(
+            self.steps
+                .iter()
+                .flat_map(|s| s.photos.iter().map(|p| p.file.as_str())),
+        )
+    }
+}
+
+/// The video a recipe comes from. Kept apart from [`Channel`], the list of
+/// doctors' channels.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RecipeVideo {
+    pub id: String,
+    pub channel: String,
+    pub channel_url: String,
+    /// The channel's name on YouTube, as people type it (`@DiễmNauy`).
+    pub handle: String,
+    pub channel_id: String,
+    /// When we watched it, `YYYY-MM-DD`.
+    pub viewed: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RecipePart {
+    pub title: String,
+    pub items: Vec<RecipeItem>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RecipeItem {
+    pub name: String,
+    /// Slug of a food; empty when the item is not counted.
+    #[serde(default)]
+    pub food: String,
+    #[serde(default)]
+    pub g: Option<f64>,
+    #[serde(default)]
+    pub qty: Option<f64>,
+    #[serde(default)]
+    pub unit: String,
+    /// The grams are our estimate, the video gives none.
+    #[serde(default)]
+    pub assumed: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RecipeStep {
+    pub title: String,
+    /// Name of a drawing of `web/art/`.
+    pub art: String,
+    /// Seconds in the video.
+    pub start: u32,
+    pub end: u32,
+    /// The whole step in a few sentences, for the picture.
+    pub brief: String,
+    /// The step slowly, one action at a time, for the page.
+    pub body: Vec<String>,
+    #[serde(default)]
+    pub why: String,
+    #[serde(default)]
+    pub photos: Vec<Photo>,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Photo {
+    pub file: String,
+    pub alt: String,
+}
+
+/// A swap that takes `g` grams of a food out of the whole recipe.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Lighter {
+    pub text: String,
+    pub food: String,
+    pub g: f64,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum RecipeGroup {
+    Salad,
+}
+
+impl RecipeGroup {
+    pub const ALL: [Self; 1] = [Self::Salad];
+
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Salad => "Gỏi, nộm",
         }
     }
 }

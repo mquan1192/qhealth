@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-25 by Opus 5.6
-Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.6 (Vietnamese only); 0.1.3 was never tagged.
+Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.7 (0.1.6 Vietnamese only, cooking section, legal documents linked to QLaw); 0.1.3 and 0.1.6 were never tagged.
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -45,10 +45,16 @@ Phase: v0.1.5 runs at the owner's home since 2026-12-24. Next: 0.1.6 (Vietnamese
 | T-028 | Layout by screen size: a rail (parts of the page, sources, pages of the same group) beside every article from 1200 px, two rails from 1600 px, food and dish tables in 2, 3 and 4 columns, content up to 1600 px on 1920 and 1920 px on 2560; thinner margins on phones; line height 1.7 for Vietnamese text, 1.65 for English and Japanese, 1.5 for tables, cards and buttons; version 0.1.4 | T2 | Opus 5.6 | rail.rs, pages.rs, app.css, web/templates/ | done in the PR; VERIFIED: fmt, clippy, tests, check; 227 pages at 9 widths from 320 to 2560 px (all in Vietnamese, a sample in English and Japanese) without sideways scrolling. UNKNOWN: Safari, Firefox, real devices |
 | T-029 | Theme switch with three places: auto by the sun, light, dark; light and dark stay until changed; version 0.1.5 | T3 | Opus 5.6 | app.rs, base.html, app.css, app.js | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 1440 px in three languages, light and dark, keyboard, no JavaScript |
 | T-030 | English and Japanese hidden: no language switch, `/en` and `/ja` lead to the Vietnamese page, checks no longer ask for translations; translations and code stay; version 0.1.6 | T3 | Opus 5.6 | i18n.rs, lib.rs, app.rs, pages.rs, base.html | in PR; VERIFIED: fmt, clippy, tests, check; the same tests with all three languages shown; browser at 320 to 1440 px, light and dark |
+| T-031 | Cooking section `/nau-an`, first recipe (water spinach salad with beef, YouTube channel Diễm Nauy): photos from the video, eight animated drawings, energy by ingredient, portions, parts of the video in place, and the whole recipe as one PNG drawn by the server; 4 foods added from SR28; version 0.1.7 | T2 | Opus 5.6 | recipes.rs, poster.rs, content/recipes/, web/art/, web/recipes/ | in PR; VERIFIED: fmt, clippy, tests, check; browser at 320 to 2560 px, light and dark at 390 and 1440, no JavaScript, reduced motion. UNKNOWN: Safari, Firefox, real devices, the real YouTube player (blocked here) |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-25 | Frames of the channel Diễm Nauy are in this public repository | The owner of this site reports that the channel's owner agreed, on the condition that the name and link are shown; a test checks it | Delete `web/recipes/` and `content/recipes/` |
+| 2026-12-25 | The recipe page and picture warn against raw water spinach, which the video uses, and offer boiling it | The Ministry of Health's Decision 1203/QĐ-BYT names it as a source of liver fluke | `warning` in goi.toml |
+| 2026-12-25 | The recipe picture has the shape of a phone screen (19.5 : 9), about 3440 x 7450 px, and 256 colours | Owner's request: fits a phone, stays sharp when zoomed, small file (0.5 MB); drawn in bands, so memory falls from 102 to 50 MB | `SHAPE`, `FULL` and `Palette` in poster.rs |
+| 2026-12-25 | The recipe page is laid out for 1920 px and iPhone first, then 2560 px, without the rail of the other pages | Owner's request | recipes block in app.css |
+| 2026-12-25 | The picture is drawn with resvg (pure Rust) on request, one at a time, and the last 24 are kept in memory | No picture files to keep in step with the text | Commit the PNG and drop poster.rs |
 | 2026-12-24 | The rail of the four open medicines names only those four | The other names are behind the password, and an open page is the same for everyone | The filter in `medicine`, pages.rs |
 | 2026-12-24 | The list of parts is made on the server from the `<h2>` of the article, shown from three headings | Works without JavaScript, no layout shift | `with_toc` in rail.rs |
 | 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |

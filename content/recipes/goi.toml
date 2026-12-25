@@ -1,0 +1,198 @@
+# Cooking pages made from YouTube videos, with the channel owner's consent.
+# `brief` goes on the downloadable picture, `body` on the page (more detail).
+# Grams with `assumed = true` are ours, not the video's.
+
+[[recipe]]
+slug = "goi-rau-muong-thit-bo"
+name = "Gỏi rau muống thịt bò"
+name_en = "Water spinach salad with beef"
+aliases = ["nộm rau muống thịt bò", "gỏi rau muống bò", "gỏi rau muống"]
+group = "salad"
+tags = ["Thịt bò", "Rau", "Trộn", "Xào nhanh"]
+servings = 4
+summary = "Rau muống chẻ giòn, thịt bò xào nhanh trên lửa lớn, rưới nước trộn chua ngọt có chanh, tỏi và ớt. Hợp làm món khai vị."
+photo = "xong"
+photo_alt = "Đĩa gỏi rau muống thịt bò rắc đậu phộng, ớt đỏ và húng lủi"
+warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, trong đó có rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Video trộn rau sống. Để an toàn, QHealth khuyên luộc chín phần rau đã chẻ, thả vào nước đun sôi để nguội rồi để thật ráo trước khi trộn; rau sẽ bớt giòn."
+warning_more = "Trong hai nguồn QHealth đã đọc, không có chỗ nào nói rửa hay ngâm nước muối là đủ để ăn rau sống an toàn."
+lighter = [
+  { text = "Dùng 25 g đường thay vì 50 g", food = "duong-kinh", g = 25.0 },
+  { text = "Dùng 1 muỗng canh dầu thay vì 2", food = "dau-an", g = 12.0 },
+  { text = "Dùng 20 g nước mắm thay vì 40 g, thêm chanh và nước đun sôi để nguội", food = "nuoc-mam", g = 20.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 4 phần, như món khai vị.",
+  "Kênh không cân dầu ăn, dầu hào, đậu phộng và rau thơm; số gam có dấu ≈ là QHealth ước lượng.",
+  "Tương ớt, ớt, rễ ngò và hành phi không tính vào calo vì lượng nhỏ hoặc kênh không ghi.",
+  "Số liệu tính như khi ăn hết nước trộn; chừa lại nước trộn thì muối và đường đều giảm.",
+]
+refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
+
+[recipe.video]
+id = "bvbZqK5kP9A"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-25"
+
+[[recipe.parts]]
+title = "Rau và thịt"
+items = [
+  { name = "Rau muống", food = "rau-muong", g = 200.0 },
+  { name = "Thịt thăn bò", food = "thit-bo", g = 200.0 },
+]
+
+[[recipe.parts]]
+title = "Nước trộn"
+items = [
+  { name = "Đường", food = "duong-kinh", g = 50.0 },
+  { name = "Nước mắm", food = "nuoc-mam", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Tương ớt", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Tỏi băm", food = "toi", g = 5.0, qty = 1.0, unit = "{0} tép" },
+  { name = "Ớt đỏ không cay", qty = 1.0, unit = "{0} trái" },
+]
+
+[[recipe.parts]]
+title = "Xào thịt bò"
+items = [
+  { name = "Dầu ăn", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Hành tím", food = "hanh-tim", g = 80.0, qty = 1.0, unit = "{0} củ" },
+  { name = "Tỏi", food = "toi", g = 8.0, qty = 2.0, unit = "{0} tép" },
+  { name = "Rễ ngò", qty = 1.0, unit = "{0} rễ" },
+  { name = "Dầu hào", food = "dau-hao", g = 9.0, qty = 0.5, unit = "{0} muỗng canh", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Rắc lên trên"
+items = [
+  { name = "Đậu phộng rang", food = "lac", g = 20.0, assumed = true },
+  { name = "Húng lủi", food = "hung-lui", g = 10.0, assumed = true },
+  { name = "Hành phi", unit = "tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Nhặt và rửa rau"
+art = "rua-rau"
+start = 41
+end = 63
+brief = "Cắt bỏ lá và phần gốc già, chỉ lấy cọng (lá để dành nấu canh). Rửa cọng rau thật sạch, có thể tráng qua nước muối loãng."
+body = [
+  "Ngắt hết lá, chỉ giữ phần cọng. Lá đừng bỏ, để dành nấu canh.",
+  "Cắt bỏ đoạn gốc già.",
+  "Rửa cọng rau dưới vòi nước cho sạch, rồi có thể tráng thêm qua nước muối loãng.",
+]
+photos = [{ file = "b1", alt = "Rửa cọng rau muống dưới vòi nước" }]
+
+[[recipe.steps]]
+title = "Chẻ rau, ngâm nước lạnh"
+art = "che-rau"
+start = 64
+end = 86
+brief = "Chẻ cọng rau thành sợi bằng dao chẻ, hoặc thái vát thật mỏng bằng tay cho giòn hơn. Chẻ tới đâu thả vào nước lạnh tới đó để rau không thâm và giữ độ giòn."
+body = [
+  "Dùng đồ chẻ rau muống để ra sợi nhanh.",
+  "Không có đồ chẻ thì đặt cọng rau lên thớt, thái vát thật mỏng bằng dao. Cách này lâu hơn nhưng rau giòn hơn.",
+  "Chẻ tới đâu, thả ngay vào thau nước lạnh tới đó.",
+]
+why = "Nước lạnh giữ cho rau giòn và không bị thâm."
+photos = [
+  { file = "b2", alt = "Thái vát cọng rau muống trên thớt" },
+  { file = "b2b", alt = "Rau muống chẻ ngâm trong thau nước lạnh" },
+]
+
+[[recipe.steps]]
+title = "Pha nước trộn"
+art = "nuoc-tron"
+start = 90
+end = 137
+brief = "Cho vào tô 50 g đường, 40 g nước mắm, 30 g nước cốt chanh và 3 g tương ớt. Khuấy tới khi đường tan hết. Thêm 1 tép tỏi và 1 trái ớt băm nhỏ."
+body = [
+  "Cho 50 g đường, 40 g nước mắm và 30 g nước cốt chanh vào tô.",
+  "Thêm 3 g tương ớt. Chỉ một chút để nước trộn đậm vị hơn.",
+  "Khuấy đều tới khi không còn thấy hạt đường dưới đáy tô.",
+  "Băm nhỏ 1 tép tỏi và 1 trái ớt đỏ, cho vào sau cùng.",
+]
+why = "Đường tan hết trước thì tỏi và ớt nổi đều trên mặt, nước trộn đẹp mắt."
+photos = [{ file = "b3", alt = "Tô nước trộn màu đỏ cam có tỏi và ớt băm" }]
+
+[[recipe.steps]]
+title = "Thái thịt bò"
+art = "thai-bo"
+start = 139
+end = 159
+brief = "Lọc bỏ gân trên 200 g thịt thăn bò. Thái lát mỏng 1–2 mm để khi xào thịt chín nhanh và mềm."
+body = [
+  "Lọc bỏ phần gân trắng trên miếng thịt thăn.",
+  "Thái thịt thành lát mỏng 1–2 mm.",
+  "QHealth nhắc thêm: rửa sạch dao, thớt và tay sau khi thái thịt sống, trước khi chạm vào rau.",
+]
+why = "Lát mỏng chín rất nhanh, nên thịt giữ được nước và mềm."
+photos = [{ file = "b4", alt = "Thái thịt thăn bò thành lát mỏng" }]
+
+[[recipe.steps]]
+title = "Phi thơm hành, tỏi, rễ ngò"
+art = "phi-thom"
+start = 162
+end = 221
+brief = "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Làm nóng 2 muỗng canh dầu trong chảo lớn. Cho tất cả vào xào tới khi thơm. Thêm ½ muỗng canh dầu hào."
+body = [
+  "Băm nhỏ 80 g hành tím, 2 tép tỏi và 1 rễ ngò. Không có rễ ngò thì dùng lá ngò hoặc hạt ngò.",
+  "Lấy chảo lớn, làm nóng 2 muỗng canh dầu ăn.",
+  "Cho hành, tỏi, rễ ngò vào, đảo đều tới khi dậy mùi thơm.",
+  "Thêm ½ muỗng canh dầu hào, đảo thêm vài lượt.",
+]
+why = "Chảo lớn thì thịt không chồng lên nhau, bước sau xào sẽ nhanh và ráo."
+photos = [{ file = "b5", alt = "Hành tím và tỏi băm đang phi trong chảo" }]
+
+[[recipe.steps]]
+title = "Xào thịt bò lửa lớn"
+art = "xao-bo"
+start = 227
+end = 266
+brief = "Để lửa lớn, cho thịt bò vào đảo thật nhanh. Thịt vừa chín thì tắt bếp ngay để không ra nước và không dai. Để thịt nguội rồi mới trộn."
+body = [
+  "Giữ lửa lớn, cho hết thịt bò vào chảo.",
+  "Đảo nhanh và liên tục cho thịt tơi ra, chín đều.",
+  "Thịt vừa đổi màu hết thì nhấc chảo khỏi bếp ngay.",
+  "Để thịt nguội trong chảo hoặc trút ra tô.",
+]
+why = "Lửa nhỏ hoặc xào lâu thì thịt ra nước và dai. Thịt còn nóng mà trộn thì rau bị héo."
+photos = [
+  { file = "b6", alt = "Đảo thịt bò bằng đũa trên lửa lớn" },
+  { file = "b6b", alt = "Thịt bò đã xào chín để nguội trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Vớt rau, để thật ráo"
+art = "de-rao"
+start = 268
+end = 286
+brief = "Vớt rau ra rổ và để thật ráo. Rau còn nước sẽ làm nhạt nước trộn. Theo cách an toàn: luộc chín rau, thả vào nước đun sôi để nguội, rồi mới để ráo."
+body = [
+  "Vớt rau muống ra rổ, xóc nhẹ vài lần.",
+  "Để rau thật ráo.",
+  "Theo cách an toàn của QHealth: luộc chín rau đã chẻ, thả vào nước đun sôi để nguội, rồi mới vớt ra để ráo.",
+]
+why = "Rau còn đọng nước sẽ làm nước trộn bị loãng và nhạt."
+photos = []
+
+[[recipe.steps]]
+title = "Trộn và dọn ra đĩa"
+art = "tron-goi"
+start = 288
+end = 317
+brief = "Sắp ăn mới trộn. Bày rau ra đĩa, xếp thịt bò cùng hành tỏi lên trên. Rưới nước trộn. Rắc húng lủi, đậu phộng rang và hành phi. Phần nước trộn còn lại để riêng cho ai muốn thêm."
+body = [
+  "Chờ tới lúc sắp ăn mới làm bước này.",
+  "Bày rau muống ra đĩa, xếp thịt bò lên trên, lấy cả hành tỏi đã phi trong chảo.",
+  "Rưới nước trộn đều khắp đĩa.",
+  "Rắc húng lủi, đậu phộng rang và hành phi.",
+  "Để phần nước trộn còn lại ra chén riêng, ai thích đậm thì thêm.",
+]
+why = "Trộn sớm quá thì rau ra nước và mềm đi."
+photos = [
+  { file = "b7", alt = "Rưới nước trộn lên đĩa rau muống và thịt bò" },
+  { file = "b8", alt = "Đĩa gỏi hoàn thành với đậu phộng và húng lủi" },
+]
