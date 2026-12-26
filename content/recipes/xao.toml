@@ -1238,6 +1238,7 @@ items = [
   { name = "Giá", food = "gia-do", g = 100.0 },
   { name = "Dầu xào", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
   { name = "Bột cà ri thêm", food = "bot-ca-ri", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Mè rang", food = "vung", g = 18.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Muối thêm", food = "muoi-an", g = 2.0, qty = 0.4, unit = "{0} muỗng cà phê" },
 ]
 
@@ -1431,7 +1432,7 @@ uses = [
 body = [
   "Gỡ bún ra khi cho vào chảo.",
   "Đảo và xốc liên tục.",
-  "Múc ra dĩa, rắc mè rang nếu thích.",
+  "Múc ra dĩa, rắc mè rang.",
 ]
 done = "Bún vàng óng, khô ráo, thơm cà ri."
 tip = "Bún dài quá thì cắt đôi cho dễ đảo."

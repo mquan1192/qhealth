@@ -3914,11 +3914,10 @@ photo = "xong"
 photo_alt = "Nồi thịt kho măng màu nâu đỏ với ớt khô"
 lighter = [
   { text = "Bỏ 1 muỗng cà phê bột nêm, vì các loại sốt đã đủ mặn", food = "bot-nem-ga", g = 4.0 },
-  { text = "Dùng 1 muỗng canh dầu hào thay vì 2", food = "dau-hao", g = 18.0 },
+  { text = "Dùng 1 muỗng canh dầu hào thay vì 2", food = "dau-hao", g = 20.0 },
 ]
 notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth chia 4 phần.",
-  "Mô tả của kênh không liệt kê dầu hào, sa tế chimmy, ớt khô và gia vị nêm; lượng các thứ này lấy theo lời hướng dẫn và chữ trên hình.",
   "Dầu chiên măng chỉ tính phần thấm vào món, khoảng 20 g.",
   "Sa tế tính tạm theo tương ớt vì không có số liệu riêng. Sa tế có dầu nên thật ra nhiều calo hơn.",
 ]
@@ -3947,11 +3946,11 @@ items = [
   { name = "Tỏi băm", food = "toi", g = 24.0, qty = 8.0, unit = "{0} tép" },
   { name = "Ớt sa tế", food = "tuong-ot", g = 35.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Tương chu hầu", food = "tuong-den", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
-  { name = "Dầu hào", food = "dau-hao", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Dầu hào", food = "dau-hao", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Sa tế chimmy (tùy)", food = "tuong-ot", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Ớt khô", unit = "6–7 trái" },
   { name = "Nước", qty = 500.0, unit = "{0} ml" },
-  { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
 ]

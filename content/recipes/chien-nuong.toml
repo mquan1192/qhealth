@@ -5895,6 +5895,7 @@ notes = [
   "Kênh ghi 6 đến 8 phần. QHealth tính 7 phần.",
   "Thịt gà tính phần ăn được, khoảng 65% con gà 1,5 kg. Trứng, trứng cút, hành phi và muối chấm do QHealth ước lượng. Nước ngâm hành bỏ lại nhiều nên chỉ tính phần ăn vào.",
   "Video không quay lại cách nấu xôi; bước xôi viết theo video Gà nướng xôi bắp của cùng kênh. Củ hành nấu súp kênh ghi 1 củ, lời nói là nửa củ nặng 160 g.",
+  "Muối ớt xanh tính cả chén chấm; chấm ít thì muối ăn vào ít hơn.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
@@ -5971,7 +5972,7 @@ title = "Muối ớt xanh"
 items = [
   { name = "Ớt xanh", food = "ot-tuoi", g = 20.0, qty = 2.0, unit = "{0} trái", assumed = true },
   { name = "Đường", food = "duong-kinh", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Muối biển", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} phần", assumed = true },
+  { name = "Muối biển", food = "muoi-an", g = 15.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
 ]
 
@@ -15178,7 +15179,7 @@ notes = [
   "Công thức cho 6 phần, làm được khoảng 15 cây nem.",
   "Giò sống làm theo lượng ghi ở mô tả; cách quết kênh để ở video khác, bước quết ở đây là cách quết giò thông thường của QHealth.",
   "Tương đen, bơ đậu phộng trong nước chấm lấy theo chữ trên hình (muỗng canh).",
-  "Rau sống, đậu thơm, đồ chua, táo xanh, bánh tráng cuốn không ghi lượng nên không tính.",
+  "Rau sống, đậu thơm, đồ chua, bánh tráng cuốn không ghi lượng nên không tính.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột nổi, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
@@ -15248,7 +15249,8 @@ items = [
 title = "Ăn kèm"
 items = [
   { name = "Bánh tráng, rau sống", unit = "tùy ý" },
-  { name = "Đồ chua, táo xanh", unit = "tùy ý" },
+  { name = "Táo xanh", food = "tao", g = 150.0, qty = 1.0, unit = "{0} trái", assumed = true },
+  { name = "Đồ chua", unit = "tùy ý" },
 ]
 
 [[recipe.steps]]
