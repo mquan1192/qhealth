@@ -19636,3 +19636,795 @@ photos = [
   { file = "b8", alt = "Chạo đang chiên trong chảo" },
   { file = "b8b", alt = "Các cây chạo đã vàng đều" },
 ]
+
+[[recipe]]
+slug = "banh-tom-chien-khoai-lang"
+name = "Bánh tôm chiên khoai lang"
+name_en = "Shrimp and sweet potato fritters"
+aliases = ["bánh tôm Hồ Tây", "bánh tôm khoai lang"]
+group = "fry_grill"
+tags = ["Tôm", "Khoai lang", "Chiên", "Ăn chơi"]
+servings = 5
+work = 60
+wait = 60
+tools = [
+  "Chảo hoặc nồi chiên sâu lòng",
+  "Vá chiên",
+  "Rây hoặc rổ để ráo",
+]
+tips = [
+  { title = "Chọn tôm", text = "Tôm nhỏ vỏ mềm thì để nguyên vỏ. Tôm lớn, vỏ cứng thì lột vỏ." },
+  { title = "Giữ khô", text = "Thấm tôm và để khoai thật ráo, kẻo nước làm loãng bột." },
+  { title = "Làm trước", text = "Chiên vàng nhạt rồi để đó, khi khách tới thì chiên lại bằng nồi chiên không dầu cho giòn." },
+  { title = "Đồ chua", text = "Không có su hào thì dùng đu đủ xanh. Giấm, đường, nước đong bằng nhau." },
+]
+summary = "Khoai lang cắt sợi và tôm nhỏ nhúng bột nghệ, chiên vàng giòn. Cuốn rau, ăn kèm đồ chua su hào cà rốt và nước mắm chua ngọt."
+photo = "xong"
+photo_alt = "Đĩa bánh tôm khoai lang chiên vàng, kèm rau sống, đồ chua và nước mắm"
+lighter = [
+  { text = "Pha nước chấm với 35 ml đường thay vì 50 ml", food = "duong-kinh", g = 12.0 },
+  { text = "Dùng 35 ml nước mắm thay vì 50 ml", food = "nuoc-mam", g = 18.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 5 phần.",
+  "Dầu chiên ngập nên chỉ tính phần thấm vào bánh, do QHealth ước lượng. Đường, giấm, muối ngâm đồ chua tính khoảng một nửa vì phần nước bỏ lại.",
+  "Tôm ăn cả vỏ nên tính nguyên lượng 400 g.",
+  "Bột tỏi, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "PdmPSaNPTZM"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Tôm và khoai"
+items = [
+  { name = "Tôm nhỏ", food = "tom", g = 400.0, qty = 400.0, unit = "{0} g", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} g" },
+  { name = "Bột tỏi", g = 1.0, qty = 0.33, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Tiêu", qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Bột bắp", food = "bot-bap", g = 4.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Khoai lang bí", food = "khoai-lang", g = 500.0, qty = 500.0, unit = "{0} g" },
+  { name = "Chanh ngâm khoai", qty = 0.5, unit = "{0} trái" },
+]
+
+[[recipe.parts]]
+title = "Bột chiên"
+items = [
+  { name = "Bột gạo", food = "bot-gao", g = 100.0, qty = 100.0, unit = "{0} g" },
+  { name = "Bột mì đa dụng", food = "bot-mi", g = 60.0, qty = 60.0, unit = "{0} g" },
+  { name = "Bột bắp", food = "bot-bap", g = 50.0, qty = 50.0, unit = "{0} g" },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột hành", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nghệ", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Nước", qty = 250.0, unit = "{0} g" },
+  { name = "Dầu chiên", food = "dau-an", g = 100.0, unit = "đủ ngập", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Đồ chua"
+items = [
+  { name = "Su hào", food = "su-hao", g = 300.0, qty = 300.0, unit = "{0} g" },
+  { name = "Cà rốt", food = "ca-rot", g = 100.0, qty = 100.0, unit = "{0} g" },
+  { name = "Đường", food = "duong-kinh", g = 20.0, qty = 50.0, unit = "{0} ml", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} g", assumed = true },
+  { name = "Giấm", food = "giam", g = 25.0, qty = 50.0, unit = "{0} ml", assumed = true },
+  { name = "Nước đun sôi để nguội", qty = 50.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Nước chấm và rau"
+items = [
+  { name = "Đường", food = "duong-kinh", g = 40.0, qty = 50.0, unit = "{0} ml" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 60.0, qty = 50.0, unit = "{0} ml" },
+  { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 25.0, qty = 25.0, unit = "{0} ml" },
+  { name = "Nước sôi", qty = 100.0, unit = "{0} ml" },
+  { name = "Tỏi băm", food = "toi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Ớt băm", food = "ot-tuoi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Rau sống, rau thơm", unit = "tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Ngâm tôm và khoai"
+art = "ngam-nuoc"
+start = 25
+end = 138
+brief = "Xả tôm trong nước lạnh 2–3 lần. Gọt 500 g khoai lang, ngâm nước chanh 10 phút, cắt sợi vừa ăn rồi ngâm thêm 15 phút và vớt để ráo."
+time = "30 phút"
+uses = [
+  "400 g tôm",
+  "500 g khoai",
+  "½ trái chanh",
+]
+body = [
+  "Xả tôm với nước lạnh 2–3 lần, để tôm đông rã hẳn khoảng 15 phút.",
+  "Vắt chanh vào thau nước lạnh, ngâm khoai đã gọt 10 phút.",
+  "Cắt khoai thành sợi vừa ăn, không quá to hay quá nhỏ.",
+  "Ngâm lại trong nước chanh 15 phút rồi đổ ra rổ cho thật ráo.",
+]
+done = "Khoai giữ màu vàng tươi, không thâm, sợi ráo nước."
+why = "Nước chanh giữ cho khoai không bị đen."
+photos = [
+  { file = "b1", alt = "Khoai lang cắt sợi ngâm trong nước chanh" },
+]
+
+[[recipe.steps]]
+title = "Ướp tôm"
+art = "tom"
+start = 138
+end = 217
+brief = "Thấm khô tôm, ướp 1/5 muỗng cà phê muối, 1/3 muỗng cà phê bột tỏi, 1/4 muỗng cà phê tiêu, trộn thêm ½ muỗng canh bột bắp rồi cất tủ lạnh."
+time = "10 phút"
+uses = [
+  "Tôm",
+  "muối",
+  "bột tỏi",
+  "tiêu",
+  "½ muỗng canh bột bắp",
+]
+body = [
+  "Dùng giấy bếp thấm tôm thật khô.",
+  "Trộn đều tôm với muối, bột tỏi và tiêu.",
+  "Thêm bột bắp, trộn cho áo đều.",
+  "Bọc kín, để tủ lạnh tới lúc chiên.",
+]
+done = "Tôm khô ráo, áo một lớp bột mỏng."
+why = "Bột bắp giúp tôm không ra nước."
+photos = [
+  { file = "b2", alt = "Cho bột bắp vào thố tôm đã ướp" },
+]
+
+[[recipe.steps]]
+title = "Làm đồ chua"
+art = "tron-goi"
+start = 217
+end = 343
+brief = "Cắt 300 g su hào, 100 g cà rốt dày 1–2 mm. Khuấy tan 50 ml đường, 50 ml nước, 1/5 muỗng cà phê muối, 50 ml giấm rồi ngâm khoảng 1 tiếng."
+time = "1 tiếng"
+uses = [
+  "Su hào",
+  "cà rốt",
+  "đường",
+  "muối",
+  "giấm",
+  "nước",
+]
+body = [
+  "Gọt vỏ su hào, cà rốt, cắt miếng mỏng 1–2 mm, thích thì tỉa hoa.",
+  "Khuấy tan đường, muối trong nước và giấm.",
+  "Đổ vào rau củ, trộn đều.",
+  "Ngâm khoảng 1 tiếng, thỉnh thoảng trộn nếu nước không ngập.",
+]
+done = "Su hào, cà rốt thấm vị chua ngọt mà vẫn giòn."
+photos = [
+  { file = "b3", alt = "Thố su hào cà rốt đang ngâm giấm đường" },
+]
+
+[[recipe.steps]]
+title = "Pha bột chiên"
+art = "khuay-bot"
+start = 351
+end = 463
+brief = "Trộn đều bột gạo, bột mì, bột bắp, đường, muối, bột nghệ, bột hành, bột nổi. Cho 250 g nước vào 3 lần, khuấy đều, để nghỉ 15 phút."
+time = "5 phút + nghỉ 15 phút"
+uses = [
+  "Các loại bột và gia vị",
+  "250 g nước",
+]
+body = [
+  "Trộn đều tất cả đồ khô trước.",
+  "Cho 100 g nước vào khuấy, thêm 100 g nữa rồi khuấy.",
+  "Cho hết phần nước còn lại, khuấy tới mịn.",
+  "Để bột nghỉ khoảng 15 phút.",
+]
+done = "Bột lỏng, nhấc lên chảy thành dòng, không đặc sệt, mặt nổi bọt nhỏ."
+tip = "Cho nước từ từ để bột không vón cục."
+why = "Bột lỏng thì vỏ giòn và đỡ ngán."
+photos = [
+  { file = "b4", alt = "Khuấy bột gạo với nước bằng phới lồng" },
+]
+
+[[recipe.steps]]
+title = "Pha nước chấm"
+art = "nuoc-tron"
+start = 463
+end = 518
+brief = "Khuấy tan 50 ml đường với 100 ml nước sôi, thêm 50 ml nước mắm và 25 ml nước cốt chanh, nêm lại cho vừa miệng. Tỏi, ớt để lúc ăn mới cho."
+time = "5 phút"
+uses = [
+  "Đường",
+  "nước sôi",
+  "nước mắm",
+  "nước cốt chanh",
+]
+body = [
+  "Khuấy tan đường trong nước sôi.",
+  "Cho nước mắm vào từ từ và nếm.",
+  "Thêm nước cốt chanh, khuấy đều.",
+]
+done = "Nước chấm trong, chua ngọt vừa miệng."
+tip = "Nước mắm mỗi loại mặn khác nhau nên cho từ từ."
+photos = [
+  { file = "b5", alt = "Chén nước mắm chua ngọt đang khuấy" },
+]
+
+[[recipe.steps]]
+title = "Làm nóng dầu"
+art = "chien-ngap-dau"
+start = 518
+end = 552
+brief = "Đổ dầu đủ ngập bánh vào chảo, đun nóng. Nhúng đầu đũa vào thấy bọt nổi lăn tăn quanh đũa là chiên được."
+time = "5 phút"
+heat = "Lửa trung bình"
+uses = [
+  "Dầu chiên",
+]
+body = [
+  "Lấy tôm trong tủ lạnh ra, để sẵn khoai, bột và rây vớt bánh.",
+  "Đổ nhiều dầu vào chảo sâu lòng.",
+  "Đun nóng rồi thử bằng đầu đũa.",
+]
+done = "Bọt khí nổi đều quanh đầu đũa."
+tip = "Bếp 9 mức thì kênh để mức 7."
+photos = [
+  { file = "b6", alt = "Thử dầu nóng bằng đũa" },
+]
+
+[[recipe.steps]]
+title = "Tạo bánh và thả chiên"
+art = "chien-ngap-dau"
+start = 552
+end = 592
+brief = "Nhúng khoai vào bột, xếp lên vá, đặt 1–2 con tôm đã nhúng bột lên trên. Hạ vá ngập nhẹ vào dầu rồi mới thả bánh ra."
+time = "Theo từng mẻ"
+heat = "Lửa trung bình"
+uses = [
+  "Khoai",
+  "tôm",
+  "bột",
+]
+body = [
+  "Nhúng từng đợt khoai vào bột, không cho hết một lượt.",
+  "Xếp khoai lên vá đã nhúng dầu, đặt tôm lên trên.",
+  "Hạ vá sát và hơi ngập trong dầu.",
+  "Để bánh trượt nhẹ ra, làm tiếp cái khác.",
+]
+done = "Bánh giữ nguyên khối, khoai không rời ra."
+why = "Thả từ trên cao thì khoai dễ rớt và bánh bị bể."
+photos = [
+  { file = "b7", alt = "Xếp khoai nhúng bột lên vá" },
+  { file = "b7b", alt = "Thả bánh vào chảo dầu nóng" },
+]
+
+[[recipe.steps]]
+title = "Chiên vàng giòn"
+art = "chien-ngap-dau"
+start = 592
+end = 658
+brief = "Khi bánh nổi và đã cứng thì lật cho mặt tôm xuống dầu. Chiên 3–4 phút tới khi vàng giòn, tôm chín đỏ, vớt ra để ráo dầu."
+time = "3–4 phút mỗi mẻ"
+heat = "Lửa trung bình"
+uses = [
+  "Bánh đang chiên",
+]
+body = [
+  "Đợi bánh nổi lên, cứng lại mới lật.",
+  "Lật cho mặt tôm xuống dưới để tôm chín giòn.",
+  "Chiên tới màu vàng ưng ý, vàng đậm thì giòn rụm.",
+  "Vớt lên rây cho ráo dầu.",
+]
+done = "Bánh vàng đều, gõ nghe giòn, tôm đỏ và chín hẳn."
+tip = "Chiên bánh nhỏ vừa thì cuốn rau dễ hơn, khỏi phải cắt."
+photos = [
+  { file = "b8", alt = "Bánh tôm khoai lang vàng trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Bày ra ăn"
+art = "bay-dia"
+start = 658
+end = 692
+brief = "Cho tỏi, ớt băm lên nước chấm. Bày bánh tôm với rau sống và đồ chua, cuốn rau chấm ăn khi còn giòn."
+time = "5 phút"
+uses = [
+  "Bánh",
+  "rau",
+  "đồ chua",
+  "nước chấm",
+  "tỏi",
+  "ớt",
+]
+body = [
+  "Chia nước chấm ra chén, thêm tỏi và ớt băm.",
+  "Bày rau sống, đồ chua và bánh ra đĩa.",
+  "Cuốn bánh với rau rồi chấm.",
+]
+done = "Tỏi ớt nổi trên mặt nước chấm, bánh còn giòn."
+tip = "Cho tỏi ớt sau khi đường đã tan thì dễ nổi đẹp."
+photos = [
+  { file = "b9", alt = "Đĩa bánh tôm ăn kèm rau và đồ chua" },
+]
+
+[[recipe]]
+slug = "cha-ca-quet-dong-da-chien"
+name = "Chả cá chiên dai thơm"
+name_en = "Chewy fried fish cakes"
+aliases = ["chả cá chiên", "chả cá thác đông đá", "chả cá quết máy"]
+group = "fry_grill"
+tags = ["Cá", "Chiên", "Cơm nhà"]
+servings = 10
+work = 70
+wait = 180
+tools = [
+  "Máy đánh có đầu quết",
+  "Chảo",
+  "Túi đông đá",
+]
+tips = [
+  { title = "Chọn cá", text = "Cá biển thịt trắng, thớ rõ thì chả thơm. Không có thì dùng cá basa hay cá rô phi." },
+  { title = "Mềm hay dai", text = "2 muỗng canh dầu cho chả chắc, dai. Muốn mềm dẻo hoặc cá thịt quá chắc thì dùng 3 muỗng." },
+  { title = "Giữ cá lạnh", text = "Mua cá về cất tủ lạnh ngay, rửa bằng nước thật lạnh, thao tác nhanh." },
+  { title = "Nước mắm", text = "Nước mắm độ đạm cao mặn hơn, nên bớt một chút." },
+]
+summary = "Cá phi lê trắng ướp gia vị, để đông 3 tiếng rồi quết bằng máy, chiên lửa vừa. Chả dai, vàng đều, ít văng dầu."
+photo = "xong"
+photo_alt = "Miếng chả cá chiên vàng được cắt đôi trên thớt, ruột trắng mịn"
+lighter = [
+  { text = "Dùng 6 g muối thay vì 9 g", food = "muoi-an", g = 3.0 },
+  { text = "Dùng 12 g đường thay vì 24 g", food = "duong-kinh", g = 12.0 },
+]
+notes = [
+  "Mẻ 1 kg cá ra khoảng 5 miếng, mỗi miếng 200 g. QHealth chia 10 phần, mỗi phần nửa miếng.",
+  "Dầu chiên chỉ tính phần thấm vào chả, ước khoảng 60 g.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Bột nổi, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "S9OORZrbI94"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Chả cá"
+items = [
+  { name = "Cá phi lê trắng", food = "ca-ro-phi", g = 1000.0, qty = 1.0, unit = "{0} kg" },
+  { name = "Muối", food = "muoi-an", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê lưng", assumed = true },
+  { name = "Đường", food = "duong-kinh", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột khoai tây", food = "bot-bap", g = 16.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột tỏi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột hành", qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Chiên"
+items = [
+  { name = "Dầu thấm khi chiên", food = "dau-an", g = 60.0, unit = "đổ sâu 1 cm", assumed = true },
+]
+
+[[recipe.steps]]
+title = "Pha gia vị"
+art = "nuoc-tron"
+start = 146
+end = 300
+brief = "Trộn 2 muỗng cà phê muối lưng, 2 muỗng canh đường, 2 muỗng cà phê bột nêm, ½ muỗng cà phê bột nổi, 2 muỗng canh bột khoai tây, 1 muỗng canh nước mắm, 2 muỗng canh dầu."
+time = "3 phút"
+uses = [
+  "Muối, đường, bột nêm, bột nổi, bột khoai tây, nước mắm, dầu ăn",
+]
+body = [
+  "Cho gia vị khô vào tô trước.",
+  "Thêm nước mắm và dầu ăn.",
+  "Khuấy đều thành hỗn hợp sệt.",
+]
+done = "Hỗn hợp đều, không còn cục bột."
+tip = "Bột khoai tây làm chả ít nhớt hơn bột bắp, bột năng."
+photos = [
+  { file = "b1", alt = "Gia vị được pha trong tô thủy tinh" },
+]
+
+[[recipe.steps]]
+title = "Sơ chế cá"
+art = "cat-rau"
+start = 330
+end = 390
+brief = "Rờ phi lê để gỡ hết xương, bỏ phần da đen. Rửa cá bằng nước thật lạnh, để ráo khoảng 5 phút, lau thật khô rồi cắt miếng vừa."
+time = "15 phút"
+uses = [
+  "1 kg cá phi lê",
+]
+body = [
+  "Gỡ xương, nhất là dọc sống lưng.",
+  "Rửa bằng nước thật lạnh, không dùng nước ấm.",
+  "Để ráo, thấm khô bằng giấy bếp.",
+  "Cắt miếng nhỏ vừa.",
+]
+done = "Cá khô ráo, sạch xương và da đen."
+photos = [
+  { file = "b2", alt = "Cá phi lê được cắt miếng trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Trộn và bóp cá"
+art = "tron-do"
+start = 423
+end = 540
+brief = "Đổ gia vị vào cá, đeo bao tay bóp trộn 2–3 phút cho thấm đều và thịt cá hơi nát ra. Làm nhanh tay cho cá không ấm lên."
+time = "2–3 phút"
+uses = [
+  "Cá đã cắt",
+  "hỗn hợp gia vị",
+]
+body = [
+  "Đeo bao tay, rưới gia vị vào cá.",
+  "Vừa bóp vừa đảo từ dưới lên.",
+  "Bóp đến khi gia vị hòa đều.",
+]
+done = "Cá thấm đều, hơi nát và dính tay."
+why = "Bóp kỹ giúp gia vị thấm tốt hơn là chỉ lắc trộn."
+photos = [
+  { file = "b3", alt = "Tay đeo bao bóp cá với gia vị" },
+]
+
+[[recipe.steps]]
+title = "Để đông 3 tiếng"
+art = "tu-lanh"
+start = 560
+end = 640
+brief = "Cho cá vào túi đông đá, ép dẹp dày 2–3 cm, để ngăn đá 3 tiếng cho cá dẻo lạnh mà chưa cứng như đá."
+time = "3 tiếng"
+uses = [
+  "Cá đã trộn",
+]
+body = [
+  "Cho cá vào túi, ép dẹp 2–3 cm.",
+  "Để ngăn đá 3 tiếng.",
+  "Bẻ thử: cá dẻo, bẻ ra được là vừa.",
+]
+done = "Cá lạnh, dẻo, bẻ rời được."
+tip = "Nếu để đông lâu hơn, rã trong tủ lạnh 3–4 tiếng. Để ngoài tối đa 20 phút."
+photos = [
+  { file = "b4", alt = "Cá trong túi để ngăn đá" },
+]
+
+[[recipe.steps]]
+title = "Quết tốc độ thấp và vừa"
+art = "xay"
+start = 630
+end = 780
+brief = "Bẻ cá thành cục nhỏ cho vào máy. Quết tốc độ thấp nhất 2 phút, rồi tốc độ trung bình 5 phút."
+time = "7 phút"
+uses = [
+  "Cá đông",
+]
+body = [
+  "Bẻ nhỏ cá để máy dễ quết.",
+  "Bật thấp nhất, nhấp nhả vài lần rồi chạy 2 phút.",
+  "Tăng lên tốc độ trung bình, quết 5 phút.",
+]
+done = "Sau 2 phút cá tơi thành cục dẻo; sau 7 phút hết đá, dẻo mềm."
+tip = "Đừng bật cao lúc đầu, cá còn đá sẽ văng."
+photos = [
+  { file = "b5", alt = "Máy đang quết cá" },
+]
+
+[[recipe.steps]]
+title = "Quết nhuyễn, nêm thơm"
+art = "xay"
+start = 799
+end = 890
+brief = "Quết tốc độ cao nhất 3 phút. Cho ½ muỗng cà phê tiêu, 1 muỗng cà phê bột tỏi, 1 muỗng cà phê bột hành rồi quết thêm 1 phút."
+time = "4 phút"
+uses = [
+  "Chả cá",
+  "tiêu, bột tỏi, bột hành",
+]
+body = [
+  "Quết cao 3 phút cho nhuyễn.",
+  "Thêm tiêu, bột tỏi, bột hành.",
+  "Quết thêm 1 phút.",
+]
+done = "Chả nhuyễn, dẻo, múc bằng muỗng thấy rất nặng tay."
+tip = "Không có bột hành, bột tỏi thì phi hành tỏi vàng thơm rồi trộn vào."
+photos = [
+  { file = "b6", alt = "Bột hành được cho vào chả cá đang quết" },
+]
+
+[[recipe.steps]]
+title = "Tạo miếng chả"
+art = "vo-vien"
+start = 947
+end = 1010
+brief = "Chia mỗi phần khoảng 200 g, miết bằng muỗng cho chắc ruột. Thoa chút dầu lên tay, ấn dẹp dày 2–3 cm và vuốt láng mặt."
+time = "10 phút"
+uses = [
+  "Chả đã quết",
+]
+body = [
+  "Múc khoảng 200 g chả.",
+  "Miết, quết thành khối chắc, không còn bọng khí.",
+  "Thoa dầu lên bao tay, ấn dẹp 2–3 cm.",
+  "Vuốt mặt cho láng.",
+]
+done = "Miếng chả tròn dẹp, mặt láng, không nứt."
+why = "Dày 2–3 cm thì chả không bị quá dai."
+photos = [
+  { file = "b7", alt = "Chả được tạo hình trên đĩa" },
+]
+
+[[recipe.steps]]
+title = "Chiên lửa vừa"
+art = "chien-thit"
+start = 1017
+end = 1095
+brief = "Đổ dầu sâu khoảng 1 cm, đun lửa vừa. Thả chả, chiên mỗi mặt 5 phút, rồi trở lại thêm 1–2 phút mỗi mặt, tổng khoảng 15 phút."
+time = "15 phút"
+heat = "Lửa vừa (nấc 6/9)"
+uses = [
+  "Miếng chả",
+  "dầu ăn",
+]
+body = [
+  "Dầu sủi nhẹ quanh chả là đúng nhiệt.",
+  "Chiên mặt đầu 5 phút, lật, chiên 5 phút.",
+  "Trở thêm mỗi mặt 1–2 phút.",
+]
+done = "Hai mặt vàng đều, ruột trắng đục chín tới giữa, không còn trong (ít nhất 70 °C)."
+why = "Lửa vừa cho chả chín từ từ, không phồng rồi xẹp, không cháy ngoài sống trong và ít văng dầu."
+photos = [
+  { file = "b8", alt = "Chả cá đang chiên trong chảo" },
+  { file = "b8b", alt = "Chả cá vàng hai mặt trong chảo" },
+]
+
+[[recipe]]
+slug = "cha-ca-basa-dong-da"
+name = "Chả cá basa đông đá thêm tôm"
+name_en = "Frozen pangasius and prawn fish cakes"
+aliases = ["chả cá basa", "chả basa tôm", "chả cá đông lạnh"]
+group = "fry_grill"
+tags = ["Cá", "Tôm", "Chiên"]
+servings = 8
+work = 60
+wait = 150
+tools = [
+  "Máy xay thực phẩm",
+  "Khăn giấy",
+  "Chảo",
+]
+tips = [
+  { title = "Chọn cá", text = "Cá basa đông đá thường ngậm nhiều nước. Cá rô phi đông đá dễ làm hơn, không cần thêm tôm hay bột." },
+  { title = "Vì sao thêm tôm", text = "Thịt cá basa mềm, bở. Tôm giúp chả dai và chắc hơn." },
+  { title = "Lỗi hay gặp", text = "Cá còn nước hoặc chiên ngập dầu thì chả phồng to, ruột nhão." },
+  { title = "Thêm vị", text = "Thích thì là hay hành lá thì trộn bằng muỗng sau khi xay xong, đừng xay." },
+]
+summary = "Cá basa đông đá rã thật ráo, xay cùng tôm thành miếng chả nhỏ. Chiên ít dầu để chả dai dẻo, đặc ruột, không phồng."
+photo = "xong"
+photo_alt = "Miếng chả cá basa chiên vàng được cắt trên thớt, ruột trắng đặc"
+lighter = [
+  { text = "Dùng 3 g muối thay vì 5 g", food = "muoi-an", g = 2.0 },
+  { text = "Dùng 4 g đường thay vì 8 g", food = "duong-kinh", g = 4.0 },
+]
+notes = [
+  "Mẻ ra khoảng 20 miếng, mỗi miếng 40 g. QHealth chia 8 phần, mỗi phần khoảng 2–3 miếng.",
+  "Muối: kênh ghi 2/3 đến 1 muỗng cà phê; nêm 2/3 trước, chiên thử một miếng rồi thêm nếu lạt.",
+  "Dầu chiên chỉ tính phần thấm vào chả, ước khoảng 50 g.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "wjvFZnAP-aM"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Chả"
+items = [
+  { name = "Cá basa rã đông", food = "ca-tra", g = 600.0, qty = 1.0, unit = "{0} kg đông" },
+  { name = "Tôm bóc vỏ", food = "tom", g = 240.0, qty = 400.0, unit = "{0} g đông" },
+  { name = "Đường", food = "duong-kinh", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 5.0, unit = "2/3–1 muỗng cà phê" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột hành", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột tỏi", g = 1.5, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Chiên"
+items = [
+  { name = "Dầu thấm khi chiên", food = "dau-an", g = 50.0, unit = "chiên ít dầu", assumed = true },
+]
+
+[[recipe.steps]]
+title = "Rã đông tôm"
+art = "ngam-nuoc"
+start = 107
+end = 175
+brief = "Xả nước cho tôm tan bớt đá, để 15–20 phút. Lột vỏ, rút chỉ đen, thấm thật khô rồi bọc kín cất ngăn mát."
+time = "20–25 phút"
+uses = [
+  "400 g tôm đông đá",
+]
+body = [
+  "Xả nước lớp đá ngoài.",
+  "Để tôm tan khoảng 15–20 phút.",
+  "Lột vỏ, rút chỉ lưng.",
+  "Thấm khô bằng giấy bếp, cất lạnh.",
+]
+done = "Tôm khô ráo, còn khoảng 240 g."
+why = "Càng ít nước thì chả càng dai và chắc."
+photos = [
+  { file = "b1", alt = "Tôm đã lột vỏ xếp trên đĩa" },
+]
+
+[[recipe.steps]]
+title = "Rã đông cá thật ráo"
+art = "de-rao"
+start = 175
+end = 285
+brief = "Xả nước mát cho cá basa tan, cứ 15–20 phút xả lại một lần. Vắt, ép cho ra hết nước đến khi cá rã đông hoàn toàn."
+time = "Hơn 1 tiếng rưỡi"
+uses = [
+  "1 kg cá basa đông đá",
+]
+body = [
+  "Đặt cá trong rổ, xả nước mát (không nóng).",
+  "Lâu lâu xả lại và để ráo.",
+  "Bóp, ép nhẹ tay cho nước ra.",
+  "Phần dày phải tan hết.",
+]
+done = "Cá mềm, không còn lõi đá, còn khoảng 600 g."
+tip = "Đừng để cá ngoài quá lâu; kênh để hơn một tiếng rưỡi, bạn nên rã trong ngăn mát nếu bếp nóng."
+photos = [
+  { file = "b2", alt = "Cá basa đang được vắt ráo nước" },
+]
+
+[[recipe.steps]]
+title = "Cắt và thấm khô"
+art = "cat-rau"
+start = 273
+end = 345
+brief = "Cắt cá miếng 1–2 cm, lấy khăn giấy thấm khô từng phần. Cắt tôm thành miếng nhỏ, trộn chung với cá."
+time = "10 phút"
+uses = [
+  "Cá, tôm đã ráo",
+]
+body = [
+  "Cắt cá miếng 1–2 cm.",
+  "Thấm kỹ phần còn nước.",
+  "Cắt tôm, trộn với cá.",
+]
+done = "Giấy thấm gần như không còn ướt."
+photos = [
+  { file = "b3", alt = "Thấm khô cá bằng khăn giấy" },
+]
+
+[[recipe.steps]]
+title = "Nêm gia vị"
+art = "tron-ga"
+start = 345
+end = 400
+brief = "Thêm 2 muỗng cà phê đường, khoảng 2/3 muỗng cà phê muối, 2 muỗng cà phê bột nêm, 1 muỗng canh bột khoai tây. Bóp trộn đều. Không cho dầu."
+time = "5 phút"
+uses = [
+  "Cá, tôm",
+  "đường, muối, bột nêm, bột khoai tây",
+]
+body = [
+  "Đeo bao tay.",
+  "Nêm gia vị vào tô cá tôm.",
+  "Bóp, trộn đến khi thấm đều.",
+]
+done = "Gia vị phủ đều, không còn cục bột."
+why = "Chả này hạn chế chất lỏng nên không cho dầu; cá basa đã béo sẵn."
+photos = [
+  { file = "b4", alt = "Cá và tôm được nêm trong tô" },
+]
+
+[[recipe.steps]]
+title = "Để đông 30 phút"
+art = "tu-lanh"
+start = 399
+end = 415
+brief = "Cho cá tôm vào túi, dàn mỏng, để ngăn đá 30 phút cho lạnh lại, không cần đông cứng."
+time = "30 phút"
+uses = [
+  "Cá tôm đã nêm",
+]
+body = [
+  "Cho vào túi, dàn mỏng.",
+  "Để ngăn đá 30 phút.",
+]
+done = "Cá tôm lạnh, se mặt nhưng chưa cứng."
+photos = [
+  { file = "b5", alt = "Túi cá tôm dàn mỏng" },
+]
+
+[[recipe.steps]]
+title = "Xay chả"
+art = "xay"
+start = 412
+end = 515
+brief = "Xay tốc độ cao nhất 45–60 giây. Thêm ½ muỗng cà phê bột tỏi, ½ muỗng cà phê bột hành, ½ muỗng cà phê tiêu, xay thêm 30 giây."
+time = "2 phút"
+uses = [
+  "Cá tôm lạnh",
+  "bột tỏi, bột hành, tiêu",
+]
+body = [
+  "Xay 45–60 giây (máy 650 W khoảng 45 giây).",
+  "Thêm bột tỏi, bột hành, tiêu.",
+  "Xay thêm 30 giây.",
+]
+done = "Chả mịn, đặc, ấn vào thấy đàn hồi."
+tip = "Nếu quết bằng máy đánh thì phải giã tôm nhuyễn trước. Không có bột hành tỏi thì phi thơm, để ráo dầu rồi trộn."
+photos = [
+  { file = "b6", alt = "Máy xay đang chạy" },
+  { file = "b6b", alt = "Chả cá xay mịn trong tô" },
+]
+
+[[recipe.steps]]
+title = "Vo viên"
+art = "vo-vien"
+start = 519
+end = 565
+brief = "Chia mỗi viên khoảng 40 g, ép trong lòng bàn tay, dùng muỗng gõ cho chắc. Thoa ít dầu lên đĩa; chả dính muỗng thì nhỏ 1–2 giọt dầu."
+time = "10 phút"
+uses = [
+  "Chả đã xay",
+]
+body = [
+  "Múc khoảng 40 g.",
+  "Gõ, ép cho hết bọng khí.",
+  "Vuốt láng mặt, đặt lên đĩa thoa dầu.",
+]
+done = "Miếng chả dẹp, chắc, mặt láng."
+why = "Ép chắc thì chiên xong chả đặc ruột, không rỗng."
+photos = [
+  { file = "b7", alt = "Vo viên chả trên tay" },
+]
+
+[[recipe.steps]]
+title = "Chiên ít dầu"
+art = "chien-thit"
+start = 570
+end = 620
+brief = "Cho dầu chỉ ngập khoảng 1/3 miếng chả hoặc ít hơn. Chiên lửa trung bình thấp khoảng 7 phút, trở mặt cho vàng đều."
+time = "7 phút/mẻ"
+heat = "Vừa thấp (nấc 6/9)"
+uses = [
+  "Viên chả",
+  "dầu ăn",
+]
+body = [
+  "Không chiên ngập dầu.",
+  "Giữ lửa nhỏ vừa để chả không phồng.",
+  "Trở mặt khi một mặt đã vàng.",
+  "Ấn đũa thử độ chắc.",
+]
+done = "Chả vàng, đàn hồi và cứng; bẻ ra ruột chín trắng đục tới giữa (ít nhất 70 °C)."
+photos = [
+  { file = "b8", alt = "Chả cá đang chiên trong chảo" },
+]

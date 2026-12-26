@@ -796,3 +796,271 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.0
 cholesterol = 0.0
 nuoc = 78.54
+
+[[food]]
+slug = "duong-bot"
+name = "Đường bột"
+name_en = "Powdered sugar"
+aliases = ["đường xay", "đường icing"]
+group = "other"
+summary = "Đường bột là đường trắng xay mịn, thường pha ít tinh bột bắp để không vón."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19336"]
+[food.per_100g]
+nang-luong = 389.0
+protein = 0.0
+lipid = 0.0
+glucid = 99.77
+chat-xo = 0.0
+duong = 97.81
+canxi = 1.0
+sat = 0.06
+magie = 0.0
+kali = 2.0
+natri = 2.0
+kem = 0.01
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 0.23
+
+[[food]]
+slug = "bot-cacao"
+name = "Bột ca cao"
+name_en = "Cocoa powder, unsweetened"
+aliases = ["bột cacao"]
+group = "other"
+summary = "Bột ca cao nguyên chất nhiều chất xơ và magie, có vị đắng vì không có đường."
+notes = [
+  "Số liệu cho bột ca cao không đường; bột ca cao sữa pha sẵn có nhiều đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19165"]
+[food.per_100g]
+nang-luong = 228.0
+protein = 19.6
+lipid = 13.7
+glucid = 57.9
+chat-xo = 37.0
+duong = 1.75
+canxi = 128.0
+sat = 13.86
+magie = 499.0
+kali = 1524.0
+natri = 21.0
+kem = 6.81
+vitamin-c = 0.0
+vitamin-b9 = 32.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 8.07
+cholesterol = 0.0
+nuoc = 3.0
+
+[[food]]
+slug = "so-co-la"
+name = "Sô cô la đen vừa"
+name_en = "Semisweet chocolate"
+aliases = ["chocolate", "sô cô la đen"]
+group = "other"
+summary = "Sô cô la đen vừa có nhiều đường và chất béo."
+notes = [
+  "Số liệu là sô cô la semisweet ở Mỹ; loại có nhiều ca cao hơn thì ít đường hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19080"]
+[food.per_100g]
+nang-luong = 480.0
+protein = 4.2
+lipid = 30.0
+glucid = 63.9
+chat-xo = 5.9
+duong = 54.5
+canxi = 32.0
+sat = 3.13
+magie = 115.0
+kali = 365.0
+natri = 11.0
+kem = 1.62
+vitamin-c = 0.0
+vitamin-b9 = 13.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 17.75
+cholesterol = 0.0
+nuoc = 0.7
+
+[[food]]
+slug = "so-co-la-trang"
+name = "Sô cô la trắng"
+name_en = "White chocolate"
+aliases = ["chocolate trắng"]
+group = "other"
+summary = "Sô cô la trắng làm từ bơ ca cao, sữa và đường, nên nhiều đường và chất béo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19087"]
+[food.per_100g]
+nang-luong = 539.0
+protein = 5.87
+lipid = 32.09
+glucid = 59.24
+chat-xo = 0.2
+duong = 59.0
+canxi = 199.0
+sat = 0.24
+magie = 12.0
+kali = 286.0
+natri = 90.0
+kem = 0.74
+vitamin-c = 0.5
+vitamin-b9 = 7.0
+vitamin-b12 = 0.56
+vitamin-a = 9.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 19.41
+cholesterol = 21.0
+nuoc = 1.3
+
+[[food]]
+slug = "keo-marshmallow"
+name = "Kẹo dẻo marshmallow"
+name_en = "Marshmallows"
+aliases = ["kẹo xốp"]
+group = "other"
+summary = "Kẹo marshmallow gần như chỉ có đường và gelatin."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19116"]
+[food.per_100g]
+nang-luong = 318.0
+protein = 1.8
+lipid = 0.2
+glucid = 81.3
+chat-xo = 0.1
+duong = 57.56
+canxi = 3.0
+sat = 0.23
+magie = 2.0
+kali = 5.0
+natri = 80.0
+kem = 0.04
+vitamin-c = 0.0
+vitamin-b9 = 1.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 16.4
+
+[[food]]
+slug = "banh-quy-kem"
+name = "Bánh quy sô cô la nhân kem"
+name_en = "Chocolate sandwich cookies, creme filling"
+aliases = ["oreo", "bánh oreo"]
+group = "other"
+summary = "Bánh quy sô cô la nhân kem có nhiều đường và chất béo."
+notes = [
+  "Số liệu cho loại thông dụng ở Mỹ; mỗi nhãn một khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-18166"]
+[food.per_100g]
+nang-luong = 464.0
+protein = 5.21
+lipid = 19.14
+glucid = 71.0
+chat-xo = 2.9
+duong = 40.67
+canxi = 21.0
+sat = 12.14
+magie = 47.0
+kali = 234.0
+natri = 388.0
+kem = 0.74
+vitamin-c = 0.0
+vitamin-b9 = 102.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 5.65
+cholesterol = 0.0
+nuoc = 3.11
+
+[[food]]
+slug = "banh-quy-graham"
+name = "Bánh quy graham"
+name_en = "Graham crackers"
+aliases = ["digestive", "bánh quy giòn làm đế"]
+group = "other"
+summary = "Bánh quy graham làm từ bột mì, có đường; hay dùng làm đế bánh phô mai."
+notes = [
+  "Số liệu cho loại ở Mỹ; bánh digestive thường béo hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-18173"]
+[food.per_100g]
+nang-luong = 430.0
+protein = 6.69
+lipid = 10.6
+glucid = 77.66
+chat-xo = 3.4
+duong = 24.85
+canxi = 77.0
+sat = 3.78
+magie = 40.0
+kali = 170.0
+natri = 459.0
+kem = 0.96
+vitamin-c = 0.0
+vitamin-b9 = 142.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.63
+cholesterol = 0.0
+nuoc = 3.39
+
+[[food]]
+slug = "kem-hat-phi"
+name = "Kem hạt phỉ sô cô la"
+name_en = "Chocolate hazelnut spread"
+aliases = ["nutella", "chocolate hazelnut spread"]
+group = "other"
+summary = "Kem hạt phỉ sô cô la chủ yếu là đường và chất béo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19125"]
+[food.per_100g]
+nang-luong = 541.0
+protein = 5.41
+lipid = 29.73
+glucid = 62.16
+chat-xo = 5.4
+duong = 54.05
+canxi = 108.0
+sat = 4.38
+magie = 64.0
+kali = 407.0
+natri = 41.0
+kem = 1.06
+vitamin-c = 0.0
+vitamin-b9 = 14.0
+vitamin-b12 = 0.27
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 28.42
+cholesterol = 0.0
+nuoc = 1.07

@@ -230,3 +230,36 @@ vitamin-d = 0.2
 acid-beo-bao-hoa = 11.7
 cholesterol = 42.0
 nuoc = 21.65
+
+[[food]]
+slug = "dau-dua"
+name = "Dầu dừa"
+name_en = "Coconut oil"
+aliases = []
+group = "fat"
+summary = "Dầu dừa gần như chỉ có chất béo, phần lớn là chất béo bão hòa."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-04047"]
+[food.per_100g]
+nang-luong = 892.0
+protein = 0.0
+lipid = 99.06
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 1.0
+sat = 0.05
+magie = 0.0
+kali = 0.0
+natri = 0.0
+kem = 0.02
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 82.47
+cholesterol = 0.0
+nuoc = 0.03

@@ -19025,3 +19025,832 @@ done = "Tô bánh canh sệt vừa, thơm béo."
 photos = [
   { file = "b8", alt = "Tô bánh canh tôm cốt dừa hoàn chỉnh" },
 ]
+
+[[recipe]]
+slug = "banh-pho-tuoi-ep-may"
+name = "Bánh phở tươi ép bằng máy làm mì"
+name_en = "Fresh rice noodles made with a pasta machine"
+aliases = ["bánh phở máy làm mì", "bánh phở tươi bằng máy Philips", "bánh phở bột gạo"]
+group = "noodle"
+tags = ["Bánh phở", "Bột gạo", "Máy làm mì", "Chay được"]
+servings = 5
+work = 45
+wait = 5
+tools = [
+  "Máy làm mì có khuôn bánh phở",
+  "Cân bếp",
+  "Xửng hấp và nồi",
+  "Nồi lớn",
+  "Rổ",
+]
+tips = [
+  { title = "Chỉnh nước", text = "Bột mỗi loại hút nước khác nhau. Ép ra quá khô thì thêm 20–40 g nước, sợi dính nhau thì thêm 10–20 g tinh bột khoai tây và bột năng." },
+  { title = "Chỉnh độ dai", text = "Thấy sợi dai quá thì bớt bột năng, tăng tinh bột khoai tây." },
+  { title = "Khuôn sợi", text = "Khuôn bánh phở cho sợi dày. Thích sợi dẹp thì lắp khuôn mì dẹp." },
+  { title = "Bảo quản", text = "Để ngăn mát, kênh cho biết giữ được tới 5 ngày. Nên ăn trong 3 ngày và bỏ nếu sợi có mùi chua hay nhớt." },
+]
+summary = "Bột gạo, bột năng và tinh bột khoai tây trộn nước sôi, ép hai lần bằng máy làm mì. Sợi phở dai, không cần tinh bột mì hay xanthan gum."
+photo = "xong"
+photo_alt = "Bánh phở tươi sợi trắng xếp trên đĩa lót lá"
+lighter = [
+  { text = "Trộn phở đã luộc với ½ muỗng canh dầu thay vì 1 muỗng", food = "dau-an", g = 7.0 },
+]
+notes = [
+  "Kênh ghi mẻ này ăn được khoảng 5 tô phở, QHealth chia 5 phần.",
+  "Cách làm này giống bánh phở tươi ngoài tiệm khoảng 80% theo nhận xét của kênh, không giống hẳn.",
+  "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "LkQhkTPrKhs"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Bánh phở"
+items = [
+  { name = "Bột gạo", food = "bot-gao", g = 200.0 },
+  { name = "Bột năng", food = "bot-bap", g = 60.0 },
+  { name = "Tinh bột khoai tây", food = "bot-bap", g = 75.0 },
+  { name = "Muối mịn", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Dầu trộn bột", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước sôi", g = 150.0 },
+  { name = "Dầu trộn phở", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.steps]]
+title = "Trộn bột khô"
+art = "tron-do"
+start = 40
+end = 100
+brief = "Cân 200 g bột gạo và 60 g bột năng vào tô, thêm 1 muỗng cà phê muối mịn, trộn thật đều."
+time = "3 phút"
+uses = [
+  "200 g bột gạo",
+  "60 g bột năng",
+  "muối",
+]
+body = [
+  "Cân bột vào tô lớn.",
+  "Cho muối, dùng loại càng mịn càng tốt.",
+  "Trộn tới khi ba thứ hòa đều.",
+]
+done = "Bột trắng đều, không còn thấy hạt muối lợn cợn."
+photos = [
+  { file = "b1", alt = "Cân bột vào tô thủy tinh" },
+]
+
+[[recipe.steps]]
+title = "Chế nước sôi"
+art = "nuoc-tron"
+start = 100
+end = 190
+brief = "Cho 1 muỗng canh dầu, rồi chế 150 g nước thật sôi vào, trộn tới khi hết bột khô. Thêm 75 g tinh bột khoai tây, trộn đều."
+time = "5 phút"
+uses = [
+  "1 muỗng canh dầu",
+  "150 g nước sôi",
+  "75 g tinh bột khoai tây",
+]
+body = [
+  "Cân nước cho chính xác, chế lúc còn đang sôi.",
+  "Trộn nhanh bằng vá tới khi không còn bột khô.",
+  "Rắc tinh bột khoai tây vào, trộn đều.",
+]
+done = "Bột ở dạng vụn khô, tơi, không thành khối nhão."
+why = "Bột dùng cho máy ép phải khô. Trộn nhão như nhồi tay thì sợi ra bị nát."
+photos = [
+  { file = "b2", alt = "Bột sau khi trộn còn tơi và khô" },
+]
+
+[[recipe.steps]]
+title = "Ép lần một"
+art = "khuay-bot"
+start = 250
+end = 435
+brief = "Lắp khuôn bánh phở, cho bột vào máy, đậy nắp rồi mới bật. Chọn chế độ mì không trứng, để máy trộn 3 phút và ép hết bột."
+time = "8 phút"
+uses = [
+  "Bột đã trộn",
+]
+body = [
+  "Cho bột vào xong mới bật máy, chọn chế độ không trứng.",
+  "Máy có cân tự động thì nhấn giữ nút bắt đầu khoảng 5 giây để bỏ qua cân.",
+  "Để máy tự ép, đoạn đầu ra bột khô là bình thường, đừng cắt.",
+  "Ép tới khi máy gần hết bột thì tắt.",
+]
+done = "Sợi bắt đầu liền lại, đoạn cuối hơi khô và dễ đứt."
+photos = [
+  { file = "b3", alt = "Máy ép ra những sợi phở đầu tiên" },
+]
+
+[[recipe.steps]]
+title = "Ủ sợi trong xửng"
+art = "hap"
+start = 435
+end = 510
+brief = "Đun một ít nước dưới xửng cho thật sôi rồi tắt bếp. Cho sợi phở vào xửng, đậy nắp ủ đúng 5 phút."
+time = "5 phút"
+uses = [
+  "Sợi ép lần một",
+]
+body = [
+  "Đổ ít nước, mặt nước không chạm vỉ xửng.",
+  "Nước sôi bùng thì tắt bếp.",
+  "Đặt sợi và cả phần bột khô vào, đậy nắp.",
+  "Ủ 5 phút.",
+]
+done = "Sợi ẩm lại, mềm hơn, không còn giòn gãy."
+why = "Ủ cho bột ngấm ẩm, sợi ép lại sẽ dai và không khô."
+photos = [
+  { file = "b4", alt = "Nồi xửng đậy nắp ủ sợi phở" },
+]
+
+[[recipe.steps]]
+title = "Ép lần hai"
+art = "khuay-bot"
+start = 510
+end = 680
+brief = "Cho sợi đã ủ và bột khô trở lại máy, chọn chế độ không trứng như lần đầu, để máy trộn 3 phút rồi ép."
+time = "8 phút"
+uses = [
+  "Sợi đã ủ",
+]
+body = [
+  "Cho hết vào máy, đậy nắp.",
+  "Bật chế độ trộn và ép như lần đầu.",
+  "Để sợi ra dài, khi máy đẩy bột ngược lại thì cắt đoạn đang ra, để máy ép nốt.",
+  "Chưa luộc ngay thì phủ khăn sạch cho sợi khỏi khô.",
+]
+done = "Sợi ra chắc, liền, không còn khô hay đứt vụn."
+tip = "Trong lúc ép, bắc sẵn một nồi thật nhiều nước để luộc."
+photos = [
+  { file = "b5", alt = "Sợi phở ép lần hai ra dài và mướt" },
+]
+
+[[recipe.steps]]
+title = "Luộc bánh phở"
+art = "noi-soi"
+start = 715
+end = 815
+brief = "Nước sôi mạnh thì hạ lửa vừa, thả phở vào, để yên chốc lát rồi mới đảo. Luộc 8–10 phút, giữ nước luôn sôi."
+time = "8–10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Sợi phở ép lần hai",
+]
+body = [
+  "Thả phở vào, chưa khuấy.",
+  "Đợi sợi định hình rồi lấy đũa xới nhẹ từ đáy lên.",
+  "Giữ nước sôi suốt, kênh thấy 10 phút là vừa nhất.",
+]
+done = "Cắn thử không còn mùi bột. Sợi chỉ cần chín, không cần mềm vì còn trụng lại."
+tip = "Nước không sôi thì sợi dễ nhão."
+photos = [
+  { file = "b6", alt = "Bánh phở đang sôi trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Xả lạnh, trộn dầu"
+art = "rua-rau"
+start = 815
+end = 880
+brief = "Đổ phở ra rổ, xả ngay nước lạnh, đảo cho sạch nhớt và nguội hẳn. Để ráo rồi trộn với 1 muỗng canh dầu."
+time = "3 phút"
+uses = [
+  "Phở đã luộc",
+  "1 muỗng canh dầu",
+]
+body = [
+  "Đổ ra rổ và xả nước lạnh liền.",
+  "Lấy đũa hoặc tay sạch đảo cho trôi nước bột.",
+  "Để ráo, rưới dầu, trộn đều.",
+]
+done = "Sợi săn, bóng, rời nhau."
+photos = [
+  { file = "b7", alt = "Rổ bánh phở vừa xả nước lạnh" },
+]
+
+[[recipe.steps]]
+title = "Trụng khi ăn"
+art = "luoc-ga"
+start = 915
+end = 990
+brief = "Khi ăn, trụng phở trong nước sôi: phở mới làm 7–8 giây, phở để tủ lạnh 10–15 giây. Để ráo, cho ra tô và chan nước lèo nóng."
+time = "1 phút"
+heat = "Nước sôi"
+uses = [
+  "Bánh phở",
+]
+body = [
+  "Cho một phần phở vào vợt.",
+  "Nhúng vào nước sôi, lắc qua lại.",
+  "Vẩy ráo rồi cho ra tô.",
+]
+done = "Sợi mềm rũ xuống, nóng, không còn cứng."
+photos = [
+  { file = "b8", alt = "Trụng bánh phở bằng vợt" },
+  { file = "b8b", alt = "Tô phở bò viên dùng bánh phở vừa trụng" },
+]
+
+[[recipe]]
+slug = "banh-tam-bi-gao-basmati"
+name = "Bánh tằm bì làm từ gạo"
+name_en = "Banh tam bi (hand-rolled rice noodles with shredded pork skin and coconut sauce)"
+aliases = ["bánh tằm bì", "bánh tằm nước cốt dừa"]
+group = "noodle"
+tags = ["Gạo", "Thịt heo", "Nước cốt dừa", "Miền Nam"]
+servings = 4
+work = 120
+wait = 660
+tools = [
+  "Máy xay sinh tố",
+  "Nồi chống dính",
+  "Xửng hấp",
+  "Chảo",
+]
+tips = [
+  { title = "Chọn gạo", text = "Gạo basmati hay gạo hạt dài khô xốp cho sợi dẻo, dai. Gạo dẻo cần nhiều bột năng hơn và dễ nhão." },
+  { title = "Dùng bột gạo", text = "Thay 200 g gạo bằng 200 g bột gạo, pha với 500 ml nước; để qua ngày bánh có thể cứng lại." },
+  { title = "Lỗi hay gặp", text = "Nhồi lâu quá bột nhão; dùng quá nhiều bột năng thì sợi dai cứng." },
+  { title = "Ăn kèm", text = "Tía tô, diếp cá, húng lủi, ngò, dưa leo, thêm đồ chua cho đỡ ngán." },
+]
+summary = "Sợi bánh tằm se tay từ gạo basmati, dẻo mềm, ăn với bì thịt, nước cốt dừa béo và nước mắm chua ngọt."
+photo = "xong"
+photo_alt = "Đĩa bánh tằm bì với bì, dưa leo, rau thơm, mỡ hành và chén nước mắm"
+lighter = [
+  { text = "Chan 150 g nước cốt dừa thay vì 200 g", food = "nuoc-cot-dua", g = 50.0 },
+  { text = "Pha nước mắm với ít đường hơn, 17 g thay vì 27 g", food = "duong-kinh", g = 10.0 },
+]
+notes = [
+  "QHealth chia 4 phần ăn no.",
+  "Kênh chỉ ghi nguyên liệu bì và thịt rim, không quay cách làm. Các bước làm hai món này do QHealth viết theo cách bếp thường làm.",
+  "Bột áo, nước mắm pha và rau ăn kèm ghi theo phần ước lượng ăn vào. Gạo thường dùng 50 g bột năng thay vì 20 g.",
+  "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Bì heo chưa tính vào dinh dưỡng vì nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "VaO-Z_SedpM"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Sợi bánh"
+items = [
+  { name = "Gạo basmati", food = "gao-te-kho", g = 200.0 },
+  { name = "Nước", qty = 500.0, unit = "{0} ml" },
+  { name = "Bột năng", food = "bot-bap", g = 20.0 },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột năng làm áo", food = "bot-bap", g = 30.0, unit = "chuẩn bị 50 g", assumed = true },
+  { name = "Dầu thoa đĩa", food = "dau-an", g = 5.0, unit = "ít", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Bì thịt"
+items = [
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Hành tím", food = "hanh-tim", g = 30.0 },
+  { name = "Thịt nạc dăm", food = "thit-vai-lon", g = 200.0, unit = "hoặc ba rọi" },
+  { name = "Nước dừa tươi", food = "nuoc-dua", g = 200.0, qty = 200.0, unit = "{0} ml" },
+  { name = "Nước mắm rim", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Bì heo", g = 200.0 },
+  { name = "Gừng", qty = 30.0, unit = "{0} g" },
+  { name = "Rượu", qty = 50.0, unit = "{0} ml" },
+  { name = "Thính", food = "bot-gao", g = 45.0, unit = "40–50 g" },
+  { name = "Muối trộn bì", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường trộn bì", food = "duong-kinh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Nước cốt dừa"
+items = [
+  { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 200.0, qty = 200.0, unit = "{0} ml" },
+  { name = "Muối", food = "muoi-an", g = 1.5, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 10.0 },
+  { name = "Bột bắp", food = "bot-bap", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Nước mắm"
+items = [
+  { name = "Đường", food = "duong-kinh", g = 27.0, unit = "pha 50 ml", assumed = true },
+  { name = "Nước mắm", food = "nuoc-mam", g = 40.0, unit = "pha 50 ml", assumed = true },
+  { name = "Giấm táo", food = "giam", g = 17.0, unit = "pha 25 ml", assumed = true },
+  { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép" },
+  { name = "Nước", qty = 150.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Ăn kèm"
+items = [
+  { name = "Dưa leo", food = "dua-chuot", g = 200.0, unit = "tùy thích", assumed = true },
+  { name = "Hành lá làm mỡ hành", food = "hanh-la", g = 30.0, assumed = true },
+  { name = "Dầu mỡ hành", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Rau thơm, ớt", unit = "tùy thích" },
+]
+
+[[recipe.steps]]
+title = "Ngâm gạo"
+art = "ngam-nuoc"
+start = 31
+end = 65
+brief = "Vo sạch 200 g gạo basmati, ngâm nước mát 8–12 tiếng cho mềm, rồi đổ ra để ráo 5 phút."
+time = "8–12 tiếng"
+uses = [
+  "200 g gạo",
+]
+body = [
+  "Vo gạo thật sạch.",
+  "Ngâm ngập nước, đậy lại.",
+  "Đổ ra rổ, để ráo 5 phút để đong nước cho đúng.",
+]
+done = "Hạt gạo trắng đục, bóp vụn được."
+tip = "Trời nóng thì ngâm trong tủ lạnh cho gạo không bị chua."
+photos = [
+  { file = "b1", alt = "Gạo đang được vo trong thau" },
+]
+
+[[recipe.steps]]
+title = "Xay bột và cho nghỉ"
+art = "xay"
+start = 67
+end = 115
+brief = "Xay gạo với 500 ml nước 2 lần cho nhuyễn. Thêm 20 g bột năng, ½ muỗng cà phê muối, khuấy đều, để nghỉ 30 phút."
+time = "30 phút"
+uses = [
+  "Gạo",
+  "500 ml nước",
+  "20 g bột năng",
+  "muối",
+]
+body = [
+  "Xay gạo với toàn bộ nước hai lần.",
+  "Đổ ra nồi chống dính.",
+  "Thêm bột năng và muối, khuấy tan.",
+  "Để yên cho bột nở.",
+]
+done = "Nước bột mịn, không còn hạt gạo lợn cợn."
+photos = [
+  { file = "b2", alt = "Cho bột năng vào nồi nước bột" },
+]
+
+[[recipe.steps]]
+title = "Khuấy chín bột"
+art = "khuay-bot"
+start = 115
+end = 180
+brief = "Khuấy bột trên lửa lớn bằng đũa, thấy vón lợn cợn thì hạ lửa vừa, khuấy một chiều tới khi thành một khối. Nhắc xuống, để nguội 20–30 phút."
+time = "Vài phút"
+heat = "Lớn rồi vừa"
+uses = [
+  "Nước bột đã nghỉ",
+]
+body = [
+  "Bật lửa lớn, khuấy đều từ trong ra ngoài.",
+  "Bột bắt đầu vón thì hạ lửa.",
+  "Khuấy một chiều, chừng 1 phút bột đặc lại.",
+  "Khối bột tróc khỏi nồi thì nhắc xuống.",
+  "Để nguội 20–30 phút.",
+]
+done = "Bột thành một khối, hơi trong, không còn nước lỏng."
+photos = [
+  { file = "b3", alt = "Bột bắt đầu vón trong nồi" },
+  { file = "b3b", alt = "Khối bột chín để nguội" },
+]
+
+[[recipe.steps]]
+title = "Nhồi và chia bột"
+art = "nhoi-bot"
+start = 180
+end = 255
+brief = "Chia bột 5 phần. Lăn từng phần qua bột năng, nhồi bóp nhẹ tới khi bột áo vừa thấm hết rồi lăn thành thỏi dài."
+time = "10 phút"
+uses = [
+  "Khối bột",
+  "bột năng áo",
+]
+body = [
+  "Chia khối bột làm 5, không cần đều.",
+  "Nhúng hai mặt vào bột năng.",
+  "Nhồi nhẹ tay, ngừng khi bột áo vừa thấm.",
+  "Lăn thành thỏi dài.",
+]
+done = "Thỏi bột mềm, mịn, không dính tay nhiều."
+tip = "Nhồi lâu bột càng nhão."
+photos = [
+  { file = "b4", alt = "Nhồi nhẹ khối bột trên thớt lót" },
+]
+
+[[recipe.steps]]
+title = "Se sợi bánh"
+art = "can-bot"
+start = 255
+end = 295
+brief = "Nhúng đầu ngón tay vào bột năng, ngắt cục bột cỡ một đốt ngón tay, se một đầu cho nhọn rồi lăn dài thành sợi."
+time = "Khoảng 30 phút"
+uses = [
+  "Thỏi bột",
+]
+body = [
+  "Lau hoặc rửa sạch tấm lót cho dễ se.",
+  "Ngắt từng cục nhỏ.",
+  "Lăn bằng lòng bàn tay cho sợi dài đều.",
+  "Xếp vào đĩa đã thoa ít dầu.",
+]
+done = "Sợi bánh tròn, đều, không dính chùm."
+photos = [
+  { file = "b5", alt = "Se sợi bánh bằng tay" },
+]
+
+[[recipe.steps]]
+title = "Hấp bánh"
+art = "hap"
+start = 297
+end = 355
+brief = "Trải sợi bánh mỏng trên đĩa thoa dầu, hấp lửa vừa 4–6 phút khi nước đã sôi. Xem cả mặt dưới, chín thì lấy ra để nguội."
+time = "4–6 phút"
+heat = "Lửa vừa"
+uses = [
+  "Sợi bánh",
+  "ít dầu",
+]
+body = [
+  "Đun nước xửng sôi trước.",
+  "Đặt đĩa bánh vào hấp.",
+  "Sau 3–4 phút mở ra kiểm tra, lật xem bên dưới.",
+  "Chín đều thì lấy ra, để nguội hẳn rồi gỡ.",
+]
+done = "Sợi bánh trong, chín đều cả dưới đáy."
+tip = "Hấp lâu quá bánh bị nhão."
+photos = [
+  { file = "b6", alt = "Xửng tre đang hấp bánh" },
+]
+
+[[recipe.steps]]
+title = "Rim thịt"
+art = "kho-thit"
+start = 193
+end = 200
+brief = "Phi 30 g hành tím với 1 muỗng canh dầu, cho 200 g thịt vào xào săn, thêm 200 ml nước dừa, 1 muỗng canh nước mắm, rim tới cạn và chín kỹ. Để nguội, thái sợi."
+time = "Đến khi cạn nước"
+heat = "Lửa vừa"
+uses = [
+  "Thịt",
+  "hành tím",
+  "dầu",
+  "nước dừa",
+  "nước mắm",
+]
+body = [
+  "Phi thơm hành.",
+  "Cho thịt vào áp chảo, trở cho săn.",
+  "Thêm nước dừa, nước mắm, đậy hờ, rim lửa nhỏ.",
+  "Trở thịt tới khi nước cạn, mặt vàng.",
+  "Thái sợi mỏng.",
+]
+done = "Thịt vàng nâu, cắt ra không còn hồng, nước thịt trong."
+photos = []
+
+[[recipe.steps]]
+title = "Làm bì"
+art = "tron-goi"
+start = 460
+end = 470
+brief = "Đun 1 lít nước với gừng đập dập và rượu, trụng 200 g bì cho chín và hết mùi, xả lạnh, vắt ráo. Trộn bì với thịt thái sợi, muối, đường và thính."
+time = "15 phút"
+heat = "Lửa lớn"
+uses = [
+  "Bì",
+  "gừng",
+  "rượu",
+  "thịt rim",
+  "thính",
+  "muối",
+  "đường",
+]
+body = [
+  "Đun sôi nước với gừng, rượu.",
+  "Cho bì vào trụng tới khi chín.",
+  "Xả nước lạnh, vắt thật ráo.",
+  "Trộn với thịt, muối và đường.",
+  "Rắc thính, trộn đều khi gần ăn.",
+]
+done = "Bì trong, giòn, ráo; thính bám đều."
+photos = [
+  { file = "b8", alt = "Bì thịt trộn trên đĩa bánh" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước cốt dừa"
+art = "sot-soi"
+start = 360
+end = 400
+brief = "Khuấy tan 200 ml nước cốt dừa, ¼ muỗng cà phê muối, 10 g đường, 1 muỗng cà phê bột bắp rồi bật lửa, khuấy đều tới khi sôi thì nhắc xuống."
+time = "5 phút"
+heat = "Lửa lớn"
+uses = [
+  "Nước cốt dừa",
+  "muối",
+  "đường",
+  "bột bắp",
+]
+body = [
+  "Cho tất cả vào nồi, khuấy tan khi còn nguội.",
+  "Bật bếp, khuấy liên tục.",
+  "Vừa sôi thì tắt bếp.",
+]
+done = "Nước cốt sánh nhẹ, trắng mịn, không vón."
+tip = "Thích mặn hơn thì cho 1/3 muỗng cà phê muối."
+photos = [
+  { file = "b9", alt = "Cho muối đường vào nồi nước cốt dừa" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước mắm"
+art = "sot-soi"
+start = 405
+end = 445
+brief = "Đun 50 ml đường, 150 ml nước, 50 ml nước mắm, 25 ml giấm và 2 tép tỏi đập dập. Sôi thì hạ lửa, giữ liu riu 1 phút, để nguội."
+time = "5 phút"
+heat = "Sôi rồi nhỏ"
+uses = [
+  "Đường",
+  "nước",
+  "nước mắm",
+  "giấm",
+  "tỏi",
+]
+body = [
+  "Cho tất cả vào nồi.",
+  "Đun sôi rồi hạ lửa nhỏ.",
+  "Giữ liu riu 1 phút.",
+  "Nếm, nhạt thì thêm nước mắm.",
+  "Để nguội, thêm ớt băm.",
+]
+done = "Nước mắm trong, chua ngọt vừa miệng."
+photos = [
+  { file = "b10", alt = "Nồi nước mắm sôi liu riu" },
+]
+
+[[recipe.steps]]
+title = "Dọn ăn"
+art = "trang-tri"
+start = 450
+end = 505
+brief = "Cho bánh tằm ra đĩa, xếp bì, dưa leo, rau thơm, rưới mỡ hành, chan nước cốt dừa và nước mắm."
+time = "5 phút"
+uses = [
+  "Bánh",
+  "bì",
+  "rau",
+  "mỡ hành",
+  "nước cốt dừa",
+  "nước mắm",
+]
+body = [
+  "Tách sợi bánh đã nguội ra đĩa.",
+  "Thái dưa leo, rửa rau thơm.",
+  "Xếp bì và rau lên bánh.",
+  "Chan nước cốt dừa, nước mắm khi ăn.",
+]
+done = "Đĩa bánh đủ sợi, bì, rau, nước chan."
+photos = [
+  { file = "b11", alt = "Đĩa bánh tằm bì đã bày đủ" },
+]
+
+[[recipe]]
+slug = "banh-pho-tuoi-tu-com"
+name = "Bánh phở tươi làm từ cơm"
+name_en = "Fresh rice noodles made from cooked rice"
+aliases = ["bánh phở từ cơm", "sợi phở làm từ cơm", "bánh phở cơm basmati"]
+group = "noodle"
+tags = ["Bánh phở", "Gạo", "Máy làm mì", "Chay được"]
+servings = 3
+work = 45
+wait = 60
+tools = [
+  "Nồi cơm điện",
+  "Máy làm mì có hai khuôn",
+  "Cân bếp",
+  "Kéo",
+  "Nồi lớn",
+  "Rổ",
+]
+tips = [
+  { title = "Chọn gạo", text = "Dùng gạo khô, xốp như basmati. Mỗi loại hút nước một khác." },
+  { title = "Chỉnh nước", text = "Cơm khô quá thì lần sau thêm nước ngay lúc nấu cơm, đừng thêm sau khi đã ép sợi." },
+  { title = "Đổi cỡ sợi", text = "Lắp khuôn mỏng hơn hay to hơn thì chỉnh lại thời gian luộc." },
+  { title = "Phở để tủ lạnh", text = "Sợi mềm, trụng thật nhanh thôi. Kênh thử sau 1 ngày vẫn dai ngon." },
+]
+summary = "Cơm gạo basmati trộn bột nếp và bột năng, ép bằng máy làm mì. Sợi phở dai vừa, dẻo, thơm mùi gạo."
+photo = "xong"
+photo_alt = "Đĩa bánh phở tươi làm từ cơm màu trắng ngà"
+lighter = [
+  { text = "Trộn phở với 1 muỗng cà phê dầu thay vì ½ muỗng canh", food = "dau-an", g = 2.0 },
+]
+notes = [
+  "Kênh ghi mẻ này được khoảng 500 g bánh phở. QHealth chia 3 phần, mỗi phần khoảng 170 g.",
+  "Vì có bột nếp nên sợi không trắng bằng bún làm từ cơm.",
+  "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
+  "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "l7wErqw4JSo"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Bánh phở"
+items = [
+  { name = "Gạo basmati", food = "gao-te-kho", g = 130.0, qty = 1.0, unit = "{0} cúp" },
+  { name = "Nước nấu cơm", g = 150.0, qty = 1.0, unit = "{0} cúp" },
+  { name = "Bột nếp", food = "bot-gao", g = 50.0 },
+  { name = "Bột năng", food = "bot-bap", g = 100.0 },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Dầu ăn", food = "dau-an", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
+]
+
+[[recipe.steps]]
+title = "Vo gạo, nấu cơm"
+art = "nau-com"
+start = 60
+end = 105
+brief = "Cân 130 g gạo basmati, vo sơ cho sạch bụi, để ráo. Cho vào nồi cơm điện với 150 g nước, nấu chế độ thường."
+time = "30 phút"
+uses = [
+  "130 g gạo",
+  "150 g nước",
+]
+body = [
+  "Vo nhẹ, không cần vo kỹ.",
+  "Để gạo ráo để đong nước cho đúng.",
+  "Cân nước bằng 150 g rồi bật nồi.",
+]
+done = "Nồi nhảy nút, cơm chín, hạt tơi và không sống."
+photos = [
+  { file = "b1", alt = "Cân gạo basmati vào tô" },
+  { file = "b1b", alt = "Đổ nước vào nồi cơm điện" },
+]
+
+[[recipe.steps]]
+title = "Trộn bột khô"
+art = "tron-do"
+start = 112
+end = 140
+brief = "Trong lúc nấu cơm, trộn đều 50 g bột nếp, 100 g bột năng và ½ muỗng cà phê muối."
+time = "3 phút"
+uses = [
+  "50 g bột nếp",
+  "100 g bột năng",
+  "muối",
+]
+body = [
+  "Cân hai loại bột vào tô.",
+  "Thêm muối.",
+  "Trộn đều.",
+]
+done = "Bột trắng đều một màu."
+why = "Bột nếp làm sợi dẻo và mềm nên không cần tinh bột khoai tây."
+photos = [
+  { file = "b2", alt = "Cân bột năng vào tô bột nếp" },
+]
+
+[[recipe.steps]]
+title = "Trộn cơm nóng với bột"
+art = "tron-do"
+start = 140
+end = 185
+brief = "Cơm vừa chín thì xới ra, cho hỗn hợp bột vào trộn ngay cho bột áo đều hạt cơm. Để nghỉ 30 phút, không đậy nắp."
+time = "30 phút"
+uses = [
+  "Cơm nóng",
+  "hỗn hợp bột",
+]
+body = [
+  "Trộn lúc cơm còn nóng.",
+  "Đảo tới khi hạt cơm nào cũng dính bột.",
+  "Để nghỉ 30 phút, không đậy.",
+]
+done = "Hạt cơm phủ bột đều, không còn cục bột khô lớn."
+photos = [
+  { file = "b3", alt = "Cơm vừa chín trộn bột" },
+  { file = "b3b", alt = "Hẹn giờ để cơm nghỉ 30 phút" },
+]
+
+[[recipe.steps]]
+title = "Ép lần một khuôn to"
+art = "khuay-bot"
+start = 185
+end = 275
+brief = "Lắp khuôn lỗ to, cho cơm trộn bột vào máy, chọn chế độ không trứng để máy nhồi và ép. Cắt sợi ra cho ngắn lại."
+time = "8 phút"
+uses = [
+  "Cơm trộn bột",
+]
+body = [
+  "Bật chế độ không trứng, máy có cân thì giữ nút 5 giây.",
+  "Máy không ép ra được vì cơm quá khô thì tắt, chạy chế độ chỉ ép khoảng 3 giây, tắt, tháo khuôn rồi thêm chút nước.",
+  "Ép xong lấy kéo cắt sợi nhỏ.",
+]
+done = "Sợi to ra liền, còn hơi xù và lẫn chút bột khô."
+photos = [
+  { file = "b4", alt = "Sợi to đầu tiên ra khỏi máy" },
+]
+
+[[recipe.steps]]
+title = "Ép lần hai"
+art = "khuay-bot"
+start = 275
+end = 320
+brief = "Cho sợi đã cắt vào lại máy, trộn và ép lần hai với khuôn to. Cắt ngắn sợi để không quấn vào trục."
+time = "8 phút"
+uses = [
+  "Sợi ép lần một",
+]
+body = [
+  "Cho sợi vào, bật chế độ không trứng như lần đầu.",
+  "Đợi ép hết, cắt ra cho nhỏ.",
+]
+done = "Sợi mịn hơn, hết răng cưa, sờ ẩm; bóp chặt thì dính nhưng gỡ ra được, không nhão."
+why = "Cắt ngắn để sợi không quấn trục, đỡ phải tắt máy gỡ."
+photos = [
+  { file = "b5", alt = "Sợi ép lần hai mịn hơn" },
+]
+
+[[recipe.steps]]
+title = "Đổi khuôn, ép sợi phở"
+art = "khuay-bot"
+start = 320
+end = 395
+brief = "Thay khuôn bánh phở, vét bột còn trong khuôn cũ cho vào máy. Cho sợi vào, chọn chế độ chỉ ép, không trộn nữa."
+time = "8 phút"
+uses = [
+  "Sợi ép lần hai",
+]
+body = [
+  "Gắn khuôn mới tới khi nghe tiếng tách.",
+  "Bấm chế độ ép rồi bấm bắt đầu.",
+  "Lấy tay gỡ cho sợi tơi.",
+  "Máy ngừng mà còn bột thì bấm ép lại.",
+]
+done = "Sợi ra đều, mịn, ẩm, gỡ tơi được."
+photos = [
+  { file = "b6", alt = "Máy ép ra sợi phở mịn" },
+]
+
+[[recipe.steps]]
+title = "Luộc bánh phở"
+art = "noi-soi"
+start = 410
+end = 440
+brief = "Đun nước thật sôi, thả phở vào luộc 7–8 phút, nhiều nhất 8 phút."
+time = "7–8 phút"
+heat = "Nước sôi"
+uses = [
+  "Sợi phở",
+]
+body = [
+  "Đợi nước sôi mạnh mới thả.",
+  "Đảo nhẹ cho sợi không dính đáy.",
+  "Canh giờ, không luộc quá.",
+]
+done = "Sợi chín, mềm dẻo, cắn không còn lõi bột."
+photos = [
+  { file = "b7", alt = "Bánh phở luộc trong nồi nước sôi" },
+]
+
+[[recipe.steps]]
+title = "Xả lạnh, trộn dầu"
+art = "rua-rau"
+start = 440
+end = 475
+brief = "Đổ ra rây, xả nước lạnh rửa sạch nước luộc, rồi trộn với ½ muỗng canh dầu ăn."
+time = "3 phút"
+uses = [
+  "Phở đã luộc",
+  "½ muỗng canh dầu",
+]
+body = [
+  "Đổ ra rây ngay.",
+  "Xả nước lạnh, đảo bằng đũa, hoặc đeo bao tay vì sợi còn rất nóng.",
+  "Để ráo, trộn dầu.",
+]
+done = "Sợi bóng, rời, không dính vào nhau."
+photos = [
+  { file = "b8", alt = "Trộn dầu cho bánh phở trong rổ" },
+]

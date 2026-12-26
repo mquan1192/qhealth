@@ -135,3 +135,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.0
 cholesterol = 0.0
 nuoc = 66.6
+
+[[food]]
+slug = "ca-phe-hoa-tan"
+name = "Cà phê hòa tan (bột)"
+name_en = "Instant coffee powder"
+aliases = ["cà phê bột hòa tan"]
+group = "drink"
+summary = "Bột cà phê hòa tan đen không đường; mỗi món chỉ dùng vài gam."
+notes = [
+  "Số liệu cho bột cà phê đen; gói 3 trong 1 có nhiều đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-14214"]
+[food.per_100g]
+nang-luong = 353.0
+protein = 12.2
+lipid = 0.5
+glucid = 75.4
+chat-xo = 0.0
+duong = 0.0
+canxi = 141.0
+sat = 4.41
+magie = 327.0
+kali = 3535.0
+natri = 37.0
+kem = 0.35
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.2
+cholesterol = 0.0
+nuoc = 3.1

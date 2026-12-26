@@ -236,3 +236,197 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 4.46
 cholesterol = 0.0
 nuoc = 4.73
+
+[[food]]
+slug = "hat-de-cuoi"
+name = "Hạt dẻ cười"
+name_en = "Pistachio nuts, raw"
+aliases = ["hạt hồ trăn"]
+group = "nut"
+summary = "Hạt dẻ cười có đạm, chất xơ và chất béo, nhiều calo."
+notes = [
+  "Số liệu cho nhân hạt, không muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12151"]
+[food.per_100g]
+nang-luong = 560.0
+protein = 20.16
+lipid = 45.32
+glucid = 27.17
+chat-xo = 10.6
+duong = 7.66
+canxi = 105.0
+sat = 3.92
+magie = 121.0
+kali = 1025.0
+natri = 1.0
+kem = 2.2
+vitamin-c = 5.6
+vitamin-b9 = 51.0
+vitamin-b12 = 0.0
+vitamin-a = 26.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 5.91
+cholesterol = 0.0
+nuoc = 4.37
+
+[[food]]
+slug = "hat-phi"
+name = "Hạt phỉ"
+name_en = "Hazelnuts"
+aliases = ["hazelnut"]
+group = "nut"
+summary = "Hạt phỉ nhiều chất béo không bão hòa, nhiều calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12120"]
+[food.per_100g]
+nang-luong = 628.0
+protein = 14.95
+lipid = 60.75
+glucid = 16.7
+chat-xo = 9.7
+duong = 4.34
+canxi = 114.0
+sat = 4.7
+magie = 163.0
+kali = 680.0
+natri = 0.0
+kem = 2.45
+vitamin-c = 6.3
+vitamin-b9 = 113.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 4.46
+cholesterol = 0.0
+nuoc = 5.31
+
+[[food]]
+slug = "hat-bi"
+name = "Hạt bí"
+name_en = "Pumpkin seed kernels, dried"
+aliases = ["nhân hạt bí"]
+group = "nut"
+summary = "Hạt bí giàu magie, sắt và đạm, nhiều calo."
+notes = [
+  "Số liệu cho nhân hạt, không muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12014"]
+[food.per_100g]
+nang-luong = 559.0
+protein = 30.23
+lipid = 49.05
+glucid = 10.71
+chat-xo = 6.0
+duong = 1.4
+canxi = 46.0
+sat = 8.82
+magie = 592.0
+kali = 809.0
+natri = 7.0
+kem = 7.81
+vitamin-c = 1.9
+vitamin-b9 = 58.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 8.66
+cholesterol = 0.0
+nuoc = 5.23
+
+[[food]]
+slug = "hat-dua"
+name = "Hạt dưa"
+name_en = "Watermelon seed kernels, dried"
+aliases = ["nhân hạt dưa"]
+group = "nut"
+summary = "Hạt dưa nhiều đạm và chất béo, nhiều calo."
+notes = [
+  "Số liệu cho nhân hạt, không muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12174"]
+[food.per_100g]
+nang-luong = 557.0
+protein = 28.33
+lipid = 47.37
+glucid = 15.31
+canxi = 54.0
+sat = 7.28
+magie = 515.0
+kali = 648.0
+natri = 99.0
+kem = 10.24
+vitamin-c = 0.0
+vitamin-b9 = 58.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 9.78
+cholesterol = 0.0
+nuoc = 5.05
+
+[[food]]
+slug = "hat-sen-kho"
+name = "Hạt sen khô"
+name_en = "Lotus seeds, dried"
+aliases = ["hột sen khô"]
+group = "nut"
+summary = "Hạt sen khô có tinh bột và đạm; nấu lên nở ra vì ngấm nước."
+notes = [
+  "Số liệu cho 100 g hạt khô, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12013"]
+[food.per_100g]
+nang-luong = 332.0
+protein = 15.41
+lipid = 1.97
+glucid = 64.47
+canxi = 163.0
+sat = 3.53
+magie = 210.0
+kali = 1368.0
+natri = 5.0
+kem = 1.05
+vitamin-c = 0.0
+vitamin-b9 = 104.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.33
+cholesterol = 0.0
+nuoc = 14.16
+
+[[food]]
+slug = "hat-chia"
+name = "Hạt chia"
+name_en = "Chia seeds, dried"
+aliases = []
+group = "nut"
+summary = "Hạt chia có rất nhiều chất xơ, nở to khi ngâm nước."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12006"]
+[food.per_100g]
+nang-luong = 486.0
+protein = 16.54
+lipid = 30.74
+glucid = 42.12
+chat-xo = 34.4
+canxi = 631.0
+sat = 7.72
+magie = 335.0
+kali = 407.0
+natri = 16.0
+kem = 4.58
+vitamin-c = 1.6
+vitamin-b12 = 0.0
+acid-beo-bao-hoa = 3.33
+cholesterol = 0.0
+nuoc = 5.8

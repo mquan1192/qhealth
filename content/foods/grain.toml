@@ -671,3 +671,234 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.22
 cholesterol = 0.0
 nuoc = 11.18
+
+[[food]]
+slug = "bot-bang"
+name = "Bột báng"
+name_en = "Tapioca pearls, dry"
+aliases = ["trân châu trắng", "bột báng khô"]
+group = "grain"
+summary = "Bột báng khô gần như chỉ có tinh bột từ củ sắn; nấu lên nở ra vì ngấm nước."
+notes = [
+  "Số liệu cho 100 g hạt khô, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20068"]
+[food.per_100g]
+nang-luong = 358.0
+protein = 0.19
+lipid = 0.02
+glucid = 88.69
+chat-xo = 0.9
+duong = 3.35
+canxi = 20.0
+sat = 1.58
+magie = 1.0
+kali = 11.0
+natri = 1.0
+kem = 0.12
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 10.99
+
+[[food]]
+slug = "yen-mach"
+name = "Yến mạch"
+name_en = "Oats, regular and quick, dry"
+aliases = ["oatmeal"]
+group = "grain"
+summary = "Yến mạch có nhiều chất xơ và đạm hơn gạo trắng."
+notes = [
+  "Số liệu cho yến mạch cán dẹt, khô, chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-08120"]
+[food.per_100g]
+nang-luong = 379.0
+protein = 13.15
+lipid = 6.52
+glucid = 67.7
+chat-xo = 10.1
+duong = 0.99
+canxi = 52.0
+sat = 4.25
+magie = 138.0
+kali = 362.0
+natri = 6.0
+kem = 3.64
+vitamin-c = 0.0
+vitamin-b9 = 32.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.11
+cholesterol = 0.0
+nuoc = 10.84
+
+[[food]]
+slug = "bot-mi-banh"
+name = "Bột bánh bông lan"
+name_en = "Cake flour, white"
+aliases = ["bột mì số 8", "bột bánh"]
+group = "grain"
+summary = "Bột bánh bông lan là bột mì trắng ít đạm, cho bánh mềm."
+notes = [
+  "Bản ghi là bột làm bánh ở Mỹ, có bổ sung sắt và vitamin nhóm B.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20084"]
+[food.per_100g]
+nang-luong = 362.0
+protein = 8.2
+lipid = 0.86
+glucid = 78.03
+chat-xo = 1.7
+duong = 0.31
+canxi = 14.0
+sat = 7.32
+magie = 16.0
+kali = 105.0
+natri = 2.0
+kem = 0.62
+vitamin-c = 0.0
+vitamin-b9 = 282.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.13
+cholesterol = 0.0
+nuoc = 12.51
+
+[[food]]
+slug = "bot-mi-nguyen-cam"
+name = "Bột mì nguyên cám"
+name_en = "Whole-wheat flour"
+aliases = ["bột mì đen"]
+group = "grain"
+summary = "Bột mì nguyên cám giữ cả vỏ cám nên nhiều chất xơ hơn bột mì trắng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20080"]
+[food.per_100g]
+nang-luong = 340.0
+protein = 13.21
+lipid = 2.5
+glucid = 71.97
+chat-xo = 10.7
+duong = 0.41
+canxi = 34.0
+sat = 3.6
+magie = 137.0
+kali = 363.0
+natri = 2.0
+kem = 2.6
+vitamin-c = 0.0
+vitamin-b9 = 44.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.43
+cholesterol = 0.0
+nuoc = 10.74
+
+[[food]]
+slug = "bot-ngan-lop"
+name = "Bột ngàn lớp"
+name_en = "Puff pastry, frozen"
+aliases = ["puff pastry", "bột nhiều lớp"]
+group = "grain"
+summary = "Bột ngàn lớp có nhiều lớp bơ hoặc chất béo xen với bột, nên nhiều calo."
+notes = [
+  "Bản ghi là bột ngàn lớp đông lạnh, chưa nướng; mỗi nhãn một khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-18337"]
+[food.per_100g]
+nang-luong = 551.0
+protein = 7.3
+lipid = 38.1
+glucid = 45.1
+chat-xo = 1.5
+duong = 0.74
+canxi = 10.0
+sat = 2.56
+magie = 16.0
+kali = 61.0
+natri = 249.0
+kem = 0.53
+vitamin-c = 0.0
+vitamin-b9 = 124.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+acid-beo-bao-hoa = 9.64
+cholesterol = 0.0
+nuoc = 8.5
+
+[[food]]
+slug = "banh-sampa"
+name = "Bánh sampa"
+name_en = "Ladyfingers"
+aliases = ["bánh lưỡi mèo tiramisu", "ladyfinger"]
+group = "grain"
+summary = "Bánh sampa là bánh bông lan nướng khô, có đường và trứng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-18423"]
+[food.per_100g]
+nang-luong = 363.0
+protein = 10.6
+lipid = 9.1
+glucid = 59.7
+chat-xo = 1.0
+canxi = 47.0
+sat = 3.58
+magie = 12.0
+kali = 113.0
+natri = 147.0
+kem = 1.14
+vitamin-c = 0.0
+vitamin-b9 = 105.0
+vitamin-b12 = 0.75
+vitamin-a = 167.0
+acid-beo-bao-hoa = 3.02
+cholesterol = 221.0
+nuoc = 19.5
+
+[[food]]
+slug = "gao-no"
+name = "Gạo nổ"
+name_en = "Puffed rice cereal"
+aliases = ["gạo nổ giòn", "bỏng gạo"]
+group = "grain"
+summary = "Gạo nổ là gạo rang nở, rất nhẹ, gần như chỉ có tinh bột."
+notes = [
+  "Bản ghi là ngũ cốc ăn sáng ở Mỹ, có bổ sung vitamin và sắt.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-08156"]
+[food.per_100g]
+nang-luong = 402.0
+protein = 6.3
+lipid = 0.5
+glucid = 89.8
+chat-xo = 1.7
+canxi = 6.0
+sat = 31.7
+magie = 25.0
+kali = 113.0
+natri = 3.0
+kem = 1.03
+vitamin-c = 0.0
+vitamin-b9 = 19.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+acid-beo-bao-hoa = 0.13
+cholesterol = 0.0
+nuoc = 3.0

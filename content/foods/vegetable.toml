@@ -1592,3 +1592,36 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.04
 cholesterol = 0.0
 nuoc = 95.43
+
+[[food]]
+slug = "bong-cai-trang"
+name = "Bông cải trắng"
+name_en = "Cauliflower, raw"
+aliases = ["súp lơ trắng", "bông cải"]
+group = "vegetable"
+summary = "Bông cải trắng ít calo, có vitamin C."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11135"]
+[food.per_100g]
+nang-luong = 25.0
+protein = 1.92
+lipid = 0.28
+glucid = 4.97
+chat-xo = 2.0
+duong = 1.91
+canxi = 22.0
+sat = 0.42
+magie = 15.0
+kali = 299.0
+natri = 30.0
+kem = 0.27
+vitamin-c = 48.2
+vitamin-b9 = 57.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.13
+cholesterol = 0.0
+nuoc = 92.07

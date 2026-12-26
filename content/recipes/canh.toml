@@ -2501,3 +2501,327 @@ photos = [
   { file = "b7", alt = "Rót sữa đặc vào nồi cà ri" },
   { file = "b7b", alt = "Cho hành tây vào nồi" },
 ]
+
+[[recipe]]
+slug = "kiem-chay"
+name = "Kiểm chay khoai, bí nước cốt dừa"
+name_en = "Vegan coconut milk stew (kiem chay)"
+aliases = ["kiểm chay", "canh kiểm", "món kiểm"]
+group = "soup"
+tags = ["Chay", "Canh", "Nước cốt dừa", "Cơm nhà"]
+servings = 6
+work = 60
+wait = 600
+tools = [
+  "Nồi lớn",
+  "Nồi nhỏ",
+  "Thau",
+  "Cây cán bột",
+  "Rổ",
+]
+tips = [
+  { title = "Chọn khoai", text = "Khoai lang trắng, vàng hay bí đỏ đều được; khoai môn chọn loại bùi." },
+  { title = "Cắt khoai", text = "Miếng chừng 1 lóng tay, đều nhau. Nhỏ quá dễ nhừ, to quá không thấm." },
+  { title = "Nêm", text = "Gia vị này để chan bún, cơm. Ăn như canh thì nêm khoảng phân nửa rồi thêm dần." },
+  { title = "Đậu phộng", text = "Cho sau cùng để nước kiểm không bị sậm màu. Không thích thì bỏ." },
+  { title = "Ăn khi nào", text = "Ăn nóng hay nguội đều được, nên ăn trong ngày nấu." },
+]
+summary = "Món chay miền Nam gồm khoai lang, khoai môn, tàu hủ ki, nấm mèo, bột khoai tự làm và đậu đũa trong nước cốt dừa béo thơm. Chan bún hay cơm."
+photo = "xong"
+photo_alt = "Tô kiểm chay nước cốt dừa với khoai nhiều màu, ăn cùng bún"
+lighter = [
+  { text = "Dùng 8 g muối thêm vào nước thay vì 15 g", food = "muoi-an", g = 7.0 },
+  { text = "Dùng 350 ml cốt dừa thay vì 500 ml", food = "nuoc-cot-dua", g = 150.0 },
+]
+notes = [
+  "Kênh không ghi số người ăn. QHealth chia 6 phần.",
+  "Bún, cơm và lá quế ăn kèm tùy thích, chưa tính vào phần nguyên liệu.",
+  "Muối ngâm nấu đậu phộng đổ bỏ theo nước luộc nên không tính.",
+  "Tàu hủ ky khô tính theo đậu phụ khô vì không có số liệu riêng.",
+  "Đậu đũa tính tạm theo đậu cô ve vì không có số liệu riêng.",
+  "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Muối nở, Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "vwG_wmy-jS8"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Đậu phộng"
+items = [
+  { name = "Đậu phộng", food = "lac", g = 50.0, qty = 50.0, unit = "{0} g" },
+  { name = "Nước", qty = 500.0, unit = "{0} ml" },
+  { name = "Muối nở", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Muối luộc đậu", qty = 0.25, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Rau củ"
+items = [
+  { name = "Tàu hủ ki", food = "dau-phu-kho", g = 50.0, qty = 2.0, unit = "{0} cây" },
+  { name = "Nấm mèo khô", g = 15.0, qty = 15.0, unit = "{0} g" },
+  { name = "Khoai lang", food = "khoai-lang", g = 200.0, qty = 200.0, unit = "{0} g" },
+  { name = "Khoai lang bí", food = "khoai-lang", g = 200.0, qty = 200.0, unit = "{0} g" },
+  { name = "Khoai môn", food = "khoai-mon", g = 200.0, qty = 200.0, unit = "{0} g" },
+  { name = "Đậu đũa", food = "dau-cove", g = 100.0, qty = 100.0, unit = "{0} g" },
+]
+
+[[recipe.parts]]
+title = "Bột khoai"
+items = [
+  { name = "Bột năng", food = "bot-bap", g = 50.0, qty = 30.0, unit = "{0} g + 20 g" },
+  { name = "Nước sôi", qty = 35.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Nấu"
+items = [
+  { name = "Gừng", food = "gung", g = 10.0, qty = 1.0, unit = "{0} miếng" },
+  { name = "Đầu trắng boa rô", food = "boa-ro", g = 10.0, qty = 1.0, unit = "{0} khúc" },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Muối xào khoai", food = "muoi-an", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước", qty = 1.2, unit = "{0} lít" },
+  { name = "Hạt nêm nấm", food = "bot-nem-ga", g = 10.0, qty = 1.0, unit = "{0} muỗng canh", meatless = true },
+  { name = "Muối nêm", food = "muoi-an", g = 15.0, qty = 15.0, unit = "{0} g" },
+  { name = "Đường", food = "duong-kinh", g = 25.0, qty = 25.0, unit = "{0} g" },
+  { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 500.0, qty = 500.0, unit = "{0} ml" },
+]
+
+[[recipe.steps]]
+title = "Ngâm đậu phộng"
+art = "ngam-nuoc"
+start = 30
+end = 75
+brief = "Ngâm 50 g đậu phộng với 500 ml nước và ¼ muỗng cà phê muối nở ít nhất 8 tiếng hoặc qua đêm."
+time = "Từ 8 tiếng"
+uses = [
+  "Đậu phộng",
+  "nước",
+  "muối nở",
+]
+body = [
+  "Rửa đậu, cho vào tô với nước.",
+  "Thêm muối nở, khuấy cho tan.",
+  "Ngâm qua đêm, giữ lại nước ngâm.",
+]
+done = "Hạt đậu nở căng."
+why = "Muối nở giúp đậu mau mềm khi nấu."
+photos = [
+  { file = "b1", alt = "Đậu phộng ngâm trong tô nước" },
+]
+
+[[recipe.steps]]
+title = "Nấu đậu mềm"
+art = "noi-day-nap"
+start = 75
+end = 125
+brief = "Nấu đậu trong nước ngâm với ¼ muỗng cà phê muối; sôi thì hạ lửa nhỏ 60–90 phút. Đổ nước, rửa lại, để ráo."
+time = "60–90 phút"
+heat = "Lớn, rồi nhỏ"
+uses = [
+  "Đậu và nước ngâm",
+  "muối",
+]
+body = [
+  "Cho đậu, nước ngâm, muối vào nồi.",
+  "Sôi thì hạ lửa nhỏ, đậy nắp.",
+  "Sau 60 phút nếm thử độ mềm.",
+  "Đổ bỏ nước, rửa đậu, để ráo.",
+]
+done = "Đậu chín mềm theo ý, không còn mùi muối nở."
+photos = [
+  { file = "b2", alt = "Nồi đậu phộng đang nấu" },
+]
+
+[[recipe.steps]]
+title = "Ngâm tàu hủ ki, nấm"
+art = "ngam-nuoc"
+start = 125
+end = 310
+brief = "Ngâm riêng 50 g tàu hủ ki và 15 g nấm mèo trong nước thường khoảng 60 phút. Cắt khúc tàu hủ ki, rửa nấm, cắt sợi."
+time = "60 phút"
+uses = [
+  "Tàu hủ ki",
+  "nấm mèo",
+]
+body = [
+  "Ngâm tàu hủ ki, thỉnh thoảng trở.",
+  "Ngâm nấm cho nở mềm.",
+  "Bóp thử tàu hủ ki, mềm thì để ráo, cắt khúc 2 lóng tay.",
+  "Rửa nấm 2–3 nước, bỏ cuống cứng, cắt sợi ngắn.",
+]
+done = "Tàu hủ ki mềm cả phần đầu; nấm nở to."
+photos = [
+  { file = "b3", alt = "Ngâm tàu hủ ki trong khay nước" },
+]
+
+[[recipe.steps]]
+title = "Cắt khoai, đậu đũa"
+art = "cat-rau"
+start = 210
+end = 250
+brief = "Gọt khoai, cắt khối đều chừng 1 lóng tay. Khoai lang ngâm nước, khoai môn để khô. Đậu đũa cắt khúc 2 lóng tay."
+time = "15 phút"
+uses = [
+  "Khoai lang",
+  "khoai môn",
+  "đậu đũa",
+]
+body = [
+  "Gọt vỏ, rửa sạch khoai.",
+  "Cắt khối đều nhau.",
+  "Ngâm khoai lang trong nước, rồi đổ ra rổ.",
+  "Cắt đậu đũa; thái lát gừng, băm boa rô.",
+]
+done = "Khoai cắt đều, ráo nước."
+tip = "Đeo bao tay khi gọt khoai môn sống để đỡ ngứa."
+photos = [
+  { file = "b4", alt = "Khoai cắt khối ngâm trong nước" },
+]
+
+[[recipe.steps]]
+title = "Nhồi bột khoai"
+art = "nhoi-bot"
+start = 320
+end = 385
+brief = "Cho 35 ml nước đang sôi sùng sục vào 30 g bột năng, khuấy cho dẻo. Thêm 20 g bột, chia 2 lần, nhồi tới khi khô ráo."
+time = "7 phút"
+uses = [
+  "50 g bột năng",
+  "35 ml nước sôi",
+]
+body = [
+  "Nấu nước sôi thật mạnh, đổ vào 30 g bột.",
+  "Khuấy đến khi bột hơi trong và dẻo.",
+  "Thêm 10 g bột, đeo bao tay nhồi.",
+  "Thêm 10 g nữa, nhồi mịn.",
+]
+done = "Khối bột dẻo, khô ráo, không dính tay."
+why = "Nước chưa sôi thì bột không chín, không kết dính."
+photos = [
+  { file = "b5", alt = "Nhồi bột năng trong thau" },
+]
+
+[[recipe.steps]]
+title = "Cán, cắt sợi"
+art = "can-bot"
+start = 390
+end = 425
+brief = "Cán bột mỏng 1–2 mm, cắt thành sợi. Cắt vài sợi thì tơi ra ngay cho khỏi dính."
+time = "10 phút"
+uses = [
+  "Khối bột năng",
+]
+body = [
+  "Cán bột trên thớt, không có cây thì ấn bằng tay.",
+  "Cắt sợi nhỏ.",
+  "Cứ 3–4 sợi thì gỡ rời.",
+]
+done = "Sợi bột rời, không dính chùm."
+photos = [
+  { file = "b6", alt = "Cắt bột năng thành sợi" },
+]
+
+[[recipe.steps]]
+title = "Phi thơm, xào khoai"
+art = "phi-thom"
+start = 475
+end = 535
+brief = "Phi gừng và boa rô với 1 muỗng canh dầu ở lửa lớn cho thơm. Cho khoai lang, khoai môn, 5 g muối, xào 1–2 phút."
+time = "3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu",
+  "gừng",
+  "boa rô",
+  "khoai",
+  "muối",
+]
+body = [
+  "Làm nóng dầu, cho gừng và boa rô.",
+  "Thơm thì cho khoai lang, rồi khoai môn.",
+  "Nêm muối, đảo đều.",
+]
+done = "Cạnh miếng khoai bắt đầu hơi trong."
+tip = "Đừng xào lâu, khoai dễ nát."
+photos = [
+  { file = "b7", alt = "Xào khoai trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước, nêm"
+art = "to-canh"
+start = 535
+end = 605
+brief = "Đổ 1,2 lít nước, nấu sôi và hớt bọt. Cho tàu hủ ki, nấm mèo, nêm 10 g hạt nêm, 15 g muối, 25 g đường."
+time = "8 phút"
+heat = "Lửa lớn"
+uses = [
+  "Nước",
+  "tàu hủ ki",
+  "nấm",
+  "gia vị",
+]
+body = [
+  "Cho nước, đảo đáy nồi cho khỏi cháy.",
+  "Sôi thì hớt bọt.",
+  "Cho tàu hủ ki, nấm mèo.",
+  "Nêm, chờ sôi lại.",
+]
+done = "Nước sôi lại, vị mặn hơi ngọt."
+tip = "Nước hầm rau củ thay nước thường sẽ ngọt hơn."
+photos = [
+  { file = "b8", alt = "Cho nấm mèo vào nồi kiểm" },
+]
+
+[[recipe.steps]]
+title = "Cho bột khoai, đậu đũa"
+art = "noi-soi"
+start = 605
+end = 655
+brief = "Thả bột khoai, đảo nhẹ, nấu khoảng 1 phút. Khoai vừa mềm thì cho đậu đũa, ấn ngập nước, chờ sôi lại."
+time = "4 phút"
+heat = "Lửa lớn"
+uses = [
+  "Bột khoai",
+  "đậu đũa",
+]
+body = [
+  "Rải sợi bột vào, đảo nhẹ cho khỏi dính.",
+  "Nấu 1 phút, múc thử khoai.",
+  "Cho đậu đũa, ấn ngập nước.",
+]
+done = "Sợi bột trong, khoai vừa mềm, đậu đũa chín xanh."
+photos = [
+  { file = "b9", alt = "Đậu đũa cho vào nồi kiểm" },
+]
+
+[[recipe.steps]]
+title = "Cho cốt dừa, đậu phộng"
+art = "khuay-bot"
+start = 655
+end = 685
+brief = "Cho 500 ml nước cốt dừa và đậu phộng, vừa sôi nhẹ lại thì nhắc xuống. Ăn với bún hoặc cơm, thêm lá quế."
+time = "3 phút"
+heat = "Lửa vừa"
+uses = [
+  "Nước cốt dừa",
+  "đậu phộng",
+]
+body = [
+  "Đổ cốt dừa, khuấy nhẹ.",
+  "Cho đậu phộng.",
+  "Sôi lăn tăn thì tắt bếp.",
+  "Múc lên bún hay cơm, xé thêm lá quế.",
+]
+done = "Nước trắng béo, sôi lăn tăn, thơm mùi dừa."
+why = "Nấu lâu thì cốt dừa mất vị béo."
+photos = [
+  { file = "b10", alt = "Cốt dừa và đậu phộng trong nồi" },
+]
