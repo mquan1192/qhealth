@@ -154,8 +154,10 @@ pub fn parse(description: &str) -> List {
 
 /// The lines of the description that hold the ingredients, heading first:
 /// from `Nguyên liệu` to the hashtags, links and credits. Without a heading,
-/// from the first line that starts with an amount.
-fn section(description: &str) -> Vec<&str> {
+/// from the first line that starts with an amount. The channel also links to
+/// another video in the middle of a list, so a link ends the list only when
+/// no amount comes after it.
+fn section(description: &str) -> Vec<String> {
     let lines: Vec<&str> = description.lines().collect();
     let start = lines.iter().position(|l| is_heading(l)).or_else(|| {
         lines
@@ -165,15 +167,54 @@ fn section(description: &str) -> Vec<&str> {
     let Some(start) = start else {
         return Vec::new();
     };
-    let len = lines[start + 1..]
+    let rest = &lines[start + 1..];
+    let hard = rest
         .iter()
-        .position(|l| is_end(l))
-        .unwrap_or(lines.len() - start - 1);
-    let mut out = lines[start..=start + len].to_vec();
+        .position(|l| is_end(l) && !has_link(l))
+        .unwrap_or(rest.len());
+    let len = (0..hard)
+        .find(|&i| {
+            has_link(rest[i])
+                && !rest[i..hard]
+                    .iter()
+                    .any(|l| !has_link(l) && item(unbullet(l.trim()).1).measured())
+        })
+        .unwrap_or(hard);
+    let mut out: Vec<String> = std::iter::once(&lines[start])
+        .chain(&rest[..len])
+        .filter_map(|l| without_link(l))
+        .collect();
     while out.last().is_some_and(|l| l.trim().is_empty()) {
         out.pop();
     }
     out
+}
+
+fn has_link(line: &str) -> bool {
+    line.contains("http")
+}
+
+/// The line without its link: `Chả mỡ / Pork bologna ( https://… )` is still
+/// an ingredient, `Cách làm / Recipe: https://…` is nothing.
+fn without_link(line: &str) -> Option<String> {
+    let Some(at) = line.find("http") else {
+        return Some(line.to_owned());
+    };
+    let text = line[..at].trim_end_matches(|c: char| c.is_whitespace() || ":([-".contains(c));
+    let f = fold(unbullet(text.trim()).1);
+    let only_link = f.is_empty()
+        || [
+            "cach ",
+            "cong thuc",
+            "video",
+            "link",
+            "recipe",
+            "how to",
+            "xem ",
+        ]
+        .iter()
+        .any(|w| f.starts_with(w));
+    (!only_link).then(|| text.to_owned())
 }
 
 impl Item {
@@ -501,7 +542,7 @@ pub fn food<'a>(lib: &'a Library, name: &str) -> Option<&'a str> {
 pub fn render_text(description: &str) -> String {
     let mut out = String::new();
     for l in section(description) {
-        let (body, inside) = bracket(l);
+        let (body, inside) = bracket(&l);
         out.push_str(vietnamese(body));
         if !inside.is_empty() {
             let _ = write!(out, " ({})", vietnamese(inside));
@@ -613,6 +654,38 @@ mod tests {
     fn one(line: &str) -> (String, Option<f64>, Option<f64>, String) {
         let i = item(line);
         (i.name, i.g, i.qty, i.unit)
+    }
+
+    #[test]
+    fn a_link_inside_the_list_does_not_end_it() {
+        let t = "Nguyên liệu / Ingredients:\n\n◽️ Bột / Batter\n170g bột gạo / 170g rice flour\n\nLink video: https://youtu.be/a\n\n◽️ Ăn kèm / Side\nChả mỡ / Pork bologna ( https://youtu.be/b )\n200g dưa leo / 200g cucumber\n\nCách làm / Recipe: https://youtu.be/c\nCảm ơn cả nhà\n5g muối / 5g salt\n";
+        let list = parse(t);
+        let parts: Vec<(&str, Vec<&str>)> = list
+            .parts
+            .iter()
+            .map(|p| {
+                (
+                    p.title.as_str(),
+                    p.items.iter().map(|i| i.name.as_str()).collect(),
+                )
+            })
+            .collect();
+        assert_eq!(
+            parts,
+            [
+                ("Bột", vec!["Bột gạo"]),
+                ("Ăn kèm", vec!["Chả mỡ", "Dưa leo"])
+            ]
+        );
+        assert!(!render_text(t).contains("http"));
+    }
+
+    #[test]
+    fn a_link_first_does_not_empty_the_list() {
+        let list = parse(
+            "Nguyên liệu:\n◽️ Bánh Mì / Banh Mi recipe: https://youtu.be/a\n◽️ Đồ chua\n100g cà rốt / 100g carrot\n#mon\n",
+        );
+        assert_eq!(list.items().count(), 1);
     }
 
     #[test]

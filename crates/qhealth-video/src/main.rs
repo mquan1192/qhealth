@@ -29,6 +29,7 @@ qvideo: đọc video nấu ăn có sẵn trên máy, ra lời thoại, ảnh t�
   qvideo ghep                     xem file nào là video nào, file nào chưa ghép được
   qvideo chay [--chi <CSV|mã,mã>] [--lam-lai]
                                   xử lý; chạy lại thì làm tiếp phần còn thiếu
+  qvideo tach-lai                 đọc lại nguyên liệu từ mô tả đã lưu, không đụng video
   qvideo xem <mã> <từ>-<đến>      ảnh ghép của một đoạn, ví dụ 60-120
   qvideo cat <mã> <slug> <tên>=<giây> ...
                                   cắt ảnh cho trang món, ví dụ xong=436 b1=46
@@ -39,6 +40,8 @@ Thêm --cau-hinh <file> nếu qvideo.toml ở chỗ khác. Giây viết 436 hay 
 const VIDEO: [&str; 9] = [
     "mp4", "mov", "mkv", "webm", "avi", "m4v", "mts", "wmv", "mpg",
 ];
+/// Said when a description has no list of ingredients.
+const NO_LIST: &str = "mô tả không có danh sách nguyên liệu";
 /// Frames on one sheet.
 const SHEET: usize = 42;
 /// Fewer words a minute: the video is shown rather than told.
@@ -83,6 +86,7 @@ fn run(mut args: Vec<String>) -> Result<bool, String> {
         ["kiem"] => check(&Config::load(&file)?),
         ["ghep"] => show_matches(&Config::load(&file)?),
         ["chay"] => process(&Config::load(&file)?, only.as_deref(), again.is_some()),
+        ["tach-lai"] => read_again(&config_or_here(&file, path.is_some())?),
         ["xem", id, range] => look(&config_or_here(&file, path.is_some())?, id, range),
         ["cat", id, slug, ref cuts @ ..] if !cuts.is_empty() => {
             cut(&config_or_here(&file, path.is_some())?, id, slug, cuts)
@@ -547,7 +551,7 @@ fn one(
     }
     let list = ingredients::parse(&description);
     if !description.is_empty() && list.parts.is_empty() {
-        notes.push("mô tả không có danh sách nguyên liệu".into());
+        notes.push(NO_LIST.into());
     }
     let short = ingredients::render_text(&description);
     let table = ingredients::render_toml(lib, &list);
@@ -668,6 +672,58 @@ fn summary(c: &Config) -> Result<(), String> {
         ]);
     }
     media::write(&c.ket_qua.join("tong-ket.csv"), &out)
+}
+
+/// Reads the ingredients again from the descriptions kept with the results,
+/// after a change in how they are read.
+fn read_again(c: &Config) -> Result<bool, String> {
+    let libs = Library::load_all().map_err(|e| e.join("\n"))?;
+    let mut dirs: Vec<PathBuf> = std::fs::read_dir(&c.ket_qua)
+        .map_err(|e| format!("không đọc được {}: {e}", c.ket_qua.display()))?
+        .flatten()
+        .map(|e| e.path())
+        .filter(|d| d.join("goc").join("mo-ta-day-du.txt").is_file())
+        .collect();
+    dirs.sort();
+    let mut changed = 0;
+    for dir in &dirs {
+        let description = read(&dir.join("goc").join("mo-ta-day-du.txt"))?;
+        let list = ingredients::parse(&description);
+        let table = ingredients::render_toml(&libs[0], &list);
+        let old = read(&dir.join("nguyen-lieu.toml")).unwrap_or_default();
+        if old == table {
+            continue;
+        }
+        media::write(
+            &dir.join("mo-ta.txt"),
+            &ingredients::render_text(&description),
+        )?;
+        media::write(&dir.join("nguyen-lieu.toml"), &table)?;
+        let path = dir.join("thong-tin.json");
+        let mut before = 0;
+        if let Some(mut i) = read(&path)
+            .ok()
+            .and_then(|t| serde_json::from_str::<Info>(&t).ok())
+        {
+            before = i.items;
+            i.items = list.items().count();
+            i.with_grams = list.items().filter(|x| x.g.is_some()).count();
+            if i.items > 0 {
+                i.notes.retain(|n| n != NO_LIST);
+            }
+            let text = serde_json::to_string_pretty(&i).map_err(|e| e.to_string())?;
+            media::write(&path, &text)?;
+        }
+        changed += 1;
+        println!(
+            "{}: {before} → {} nguyên liệu",
+            file_name(dir),
+            list.items().count()
+        );
+    }
+    summary(c)?;
+    println!("Đọc lại {} mô tả, {changed} món có thay đổi.", dirs.len());
+    Ok(true)
 }
 
 /// The folder of a video that has been processed.
