@@ -15,3 +15,9 @@ vault-plain*.toml
 *.pepper
 vault-guard*.json
 *.qhv.*
+# Tools, videos and results of qvideo.
+/cong-cu/
+/video/
+/ket-qua/
+/qvideo.toml
+/ghep-tay.csv
