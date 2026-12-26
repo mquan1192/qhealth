@@ -1,6 +1,6 @@
 # qhealth status
 Updated: 2026-12-25 by Opus 5.6
-Phase: v0.1.9 runs at the owner's home since 2026-12-25. Next: 0.1.10 (304 recipes, photos in the `recipes/` folder of the archive).
+Phase: v0.1.10 runs at the owner's home since 2026-12-26. Next: 0.1.11 (667 recipes).
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -54,7 +54,7 @@ Phase: v0.1.9 runs at the owner's home since 2026-12-25. Next: 0.1.10 (304 recip
 | T-038 | Before the other 264 savoury dishes: 43 foods from USDA SR28, four official sources on food safety (CDC, NHS, USDA FSIS, FDA), the filter "Vịt, thịt khác", quarters and thirds of a spoon, and a site search that hundreds of recipes do not flood | T2 | Opus 5.6 | content/foods, content/sources, cook.rs, search.rs, lib.rs, recipes.rs, app.js | merged (PR 24); VERIFIED: fmt, clippy, tests, check, also with all 304 recipes loaded and stand-in photos |
 | T-039 | The other 264 savoury dishes of the channel with 3,062 photos; warnings on 42 of them; version 0.1.10. Six dishes held back for the owner: cured or fermented raw meat with nitrite of unknown strength, and one video without speech | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, review) | content/recipes, web/recipes | merged (PR 25); VERIFIED: fmt, clippy, workspace tests, `qhealth check`; all 304 pages, 3,187 photos and 304 pictures answer 200; Chromium at 390 and 1920 px on 5 dishes; every finished-dish photo and 160 of the 807 later step photos compared with their text. Not checked: Safari, Firefox, real phones |
 | T-040 | Correct 7 dishes against the full video descriptions (the reader had cut some lists short): chayote instead of kohlrabi in the vegetarian pho, missing cucumber pickle, sesame, green apple and quail eggs; salt of a dip | T1 | Opus 5.6 | content/recipes | merged (PR 28) |
-| T-041 | 363 cakes, sweet soups and drinks of the channel; 41 foods; 8 drawings; 96 dishes with a safety warning; filter by kind of cake; no sideways scroll on phones when a far chip is picked | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, code, review) | content/recipes, content/foods, recipe_list.rs, app.css, web/art, web/recipes | in PR |
+| T-041 | 363 cakes, sweet soups and drinks of the channel; 41 foods; 8 drawings; 96 dishes with a safety warning; filter by kind of cake; no sideways scroll on phones when a far chip is picked | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, code, review) | content/recipes, content/foods, recipe_list.rs, app.css, web/art, web/recipes | in PR 29; VERIFIED: fmt, clippy, workspace tests, `qhealth check`; all 667 pages, photos and pictures answer 200; every new finished-dish photo and 216 of the 3,478 step photos compared with their text; 5 dishes in Chromium at 390 and 1920 px. Not checked: Safari, Firefox, real phones |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

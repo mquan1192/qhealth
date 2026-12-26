@@ -9557,7 +9557,7 @@ uses = [
 body = [
   "Múc khoảng 1/3 bột vào chén sữa dầu, khuấy tan.",
   "Thêm vani, trộn đều.",
-  "Đổ trở lại âu, trộn nhẹ theo kiểu fold, vét kỹ đáy.",
+  "Đổ trở lại âu, trộn nhẹ, vét từ đáy lên.",
 ]
 done = "Bột đều màu, đáy âu không còn đọng dầu sữa."
 photos = [
@@ -11304,7 +11304,7 @@ title = "Hòa sữa chua vào bột"
 art = "tron-do"
 start = 420
 end = 465
-brief = "Múc khoảng 1/5 bột trứng trộn với tô sữa chua dầu, đổ lại vào tô lớn rồi fold 30–45 giây."
+brief = "Múc khoảng 1/5 bột trứng trộn với tô sữa chua dầu, đổ lại vào tô lớn rồi trộn nhẹ 30–45 giây."
 time = "2 phút"
 uses = [
   "Bột trứng",
@@ -11313,7 +11313,7 @@ uses = [
 body = [
   "Trộn phần nhỏ bột với sữa chua cho đều.",
   "Đổ hết vào tô bột lớn.",
-  "Fold từ đáy lên, vét quanh thành tô.",
+  "Vét từ đáy lên, trộn nhẹ, vét quanh thành tô.",
 ]
 done = "Hỗn hợp đồng màu, còn phồng nhẹ."
 why = "Làm đặc sữa chua trước thì dễ trộn, ít vỡ bọt khí."
@@ -11350,7 +11350,7 @@ title = "Lấy bánh ra"
 art = "de-rao"
 start = 590
 end = 615
-brief = "Vừa ra lò, rà dao quanh thành khuôn, lấy bánh ra đặt lên rack cho khỏi đọng hơi."
+brief = "Vừa ra lò, rà dao quanh thành khuôn, lấy bánh ra đặt lên giá lưới cho khỏi đọng hơi."
 time = "5 phút"
 uses = [
   "Bánh nóng",
@@ -11358,11 +11358,11 @@ uses = [
 body = [
   "Rà dao nhẹ quanh thành.",
   "Úp nhẹ cho bánh ra.",
-  "Để trên rack tới nguội, rồi bọc kín.",
+  "Để trên giá lưới tới nguội, rồi bọc kín.",
 ]
 done = "Bánh cầm nhẹ tay, mềm; mặt lúc mới ra hơi cứng rồi mềm lại."
 photos = [
-  { file = "b8", alt = "Bánh bông lan nho khô trên rack" },
+  { file = "b8", alt = "Bánh bông lan nho khô trên giá lưới" },
 ]
 
 [[recipe]]
@@ -13885,7 +13885,7 @@ title = "Trộn hai hỗn hợp"
 art = "tron-do"
 start = 345
 end = 435
-brief = "Trộn 1/3 lòng trắng vào tô lòng đỏ cho loãng, rồi đổ hết lại vào tô lòng trắng và trộn kiểu fold khoảng 1 phút."
+brief = "Trộn 1/3 lòng trắng vào tô lòng đỏ cho loãng, rồi đổ hết lại vào tô lòng trắng và trộn nhẹ, vét từ đáy lên khoảng 1 phút."
 time = "2–3 phút"
 uses = [
   "Lòng trắng đã đánh",
@@ -13988,7 +13988,7 @@ body = [
   "Đặt khuôn ở giữa lò, nướng 150 °C.",
   "Sau 40 phút xem màu bánh.",
   "Xiên tăm giữa bánh để thử.",
-  "Để nghỉ 3–5 phút, lấy bánh ra rack.",
+  "Để nghỉ 3–5 phút, lấy bánh ra giá lưới.",
 ]
 done = "Mặt vàng, căng phồng; tăm rút ra khô."
 tip = "Phô mai cheddar để nguội vẫn ngon; mozzarella nên ăn lúc còn nóng."
@@ -16345,12 +16345,12 @@ tools = [
 tips = [
   { title = "Lòng trắng", text = "Để lạnh hay nhiệt độ phòng đều được. 100 g là gần 3 lòng trắng." },
   { title = "Thay bột", text = "Có thể dùng bột mì số 11 hoặc bột mì số 8 thay bột mì đa dụng." },
-  { title = "Bảo quản", text = "Để bánh nguội hẳn trên rack rồi cất hũ kín để giữ độ giòn." },
+  { title = "Bảo quản", text = "Để bánh nguội hẳn trên giá lưới rồi cất hũ kín để giữ độ giòn." },
   { title = "Lỗi hay gặp", text = "Bánh lưỡi mèo để nguội trên khay sẽ đọng hơi và bị mềm." },
 ]
 summary = "Hai món tận dụng lòng trắng dư: bánh lưỡi mèo giòn rụm thơm bơ, và meringue tạo hình cây thông sấy khô giòn để đón Giáng Sinh."
 photo = "xong"
-photo_alt = "Bánh lưỡi mèo vàng giòn xếp trên rack"
+photo_alt = "Bánh lưỡi mèo vàng giòn xếp trên giá lưới"
 lighter = [
   { text = "Dùng 80 g đường bột thay vì 100 g, bánh bớt giòn một chút", food = "duong-bot", g = 20.0 },
 ]
@@ -16476,13 +16476,13 @@ body = [
   "Chấm ít bột ở 4 góc khay để dán giấy nướng.",
   "Bóp nhẹ tay, chừa khoảng cách vì bánh chảy bè.",
   "Nướng vị vani khoảng 14 phút, vị ca cao khoảng 12 phút.",
-  "Chuyển bánh ngay sang rack cho nguội.",
+  "Chuyển bánh ngay sang giá lưới cho nguội.",
 ]
 done = "Rìa bánh vàng, để nguội bẻ nghe giòn."
 tip = "Thích giòn rụm thì nướng rìa vàng đậm hơn; không để khét."
 photos = [
   { file = "b4", alt = "Khay bánh đang nướng trong lò" },
-  { file = "b4b", alt = "Bánh chín để trên rack" },
+  { file = "b4b", alt = "Bánh chín để trên giá lưới" },
 ]
 
 [[recipe.steps]]
@@ -28425,20 +28425,20 @@ title = "Úp khuôn và gỡ bánh"
 art = "de-rao"
 start = 662
 end = 700
-brief = "Ra lò thì úp ngược khuôn trên rack, đợi 15 phút rồi gỡ khi bánh còn ấm."
+brief = "Ra lò thì úp ngược khuôn trên giá lưới, đợi 15 phút rồi gỡ khi bánh còn ấm."
 time = "15 phút"
 uses = [
   "Bánh vừa nướng",
 ]
 body = [
-  "Úp ngược khuôn lên rack.",
+  "Úp ngược khuôn lên giá lưới.",
   "Sau 15 phút, lách dao nhựa quanh thành.",
   "Đẩy nhẹ đáy lấy bánh ra.",
 ]
 done = "Đáy bánh nhiều lỗ khí, bánh mềm."
 why = "Úp ngược giúp bánh ít co, rễ tre dài hơn."
 photos = [
-  { file = "b8", alt = "Khuôn bánh úp ngược trên rack" },
+  { file = "b8", alt = "Khuôn bánh úp ngược trên giá lưới" },
   { file = "b9", alt = "Bánh bò vàng xanh đã gỡ khỏi khuôn" },
 ]
 
@@ -29980,7 +29980,7 @@ uses = [
 body = [
   "Nước sôi mới đặt bánh vào.",
   "Xửng 28 cm xếp khoảng 4 bánh, chừa chỗ cho bánh nở.",
-  "Hấp đủ giờ, để nguội 5 phút rồi mới chuyển ra rack.",
+  "Hấp đủ giờ, để nguội 5 phút rồi mới chuyển ra giá lưới.",
 ]
 done = "Vỏ trắng, xốp, đàn hồi; nhân chín, nước thịt trong, không hồng."
 why = "Giấm giúp khử mùi bột khai và vỏ trắng hơn."
@@ -31083,19 +31083,19 @@ title = "Để nguội"
 art = "de-rao"
 start = 816
 end = 866
-brief = "Gỡ bánh ra rack, để nguội 3–4 giờ rồi ăn. Cất hộp kín sau khi nguội hẳn."
+brief = "Gỡ bánh ra giá lưới, để nguội 3–4 giờ rồi ăn. Cất hộp kín sau khi nguội hẳn."
 time = "3–4 giờ"
 uses = [
   "Bánh mới nướng",
 ]
 body = [
-  "Chuyển bánh ra rack cho đế không bị hầm hơi.",
+  "Chuyển bánh ra giá lưới cho đế không bị hầm hơi.",
   "Để nguội hẳn 3–4 giờ.",
   "Cất hộp kín, để qua đêm vỏ mềm ngon hơn.",
 ]
 done = "Vỏ mềm, cắt ra thấy các lớp tách rõ, đế không cháy."
 photos = [
-  { file = "b9", alt = "Bánh để nguội trên rack" },
+  { file = "b9", alt = "Bánh để nguội trên giá lưới" },
 ]
 
 [[recipe]]
@@ -33324,7 +33324,7 @@ body = [
   "Làm nóng lò trước.",
   "Phết lòng đỏ, chấm đầu ngón tay vào nước rồi chấm mè, đặt lên bánh.",
   "Xếp bánh ở tầng giữa, nướng 20–23 phút.",
-  "Lấy ra, đặt lên rack cho nguội khoảng 30 phút.",
+  "Lấy ra, đặt lên giá lưới cho nguội khoảng 30 phút.",
   "Muốn làm quà thì để nguội hẳn rồi mới cho vào hộp.",
 ]
 done = "Bánh nở phồng, không nứt, mặt vàng bóng, đế vàng."
@@ -37302,7 +37302,7 @@ uses = [
 body = [
   "Múc khoảng 1/3 bột vào tô cà phê.",
   "Trộn nhẹ cho đều.",
-  "Đổ ngược lại âu, trộn kiểu fold từ đáy lên.",
+  "Đổ ngược lại âu, trộn nhẹ, vét từ đáy lên.",
 ]
 done = "Bột màu nâu sữa đều, còn đặc."
 tip = "Trộn lâu bột bị loãng, bánh nở kém."
@@ -41517,7 +41517,7 @@ title = "Trộn bột vào meringue"
 art = "tron-do"
 start = 428
 end = 561
-brief = "Cho bột hạnh nhân vào meringue làm 3–4 lần, mỗi lần trộn kiểu fold (vét từ đáy lên) nhẹ và đều tay."
+brief = "Cho bột hạnh nhân vào meringue làm 3–4 lần, mỗi lần vét từ đáy lên, trộn nhẹ và đều tay."
 time = "10 phút"
 uses = [
   "Bột đã rây",
@@ -43086,7 +43086,7 @@ tips = [
 ]
 summary = "Bánh dẻo lạnh vỏ mochi hấp, bên trong là kem, thạch mâm xôi chua ngọt và bông lan mềm. Vỏ giữ dẻo trong tủ mát."
 photo = "xong"
-photo_alt = "Bánh tuyết thiên sứ cắt đôi thấy lớp kem, thạch mâm xôi và bông lan"
+photo_alt = "Khay bánh tuyết thiên sứ tròn đã nặn xong"
 warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
 warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
@@ -43230,7 +43230,7 @@ body = [
   "Thoa bơ đáy khuôn 22 x 30 cm, lót giấy.",
   "Đánh lòng trắng số 2/5, nổi bọt thì thêm đường 3–4 lần, đánh 4–5 phút.",
   "Trộn 1/4 lòng trắng vào lòng đỏ, rồi đổ ngược lại.",
-  "Trộn kiểu fold, nhẹ và nhanh.",
+  "Vét từ đáy lên, trộn nhẹ và nhanh.",
 ]
 done = "Lòng trắng bóng dẻo, nhấc que có chóp hơi cong; bột mịn, còn phồng."
 photos = [
@@ -45854,7 +45854,7 @@ body = [
   "Làm nóng lò trước, đặt khay ở rãnh giữa.",
   "Nướng tới khi vỏ đục hết, tai hơi vàng.",
   "Lấy ra xịt nước đều mặt bánh.",
-  "Để trên rack cho nguội hẳn.",
+  "Để trên giá lưới cho nguội hẳn.",
 ]
 done = "Vỏ chuyển màu đục, hơi vàng."
 tip = "Không có bình xịt thì nhúng nhanh bánh vào nước lạnh rồi để ráo."
@@ -46319,12 +46319,12 @@ uses = [
 body = [
   "Mở giấy nhôm và tăng lại 180 °C.",
   "Nướng tới khi mặt vàng.",
-  "Úp ngược khuôn lên rack.",
+  "Úp ngược khuôn lên giá lưới.",
   "Lách dao mỏng, đẩy nhẹ đáy lấy bánh.",
 ]
 done = "Mặt vàng cam, ruột mềm dẻo, đáy nhiều rễ tre."
 photos = [
-  { file = "b6", alt = "Úp ngược khuôn bánh trên rack" },
+  { file = "b6", alt = "Úp ngược khuôn bánh trên giá lưới" },
 ]
 
 [[recipe.steps]]
@@ -49114,12 +49114,12 @@ uses = [
 body = [
   "Cho khay vào rãnh giữa lò đã nóng.",
   "Nướng 20 phút.",
-  "Lấy bánh ra để trên rack cho nguội bớt.",
+  "Lấy bánh ra để trên giá lưới cho nguội bớt.",
 ]
 done = "Bánh vàng đều, thơm mùi bơ và hạt."
 photos = [
   { file = "b9", alt = "Bánh đang nướng trong lò" },
-  { file = "b9b", alt = "Bánh chín vàng trên rack" },
+  { file = "b9b", alt = "Bánh chín vàng trên giá lưới" },
 ]
 
 [[recipe]]
@@ -56198,7 +56198,7 @@ body = [
   "Nhúng đũa thấy sủi bọt là dầu đã nóng.",
   "Thả bánh, đợi nở một chút rồi mới trở, nhẹ tay vì bánh còn mềm.",
   "Trở liên tục cho vàng đều.",
-  "Gắp lên giấy hay rack cho ráo dầu.",
+  "Gắp lên giấy hay giá lưới cho ráo dầu.",
 ]
 done = "Bánh phồng to, vàng đều, ruột chín."
 photos = [
@@ -60847,7 +60847,7 @@ title = "Trộn hai hỗn hợp"
 art = "khuay-bot"
 start = 295
 end = 380
-brief = "Múc 1/3 lòng trắng vào tô lòng đỏ khuấy cho loãng. Đổ ngược vào tô lòng trắng, trộn kiểu fold 1–1½ phút, vét cả đáy và thành tô."
+brief = "Múc 1/3 lòng trắng vào tô lòng đỏ khuấy cho loãng. Đổ ngược vào tô lòng trắng, trộn nhẹ, vét từ đáy lên 1–1½ phút, vét cả đáy và thành tô."
 time = "2–3 phút"
 uses = [
   "Tô lòng đỏ",
@@ -61809,7 +61809,7 @@ uses = [
 ]
 body = [
   "Lách nhẹ quanh bánh rồi lấy ra.",
-  "Để trên rack cho bánh săn.",
+  "Để trên giá lưới cho bánh săn.",
   "Ăn nóng, phần bột tràn để nguội sẽ hơi cứng.",
 ]
 done = "Bánh mềm, xé ra nhiều rễ tre, dai."
@@ -63286,7 +63286,7 @@ tips = [
 ]
 summary = "Vỏ bánh nhiều lớp giòn từ bột nước bọc bột dầu, nhân bột nếp chín dẻo thơm có mứt bí, dừa sấy và mè rang."
 photo = "xong"
-photo_alt = "Bánh bà xã vàng bóng rắc mè trên rack"
+photo_alt = "Bánh bà xã vàng bóng rắc mè trên giá lưới"
 lighter = [
   { text = "Dùng 75 g đường bột thay vì 100 g", food = "duong-bot", g = 25.0 },
   { text = "Dùng 30 g đường trong vỏ thay vì 45 g", food = "duong-kinh", g = 15.0 },
@@ -63542,19 +63542,19 @@ title = "Để nguội cho giòn"
 art = "de-rao"
 start = 744
 end = 780
-brief = "Chuyển bánh lên rack, để nguội hẳn khoảng 2 tiếng cho vỏ giòn."
+brief = "Chuyển bánh lên giá lưới, để nguội hẳn khoảng 2 tiếng cho vỏ giòn."
 time = "2 giờ"
 uses = [
   "Bánh mới nướng",
 ]
 body = [
-  "Đặt bánh lên rack cho thoáng.",
+  "Đặt bánh lên giá lưới cho thoáng.",
   "Đợi nguội hẳn mới ăn hoặc cất.",
 ]
 done = "Vỏ se lại, giòn; nhân dẻo."
 why = "Bánh mới ra lò còn mềm, nguội mới giòn."
 photos = [
-  { file = "b9", alt = "Bánh để nguội trên rack" },
+  { file = "b9", alt = "Bánh để nguội trên giá lưới" },
 ]
 
 [[recipe]]
@@ -65144,19 +65144,19 @@ title = "Để nguội và cất"
 art = "de-rao"
 start = 420
 end = 450
-brief = "Để bánh trên khay 5 phút rồi chuyển sang rack. Nguội hẳn mới cho vào hộp kín."
+brief = "Để bánh trên khay 5 phút rồi chuyển sang giá lưới. Nguội hẳn mới cho vào hộp kín."
 time = "30 phút"
 uses = [
   "Bánh mới nướng",
 ]
 body = [
   "Bánh mới ra lò còn mềm, đừng nhấc ngay kẻo bể.",
-  "Sau 5 phút chuyển ra rack.",
+  "Sau 5 phút chuyển ra giá lưới.",
   "Để nguội hoàn toàn rồi đậy kín.",
 ]
 done = "Bánh cứng lại, giòn tan."
 photos = [
-  { file = "b7", alt = "Bánh để nguội trên rack" },
+  { file = "b7", alt = "Bánh để nguội trên giá lưới" },
 ]
 
 [[recipe]]
@@ -69579,7 +69579,7 @@ body = [
   "Múc bột đều 12 khuôn.",
   "Đặt khuôn ở rãnh giữa lò.",
   "Sau 25 phút thì canh, xiên thử.",
-  "Lấy bánh khỏi khuôn, để nguội trên rack.",
+  "Lấy bánh khỏi khuôn, để nguội trên giá lưới.",
 ]
 done = "Bánh nở phồng, xiên que tre rút ra khô."
 why = "Lấy ra khỏi khuôn ngay thì đáy bánh không bị ẩm."
@@ -72019,7 +72019,7 @@ title = "Phết nước ngâm"
 art = "ruoi-sot"
 start = 440
 end = 510
-brief = "Đợi 1–2 phút, gỡ bánh ra rack, phết nước ngâm còn lại khắp bánh khi còn nóng rồi để nguội bớt."
+brief = "Đợi 1–2 phút, gỡ bánh ra giá lưới, phết nước ngâm còn lại khắp bánh khi còn nóng rồi để nguội bớt."
 time = "30 phút"
 uses = [
   "Bánh nóng",
@@ -76305,7 +76305,7 @@ tools = [
   "Phới dẹt",
   "Màng bọc",
   "Lò nướng",
-  "Khay và rack",
+  "Khay và giá lưới",
 ]
 tips = [
   { title = "Chọn đường", text = "Đường nâu loại ẩm cho bánh đậm vị, dẻo và mặt bóng. Đừng bớt đường nhiều vì kết cấu sẽ khác." },
@@ -76573,7 +76573,7 @@ title = "Trang trí và để nguội"
 art = "trang-tri"
 start = 1050
 end = 1115
-brief = "Vừa ra lò thì chỉnh tròn, gắn sô cô la. Để nguội hẳn trên khay rồi mới chuyển ra rack."
+brief = "Vừa ra lò thì chỉnh tròn, gắn sô cô la. Để nguội hẳn trên khay rồi mới chuyển ra giá lưới."
 time = "1–2 tiếng"
 uses = [
   "Bánh vừa nướng",
@@ -79986,7 +79986,7 @@ body = [
   "Cho khay vào rãnh giữa.",
   "Canh đến khi vỏ nứt, vàng.",
   "Lấy ra, chờ 5 phút cho vỏ giòn.",
-  "Gỡ khỏi khuôn, để trên rack cho khỏi đọng hơi.",
+  "Gỡ khỏi khuôn, để trên giá lưới cho khỏi đọng hơi.",
 ]
 done = "Mặt bánh vàng nứt đẹp, nguội 5 phút thì giòn rụm."
 tip = "Lò có quạt thì nướng 160 °C. Đừng nướng quá lâu làm ruột khô."
@@ -80409,7 +80409,7 @@ title = "Trộn bột, vào khuôn"
 art = "tron-do"
 start = 400
 end = 477
-brief = "Khuấy 1/3 lòng trắng vào lòng đỏ, đổ lại vào lòng trắng, fold tối đa 1,5 phút. Đổ khuôn, dàn phẳng, đập khuôn 3–4 lần."
+brief = "Khuấy 1/3 lòng trắng vào lòng đỏ, đổ lại vào lòng trắng, trộn nhẹ tối đa 1,5 phút. Đổ khuôn, dàn phẳng, đập khuôn 3–4 lần."
 time = "4 phút"
 uses = [
   "Lòng trắng",
@@ -80423,7 +80423,7 @@ body = [
 ]
 done = "Bột đồng màu, mặt khuôn phẳng, ít bọt lớn."
 photos = [
-  { file = "b4", alt = "Fold lòng trắng vào bột" },
+  { file = "b4", alt = "Trộn nhẹ lòng trắng vào bột" },
 ]
 
 [[recipe.steps]]
@@ -81856,7 +81856,7 @@ title = "Trộn bột"
 art = "tron-do"
 start = 268
 end = 390
-brief = "Bật lò 180 °C. Trộn 100 g bột mì, 20 g bột bắp, muối nở, vani vào sô cô la, rồi fold trứng vào khoảng 1,5 phút."
+brief = "Bật lò 180 °C. Trộn 100 g bột mì, 20 g bột bắp, muối nở, vani vào sô cô la, rồi trộn nhẹ trứng vào khoảng 1,5 phút."
 time = "5 phút"
 heat = "Lò 180 °C"
 uses = [
@@ -85717,7 +85717,7 @@ title = "Nướng cốt bánh"
 art = "lo-nuong"
 start = 280
 end = 344
-brief = "Lót giấy khuôn 30×40 cm, đổ bột, trải đều, gõ 3–4 lần. Nướng ngay rãnh giữa 170 °C khoảng 25 phút, rồi lấy ra rack cho nguội."
+brief = "Lót giấy khuôn 30×40 cm, đổ bột, trải đều, gõ 3–4 lần. Nướng ngay rãnh giữa 170 °C khoảng 25 phút, rồi lấy ra giá lưới cho nguội."
 time = "25 phút"
 heat = "Lò 170 °C"
 uses = [
@@ -85727,7 +85727,7 @@ body = [
   "Làm nóng lò trước, hai lửa, không quạt.",
   "Đổ bột là nướng liền.",
   "Khuôn to hơn thì chín nhanh hơn, khuôn nhỏ thì lâu hơn.",
-  "Chín thì lấy ra rack để nguội.",
+  "Chín thì lấy ra giá lưới để nguội.",
 ]
 done = "Mặt bánh vàng nhạt, ấn nhẹ đàn hồi, xiên que khô."
 photos = [
@@ -89128,7 +89128,7 @@ tips = [
 ]
 summary = "Bánh mì sữa mềm xốp tạo hình con sâu ngộ nghĩnh, một nửa nhân xúc xích, một nửa nhân kem hạt phỉ sô cô la."
 photo = "xong"
-photo_alt = "Những chiếc bánh mì hình con sâu vàng óng có mắt nâu"
+photo_alt = "Bánh mì con sâu bẻ đôi thấy nhân sô cô la hạt phỉ"
 lighter = [
   { text = "Dùng 50 g đường thay vì 65 g", food = "duong-kinh", g = 15.0 },
   { text = "Dùng 60 g bơ thay vì 80 g", food = "bo", g = 20.0 },
@@ -89918,7 +89918,7 @@ tips = [
 ]
 summary = "Bánh chuối mềm xốp trộn nhanh, bản có trứng thêm socola hạt, bản chay thơm quế, để qua ngày vẫn mềm."
 photo = "xong"
-photo_alt = "Bánh chuối cắt vuông rắc đường bột trên rack"
+photo_alt = "Bánh chuối cắt vuông rắc đường bột trên giá lưới"
 lighter = [
   { text = "Bánh có trứng dùng 60 g đường bột thay vì 75 g", food = "duong-bot", g = 15.0 },
   { text = "Bánh chay dùng 90 g đường bột thay vì 120 g", food = "duong-bot", g = 30.0 },
@@ -90066,13 +90066,13 @@ title = "Để nguội, rắc đường"
 art = "trang-tri"
 start = 373
 end = 410
-brief = "Lấy bánh ra rack, đợi 5 phút rồi cắt 12 miếng. Rắc 15 g đường bột khi dọn."
+brief = "Lấy bánh ra giá lưới, đợi 5 phút rồi cắt 12 miếng. Rắc 15 g đường bột khi dọn."
 time = "10 phút"
 uses = [
   "Đường bột rắc mặt",
 ]
 body = [
-  "Đặt lên rack cho đáy không đọng hơi.",
+  "Đặt lên giá lưới cho đáy không đọng hơi.",
   "Cắt miếng sau 5 phút.",
   "Rắc đường bột qua rây.",
 ]
@@ -90109,7 +90109,7 @@ title = "Nướng bánh chay"
 art = "lo-nuong"
 start = 547
 end = 605
-brief = "Đổ vào khuôn, khỏa nhẹ. Nướng rãnh giữa 180 °C 35–40 phút. Lấy ra rack, đợi 10 phút mới cắt."
+brief = "Đổ vào khuôn, khỏa nhẹ. Nướng rãnh giữa 180 °C 35–40 phút. Lấy ra giá lưới, đợi 10 phút mới cắt."
 time = "45–50 phút"
 heat = "Lò 180 °C"
 uses = [
@@ -90118,13 +90118,13 @@ uses = [
 body = [
   "Nướng hai lửa, không quạt.",
   "Thử que từ phút 35.",
-  "Nới thành, lấy bánh ra rack ngay để đáy khỏi ẩm.",
+  "Nới thành, lấy bánh ra giá lưới ngay để đáy khỏi ẩm.",
   "Nguội khoảng 10 phút thì cắt lát.",
 ]
 done = "Mặt vàng đẹp, sờ mềm, que rút ra khô."
 photos = [
   { file = "b7", alt = "Đưa khuôn bánh chay vào lò" },
-  { file = "b7b", alt = "Ổ bánh chuối chay chín vàng trên rack" },
+  { file = "b7b", alt = "Ổ bánh chuối chay chín vàng trên giá lưới" },
 ]
 
 [[recipe]]
@@ -90355,19 +90355,19 @@ title = "Để nguội, dọn"
 art = "bay-dia"
 start = 422
 end = 475
-brief = "Chờ 10–15 phút rồi lấy bánh khỏi khuôn, để trên rack khoảng 20 phút, bào thêm vỏ chanh nếu thích."
+brief = "Chờ 10–15 phút rồi lấy bánh khỏi khuôn, để trên giá lưới khoảng 20 phút, bào thêm vỏ chanh nếu thích."
 time = "30 phút"
 uses = [
   "Bánh đã nướng",
 ]
 body = [
   "Để bánh trong khuôn 10–15 phút.",
-  "Lấy ra, đặt lên rack.",
+  "Lấy ra, đặt lên giá lưới.",
   "Nguội bớt thì cắt; rắc thêm vỏ chanh.",
 ]
 done = "Bánh còn ấm, cắt ra ruột xốp mềm."
 photos = [
-  { file = "b8", alt = "Bánh trên rack để nguội" },
+  { file = "b8", alt = "Bánh trên giá lưới để nguội" },
 ]
 
 [[recipe]]
@@ -97137,7 +97137,7 @@ tips = [
 ]
 summary = "Bánh sương sáo đen bọc nhân đậu xanh sên dừa. Thạch dai, giòn nhẹ, khô ráo, không chảy nước."
 photo = "xong"
-photo_alt = "Những chiếc bánh thiên thảo đen bóng trên lá chuối"
+photo_alt = "Khay bánh thiên thảo sương sáo đen trong khuôn nhỏ"
 warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
 warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
@@ -99850,7 +99850,7 @@ body = [
 done = "Mặt vàng nâu giòn, thơm bơ."
 tip = "Thích bánh mềm ẩm thì nướng vừa vàng."
 photos = [
-  { file = "b8", alt = "Bánh vàng trên rack" },
+  { file = "b8", alt = "Bánh vàng trên giá lưới" },
 ]
 
 [[recipe]]
@@ -101015,7 +101015,7 @@ tips = [
 ]
 summary = "Pretzel mềm kiểu tiệm, vỏ nâu vàng giòn xốp, ruột ẩm mềm, phủ hạnh nhân đường thơm bùi."
 photo = "xong"
-photo_alt = "Tay cầm bánh pretzel vàng phủ hạnh nhân trên rack"
+photo_alt = "Tay cầm bánh pretzel vàng phủ hạnh nhân trên giá lưới"
 warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
 warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
 lighter = [
@@ -101233,7 +101233,7 @@ body = [
   "Chỉ cho bánh vào khi lò đã đủ nóng.",
   "Đặt vỉ ở giữa lò.",
   "Sau 6 phút canh kỹ vì bánh vàng rất nhanh.",
-  "Lấy ra rack, nướng tiếp mẻ sau. Ăn ngon nhất khi vừa ra lò.",
+  "Lấy ra giá lưới, nướng tiếp mẻ sau. Ăn ngon nhất khi vừa ra lò.",
 ]
 done = "Vỏ nâu vàng đậm, giòn xốp; ruột chín, mềm ẩm."
 photos = [
@@ -103491,7 +103491,7 @@ tips = [
 ]
 summary = "Vỏ bánh nguyên cám có bột chín nên mềm xốp cả khi nguội, không cần nghỉ bột; nhân ức gà xé, rau củ và phô mai kéo sợi."
 photo = "xong"
-photo_alt = "Bánh bao nguyên cám chín trên rack"
+photo_alt = "Bánh bao nguyên cám chín trên giá lưới"
 lighter = [
   { text = "Dùng 45 g đường bột thay vì 60 g", food = "duong-bot", g = 15.0 },
   { text = "Dùng 200 g phô mai thay vì 250 g", food = "pho-mai", g = 50.0 },
