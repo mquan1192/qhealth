@@ -629,3 +629,2879 @@ why = "Vừa xào xong miến hơi dính là bình thường, để nghỉ sẽ 
 photos = [
   { file = "b9", alt = "Miến xào đã tơi sợi" },
 ]
+
+[[recipe]]
+slug = "mi-xao-ga-30-phut"
+name = "Mì xào gà 30 phút"
+name_en = "Thirty minute chicken stir-fried noodles"
+aliases = ["mì xào gà", "mì xào thịt gà"]
+group = "stir_fry"
+tags = ["Mì", "Gà", "Xào", "Cơm nhà"]
+servings = 4
+work = 40
+wait = 15
+tools = [
+  "Chảo lớn",
+  "Nồi",
+  "Rổ",
+  "Đũa dài",
+]
+tips = [
+  { title = "Chọn thịt", text = "Đùi gà mềm và béo, ức gà ít béo hơn. Thay bằng thịt heo cũng được." },
+  { title = "Cắt gà", text = "Cắt theo thớ, miếng hơi to để gà giữ ẩm." },
+  { title = "Hắc xì dầu", text = "Không có thì dùng nước tương, thêm chút muối." },
+  { title = "Lỗi hay gặp", text = "Trụng mì xong không tơi ngay thì sợi vón cục." },
+]
+summary = "Mì sợi khô luộc vừa tới, trộn sốt rồi xào lửa lớn với gà áo bột và rau giòn. Sợi dai, thơm mùi cháy cạnh."
+photo = "xong"
+photo_alt = "Đũa gắp mì xào gà với cà rốt, bắp cải và ớt"
+lighter = [
+  { text = "Dùng 2 muỗng canh dầu chiên gà thay vì 4", food = "dau-an", g = 26.0 },
+  { text = "Bỏ 1 g muối nêm rau", food = "muoi-an", g = 1.0 },
+]
+notes = [
+  "Kênh không ghi số người ăn. QHealth chia 4 phần cho 340 g mì khô và 400 g gà.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "1v1QRXp2cdU"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Gà ướp"
+items = [
+  { name = "Thịt đùi gà lọc xương", food = "dui-ga", g = 400.0 },
+  { name = "Muối", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột hành", qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Bột tỏi", qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Rượu nấu ăn", food = "ruou-sake", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Tinh bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Tỏi băm", food = "toi", g = 9.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Mì và sốt"
+items = [
+  { name = "Mì sợi khô", food = "mi-trung-kho", g = 340.0, qty = 1.0, unit = "{0} gói" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Hắc xì dầu", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Đường", food = "duong-kinh", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy thích)", qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Rau xào"
+items = [
+  { name = "Cà rốt", food = "ca-rot", g = 50.0 },
+  { name = "Bắp cải non", food = "cai-bap", g = 50.0 },
+  { name = "Hành tây", food = "hanh-tay", g = 50.0 },
+  { name = "Hành lá", food = "hanh-la", g = 20.0, qty = 2.0, unit = "{0} nhánh", assumed = true },
+  { name = "Ớt sừng", food = "ot-tuoi", g = 30.0, qty = 2.0, unit = "{0} trái", assumed = true },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Tỏi băm", food = "toi", g = 5.0, qty = 0.5, unit = "{0} muỗng canh", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu rắc", qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.steps]]
+title = "Ướp gà"
+art = "uop"
+start = 30
+end = 120
+brief = "Cắt 400 g gà theo thớ, miếng hơi to. Ướp muối, đường, bột nêm, tiêu, bột hành, bột tỏi và rượu, bóp đều, để 15 phút."
+time = "15 phút"
+uses = [
+  "Thịt gà",
+  "gia vị ướp",
+]
+body = [
+  "Gà không cần rửa, cắt theo thớ.",
+  "Cho toàn bộ gia vị ướp vào.",
+  "Bóp cho thấm đều rồi để yên.",
+]
+done = "Gà thấm, gia vị bám đều."
+tip = "Không có bột hành, bột tỏi thì băm 1 tép tỏi và 1 củ hành tím."
+photos = [
+  { file = "b1", alt = "Gà và gia vị trong tô" },
+]
+
+[[recipe.steps]]
+title = "Cắt rau, pha sốt"
+art = "cat-rau"
+start = 120
+end = 270
+brief = "Cắt cà rốt lát dài, hành tây múi cau, bắp cải miếng nhỏ, ớt lát, hành lá khúc xéo. Khuấy nước tương, hắc xì dầu, đường, bột ngọt cho tan."
+time = "10 phút"
+uses = [
+  "Rau củ",
+  "gia vị sốt",
+]
+body = [
+  "Cắt rau đều tay để chín cùng lúc.",
+  "Tách rời các lớp hành tây.",
+  "Khuấy sốt trong chén nhỏ, để sẵn.",
+]
+done = "Rau cắt xong, sốt tan hết đường."
+tip = "Nước tương mặn hơn loại ngọt thì dùng 2 muỗng cà phê đường."
+photos = [
+  { file = "b2", alt = "Cắt hành tây thành múi" },
+]
+
+[[recipe.steps]]
+title = "Áo bột và chiên gà"
+art = "chien-thit"
+start = 270
+end = 390
+brief = "Trộn gà với 1 muỗng canh tinh bột. Phi 1 muỗng canh tỏi trong 4 muỗng canh dầu, cho gà vào đảo lửa lớn 2–3 phút tới chín, vớt ra, chừa dầu lại."
+time = "2–3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Gà ướp",
+  "tinh bột",
+  "dầu",
+  "tỏi",
+]
+body = [
+  "Phi tỏi vừa thơm, chưa vàng.",
+  "Cho gà vào, dùng đũa đảo rời từng miếng.",
+  "Đảo tới khi ngoài vàng nhạt, hơi sém.",
+  "Tách miếng to nhất, bên trong chín hẳn mới lấy ra.",
+]
+done = "Gà vàng nhạt, khô mặt, thịt trong không còn hồng."
+why = "Lớp bột giữ nước trong thịt, gà không ra nước."
+photos = [
+  { file = "b3", alt = "Gà vàng trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Trụng cà rốt, luộc mì"
+art = "noi-soi"
+start = 405
+end = 543
+brief = "Trụng cà rốt khoảng 1 phút, vớt ra. Cho 340 g mì vào nước sôi, tơi ngay, giữ sôi 2 phút rồi hạ lửa, luộc thêm 3–4 phút. Đổ rổ, xả lạnh, để ráo."
+time = "6–7 phút"
+heat = "Lửa lớn rồi vừa"
+uses = [
+  "Cà rốt",
+  "mì khô",
+]
+body = [
+  "Cà rốt nổi lên là vớt.",
+  "Thả mì, dùng đũa tơi ngay cho khỏi vón.",
+  "Sau 2 phút hạ lửa cho sôi nhẹ.",
+  "Ăn thử, mì chín mà còn hơi cứng lõi là được.",
+  "Xả nước lạnh, xóc cho ráo.",
+]
+done = "Sợi mì dai, rời, không nhão."
+tip = "Xem thêm thời gian trên bao bì. Thích mềm thì luộc thêm 4 phút."
+photos = [
+  { file = "b4", alt = "Mì đang luộc trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Trộn mì với sốt"
+art = "tron-do"
+start = 543
+end = 575
+brief = "Cho mì ráo vào chảo còn dầu chiên gà, rưới sốt, trộn cho thấm đều rồi đổ mì lại ra rổ."
+time = "2 phút"
+uses = [
+  "Mì",
+  "sốt",
+  "dầu trong chảo",
+]
+body = [
+  "Trộn khi bếp chưa bật.",
+  "Dùng đũa hoặc đeo bao tay cho nhanh.",
+  "Để mì sang rổ, lấy lại chảo.",
+]
+done = "Sợi mì nhuộm nâu đều."
+photos = [
+  { file = "b5", alt = "Mì đã trộn sốt trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Xào rau"
+art = "xao-rau"
+start = 575
+end = 635
+brief = "Phi ½ muỗng canh tỏi với 1 muỗng canh dầu, xào cà rốt 15–20 giây, nêm muối, đảo thêm 15–20 giây, cho rau còn lại đảo 15–20 giây rồi trút ra."
+time = "1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu",
+  "tỏi",
+  "rau",
+  "muối",
+]
+body = [
+  "Phi tỏi cho thơm.",
+  "Cà rốt vào trước, nêm 1/5 muỗng cà phê muối.",
+  "Cho bắp cải, hành tây, ớt, hành lá.",
+  "Đảo nhanh rồi lấy ra ngay.",
+]
+done = "Rau tươi màu, còn giòn."
+photos = [
+  { file = "b6", alt = "Rau củ đang xào trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Xào mì, trộn gà và rau"
+art = "xao-mien"
+start = 635
+end = 705
+brief = "Cho mì vào chảo lửa lớn, tơi ra, để yên chút cho đáy hơi sém, xào 1–1,5 phút. Cho gà và rau vào, trộn đều, rắc tiêu rồi tắt bếp."
+time = "2–3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Mì",
+  "gà",
+  "rau",
+  "tiêu",
+]
+body = [
+  "Giữ lửa lớn suốt.",
+  "Tơi mì rồi nghỉ một chút cho sém đáy.",
+  "Cho gà, rau vào, đảo bằng đũa dài.",
+  "Rắc 1 muỗng cà phê tiêu, đảo lần nữa.",
+]
+done = "Mì thơm mùi sém nhẹ, gà rau phân bố đều."
+tip = "Mì mới xong hơi ướt, chừng 5 phút sẽ săn lại."
+photos = [
+  { file = "b7", alt = "Mì xào lửa lớn trong chảo" },
+  { file = "b7b", alt = "Trộn gà và rau vào mì" },
+]
+
+[[recipe]]
+slug = "bun-gao-tron-rau-cai-chay"
+name = "Bún gạo xào chay trộn không nát"
+name_en = "Vegetarian tossed rice vermicelli"
+aliases = ["bún gạo xào chay", "bún gạo xào", "bún xào chay"]
+group = "stir_fry"
+tags = ["Chay", "Bún", "Rau", "Cơm nhà"]
+servings = 4
+work = 35
+wait = 15
+tools = [
+  "Chảo lớn",
+  "Nồi",
+  "Bao tay",
+]
+tips = [
+  { title = "Chay thuần", text = "Chọn loại mì không có trứng." },
+  { title = "Không ăn chay", text = "Dùng khoảng 60 g hành tím thay boa rô sẽ thơm hơn." },
+  { title = "Bảo quản", text = "Cất tủ lạnh qua đêm, cải và cà rốt vẫn giữ màu." },
+  { title = "Ăn kèm", text = "Hợp với đậu hũ chiên, chả giò chay hay hoành thánh chay." },
+  { title = "Lỗi hay gặp", text = "Ngâm bún lâu trong nước sôi hay đổ cả nước xào rau vào thì bún bị nát." },
+]
+summary = "Rau xào nhanh lửa lớn rồi trộn với bún gạo, mì và boa rô phi, chan nước tương chua ngọt. Bún không nát, cải vẫn xanh."
+photo = "xong"
+photo_alt = "Dĩa bún gạo trộn cà rốt, giá và cải ngọt"
+lighter = [
+  { text = "Dùng ½ muỗng cà phê muối xào rau thay vì 1", food = "muoi-an", g = 3.0 },
+  { text = "Dùng 3 muỗng canh nước tương pha nước chấm thay vì 4", food = "nuoc-tuong", g = 15.0 },
+]
+notes = [
+  "Kênh không ghi số phần. QHealth chia 4 phần.",
+  "Gam mì là mì đã luộc, QHealth ước lượng từ 100 g mì khô. Hạt nêm, đậu phộng ước lượng theo cách đong nếu kênh không cân.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "3YPY-1k2WrE"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Boa rô phi"
+items = [
+  { name = "Dầu ăn", food = "dau-an", g = 44.0, qty = 50.0, unit = "{0} ml" },
+  { name = "Trắng boa rô", food = "boa-ro", g = 50.0 },
+]
+
+[[recipe.parts]]
+title = "Bún và rau"
+items = [
+  { name = "Bún gạo khô", food = "bun-kho", g = 200.0 },
+  { name = "Mì (đã luộc)", food = "mi-trung", g = 250.0, qty = 2.0, unit = "{0} vắt khô", assumed = true },
+  { name = "Cà rốt", food = "ca-rot", g = 100.0 },
+  { name = "Cải ngọt", food = "cai-thia", g = 200.0 },
+  { name = "Giá", food = "gia-do", g = 150.0 },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Trắng boa rô", food = "boa-ro", g = 10.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Muối", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Hạt nêm nấm", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê", meatless = true },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Nước", qty = 50.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Nước tương chua ngọt"
+items = [
+  { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.5, unit = "{0} muỗng canh" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 60.0, qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Hạt nêm nấm", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê", meatless = true },
+  { name = "Giấm", food = "giam", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước", qty = 300.0, unit = "{0} ml" },
+]
+
+[[recipe.parts]]
+title = "Ăn kèm"
+items = [
+  { name = "Đậu phộng rang", food = "lac", g = 40.0, assumed = true },
+  { name = "Ớt xay", food = "ot-tuoi", g = 15.0, assumed = true },
+]
+
+[[recipe.steps]]
+title = "Sơ chế rau"
+art = "rua-rau"
+start = 30
+end = 80
+brief = "Cắt khúc 100 g cà rốt. Rửa 150 g giá và 200 g cải ngọt, cắt riêng cọng và lá. Cắt nhỏ 60 g phần trắng boa rô."
+time = "10 phút"
+uses = [
+  "Cà rốt",
+  "giá",
+  "cải ngọt",
+  "boa rô",
+]
+body = [
+  "Gọt cà rốt, cắt sợi vừa.",
+  "Tách bẹ cải, rửa sạch đất trong kẽ.",
+  "Cắt riêng cọng cải và lá cải.",
+  "Để rau thật ráo.",
+]
+done = "Rau sạch, ráo, cọng và lá để riêng."
+photos = [
+  { file = "b1", alt = "Bó cải ngọt" },
+]
+
+[[recipe.steps]]
+title = "Phi boa rô"
+art = "phi-thom"
+start = 80
+end = 116
+brief = "Đun 50 ml dầu, cho 50 g boa rô, chiên lửa vừa đến vàng nhạt, thơm thì nhấc xuống liền."
+time = "5 phút"
+heat = "Lửa vừa"
+uses = [
+  "50 ml dầu",
+  "50 g boa rô",
+]
+body = [
+  "Cho dầu và boa rô vào nồi nhỏ.",
+  "Thỉnh thoảng đảo cho vàng đều.",
+  "Vừa vàng là nhấc khỏi bếp.",
+]
+done = "Boa rô vàng nhạt, thơm."
+tip = "Để lâu boa rô cháy, có vị đắng."
+photos = [
+  { file = "b2", alt = "Boa rô phi trong dầu" },
+]
+
+[[recipe.steps]]
+title = "Luộc mì"
+art = "noi-soi"
+start = 160
+end = 205
+brief = "Luộc 100 g mì trong nước sôi khoảng 5 phút đến vừa mềm còn dai. Đổ ra xóc ráo, không xả nước, trộn 1 muỗng canh boa rô phi."
+time = "7 phút"
+heat = "Lửa vừa"
+uses = [
+  "Mì",
+  "1 muỗng canh boa rô phi",
+]
+body = [
+  "Thả mì vào nước sôi.",
+  "Nếm thử một sợi sau khi gần đủ giờ.",
+  "Đổ ra rổ, xóc cho ráo.",
+  "Trộn boa rô phi cho khỏi dính.",
+]
+done = "Sợi mì mềm, dai, bóng dầu, không dính chùm."
+photos = [
+  { file = "b3", alt = "Luộc mì trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Ngâm và trụng bún gạo"
+art = "ngam-nuoc"
+start = 205
+end = 290
+brief = "Ngâm 200 g bún gạo nước thường 10–15 phút cho mềm, để ráo. Cho vào nước thật sôi, tắt bếp, đảo khoảng 50 giây, đổ ra, trộn hết boa rô phi còn lại."
+time = "20 phút"
+uses = [
+  "Bún gạo",
+  "nước sôi",
+  "boa rô phi",
+]
+body = [
+  "Ngâm đến khi bún mềm và tơi.",
+  "Đun nồi nước thật sôi, cho bún vào và nhấc xuống.",
+  "Đảo đều, nếm thử rồi đổ ra ngay.",
+  "Xóc ráo, trộn boa rô phi từ từ.",
+]
+done = "Sợi bún mềm, còn dai, tơi, không nát."
+photos = [
+  { file = "b4", alt = "Ngâm bún gạo" },
+  { file = "b4b", alt = "Bún trộn boa rô phi" },
+]
+
+[[recipe.steps]]
+title = "Xào rau lửa lớn"
+art = "xao-rau"
+start = 293
+end = 385
+brief = "Phi 1 muỗng canh boa rô với 1 muỗng canh dầu. Xào cà rốt, 1 muỗng cà phê muối 1 phút, thêm cọng cải và 50 ml nước 30 giây, lá cải 20 giây, giá 15 giây."
+time = "3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu",
+  "boa rô",
+  "cà rốt",
+  "muối",
+  "cải",
+  "nước",
+  "giá",
+]
+body = [
+  "Phi boa rô cho thơm.",
+  "Cho rau cứng trước, rau mềm sau.",
+  "Đảo nhanh tay, liên tục.",
+  "Cho giá vào đảo sơ rồi nhấc xuống ngay.",
+]
+done = "Cải xanh mướt, cà rốt tươi màu, giá còn giòn."
+photos = [
+  { file = "b5", alt = "Xào cà rốt lửa lớn" },
+  { file = "b5b", alt = "Cho giá vào chảo rau" },
+]
+
+[[recipe.steps]]
+title = "Trộn bún với rau"
+art = "tron-goi"
+start = 386
+end = 425
+brief = "Cho mì, bún và rau (chừa lại nước xào) vào thau. Thêm 2 muỗng cà phê hạt nêm nấm, ½ muỗng cà phê tiêu, mang bao tay trộn đều, nêm mặn nhẹ."
+time = "3 phút"
+uses = [
+  "Mì",
+  "bún",
+  "rau xào",
+  "hạt nêm",
+  "tiêu",
+]
+body = [
+  "Gắp rau ra, bỏ lại nước.",
+  "Rắc hạt nêm và tiêu.",
+  "Trộn bằng tay nhẹ nhàng cho đều.",
+]
+done = "Rau phân đều trong bún, vị mặn nhẹ."
+why = "Nước xào rau làm bún bị mềm."
+photos = [
+  { file = "b6", alt = "Thau bún với rau và hạt nêm" },
+]
+
+[[recipe.steps]]
+title = "Nấu nước tương chua ngọt"
+art = "sot-soi"
+start = 429
+end = 474
+brief = "Nấu sôi 300 ml nước với 30 g đường, 2 g hạt nêm, 60 g nước tương. Cho 5 g giấm, hạ lửa nhỏ nấu thêm 1 phút."
+time = "5 phút"
+heat = "Vừa rồi nhỏ"
+uses = [
+  "Nước",
+  "đường",
+  "hạt nêm",
+  "nước tương",
+  "giấm",
+]
+body = [
+  "Cho nước và gia vị vào nồi.",
+  "Nấu sôi, khuấy cho tan đường.",
+  "Thêm giấm, nếm lại.",
+  "Để lửa nhỏ thêm 1 phút.",
+]
+done = "Nước tương chua ngọt, mặn nhẹ, không đậm."
+photos = [
+  { file = "b7", alt = "Nồi nước tương" },
+]
+
+[[recipe.steps]]
+title = "Dọn ăn"
+art = "bay-dia"
+start = 474
+end = 640
+brief = "Múc bún ra dĩa, rắc đậu phộng rang, cho ớt xay vào nước tương rồi chan nhiều một chút."
+time = "3 phút"
+uses = [
+  "Bún trộn",
+  "đậu phộng",
+  "ớt xay",
+  "nước tương",
+]
+body = [
+  "Gắp bún và rau ra dĩa.",
+  "Rắc đậu phộng.",
+  "Chan nước tương nóng.",
+]
+done = "Dĩa bún nhiều màu, thơm boa rô."
+photos = [
+  { file = "b8", alt = "Bún chay ăn với nước tương và ớt" },
+]
+
+[[recipe]]
+slug = "bun-gao-xao-singapore"
+name = "Bún gạo xào Singapore"
+name_en = "Singapore fried rice noodles"
+aliases = ["bún xào Singapore", "bún gạo xào cà ri", "Singapore noodles"]
+group = "stir_fry"
+tags = ["Tôm", "Thịt heo", "Bún", "Xào"]
+servings = 4
+work = 50
+wait = 20
+tools = [
+  "Chảo lớn",
+  "Nồi 4 lít trở lên",
+  "Rổ",
+  "Khăn sạch",
+]
+tips = [
+  { title = "Xá xíu", text = "Cạo bớt sốt bên ngoài để bún không bị sẫm màu." },
+  { title = "Làm trước", text = "Ủ bún xong trải ra cho nguội, cất tủ lạnh, khi ăn mới xào." },
+  { title = "Bột cà ri", text = "Mỗi hiệu cho màu khác nhau, có hiệu lên màu vàng hơn." },
+  { title = "Lỗi hay gặp", text = "Xào một lần quá nhiều trên bếp nhà thì bún dễ bết. Chia làm 2 mẻ." },
+]
+summary = "Bún gạo ủ dai, trộn sốt cà ri trước rồi xào lửa lớn với tôm, xá xíu, trứng và rau giòn."
+photo = "xong"
+photo_alt = "Dĩa bún gạo xào vàng màu cà ri với tôm và xá xíu"
+lighter = [
+  { text = "Dùng 2 muỗng cà phê đường cho cả món thay vì bỏ 12 g", food = "duong-kinh", g = 4.0 },
+  { text = "Dùng 4 muỗng canh dầu xào và trộn thay vì 8", food = "dau-an", g = 52.0 },
+  { text = "Bỏ 2 g muối nêm lúc xào", food = "muoi-an", g = 2.0 },
+]
+notes = [
+  "Kênh không ghi số phần. QHealth chia 4 phần từ khoảng 600 g bún đã trụng.",
+  "Công thức sốt của kênh cho 300 g bún. Lượng dưới đây là cho cả 600 g, xào làm 2 mẻ.",
+  "Đường trong sốt là tùy chọn kênh thêm cho hợp vị người miền Nam.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "5x05mAUi9dA"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Tôm"
+items = [
+  { name = "Tôm sú lột vỏ", food = "tom", g = 150.0, qty = 9.0, unit = "{0} con" },
+  { name = "Muối ướp", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Đường ướp", food = "duong-kinh", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu trắng", unit = "chút xíu" },
+]
+
+[[recipe.parts]]
+title = "Bún và sốt cà ri"
+items = [
+  { name = "Bún gạo khô", food = "bun-kho", g = 227.0, qty = 1.0, unit = "{0} gói" },
+  { name = "Muối", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột cà ri", food = "bot-ca-ri", g = 12.0, qty = 6.0, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 12.0, qty = 3.0, unit = "{0} muỗng cà phê" },
+  { name = "Dầu trộn sốt", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Xào"
+items = [
+  { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả" },
+  { name = "Xá xíu", food = "thit-vai-lon", g = 100.0, assumed = true },
+  { name = "Ớt chuông", food = "ot-chuong-do", g = 50.0 },
+  { name = "Hành tây", food = "hanh-tay", g = 30.0, qty = 0.25, unit = "{0} củ" },
+  { name = "Hành lá", food = "hanh-la", g = 30.0 },
+  { name = "Giá", food = "gia-do", g = 100.0 },
+  { name = "Dầu xào", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Bột cà ri thêm", food = "bot-ca-ri", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối thêm", food = "muoi-an", g = 2.0, qty = 0.4, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.steps]]
+title = "Ướp tôm"
+art = "uop"
+start = 80
+end = 145
+brief = "Lột vỏ tôm, chừa đuôi, rút chỉ lưng. Bóp 150 g tôm với 1/5 muỗng cà phê muối, 1 muỗng cà phê đường, chút tiêu trắng đến khi ra nước, để 15 phút."
+time = "25 phút"
+uses = [
+  "Tôm",
+  "muối",
+  "đường",
+  "tiêu trắng",
+]
+body = [
+  "Bỏ đầu, lột vỏ, chừa đuôi.",
+  "Khứa nhẹ giữa lưng, rút chỉ đen.",
+  "Bóp cho tôm ra nước.",
+  "Cho tôm nghỉ 15 phút, trời nóng thì cất tủ lạnh.",
+]
+done = "Tôm sạch chỉ, hơi nhớt và săn."
+why = "Ướp đường giúp tôm giòn."
+photos = [
+  { file = "b1", alt = "Rút chỉ lưng tôm" },
+]
+
+[[recipe.steps]]
+title = "Trụng tôm, ngâm lạnh"
+art = "noi-soi"
+start = 145
+end = 200
+brief = "Nấu sôi 500 ml nước, cho tôm vào đảo nhanh, tắt bếp, đậy nắp 2 phút đến khi tôm đỏ hồng, ruột hết trong. Vớt vào nước đá 2–3 phút."
+time = "6 phút"
+heat = "Sôi rồi tắt"
+uses = [
+  "Tôm đã ướp",
+  "500 ml nước",
+  "nước đá",
+]
+body = [
+  "Thả tôm vào nước đang sôi, đảo cho rời.",
+  "Tắt bếp, đậy nắp.",
+  "Cắt thử con to nhất, còn trong thì đun thêm.",
+  "Ngâm nước lạnh rồi để ráo.",
+]
+done = "Tôm cong, đỏ hồng, thịt trắng đục và giòn."
+photos = [
+  { file = "b2", alt = "Tôm trong nồi nước vừa tắt bếp" },
+]
+
+[[recipe.steps]]
+title = "Cắt xá xíu và rau"
+art = "che-rau"
+start = 45
+end = 245
+brief = "Cạo bớt sốt xá xíu, cắt sợi cỡ đầu đũa. Hành tây, ớt chuông cắt sợi; hành lá cắt khúc; giá rửa sạch, để ráo."
+time = "10 phút"
+uses = [
+  "Xá xíu",
+  "hành tây",
+  "ớt chuông",
+  "hành lá",
+  "giá",
+]
+body = [
+  "Lạng xá xíu thành lát mỏng rồi cắt sợi.",
+  "Cắt rau cỡ bằng nhau.",
+  "Chia tất cả làm 2 phần cho 2 mẻ.",
+]
+done = "Nguyên liệu cắt đều, chia sẵn."
+photos = [
+  { file = "b3", alt = "Cắt hành tây" },
+]
+
+[[recipe.steps]]
+title = "Trụng và ủ bún gạo"
+art = "mien-rao"
+start = 265
+end = 365
+brief = "Nấu sôi 4 lít nước với 2 muỗng canh dầu, cho bún vào, tắt bếp, đậy 3 phút. Đổ ra rổ, không xả lạnh, phủ khăn ẩm ủ thêm 5 phút."
+time = "15 phút"
+heat = "Sôi rồi tắt"
+uses = [
+  "227 g bún gạo khô",
+  "nước",
+  "dầu",
+]
+body = [
+  "Nhấn bún ngập trong nước sôi.",
+  "Đậy nắp ủ 3–4 phút tùy loại bún.",
+  "Đổ ra rổ cho ráo.",
+  "Phủ khăn sạch đã nhúng ẩm, ủ 5 phút.",
+]
+done = "Sợi bún mềm, còn dai, bóng, không gãy."
+tip = "Được khoảng 600 g bún. Dầu trong nước trụng không tính vào món."
+photos = [
+  { file = "b4", alt = "Đậy nắp ủ bún" },
+  { file = "b4b", alt = "Phủ khăn ẩm lên bún" },
+]
+
+[[recipe.steps]]
+title = "Trộn sốt cà ri"
+art = "tron-do"
+start = 382
+end = 470
+brief = "Cho mỗi 300 g bún: khuấy 3 g muối, 4 g bột nêm, 6 g bột cà ri, 6 g đường, 2 muỗng canh dầu, rồi trộn đều vào bún. Làm 2 phần như vậy."
+time = "5 phút"
+uses = [
+  "Bún đã ủ",
+  "muối",
+  "bột nêm",
+  "cà ri",
+  "đường",
+  "dầu",
+]
+body = [
+  "Chia bún làm 2 phần 300 g.",
+  "Khuấy sốt cho tan đều.",
+  "Trộn nhẹ tay cho sợi bún áo vàng.",
+  "Muốn bún ướt hơn thì dùng 3 muỗng canh dầu.",
+]
+done = "Bún vàng đều, sợi rời."
+why = "Trộn trước thì sốt thấm đều, xào rất nhanh."
+photos = [
+  { file = "b5", alt = "Chén sốt cà ri" },
+]
+
+[[recipe.steps]]
+title = "Đổ trứng"
+art = "trung-chao"
+start = 475
+end = 520
+brief = "Làm nóng 2 muỗng canh dầu trong chảo lớn, lửa lớn. Cho 1 trứng đã đánh, khuấy nhẹ đến vừa chín. Đây là mẻ đầu."
+time = "1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu",
+  "1 quả trứng",
+]
+body = [
+  "Nhỏ thử chút trứng, sôi là dầu đủ nóng.",
+  "Đổ trứng vào, dùng đũa khuấy.",
+  "Trứng vừa đông là cho rau vào ngay.",
+]
+done = "Trứng chín vàng, còn mềm."
+photos = [
+  { file = "b6", alt = "Trứng trong chảo nóng" },
+]
+
+[[recipe.steps]]
+title = "Xào rau, tôm, xá xíu"
+art = "xao-tom"
+start = 520
+end = 585
+brief = "Cho ½ ớt chuông, hành lá, hành tây xào 10–15 giây, thêm 50 g xá xíu, 75 g tôm, 1 g cà ri, 1 g muối, đảo 10–15 giây, rồi 50 g giá thêm 10 giây."
+time = "1 phút"
+heat = "Lửa lớn"
+uses = [
+  "Rau",
+  "xá xíu",
+  "tôm",
+  "cà ri",
+  "muối",
+  "giá",
+]
+body = [
+  "Giữ lửa lớn, đảo nhanh tay.",
+  "Cho tôm và xá xíu sau rau.",
+  "Nêm thêm cà ri, muối.",
+  "Cho giá sau cùng và xào cho chín.",
+]
+done = "Rau còn giòn, tôm và xá xíu nóng đều."
+photos = [
+  { file = "b7", alt = "Chảo tôm, xá xíu và rau" },
+]
+
+[[recipe.steps]]
+title = "Xào bún, dọn ra"
+art = "xao-mien"
+start = 585
+end = 620
+brief = "Cho 300 g bún đã trộn sốt vào, đảo đều lửa lớn khoảng 30 giây rồi nhắc xuống. Làm mẻ thứ hai y như vậy."
+time = "2 phút mỗi mẻ"
+heat = "Lửa lớn"
+uses = [
+  "Bún đã trộn sốt",
+  "phần xào",
+]
+body = [
+  "Gỡ bún ra khi cho vào chảo.",
+  "Đảo và xốc liên tục.",
+  "Múc ra dĩa, rắc mè rang nếu thích.",
+]
+done = "Bún vàng óng, khô ráo, thơm cà ri."
+tip = "Bún dài quá thì cắt đôi cho dễ đảo."
+photos = [
+  { file = "b8", alt = "Cho bún vào chảo" },
+  { file = "b8b", alt = "Đảo bún cho đều" },
+]
+
+[[recipe]]
+slug = "mi-y-sot-bo-bam-ca-chua-tuoi"
+name = "Mì Ý sốt bò băm cà chua tươi"
+name_en = "Homemade spaghetti with fresh tomato sauce and minced beef"
+aliases = ["mì Ý sốt bò bằm", "spaghetti bò băm", "mì Ý tự làm"]
+group = "stir_fry"
+tags = ["Mì Ý", "Thịt bò", "Cà chua", "Cơm nhà"]
+servings = 4
+work = 60
+wait = 30
+tools = [
+  "Máy làm mì",
+  "Nồi",
+  "Chảo",
+  "Rây",
+]
+tips = [
+  { title = "Chọn bột", text = "Bột mì có từ 12 g protein trở lên trong 100 g thì sợi mì dai." },
+  { title = "Chọn thịt", text = "Bò băm khoảng 9–10% mỡ thì béo vừa, không khô." },
+  { title = "Làm trước", text = "Chưa ăn ngay thì bọc kín sợi mì tươi để khỏi khô, cất tủ lạnh." },
+  { title = "Cách ăn", text = "Để mì riêng rồi chan sốt thì luộc 4 phút; xào chung thì luộc 3 phút." },
+]
+summary = "Sợi mì trứng làm tại nhà, sốt nấu từ cà chua tươi chua ngọt, thêm thịt bò băm và phô mai parmesan."
+photo = "xong"
+photo_alt = "Đĩa mì Ý phủ sốt bò băm, phô mai bào và lá quế"
+lighter = [
+  { text = "Sốt cà chua nêm 1 muỗng cà phê muối thay vì 2", food = "muoi-an", g = 6.0 },
+  { text = "Xào thịt không thêm dầu, dùng mỡ từ thịt bò", food = "dau-oliu", g = 13.0 },
+]
+notes = [
+  "Kênh không ghi số người ăn. QHealth chia 4 phần cho 250 g bột và 400 g thịt.",
+  "Kênh chỉ ghi 6 quả cà chua và không ghi lượng phô mai, tỏi phi; số gam là ước lượng.",
+  "Muối và dầu trong nồi luộc mì phần lớn bỏ đi nên chỉ tính chút ít.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "FJxq5rACr58"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Sợi mì"
+items = [
+  { name = "Bột mì (đạm từ 12%)", food = "bot-mi", g = 250.0 },
+  { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
+  { name = "Nước", qty = 45.0, unit = "{0} g" },
+  { name = "Muối trộn bột", food = "muoi-an", g = 1.5, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Muối luộc mì", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Dầu ô liu luộc mì", food = "dau-oliu", g = 1.0, qty = 0.5, unit = "{0} muỗng canh", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Sốt cà chua"
+items = [
+  { name = "Cà chua chín đỏ", food = "ca-chua", g = 600.0, qty = 6.0, unit = "{0} quả", assumed = true },
+  { name = "Dầu ô liu", food = "dau-oliu", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Tỏi băm", food = "toi", g = 9.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Muối", food = "muoi-an", g = 12.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Cà chua puree", food = "ca-chua-co-dac", g = 15.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Tương ketchup", food = "tuong-ca", g = 15.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Lá thơm khô", unit = "tùy thích" },
+]
+
+[[recipe.parts]]
+title = "Thịt và hoàn thiện"
+items = [
+  { name = "Thịt bò xay", food = "thit-bo-xay", g = 400.0 },
+  { name = "Dầu ô liu", food = "dau-oliu", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Tỏi băm", food = "toi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Hành tây", food = "hanh-tay", g = 75.0, qty = 0.5, unit = "{0} củ" },
+  { name = "Phô mai parmesan", food = "pho-mai", g = 20.0, unit = "rắc mặt", assumed = true },
+  { name = "Lá quế Ý", unit = "vài lá" },
+]
+
+[[recipe.steps]]
+title = "Pha trứng và cân bột"
+art = "khuay-bot"
+start = 41
+end = 142
+brief = "Đánh tan 1 trứng với nước cho đủ 95 g, thêm ¼ muỗng cà phê muối. Cân 250 g bột mì vào máy, chọn chế độ mì trứng."
+time = "5 phút"
+uses = [
+  "Bột mì",
+  "trứng",
+  "nước",
+  "muối",
+]
+body = [
+  "Đập trứng vào ca, thêm nước tới đủ 95 g.",
+  "Thêm muối, đánh tan.",
+  "Cân bột cho vào máy, đậy nắp.",
+]
+done = "Trứng nước vàng đều, tổng đúng 95 g."
+tip = "Không có máy thì nhào tay, cán mỏng rồi cắt sợi."
+photos = [
+  { file = "b1", alt = "Ca trứng pha nước trên cân" },
+]
+
+[[recipe.steps]]
+title = "Trộn và nghỉ bột"
+art = "khuay-bot"
+start = 142
+end = 196
+brief = "Cho máy trộn, rót trứng từ từ, trộn 3 phút rồi tạm ngưng. Để bột nghỉ 15 phút."
+time = "18 phút"
+uses = [
+  "Bột",
+  "hỗn hợp trứng",
+]
+body = [
+  "Bấm trộn rồi rót trứng nước từ từ.",
+  "Trộn khoảng 3 phút, nghe bíp thì tắt.",
+  "Để bột nghỉ đủ 15 phút.",
+]
+done = "Bột thành hạt ẩm đều."
+why = "Bột nghỉ thì sợi mì dai và ngon hơn."
+photos = [
+  { file = "b2", alt = "Bột đang được trộn trong máy" },
+]
+
+[[recipe.steps]]
+title = "Ép sợi mì"
+art = "khuay-bot"
+start = 196
+end = 329
+brief = "Cho máy trộn lại rồi ép sợi. Sợi quá khô thì thêm rất ít nước. Đậy mì bằng khăn sạch cho khỏi khô."
+time = "10 phút"
+uses = [
+  "Bột đã nghỉ",
+]
+body = [
+  "Chọn chế độ trứng, giữ nút để máy trộn và ép.",
+  "Sợi đầu hơi khô, răng cưa là bình thường.",
+  "Bột kẹt thì tạm dừng, dùng muỗng đẩy xuống.",
+  "Đậy khăn trong lúc đun nước.",
+]
+done = "Sợi mì liền, để một lúc thấy mịn lại."
+tip = "Thêm nhiều nước thì sợi mì bị nhão."
+photos = [
+  { file = "b3", alt = "Sợi mì ra khỏi máy" },
+]
+
+[[recipe.steps]]
+title = "Luộc mì"
+art = "noi-soi"
+start = 329
+end = 427
+brief = "Đun sôi nước với 1 muỗng cà phê muối, ½ muỗng canh dầu ô liu. Luộc mì 3–4 phút, vớt ra rổ, xới nhẹ cho khỏi dính."
+time = "3–4 phút"
+heat = "Lửa lớn"
+uses = [
+  "Sợi mì",
+  "muối",
+  "dầu",
+]
+body = [
+  "Nước sôi mới thả mì.",
+  "Vớt thử một sợi: 3 phút còn cứng, 4 phút thì mềm.",
+  "Đổ ra rổ, dùng đũa xới.",
+  "Nếu xào chung với thịt thì xả chút nước lạnh.",
+]
+done = "Sợi mì chín, không đứt, không dính."
+photos = [
+  { file = "b4", alt = "Gắp thử sợi mì trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Trụng và cắt cà chua"
+art = "to-canh"
+start = 427
+end = 513
+brief = "Khứa nhẹ vỏ cà, trụng nước sôi tới khi vỏ tróc, vớt để nguội, lột vỏ. Bỏ hạt qua rây, giữ nước, cắt hạt lựu."
+time = "15 phút"
+heat = "Lửa lớn"
+uses = [
+  "6 quả cà chua",
+]
+body = [
+  "Chẻ một đường nông chia quả làm tư trên vỏ.",
+  "Vỏ bắt đầu tróc là vớt, không cần xả lạnh.",
+  "Lột vỏ, nạo hạt vào rây, lọc lấy nước.",
+  "Cắt thịt quả nhỏ.",
+]
+done = "Vỏ lột dễ, có chén nước cà riêng."
+photos = [
+  { file = "b5", alt = "Cà chua trụng trong nồi" },
+]
+
+[[recipe.steps]]
+title = "Nấu sốt cà chua"
+art = "sot-soi"
+start = 513
+end = 608
+brief = "Phi 1 muỗng canh tỏi với 2 muỗng canh dầu ô liu, xào cà chua lửa lớn. Thêm muối, puree, ketchup, nước cà, lá thơm, đường; nấu nhỏ lửa 7–10 phút."
+time = "12–15 phút"
+heat = "Lửa lớn rồi nhỏ"
+uses = [
+  "Cà chua",
+  "tỏi",
+  "gia vị",
+]
+body = [
+  "Phi tỏi thơm rồi cho cà vào.",
+  "Nêm 1 muỗng cà phê muối, puree và ketchup.",
+  "Đổ nước cà vào, khuấy đều.",
+  "Nêm thêm 1 muỗng cà phê muối, 1 muỗng cà phê đường; nếm rồi nêm vừa miệng.",
+  "Nấu lửa nhỏ 7–10 phút.",
+]
+done = "Sốt đỏ, sánh, vị chua ngọt."
+photos = [
+  { file = "b6", alt = "Nêm muối vào nồi cà chua" },
+  { file = "b6b", alt = "Nồi sốt cà chua đang sôi" },
+]
+
+[[recipe.steps]]
+title = "Xào bò và nấu sốt thịt"
+art = "xao-bo"
+start = 608
+end = 650
+brief = "Phi 1 muỗng cà phê tỏi với 1 muỗng canh dầu, xào ½ củ hành tây hạt lựu, cho bò vào đảo. Thêm 1 chén sốt cà, nấu liu riu khoảng 15 phút."
+time = "20 phút"
+heat = "Lửa nhỏ liu riu"
+uses = [
+  "Bò xay",
+  "hành tây",
+  "1 chén sốt",
+]
+body = [
+  "Phi tỏi thơm, xào hành tây.",
+  "Cho thịt bò vào, đánh tơi.",
+  "Thêm 1 chén sốt cà, không cho quá nhiều.",
+  "Nấu nhỏ lửa khoảng 15 phút.",
+]
+done = "Thịt chín hẳn, không còn hồng, sốt bám đều."
+photos = [
+  { file = "b7", alt = "Chảo bò băm trộn sốt cà chua" },
+]
+
+[[recipe.steps]]
+title = "Dọn mì"
+art = "bay-dia"
+start = 650
+end = 682
+brief = "Gắp mì ra đĩa, chan sốt cà chua và sốt thịt, rắc phô mai parmesan, thêm lá quế."
+time = "3 phút"
+uses = [
+  "Mì",
+  "sốt",
+  "phô mai",
+  "lá quế",
+]
+body = [
+  "Chia mì 4 đĩa.",
+  "Chan sốt cà rồi tới thịt.",
+  "Rắc phô mai, gắn lá quế.",
+]
+done = "Đĩa mì nóng, phô mai phủ trên mặt sốt."
+photos = [
+  { file = "b8", alt = "Đĩa mì đã chan sốt cà chua" },
+]
+
+[[recipe]]
+slug = "gio-thu-goi-mang-boc"
+name = "Giò thủ không cần khuôn"
+name_en = "Vietnamese pig ear head cheese, no mold"
+aliases = ["giò thủ", "giò xào", "giò tai"]
+group = "stir_fry"
+tags = ["Thịt heo", "Tết", "Làm trước"]
+servings = 8
+work = 90
+wait = 360
+tools = [
+  "Nồi to",
+  "Chảo to",
+  "2 túi ni lông 16×30 cm",
+  "Màng bọc thực phẩm",
+  "Tăm",
+]
+tips = [
+  { title = "Chọn thịt", text = "Không có thịt đầu heo thì dùng giò heo, hoặc da heo với thịt nạc dăm." },
+  { title = "Nấm mèo", text = "Loại nấm mèo hai da thì giòn ngon hơn." },
+  { title = "Không chua", text = "Phi tỏi, hành cho chín vàng, không trộn hành tỏi sống vào giò." },
+  { title = "Gói khi còn ấm", text = "Để thịt nguội quá rồi mới gói thì giò kém kết dính." },
+  { title = "Đem tặng", text = "Bọc thêm lá chuối bên ngoài rồi cột dây." },
+]
+summary = "Tai heo, da heo và thịt đùi xào thấm với dầu ngũ vị hương, gói chặt bằng màng bọc rồi ướp lạnh. Đòn giò chắc, giòn, thơm."
+photo = "xong"
+photo_alt = "Khoanh giò thủ cắt ngang thấy tai heo và nấm mèo"
+lighter = [
+  { text = "Nêm 15 g nước mắm thay vì 25 g", food = "nuoc-mam", g = 10.0 },
+  { text = "Bỏ 1 muỗng canh dầu ngũ vị cho vào cuối", food = "dau-an", g = 13.0 },
+]
+notes = [
+  "Kênh làm 2 đòn, mỗi đòn khoảng 500 g. QHealth chia 8 phần.",
+  "Muối và gia vị trong nồi luộc bỏ đi nên không tính. Dầu hành tỏi còn dư không tính.",
+  "Bì heo chưa tính vào dinh dưỡng vì nguồn không có số liệu.",
+  "Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "FhN0HKHdsQM"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Dầu ngũ vị hương"
+items = [
+  { name = "Hành tím", food = "hanh-tim", g = 30.0, qty = 3.0, unit = "{0} củ" },
+  { name = "Tỏi", food = "toi", g = 20.0, qty = 20.0, unit = "{0} g" },
+  { name = "Dầu ăn", food = "dau-an", g = 39.0, qty = 50.0, unit = "{0} ml", assumed = true },
+  { name = "Bột ngũ vị hương", qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Thịt"
+items = [
+  { name = "Thịt đùi heo", food = "thit-lon-nac", g = 300.0, qty = 300.0, unit = "{0} g" },
+  { name = "Đường ướp", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu trắng", qty = 2.0, unit = "{0} g" },
+  { name = "Lỗ tai heo", g = 500.0, qty = 500.0, unit = "{0} g" },
+  { name = "Da heo", g = 200.0, qty = 200.0, unit = "{0} g" },
+  { name = "Nấm mèo khô", g = 20.0, qty = 20.0, unit = "{0} g" },
+]
+
+[[recipe.parts]]
+title = "Luộc"
+items = [
+  { name = "Hành tím đập", qty = 50.0, unit = "{0} g" },
+  { name = "Tỏi đập", qty = 30.0, unit = "{0} g" },
+  { name = "Gừng đập", qty = 30.0, unit = "{0} g" },
+  { name = "Muối luộc", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước luộc", qty = 1.5, unit = "{0} lít" },
+]
+
+[[recipe.parts]]
+title = "Nêm"
+items = [
+  { name = "Nước", qty = 100.0, unit = "{0} ml" },
+  { name = "Đường nêm", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước mắm", food = "nuoc-mam", g = 25.0, qty = 1.5, unit = "{0} muỗng canh" },
+  { name = "Tiêu hạt", qty = 10.0, unit = "{0} g" },
+]
+
+[[recipe.steps]]
+title = "Làm dầu ngũ vị"
+art = "phi-thom"
+start = 30
+end = 109
+brief = "Phi 20 g tỏi, 30 g hành tím đập dập với 50 ml dầu cho vàng, vớt xác. Đun 2 muỗng canh dầu đó với 1 muỗng cà phê ngũ vị hương 1 phút."
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Tỏi",
+  "hành tím",
+  "dầu",
+  "ngũ vị hương",
+]
+body = [
+  "Phi hành tỏi đến vàng thơm.",
+  "Lọc lấy dầu, giữ xác hành tỏi để luộc thịt.",
+  "Cho 2 muỗng canh dầu vào nồi, thêm ngũ vị hương.",
+  "Khuấy nhanh khoảng 1 phút, nhắc ra khi vừa thơm.",
+]
+done = "Dầu nâu đỏ, thơm, không khét."
+tip = "Đừng để dầu quá nóng, bột ngũ vị cháy sẽ mất ngon."
+photos = [
+  { file = "b1", alt = "Phi hành tím và tỏi trong dầu" },
+]
+
+[[recipe.steps]]
+title = "Lọc và ướp thịt"
+art = "uop"
+start = 109
+end = 186
+brief = "Cạo sạch tai và giò heo, lóc da với thịt. Thái 300 g thịt lát 1–2 cm, ướp 1 muỗng canh dầu ngũ vị, 4 g đường, 2 g muối, 2 g tiêu trắng, để ngăn mát 1 tiếng."
+time = "1 giờ 20 phút"
+uses = [
+  "Thịt đùi",
+  "dầu ngũ vị",
+  "đường",
+  "muối",
+  "tiêu",
+]
+body = [
+  "Cạo sạch da ngoài bằng dao bén, rửa kỹ.",
+  "Lóc da riêng, thịt riêng, bỏ bớt mỡ.",
+  "Thái thịt lát dày 1–2 cm.",
+  "Trộn đều gia vị, cho vào ngăn mát 1 tiếng.",
+]
+done = "Thịt áo đều màu dầu ngũ vị."
+photos = [
+  { file = "b2", alt = "Lóc thịt khỏi giò heo" },
+  { file = "b2b", alt = "Rưới dầu ngũ vị vào thịt thái lát" },
+]
+
+[[recipe.steps]]
+title = "Luộc da và tai"
+art = "noi-soi"
+start = 186
+end = 305
+brief = "Ngâm 20 g nấm mèo 30 phút. Luộc tai và da heo với 1,5 lít nước, hành, tỏi, gừng, muối. Sôi 5 phút vớt da, tai nấu thêm 25–30 phút."
+time = "45 phút"
+heat = "Lửa lớn rồi vừa"
+uses = [
+  "Tai",
+  "da",
+  "hành",
+  "tỏi",
+  "gừng",
+  "muối",
+  "nấm mèo",
+]
+body = [
+  "Cho tai, da, gia vị, xác hành tỏi và nước vào nồi.",
+  "Nấu sôi lửa lớn rồi hạ lửa vừa cho sôi nhẹ.",
+  "Sau 5 phút vớt da ra để nguội, không cần rửa.",
+  "Nấu tai thêm 25–30 phút.",
+]
+done = "Đũa xiên qua tai dễ dàng."
+photos = [
+  { file = "b3", alt = "Tai heo và da heo đang luộc" },
+]
+
+[[recipe.steps]]
+title = "Xả lạnh và thái sợi"
+art = "thai-bo"
+start = 305
+end = 343
+brief = "Xả tai heo vào nước lạnh cho săn. Thái da, tai (bổ đôi trước) và nấm mèo đã rửa sạch thành sợi dày khoảng 1 cm."
+time = "15 phút"
+uses = [
+  "Tai",
+  "da",
+  "nấm mèo",
+]
+body = [
+  "Ngâm xả tai trong nước lạnh, rửa sạch.",
+  "Thái da heo sợi 1 cm.",
+  "Bổ đôi tai rồi thái sợi.",
+  "Rửa nấm mèo đến khi nước trong, thái sợi.",
+]
+done = "Sợi da và tai đều, giòn."
+photos = [
+  { file = "b4", alt = "Tai heo xả trong nước lạnh" },
+]
+
+[[recipe.steps]]
+title = "Xào thịt"
+art = "xao-bo"
+start = 343
+end = 404
+brief = "Xào thịt ướp với 1 muỗng canh dầu hành tỏi lửa lớn cho săn. Thêm 100 ml nước, sôi thì hạ lửa vừa nấu 5 phút."
+time = "10 phút"
+heat = "Lớn rồi vừa"
+uses = [
+  "Thịt ướp",
+  "dầu hành tỏi",
+  "100 ml nước",
+]
+body = [
+  "Làm nóng chảo với dầu.",
+  "Cho thịt vào xào đến khi săn, thơm.",
+  "Thêm nước, đảo đều.",
+  "Giữ sôi nhẹ 5 phút.",
+]
+done = "Thịt săn đều, chín, còn ít nước."
+photos = [
+  { file = "b5", alt = "Xào thịt ướp trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Trộn da tai và nêm"
+art = "to-chao"
+start = 404
+end = 444
+brief = "Cho da và tai vào, tơi đều. Nêm 4 g đường, 8 g bột nêm, 25 g nước mắm, xào lửa vừa đến khi nước rút hết."
+time = "10 phút"
+heat = "Lửa vừa"
+uses = [
+  "Da",
+  "tai",
+  "đường",
+  "bột nêm",
+  "nước mắm",
+]
+body = [
+  "Dùng đũa gỡ cho sợi da và tai rời ra.",
+  "Trộn đều với thịt.",
+  "Nêm, nếm lại cho vừa.",
+  "Xào đến khi cạn nước.",
+]
+done = "Chảo ráo nước, nguyên liệu bóng và dính nhẹ."
+photos = [
+  { file = "b6", alt = "Nêm gia vị vào chảo tai heo" },
+]
+
+[[recipe.steps]]
+title = "Cho nấm và tiêu"
+art = "xao-rau"
+start = 444
+end = 475
+brief = "Thêm 1 muỗng canh dầu ngũ vị và nấm mèo, đảo nhanh 1 phút. Nhắc xuống, trộn 30 giây, cho 10 g tiêu hạt rồi trộn thêm 1 phút."
+time = "3 phút"
+heat = "Lửa vừa"
+uses = [
+  "Dầu ngũ vị",
+  "nấm mèo",
+  "tiêu hạt",
+]
+body = [
+  "Rưới dầu ngũ vị, cho nấm mèo vào.",
+  "Đảo đúng khoảng 1 phút rồi tắt bếp.",
+  "Cho tiêu hạt, trộn thật đều.",
+]
+done = "Nấm còn giòn, thơm ngũ vị và tiêu."
+tip = "Không thích giò ngả vàng thì chỉ lấy phần bột lắng, bỏ lớp dầu trên."
+photos = [
+  { file = "b7", alt = "Cho nấm mèo vào chảo" },
+]
+
+[[recipe.steps]]
+title = "Vô túi và gói"
+art = "vo-vien"
+start = 475
+end = 617
+brief = "Gói khi còn ấm. Chia 2 túi, ép hết hơi, cuộn chặt. Quấn thêm 2 lớp màng 30×50 cm và 1 lớp 30×30 cm, châm tăm xả khí."
+time = "20 phút"
+uses = [
+  "Thịt xào",
+  "túi",
+  "màng bọc",
+]
+body = [
+  "Chia đều vào 2 túi, ép cho đầy góc đáy.",
+  "Cuộn túi lại, đặt lên màng bọc, châm vài lỗ.",
+  "Vừa kéo căng vừa cuộn, túm 2 đầu lăn cho siết.",
+  "Quấn thêm 2 lớp như vậy.",
+]
+done = "Đòn giò tròn, chắc tay, không còn bọng khí."
+photos = [
+  { file = "b8", alt = "Thịt trong túi được nén thành cây" },
+  { file = "b8b", alt = "Cuộn đòn giò bằng màng bọc" },
+]
+
+[[recipe.steps]]
+title = "Ướp lạnh và cắt"
+art = "tu-lanh"
+start = 617
+end = 666
+brief = "Để giò trong ngăn mát ít nhất 5 tiếng, tốt nhất qua đêm. Mở màng bọc, cắt khoanh."
+time = "5–12 giờ"
+uses = [
+  "Hai đòn giò",
+]
+body = [
+  "Cất ngay vào tủ lạnh.",
+  "Chờ giò đông chắc.",
+  "Mở bọc, cắt khoanh, giữ lạnh phần chưa ăn.",
+]
+done = "Cầm đòn giò chắc tay, khoanh cắt bóng mượt, không rời."
+photos = [
+  { file = "b9", alt = "Hai đòn giò sau khi ướp lạnh" },
+]
+
+[[recipe]]
+slug = "mi-xao-gion-tom-nha-hang-hoa"
+name = "Mì xào giòn tôm kiểu người Hoa"
+name_en = "Crispy egg noodles with shrimp, and stir-fried noodles with greens"
+aliases = ["mì xào giòn", "mì xào dòn tôm", "mì xào rau cải"]
+group = "stir_fry"
+tags = ["Mì", "Tôm", "Xào", "Chiên"]
+servings = 3
+work = 50
+wait = 5
+tools = [
+  "Nồi lớn",
+  "Nồi nhỏ 18 cm",
+  "Chảo lớn",
+  "Rổ",
+  "Khăn ẩm",
+]
+tips = [
+  { title = "Chọn mì", text = "Mì trứng sợi nhỏ. Sợi tròn ngâm 1 phút, sợi dẹp và thưa chỉ ngâm 50 giây." },
+  { title = "Dầu tỏi", text = "Phi 1 củ tỏi trong 200 ml dầu, lửa vừa, tỏi vừa vàng là đổ ra, lọc riêng dầu." },
+  { title = "Ăn liền", text = "Mì giòn chan sốt xong ăn ngay cho còn giòn." },
+  { title = "Lỗi hay gặp", text = "Chiên nhiều mì một lần hoặc đổ dầu quá 1/3 nồi thì dầu dễ trào." },
+]
+summary = "Mì trứng sơ chế cho dai, chiên giòn rồi chan sốt tôm, nấm, cải thìa. Kèm cách xào mì mềm với rau cải."
+photo = "xong"
+photo_alt = "Đĩa mì chiên giòn chan sốt tôm, nấm hương, cà rốt và cải thìa"
+lighter = [
+  { text = "Bỏ 3 g muối trong sốt, chỉ nêm bằng bột nêm và dầu hào", food = "muoi-an", g = 3.0 },
+  { text = "Ướp tôm 2 g đường thay vì 4 g", food = "duong-kinh", g = 2.0 },
+]
+notes = [
+  "Chia 3 phần: 2 phần mì giòn (260 g mì) và 1 phần mì xào rau cải (200 g mì). Số phần mì giòn theo cách chia đĩa của kênh.",
+  "Sốt tính theo nước canh xương. Dùng nước lạnh thì cho 4 g bột nêm và 2 g muối.",
+  "Dầu chiên chỉ tính phần ngấm vào mì, lượng ước lượng. Dầu và muối trong nước luộc, trụng phần lớn bỏ đi nên chỉ tính chút ít.",
+  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "Y6_ilmLpDjA"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Sơ chế mì"
+items = [
+  { name = "Mì trứng khô hoặc tươi", food = "mi-trung", g = 460.0, unit = "đã sơ chế" },
+  { name = "Dầu luộc mì", food = "dau-an", g = 3.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Mì giòn"
+items = [
+  { name = "Dầu chiên mì", food = "dau-an", g = 25.0, unit = "ngấm vào", assumed = true },
+  { name = "Tôm lột vỏ", food = "tom", g = 180.0, qty = 8.0, unit = "{0} con", assumed = true },
+  { name = "Đường ướp tôm", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối ướp tôm", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu trắng", qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Dầu tỏi xào", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Gừng", food = "gung", g = 8.0, qty = 4.0, unit = "{0} lát", assumed = true },
+  { name = "Nấm hương", food = "nam-huong", g = 60.0, qty = 5.0, unit = "{0} cái", assumed = true },
+  { name = "Cà rốt", food = "ca-rot", g = 30.0 },
+  { name = "Cải thìa", food = "cai-thia", g = 50.0 },
+]
+
+[[recipe.parts]]
+title = "Nước sốt"
+items = [
+  { name = "Nước canh xương", food = "nuoc-dung-bo", g = 280.0 },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Hắc xì dầu", food = "nuoc-tuong", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Dầu hào", food = "dau-hao", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Rượu nấu ăn", food = "ruou-sake", g = 4.0 },
+  { name = "Tinh bột khoai tây", food = "bot-bap", g = 10.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước pha bột", g = 8.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Dầu tỏi thêm cuối", food = "dau-an", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Mì xào rau cải"
+items = [
+  { name = "Cà rốt sợi", food = "ca-rot", g = 10.0 },
+  { name = "Hành tây", food = "hanh-tay", g = 10.0 },
+  { name = "Cải thìa", food = "cai-thia", g = 30.0 },
+  { name = "Hắc xì dầu", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Đường", food = "duong-kinh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy thích)", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Dầu tỏi trộn mì", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu ăn xào mì", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu tỏi trụng rau", food = "dau-an", g = 2.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Muối trụng rau", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Tiêu", unit = "chút ít" },
+]
+
+[[recipe.steps]]
+title = "Ngâm và ủ mì"
+art = "noi-soi"
+start = 59
+end = 194
+brief = "Nấu sôi 2 lít nước với 1 muỗng canh dầu, cho mì vào rồi tắt bếp, ngâm 1 phút. Đổ ra rổ, không xả lạnh, đậy khăn ẩm ủ 1 phút 30 giây rồi tơi mì."
+time = "4 phút"
+heat = "Sôi bùng rồi tắt"
+uses = [
+  "Mì trứng",
+  "2 lít nước",
+  "1 muỗng canh dầu",
+]
+body = [
+  "Nước phải sôi sùng sục mới cho mì vào, rồi tắt bếp ngay.",
+  "Vừa ngâm vừa tơi cho sợi bung ra, đúng 1 phút.",
+  "Đổ ra rổ, đậy khăn ẩm, ủ 1 phút 30 giây.",
+  "Dùng đũa tơi mì khi còn nóng.",
+]
+done = "Sợi mì rời, khô ráo, còn dai."
+tip = "2 lít nước đủ cho dưới 5 vắt mì. Mì sợi dẹp chỉ ngâm 50 giây."
+photos = [
+  { file = "b1", alt = "Rổ mì đậy khăn ẩm để ủ" },
+]
+
+[[recipe.steps]]
+title = "Trụng rau"
+art = "che-rau"
+start = 360
+end = 410
+brief = "Cho cà rốt vào nồi 500 ml nước lạnh có 1 muỗng cà phê muối, 1 muỗng canh dầu tỏi. Nước sôi thì thả cải thìa, sôi lại là vớt."
+time = "5 phút"
+heat = "Lửa lớn nhất"
+uses = [
+  "Cà rốt",
+  "cải thìa",
+  "muối",
+  "dầu tỏi",
+]
+body = [
+  "Cắt đôi cây cải to, cà rốt cắt lát dày 2 mm (mì giòn) và sợi (mì xào).",
+  "Cho cà rốt vào từ lúc nước còn lạnh.",
+  "Nước sôi thì thả cải, sôi trở lại là nhấc ra ngay.",
+  "Ngâm nước đá nếu muốn rau giữ màu lâu.",
+]
+done = "Cải xanh bóng, cọng còn giòn."
+tip = "Trụng chung rau của cả hai món (cà rốt 40 g, cải thìa 80 g)."
+photos = [
+  { file = "b2", alt = "Nồi nước trụng rau có dầu tỏi" },
+]
+
+[[recipe.steps]]
+title = "Chiên mì giòn"
+art = "chien-ngap-dau"
+start = 516
+end = 600
+brief = "Đổ dầu không quá 1/3 nồi 18 cm, làm nóng 160–170 °C. Chiên mỗi lần 80 g mì tới vàng giòn, vớt ra để ráo."
+time = "Vài phút mỗi mẻ"
+heat = "Dầu 160–170 °C"
+uses = [
+  "260 g mì đã sơ chế",
+  "dầu chiên",
+]
+body = [
+  "Đo nhiệt độ dầu trước khi chiên.",
+  "Cho từng phần 80 g mì vào, canh vì dầu bọt lên rất nhanh.",
+  "Mì vàng đều thì vớt ra.",
+  "Để ráo dầu, xếp ra đĩa.",
+]
+done = "Bánh mì vàng ươm, gõ nghe giòn."
+tip = "Dùng mì trứng khô hay mì dễ trào dầu thì chiên trong chảo lớn."
+photos = [
+  { file = "b3", alt = "Vắt mì chiên vàng được vớt khỏi nồi dầu" },
+]
+
+[[recipe.steps]]
+title = "Ướp tôm và pha sốt"
+art = "uop"
+start = 600
+end = 721
+brief = "Lau khô tôm, ướp 1 muỗng cà phê đường, 1/5 muỗng cà phê muối, chút tiêu trắng. Pha sốt trong một chén, pha bột khoai tây với nước và rượu trong chén khác."
+time = "7 phút"
+uses = [
+  "Tôm",
+  "gia vị ướp",
+  "nước sốt",
+  "bột",
+]
+body = [
+  "Tôm lột vỏ, lấy chỉ đen, thấm khô rồi trộn gia vị ướp.",
+  "Khuấy nước canh với bột nêm, muối, đường, hắc xì dầu, dầu hào, 2 g rượu.",
+  "Pha 10 g bột với 8 g nước và 2 g rượu.",
+  "Để sẵn hai chén cạnh bếp.",
+]
+done = "Gia vị sốt tan hết, bột sệt mịn."
+tip = "Tôm mua về đã mặn thì bớt muối ướp. Không có tiêu trắng dùng tiêu đen."
+photos = [
+  { file = "b4", alt = "Tôm được ướp trong tô" },
+]
+
+[[recipe.steps]]
+title = "Chiên tôm"
+art = "xao-tom"
+start = 760
+end = 800
+brief = "Đun nóng 2 muỗng canh dầu tỏi, chiên tôm lửa lớn 1–1 phút 30 giây, trở ở giây 30. Tôm co lại, chuyển màu cam thì vớt riêng."
+time = "1–1,5 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu tỏi",
+  "tôm đã ướp",
+]
+body = [
+  "Chờ dầu nóng, nhúng đũa vào thấy sủi bọt.",
+  "Thả tôm vào, trải đều.",
+  "Trở tôm sau khoảng 30 giây.",
+  "Vớt tôm ra, bỏ phần nước tôm tiết ra.",
+]
+done = "Tôm cong, màu cam, thịt đục đều."
+photos = [
+  { file = "b5", alt = "Rót dầu tỏi vào chảo trước khi chiên tôm" },
+]
+
+[[recipe.steps]]
+title = "Xào rau và nấu sốt"
+art = "sot-soi"
+start = 800
+end = 875
+brief = "Giữ lửa lớn, đảo gừng 10 giây, thêm nấm hương 10 giây, rồi rau đã trụng 10 giây. Đổ chén nước sốt vào, sôi thì cho tôm vào."
+time = "2–3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Gừng",
+  "nấm",
+  "rau",
+  "nước sốt",
+  "tôm",
+]
+body = [
+  "Phi gừng cho thơm rồi cho nấm vào đảo.",
+  "Trút cà rốt, cải thìa đã trụng, đảo đều.",
+  "Khuấy lại chén sốt rồi đổ vào.",
+  "Sốt vừa sôi thì trả tôm vào, chờ sôi lại.",
+]
+done = "Sốt sôi đều, dậy mùi gừng và dầu hào."
+tip = "Nấm hương khô thì ngâm mềm trước."
+photos = [
+  { file = "b6", alt = "Chảo sốt có tôm, cải thìa và cà rốt đang sôi" },
+]
+
+[[recipe.steps]]
+title = "Làm sánh và chan"
+art = "ruoi-sot"
+start = 875
+end = 965
+brief = "Hạ lửa cho sốt sôi nhẹ, khuấy lại chén bột rồi rưới từ từ, tay kia đảo. Thêm ½ muỗng canh dầu tỏi, đảo 10 giây, chan lên mì giòn."
+time = "1 phút"
+heat = "Sôi nhẹ"
+uses = [
+  "Bột pha",
+  "dầu tỏi",
+  "mì giòn",
+]
+body = [
+  "Để sốt chỉ sôi lăn tăn thì bột không vón.",
+  "Rưới bột từ từ, đảo liên tục.",
+  "Thêm dầu tỏi, đảo đều rồi tắt bếp.",
+  "Chia mì 2 đĩa, chan sốt, rắc tiêu, thêm ngò nếu thích.",
+]
+done = "Sốt bóng mượt, sánh vừa, không quá đặc hay loãng."
+photos = [
+  { file = "b7", alt = "Muỗng sốt sánh bóng trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Trộn mì để xào"
+art = "tron-do"
+start = 245
+end = 313
+brief = "Khuấy hắc xì dầu, nước tương, đường (và bột ngọt nếu dùng), trộn vào 200 g mì cùng 1 muỗng canh dầu tỏi."
+time = "3 phút"
+uses = [
+  "200 g mì",
+  "gia vị",
+  "dầu tỏi",
+]
+body = [
+  "Khuấy tan hỗn hợp gia vị trong chén.",
+  "Rưới lên mì đã sơ chế.",
+  "Thêm dầu tỏi, dùng đũa trộn đều.",
+]
+done = "Sợi mì nhuộm nâu đều."
+tip = "Không có hắc xì dầu thì thay bằng nước tương."
+photos = [
+  { file = "b8", alt = "Tô mì đã trộn gia vị" },
+]
+
+[[recipe.steps]]
+title = "Xào mì rau cải"
+art = "xao-mien"
+start = 410
+end = 481
+brief = "Đun 1 muỗng canh dầu trong chảo lớn, đảo hành tây 10 giây, thêm rau đã trụng 10 giây, rồi cho mì vào xào lửa lớn khoảng 1 phút, rắc tiêu."
+time = "1,5 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu",
+  "hành tây",
+  "rau",
+  "mì đã trộn",
+]
+body = [
+  "Xào từng phần một cho mì thơm.",
+  "Đảo hành tây rồi tới cà rốt, cải thìa.",
+  "Cho mì vào, đảo nhanh tay khoảng 1 phút.",
+  "Rắc tiêu, đảo thêm 10 giây rồi nhấc ra.",
+]
+done = "Mì săn, khô ráo, bóng và thơm mùi dầu tỏi."
+tip = "Thích đậm thì thêm chút nước tương và hắc xì dầu."
+photos = [
+  { file = "b9", alt = "Chảo mì đang xào với cải thìa và hành tây" },
+]
+
+[[recipe]]
+slug = "bo-ap-chao-sot-tieu-den"
+name = "Bò áp chảo sốt tiêu đen"
+name_en = "Black pepper beef with bell peppers"
+aliases = ["bò sốt tiêu đen", "bò xào tiêu đen"]
+group = "stir_fry"
+tags = ["Thịt bò", "Ớt chuông", "Xào", "Cơm nhà"]
+servings = 3
+work = 35
+wait = 50
+tools = [
+  "Chảo lớn",
+  "Cối giã",
+  "Rổ",
+  "Khăn giấy",
+]
+tips = [
+  { title = "Chọn thịt", text = "Thăng chuột hoặc phi lê bò. Lọc bỏ gân và màng, thái ngang thớ dày 0,5–0,8 cm." },
+  { title = "Muối nở", text = "Dùng 5 g thì phải rửa thịt lại. Chỉ dùng 2 g thì không cần rửa. Thịt đã mềm sẵn có thể bỏ qua." },
+  { title = "Tiêu", text = "Giã vừa bể hột, ăn vẫn còn cảm giác cay và thơm." },
+  { title = "Làm trước", text = "Muốn ướp lâu hơn 30 phút thì để thịt trong ngăn mát tủ lạnh." },
+  { title = "Lỗi hay gặp", text = "Cho quá nhiều thịt một lần làm chảo nguội, thịt ra nước. Chia 2 mẻ." },
+]
+summary = "Thịt bò áp chảo lửa lớn, xào với ớt chuông và hành tây trong sốt tiêu đen thơm nồng. Thịt mềm, rau còn giòn."
+photo = "xong"
+photo_alt = "Tô bò sốt tiêu đen với ớt chuông xanh đỏ và hành lá"
+lighter = [
+  { text = "Dùng 18 g nước tương trong sốt thay vì 36 g", food = "nuoc-tuong", g = 18.0 },
+  { text = "Bỏ 5 g đường nâu trong sốt", food = "duong-nau", g = 5.0 },
+]
+notes = [
+  "Công thức cho 2 đến 3 phần ăn, QHealth tính 3 phần.",
+  "Nước tương dùng loại nhạt. Bột bắp có thể thay bằng bột năng.",
+  "Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "YnzylF5K7zk"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Ướp thịt"
+items = [
+  { name = "Thịt bò phi lê", food = "thit-bo", g = 500.0, unit = "~" },
+  { name = "Muối nở", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Rượu nấu ăn", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Dầu mè", food = "dau-me", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột bắp", food = "bot-bap", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.parts]]
+title = "Sốt"
+items = [
+  { name = "Đường nâu", food = "duong-nau", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước", qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Hắc xì dầu", food = "nuoc-tuong", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Giấm đen", food = "giam", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Dầu hào", food = "dau-hao", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Bột bắp làm sánh", food = "bot-bap", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước khuấy bột", qty = 2.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Xào"
+items = [
+  { name = "Ớt chuông xanh", food = "ot-chuong-xanh", g = 100.0, qty = 0.5, unit = "{0} trái" },
+  { name = "Ớt chuông đỏ", food = "ot-chuong-do", g = 100.0, qty = 0.5, unit = "{0} trái" },
+  { name = "Ớt xanh", food = "ot-tuoi", g = 30.0, qty = 1.0, unit = "{0} trái" },
+  { name = "Ớt đỏ", food = "ot-tuoi", g = 30.0, qty = 1.0, unit = "{0} trái" },
+  { name = "Hành tây", food = "hanh-tay", g = 70.0, qty = 0.5, unit = "{0} củ" },
+  { name = "Hành lá", qty = 2.0, unit = "{0} nhánh" },
+  { name = "Dầu ăn", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép" },
+  { name = "Tiêu hột giã", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Dầu mè", food = "dau-me", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Bơ", food = "bo", g = 10.0, qty = 0.67, unit = "{0} muỗng canh" },
+  { name = "Tiêu rắc mặt", qty = 0.33, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.steps]]
+title = "Thái thịt, trộn muối nở"
+art = "thai-bo"
+start = 42
+end = 120
+brief = "Lọc gân, thái 500 g bò ngang thớ dày 0,5–0,8 cm. Bóp đều với 5 g muối nở, để nghỉ 15–20 phút."
+time = "15–20 phút"
+uses = [
+  "500 g thịt bò",
+  "5 g muối nở",
+]
+body = [
+  "Rửa thịt, lọc bỏ hết gân và màng.",
+  "Thái ngang thớ thành lát dày 0,5–0,8 cm.",
+  "Đeo bao tay, trộn muối nở thấm đều.",
+  "Để nghỉ 15–20 phút.",
+]
+done = "Lát thịt hơi trơn và mềm tay."
+why = "Cắt ngang thớ và ướp muối nở giúp thịt mềm, không khô."
+photos = [
+  { file = "b1", alt = "Trộn muối nở vào thịt bò đã thái" },
+]
+
+[[recipe.steps]]
+title = "Rửa và vắt ráo"
+art = "de-rao"
+start = 120
+end = 158
+brief = "Xả thịt 2 lần bằng nước thường, bóp nhẹ cho sạch muối nở, vắt ráo rồi thấm khô bằng khăn giấy."
+time = "5 phút"
+uses = [
+  "Thịt đã ướp muối nở",
+]
+body = [
+  "Lần đầu đảo đều trong nước rồi vớt ra rổ.",
+  "Lần hai bóp kỹ hơn một chút.",
+  "Bóp cho ra nước.",
+  "Còn ướt thì thấm thêm bằng khăn giấy.",
+]
+done = "Thịt không còn chảy nước khi bóp nhẹ."
+photos = [
+  { file = "b2", alt = "Thịt bò để ráo trong rổ" },
+]
+
+[[recipe.steps]]
+title = "Ướp thịt"
+art = "uop"
+start = 158
+end = 211
+brief = "Trộn thịt với ngũ vị hương, đường, 1 muỗng canh nước tương, rượu, dầu mè và bột bắp. Bọc kín, để 30 phút."
+time = "30 phút"
+uses = [
+  "Thịt đã ráo",
+  "gia vị ướp",
+]
+body = [
+  "Cho ½ muỗng cà phê ngũ vị hương và 2 g đường.",
+  "Thêm nước tương, rượu, dầu mè, mỗi thứ đúng lượng.",
+  "Rắc 3 g bột bắp, bóp đều cho thấm.",
+  "Bọc kín, để nghỉ 30 phút; trời nóng thì để ngăn mát.",
+]
+done = "Thịt bóng, hút hết gia vị, đáy thau không đọng nước."
+why = "Ngũ vị hương giúp át mùi muối nở."
+photos = [
+  { file = "b3", alt = "Thêm bột bắp vào thịt đang ướp" },
+]
+
+[[recipe.steps]]
+title = "Pha sốt, giã tiêu"
+art = "nuoc-tron"
+start = 211
+end = 310
+brief = "Khuấy tan đường nâu, nước, bột nêm, nước tương, hắc xì dầu, giấm đen, dầu hào. Pha riêng 3 g bột bắp với 30 ml nước. Giã tiêu vừa bể."
+time = "8 phút"
+uses = [
+  "Nguyên liệu sốt",
+  "tiêu hột",
+]
+body = [
+  "Cho các thứ làm sốt vào một chén, khuấy tan đường.",
+  "Chén khác hòa bột bắp với 2 muỗng canh nước.",
+  "Giã tiêu hột cho vừa bể, đừng mịn.",
+  "Cắt ớt chuông thành sợi, ớt trái khoanh, hành tây múi, hành lá xéo.",
+]
+done = "Sốt nâu sẫm, đường tan hết."
+photos = [
+  { file = "b4", alt = "Chén sốt đã khuấy đều" },
+]
+
+[[recipe.steps]]
+title = "Áp chảo mẻ 1"
+art = "xao-bo"
+start = 380
+end = 435
+brief = "Làm nóng chảo lửa lớn với 1½ muỗng canh dầu, áp chảo nửa phần thịt, đảo nhẹ cho chín khoảng 90% rồi đổ ra tô."
+time = "1–2 phút"
+heat = "Lửa lớn nhất"
+uses = [
+  "½ thịt đã ướp",
+  "1½ muỗng canh dầu",
+]
+body = [
+  "Đợi chảo thật nóng.",
+  "Trải thịt ra, để xém mặt rồi mới đảo nhẹ.",
+  "Thịt vừa đổi màu gần hết thì đổ ra tô sạch.",
+]
+done = "Mặt thịt xém nâu, còn chút xíu hồng, chảo không đọng nước."
+tip = "Thịt sẽ chín hẳn khi xào lại trong sốt."
+photos = [
+  { file = "b5", alt = "Cho mẻ thịt đầu vào chảo nóng" },
+]
+
+[[recipe.steps]]
+title = "Áp chảo mẻ 2"
+art = "xao-bo"
+start = 435
+end = 455
+brief = "Thêm 1½ muỗng canh dầu vào chảo, áp chảo nửa thịt còn lại trên lửa lớn đến khi xém cạnh, chín khoảng 90%."
+time = "1–2 phút"
+heat = "Lửa lớn"
+uses = [
+  "½ thịt còn lại",
+  "1½ muỗng canh dầu",
+]
+body = [
+  "Đợi chảo nóng lại.",
+  "Trải thịt ra chảo.",
+  "Đảo nhẹ cho xém đều rồi đổ ra tô.",
+]
+done = "Thịt thơm, xém cạnh, không ra nước."
+photos = [
+  { file = "b6", alt = "Chảo nóng chờ mẻ thịt thứ hai" },
+]
+
+[[recipe.steps]]
+title = "Phi tỏi, xào rau"
+art = "xao-rau"
+start = 455
+end = 515
+brief = "Thêm 1 muỗng canh dầu, phi tỏi và tiêu khoảng 10 giây. Cho ớt chuông đảo 15–20 giây, rồi hành tây thêm 10–15 giây."
+time = "1 phút"
+heat = "Lửa lớn"
+uses = [
+  "1 muỗng canh dầu",
+  "tỏi",
+  "tiêu",
+  "ớt chuông",
+  "hành tây",
+]
+body = [
+  "Phi 2 tép tỏi băm cho vừa thơm.",
+  "Cho 1 muỗng cà phê tiêu, đảo nhanh khoảng 10 giây.",
+  "Cho ớt chuông vào đảo 15–20 giây.",
+  "Thêm hành tây, đảo 10–15 giây.",
+]
+done = "Thơm mùi tiêu, rau bóng dầu và còn giòn."
+why = "Xào tiêu trong dầu giúp sốt dậy mùi."
+photos = [
+  { file = "b7", alt = "Phi tiêu với tỏi" },
+  { file = "b7b", alt = "Ớt chuông đang xào" },
+]
+
+[[recipe.steps]]
+title = "Cho thịt và sốt"
+art = "sot-soi"
+start = 515
+end = 570
+brief = "Trút thịt vào đảo nhanh, rưới sốt. Sốt sôi thì hạ lửa nhỏ, cho bột bắp đã khuấy lại, đảo đều rồi tăng lửa cho sệt."
+time = "1–2 phút"
+heat = "Lớn, hạ khi cho bột"
+uses = [
+  "Thịt đã áp chảo",
+  "sốt",
+  "bột bắp pha nước",
+]
+body = [
+  "Cho thịt và nước thịt vào, đảo nhanh.",
+  "Rưới sốt, đảo đều đến khi sôi.",
+  "Hạ lửa nhỏ, khuấy lại chén bột rồi cho vào.",
+  "Tăng lửa lớn, đảo đến khi sốt sôi lại và sệt.",
+]
+done = "Sốt sệt, bám bóng quanh thịt; thịt không còn hồng."
+tip = "Quen tay thì giữ lửa lớn luôn cũng được."
+photos = [
+  { file = "b8", alt = "Thịt và rau đảo trong sốt" },
+]
+
+[[recipe.steps]]
+title = "Thêm bơ, bày món"
+art = "to-canh"
+start = 570
+end = 625
+brief = "Thêm dầu mè, bơ và ớt trái, đảo khoảng 5 giây rồi tắt bếp. Bày ra, rắc tiêu và hành lá, ăn nóng với cơm."
+time = "2 phút"
+heat = "Lửa lớn"
+uses = [
+  "Dầu mè",
+  "bơ",
+  "ớt trái",
+  "tiêu",
+  "hành lá",
+]
+body = [
+  "Cho 1 muỗng canh dầu mè và 10 g bơ.",
+  "Đảo sơ cho bơ tan.",
+  "Cho ớt xanh, ớt đỏ, đảo khoảng 5 giây.",
+  "Bày ra đĩa hay chảo gang, rưới sốt, rắc 1/3 muỗng cà phê tiêu và hành lá.",
+]
+done = "Thịt rau bóng mượt, thơm mùi tiêu và bơ."
+photos = [
+  { file = "b9", alt = "Thêm dầu mè vào chảo bò" },
+]
+
+[[recipe]]
+slug = "hu-tieu-xao-bo"
+name = "Hủ tiếu xào bò kiểu nhà hàng Hoa"
+name_en = "Chinese restaurant style beef stir-fried rice noodles"
+aliases = ["hủ tiếu xào bò", "phở xào bò", "thịt bò ướp mềm"]
+group = "stir_fry"
+tags = ["Thịt bò", "Hủ tiếu", "Xào", "Món Hoa"]
+servings = 4
+work = 50
+wait = 60
+tools = [
+  "Chảo lớn",
+  "Nồi",
+  "Rổ",
+  "Cây vét bột",
+]
+tips = [
+  { title = "Chọn thịt", text = "Thăn bò, thăn chuột hay thăn ngoại đều làm được. Thịt đông đá phải rã đông hoàn toàn rồi mới ướp." },
+  { title = "Thay nguyên liệu", text = "Không có tinh bột khoai tây thì dùng bột năng hoặc bột bắp. Nước tro tàu không bắt buộc." },
+  { title = "Làm trước", text = "Thịt đã ướp và áo dầu có thể cất tủ lạnh, khi ăn mới xào." },
+  { title = "Lỗi hay gặp", text = "Cho nhiều thịt một lần thì chảo nguội, thịt ra nước. Đảo hủ tiếu quá nhiều thì sợi nát." },
+  { title = "Ăn lúc nào", text = "Ngon nhất trong 30 phút sau khi xào." },
+]
+summary = "Thịt bò ướp ngậm nước nên mềm ẩm, xào lửa lớn cho xém cạnh, rồi đảo chung với sợi hủ tiếu dai và cải thìa."
+photo = "xong"
+photo_alt = "Dĩa hủ tiếu xào bò với cải thìa và giá"
+warning = "Thịt trong món này dễ còn tái ở giữa. Tổ chức Y tế Thế giới khuyên nấu chín kỹ, ít nhất 70 °C, nước thịt trong, không hồng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu nên ăn thịt chín hẳn."
+lighter = [
+  { text = "Dùng 1 muỗng canh nước tương trong sốt thay vì 2", food = "nuoc-tuong", g = 18.0 },
+  { text = "Xào bò với 2 muỗng canh dầu thay vì 4", food = "dau-an", g = 26.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 4 phần.",
+  "Kênh có nói thêm 1 muỗng cà phê bột ngọt vào nước ướp, không ăn thì bỏ. Bảng nguyên liệu không ghi nên ở đây không tính.",
+  "Nước, muối và dầu trụng cải phần lớn bỏ đi, chỉ tính phần bám vào rau.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Muối nở, Nước tro tàu chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+
+[recipe.video]
+id = "jffqanw1RVI"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Ướp thịt"
+items = [
+  { name = "Thịt bò", food = "thit-bo", g = 500.0, qty = 1.0, unit = "{0} miếng" },
+  { name = "Tỏi", food = "toi", g = 9.0, qty = 3.0, unit = "{0} tép" },
+  { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột khoai tây", food = "bot-bap", g = 5.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Nước tương", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
+  { name = "Dầu hào", food = "dau-hao", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Nước tro tàu", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Nước", qty = 5.0, unit = "{0} muỗng canh" },
+  { name = "Dầu áo thịt", food = "dau-an", g = 20.0, qty = 1.5, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Hủ tiếu và rau"
+items = [
+  { name = "Hủ tiếu khô", food = "bun-kho", g = 400.0, qty = 1.0, unit = "{0} gói" },
+  { name = "Cải thìa", food = "cai-thia", g = 250.0, qty = 1.0, unit = "{0} bó" },
+  { name = "Giá", food = "gia-do", g = 50.0, qty = 1.0, unit = "{0} nắm" },
+  { name = "Hành tây", food = "hanh-tay", g = 50.0, qty = 0.25, unit = "{0} củ" },
+  { name = "Gừng", food = "gung", g = 10.0, qty = 1.0, unit = "{0} nhánh" },
+  { name = "Tỏi", food = "toi", g = 3.0, qty = 1.0, unit = "{0} tép" },
+  { name = "Muối trụng cải", food = "muoi-an", g = 1.0, unit = "dùng 1 muỗng cà phê", assumed = true },
+  { name = "Dầu trụng cải", food = "dau-an", g = 2.0, unit = "dùng 1 muỗng canh", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Xào"
+items = [
+  { name = "Dầu xào bò", food = "dau-an", g = 52.0, qty = 4.0, unit = "{0} muỗng canh" },
+  { name = "Dầu xào hủ tiếu", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu xào gừng", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+]
+
+[[recipe.parts]]
+title = "Sốt"
+items = [
+  { name = "Nước tương", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Hắc xì dầu", food = "nuoc-tuong", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Dầu hào", food = "dau-hao", g = 27.0, qty = 1.5, unit = "{0} muỗng canh" },
+  { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Tiêu", qty = 0.5, unit = "{0} muỗng cà phê" },
+]
+
+[[recipe.steps]]
+title = "Cắt thịt bò"
+art = "thai-bo"
+start = 56
+end = 109
+brief = "Rửa 500 g thịt bò, cắt bỏ mỡ và gân, rồi cắt ngang thớ thành lát dày khoảng 0,5 cm."
+time = "10 phút"
+uses = [
+  "Thịt bò",
+]
+body = [
+  "Thịt đông đá thì rã đông hoàn toàn trước.",
+  "Lạng bỏ chỗ mỡ và gân.",
+  "Nhìn chiều thớ rồi cắt ngang thớ.",
+  "Cắt đều tay, mỗi lát dày khoảng 0,5 cm.",
+]
+done = "Lát thịt dày đều, thấy rõ thớ bị cắt ngang."
+why = "Lát hơi dày thì ngoài xém vàng mà trong vẫn ẩm. Cắt ngang thớ thịt không dai."
+photos = [
+  { file = "b1", alt = "Thịt bò cắt lát dày trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Pha nước, ướp thịt"
+art = "uop"
+start = 109
+end = 254
+brief = "Ép nhuyễn 3 tép tỏi, khuấy tan với muối, ngũ vị hương, muối nở, tinh bột, nước tương, dầu hào, nước tro tàu và 5 muỗng canh nước, rồi trộn vào thịt."
+time = "10 phút"
+uses = [
+  "Thịt bò",
+  "tỏi",
+  "gia vị ướp",
+  "5 muỗng canh nước",
+]
+body = [
+  "Ép hoặc băm nhuyễn tỏi.",
+  "Khuấy các gia vị và nước cho tan hết.",
+  "Đổ vào thịt, đeo bao tay.",
+  "Bóp trộn nhẹ như xoa bóp cho thịt ngậm nước.",
+]
+done = "Nước ướp bám đều, miếng thịt nào cũng được trộn."
+tip = "Dùng muối nở (baking soda), không phải bột nổi."
+photos = [
+  { file = "b2", alt = "Chén nước ướp đang pha" },
+  { file = "b2b", alt = "Thịt bò đã trộn nước ướp" },
+]
+
+[[recipe.steps]]
+title = "Cho thịt nghỉ, áo dầu"
+art = "de-rao"
+start = 254
+end = 314
+brief = "Để thịt nghỉ 60 phút, cứ 15 phút trộn một lần cho tới khi hút hết nước, rồi trộn thêm 1,5 muỗng canh dầu."
+time = "60 phút"
+uses = [
+  "Thịt đã ướp",
+  "1,5 muỗng canh dầu",
+]
+body = [
+  "Đậy thịt lại, trời nóng thì để trong tủ lạnh.",
+  "Khoảng 15 phút trộn một lần, chừng 2 lần là nước thấm hết.",
+  "Đủ 60 phút thì cho dầu vào trộn đều.",
+]
+done = "Đáy tô không còn nước, mặt thịt bóng dầu."
+why = "Lớp dầu giữ cho thịt mềm, xào không bị khô."
+photos = [
+  { file = "b3", alt = "Thịt đã hút hết nước, rưới thêm dầu" },
+]
+
+[[recipe.steps]]
+title = "Sơ chế rau, pha sốt"
+art = "nuoc-tron"
+start = 346
+end = 438
+brief = "Cắt cải thìa thành sợi, hành tây và gừng cắt sợi. Khuấy nước tương, hắc xì dầu, dầu hào và đường cho tan."
+time = "10 phút"
+uses = [
+  "Cải thìa",
+  "giá",
+  "hành tây",
+  "gừng",
+  "phần sốt",
+]
+body = [
+  "Tách bẹ cải, rửa sạch, cắt sợi to cỡ sợi hủ tiếu.",
+  "Rửa giá, để ráo.",
+  "Cắt sợi nhỏ 50 g hành tây và 10 g gừng.",
+  "Khuấy chén sốt cho tan đường, để sẵn.",
+]
+done = "Rau ráo, chén sốt không còn hạt đường dưới đáy."
+why = "Xào lửa lớn rất nhanh nên mọi thứ phải để sẵn."
+photos = [
+  { file = "b4", alt = "Chén sốt đang pha" },
+]
+
+[[recipe.steps]]
+title = "Luộc hủ tiếu"
+art = "noi-soi"
+start = 438
+end = 695
+brief = "Nấu nước sôi mạnh, cho 400 g hủ tiếu khô vào luộc lửa vừa 8–10 phút, đổ ra rổ, xả nước lạnh rồi để thật ráo."
+time = "8–10 phút"
+heat = "Lửa vừa, giữ sôi"
+uses = [
+  "Hủ tiếu khô",
+  "nước",
+]
+body = [
+  "Chờ nước sôi hẳn mới cho sợi vào.",
+  "Giữ nước sôi suốt lúc luộc.",
+  "8 phút thì sợi dai, 10 phút thì mềm vừa.",
+  "Đổ ra rổ, xả nước lạnh cho sạch nhớt.",
+  "Xới tơi, để ráo hẳn.",
+]
+done = "Sợi nguội, tơi, săn, rổ không còn nhỏ nước."
+tip = "Nước nguội hay chỉ sôi lăn tăn thì sợi dễ bở."
+photos = [
+  { file = "b5", alt = "Sợi hủ tiếu đang luộc" },
+  { file = "b5b", alt = "Xả hủ tiếu dưới vòi nước lạnh" },
+]
+
+[[recipe.steps]]
+title = "Trụng cải thìa"
+art = "noi-soi"
+start = 467
+end = 510
+brief = "Đun 1 lít nước với 1 muỗng cà phê muối và 1 muỗng canh dầu cho sôi bùng, trụng cải 15–20 giây rồi vớt ra để ráo."
+time = "20 giây"
+heat = "Lửa lớn"
+uses = [
+  "Cải thìa",
+  "muối",
+  "dầu",
+]
+body = [
+  "Cho muối và dầu vào nước.",
+  "Chờ nước sôi sùng sục mới thả cải.",
+  "Nước vừa sôi lại là nhấc xuống ngay.",
+  "Đổ ra rổ cho ráo.",
+]
+done = "Cải xanh bóng, còn giòn."
+photos = [
+  { file = "b6", alt = "Vớt cải thìa đã trụng" },
+]
+
+[[recipe.steps]]
+title = "Xào thịt bò"
+art = "xao-bo"
+start = 514
+end = 640
+brief = "Làm chảo thật nóng với 2 muỗng canh dầu, xào từng nửa lượng thịt ở lửa lớn nhất cho xém vàng. Mẻ sau thêm 2 muỗng canh dầu nữa."
+time = "2 mẻ, vài phút"
+heat = "Lửa lớn nhất"
+uses = [
+  "Thịt bò",
+  "4 muỗng canh dầu",
+  "chút tỏi",
+]
+body = [
+  "Thả chút tỏi vào dầu, tỏi sôi mạnh và thơm thì vớt ra.",
+  "Cho nửa lượng thịt vào, trải ra, đảo nhanh.",
+  "Thấy cạnh thịt xém vàng thì múc ra tô.",
+  "Làm mẻ thứ hai y như vậy, giữ lại dầu trong tô.",
+]
+done = "Thịt kêu xèo, ngoài vàng xém, chảo không đọng nước."
+tip = "Muốn chín hẳn thì xào tới khi giữa lát thịt hết hồng, ít nhất 70 °C."
+why = "Chia hai mẻ để chảo đủ nóng, thịt chín đều và thơm."
+photos = [
+  { file = "b7", alt = "Thịt bò xào xém trong chảo" },
+  { file = "b7b", alt = "Tô thịt bò đã xào" },
+]
+
+[[recipe.steps]]
+title = "Áp chảo hủ tiếu"
+art = "xao-mien"
+start = 695
+end = 748
+brief = "Phi 1 tép tỏi đập dập với 1 muỗng canh dầu, cho hết hủ tiếu vào, đảo từ dưới lên tới khi sợi nóng và thơm rồi trút ra."
+time = "1–2 phút"
+heat = "Lửa lớn"
+uses = [
+  "Hủ tiếu đã ráo",
+  "1 tép tỏi",
+  "1 muỗng canh dầu",
+]
+body = [
+  "Chờ tỏi thơm, dầu nóng.",
+  "Cho sợi vào.",
+  "Dùng cây vét bột xúc từ đáy lên, đảo nhẹ.",
+  "Sợi nóng là trút ra ngay.",
+]
+done = "Sợi nóng, thơm, hơi săn, không dính cục."
+tip = "Xào lâu thì sợi dính lại."
+photos = [
+  { file = "b8", alt = "Phi tỏi trong chảo để xào sợi" },
+]
+
+[[recipe.steps]]
+title = "Xào chung và nêm"
+art = "xao-mien"
+start = 748
+end = 865
+brief = "Xào thơm gừng, hành tây với 1 muỗng canh dầu, cho hủ tiếu vào áp chảo, thêm thịt bò và sốt đảo 30–45 giây, rồi cho giá, cải và tiêu."
+time = "3 phút"
+heat = "Lửa lớn"
+uses = [
+  "Gừng",
+  "hành tây",
+  "hủ tiếu",
+  "thịt bò",
+  "sốt",
+  "giá",
+  "cải",
+  "tiêu",
+]
+body = [
+  "Đảo sơ gừng cho thơm, thêm hành tây đảo nhanh.",
+  "Cho hủ tiếu vào, lấy đũa gỡ tơi, để yên cho hơi xém đáy.",
+  "Cho thịt bò và nước thịt vào, đẩy nhẹ.",
+  "Rưới hết sốt, trộn 30–45 giây.",
+  "Thêm giá, cải, ½ muỗng cà phê tiêu, đảo đều.",
+]
+done = "Sợi nâu đều, thịt nóng hổi và không còn hồng, rau còn giòn."
+tip = "Lúc mới múc sợi hơi ướt, đợi 3–4 phút là ráo và săn lại."
+photos = [
+  { file = "b9", alt = "Cho thịt bò lên hủ tiếu trong chảo" },
+]
+
+[[recipe]]
+slug = "tom-sot-bo-mat-ong"
+name = "Tôm sốt bơ mật ong"
+name_en = "Honey butter shrimp"
+aliases = ["tôm chiên sốt bơ mật ong", "tôm sốt mật ong"]
+group = "stir_fry"
+tags = ["Tôm", "Chiên", "Đãi tiệc", "Nhanh gọn"]
+servings = 5
+work = 45
+wait = 30
+tools = [
+  "Nồi chiên",
+  "Chảo lớn",
+  "Dao mũi nhọn",
+  "Rây",
+]
+tips = [
+  { title = "Chọn tôm", text = "Cỡ 13–15 hoặc 16–20, còn đầu hay bỏ đầu đều được." },
+  { title = "Làm trước", text = "Chuẩn bị sẵn mọi thứ, khách tới mới nấu sốt và trộn tôm." },
+  { title = "Thay thế", text = "Không có bột khoai tây thì dùng bột bắp hoặc bột năng; không có giấm rượu trắng thì dùng giấm gạo." },
+  { title = "Độ cay", text = "Ớt bột 1 g cay nhẹ, tối đa 3 g; bỏ ớt bột thì trẻ nhỏ ăn được." },
+  { title = "Thêm mùi", text = "Có thể phi sả băm trong bơ trước khi cho gia vị khô." },
+]
+summary = "Tôm áo bột khoai tây chiên nhanh rồi đảo với sốt bơ, mật ong, tương ớt và hành tây. Đậm đà, thơm, làm nhanh để đãi tiệc."
+photo = "xong"
+photo_alt = "Đĩa tôm áo sốt đỏ cam với hành tây và ngò"
+lighter = [
+  { text = "Bớt mật ong, dùng 30 g thay vì 50 g", food = "mat-ong", g = 20.0 },
+  { text = "Dùng 30 g bơ thay vì 50 g", food = "bo", g = 20.0 },
+  { text = "Bớt muối, dùng 2 g thay vì 4 g", food = "muoi-an", g = 2.0 },
+]
+notes = [
+  "Kênh không ghi món này cho mấy người ăn. QHealth chia 5 phần, mỗi phần khoảng 6 con.",
+  "Dầu chiên ngập dùng 1 lít, chỉ tính phần thấm vào tôm (ước 45 g). Phần tôm ăn được ước khoảng 440 g.",
+  "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
+  "Bột ớt chuông, Bột tỏi, Bột hành chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "tN2NXxAYSss"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Tôm chiên"
+items = [
+  { name = "Tôm (phần ăn)", food = "tom", g = 440.0, qty = 800.0, unit = "{0} g", assumed = true },
+  { name = "Bột khoai tây", food = "bot-bap", g = 24.0, qty = 3.0, unit = "{0} muỗng canh", assumed = true },
+  { name = "Dầu chiên (thấm)", food = "dau-an", g = 45.0, qty = 1.0, unit = "{0} lít", assumed = true },
+]
+
+[[recipe.parts]]
+title = "Sốt bơ mật ong"
+items = [
+  { name = "Bột ớt chuông", g = 4.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Ớt bột", food = "ot-bot", g = 1.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột tỏi", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột hành", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 4.0, qty = 0.67, unit = "{0} muỗng cà phê" },
+  { name = "Giấm rượu trắng", food = "giam", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
+  { name = "Tương ớt", food = "tuong-ot", g = 50.0, qty = 3.0, unit = "{0} muỗng canh" },
+  { name = "Mật ong", food = "mat-ong", g = 50.0, qty = 3.0, unit = "{0} muỗng canh" },
+  { name = "Sốt Worcester", food = "sot-worcestershire", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bơ", food = "bo", g = 50.0, qty = 50.0, unit = "{0} g" },
+  { name = "Hành tây", food = "hanh-tay", g = 100.0, qty = 1.0, unit = "{0} củ nhỏ" },
+]
+
+[[recipe.steps]]
+title = "Rã đông tôm"
+art = "ngam-nuoc"
+start = 53
+end = 86
+brief = "Xả nước lạnh cho tan lớp đá, để 5 phút rồi xả tiếp, làm vậy 20–30 phút đến khi tôm mềm. Để ráo 5 phút."
+time = "30 phút"
+uses = [
+  "800 g tôm",
+]
+body = [
+  "Xả nước lạnh lên tôm đông.",
+  "Nghỉ 5 phút, xả lại nhiều lần.",
+  "Tôm mềm thì vớt ra rổ cho ráo.",
+]
+done = "Tôm mềm, tách rời, không còn đá."
+why = "Rã đông nhanh bằng nước lạnh giữ tôm tươi ngon."
+photos = [
+  { file = "b1", alt = "Tôm đang rã đông trên khay" },
+]
+
+[[recipe.steps]]
+title = "Chẻ lưng, lấy chỉ"
+art = "tom"
+start = 86
+end = 115
+brief = "Dùng dao mũi nhọn chẻ dọc sống lưng từ trên xuống, lấy chỉ đen ra, để tôm ráo."
+time = "10 phút"
+uses = [
+  "Tôm đã rã đông",
+]
+body = [
+  "Giữ tôm chắc tay.",
+  "Chẻ dọc xuống, không cắt ngang vỏ.",
+  "Khều bỏ chỉ đen.",
+  "Để ráo, thấm khô.",
+]
+done = "Lưng tôm hở đều, sạch chỉ."
+tip = "Cắt ngang vỏ dễ trượt dao đứt tay."
+photos = [
+  { file = "b2", alt = "Chẻ lưng và lấy chỉ tôm" },
+]
+
+[[recipe.steps]]
+title = "Pha gia vị sốt"
+art = "nuoc-tron"
+start = 115
+end = 245
+brief = "Trộn bột ớt chuông, ớt bột, bột tỏi, bột hành, muối. Đong sẵn giấm, tương ớt, mật ong, sốt Worcester; cắt hành tây múi cau."
+time = "10 phút"
+uses = [
+  "Các gia vị khô, giấm, tương ớt, mật ong, sốt Worcester, hành tây",
+]
+body = [
+  "Khuấy đều năm món khô trong chén.",
+  "Đong riêng các món ướt.",
+  "Bổ đôi hành tây, cắt múi cau, tách rời.",
+]
+done = "Gia vị khô đỏ đều một màu, đủ đồ sẵn bên bếp."
+tip = "Chọn bột tỏi, bột hành không pha muối kẻo mặn."
+photos = [
+  { file = "b3", alt = "Chén gia vị khô màu đỏ" },
+  { file = "b3b", alt = "Cắt hành tây múi cau" },
+]
+
+[[recipe.steps]]
+title = "Áo bột tôm"
+art = "tron-do"
+start = 282
+end = 316
+brief = "Chia mẻ 10–12 con, mỗi mẻ cho 1 muỗng canh bột khoai tây, xóc đều cho bột áo mỏng."
+time = "5 phút"
+uses = [
+  "Tôm, bột khoai tây",
+]
+body = [
+  "Cho một mẻ tôm vào thau.",
+  "Rắc 1 muỗng canh bột.",
+  "Xóc hoặc trộn tay cho đều.",
+  "Áo xong chiên ngay, làm từng mẻ.",
+]
+done = "Mỗi con tôm có lớp bột mỏng đều."
+why = "Lớp bột đỡ văng dầu và giúp tôm bám sốt."
+photos = [
+  { file = "b4", alt = "Thau tôm áo bột khoai tây" },
+]
+
+[[recipe.steps]]
+title = "Chiên nhanh"
+art = "chien-ngap-dau"
+start = 316
+end = 384
+brief = "Đun dầu 180°C, chiên mỗi mẻ 10–12 con khoảng 1–2 phút. Tôm co lại, chín đều thì vớt ra rây, không chờ vàng."
+time = "1–2 phút/mẻ"
+heat = "Lửa lớn, 180°C"
+uses = [
+  "Tôm áo bột, dầu chiên",
+]
+body = [
+  "Đun dầu đủ nóng.",
+  "Thả tôm, đảo nhẹ.",
+  "Thấy tôm cong lại, đổi màu đỏ, thịt đục thì vớt.",
+  "Để trên rây cho ráo dầu.",
+]
+done = "Vỏ đỏ cam, thịt đục đến giữa, tôm vừa cong."
+why = "Chiên lâu tôm co, khô và mất ngọt."
+photos = [
+  { file = "b5", alt = "Tôm đang chiên trong dầu sôi" },
+  { file = "b5b", alt = "Tôm chiên vớt ra rây" },
+]
+
+[[recipe.steps]]
+title = "Xào gia vị với bơ"
+art = "phi-thom"
+start = 403
+end = 435
+brief = "Đun chảy 50 g bơ lửa vừa, cho gia vị khô vào đảo 10–15 giây đến khi thơm."
+time = "2 phút"
+heat = "Lửa vừa"
+uses = [
+  "Bơ, gia vị khô",
+]
+body = [
+  "Cho bơ vào chảo lớn, để lửa vừa.",
+  "Bơ tan hết thì đổ gia vị khô.",
+  "Đảo đều, giữ sôi nhẹ.",
+]
+done = "Bơ đỏ cam, thơm, không cháy."
+why = "Bơ rất dễ cháy khi lửa lớn."
+photos = [
+  { file = "b6", alt = "Bơ tan chảy trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Nấu sốt"
+art = "sot-soi"
+start = 435
+end = 499
+brief = "Thêm tương ớt, mật ong, sốt Worcester, giấm, khuấy đều, giữ sôi nhẹ khoảng 30 giây."
+time = "1 phút"
+heat = "Lửa vừa"
+uses = [
+  "Tương ớt, mật ong, sốt Worcester, giấm",
+]
+body = [
+  "Cho lần lượt tương ớt, mật ong, Worcester, giấm.",
+  "Khuấy đều.",
+  "Để sôi nhẹ, nếm lại.",
+]
+done = "Sốt sôi lăn tăn, hơi sánh, đậm đà."
+tip = "Muốn dư nhiều sốt thì làm gấp đôi."
+photos = [
+  { file = "b7", alt = "Sốt bơ mật ong sôi trong chảo" },
+]
+
+[[recipe.steps]]
+title = "Đảo tôm với sốt"
+art = "xao-tom"
+start = 499
+end = 531
+brief = "Cho hành tây đảo khoảng 10 giây, cho tôm vào xóc đều đến khi áo sốt thì nhấc ngay."
+time = "1 phút"
+heat = "Lửa vừa"
+uses = [
+  "Hành tây, tôm chiên, sốt",
+]
+body = [
+  "Đảo hành tây, không cần chín.",
+  "Trút tôm vào.",
+  "Xóc nhanh cho sốt bám đều.",
+  "Nhấc khỏi bếp, dọn với bánh mì hoặc cơm.",
+]
+done = "Tôm bóng sốt, hành tây còn giòn."
+why = "Nấu lâu sốt đặc lại, tôm cứng."
+photos = [
+  { file = "b8", alt = "Cho hành tây vào chảo sốt" },
+  { file = "b8b", alt = "Đảo tôm cho áo đều sốt" },
+]
+
+[[recipe]]
+slug = "mi-xao-gion-hai-san-chua-ngot"
+name = "Mì xào giòn hải sản chua ngọt"
+name_en = "Crispy noodles with sweet and sour seafood, plus a traditional version"
+aliases = ["mì xào dòn", "mì xào giòn hải sản", "mì xào giòn truyền thống"]
+group = "stir_fry"
+tags = ["Mì", "Hải sản", "Xào", "Chiên"]
+servings = 2
+work = 55
+wait = 0
+tools = [
+  "Nồi 18 cm",
+  "Nồi nhỏ",
+  "Chảo",
+  "Vá lưới",
+  "Nhiệt kế dầu",
+]
+tips = [
+  { title = "Chọn mì", text = "Dùng mì tàu tươi tự làm hoặc mua. Mì tự làm để tủ lạnh 5–7 ngày, lâu hơn thì cấp đông." },
+  { title = "Đổi hải sản", text = "Không có sò điệp thì chỉ dùng tôm và mực." },
+  { title = "Lỗi hay gặp", text = "Chiên hay xào hải sản lâu quá thì dai, cứng." },
+  { title = "Ăn liền", text = "Chan sốt xong ăn ngay, để lâu mì mềm." },
+]
+summary = "Mì chiên giòn tạo trũng, chan hải sản sốt chua ngọt hơi cay. Kèm công thức sốt truyền thống với bông cải, cà rốt."
+photo = "xong"
+photo_alt = "Đĩa mì chiên giòn phủ tôm, mực, sò điệp và ớt chuông sốt đỏ"
+lighter = [
+  { text = "Sốt chua ngọt dùng 8 g đường thay vì 15 g", food = "duong-kinh", g = 7.0 },
+  { text = "Sốt truyền thống dùng 5 g đường thay vì 10 g", food = "duong-kinh", g = 5.0 },
+]
+notes = [
+  "2 phần ăn: mỗi công thức là 1 phần với 1 vắt mì 80 g. Làm cả hai thì được 2 đĩa khác vị.",
+  "Dầu chiên chỉ tính phần ngấm vào món, lượng ước lượng. Lượng từng loại hải sản và từng loại rau (khi kênh chỉ ghi tổng) cũng là ước lượng.",
+]
+refs = ["tp-usda-sr28"]
+
+[recipe.video]
+id = "yUF5KzzQBuk"
+channel = "Diễm Nauy"
+channel_url = "https://www.youtube.com/@Di%E1%BB%85mNauy"
+handle = "@DiễmNauy"
+channel_id = "UCZMc6al8vPxv1pTck9wECXg"
+viewed = "2026-12-26"
+
+[[recipe.parts]]
+title = "Mì và hải sản"
+items = [
+  { name = "Mì tàu tươi", food = "mi-trung", g = 160.0, qty = 2.0, unit = "{0} vắt" },
+  { name = "Dầu chiên", food = "dau-an", g = 30.0, unit = "ngấm vào", assumed = true },
+  { name = "Tôm lột vỏ", food = "tom", g = 80.0, assumed = true },
+  { name = "Mực làm sạch", food = "muc", g = 60.0, assumed = true },
+  { name = "Sò điệp", food = "so-diep", g = 60.0, assumed = true },
+  { name = "Gừng rửa mực", unit = "vài lát" },
+]
+
+[[recipe.parts]]
+title = "Chua ngọt"
+items = [
+  { name = "Ớt chuông", food = "ot-chuong-do", g = 35.0, assumed = true },
+  { name = "Hành tây", food = "hanh-tay", g = 15.0, assumed = true },
+  { name = "Hành lá", food = "hanh-la", g = 10.0, qty = 1.0, unit = "{0} nhánh" },
+  { name = "Cần ta", qty = 10.0, unit = "{0} g" },
+  { name = "Tỏi băm", food = "toi", g = 10.0 },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0 },
+  { name = "Đường", food = "duong-kinh", g = 15.0 },
+  { name = "Tương ớt", food = "tuong-ot", g = 20.0 },
+  { name = "Tương cà", food = "tuong-ca", g = 25.0 },
+  { name = "Dầu hào", food = "dau-hao", g = 4.0 },
+  { name = "Nước tương", food = "nuoc-tuong", g = 10.0 },
+  { name = "Giấm 7%", food = "giam", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Nước", qty = 45.0, unit = "{0} g" },
+]
+
+[[recipe.parts]]
+title = "Truyền thống"
+items = [
+  { name = "Bông cải xanh", food = "bong-cai-xanh", g = 30.0 },
+  { name = "Cà rốt", food = "ca-rot", g = 30.0 },
+  { name = "Hành tây", food = "hanh-tay", g = 20.0 },
+  { name = "Muối trụng rau", food = "muoi-an", g = 1.0, qty = 2.0, unit = "{0} g pha nước", assumed = true },
+  { name = "Dầu trụng rau", food = "dau-an", g = 1.0, qty = 5.0, unit = "{0} g pha nước", assumed = true },
+  { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0 },
+  { name = "Đường", food = "duong-kinh", g = 10.0 },
+  { name = "Dầu hào", food = "dau-hao", g = 10.0 },
+  { name = "Tương ớt", food = "tuong-ot", g = 10.0 },
+  { name = "Nước tương", food = "nuoc-tuong", g = 12.0 },
+  { name = "Nước pha sốt", qty = 150.0, unit = "{0} g" },
+  { name = "Tinh bột bắp", food = "bot-bap", g = 10.0 },
+  { name = "Nước pha bột", qty = 30.0, unit = "{0} g" },
+  { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Hành tím băm", food = "hanh-tim", g = 10.0 },
+  { name = "Tỏi băm", food = "toi", g = 5.0 },
+  { name = "Gừng băm", food = "gung", g = 2.0 },
+  { name = "Dầu mè", food = "dau-me", g = 6.0 },
+]
+
+[[recipe.steps]]
+title = "Chiên mì tạo trũng"
+art = "chien-ngap-dau"
+start = 54
+end = 166
+brief = "Đổ dầu cao 1/3 nồi 18 cm, đun tới 170 °C. Rải 80 g mì, ấn giữa xuống tạo trũng, chiên khoảng 2 phút tới vàng rồi vớt để ráo."
+time = "2 phút mỗi vắt"
+heat = "Dầu 170 °C"
+uses = [
+  "2 vắt mì",
+  "dầu chiên",
+]
+body = [
+  "Không đổ dầu nhiều, bọt khí lên dễ trào.",
+  "Rải mì đều, dùng vá ấn giữa cho mì ngập dầu.",
+  "Bọt giảm, mì vàng thì xoay cho chín đều.",
+  "Vớt ra, để ráo dầu. Giữ lại nồi dầu.",
+]
+done = "Mì nở xốp, vàng đều, giòn."
+why = "Dầu đủ nóng thì mì nở, không bị nén chai."
+photos = [
+  { file = "b1", alt = "Mì đang được ấn trong nồi dầu" },
+]
+
+[[recipe.steps]]
+title = "Sơ chế hải sản, rau"
+art = "muc"
+start = 166
+end = 276
+brief = "Rửa mực với gừng, cắt đôi, khứa ô cách 0,5 cm. Tôm lấy chỉ lưng. Cắt ớt chuông, hành tây; hành lá, cần ta cắt khúc 2 lóng tay."
+time = "15 phút"
+uses = [
+  "Hải sản",
+  "rau củ",
+]
+body = [
+  "Mực đông đá rã xong rửa lại, làm sạch bên trong.",
+  "Khứa một chiều rồi khứa chiều ngược lại, dao nghiêng.",
+  "Lột vỏ tôm, bỏ đường chỉ đen.",
+  "Thấm khô hải sản trước khi thả vào dầu.",
+]
+done = "Mực có vân ô, tôm sạch, rau cắt đều."
+why = "Khứa mực giúp miếng cong đẹp và thấm sốt."
+photos = [
+  { file = "b2", alt = "Khứa mực trên thớt" },
+]
+
+[[recipe.steps]]
+title = "Pha sốt chua ngọt"
+art = "nuoc-tron"
+start = 276
+end = 355
+brief = "Khuấy đều bột nêm, đường, tương ớt, tương cà, dầu hào, nước tương, 45 g nước và giấm."
+time = "3 phút"
+uses = [
+  "Gia vị sốt chua ngọt",
+]
+body = [
+  "Cân từng loại vào một chén.",
+  "Khuấy tới khi đường tan.",
+  "Để sẵn cạnh bếp.",
+]
+done = "Sốt đỏ, mịn, đường tan hết."
+tip = "Đường trắng hay đường nâu đều được."
+photos = [
+  { file = "b3", alt = "Chén sốt tương cà và nước tương" },
+]
+
+[[recipe.steps]]
+title = "Chiên sơ rau, hải sản"
+art = "chien-ngap-dau"
+start = 355
+end = 407
+brief = "Đun lại dầu 170 °C. Thả ớt chuông, hành tây 30 giây rồi vớt. Thả tôm, mực, sò điệp chiên tối đa 60 giây, vớt ra."
+time = "1,5 phút"
+heat = "Dầu 170 °C"
+uses = [
+  "Nửa hải sản",
+  "ớt chuông",
+  "hành tây",
+]
+body = [
+  "Chiên rau trước để giữ màu.",
+  "Chiên hải sản sau, canh đúng giờ.",
+  "Vớt ra để ráo ngay.",
+]
+done = "Tôm hồng cam, mực và sò đục đều, hải sản không còn chỗ trong."
+tip = "Miếng dày còn trong ở giữa thì chiên thêm chút."
+photos = [
+  { file = "b4", alt = "Vá hải sản và ớt chuông trong dầu" },
+]
+
+[[recipe.steps]]
+title = "Xào sốt chua ngọt"
+art = "xao-tom"
+start = 407
+end = 524
+brief = "Phi 10 g tỏi với 1 muỗng canh dầu lửa lớn, đổ sốt cho sôi. Cho hải sản, rồi ớt chuông, hành tây, hành lá, cần, mỗi lượt đảo 5–10 giây. Chan lên mì."
+time = "1–2 phút"
+heat = "Lửa lớn"
+uses = [
+  "Tỏi",
+  "sốt",
+  "hải sản",
+  "rau",
+]
+body = [
+  "Phi tỏi tới vàng nhạt.",
+  "Đổ sốt vào khuấy cho sôi.",
+  "Cho hải sản, đảo 5–10 giây, rồi ớt chuông, hành tây.",
+  "Thêm hành lá, cần ta, thấm là tắt bếp.",
+  "Chan lên mì, rắc tiêu, ngò.",
+]
+done = "Sốt đặc, bám quanh hải sản, mì dưới còn giòn."
+photos = [
+  { file = "b5", alt = "Chảo sốt chua ngọt có hải sản và ớt chuông" },
+  { file = "b5b", alt = "Đĩa mì giòn chua ngọt" },
+]
+
+[[recipe.steps]]
+title = "Trụng rau truyền thống"
+art = "che-rau"
+start = 557
+end = 627
+brief = "Cho cà rốt vào 500 ml nước lạnh có 2 g muối, 5 g dầu. Nước sôi luộc 1 phút, thêm bông cải 30 giây, vớt ngâm nước lạnh."
+time = "6 phút"
+heat = "Lửa lớn"
+uses = [
+  "Cà rốt",
+  "bông cải",
+  "muối",
+  "dầu",
+]
+body = [
+  "Cà rốt vào từ khi nước chưa sôi.",
+  "Sôi 1 phút thì thả bông cải.",
+  "Giữ sôi 30 giây rồi vớt ngay.",
+  "Ngâm nước lạnh, để ráo. Chiên sơ phần hải sản còn lại như trên.",
+]
+done = "Bông cải xanh tươi, giòn."
+why = "Bông cải không trụng trước thì xào ăn bị dai."
+photos = [
+  { file = "b6", alt = "Nồi trụng cà rốt và bông cải" },
+]
+
+[[recipe.steps]]
+title = "Pha sốt truyền thống"
+art = "khuay-bot"
+start = 643
+end = 706
+brief = "Khuấy bột nêm, đường, dầu hào, tương ớt, nước tương với 150 g nước. Pha riêng 10 g bột bắp với 30 g nước."
+time = "3 phút"
+uses = [
+  "Gia vị sốt",
+  "bột bắp",
+]
+body = [
+  "Khuấy sốt cho tan đường.",
+  "Hòa bột trong nước ở nhiệt độ phòng.",
+  "Để sẵn hai chén.",
+]
+done = "Chén bột trắng đục, không vón."
+tip = "Không có bột bắp thì dùng bột năng."
+photos = [
+  { file = "b7", alt = "Pha bột bắp với nước" },
+]
+
+[[recipe.steps]]
+title = "Nấu sốt truyền thống"
+art = "sot-soi"
+start = 706
+end = 852
+brief = "Phi hành tím, tỏi, gừng với 1 muỗng canh dầu, đổ sốt cho sôi nhẹ, thêm một nửa bột. Cho hành tây, hải sản, rau, mỗi lượt 5 giây, rưới dầu mè, chan lên mì."
+time = "2 phút"
+heat = "Lửa lớn"
+uses = [
+  "Sốt",
+  "bột",
+  "hải sản",
+  "rau",
+  "dầu mè",
+]
+body = [
+  "Phi cho hành, tỏi, gừng thơm và ngả vàng nhạt.",
+  "Sốt sôi thì cho nửa chén bột, khuấy; chưa sánh mới cho thêm.",
+  "Cho hành tây, hải sản chiên, rau trụng, đảo nhanh.",
+  "Thêm dầu mè, đảo sơ rồi tắt bếp.",
+  "Chan lên mì, rắc tiêu, ngò và ăn ngay.",
+]
+done = "Sốt sánh, bóng, rau còn xanh."
+photos = [
+  { file = "b8", alt = "Chảo sốt có bông cải, cà rốt và hải sản" },
+]
