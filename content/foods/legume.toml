@@ -199,3 +199,167 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.2
 cholesterol = 0.0
 nuoc = 88.05
+
+[[food]]
+slug = "chao"
+name = "Chao"
+name_en = "Fermented tofu, fuyu"
+aliases = ["đậu hũ lên men", "chao đỏ"]
+group = "legume"
+summary = "Chao rất mặn; dùng chao thì bớt muối và nước mắm."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16132"]
+[food.per_100g]
+nang-luong = 116.0
+protein = 8.92
+lipid = 8.0
+glucid = 4.38
+canxi = 46.0
+sat = 1.98
+magie = 52.0
+kali = 75.0
+natri = 2873.0
+kem = 1.56
+vitamin-c = 0.2
+vitamin-b9 = 29.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.16
+cholesterol = 0.0
+nuoc = 70.01
+
+[[food]]
+slug = "miso"
+name = "Miso"
+name_en = "Miso"
+aliases = ["tương miso"]
+group = "legume"
+summary = "Miso rất mặn; mỗi lần chỉ dùng một ít."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16112"]
+[food.per_100g]
+nang-luong = 198.0
+protein = 12.79
+lipid = 6.01
+glucid = 25.37
+chat-xo = 5.4
+duong = 6.2
+canxi = 57.0
+sat = 2.49
+magie = 48.0
+kali = 210.0
+natri = 3728.0
+kem = 2.56
+vitamin-c = 0.0
+vitamin-b9 = 19.0
+vitamin-b12 = 0.08
+vitamin-a = 4.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.02
+cholesterol = 0.0
+nuoc = 43.02
+
+[[food]]
+slug = "dau-ga"
+name = "Đậu gà"
+name_en = "Chickpeas, cooked, boiled, without salt"
+aliases = ["đậu răng ngựa", "chickpea"]
+group = "legume"
+summary = "Đậu gà có đạm thực vật, chất xơ và folate."
+notes = [
+  "Số liệu cho hạt đã luộc, không muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16057"]
+[food.per_100g]
+nang-luong = 164.0
+protein = 8.86
+lipid = 2.59
+glucid = 27.42
+chat-xo = 7.6
+duong = 4.8
+canxi = 49.0
+sat = 2.89
+magie = 48.0
+kali = 291.0
+natri = 7.0
+kem = 1.53
+vitamin-c = 1.3
+vitamin-b9 = 172.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.27
+cholesterol = 0.0
+nuoc = 60.21
+
+[[food]]
+slug = "dau-do"
+name = "Đậu đỏ"
+name_en = "Adzuki beans, raw"
+aliases = ["đậu đỏ hạt nhỏ"]
+group = "legume"
+summary = "Đậu đỏ giàu đạm thực vật, chất xơ và folate."
+notes = [
+  "Số liệu cho hạt khô.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16001"]
+[food.per_100g]
+nang-luong = 329.0
+protein = 19.87
+lipid = 0.53
+glucid = 62.9
+chat-xo = 12.7
+canxi = 66.0
+sat = 4.98
+magie = 127.0
+kali = 1254.0
+natri = 5.0
+kem = 5.04
+vitamin-c = 0.0
+vitamin-b9 = 622.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.19
+cholesterol = 0.0
+nuoc = 13.44
+
+[[food]]
+slug = "dau-phu-kho"
+name = "Đậu phụ khô"
+name_en = "Tofu, dried-frozen, koyadofu"
+aliases = ["tàu hủ ky khô", "váng đậu khô"]
+group = "legume"
+summary = "Đậu phụ khô đậm đặc đạm và chất béo của đậu nành."
+notes = [
+  "Bản ghi là đậu phụ đông khô. Tàu hủ ky (váng đậu) là sản phẩm khác, trang công thức tính tạm theo số này.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16128"]
+[food.per_100g]
+nang-luong = 477.0
+protein = 52.47
+lipid = 30.34
+glucid = 10.03
+chat-xo = 7.2
+canxi = 364.0
+sat = 9.73
+magie = 59.0
+kali = 20.0
+natri = 6.0
+kem = 4.9
+vitamin-c = 0.7
+vitamin-b9 = 92.0
+vitamin-b12 = 0.0
+vitamin-a = 26.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 4.39
+cholesterol = 0.0
+nuoc = 5.78

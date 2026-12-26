@@ -67,3 +67,71 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.0
 cholesterol = 0.0
 nuoc = 99.39
+
+[[food]]
+slug = "ruou-vang-do"
+name = "Rượu vang đỏ"
+name_en = "Red table wine"
+aliases = ["vang đỏ"]
+group = "drink"
+summary = "Rượu vang có cồn; nấu sôi làm bay bớt cồn, không hết hẳn."
+notes = [
+  "Số liệu cho rượu chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-14096"]
+[food.per_100g]
+nang-luong = 85.0
+protein = 0.07
+lipid = 0.0
+glucid = 2.61
+chat-xo = 0.0
+duong = 0.62
+canxi = 8.0
+sat = 0.46
+magie = 12.0
+kali = 127.0
+natri = 4.0
+kem = 0.14
+vitamin-c = 0.0
+vitamin-b9 = 1.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 86.49
+
+[[food]]
+slug = "ruou-manh"
+name = "Rượu mạnh (40 độ)"
+name_en = "Distilled spirits, 80 proof"
+aliases = ["rượu trắng", "rượu gạo", "rượu mai quế lộ"]
+group = "drink"
+summary = "Rượu mạnh có nhiều năng lượng từ cồn, không có chất dinh dưỡng khác."
+notes = [
+  "Số liệu cho rượu 40 độ chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-14037"]
+[food.per_100g]
+nang-luong = 231.0
+protein = 0.0
+lipid = 0.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 0.0
+sat = 0.04
+magie = 0.0
+kali = 2.0
+natri = 1.0
+kem = 0.04
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 66.6

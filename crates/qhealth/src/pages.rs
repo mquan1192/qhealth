@@ -1410,6 +1410,8 @@ struct SearchPage<'a> {
     hits: Vec<&'a Entry>,
     /// Medicines match, but this visitor has not given the password.
     locked: bool,
+    /// The search kept only the best recipes: offer the recipe list.
+    more_recipes: bool,
     urgent: Option<&'static Topic>,
     topics: &'static [&'static str],
 }
@@ -1433,6 +1435,7 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
     let mut hits = s.lib().search(&query, 50);
     let locked = hide_medicines(&s, &mut hits);
+    let recipes = hits.iter().filter(|e| e.url.contains("/nau-an/")).count();
     let mut page = chrome(
         &s,
         if query.trim().is_empty() {
@@ -1453,6 +1456,7 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
             page,
             hits,
             locked,
+            more_recipes: recipes == Library::MAX_RECIPES,
             urgent,
             topics: &TOPICS,
         }

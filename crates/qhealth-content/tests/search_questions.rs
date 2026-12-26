@@ -214,3 +214,20 @@ fn suggestions_complete_the_last_word() {
             .any(|h| h.url == "/thuoc/amlodipin")
     );
 }
+
+/// Hundreds of recipes hold "tôm" or "trứng": the food still comes first, and
+/// one search keeps only the best of them.
+#[test]
+fn recipes_leave_room_for_the_rest() {
+    let lib = Library::load().expect("content");
+    for (q, first) in [
+        ("tôm", "/thuc-pham/tom"),
+        ("trứng gà", "/thuc-pham/trung-ga"),
+    ] {
+        let hits = lib.search(q, 50);
+        let at = hits.iter().position(|h| h.url == first);
+        assert!(at.is_some_and(|n| n < 3), "{q}: {at:?}");
+        let recipes = hits.iter().filter(|h| h.url.starts_with("/nau-an/"));
+        assert!(recipes.count() <= Library::MAX_RECIPES, "{q}");
+    }
+}

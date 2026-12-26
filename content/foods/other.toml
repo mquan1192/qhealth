@@ -665,3 +665,134 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.0
 cholesterol = 0.0
 nuoc = 78.4
+
+[[food]]
+slug = "mach-nha"
+name = "Mạch nha"
+name_en = "Malt syrup"
+aliases = ["si rô mạch nha"]
+group = "other"
+summary = "Mạch nha phần lớn là đường."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19352"]
+[food.per_100g]
+nang-luong = 318.0
+protein = 6.2
+lipid = 0.0
+glucid = 71.3
+chat-xo = 0.0
+duong = 71.3
+canxi = 61.0
+sat = 0.96
+magie = 72.0
+kali = 320.0
+natri = 35.0
+kem = 0.14
+vitamin-c = 0.0
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 21.1
+
+[[food]]
+slug = "si-ro-bap"
+name = "Si rô bắp"
+name_en = "Corn syrup, light"
+aliases = ["corn syrup", "nước đường bắp"]
+group = "other"
+summary = "Si rô bắp gần như chỉ có đường và nước."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19350"]
+[food.per_100g]
+nang-luong = 283.0
+protein = 0.0
+lipid = 0.2
+glucid = 76.79
+chat-xo = 0.0
+duong = 76.77
+canxi = 13.0
+sat = 0.0
+magie = 1.0
+kali = 1.0
+natri = 62.0
+kem = 0.44
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 22.81
+
+[[food]]
+slug = "sot-bbq"
+name = "Sốt BBQ"
+name_en = "Barbecue sauce"
+aliases = ["sốt thịt nướng"]
+group = "other"
+summary = "Sốt BBQ có nhiều đường và muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06150"]
+[food.per_100g]
+nang-luong = 172.0
+protein = 0.82
+lipid = 0.63
+glucid = 40.77
+chat-xo = 0.9
+duong = 33.24
+canxi = 33.0
+sat = 0.64
+magie = 13.0
+kali = 232.0
+natri = 1027.0
+kem = 0.17
+vitamin-c = 0.6
+vitamin-b9 = 2.0
+vitamin-b12 = 0.0
+vitamin-a = 11.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 54.71
+
+[[food]]
+slug = "sot-worcestershire"
+name = "Sốt Worcestershire"
+name_en = "Worcestershire sauce"
+aliases = ["lea and perrins"]
+group = "other"
+summary = "Sốt Worcestershire mặn, mỗi lần chỉ dùng một ít."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06971"]
+[food.per_100g]
+nang-luong = 78.0
+protein = 0.0
+lipid = 0.0
+glucid = 19.46
+chat-xo = 0.0
+duong = 10.03
+canxi = 107.0
+sat = 5.3
+magie = 13.0
+kali = 800.0
+natri = 980.0
+kem = 0.19
+vitamin-c = 13.0
+vitamin-b9 = 8.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 78.54

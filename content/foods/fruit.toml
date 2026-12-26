@@ -497,3 +497,102 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 29.7
 cholesterol = 0.0
 nuoc = 46.99
+
+[[food]]
+slug = "le"
+name = "Lê"
+name_en = "Pear, raw"
+aliases = ["trái lê"]
+group = "fruit"
+summary = "Lê nhiều nước, có chất xơ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09252"]
+[food.per_100g]
+nang-luong = 57.0
+protein = 0.36
+lipid = 0.14
+glucid = 15.23
+chat-xo = 3.1
+duong = 9.75
+canxi = 9.0
+sat = 0.18
+magie = 7.0
+kali = 116.0
+natri = 1.0
+kem = 0.1
+vitamin-c = 4.3
+vitamin-b9 = 7.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 83.96
+
+[[food]]
+slug = "nho-kho"
+name = "Nho khô"
+name_en = "Raisins, seedless"
+aliases = ["raisin"]
+group = "fruit"
+summary = "Nho khô đã mất nước nên nhiều đường và calo hơn nho tươi."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09298"]
+[food.per_100g]
+nang-luong = 299.0
+protein = 3.07
+lipid = 0.46
+glucid = 79.18
+chat-xo = 3.7
+duong = 59.19
+canxi = 50.0
+sat = 1.88
+magie = 32.0
+kali = 749.0
+natri = 11.0
+kem = 0.22
+vitamin-c = 2.3
+vitamin-b9 = 5.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 15.43
+
+[[food]]
+slug = "mut-trai-cay"
+name = "Mứt trái cây"
+name_en = "Jams and preserves"
+aliases = ["mứt mâm xôi", "mứt dâu"]
+group = "fruit"
+summary = "Mứt trái cây phần lớn là đường."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19297"]
+[food.per_100g]
+nang-luong = 278.0
+protein = 0.37
+lipid = 0.07
+glucid = 68.86
+chat-xo = 1.1
+duong = 48.5
+canxi = 20.0
+sat = 0.49
+magie = 4.0
+kali = 77.0
+natri = 32.0
+kem = 0.06
+vitamin-c = 8.8
+vitamin-b9 = 11.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 30.47

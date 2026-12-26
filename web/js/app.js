@@ -161,6 +161,16 @@ function setupVideo(btn) {
 // ---------------------------------------------------------------- recipes
 // Amounts for another number of portions; the texts are those of
 // `amount_text` in crates/qhealth/src/recipes.rs.
+const SPOONS = [[0.25, "¼"], [0.33, " 1/3"], [0.5, "½"], [0.67, " 2/3"], [0.75, "¾"]];
+// "2½", "1 2/3"; as `spoons` in recipes.rs.
+function spoons(q, format) {
+  if (q > 20) return format.format(Math.round(q));
+  const whole = Math.floor(q + 0.01);
+  const part = SPOONS.find(([v]) => Math.abs(q - whole - v) < 0.01);
+  if (!part) return format.format(q);
+  return (whole ? format.format(whole) + part[1] : part[1]).trim();
+}
+
 function setupPortions(box) {
   const made = Number(box.dataset.portions);
   const bar = box.querySelector(".portions");
@@ -180,7 +190,7 @@ function setupPortions(box) {
     for (const el of box.querySelectorAll(".part-amount")) {
       const { g, qty, unit, about } = el.dataset;
       const q = Number(qty) * k;
-      const measure = qty === undefined ? unit : unit.replace("{0}", Math.abs(q - 0.5) < 0.01 ? "½" : format.format(q));
+      const measure = qty === undefined ? unit : unit.replace("{0}", spoons(q, format));
       const n = Number(g) * k;
       const grams = g === undefined ? "" : `${about === undefined ? "" : "≈"}${format.format(n < 10 ? Math.round(n * 10) / 10 : Math.round(n))} g`;
       el.textContent = [grams, measure].filter(Boolean).join(" · ");

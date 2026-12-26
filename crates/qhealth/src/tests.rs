@@ -219,7 +219,9 @@ async fn recipe_filters() {
     let soup = "/nau-an/sup-nam-chay";
     let beef = "/nau-an/bo-luc-lac";
     let all = page("").await;
-    assert!(all.contains(soup) && all.contains(beef));
+    // The groups come in order, one page of cards at a time.
+    assert!(all.contains(soup) && all.contains("trang=2"));
+    assert!(page("?nhom=xao").await.contains(beef));
     let some = page("?nhom=canh").await;
     assert!(some.contains(soup) && !some.contains(beef));
     let some = page("?q=thit+bo").await;

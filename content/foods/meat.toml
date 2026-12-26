@@ -500,3 +500,239 @@ vitamin-d = 0.1
 acid-beo-bao-hoa = 7.58
 cholesterol = 71.0
 nuoc = 61.87
+
+[[food]]
+slug = "thit-vit"
+name = "Thịt vịt (cả da)"
+name_en = "Duck, domesticated, meat and skin, raw"
+aliases = ["vịt", "thịt vịt có da"]
+group = "meat"
+summary = "Thịt vịt cả da có rất nhiều mỡ, nên nhiều calo hơn thịt gà."
+notes = [
+  "Số liệu cho thịt sống cả da, không xương. Bỏ da và chắt mỡ thì ít calo hơn nhiều.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05139"]
+[food.per_100g]
+nang-luong = 404.0
+protein = 11.49
+lipid = 39.34
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 11.0
+sat = 2.4
+magie = 15.0
+kali = 209.0
+natri = 63.0
+kem = 1.36
+vitamin-c = 2.8
+vitamin-b9 = 13.0
+vitamin-b12 = 0.25
+vitamin-a = 50.0
+vitamin-d = 0.7
+acid-beo-bao-hoa = 13.22
+cholesterol = 76.0
+nuoc = 48.5
+
+[[food]]
+slug = "chim-cut"
+name = "Chim cút (cả da)"
+name_en = "Quail, meat and skin, raw"
+aliases = ["cút", "thịt chim cút"]
+group = "meat"
+summary = "Thịt chim cút cả da giàu đạm, có nhiều sắt hơn thịt gà."
+notes = [
+  "Số liệu cho thịt sống cả da, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05157"]
+[food.per_100g]
+nang-luong = 192.0
+protein = 19.63
+lipid = 12.05
+glucid = 0.0
+chat-xo = 0.0
+canxi = 13.0
+sat = 3.97
+magie = 23.0
+kali = 216.0
+natri = 53.0
+kem = 2.42
+vitamin-c = 6.1
+vitamin-b9 = 8.0
+vitamin-b12 = 0.43
+vitamin-a = 73.0
+acid-beo-bao-hoa = 3.38
+cholesterol = 76.0
+nuoc = 69.65
+
+[[food]]
+slug = "ga-tay"
+name = "Gà tây (cả da)"
+name_en = "Turkey, whole, meat and skin, raw"
+aliases = ["thịt gà tây"]
+group = "meat"
+summary = "Thịt gà tây giàu đạm, ít mỡ hơn thịt vịt."
+notes = [
+  "Số liệu cho thịt sống cả da, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05165"]
+[food.per_100g]
+nang-luong = 143.0
+protein = 21.64
+lipid = 5.64
+glucid = 0.13
+chat-xo = 0.0
+duong = 0.07
+canxi = 11.0
+sat = 0.86
+magie = 25.0
+kali = 224.0
+natri = 112.0
+kem = 1.78
+vitamin-c = 0.0
+vitamin-b9 = 7.0
+vitamin-b12 = 1.22
+vitamin-a = 17.0
+vitamin-d = 0.3
+acid-beo-bao-hoa = 1.46
+cholesterol = 72.0
+nuoc = 72.69
+
+[[food]]
+slug = "thit-cuu"
+name = "Thịt cừu xay"
+name_en = "Lamb, ground, raw"
+aliases = ["thịt cừu", "cừu non"]
+group = "meat"
+summary = "Thịt cừu giàu đạm, có khá nhiều chất béo bão hòa."
+notes = [
+  "Số liệu cho thịt sống xay; phần nạc ít calo hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-17224"]
+[food.per_100g]
+nang-luong = 282.0
+protein = 16.56
+lipid = 23.41
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 16.0
+sat = 1.55
+magie = 21.0
+kali = 222.0
+natri = 59.0
+kem = 3.41
+vitamin-c = 0.0
+vitamin-b9 = 18.0
+vitamin-b12 = 2.31
+vitamin-a = 0.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 10.19
+cholesterol = 73.0
+nuoc = 59.47
+
+[[food]]
+slug = "gan-ga"
+name = "Gan gà"
+name_en = "Chicken liver, raw"
+aliases = ["gan gà sống"]
+group = "meat"
+summary = "Gan gà rất giàu sắt, vitamin A, folate và vitamin B12."
+notes = [
+  "Số liệu cho thịt sống.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05027"]
+[food.per_100g]
+nang-luong = 119.0
+protein = 16.92
+lipid = 4.83
+glucid = 0.73
+chat-xo = 0.0
+duong = 0.0
+canxi = 8.0
+sat = 8.99
+magie = 19.0
+kali = 230.0
+natri = 71.0
+kem = 2.67
+vitamin-c = 17.9
+vitamin-b9 = 588.0
+vitamin-b12 = 16.58
+vitamin-a = 3296.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.56
+cholesterol = 345.0
+nuoc = 76.46
+
+[[food]]
+slug = "chan-ga"
+name = "Chân gà"
+name_en = "Chicken feet, boiled"
+aliases = ["chân gà luộc"]
+group = "meat"
+summary = "Chân gà chủ yếu là da và gân, nên có nhiều chất béo hơn ức gà."
+notes = [
+  "Số liệu cho chân gà đã luộc, không tính xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-05335"]
+[food.per_100g]
+nang-luong = 215.0
+protein = 19.4
+lipid = 14.6
+glucid = 0.2
+chat-xo = 0.0
+duong = 0.0
+canxi = 88.0
+sat = 0.91
+magie = 5.0
+kali = 31.0
+natri = 67.0
+kem = 0.69
+vitamin-c = 0.0
+vitamin-b9 = 86.0
+vitamin-b12 = 0.47
+vitamin-a = 30.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 3.92
+cholesterol = 84.0
+nuoc = 65.8
+
+[[food]]
+slug = "chan-gio"
+name = "Chân giò heo"
+name_en = "Pork leg, shank half, lean and fat, raw"
+aliases = ["giò heo", "bắp giò"]
+group = "meat"
+summary = "Chân giò có cả nạc và mỡ; ăn phần nạc thì ít calo hơn."
+notes = [
+  "Số liệu cho thịt sống phần bắp giò, không xương.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-10016"]
+[food.per_100g]
+nang-luong = 193.0
+protein = 19.87
+lipid = 11.96
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 12.0
+sat = 0.69
+magie = 19.0
+kali = 329.0
+natri = 84.0
+kem = 2.02
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.54
+vitamin-a = 6.0
+vitamin-d = 0.5
+acid-beo-bao-hoa = 3.94
+cholesterol = 67.0
+nuoc = 67.69
