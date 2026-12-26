@@ -11,6 +11,8 @@ pub enum Main {
     Pork,
     Beef,
     Chicken,
+    /// Duck, and the few dishes of quail, turkey or lamb.
+    OtherMeat,
     Fish,
     Seafood,
     Egg,
@@ -19,10 +21,11 @@ pub enum Main {
 }
 
 impl Main {
-    pub const ALL: [Self; 8] = [
+    pub const ALL: [Self; 9] = [
         Self::Pork,
         Self::Beef,
         Self::Chicken,
+        Self::OtherMeat,
         Self::Fish,
         Self::Seafood,
         Self::Egg,
@@ -35,6 +38,7 @@ impl Main {
             Self::Pork => "Heo",
             Self::Beef => "Bò",
             Self::Chicken => "Gà",
+            Self::OtherMeat => "Vịt, thịt khác",
             Self::Fish => "Cá",
             Self::Seafood => "Tôm, mực",
             Self::Egg => "Trứng",
@@ -49,6 +53,7 @@ impl Main {
             Self::Pork => "heo",
             Self::Beef => "bo",
             Self::Chicken => "ga",
+            Self::OtherMeat => "vit",
             Self::Fish => "ca",
             Self::Seafood => "tom-muc",
             Self::Egg => "trung",
@@ -62,15 +67,19 @@ impl Main {
     pub fn of(f: &Food) -> Option<Self> {
         Some(match f.group {
             FoodGroup::Meat => match f.slug.as_str() {
-                "thit-bo" => Self::Beef,
-                "thit-ga" | "dui-ga" | "ga-mai-gia" => Self::Chicken,
+                "thit-bo" | "thit-bo-xay" => Self::Beef,
+                "thit-ga" | "dui-ga" | "canh-ga" | "ga-mai-gia" | "gan-ga" | "chan-ga" => {
+                    Self::Chicken
+                }
+                "thit-vit" | "chim-cut" | "ga-tay" | "thit-cuu" => Self::OtherMeat,
                 "thit-lon-nac" | "thit-ba-chi" | "thit-vai-lon" | "suon-lon" | "suon-lon-chin"
-                | "gan-lon" | "pate-gan" | "thit-nguoi" => Self::Pork,
+                | "thit-lon-xay" | "chan-gio" | "gan-lon" | "pate-gan" | "thit-nguoi" => Self::Pork,
                 _ => return None,
             },
             FoodGroup::Fish => match f.slug.as_str() {
-                "tom" | "muc" | "cua" | "ngao" => Self::Seafood,
-                s if s.starts_with("ca-") => Self::Fish,
+                "tom" | "tom-chien-bot" | "muc" | "cua" | "ngao" | "thanh-cua" | "trung-ca"
+                | "vem" | "so-diep" => Self::Seafood,
+                s if s.starts_with("ca-") || s == "cha-ca" => Self::Fish,
                 _ => return None,
             },
             FoodGroup::Egg => Self::Egg,

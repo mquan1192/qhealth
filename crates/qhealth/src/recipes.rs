@@ -128,6 +128,31 @@ pub fn duration(lib: &Library, minutes: u32) -> String {
     }
 }
 
+/// "2½", "1/3": quarters and thirds as a cook reads them, other numbers as
+/// they are. The font has no single glyph for a third.
+fn spoons(lang: Lang, q: f64) -> String {
+    // Not "373 1/3 ml".
+    if q > 20.0 {
+        return lang.num(q.round());
+    }
+    let whole = (q + 0.01).floor();
+    let part = [
+        (0.25, "¼"),
+        (0.33, "1/3"),
+        (0.5, "½"),
+        (0.67, "2/3"),
+        (0.75, "¾"),
+    ]
+    .into_iter()
+    .find(|(v, _)| (q - whole - v).abs() < 0.01);
+    match part {
+        Some((_, sign)) if whole == 0.0 => sign.to_owned(),
+        Some((_, sign)) if sign.len() == 3 => format!("{} {sign}", lang.num(whole)),
+        Some((_, sign)) => format!("{}{sign}", lang.num(whole)),
+        None => lang.num(q),
+    }
+}
+
 /// The amount of an ingredient for `scale` times the recipe, `≈24 g · 2
 /// muỗng canh`. `setupPortions` in `app.js` writes the same.
 pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
@@ -143,8 +168,7 @@ pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
         format!("{about}{} g", lang.num(g))
     });
     let measure = match i.qty {
-        Some(q) if (q * scale - 0.5).abs() < 0.01 => i.unit.replace("{0}", "½"),
-        Some(q) => i.unit.replace("{0}", &lang.num(q * scale)),
+        Some(q) => i.unit.replace("{0}", &spoons(lang, q * scale)),
         None => i.unit.clone(),
     };
     [grams.unwrap_or_default(), measure]
@@ -414,7 +438,7 @@ mod tests {
 
     #[test]
     fn every_drawing_and_photo_is_there() {
-        let assets = crate::assets::Assets::new();
+        let assets = crate::assets::Assets::load().unwrap();
         for r in &Library::load().unwrap().recipes {
             for s in &r.steps {
                 assert!(!art(&s.art).is_empty(), "{}: drawing {:?}", r.slug, s.art);
@@ -442,7 +466,17 @@ mod tests {
         let oil = item(Some(24.0), Some(2.0), "{0} muỗng canh", true);
         assert_eq!(vi(&oil, 1.0), "≈24 g · 2 muỗng canh");
         assert_eq!(vi(&oil, 0.25), "≈6 g · ½ muỗng canh");
-        assert_eq!(vi(&oil, 0.75), "≈18 g · 1,5 muỗng canh");
+        for (q, text) in [
+            (0.25, "¼"),
+            (1.5, "1½"),
+            (0.33, "1/3"),
+            (2.67, "2 2/3"),
+            (3.0, "3"),
+            (373.33, "373"),
+        ] {
+            assert_eq!(spoons(qhealth_content::Lang::Vi, q), text);
+        }
+        assert_eq!(vi(&oil, 0.75), "≈18 g · 1½ muỗng canh");
         assert_eq!(vi(&item(None, None, "tùy thích", false), 1.0), "tùy thích");
         assert_eq!(vi(&item(Some(1.5), None, "", false), 1.0), "1,5 g");
         assert_eq!(vi(&item(Some(200.0), None, "", false), 1.0), "200 g");

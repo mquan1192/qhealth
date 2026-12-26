@@ -1,6 +1,7 @@
-//! Embeds `web/css`, `web/js`, `web/recipes` and `web/static` into the binary with
+//! Embeds `web/css`, `web/js` and `web/static` into the binary with
 //! content-hashed names (`app.3f2a9c0d1e2b4a5c.css`), so assets can be cached
-//! for a year and a new release never serves a stale file.
+//! for a year and a new release never serves a stale file. The photos in
+//! `web/recipes` get the same names but stay files: the binary only lists them.
 
 use std::fmt::Write as _;
 use std::path::{Path, PathBuf};
@@ -14,9 +15,13 @@ fn main() {
         .canonicalize()
         .expect("web/ exists at the repository root");
     let mut out = String::from(
-        "/// (logical name, served name, content type, bytes). Hashed names for css, js and recipes;\n\
+        "/// (logical name, served name, content type, bytes). Hashed names for css and js;\n\
          /// fixed names for files in web/static.\n\
          pub static ASSETS: &[(&str, &str, &str, &[u8])] = &[\n",
+    );
+    let mut photos = String::from(
+        "/// Recipe photos, files beside the binary: (logical name, served name, content type, size).\n\
+         pub static PHOTOS: &[(&str, &str, &str, u64)] = &[\n",
     );
     for dir in ["css", "js", "recipes", "static"] {
         let base = web.join(dir);
@@ -42,6 +47,16 @@ fn main() {
             } else {
                 hashed(&path, &name)
             };
+            if dir == "recipes" {
+                let size = std::fs::metadata(&path).expect("photo size").len();
+                writeln!(
+                    photos,
+                    "    ({logical:?}, {served:?}, {:?}, {size}),",
+                    content_type(&name)
+                )
+                .expect("write");
+                continue;
+            }
             writeln!(
                 out,
                 "    ({logical:?}, {served:?}, {:?}, include_bytes!({:?})),",
@@ -52,6 +67,8 @@ fn main() {
         }
     }
     out.push_str("];\n");
+    photos.push_str("];\n");
+    out.push_str(&photos);
     let dest = PathBuf::from(std::env::var("OUT_DIR").expect("out dir")).join("assets.rs");
     std::fs::write(dest, out).expect("write assets.rs");
 }

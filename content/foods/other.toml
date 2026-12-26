@@ -368,3 +368,431 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 2.14
 cholesterol = 0.0
 nuoc = 11.24
+
+[[food]]
+slug = "tuong-ot"
+name = "Tương ớt"
+name_en = "Sriracha hot chile sauce"
+aliases = ["sriracha"]
+group = "other"
+summary = "Tương ớt có muối và đường; ăn nhiều thì bớt nước chấm mặn khác."
+notes = [
+  "Bản ghi là một nhãn sriracha; mỗi nhãn mặn ngọt khác nhau.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06633"]
+[food.per_100g]
+nang-luong = 79.0
+protein = 1.86
+lipid = 0.9
+glucid = 15.87
+chat-xo = 2.2
+duong = 10.48
+canxi = 20.0
+sat = 1.92
+magie = 16.0
+kali = 341.0
+natri = 1540.0
+kem = 0.25
+vitamin-c = 57.9
+vitamin-a = 138.0
+nuoc = 76.71
+
+[[food]]
+slug = "tuong-ca"
+name = "Tương cà"
+name_en = "Ketchup"
+aliases = ["ketchup", "catsup"]
+group = "other"
+summary = "Tương cà có khá nhiều đường và muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11935"]
+[food.per_100g]
+nang-luong = 101.0
+protein = 1.04
+lipid = 0.1
+glucid = 27.4
+chat-xo = 0.3
+duong = 21.27
+canxi = 15.0
+sat = 0.35
+magie = 13.0
+kali = 281.0
+natri = 907.0
+kem = 0.17
+vitamin-c = 4.1
+vitamin-b9 = 9.0
+vitamin-b12 = 0.0
+vitamin-a = 26.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 68.51
+
+[[food]]
+slug = "tuong-den"
+name = "Tương đen"
+name_en = "Hoisin sauce"
+aliases = ["tương hoisin", "sốt hoisin"]
+group = "other"
+summary = "Tương đen ngọt và mặn, làm từ đậu nành lên men."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06175"]
+[food.per_100g]
+nang-luong = 220.0
+protein = 3.31
+lipid = 3.39
+glucid = 44.08
+chat-xo = 2.8
+duong = 27.26
+canxi = 32.0
+sat = 1.01
+magie = 24.0
+kali = 119.0
+natri = 1615.0
+kem = 0.32
+vitamin-c = 0.4
+vitamin-b9 = 23.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.57
+cholesterol = 3.0
+nuoc = 44.23
+
+[[food]]
+slug = "sot-teriyaki"
+name = "Sốt teriyaki"
+name_en = "Teriyaki sauce, ready to serve"
+aliases = []
+group = "other"
+summary = "Sốt teriyaki mặn và ngọt; đã dùng thì bớt nước tương."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06112"]
+[food.per_100g]
+nang-luong = 89.0
+protein = 5.93
+lipid = 0.02
+glucid = 15.56
+chat-xo = 0.1
+duong = 14.1
+canxi = 25.0
+sat = 1.7
+magie = 61.0
+kali = 225.0
+natri = 3833.0
+kem = 0.1
+vitamin-c = 0.0
+vitamin-b9 = 8.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 67.69
+
+[[food]]
+slug = "mu-tat"
+name = "Mù tạt"
+name_en = "Prepared yellow mustard"
+aliases = ["mustard", "mù tạt vàng"]
+group = "other"
+summary = "Mù tạt ít calo nhưng có muối."
+notes = [
+  "Số liệu cho mù tạt vàng làm sẵn, không phải wasabi.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-02046"]
+[food.per_100g]
+nang-luong = 60.0
+protein = 3.74
+lipid = 3.34
+glucid = 5.83
+chat-xo = 4.0
+duong = 0.92
+canxi = 63.0
+sat = 1.61
+magie = 48.0
+kali = 152.0
+natri = 1104.0
+kem = 0.64
+vitamin-c = 0.3
+vitamin-b9 = 7.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.21
+cholesterol = 0.0
+nuoc = 83.72
+
+[[food]]
+slug = "bot-ca-ri"
+name = "Bột cà ri"
+name_en = "Curry powder"
+aliases = ["cà ri"]
+group = "other"
+summary = "Bột cà ri là hỗn hợp gia vị khô; mỗi phần ăn chỉ vài gam."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-02015"]
+[food.per_100g]
+nang-luong = 325.0
+protein = 14.29
+lipid = 14.01
+glucid = 55.83
+chat-xo = 53.2
+duong = 2.76
+canxi = 525.0
+sat = 19.1
+magie = 255.0
+kali = 1170.0
+natri = 52.0
+kem = 4.7
+vitamin-c = 0.7
+vitamin-b9 = 56.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 1.65
+cholesterol = 0.0
+nuoc = 8.8
+
+[[food]]
+slug = "nuoc-ngot"
+name = "Nước ngọt có ga"
+name_en = "Cola, carbonated"
+aliases = ["coca cola", "sprite", "7up"]
+group = "other"
+summary = "Nước ngọt có ga gần như chỉ có đường và nước."
+notes = [
+  "Bản ghi là cola có đường; nước ngọt vị chanh có lượng đường gần bằng.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-14400"]
+[food.per_100g]
+nang-luong = 37.0
+protein = 0.07
+lipid = 0.02
+glucid = 9.56
+chat-xo = 0.0
+duong = 8.97
+canxi = 2.0
+sat = 0.11
+magie = 0.0
+kali = 2.0
+natri = 4.0
+kem = 0.02
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 90.31
+
+[[food]]
+slug = "duong-nau"
+name = "Đường nâu"
+name_en = "Brown sugar"
+aliases = ["đường vàng", "đường thốt nốt"]
+group = "other"
+summary = "Đường nâu cho năng lượng gần như đường trắng; ăn ít như đường trắng."
+notes = [
+  "Đường thốt nốt không có bản ghi riêng, trang công thức tính tạm theo đường nâu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19334"]
+[food.per_100g]
+nang-luong = 380.0
+protein = 0.12
+lipid = 0.0
+glucid = 98.09
+chat-xo = 0.0
+duong = 97.02
+canxi = 83.0
+sat = 0.71
+magie = 9.0
+kali = 133.0
+natri = 28.0
+kem = 0.03
+vitamin-c = 0.0
+vitamin-b9 = 1.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 1.34
+
+[[food]]
+slug = "ruou-sake"
+name = "Rượu sake"
+name_en = "Sake"
+aliases = ["rượu nấu ăn", "rượu gạo Nhật"]
+group = "other"
+summary = "Rượu sake dùng để khử mùi tanh; nấu sôi làm bay bớt cồn."
+notes = [
+  "Số liệu cho rượu chưa nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-43479"]
+[food.per_100g]
+nang-luong = 134.0
+protein = 0.5
+lipid = 0.0
+glucid = 5.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 5.0
+sat = 0.1
+magie = 6.0
+kali = 25.0
+natri = 2.0
+kem = 0.02
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 78.4
+
+[[food]]
+slug = "mach-nha"
+name = "Mạch nha"
+name_en = "Malt syrup"
+aliases = ["si rô mạch nha"]
+group = "other"
+summary = "Mạch nha phần lớn là đường."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19352"]
+[food.per_100g]
+nang-luong = 318.0
+protein = 6.2
+lipid = 0.0
+glucid = 71.3
+chat-xo = 0.0
+duong = 71.3
+canxi = 61.0
+sat = 0.96
+magie = 72.0
+kali = 320.0
+natri = 35.0
+kem = 0.14
+vitamin-c = 0.0
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 21.1
+
+[[food]]
+slug = "si-ro-bap"
+name = "Si rô bắp"
+name_en = "Corn syrup, light"
+aliases = ["corn syrup", "nước đường bắp"]
+group = "other"
+summary = "Si rô bắp gần như chỉ có đường và nước."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-19350"]
+[food.per_100g]
+nang-luong = 283.0
+protein = 0.0
+lipid = 0.2
+glucid = 76.79
+chat-xo = 0.0
+duong = 76.77
+canxi = 13.0
+sat = 0.0
+magie = 1.0
+kali = 1.0
+natri = 62.0
+kem = 0.44
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 22.81
+
+[[food]]
+slug = "sot-bbq"
+name = "Sốt BBQ"
+name_en = "Barbecue sauce"
+aliases = ["sốt thịt nướng"]
+group = "other"
+summary = "Sốt BBQ có nhiều đường và muối."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06150"]
+[food.per_100g]
+nang-luong = 172.0
+protein = 0.82
+lipid = 0.63
+glucid = 40.77
+chat-xo = 0.9
+duong = 33.24
+canxi = 33.0
+sat = 0.64
+magie = 13.0
+kali = 232.0
+natri = 1027.0
+kem = 0.17
+vitamin-c = 0.6
+vitamin-b9 = 2.0
+vitamin-b12 = 0.0
+vitamin-a = 11.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 54.71
+
+[[food]]
+slug = "sot-worcestershire"
+name = "Sốt Worcestershire"
+name_en = "Worcestershire sauce"
+aliases = ["lea and perrins"]
+group = "other"
+summary = "Sốt Worcestershire mặn, mỗi lần chỉ dùng một ít."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06971"]
+[food.per_100g]
+nang-luong = 78.0
+protein = 0.0
+lipid = 0.0
+glucid = 19.46
+chat-xo = 0.0
+duong = 10.03
+canxi = 107.0
+sat = 5.3
+magie = 13.0
+kali = 800.0
+natri = 980.0
+kem = 0.19
+vitamin-c = 13.0
+vitamin-b9 = 8.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 78.54

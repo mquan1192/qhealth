@@ -303,3 +303,239 @@ vitamin-d = 16.1
 acid-beo-bao-hoa = 3.26
 cholesterol = 70.0
 nuoc = 63.55
+
+[[food]]
+slug = "thanh-cua"
+name = "Thanh cua"
+name_en = "Imitation crab, made from surimi"
+aliases = ["thanh giả cua", "surimi"]
+group = "fish"
+summary = "Thanh cua làm từ cá xay, có thêm tinh bột, đường và muối; không phải thịt cua."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15138"]
+[food.per_100g]
+nang-luong = 95.0
+protein = 7.62
+lipid = 0.46
+glucid = 15.0
+chat-xo = 0.5
+duong = 6.25
+canxi = 13.0
+sat = 0.39
+magie = 43.0
+kali = 90.0
+natri = 529.0
+kem = 0.33
+vitamin-c = 0.0
+vitamin-b9 = 0.0
+vitamin-b12 = 0.57
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.22
+cholesterol = 20.0
+nuoc = 74.66
+
+[[food]]
+slug = "trung-ca"
+name = "Trứng cá"
+name_en = "Fish roe, raw"
+aliases = ["trứng cá chuồn", "tobiko"]
+group = "fish"
+summary = "Trứng cá giàu đạm, vitamin B12 và cholesterol."
+notes = [
+  "Số liệu cho trứng cá tươi nhiều loài, chưa muối; trứng cá muối mặn hơn nhiều.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15072"]
+[food.per_100g]
+nang-luong = 143.0
+protein = 22.32
+lipid = 6.42
+glucid = 1.5
+chat-xo = 0.0
+duong = 0.0
+canxi = 22.0
+sat = 0.6
+magie = 20.0
+kali = 221.0
+natri = 91.0
+kem = 1.0
+vitamin-c = 16.0
+vitamin-b9 = 80.0
+vitamin-b12 = 10.0
+vitamin-a = 90.0
+vitamin-d = 12.1
+acid-beo-bao-hoa = 1.46
+cholesterol = 374.0
+nuoc = 67.73
+
+[[food]]
+slug = "tom-chien-bot"
+name = "Tôm chiên bột"
+name_en = "Shrimp, breaded and fried"
+aliases = ["tôm tempura"]
+group = "fish"
+summary = "Tôm áo bột chiên ngấm dầu nên nhiều calo hơn tôm hấp."
+notes = [
+  "Bản ghi là tôm tẩm bột chiên, không phải đúng tempura.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15150"]
+[food.per_100g]
+nang-luong = 242.0
+protein = 21.39
+lipid = 12.28
+glucid = 11.47
+chat-xo = 0.4
+duong = 0.8
+canxi = 67.0
+sat = 1.26
+magie = 40.0
+kali = 225.0
+natri = 344.0
+kem = 1.38
+vitamin-c = 1.5
+vitamin-b9 = 39.0
+vitamin-b12 = 1.87
+vitamin-a = 56.0
+vitamin-d = 0.1
+acid-beo-bao-hoa = 2.09
+cholesterol = 138.0
+nuoc = 52.86
+
+[[food]]
+slug = "vem"
+name = "Vẹm"
+name_en = "Blue mussel, raw"
+aliases = ["vẹm xanh", "chem chép"]
+group = "fish"
+summary = "Vẹm giàu đạm, sắt và vitamin B12, ít chất béo."
+notes = [
+  "Số liệu cho phần thịt sống, không vỏ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15164"]
+[food.per_100g]
+nang-luong = 86.0
+protein = 11.9
+lipid = 2.24
+glucid = 3.69
+chat-xo = 0.0
+duong = 0.0
+canxi = 26.0
+sat = 3.95
+magie = 34.0
+kali = 320.0
+natri = 286.0
+kem = 1.6
+vitamin-c = 8.0
+vitamin-b9 = 42.0
+vitamin-b12 = 12.0
+vitamin-a = 48.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.42
+cholesterol = 28.0
+nuoc = 80.58
+
+[[food]]
+slug = "so-diep"
+name = "Sò điệp"
+name_en = "Scallop, mixed species, raw"
+aliases = ["cồi sò điệp"]
+group = "fish"
+summary = "Sò điệp giàu đạm, rất ít chất béo."
+notes = [
+  "Số liệu cho cồi sò sống. Sò điệp khô đậm đặc hơn nhiều.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15172"]
+[food.per_100g]
+nang-luong = 69.0
+protein = 12.06
+lipid = 0.49
+glucid = 3.18
+chat-xo = 0.0
+duong = 0.0
+canxi = 6.0
+sat = 0.38
+magie = 22.0
+kali = 205.0
+natri = 392.0
+kem = 0.91
+vitamin-c = 0.0
+vitamin-b9 = 16.0
+vitamin-b12 = 1.41
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.13
+cholesterol = 24.0
+nuoc = 82.53
+
+[[food]]
+slug = "cha-ca"
+name = "Chả cá (cá xay)"
+name_en = "Surimi"
+aliases = ["cá viên", "surimi cá"]
+group = "fish"
+summary = "Cá xay có nhiều đạm, ít chất béo khi chưa chiên."
+notes = [
+  "Bản ghi là cá xay surimi. Chả cá bán sẵn có thể nhiều bột, muối và dầu hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15109"]
+[food.per_100g]
+nang-luong = 99.0
+protein = 15.18
+lipid = 0.9
+glucid = 6.85
+chat-xo = 0.0
+duong = 0.0
+canxi = 9.0
+sat = 0.26
+magie = 43.0
+kali = 112.0
+natri = 143.0
+kem = 0.33
+vitamin-c = 0.0
+vitamin-b9 = 2.0
+vitamin-b12 = 1.6
+vitamin-a = 20.0
+acid-beo-bao-hoa = 0.19
+cholesterol = 30.0
+nuoc = 76.34
+
+[[food]]
+slug = "ca-chem"
+name = "Cá chẽm, cá vược"
+name_en = "Sea bass, mixed species, raw"
+aliases = ["cá chẽm", "cá vược"]
+group = "fish"
+summary = "Cá chẽm giàu đạm, ít chất béo."
+notes = [
+  "Số liệu cho phi lê sống của nhiều loài cá vược.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-15091"]
+[food.per_100g]
+nang-luong = 97.0
+protein = 18.43
+lipid = 2.0
+glucid = 0.0
+chat-xo = 0.0
+duong = 0.0
+canxi = 10.0
+sat = 0.29
+magie = 41.0
+kali = 256.0
+natri = 68.0
+kem = 0.4
+vitamin-c = 0.0
+vitamin-b9 = 5.0
+vitamin-b12 = 0.3
+vitamin-a = 46.0
+vitamin-d = 5.6
+acid-beo-bao-hoa = 0.51
+cholesterol = 41.0
+nuoc = 78.27

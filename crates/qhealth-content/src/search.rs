@@ -149,6 +149,9 @@ pub struct Page {
     pub not_for_children: bool,
     /// Between two pages of one name, the lower one gives way.
     pub prior: f32,
+    /// A cooking page. There are hundreds, so they do not decide which words
+    /// of the other pages are rare.
+    pub recipe: bool,
 }
 
 #[derive(Debug, Default)]
@@ -158,6 +161,9 @@ pub struct Index {
     exact: HashMap<String, Vec<(u32, f32)>>,
     folded: HashMap<String, Vec<(u32, f32)>>,
     pages: Vec<PageInfo>,
+    /// Pages that decide which words are rare: all but the recipes, or all in
+    /// an index of recipes only.
+    judges: usize,
 }
 
 #[derive(Debug)]
@@ -165,6 +171,8 @@ struct PageInfo {
     ages: Option<(f32, f32)>,
     not_for_children: bool,
     prior: f32,
+    recipe: bool,
+    judge: bool,
     title_len: usize,
     /// Folded words of [`Page::called`].
     called: Vec<String>,
@@ -185,6 +193,7 @@ impl Index {
             ..Self::default()
         };
         let rules = Rules::of(lang);
+        let mixed = pages.iter().any(|p| !p.recipe);
         for (n, p) in pages.iter().enumerate() {
             let fields = [&p.title, &p.names, &p.summary, &p.body]
                 .map(|s| join_units((rules.cut)(s), &rules.units, true));
@@ -219,6 +228,8 @@ impl Index {
                 ages: p.ages,
                 not_for_children: p.not_for_children,
                 prior: p.prior,
+                recipe: p.recipe,
+                judge: !(mixed && p.recipe),
                 title_len: p.title.len(),
                 called: (rules.cut)(&p.called)
                     .into_iter()
@@ -226,7 +237,12 @@ impl Index {
                     .collect(),
             });
         }
+        idx.judges = idx.pages.iter().filter(|p| p.judge).count();
         idx
+    }
+
+    pub fn is_recipe(&self, page: usize) -> bool {
+        self.pages[page].recipe
     }
 
     /// Page numbers, best first. `typing`: the last word may be unfinished.
@@ -368,8 +384,9 @@ impl Index {
 
     /// Rare words weigh more; a word no page holds weighs most of all.
     fn term(&self, list: Vec<(u32, f32)>, factor: f32, word: bool) -> Term {
-        let n = self.pages.len() as f32;
-        let df = (list.len() as f32).max(0.5);
+        let n = self.judges as f32;
+        let judges = list.iter().filter(|(p, _)| self.pages[*p as usize].judge);
+        let df = (judges.count() as f32).max(0.5);
         Term {
             weight: factor * (1.0 + n / df).ln(),
             list,

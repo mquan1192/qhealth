@@ -1024,3 +1024,571 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.12
 cholesterol = 0.0
 nuoc = 70.58
+
+[[food]]
+slug = "cai-thia"
+name = "Cải thìa"
+name_en = "Bok choy, raw"
+aliases = ["cải chíp", "cải bẹ trắng"]
+group = "vegetable"
+summary = "Cải thìa ít calo, có canxi, vitamin C và vitamin A."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11116"]
+[food.per_100g]
+nang-luong = 13.0
+protein = 1.5
+lipid = 0.2
+glucid = 2.18
+chat-xo = 1.0
+duong = 1.18
+canxi = 105.0
+sat = 0.8
+magie = 19.0
+kali = 252.0
+natri = 65.0
+kem = 0.19
+vitamin-c = 45.0
+vitamin-b9 = 66.0
+vitamin-b12 = 0.0
+vitamin-a = 223.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 95.32
+
+[[food]]
+slug = "nam-mo"
+name = "Nấm mỡ"
+name_en = "White mushroom, raw"
+aliases = ["nấm mỡ trắng", "nấm mỡ nâu", "nấm nút"]
+group = "vegetable"
+summary = "Nấm mỡ nhiều nước, rất ít calo."
+notes = [
+  "Số liệu là nấm mỡ trắng; nấm mỡ nâu gần tương tự.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11260"]
+[food.per_100g]
+nang-luong = 22.0
+protein = 3.09
+lipid = 0.34
+glucid = 3.26
+chat-xo = 1.0
+duong = 1.98
+canxi = 3.0
+sat = 0.5
+magie = 9.0
+kali = 318.0
+natri = 5.0
+kem = 0.52
+vitamin-c = 2.1
+vitamin-b9 = 17.0
+vitamin-b12 = 0.04
+vitamin-a = 0.0
+vitamin-d = 0.2
+acid-beo-bao-hoa = 0.05
+cholesterol = 0.0
+nuoc = 92.45
+
+[[food]]
+slug = "boa-ro"
+name = "Boa rô"
+name_en = "Leek, raw"
+aliases = ["tỏi tây", "hành boa rô"]
+group = "vegetable"
+summary = "Boa rô có vị ngọt nhẹ, dùng thay hành trong món chay và nước dùng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11246"]
+[food.per_100g]
+nang-luong = 61.0
+protein = 1.5
+lipid = 0.3
+glucid = 14.15
+chat-xo = 1.8
+duong = 3.9
+canxi = 59.0
+sat = 2.1
+magie = 28.0
+kali = 180.0
+natri = 20.0
+kem = 0.12
+vitamin-c = 12.0
+vitamin-b9 = 64.0
+vitamin-b12 = 0.0
+vitamin-a = 83.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 83.0
+
+[[food]]
+slug = "rau-chan-vit"
+name = "Rau chân vịt"
+name_en = "Spinach, raw"
+aliases = ["cải bó xôi", "rau bina"]
+group = "vegetable"
+summary = "Rau chân vịt giàu folate, vitamin A và kali, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11457"]
+[food.per_100g]
+nang-luong = 23.0
+protein = 2.86
+lipid = 0.39
+glucid = 3.63
+chat-xo = 2.2
+duong = 0.42
+canxi = 99.0
+sat = 2.71
+magie = 79.0
+kali = 558.0
+natri = 79.0
+kem = 0.53
+vitamin-c = 28.1
+vitamin-b9 = 194.0
+vitamin-b12 = 0.0
+vitamin-a = 469.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 91.4
+
+[[food]]
+slug = "bi-ngoi"
+name = "Bí ngòi"
+name_en = "Zucchini, raw"
+aliases = ["bí ngòi xanh", "bí nụ"]
+group = "vegetable"
+summary = "Bí ngòi nhiều nước, rất ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11477"]
+[food.per_100g]
+nang-luong = 17.0
+protein = 1.21
+lipid = 0.32
+glucid = 3.11
+chat-xo = 1.0
+duong = 2.5
+canxi = 16.0
+sat = 0.37
+magie = 18.0
+kali = 261.0
+natri = 8.0
+kem = 0.32
+vitamin-c = 17.9
+vitamin-b9 = 24.0
+vitamin-b12 = 0.0
+vitamin-a = 10.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.08
+cholesterol = 0.0
+nuoc = 94.79
+
+[[food]]
+slug = "cu-nang"
+name = "Củ năng"
+name_en = "Water chestnut, raw"
+aliases = ["củ mã thầy"]
+group = "vegetable"
+summary = "Củ năng giòn, ngọt, có tinh bột nên nhiều calo hơn rau lá."
+notes = [
+  "Số liệu cho củ tươi. Củ năng đóng hộp ít calo hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11588"]
+[food.per_100g]
+nang-luong = 97.0
+protein = 1.4
+lipid = 0.1
+glucid = 23.94
+chat-xo = 3.0
+duong = 4.8
+canxi = 11.0
+sat = 0.06
+magie = 22.0
+kali = 584.0
+natri = 14.0
+kem = 0.5
+vitamin-c = 4.0
+vitamin-b9 = 16.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 73.46
+
+[[food]]
+slug = "ca-chua-co-dac"
+name = "Cà chua cô đặc"
+name_en = "Tomato paste, no salt added"
+aliases = ["tomato paste", "sốt cà chua cô đặc"]
+group = "vegetable"
+summary = "Cà chua cô đặc đã bay bớt nước nên đậm vị, nhiều kali hơn cà chua tươi."
+notes = [
+  "Số liệu cho loại đóng hộp không thêm muối; loại có muối mặn hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11546"]
+[food.per_100g]
+nang-luong = 82.0
+protein = 4.32
+lipid = 0.47
+glucid = 18.91
+chat-xo = 4.1
+duong = 12.18
+canxi = 36.0
+sat = 2.98
+magie = 42.0
+kali = 1014.0
+natri = 59.0
+kem = 0.63
+vitamin-c = 21.9
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 76.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.1
+cholesterol = 0.0
+nuoc = 73.5
+
+[[food]]
+slug = "kho-qua"
+name = "Khổ qua"
+name_en = "Bitter gourd, raw"
+aliases = ["mướp đắng"]
+group = "vegetable"
+summary = "Khổ qua rất ít calo, giàu vitamin C."
+notes = [
+  "Số liệu cho quả sống, bỏ ruột.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11024"]
+[food.per_100g]
+nang-luong = 17.0
+protein = 1.0
+lipid = 0.17
+glucid = 3.7
+chat-xo = 2.8
+canxi = 19.0
+sat = 0.43
+magie = 17.0
+kali = 296.0
+natri = 5.0
+kem = 0.8
+vitamin-c = 84.0
+vitamin-b9 = 72.0
+vitamin-b12 = 0.0
+vitamin-a = 24.0
+vitamin-d = 0.0
+cholesterol = 0.0
+nuoc = 94.03
+
+[[food]]
+slug = "cu-cai-trang"
+name = "Củ cải trắng"
+name_en = "Daikon radish, raw"
+aliases = ["củ cải"]
+group = "vegetable"
+summary = "Củ cải trắng nhiều nước, rất ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11430"]
+[food.per_100g]
+nang-luong = 18.0
+protein = 0.6
+lipid = 0.1
+glucid = 4.1
+chat-xo = 1.6
+duong = 2.5
+canxi = 27.0
+sat = 0.4
+magie = 16.0
+kali = 227.0
+natri = 21.0
+kem = 0.15
+vitamin-c = 22.0
+vitamin-b9 = 28.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 94.62
+
+[[food]]
+slug = "mang"
+name = "Măng"
+name_en = "Bamboo shoots, raw"
+aliases = ["măng tươi"]
+group = "vegetable"
+summary = "Măng ít calo, có chất xơ."
+notes = [
+  "Số liệu cho măng tươi. Măng tươi phải luộc kỹ, bỏ nước trước khi nấu.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11026"]
+[food.per_100g]
+nang-luong = 27.0
+protein = 2.6
+lipid = 0.3
+glucid = 5.2
+chat-xo = 2.2
+duong = 3.0
+canxi = 13.0
+sat = 0.5
+magie = 3.0
+kali = 533.0
+natri = 4.0
+kem = 1.1
+vitamin-c = 4.0
+vitamin-b9 = 7.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.07
+cholesterol = 0.0
+nuoc = 91.0
+
+[[food]]
+slug = "su-su"
+name = "Su su"
+name_en = "Chayote, raw"
+aliases = ["quả su su"]
+group = "vegetable"
+summary = "Su su nhiều nước, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11149"]
+[food.per_100g]
+nang-luong = 19.0
+protein = 0.82
+lipid = 0.13
+glucid = 4.51
+chat-xo = 1.7
+duong = 1.66
+canxi = 17.0
+sat = 0.34
+magie = 12.0
+kali = 125.0
+natri = 2.0
+kem = 0.74
+vitamin-c = 7.7
+vitamin-b9 = 93.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 94.24
+
+[[food]]
+slug = "ca-tim"
+name = "Cà tím"
+name_en = "Eggplant, raw"
+aliases = ["cà dái dê"]
+group = "vegetable"
+summary = "Cà tím ít calo nhưng hút nhiều dầu khi chiên."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11209"]
+[food.per_100g]
+nang-luong = 25.0
+protein = 0.98
+lipid = 0.18
+glucid = 5.88
+chat-xo = 3.0
+duong = 3.53
+canxi = 9.0
+sat = 0.23
+magie = 14.0
+kali = 229.0
+natri = 2.0
+kem = 0.16
+vitamin-c = 2.2
+vitamin-b9 = 22.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 92.3
+
+[[food]]
+slug = "cu-san"
+name = "Củ đậu (củ sắn)"
+name_en = "Yambean, jicama, raw"
+aliases = ["củ đậu", "củ sắn nước"]
+group = "vegetable"
+summary = "Củ đậu giòn, nhiều nước, có chất xơ."
+notes = [
+  "Đây là củ đậu ăn sống được, không phải củ sắn (khoai mì).",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11603"]
+[food.per_100g]
+nang-luong = 38.0
+protein = 0.72
+lipid = 0.09
+glucid = 8.82
+chat-xo = 4.9
+duong = 1.8
+canxi = 12.0
+sat = 0.6
+magie = 12.0
+kali = 150.0
+natri = 4.0
+kem = 0.16
+vitamin-c = 20.2
+vitamin-b9 = 12.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 90.07
+
+[[food]]
+slug = "he"
+name = "Hẹ"
+name_en = "Chives, raw"
+aliases = ["lá hẹ", "bông hẹ"]
+group = "vegetable"
+summary = "Hẹ rất ít calo, có vitamin A và vitamin C."
+notes = [
+  "Bản ghi là chives, loại hẹ lá nhỏ của phương Tây.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11156"]
+[food.per_100g]
+nang-luong = 30.0
+protein = 3.27
+lipid = 0.73
+glucid = 4.35
+chat-xo = 2.5
+duong = 1.85
+canxi = 92.0
+sat = 1.6
+magie = 42.0
+kali = 296.0
+natri = 3.0
+kem = 0.56
+vitamin-c = 58.1
+vitamin-b9 = 105.0
+vitamin-b12 = 0.0
+vitamin-a = 218.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.15
+cholesterol = 0.0
+nuoc = 90.65
+
+[[food]]
+slug = "cu-sen"
+name = "Củ sen"
+name_en = "Lotus root, raw"
+aliases = ["ngó sen"]
+group = "vegetable"
+summary = "Củ sen có tinh bột và chất xơ, giàu vitamin C."
+notes = [
+  "Số liệu cho củ sống. Ngó sen là phần thân non, ít tinh bột hơn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11254"]
+[food.per_100g]
+nang-luong = 74.0
+protein = 2.6
+lipid = 0.1
+glucid = 17.23
+chat-xo = 4.9
+canxi = 45.0
+sat = 1.16
+magie = 23.0
+kali = 556.0
+natri = 40.0
+kem = 0.39
+vitamin-c = 44.0
+vitamin-b9 = 13.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 79.1
+
+[[food]]
+slug = "dau-ha-lan"
+name = "Đậu Hà Lan"
+name_en = "Green peas, raw"
+aliases = ["đậu hòa lan"]
+group = "vegetable"
+summary = "Đậu Hà Lan có đạm, chất xơ và nhiều vitamin C hơn đậu khô."
+notes = [
+  "Số liệu cho hạt tươi.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11304"]
+[food.per_100g]
+nang-luong = 81.0
+protein = 5.42
+lipid = 0.4
+glucid = 14.45
+chat-xo = 5.7
+duong = 5.67
+canxi = 25.0
+sat = 1.47
+magie = 33.0
+kali = 244.0
+natri = 5.0
+kem = 1.24
+vitamin-c = 40.0
+vitamin-b9 = 65.0
+vitamin-b12 = 0.0
+vitamin-a = 38.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.07
+cholesterol = 0.0
+nuoc = 78.86
+
+[[food]]
+slug = "can-tay"
+name = "Cần tây"
+name_en = "Celery, raw"
+aliases = ["cần tàu"]
+group = "vegetable"
+summary = "Cần tây nhiều nước, rất ít calo."
+notes = [
+  "Bản ghi là cần tây cọng lớn.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-11143"]
+[food.per_100g]
+nang-luong = 16.0
+protein = 0.69
+lipid = 0.17
+glucid = 2.97
+chat-xo = 1.6
+duong = 1.34
+canxi = 40.0
+sat = 0.2
+magie = 11.0
+kali = 260.0
+natri = 80.0
+kem = 0.13
+vitamin-c = 3.1
+vitamin-b9 = 36.0
+vitamin-b12 = 0.0
+vitamin-a = 22.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.04
+cholesterol = 0.0
+nuoc = 95.43

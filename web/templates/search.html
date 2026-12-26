@@ -30,7 +30,8 @@
 {% for h in hits %}
   <li><a href="{{ h.url }}"><span class="badge">{{ h.kind }}</span> <span class="res-title">{{ h.title }}</span></a>{% if !h.summary.is_empty() %}<p>{{ h.summary }}</p>{% endif %}</li>
 {% endfor %}
-</ul>
+{% if more_recipes %}  <li><a href="{{ page.lang.base() }}/nau-an?q={{ page.q.trim()|urlencode }}"><span class="badge">{{ page.t("Nấu ăn") }}</span> <span class="res-title">{{ page.f("Xem tất cả công thức cho “{0}”", page.q.trim()) }}</span></a></li>
+{% endif %}</ul>
 {% endif %}
 {% if urgent.is_none() && !(hits.is_empty() && locked) %}
 <section class="block{% if !hits.is_empty() %} side{% endif %}" aria-labelledby="topics-h">
