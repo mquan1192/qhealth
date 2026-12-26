@@ -596,3 +596,428 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.01
 cholesterol = 0.0
 nuoc = 30.47
+
+[[food]]
+slug = "dau-tay"
+name = "Dâu tây"
+name_en = "Strawberries, raw"
+aliases = ["dâu tươi"]
+group = "fruit"
+summary = "Dâu tây giàu vitamin C, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09316"]
+[food.per_100g]
+nang-luong = 32.0
+protein = 0.67
+lipid = 0.3
+glucid = 7.68
+chat-xo = 2.0
+duong = 4.89
+canxi = 16.0
+sat = 0.41
+magie = 13.0
+kali = 153.0
+natri = 1.0
+kem = 0.14
+vitamin-c = 58.8
+vitamin-b9 = 24.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.01
+cholesterol = 0.0
+nuoc = 90.95
+
+[[food]]
+slug = "mam-xoi"
+name = "Mâm xôi"
+name_en = "Raspberries, raw"
+aliases = ["phúc bồn tử"]
+group = "fruit"
+summary = "Mâm xôi có nhiều chất xơ, ít đường."
+notes = [
+  "Số liệu cho quả tươi; quả đông lạnh không đường gần như vậy.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09302"]
+[food.per_100g]
+nang-luong = 52.0
+protein = 1.2
+lipid = 0.65
+glucid = 11.94
+chat-xo = 6.5
+duong = 4.42
+canxi = 25.0
+sat = 0.69
+magie = 22.0
+kali = 151.0
+natri = 1.0
+kem = 0.42
+vitamin-c = 26.2
+vitamin-b9 = 21.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 85.75
+
+[[food]]
+slug = "viet-quat"
+name = "Việt quất"
+name_en = "Blueberries, raw"
+aliases = ["blueberry"]
+group = "fruit"
+summary = "Việt quất có vị chua ngọt, ít calo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09050"]
+[food.per_100g]
+nang-luong = 57.0
+protein = 0.74
+lipid = 0.33
+glucid = 14.49
+chat-xo = 2.4
+duong = 9.96
+canxi = 6.0
+sat = 0.28
+magie = 6.0
+kali = 77.0
+natri = 1.0
+kem = 0.16
+vitamin-c = 9.7
+vitamin-b9 = 6.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 84.21
+
+[[food]]
+slug = "mit"
+name = "Mít"
+name_en = "Jackfruit, raw"
+aliases = ["mít chín"]
+group = "fruit"
+summary = "Mít chín ngọt, có đường tự nhiên và vitamin C."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09144"]
+[food.per_100g]
+nang-luong = 95.0
+protein = 1.72
+lipid = 0.64
+glucid = 23.25
+chat-xo = 1.5
+duong = 19.08
+canxi = 24.0
+sat = 0.23
+magie = 29.0
+kali = 448.0
+natri = 2.0
+kem = 0.13
+vitamin-c = 13.7
+vitamin-b9 = 24.0
+vitamin-b12 = 0.0
+vitamin-a = 5.0
+acid-beo-bao-hoa = 0.2
+cholesterol = 0.0
+nuoc = 73.46
+
+[[food]]
+slug = "vai"
+name = "Vải"
+name_en = "Lychee, raw"
+aliases = ["trái vải", "vải thiều"]
+group = "fruit"
+summary = "Vải ngọt, nhiều vitamin C."
+notes = [
+  "Số liệu cho cùi vải tươi; vải đóng hộp có thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09164"]
+[food.per_100g]
+nang-luong = 66.0
+protein = 0.83
+lipid = 0.44
+glucid = 16.53
+chat-xo = 1.3
+duong = 15.23
+canxi = 5.0
+sat = 0.31
+magie = 10.0
+kali = 171.0
+natri = 1.0
+kem = 0.07
+vitamin-c = 71.5
+vitamin-b9 = 14.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.1
+cholesterol = 0.0
+nuoc = 81.76
+
+[[food]]
+slug = "nhan"
+name = "Nhãn"
+name_en = "Longan, raw"
+aliases = ["trái nhãn"]
+group = "fruit"
+summary = "Nhãn ngọt, nhiều vitamin C."
+notes = [
+  "Số liệu cho cùi nhãn tươi; nhãn đóng hộp có thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09172"]
+[food.per_100g]
+nang-luong = 60.0
+protein = 1.31
+lipid = 0.1
+glucid = 15.14
+chat-xo = 1.1
+canxi = 1.0
+sat = 0.13
+magie = 10.0
+kali = 266.0
+natri = 0.0
+kem = 0.05
+vitamin-c = 84.0
+vitamin-b12 = 0.0
+cholesterol = 0.0
+nuoc = 82.75
+
+[[food]]
+slug = "chanh-day"
+name = "Chanh dây"
+name_en = "Passion fruit, raw"
+aliases = ["chanh leo"]
+group = "fruit"
+summary = "Chanh dây chua thơm, nhiều chất xơ khi ăn cả hạt."
+notes = [
+  "Số liệu cho ruột quả có cả hạt.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09231"]
+[food.per_100g]
+nang-luong = 97.0
+protein = 2.2
+lipid = 0.7
+glucid = 23.38
+chat-xo = 10.4
+duong = 11.2
+canxi = 12.0
+sat = 1.6
+magie = 29.0
+kali = 348.0
+natri = 28.0
+kem = 0.1
+vitamin-c = 30.0
+vitamin-b9 = 14.0
+vitamin-b12 = 0.0
+vitamin-a = 64.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.06
+cholesterol = 0.0
+nuoc = 72.93
+
+[[food]]
+slug = "nam-viet-quat-kho"
+name = "Nam việt quất khô"
+name_en = "Dried cranberries, sweetened"
+aliases = ["cranberry khô"]
+group = "fruit"
+summary = "Nam việt quất khô thường có thêm nhiều đường."
+notes = [
+  "Số liệu cho loại đã thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09079"]
+[food.per_100g]
+nang-luong = 308.0
+protein = 0.17
+lipid = 1.09
+glucid = 82.8
+chat-xo = 5.3
+duong = 72.56
+canxi = 9.0
+sat = 0.39
+magie = 4.0
+kali = 49.0
+natri = 5.0
+kem = 0.1
+vitamin-c = 0.2
+vitamin-b9 = 0.0
+vitamin-b12 = 0.0
+vitamin-a = 2.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.09
+cholesterol = 0.0
+nuoc = 15.79
+
+[[food]]
+slug = "dua-nao-say"
+name = "Dừa nạo sấy khô"
+name_en = "Desiccated coconut, unsweetened"
+aliases = ["vụn dừa", "cơm dừa sấy"]
+group = "fruit"
+summary = "Dừa nạo sấy khô đậm đặc: nhiều chất béo bão hòa và chất xơ."
+notes = [
+  "Số liệu cho loại không đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12108"]
+[food.per_100g]
+nang-luong = 660.0
+protein = 6.88
+lipid = 64.53
+glucid = 23.65
+chat-xo = 16.3
+duong = 7.35
+canxi = 26.0
+sat = 3.32
+magie = 90.0
+kali = 543.0
+natri = 37.0
+kem = 2.01
+vitamin-c = 1.5
+vitamin-b9 = 9.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 57.22
+cholesterol = 0.0
+nuoc = 3.0
+
+[[food]]
+slug = "tao-do-kho"
+name = "Táo đỏ khô"
+name_en = "Jujube, dried"
+aliases = ["táo tàu khô"]
+group = "fruit"
+summary = "Táo đỏ khô ngọt, nhiều đường tự nhiên."
+notes = [
+  "Số liệu cho 100 g phần ăn được, không tính hột.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09147"]
+[food.per_100g]
+nang-luong = 281.0
+protein = 4.72
+lipid = 0.5
+glucid = 72.52
+chat-xo = 6.0
+canxi = 63.0
+sat = 5.09
+kali = 217.0
+natri = 5.0
+kem = 0.39
+vitamin-c = 217.6
+vitamin-b12 = 0.0
+cholesterol = 0.0
+nuoc = 20.19
+
+[[food]]
+slug = "kiwi"
+name = "Kiwi"
+name_en = "Kiwifruit, green, raw"
+aliases = ["trái kiwi"]
+group = "fruit"
+summary = "Kiwi giàu vitamin C và có chất xơ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09148"]
+[food.per_100g]
+nang-luong = 61.0
+protein = 1.14
+lipid = 0.52
+glucid = 14.66
+chat-xo = 3.0
+duong = 8.99
+canxi = 34.0
+sat = 0.31
+magie = 17.0
+kali = 312.0
+natri = 3.0
+kem = 0.14
+vitamin-c = 92.7
+vitamin-b9 = 25.0
+vitamin-b12 = 0.0
+vitamin-a = 4.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 83.07
+
+[[food]]
+slug = "mo-kho"
+name = "Mơ khô"
+name_en = "Dried apricots"
+aliases = ["quả mơ sấy"]
+group = "fruit"
+summary = "Mơ khô ngọt, có chất xơ và kali."
+notes = [
+  "Số liệu cho loại không thêm đường.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09032"]
+[food.per_100g]
+nang-luong = 241.0
+protein = 3.39
+lipid = 0.51
+glucid = 62.64
+chat-xo = 7.3
+duong = 53.44
+canxi = 55.0
+sat = 2.66
+magie = 32.0
+kali = 1162.0
+natri = 10.0
+kem = 0.39
+vitamin-c = 1.0
+vitamin-b9 = 10.0
+vitamin-b12 = 0.0
+vitamin-a = 180.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.02
+cholesterol = 0.0
+nuoc = 30.89
+
+[[food]]
+slug = "cha-la"
+name = "Chà là"
+name_en = "Dates, deglet noor"
+aliases = ["quả chà là"]
+group = "fruit"
+summary = "Chà là rất ngọt vì có nhiều đường tự nhiên, có chất xơ."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-09087"]
+[food.per_100g]
+nang-luong = 282.0
+protein = 2.45
+lipid = 0.39
+glucid = 75.03
+chat-xo = 8.0
+duong = 63.35
+canxi = 39.0
+sat = 1.02
+magie = 43.0
+kali = 656.0
+natri = 2.0
+kem = 0.29
+vitamin-c = 0.4
+vitamin-b9 = 19.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.03
+cholesterol = 0.0
+nuoc = 20.53

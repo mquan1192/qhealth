@@ -202,3 +202,102 @@ vitamin-d = 0.5
 acid-beo-bao-hoa = 16.74
 cholesterol = 97.0
 nuoc = 2.47
+
+[[food]]
+slug = "pho-mai-kem"
+name = "Phô mai kem"
+name_en = "Cream cheese"
+aliases = ["cream cheese", "kem phô mai"]
+group = "dairy"
+summary = "Phô mai kem mềm, nhiều chất béo và ít đạm hơn phô mai cứng."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01017"]
+[food.per_100g]
+nang-luong = 350.0
+protein = 6.15
+lipid = 34.44
+glucid = 5.52
+chat-xo = 0.0
+duong = 3.76
+canxi = 97.0
+sat = 0.11
+magie = 9.0
+kali = 132.0
+natri = 314.0
+kem = 0.5
+vitamin-c = 0.0
+vitamin-b9 = 9.0
+vitamin-b12 = 0.22
+vitamin-a = 308.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 20.21
+cholesterol = 101.0
+nuoc = 52.62
+
+[[food]]
+slug = "kem-chua"
+name = "Kem chua"
+name_en = "Sour cream"
+aliases = ["sour cream"]
+group = "dairy"
+summary = "Kem chua là kem lên men, nhiều chất béo."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01056"]
+[food.per_100g]
+nang-luong = 198.0
+protein = 2.44
+lipid = 19.35
+glucid = 4.63
+chat-xo = 0.0
+duong = 3.41
+canxi = 101.0
+sat = 0.07
+magie = 10.0
+kali = 125.0
+natri = 31.0
+kem = 0.33
+vitamin-c = 0.9
+vitamin-b9 = 6.0
+vitamin-b12 = 0.21
+vitamin-a = 124.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 10.14
+cholesterol = 59.0
+nuoc = 73.07
+
+[[food]]
+slug = "sua-beo"
+name = "Sữa béo không đường (hộp)"
+name_en = "Evaporated milk"
+aliases = ["sữa đặc không đường", "evaporated milk"]
+group = "dairy"
+summary = "Sữa béo là sữa tươi cô bớt nước, đậm và béo hơn sữa tươi, không thêm đường."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01096"]
+[food.per_100g]
+nang-luong = 134.0
+protein = 6.81
+lipid = 7.56
+glucid = 10.04
+chat-xo = 0.0
+duong = 10.04
+canxi = 261.0
+sat = 0.19
+magie = 24.0
+kali = 303.0
+natri = 106.0
+kem = 0.77
+vitamin-c = 1.9
+vitamin-b9 = 8.0
+vitamin-b12 = 0.16
+vitamin-a = 65.0
+vitamin-d = 2.0
+acid-beo-bao-hoa = 4.59
+cholesterol = 29.0
+nuoc = 74.04

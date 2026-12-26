@@ -6,7 +6,7 @@ use askama::Template;
 use axum::extract::Query;
 use axum::http::StatusCode;
 use axum::response::Response;
-use qhealth_content::cook::{self, Main, Traits, Wish};
+use qhealth_content::cook::{self, CAKE_KINDS, Main, Traits, Wish};
 use qhealth_content::*;
 use serde::Deserialize;
 
@@ -28,6 +28,8 @@ pub struct ListQuery {
     q: String,
     #[serde(default)]
     nhom: String,
+    #[serde(default)]
+    loai: String,
     #[serde(default)]
     chinh: String,
     #[serde(default)]
@@ -82,6 +84,8 @@ impl Energy {
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 enum Choice {
     Group(RecipeGroup),
+    /// By its place in `CAKE_KINDS`.
+    Kind(usize),
     Main(Main),
     Energy(Energy),
     Protein,
@@ -92,6 +96,7 @@ enum Choice {
 impl Choice {
     fn all() -> Vec<Self> {
         let mut all: Vec<Self> = RecipeGroup::ALL.map(Self::Group).to_vec();
+        all.extend((0..CAKE_KINDS.len()).map(Self::Kind));
         all.extend(Main::ALL.map(Self::Main));
         all.extend(Energy::ALL.map(Self::Energy));
         all.extend([Self::Protein, Self::Salt, Self::Meatless]);
@@ -101,6 +106,7 @@ impl Choice {
     fn label(self) -> &'static str {
         match self {
             Self::Group(g) => g.label(),
+            Self::Kind(k) => CAKE_KINDS[k].1,
             Self::Main(m) => m.label(),
             Self::Energy(e) => e.label(),
             Self::Protein => "Đạm từ 20 g",
@@ -117,6 +123,9 @@ impl Choice {
     fn fits(self, r: &Recipe, t: &Traits) -> bool {
         match self {
             Self::Group(g) => r.group == g,
+            Self::Kind(k) => {
+                r.group == RecipeGroup::Cake && r.tags.iter().any(|t| t == CAKE_KINDS[k].1)
+            }
             Self::Main(m) => t.main.contains(&m),
             Self::Energy(e) => Energy::of(t.facts.kcal) == e,
             Self::Protein => t.facts.protein.round() >= PROTEIN,
@@ -143,6 +152,9 @@ impl Pick {
             .into_iter()
             .filter(|c| match c {
                 Choice::Group(g) => q.nhom == g.key(),
+                Choice::Kind(k) => {
+                    q.nhom == RecipeGroup::Cake.key() && listed(&q.loai, CAKE_KINDS[*k].0)
+                }
                 Choice::Main(m) => listed(&q.chinh, m.key()),
                 Choice::Energy(e) => {
                     listed(&q.kcal, e.key())
@@ -157,9 +169,12 @@ impl Pick {
     }
 
     /// The same with one choice turned on or off. A dish is in one group, so
-    /// a new group replaces the old one.
+    /// a new group replaces the old one, and the cake kinds go with it.
     fn toggled(&self, c: Choice) -> Self {
         let mut next = self.clone();
+        if matches!(c, Choice::Group(_)) {
+            next.on.retain(|x| !matches!(x, Choice::Kind(_)));
+        }
         if self.on.contains(&c) {
             next.on.retain(|x| *x != c);
         } else {
@@ -187,6 +202,13 @@ impl Pick {
                 "nhom",
                 list(|c| match c {
                     Choice::Group(g) => Some(g.key()),
+                    _ => None,
+                }),
+            ),
+            (
+                "loai",
+                list(|c| match c {
+                    Choice::Kind(k) => Some(CAKE_KINDS[*k].0),
                     _ => None,
                 }),
             ),
@@ -232,12 +254,14 @@ impl Pick {
     /// Whether a recipe passes, leaving out the filter `except` belongs to.
     fn passes(&self, r: &Recipe, t: &Traits, except: Option<Choice>) -> bool {
         self.on.iter().all(|c| {
-            except.is_some_and(|e| e.same_filter(*c))
-                || self
-                    .on
-                    .iter()
-                    .filter(|x| x.same_filter(*c))
-                    .any(|x| x.fits(r, t))
+            // Another group drops the kinds, so its count leaves them out.
+            except.is_some_and(|e| {
+                e.same_filter(*c) || matches!((e, c), (Choice::Group(_), Choice::Kind(_)))
+            }) || self
+                .on
+                .iter()
+                .filter(|x| x.same_filter(*c))
+                .any(|x| x.fits(r, t))
         })
     }
 }
@@ -370,13 +394,17 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
             .map(chip)
             .collect(),
     };
-    let rows = vec![
+    let mut rows = vec![
         row("Nhóm món", |c| matches!(c, Choice::Group(_))),
         row("Nguyên liệu chính", |c| matches!(c, Choice::Main(_))),
         row("Mỗi phần ăn", |c| {
-            !matches!(c, Choice::Group(_) | Choice::Main(_))
+            !matches!(c, Choice::Group(_) | Choice::Kind(_) | Choice::Main(_))
         }),
     ];
+    // The kinds only show once their group is picked.
+    if pick.on.contains(&Choice::Group(RecipeGroup::Cake)) {
+        rows.insert(1, row("Loại bánh, chè", |c| matches!(c, Choice::Kind(_))));
+    }
 
     let shown: Vec<usize> = found
         .iter()
@@ -439,6 +467,7 @@ mod tests {
         ListQuery {
             q: q.into(),
             nhom: nhom.into(),
+            loai: String::new(),
             chinh: chinh.into(),
             kcal: kcal.into(),
             dam: String::new(),
@@ -459,6 +488,34 @@ mod tests {
         assert!(other.href("", 1).contains("nhom=canh&"));
         assert_eq!(other.toggled(Choice::Group(RecipeGroup::Soup)).on.len(), 2);
         assert_eq!(Pick::default().href("", 1), "/nau-an");
+    }
+
+    #[test]
+    fn cake_kinds() {
+        let mut q = query("", "banh-che", "", "");
+        q.loai = "che,mi,nope".into();
+        let p = Pick::of(&q);
+        assert_eq!(p.href("", 1), "/nau-an?nhom=banh-che&loai=mi,che");
+        // Another group, or none, takes the kinds away.
+        let soup = p.toggled(Choice::Group(RecipeGroup::Soup));
+        assert_eq!(soup.href("", 1), "/nau-an?nhom=canh");
+        let none = p.toggled(Choice::Group(RecipeGroup::Cake));
+        assert_eq!(none.href("", 1), "/nau-an");
+        q.nhom = String::new();
+        assert_eq!(Pick::of(&q), Pick::default());
+        // Every dish of the group is in a kind, and every kind has dishes.
+        let lib = Library::load().unwrap();
+        let mut seen = [0; CAKE_KINDS.len()];
+        for (i, r) in lib.recipes.iter().enumerate() {
+            if r.group == RecipeGroup::Cake {
+                let kinds: Vec<usize> = (0..CAKE_KINDS.len())
+                    .filter(|&k| Choice::Kind(k).fits(r, lib.traits(i)))
+                    .collect();
+                assert!(!kinds.is_empty(), "{}: no kind in {:?}", r.slug, r.tags);
+                kinds.iter().for_each(|&k| seen[k] += 1);
+            }
+        }
+        assert!(seen.iter().all(|&n| n > 0), "{seen:?}");
     }
 
     #[test]

@@ -363,3 +363,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 4.39
 cholesterol = 0.0
 nuoc = 5.78
+
+[[food]]
+slug = "dau-trang"
+name = "Đậu trắng (hạt khô)"
+name_en = "White beans, dry"
+aliases = []
+group = "legume"
+summary = "Đậu trắng khô giàu đạm, tinh bột và chất xơ."
+notes = [
+  "Số liệu cho hạt khô, chưa nấu; giống đậu trắng nấu chè Việt Nam có thể khác.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16049"]
+[food.per_100g]
+nang-luong = 333.0
+protein = 23.36
+lipid = 0.85
+glucid = 60.27
+chat-xo = 15.2
+duong = 2.11
+canxi = 240.0
+sat = 10.44
+magie = 190.0
+kali = 1795.0
+natri = 16.0
+kem = 3.67
+vitamin-c = 0.0
+vitamin-b9 = 388.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.22
+cholesterol = 0.0
+nuoc = 11.32

@@ -231,6 +231,24 @@ impl Library {
     }
 }
 
+/// The kinds inside the large group "Bánh, chè": the key in the address and
+/// the tag that puts a dish in it. A dish may have two ("bông lan hấp").
+pub const CAKE_KINDS: [(&str, &str); 13] = [
+    ("hap", "Bánh hấp, luộc"),
+    ("mi", "Bánh mì"),
+    ("kem", "Bánh kem, bông lan"),
+    ("nuong", "Bánh nướng"),
+    ("chien", "Bánh chiên"),
+    ("la-nep", "Bánh lá, bánh nếp"),
+    ("trung-thu", "Bánh trung thu, bánh dẻo"),
+    ("quy-keo", "Bánh quy, kẹo"),
+    ("che", "Chè"),
+    ("rau-cau", "Rau câu, flan, kem"),
+    ("pizza", "Pizza, ăn vặt"),
+    ("do-uong", "Đồ uống, sữa"),
+    ("vo-nhan", "Vỏ, nhân, sốt"),
+];
+
 #[cfg(test)]
 mod tests {
     use super::*;
