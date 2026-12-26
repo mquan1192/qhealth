@@ -135,3 +135,104 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 6.13
 cholesterol = 0.0
 nuoc = 4.07
+
+[[food]]
+slug = "bo-dau-phong"
+name = "Bơ đậu phộng"
+name_en = "Peanut butter, smooth, without salt"
+aliases = ["bơ lạc"]
+group = "nut"
+summary = "Bơ đậu phộng nhiều chất béo không bão hòa và đạm, nên nhiều calo."
+notes = [
+  "Số liệu cho loại không thêm muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16398"]
+[food.per_100g]
+nang-luong = 598.0
+protein = 22.21
+lipid = 51.36
+glucid = 22.31
+chat-xo = 5.0
+duong = 10.49
+canxi = 49.0
+sat = 1.74
+magie = 168.0
+kali = 558.0
+natri = 17.0
+kem = 2.51
+vitamin-c = 0.0
+vitamin-b9 = 87.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 10.32
+cholesterol = 0.0
+nuoc = 1.23
+
+[[food]]
+slug = "hanh-nhan"
+name = "Hạnh nhân"
+name_en = "Almonds"
+aliases = ["almond"]
+group = "nut"
+summary = "Hạnh nhân giàu chất béo không bão hòa, canxi và magie."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12061"]
+[food.per_100g]
+nang-luong = 579.0
+protein = 21.15
+lipid = 49.93
+glucid = 21.55
+chat-xo = 12.5
+duong = 4.35
+canxi = 269.0
+sat = 3.71
+magie = 270.0
+kali = 733.0
+natri = 1.0
+kem = 3.12
+vitamin-c = 0.0
+vitamin-b9 = 44.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 3.8
+cholesterol = 0.0
+nuoc = 4.41
+
+[[food]]
+slug = "hat-huong-duong"
+name = "Hạt hướng dương"
+name_en = "Sunflower seed kernels, dried"
+aliases = ["hướng dương"]
+group = "nut"
+summary = "Hạt hướng dương giàu chất béo không bão hòa, magie và folate."
+notes = [
+  "Số liệu cho nhân hạt, không muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12036"]
+[food.per_100g]
+nang-luong = 584.0
+protein = 20.78
+lipid = 51.46
+glucid = 20.0
+chat-xo = 8.6
+duong = 2.62
+canxi = 78.0
+sat = 5.25
+magie = 325.0
+kali = 645.0
+natri = 9.0
+kem = 5.0
+vitamin-c = 1.4
+vitamin-b9 = 227.0
+vitamin-b12 = 0.0
+vitamin-a = 3.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 4.46
+cholesterol = 0.0
+nuoc = 4.73

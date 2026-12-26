@@ -74,6 +74,9 @@ pub struct Entry {
 }
 
 impl Library {
+    /// Recipes in one search of the whole site.
+    pub const MAX_RECIPES: usize = 8;
+
     /// Loads the embedded files, in Vietnamese.
     pub fn load() -> Result<Self, Vec<String>> {
         Self::from_files(FILES.iter().copied())
@@ -304,9 +307,19 @@ impl Library {
     }
 
     fn hits(&self, query: &str, limit: usize, typing: bool) -> Vec<&Entry> {
+        // Hundreds of recipes would push a food or an illness off the list.
+        // The recipe list has its own search for all of them.
+        let mut recipes = if typing { 4 } else { Self::MAX_RECIPES };
         self.index
-            .search(query, limit, typing)
+            .search(query, usize::MAX, typing)
             .into_iter()
+            .filter(|&i| {
+                let recipe = self.index.is_recipe(i);
+                let keep = !recipe || recipes > 0;
+                recipes -= usize::from(recipe && keep);
+                keep
+            })
+            .take(limit)
             .map(|i| &self.entries[i])
             .collect()
     }
@@ -759,6 +772,9 @@ impl Library {
         let mut names = r.aliases.clone();
         names.push(r.name_en.clone());
         let mut p = page(&r.name, names, &r.summary);
+        p.recipe = true;
+        // "tôm" leads to the food first, then to what to cook with it.
+        p.prior = 0.75;
         // "cách làm gỏi", "nấu món thịt bò".
         p.body = format!(
             "{} {} {} {}",
@@ -783,6 +799,7 @@ fn page(title: &str, names: Vec<String>, summary: &str) -> search::Page {
         ages: None,
         not_for_children: false,
         prior: 1.0,
+        recipe: false,
     }
 }
 

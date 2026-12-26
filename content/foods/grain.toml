@@ -570,3 +570,104 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.27
 cholesterol = 0.0
 nuoc = 8.2
+
+[[food]]
+slug = "mi-trung-kho"
+name = "Mì trứng khô"
+name_en = "Egg noodles, dry, unenriched"
+aliases = ["mì sợi khô"]
+group = "grain"
+summary = "Mì trứng khô chủ yếu là tinh bột, có thêm đạm."
+notes = [
+  "Số liệu cho mì khô, chưa luộc.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20409"]
+[food.per_100g]
+nang-luong = 384.0
+protein = 14.16
+lipid = 4.44
+glucid = 71.27
+chat-xo = 3.3
+duong = 1.88
+canxi = 35.0
+sat = 1.9
+magie = 58.0
+kali = 244.0
+natri = 21.0
+kem = 1.92
+vitamin-c = 0.0
+vitamin-b9 = 29.0
+vitamin-b12 = 0.29
+vitamin-a = 17.0
+vitamin-d = 0.3
+acid-beo-bao-hoa = 1.18
+cholesterol = 84.0
+nuoc = 9.01
+
+[[food]]
+slug = "mi-goi"
+name = "Mì gói"
+name_en = "Ramen noodle soup, any flavor, dry"
+aliases = ["mì tôm", "mì ăn liền"]
+group = "grain"
+summary = "Mì gói có nhiều tinh bột, chất béo và rất nhiều muối."
+notes = [
+  "Số liệu cho cả gói khô gồm vắt mì và gói gia vị.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-06583"]
+[food.per_100g]
+nang-luong = 440.0
+protein = 10.17
+lipid = 17.59
+glucid = 60.26
+chat-xo = 2.9
+duong = 1.98
+canxi = 21.0
+sat = 4.11
+magie = 25.0
+kali = 181.0
+natri = 1855.0
+kem = 0.6
+vitamin-c = 0.3
+vitamin-b9 = 165.0
+vitamin-b12 = 0.25
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 8.12
+cholesterol = 0.0
+nuoc = 6.52
+
+[[food]]
+slug = "bot-ngo-vang"
+name = "Bột ngô vàng"
+name_en = "Cornmeal, degermed, yellow"
+aliases = ["bột bắp xay", "cornmeal", "polenta"]
+group = "grain"
+summary = "Bột ngô vàng là ngô xay, khác bột bắp (tinh bột) trắng mịn."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-20022"]
+[food.per_100g]
+nang-luong = 370.0
+protein = 7.11
+lipid = 1.75
+glucid = 79.45
+chat-xo = 3.9
+duong = 1.61
+canxi = 3.0
+sat = 4.36
+magie = 32.0
+kali = 142.0
+natri = 7.0
+kem = 0.66
+vitamin-c = 0.0
+vitamin-b9 = 335.0
+vitamin-b12 = 0.0
+vitamin-a = 11.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.22
+cholesterol = 0.0
+nuoc = 11.18

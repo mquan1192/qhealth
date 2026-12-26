@@ -134,3 +134,36 @@ vitamin-d = 5.4
 acid-beo-bao-hoa = 9.55
 cholesterol = 1085.0
 nuoc = 52.31
+
+[[food]]
+slug = "long-trang-trung"
+name = "Lòng trắng trứng gà"
+name_en = "Egg white, raw"
+aliases = ["lòng trắng"]
+group = "egg"
+summary = "Lòng trắng gần như chỉ có đạm và nước, không có cholesterol."
+notes = [
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-01124"]
+[food.per_100g]
+nang-luong = 52.0
+protein = 10.9
+lipid = 0.17
+glucid = 0.73
+chat-xo = 0.0
+duong = 0.71
+canxi = 7.0
+sat = 0.08
+magie = 11.0
+kali = 163.0
+natri = 166.0
+kem = 0.03
+vitamin-c = 0.0
+vitamin-b9 = 4.0
+vitamin-b12 = 0.09
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.0
+cholesterol = 0.0
+nuoc = 87.57
