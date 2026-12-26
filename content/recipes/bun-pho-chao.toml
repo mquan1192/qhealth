@@ -11409,7 +11409,7 @@ tools = [
   "Màng bọc thực phẩm",
 ]
 tips = [
-  { title = "Chọn rau củ", text = "Lấy củ ít mùi nặng như cà rốt, củ cải trắng, su hào thì nước phở mới thơm đúng." },
+  { title = "Chọn rau củ", text = "Lấy củ ít mùi nặng như cà rốt, củ cải trắng, su su thì nước phở mới thơm đúng." },
   { title = "Làm trước", text = "Nước rau củ nấu trước và rang gia vị sẵn được. Thịt chay, tàu hũ ky, nấm chỉ cho vào gần lúc ăn." },
   { title = "Lỗi hay gặp", text = "Nấu gia vị khô quá lâu thì nước lèo bị đắng." },
   { title = "Thay nguyên liệu", text = "Không có sữa đậu nành thì nhào mì căn bằng sữa tươi (hết thuần chay) hoặc nước lạnh." },
@@ -11422,6 +11422,7 @@ lighter = [
   { text = "Dùng 1 muỗng canh dầu phi gừng thay vì 2", food = "dau-an", g = 13.0 },
 ]
 notes = [
+  "Video gốc gộp 4 món chay; trang này chỉ là món phở.",
   "Công thức nấu được 4–5 tô, QHealth tính 4 tô.",
   "Kênh không ghi lượng bánh phở, dầu chiên mì căn; các số này là ước lượng. Rau ăn kèm và tương chấm không tính.",
   "Tàu hủ ky khô tính theo đậu phụ khô vì không có số liệu riêng.",
@@ -11442,7 +11443,7 @@ items = [
   { name = "Boa rô", food = "boa-ro", g = 230.0, unit = "cả lá và gốc trắng" },
   { name = "Củ cải trắng", food = "cu-cai-trang", g = 300.0 },
   { name = "Cà rốt", food = "ca-rot", g = 300.0 },
-  { name = "Su hào", food = "su-hao", g = 250.0 },
+  { name = "Su su", food = "su-su", g = 250.0 },
   { name = "Nước", qty = 2.0, unit = "{0} lít" },
 ]
 
@@ -11493,18 +11494,18 @@ uses = [
   "Boa rô",
   "300 g củ cải trắng",
   "300 g cà rốt",
-  "250 g su hào",
+  "250 g su su",
   "2 lít nước",
 ]
 body = [
-  "Cắt đầu su hào, xoay cho nhựa ra bớt, gọt vỏ, bỏ ruột.",
+  "Cắt đầu su su, xoay cho nhựa ra bớt, gọt vỏ, bỏ ruột.",
   "Gọt cà rốt, củ cải; cắt lát dày 2–3 cm, cà rốt chẻ tư.",
   "Tách từng lá boa rô, chà rửa sạch đất cát.",
   "Chừa khoảng 80 g gốc trắng, cho phần còn lại vào nồi.",
   "Nấu sôi lửa lớn, hạ nhỏ, đậy nắp 45 phút.",
 ]
 done = "Rau củ mềm, nước ngọt và thơm."
-why = "Su hào chảy bớt nhựa thì nước đỡ chát."
+why = "Su su chảy bớt nhựa thì nước đỡ chát."
 photos = [
   { file = "b1", alt = "Rau củ cắt khúc trong nồi, đang châm nước" },
 ]
@@ -15579,7 +15580,7 @@ items = [
   { name = "Hẹ", food = "he", g = 100.0, qty = 1.0, unit = "{0} bó" },
   { name = "Hành phi", g = 20.0, unit = "ít", assumed = true },
   { name = "Tiêu, ớt, chanh", unit = "tùy thích" },
-  { name = "Trứng cút luộc", unit = "tùy thích" },
+  { name = "Trứng cút luộc", food = "trung-cut", g = 108.0, qty = 12.0, unit = "{0} quả", assumed = true },
 ]
 
 [[recipe.steps]]
@@ -15816,7 +15817,7 @@ uses = [
 body = [
   "Thả lượng bánh canh vừa đủ cho từng đợt.",
   "Sợi nổi lên mặt là múc ra tô.",
-  "Xếp cá, chả cá, trứng cút nếu có.",
+  "Xếp cá, chả cá, trứng cút (đã luộc chín).",
   "Rắc hẹ, hành phi, tiêu, thêm ớt và chanh.",
 ]
 done = "Sợi trong và dai, tô phủ kín hẹ xanh."

@@ -5108,6 +5108,15 @@ items = [
   { name = "Hành phi", g = 40.0, qty = 40.0, unit = "{0} g", assumed = true },
 ]
 
+[[recipe.parts]]
+title = "Dưa leo chua ngọt"
+items = [
+  { name = "Dưa leo", food = "dua-chuot", g = 200.0 },
+  { name = "Muối", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
+  { name = "Đường", food = "duong-kinh", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
+  { name = "Giấm", food = "giam", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
+]
+
 [[recipe.steps]]
 title = "Ngâm nếp nghệ"
 art = "ngam-nuoc"
@@ -5283,11 +5292,13 @@ uses = [
   "Xôi",
   "nắm đậu xanh",
   "hành phi",
+  "dưa leo chua ngọt",
 ]
 body = [
   "Xới xôi ra dĩa hoặc lá chuối.",
   "Cắt đậu thành lát mỏng phủ lên mặt.",
   "Rắc hành phi cho nhiều một chút.",
+  "Làm dưa leo trước 1 tiếng: cắt lát, trộn đều với muối, đường, giấm cho thấm.",
   "Ăn nóng, thêm dưa leo chua ngọt cho đỡ ngán.",
 ]
 done = "Xôi phủ đậu vàng mịn, hành phi giòn."
