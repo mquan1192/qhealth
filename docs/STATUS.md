@@ -1,9 +1,9 @@
 # qhealth status
-Updated: 2026-12-25 by Opus 5.6
-Phase: v0.1.10 runs at the owner's home since 2026-12-26. Next: 0.1.11 (667 recipes).
+Updated: 2026-12-29 by Opus 5.6
+Phase: v0.1.11 runs at the owner's home since 2026-12-26. Next: 0.1.12 (new favicon, host name).
 
 ## Owner decisions
-- 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
+- 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay; back to `health.qhome.cloud` on 2026-12-27, the old name redirects); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
 - 2026-12-20: Liquid Glass UI proposal approved and applied in PR #1.
 - 2026-12-22: stay on Rust; do review rounds 1 (search) and 2 (phone UI, old content) before tagging v0.1.0.
 - 2026-12-22: approved the content plan from the search-demand survey: dishes with calories, then diet by condition, dengue and hand-foot-mouth, HPV; later flu and measles, weight loss, everyday questions, myth checks.
@@ -55,7 +55,8 @@ Phase: v0.1.10 runs at the owner's home since 2026-12-26. Next: 0.1.11 (667 reci
 | T-039 | The other 264 savoury dishes of the channel with 3,062 photos; warnings on 42 of them; version 0.1.10. Six dishes held back for the owner: cured or fermented raw meat with nitrite of unknown strength, and one video without speech | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, review) | content/recipes, web/recipes | merged (PR 25); VERIFIED: fmt, clippy, workspace tests, `qhealth check`; all 304 pages, 3,187 photos and 304 pictures answer 200; Chromium at 390 and 1920 px on 5 dishes; every finished-dish photo and 160 of the 807 later step photos compared with their text. Not checked: Safari, Firefox, real phones |
 | T-040 | Correct 7 dishes against the full video descriptions (the reader had cut some lists short): chayote instead of kohlrabi in the vegetarian pho, missing cucumber pickle, sesame, green apple and quail eggs; salt of a dip | T1 | Opus 5.6 | content/recipes | merged (PR 28) |
 | T-041 | 363 cakes, sweet soups and drinks of the channel; 41 foods; 8 drawings; 96 dishes with a safety warning; filter by kind of cake; no sideways scroll on phones when a far chip is picked | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, code, review) | content/recipes, content/foods, recipe_list.rs, app.css, web/art, web/recipes | in PR 29; VERIFIED: fmt, clippy, workspace tests, `qhealth check`; all 667 pages, photos and pictures answer 200; every new finished-dish photo and 216 of the 3,478 step photos compared with their text; 5 dishes in Chromium at 390 and 1920 px. Not checked: Safari, Firefox, real phones |
-| T-042 | Favicon tile in the QHome palette blue (`#2A62C6`, `#052F7E`, `#021435`); drawing unchanged; no version bump | T3 | Opus 5.6 | tools/logo/make_logo.py, web/static/favicon.svg | VERIFIED: tests, clippy, check, file identical to logo/health/ in qhome-network, viewed at 16 and 32 px |
+| T-042 | Favicon tile in the QHome palette blue (`#2A62C6`, `#052F7E`, `#021435`); drawing unchanged; ships in 0.1.12 | T3 | Opus 5.6 | tools/logo/make_logo.py, web/static/favicon.svg | VERIFIED: tests, clippy, check, file identical to logo/health/ in qhome-network, viewed at 16 and 32 px |
+| T-043 | Host name `health.qhome.cloud` in the sample configuration, install guide and tests; version 0.1.12 | T3 | Opus 5.6 | config/example/, deploy/README.md, crates/qhealth/src/, Cargo.toml | VERIFIED: fmt, clippy, tests, check, release build run locally |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |

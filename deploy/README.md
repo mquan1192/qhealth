@@ -1,7 +1,7 @@
 # Installing QHealth on a QHome web host
 
 This follows the QHome site contract. Site id `health`, host
-`qhealth.qhome.cloud`, public since 2026-12-22 except `/don-thuoc` (see
+`health.qhome.cloud`, public since 2026-12-22 except `/don-thuoc` (see
 "Cloudflare Access"), listening on `127.0.0.1:8095`. Nothing here is specific to one machine; the operator
 keeps the real files.
 
@@ -78,9 +78,9 @@ The site is public; only the prescription vault stays behind Access. One
 self-hosted application with these three destinations (each covers the paths
 below it):
 
-- `qhealth.qhome.cloud/don-thuoc`
-- `qhealth.qhome.cloud/en/don-thuoc`
-- `qhealth.qhome.cloud/ja/don-thuoc`
+- `health.qhome.cloud/don-thuoc`
+- `health.qhome.cloud/en/don-thuoc`
+- `health.qhome.cloud/ja/don-thuoc`
 
 They hold every route of the vault in `crates/qhealth/src/app.rs`: `GET
 /don-thuoc` (the only one that shows prescriptions), `POST
