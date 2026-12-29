@@ -12,6 +12,7 @@ crates/
   qhealth/           binary: config, router, pages, vault pages, CLI
   qhealth-content/   content model, embedded files, validation, search, Markdown
   qhealth-vault/     envelope crypto, vault data model, PIN guard
+  qhealth-video/     qvideo, a tool for the owner's computer: video files to text and pictures for recipes; not part of the site or its release
 web/
   templates/         Askama templates
   css/app.css        one stylesheet, light + dark tokens

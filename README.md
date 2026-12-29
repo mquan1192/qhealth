@@ -103,6 +103,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | `crates/qhealth` | Máy chủ, các trang, dòng lệnh |
 | `crates/qhealth-content` | Mô hình nội dung, kiểm tra, tìm kiếm, bản dịch |
 | `crates/qhealth-vault` | Mã hóa đơn thuốc, chống dò PIN |
+| [`crates/qhealth-video`](crates/qhealth-video/README.md) | `qvideo`: chạy trên máy nhà, đọc file video nấu ăn ra lời thoại, ảnh, nguyên liệu; không nằm trong trang |
 | `content/` | Nội dung kèm nguồn; bản dịch ở `content/i18n/` |
 | `web/` | Khung trang, CSS, JavaScript |
 | `docs/` | Mục tiêu, kiến trúc, nghiên cứu, kết quả rà soát |
