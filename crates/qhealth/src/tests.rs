@@ -1148,7 +1148,7 @@ async fn https_sites_ask_for_https_only() {
     let app = crate::app::router(crate::state(cfg.clone()).unwrap());
     let (_, h, _) = get(&app, "/").await;
     assert!(h.get("strict-transport-security").is_none());
-    cfg.public_origin = "https://qhealth.qhome.cloud".into();
+    cfg.public_origin = "https://health.qhome.cloud".into();
     cfg.secure_cookies = true;
     let app = crate::app::router(crate::state(cfg).unwrap());
     let (_, h, _) = get(&app, "/thuoc").await;

@@ -671,7 +671,7 @@ mod tests {
     }
 
     fn colours_are_close(lib: &Library, r: &Recipe) {
-        let (doc, w, h) = layout(lib, r, "qhealth.qhome.cloud").unwrap();
+        let (doc, w, h) = layout(lib, r, "health.qhome.cloud").unwrap();
         let fonts = usvg::Resolvers {
             font: &Fonts,
             ..usvg::Resolvers::default()
@@ -696,7 +696,7 @@ mod tests {
         let ty = Type::load().unwrap();
         for lib in [Library::load().unwrap()] {
             for r in &lib.recipes {
-                let (doc, ..) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
+                let (doc, ..) = layout(&lib, r, "health.qhome.cloud").unwrap();
                 for c in doc.chars().filter(|c| !c.is_control()) {
                     for w in [&ty.regular, &ty.bold] {
                         assert!(w.advance(c).is_some(), "{:?}: {c:?}", lib.lang);
@@ -710,7 +710,7 @@ mod tests {
     fn the_picture_names_the_channel() {
         for lib in [Library::load().unwrap()] {
             for r in &lib.recipes {
-                let (doc, w, h) = layout(&lib, r, "qhealth.qhome.cloud").unwrap();
+                let (doc, w, h) = layout(&lib, r, "health.qhome.cloud").unwrap();
                 assert!(doc.contains(&r.video.channel) && doc.contains(&r.video.handle));
                 assert!(doc.contains("QHealth") && doc.contains(REPO));
                 // One screen of a phone, without cutting anything off.
