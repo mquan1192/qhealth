@@ -18,7 +18,7 @@ GOLD = [(0, "#FFF1B8"), (0.35, "#F6C552"), (0.7, "#D4952A"), (1, "#8F520C")]
 TAIL = [(0, "#FFF1B8"), (0.45, "#F6C552"), (1, "#8F520C")]
 SILVER = [(0, "#FFFFFF"), (0.35, "#E8EDF3"), (0.7, "#B8C3D0"), (1, "#7C889A")]
 JADE = [(0, "#B9FFE0"), (0.4, "#3FDDA0"), (1, "#0E8F62")]  # the green of QStock
-TILE = [(0, "#14568A"), (0.55, "#082A47"), (1, "#031322")]  # deep blue, QHealth only
+TILE = [(0, "#2A62C6"), (0.55, "#052F7E"), (1, "#021435")]  # blue, QHealth's share of the QHome palette
 
 X, Y, R = 65.28, 61.44, 51.2  # ring centre and outer radius, as in QStock
 
