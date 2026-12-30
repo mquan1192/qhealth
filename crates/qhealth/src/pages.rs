@@ -1423,7 +1423,7 @@ pub async fn bmi(s: Site, Query(q): Query<BmiQuery>) -> Response {
     );
     let ids = [
         "cc-qd2892-beo-phi".to_owned(),
-        "yt-qd5481-dai-thao-duong".to_owned(),
+        "bn-qd4031-dai-thao-duong".to_owned(),
         "cc-who-bmi-5-19".to_owned(),
         "cc-who-child-growth".to_owned(),
     ];

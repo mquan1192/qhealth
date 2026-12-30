@@ -57,3 +57,4 @@
 | 2026-12-30 | The emergency page, medicines and prescriptions have no transition between pages | Nothing may delay first aid; no picture of a prescription may stay on screen | `STILL` in app.js |
 | 2026-12-30 | Recipes count bone stock as unsalted (USDA low-sodium chicken broth), because the salt and fish sauce that go in are listed on their own; `nuoc-dung-bo` stays as a food page | The beef stock of SR28 is salted, so a bowl of noodle soup counted up to 1.2 g of sodium twice | Put `nuoc-dung-bo` back in the recipes |
 | 2026-12-30 | Baking powder is left out of the lists "foods rich in", except for sodium | It would lead the list for calcium, and a dish holds a few grams of it | `foods_rich_in` in lib.rs |
+| 2026-12-30 | "Again after 3 years" for a normal glucose test, with "sooner depending on results and risk" | Decision 4031 says at least after 3 years, sooner by earlier results and risk; the old text said 1 to 3 years | life-stages.toml |

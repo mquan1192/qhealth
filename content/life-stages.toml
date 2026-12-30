@@ -421,9 +421,9 @@ refs = ["yt-who-viem-gan-b", "yt-tt34-2026-viem-gan", "yt-qd3129-ung-thu-gan"]
 [[stage.actions]]
 kind = "screening"
 title = "Xét nghiệm đường huyết nếu thừa cân và có yếu tố nguy cơ"
-detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT) khuyên xét nghiệm tiểu đường ở mọi tuổi khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em bị tiểu đường, tăng huyết áp, ít vận động, buồng trứng đa nang. Bình thường thì làm lại trong 1–3 năm."
-when = "Khi có nguy cơ; nhắc lại 1–3 năm"
-refs = ["yt-qd5481-dai-thao-duong"]
+detail = "Bộ Y tế (Quyết định 4031/QĐ-BYT) khuyên người lớn chưa đến 35 tuổi xét nghiệm tiểu đường khi BMI từ 23 trở lên kèm một yếu tố như cha mẹ, anh chị em ruột hoặc con bị tiểu đường, huyết áp từ 130/80 mmHg, ít vận động, buồng trứng đa nang. Kết quả bình thường thì làm lại sau 3 năm, sớm hơn nếu bác sĩ dặn; tiền tiểu đường thì mỗi năm; từng bị tiểu đường thai kỳ thì 1–3 năm một lần."
+when = "Khi có nguy cơ; nhắc lại sau 3 năm"
+refs = ["bn-qd4031-dai-thao-duong"]
 
 [[stage.actions]]
 kind = "nutrition"
@@ -493,10 +493,10 @@ refs = ["yt-quy-trinh-sang-loc-vu-2026"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Đo huyết áp và xét nghiệm đường huyết"
-detail = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Xét nghiệm tiểu đường nếu BMI từ 23 kèm yếu tố nguy cơ; phụ nữ từng bị tiểu đường thai kỳ cần xét nghiệm ít nhất 3 năm một lần (Quyết định 5481/QĐ-BYT)."
-when = "Mỗi năm; đường huyết 1–3 năm nếu có nguy cơ"
-refs = ["yt-uspstf-ab", "yt-qd5481-dai-thao-duong"]
+title = "Đo huyết áp và xét nghiệm đường huyết từ 35 tuổi"
+detail = "Đo huyết áp mỗi lần khám (USPSTF khuyến nghị cho mọi người từ 18 tuổi). Bộ Y tế (Quyết định 4031/QĐ-BYT) khuyên mọi người xét nghiệm tiểu đường từ 35 tuổi dù không có yếu tố nguy cơ, và sớm hơn nếu BMI từ 23 kèm yếu tố nguy cơ. Phụ nữ từng bị tiểu đường thai kỳ xét nghiệm 1–3 năm một lần, người tiền tiểu đường mỗi năm."
+when = "Huyết áp mỗi năm; đường huyết từ 35 tuổi, nhắc lại sau 3 năm"
+refs = ["yt-uspstf-ab", "bn-qd4031-dai-thao-duong"]
 
 [[stage.actions]]
 kind = "screening"
@@ -546,7 +546,7 @@ slug = "40-49-tuoi"
 name = "Trung niên"
 ages = "40–49 tuổi"
 from_years = 40.0
-summary = "Sau 40 tuổi, nguy cơ tiểu đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp X-quang tuyến vú, đường huyết từ 45 tuổi, khám mắt nền."
+summary = "Sau 40 tuổi, nguy cơ tiểu đường, tăng huyết áp, mỡ máu và một số ung thư tăng rõ. Nhiều tầm soát bắt đầu ở tuổi này: chụp X-quang tuyến vú, khám mắt nền."
 
 [[stage.actions]]
 kind = "checkup"
@@ -565,10 +565,10 @@ refs = ["yt-quy-trinh-sang-loc-vu-2026", "yt-uspstf-ab"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Xét nghiệm tiểu đường cho mọi người từ 45 tuổi"
-detail = "Bộ Y tế (Quyết định 5481/QĐ-BYT): mọi người từ 45 tuổi nên xét nghiệm, không cần có yếu tố nguy cơ; kết quả bình thường thì làm lại trong 1–3 năm. Hà Nội sàng lọc miễn phí tiểu đường típ 2 từ 45 tuổi."
-when = "Từ 45 tuổi, 1–3 năm một lần"
-refs = ["yt-qd5481-dai-thao-duong", "yt-ha-noi-sang-loc-2026"]
+title = "Xét nghiệm tiểu đường nếu chưa làm trong 3 năm qua"
+detail = "Bộ Y tế (Quyết định 4031/QĐ-BYT) khuyên mọi người bắt đầu xét nghiệm từ 35 tuổi, không cần có yếu tố nguy cơ. Kết quả bình thường thì làm lại sau 3 năm, sớm hơn tùy kết quả và nguy cơ; tiền tiểu đường thì mỗi năm; phụ nữ từng bị tiểu đường thai kỳ thì 1–3 năm một lần. Hà Nội sàng lọc miễn phí tiểu đường típ 2 từ 45 tuổi."
+when = "Từ 35 tuổi, nhắc lại sau 3 năm"
+refs = ["bn-qd4031-dai-thao-duong", "yt-ha-noi-sang-loc-2026"]
 
 [[stage.actions]]
 kind = "screening"
@@ -675,9 +675,9 @@ refs = ["yt-ha-noi-sang-loc-2026"]
 [[stage.actions]]
 kind = "screening"
 title = "Xét nghiệm đường huyết và hỏi về mỡ máu"
-detail = "Đường huyết 1–3 năm một lần từ 45 tuổi (Quyết định 5481/QĐ-BYT). USPSTF (Hoa Kỳ) khuyên cân nhắc statin cho người 40–75 tuổi có nguy cơ tim mạch, cần đo mỡ máu để tính nguy cơ."
-when = "1–3 năm một lần"
-refs = ["yt-qd5481-dai-thao-duong", "yt-uspstf-ab"]
+detail = "Đường huyết từ 35 tuổi, bình thường thì làm lại sau 3 năm, sớm hơn tùy nguy cơ; tiền tiểu đường thì mỗi năm, từng bị tiểu đường thai kỳ thì 1–3 năm một lần (Quyết định 4031/QĐ-BYT). USPSTF (Hoa Kỳ) khuyên cân nhắc statin cho người 40–75 tuổi có nguy cơ tim mạch, cần đo mỡ máu để tính nguy cơ."
+when = "3 năm một lần, sớm hơn nếu có nguy cơ"
+refs = ["bn-qd4031-dai-thao-duong", "yt-uspstf-ab"]
 
 [[stage.actions]]
 kind = "screening"
@@ -757,6 +757,13 @@ title = "Phòng té ngã trong nhà"
 detail = "USPSTF (Hoa Kỳ) khuyên người từ 65 tuổi có nguy cơ té ngã tập luyện để phòng ngã. Hãy nói với bác sĩ nếu bạn đã từng ngã, chóng mặt hoặc đi không vững."
 when = "Hằng ngày; báo bác sĩ khi từng ngã"
 refs = ["yt-uspstf-ab"]
+
+[[stage.actions]]
+kind = "screening"
+title = "Xét nghiệm tiểu đường nếu chưa làm trong 3 năm qua"
+detail = "Bộ Y tế (Quyết định 4031/QĐ-BYT) khuyên mọi người xét nghiệm từ 35 tuổi và không đặt tuổi dừng. Kết quả bình thường thì làm lại sau 3 năm, sớm hơn tùy kết quả và nguy cơ; tiền tiểu đường thì mỗi năm."
+when = "3 năm một lần, sớm hơn nếu có nguy cơ"
+refs = ["bn-qd4031-dai-thao-duong"]
 
 [[stage.actions]]
 kind = "screening"
