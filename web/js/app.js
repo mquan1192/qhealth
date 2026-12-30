@@ -228,7 +228,8 @@ function kept(dish) {
 // size, "lần 2" a turn, and they stay.
 const NUMBER = "(?:\\d+ \\d\\/\\d|\\d+\\/\\d+|\\d+(?:[.,]\\d+)?[½¼¾]?|[½¼¾])";
 const UNIT = "kg|g|ml|lít|muỗng|mcf|mc|cup|cúp|lon|tép|trái|quả|củ|con|cây|lá|trứng|lòng|viên|miếng|nhánh|rễ|đầu|tai|vắt|gói|bó|lọn|lát|hoa|khúc|đùi|bánh|khoanh";
-const AMOUNT = new RegExp(`(?<![\\p{L}\\d.,/])(${NUMBER})(?:(\\s?–\\s?)(${NUMBER}))?(?=\\s(${UNIT})(?!\\p{L}))`, "gu");
+// No lookbehind: Safari before 16.4 cannot read it and would drop this whole file.
+const AMOUNT = new RegExp(`(^|[^\\p{L}\\d.,/])(${NUMBER})(?:(\\s?–\\s?)(${NUMBER}))?(?=\\s(${UNIT})(?!\\p{L}))`, "gu");
 const SIGNS = { "½": 0.5, "¼": 0.25, "¾": 0.75 };
 function valueOf(text) {
   let sum = 0;
@@ -245,7 +246,7 @@ function scaleUses(text, k, format) {
     if (/^(g|ml)$/.test(unit)) return format.format(v < 10 ? Math.round(v * 10) / 10 : Math.round(v));
     return spoons(Math.round(v * 100) / 100, format);
   };
-  return text.replace(AMOUNT, (_, a, dash, b, unit) => one(a, unit) + (b ? dash + one(b, unit) : ""));
+  return text.replace(AMOUNT, (_, before, a, dash, b, unit) => before + one(a, unit) + (b ? dash + one(b, unit) : ""));
 }
 
 function setupPortions(box) {

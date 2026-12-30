@@ -86,6 +86,8 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
+  /* A phone held sideways: nothing under the notch. */
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
   font: 400 1.0625rem/var(--lh-ui) var(--font);
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
@@ -110,6 +112,9 @@ main :is(td, th) :is(p, li), main :is(.eyebrow, .tags, .badges, .fine, .rail-tit
 .skip { position: absolute; left: 1rem; top: -3rem; background: var(--brand); color: var(--brand-ink); padding: .5rem .9rem; border-radius: var(--radius-s); z-index: 10; }
 .skip:focus { top: .75rem; }
 .muted { color: var(--muted); }
+/* Safari's own hint text is a light grey, Firefox fades it: too pale to read. */
+::placeholder { color: var(--muted); opacity: 1; }
+input[type="search"] { -webkit-appearance: none; appearance: none; }
 .num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 
 /* ---------- English and Japanese */
@@ -123,6 +128,8 @@ main :is(td, th) :is(p, li), main :is(.eyebrow, .tags, .badges, .fine, .rail-tit
 .site-head { position: sticky; top: .5rem; z-index: 30; padding-inline: .5rem; margin-top: .5rem; }
 .head-glass { width: min(100%, var(--wrap) + 2rem); margin-inline: auto; padding: 0 1rem; border-radius: var(--lg-radius); }
 .head-row { display: flex; align-items: center; gap: .75rem 1rem; padding-block: .6rem; flex-wrap: wrap; }
+/* A phone held sideways: the header would hold half of the screen. */
+@media (min-width: 52rem) and (max-height: 31rem) { .site-head { position: relative; } }
 .brand { display: flex; align-items: center; gap: .55rem; color: var(--ink); text-decoration: none; margin-right: auto; }
 .brand-mark { width: 2rem; height: 2rem; flex: none; }
 .brand-name { font-weight: 800; font-size: 1.2rem; letter-spacing: -.02em; }
@@ -314,7 +321,9 @@ thead th.num { text-align: right; }
 .pick { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-block: 0 1.25rem; }
 .pick label { font-weight: 600; flex: 1 0 100%; }
 .pick select, .pick button { font: inherit; min-height: 2.75rem; border-radius: var(--radius-s); border: 1px solid var(--ctl); padding: .4rem .9rem; }
-.pick select { flex: 0 1 16rem; min-width: 0; background: var(--surface); color: var(--ink); }
+/* Own arrow: Safari paints its own grey box over the colours otherwise. */
+.pick select { flex: 0 1 16rem; min-width: 0; -webkit-appearance: none; appearance: none; padding-right: 2.4rem; color: var(--ink); background: linear-gradient(45deg, transparent 50%, var(--muted) 50%) right 1.3rem center / .42rem .42rem no-repeat, linear-gradient(-45deg, transparent 50%, var(--muted) 50%) right .88rem center / .42rem .42rem no-repeat, var(--surface); }
+@media (forced-colors: active) { .pick select { -webkit-appearance: auto; appearance: auto; } }
 .pick button { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); font-weight: 650; cursor: pointer; }
 
 .more { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); margin-block: 1rem; padding-inline: 1rem; max-width: 62rem; }
@@ -469,7 +478,7 @@ thead th.num { text-align: right; }
 @media (max-width: 52rem) {
   .site-head .nav, .site-head .search { display: none; }
   body { padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
-  .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px; position: fixed; z-index: 30; left: .5rem; right: .5rem; bottom: calc(.5rem + env(safe-area-inset-bottom)); padding: 6px; border-radius: 26px; }
+  .tabbar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px; position: fixed; z-index: 30; left: calc(.5rem + env(safe-area-inset-left)); right: calc(.5rem + env(safe-area-inset-right)); bottom: calc(.5rem + env(safe-area-inset-bottom)); padding: 6px; border-radius: 26px; }
   .tabbar .lg__item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 3.5rem; border-radius: 20px; color: var(--ink); text-decoration: none; font-size: .8125rem; font-weight: 600; line-height: 1.1; text-align: center; transition: background-color .16s ease-out; }
   .tabbar .lg__item svg { width: 1.4rem; height: 1.4rem; }
   .tabbar .lg__item[aria-current] { background: var(--lg-press); color: var(--link); font-weight: 750; }
@@ -1075,6 +1084,8 @@ button.btn { font-size: inherit; }
 .mine-link[aria-current="page"] path { fill: currentColor; }
 @media (hover: hover) { .mine-link:hover, .login-link:hover { background: var(--surface-2); } }
 @media (max-width: 64rem) { .mine-link { width: 2.75rem; padding: 0; } .mine-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+/* Phones: "Đăng nhập" and the switches stay on one row beside the mark. */
+@media (max-width: 27rem) { :root[data-guests][data-qid="out"] .brand-name { display: none; } }
 .door-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
 .vault-card .callout strong { overflow-wrap: anywhere; }
 :is(.account, .door-acts) button { cursor: pointer; font-family: inherit; font-size: 1rem; }
@@ -1084,7 +1095,7 @@ button.btn { font-size: inherit; }
 .account h3 { margin-top: 1.4rem; }
 .erase summary { min-height: 2.75rem; display: list-item; padding-block: .6rem; color: var(--c-med); font-weight: 600; }
 .btn-danger { background: var(--err-ink); border-color: var(--err-ink); color: var(--err-bg); }
-.toast { position: fixed; z-index: 40; left: 50%; bottom: calc(1.5rem + env(safe-area-inset-bottom)); translate: -50% 0; margin: 0; padding: .7rem 1.2rem; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; max-width: calc(100% - 2rem); box-shadow: var(--shadow); pointer-events: none; }
+.toast { position: fixed; z-index: 40; left: 50%; bottom: calc(1.5rem + env(safe-area-inset-bottom)); translate: -50% 0; width: max-content; margin: 0; padding: .7rem 1.2rem; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; max-width: calc(100% - 2rem); box-shadow: var(--shadow); pointer-events: none; }
 .toast:empty { opacity: 0; }
 @media (max-width: 52rem) { .toast { bottom: calc(6.5rem + env(safe-area-inset-bottom)); } }
 @media (prefers-reduced-motion: reduce) { .heart svg { transition: none; } }
