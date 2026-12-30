@@ -220,8 +220,8 @@ impl Sex {
 
     pub fn symbol(self) -> &'static str {
         match self {
-            Self::Nam => "♂",
-            Self::Nu => "♀",
+            Self::Nam => "♂\u{fe0e}",
+            Self::Nu => "♀\u{fe0e}",
         }
     }
 }
