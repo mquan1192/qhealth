@@ -8,9 +8,9 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/mquan1192/qhealth/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/mquan1192/qhealth/actions/workflows/ci.yml)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, rồi mở một món và nấu từng bước" />
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở một món nấu từng bước, rồi lưu vào Món của tôi" />
 
-<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước ngày 30/12/2026.</sub>
+<sub>Bản 0.1.14 chạy trên khung điện thoại, đăng nhập bằng tài khoản giả, ghép từ ảnh chụp từng bước ngày 31/12/2026.</sub>
 
 </div>
 
@@ -33,7 +33,7 @@
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này chỉ mở cho người được bật quyền, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, phải đăng nhập, được bật quyền rồi nhập mã PIN 6 số, tự ẩn và khóa lại. |
-| ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.13. |
+| ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.14. |
 | 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
 | 🔠 **Chữ to** | Một nút ở đầu trang, nhớ cho lần sau. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
@@ -60,9 +60,9 @@ flowchart LR
 
 ## 🚦 Trạng thái
 
-| Mục | Hiện tại (ngày 30/12/2026) |
+| Mục | Hiện tại (ngày 31/12/2026) |
 |---|---|
-| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.12](https://github.com/mquan1192/qhealth/releases/tag/v0.1.12) (cài 29/12/2026). Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.12](https://github.com/mquan1192/qhealth/releases/tag/v0.1.12) (cài 29/12/2026). Bản 0.1.14 chờ cài. Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 239 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 482 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |
@@ -137,7 +137,7 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Bản tiếng Anh và tiếng Nhật đang ẩn, do Claude dịch, chưa có người có chuyên môn y khoa đọc lại và có thể cũ hơn bản tiếng Việt.
 - Bảng nhu cầu dinh dưỡng theo tuổi là bản 2016, chưa đối chiếu với sách in; bản 2026 mới có các con số Viện Dinh dưỡng đã nêu trên trang của Viện;
   số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
-- Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
+- Đã thử trên Chromium, Firefox và WebKitGTK (cùng lõi với Safari) trên Linux; chưa thử trên iPhone, máy Mac và điện thoại Android thật.
 - Đăng nhập mới thử với nơi đăng nhập giả, chưa thử với tài khoản thật.
 - Khóa mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa cấu hình đăng nhập trên máy chủ thì mục thuốc và đơn thuốc đóng.
 - Người được bật quyền xem đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
