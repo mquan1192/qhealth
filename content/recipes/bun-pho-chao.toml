@@ -352,7 +352,7 @@ body = [
 ]
 tip = "Gừng và tiêu làm tô cháo ấm và thơm hơn, hợp ngày lạnh."
 photos = [
-  { file = "b10", alt = "Rắc rau lên tô cháo gà" },
+  { file = "b10", alt = "Gắp bắp cải bào lên tô cháo" },
 ]
 
 [[recipe]]
@@ -380,6 +380,7 @@ tips = [
 summary = "Bún trộn rau, đậu hũ chiên vàng và nấm xào, chan nước tương nấu cùng sả, tỏi, ớt phi thơm."
 photo = "xong"
 photo_alt = "Tô bún với đậu hũ chiên, nấm xào, rau thơm và ớt"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 80 g nước tương thay vì 120 g", food = "nuoc-tuong", g = 40.0 },
   { text = "Nấu nước tương với 10 g đường thay vì 20 g", food = "duong-kinh", g = 10.0 },
@@ -390,7 +391,7 @@ notes = [
   "Dầu chiên đậu chỉ tính phần thấm và phần dùng xào nấm.",
   "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "5C_uc67zoW4"
@@ -411,7 +412,7 @@ items = [
   { name = "Nước", qty = 50.0, unit = "{0} ml" },
   { name = "Muối", food = "muoi-an", g = 1.0 },
   { name = "Đường", food = "duong-kinh", g = 20.0 },
-  { name = "Bột ngọt", g = 2.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, unit = "tùy thích" },
   { name = "Dầu hào", food = "dau-hao", g = 10.0 },
   { name = "Giấm gạo", food = "giam", g = 5.0 },
 ]
@@ -604,21 +605,21 @@ tips = [
 summary = "Xá xíu ướp sốt, mật ong rồi nướng mềm, ăn với mì trứng trộn nước sốt, cải thìa và chén súp xương."
 photo = "xong"
 photo_alt = "Tô mì khô với xá xíu cắt lát và cải thìa"
-warning = "Nước ướp đã chạm thịt sống có thể mang vi khuẩn. Hãy múc riêng một chén trước khi cho thịt vào để rưới lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng."
+warning = "Nước ướp đã chạm thịt sống có thể mang vi khuẩn. Hãy múc riêng một chén trước khi cho thịt vào để rưới lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 warning_more = "Lời nhắc về nước ướp là QHealth suy ra từ khuyến cáo để riêng thực phẩm sống và chín."
 lighter = [
   { text = "Ướp thịt với 2 muỗng canh mật ong thay vì 3", food = "mat-ong", g = 21.0 },
   { text = "Trộn mì với 1 muỗng canh nước tương thay vì 2", food = "nuoc-tuong", g = 18.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh không ghi số phần. QHealth chia 8 phần, mỗi phần một vắt mì với khoảng 1 muỗng canh nước sốt.",
   "Gam mì, cải thìa, nước súp và hũ sốt xá xíu là QHealth ước lượng.",
   "Số dinh dưỡng tính cả nước ướp; hành tây và xương heo chỉ lấy nước.",
   "Sốt xá xíu tính theo tương đen vì không có số liệu riêng.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Tương ớt ngọt tính tạm theo sốt mận vì không có số liệu riêng.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "0he2Nq2umP8"
@@ -645,7 +646,7 @@ items = [
 [[recipe.parts]]
 title = "Nước súp"
 items = [
-  { name = "Nước hầm xương heo", food = "nuoc-dung-bo", g = 1000.0, qty = 1.0, unit = "{0} lít", assumed = true },
+  { name = "Nước hầm xương heo", food = "nuoc-dung-nhat", g = 1000.0, qty = 1.0, unit = "{0} lít", assumed = true },
   { name = "Hành tây", qty = 2.0, unit = "{0} củ to, vớt bỏ" },
   { name = "Muối", food = "muoi-an", g = 9.0, qty = 1.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -867,6 +868,7 @@ lighter = [
   { text = "Không cho mỡ heo vào thay vì 30 g", food = "mo-lon", g = 30.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh ghi 4 tô.",
   "Nước ngâm trứng và nước xá xíu bỏ lại nhiều, gam chỉ tính phần ăn vào.",
   "Đường ngâm trứng: mô tả ghi 10 g, lời nói ghi 15 g. QHealth dùng 10 g.",
@@ -921,7 +923,7 @@ items = [
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Nước hầm xương", food = "nuoc-dung-bo", g = 400.0, qty = 400.0, unit = "{0} ml" },
+  { name = "Nước hầm xương", food = "nuoc-dung-nhat", g = 400.0, qty = 400.0, unit = "{0} ml" },
   { name = "Nước dashi", g = 400.0, qty = 400.0, unit = "{0} ml" },
   { name = "Sữa đậu nành", food = "sua-dau-nanh", g = 400.0, qty = 400.0, unit = "{0} ml" },
   { name = "Mỡ heo", food = "mo-lon", g = 30.0, unit = "30–100 g" },
@@ -1217,7 +1219,6 @@ notes = [
   "Nước kênh ghi 180–220 g tùy bột, QHealth tính 200 g.",
   "Gam bột áo do QHealth ước lượng.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Muối nở đã rang chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -1235,7 +1236,7 @@ items = [
   { name = "Bột mì số 13", food = "bot-mi", g = 500.0 },
   { name = "Nước", g = 200.0, unit = "180–220 g" },
   { name = "Muối", food = "muoi-an", g = 5.0 },
-  { name = "Muối nở đã rang", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở đã rang", food = "muoi-no", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Tinh bột khoai tây (bột áo)", food = "bot-bap", g = 15.0, assumed = true },
 ]
 
@@ -1665,7 +1666,7 @@ tips = [
 summary = "Nước xương hầm chung với nước luộc giò heo, bắp bò, nêm ruốc chà Huế và sả. Ăn cùng ớt sa tế tự làm, chả và rau."
 photo = "xong"
 photo_alt = "Tô bún bò Huế bên dĩa rau sống, bánh lá và chén ớt sa tế"
-warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, như rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Hãy trụng rau muống trong nước đang sôi tới khi chín hẳn rồi mới ăn."
+warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, như rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Hãy trụng rau muống trong nước đang sôi tới khi chín hẳn rồi mới ăn. Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 warning_more = "Trong các nguồn QHealth đã đọc, không có chỗ nào nói rửa muối hay ngâm giấm là đủ để ăn sống an toàn."
 lighter = [
   { text = "Phi sa tế với 40 ml dầu thay vì 80 ml", food = "dau-an", g = 35.0 },
@@ -1673,13 +1674,14 @@ lighter = [
   { text = "Dùng 1 muỗng canh nước mắm luộc thịt thay vì 2", food = "nuoc-mam", g = 18.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh ghi công thức cho 8 đến 10 tô. QHealth tính 9 tô.",
   "Kênh không ghi cân giò heo, lượng bún, chả và rau ăn kèm; gam các món này là QHealth ước lượng. Cách làm chả cua không nằm trong công thức này.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
   "Chả cua tính tạm theo cá xay vì không có số liệu riêng.",
   "Bắp chuối chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
 ]
-refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
+refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "4KcjHs4CEgk"
@@ -1698,7 +1700,7 @@ items = [
   { name = "Gừng", unit = "50g" },
   { name = "Tỏi", qty = 1.0, unit = "{0} củ" },
   { name = "Nước", qty = 2.2, unit = "{0} lít" },
-  { name = "Nước hầm thu được", food = "nuoc-dung-bo", g = 2000.0, unit = "cả nồi", assumed = true },
+  { name = "Nước hầm thu được", food = "nuoc-dung-nhat", g = 2000.0, unit = "cả nồi", assumed = true },
 ]
 
 [[recipe.parts]]
@@ -2023,15 +2025,15 @@ lighter = [
   { text = "Dùng 2 muỗng canh dầu xào sa tế thay vì 4", food = "dau-an", g = 26.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh không ghi số phần. QHealth chia 6 tô.",
   "Một mẻ giò sống dùng 800 g thịt, được 3 phần. Nguyên liệu giò dưới đây là 1/3 mẻ (phần dùng cho món), còn bước làm giò ghi lượng cả mẻ.",
   "Kênh ghi thịt cua 100 g, chữ trên hình và lời nói là 120 g. QHealth lấy 120 g.",
   "Gam nước dùng từ xương và lượng bún là QHealth ước lượng. Sa tế tính cả mẻ, ăn không hết thì phần tính dinh dưỡng sẽ cao hơn thực tế.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Gạch cua chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
-  "Bột nổi, Ngò gai, Rau răm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Ngò gai, Rau răm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -2050,7 +2052,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 3.0, qty = 0.67, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.0, qty = 0.33, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Bột khoai tây", food = "bot-bap", g = 5.0, qty = 0.67, unit = "{0} muỗng canh" },
   { name = "Dầu ăn", food = "dau-an", g = 17.0, qty = 4.0, unit = "{0} muỗng cà phê" },
   { name = "Nước lạnh", qty = 2.0, unit = "{0} muỗng canh" },
@@ -2067,7 +2069,7 @@ items = [
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Xương ống heo", food = "nuoc-dung-bo", g = 1500.0, qty = 1.0, unit = "{0} kg", assumed = true },
+  { name = "Xương ống heo", food = "nuoc-dung-nhat", g = 1500.0, qty = 1.0, unit = "{0} kg", assumed = true },
   { name = "Muối ngâm xương", qty = 4.0, unit = "{0} muỗng cà phê" },
   { name = "Hành tây", food = "hanh-tay", g = 450.0, qty = 3.0, unit = "{0} củ", assumed = true },
   { name = "Sả", food = "sa", g = 100.0 },
@@ -2328,7 +2330,7 @@ tips = [
 summary = "Thịt nạc dăm ướp mật ong sữa nướng mềm, nem nướng dai giòn, chả giò khoai môn. Dọn cùng mỡ hành, đu đủ chua và nước mắm."
 photo = "xong"
 photo_alt = "Mâm thịt nướng và nem nướng vàng nâu bên rau sống"
-warning = "Nước ướp đã chạm thịt sống có thể mang vi khuẩn. Hãy múc riêng một chén trước khi cho thịt vào để phết lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng."
+warning = "Nước ướp đã chạm thịt sống có thể mang vi khuẩn. Hãy múc riêng một chén trước khi cho thịt vào để phết lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 warning_more = "Lời nhắc về nước ướp là QHealth suy ra từ khuyến cáo để riêng thực phẩm sống và chín."
 lighter = [
   { text = "Dùng 50 g mật ong ướp thịt thay vì 100 g", food = "mat-ong", g = 50.0 },
@@ -2341,7 +2343,7 @@ notes = [
   "Đu đủ xanh tính theo đu đủ chín, đu đủ xanh ít đường hơn.",
   "Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "6Z3ir-8zv6Q"
@@ -3025,7 +3027,6 @@ notes = [
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
   "Chả lụa tính tạm theo thịt nguội vì không có số liệu riêng.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -3054,7 +3055,7 @@ items = [
   { name = "Thịt heo xay", food = "thit-lon-xay", g = 200.0, qty = 1.0, unit = "{0} phần" },
   { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 0.5, qty = 1.0, unit = "{0} nhúm nhỏ" },
+  { name = "Bột nổi", food = "bot-noi", g = 0.5, qty = 1.0, unit = "{0} nhúm nhỏ" },
   { name = "Bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước lạnh", qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
@@ -3217,7 +3218,7 @@ body = [
 done = "Hỗn hợp đều màu gạch, sánh và dính."
 tip = "Tôm khô xay không nhuyễn ăn sẽ lợn cợn."
 photos = [
-  { file = "b5", alt = "Tô riêu với gạch tôm và mắm tôm" },
+  { file = "b5", alt = "Thêm gạch tôm xào dầu vào tô riêu" },
 ]
 
 [[recipe.steps]]
@@ -3539,7 +3540,7 @@ body = [
 ]
 done = "Mép vỏ dính kín, nhân không lòi ra."
 photos = [
-  { file = "b5", alt = "Nhân tôm và vỏ hoành thánh chuẩn bị gói" },
+  { file = "b5", alt = "Gói vỏ hoành thánh mua sẵn" },
 ]
 
 [[recipe.steps]]
@@ -3901,7 +3902,7 @@ body = [
 ]
 done = "Cà hơi mềm, còn nguyên miếng, dầu vàng cam."
 photos = [
-  { file = "b8", alt = "Cà chua và đầu hành trong chảo" },
+  { file = "b8", alt = "Rắc bột nêm gà lên cà chua trong chảo" },
 ]
 
 [[recipe.steps]]
@@ -4361,7 +4362,7 @@ body = [
 ]
 done = "Tôm đổi màu cam, thơm; xay ra tơi vụn."
 photos = [
-  { file = "b1", alt = "Tôm đang cháy trên chảo" },
+  { file = "b1", alt = "Tôm đang được rang khô trên chảo" },
 ]
 
 [[recipe.steps]]
@@ -4559,7 +4560,7 @@ body = [
 ]
 done = "Sợi mì áo đều màu đỏ cam, đồ ăn kèm nóng."
 photos = [
-  { file = "b9", alt = "Tô mì rắc hành ngò" },
+  { file = "b9", alt = "Tô có thịt và rau ngò rắc trên mặt" },
 ]
 
 [[recipe]]
@@ -4882,8 +4883,8 @@ body = [
 done = "Khối cơm dẻo, còn lấm tấm ít hạt, tấm lót sạch."
 tip = "Chia mỗi mẻ 150 g cơm thì dễ nhồi hơn."
 photos = [
-  { file = "b1", alt = "Giã cơm trên tấm silicone" },
-  { file = "b1b", alt = "Cho dầu mè vào cơm đã giã" },
+  { file = "b1", alt = "Cho cơm lên tấm silicone" },
+  { file = "b1b", alt = "Cho dầu mè vào cơm" },
 ]
 
 [[recipe.steps]]
@@ -5079,16 +5080,17 @@ tips = [
 summary = "Bún với tôm, thịt luộc, nước lèo xương heo ngọt thanh, thêm tương đen, me chua và đậu phộng. Món thanh mát, ít mỡ."
 photo = "xong"
 photo_alt = "Tô bún gỏi dà với tôm, thịt lát, hẹ và đậu phộng"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 1 muỗng cà phê muối cho nước lèo thay vì 2", food = "muoi-an", g = 6.0 },
   { text = "Dùng 40 g tương đen thay vì 60 g", food = "tuong-den", g = 20.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh cho công thức 4 tô.",
   "Gam nước dùng từ xương, tôm ăn được, bún, giá và đậu phộng là QHealth ước lượng. Muối chần xương đổ bỏ nên không tính.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "GBM64AU-Uc8"
@@ -5101,7 +5103,7 @@ viewed = "2026-12-26"
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Xương sụn heo", food = "nuoc-dung-bo", g = 1500.0, qty = 500.0, unit = "{0} g", assumed = true },
+  { name = "Xương sụn heo", food = "nuoc-dung-nhat", g = 1500.0, qty = 500.0, unit = "{0} g", assumed = true },
   { name = "Muối chần xương", qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Thịt nạc dăm", food = "thit-vai-lon", g = 400.0 },
   { name = "Hành tây", food = "hanh-tay", g = 180.0, qty = 1.0, unit = "{0} củ" },
@@ -5370,10 +5372,10 @@ lighter = [
   { text = "Bỏ 6 g muối trong nước sốt, nếm rồi mới thêm", food = "muoi-an", g = 6.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức được 5 đến 6 tô, QHealth tính 6 tô.",
   "Đùi gà 1,2 kg ước lượng phần ăn được 780 g. Kênh không ghi lượng bánh phở cho cả nồi và đồ ăn kèm, QHealth ước lượng.",
   "Mô tả ghi 10 g gừng để phi, lời đọc nói 15 g; công thức dùng 10 g.",
-  "Nước dùng gà tính theo nước dùng xương bò nấu tại nhà.",
   "Mỡ gà tính theo mỡ lợn.",
   "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
@@ -5391,7 +5393,7 @@ viewed = "2026-12-26"
 title = "Luộc gà và nước lèo"
 items = [
   { name = "Đùi gà (1,2 kg)", food = "thit-ga", g = 780.0, qty = 4.0, unit = "{0} cái", assumed = true },
-  { name = "Nước lèo", food = "nuoc-dung-bo", g = 1500.0, qty = 1.8, unit = "{0} lít", assumed = true },
+  { name = "Nước lèo", food = "nuoc-dung-nhat", g = 1500.0, qty = 1.8, unit = "{0} lít", assumed = true },
   { name = "Hành tây", qty = 2.0, unit = "{0} củ" },
   { name = "Gừng luộc", qty = 30.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 12.0, qty = 2.0, unit = "{0} muỗng cà phê" },
@@ -5574,7 +5576,7 @@ body = [
 ]
 done = "Hành gừng vàng nhạt, thơm nức."
 photos = [
-  { file = "b6", alt = "Rễ ngò và gừng phi trong mỡ gà" },
+  { file = "b6", alt = "Sắp cho gừng lát vào chảo mỡ có rễ ngò" },
 ]
 
 [[recipe.steps]]
@@ -5938,7 +5940,7 @@ body = [
 done = "Nước lèo hơi sệt, bóng, không vón cục."
 tip = "Thích sệt hơn thì dùng 3 muỗng canh bột bắp."
 photos = [
-  { file = "b7", alt = "Rót nước bột bắp vào nồi nước lèo" },
+  { file = "b7", alt = "Múc một vá nước lèo trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -6338,7 +6340,7 @@ body = [
 done = "Mắm me sệt nhẹ, màu nâu đỏ, chua ngọt mặn vừa."
 tip = "Thích ngọt thì dùng 3 muỗng canh đường; sợ mặn thì bớt còn 2,5 muỗng canh nước mắm."
 photos = [
-  { file = "b3", alt = "Lọc me qua rây" },
+  { file = "b3", alt = "Đặt rây lọc lên miệng nồi" },
 ]
 
 [[recipe.steps]]
@@ -6527,7 +6529,7 @@ notes = [
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
   "Tương ớt xào tính tạm theo tương ớt vì không có số liệu riêng.",
-  "Bột ngọt, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
 
@@ -6560,7 +6562,7 @@ items = [
   { name = "Lá cà ri tươi", qty = 20.0, unit = "{0} lá" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 65.0, qty = 4.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 8.0 },
+  { name = "Bột ngọt", food = "bot-ngot", g = 8.0 },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 400.0, qty = 400.0, unit = "{0} ml" },
   { name = "Đậu hũ chiên", food = "dau-phu", g = 200.0, qty = 12.0, unit = "{0} miếng", assumed = true },
   { name = "Vẹm xanh", food = "vem", g = 100.0 },
@@ -6677,7 +6679,7 @@ done = "Cà ri dậy mùi, hỗn hợp khá khô, không cháy."
 why = "Xào mắm tôm trước thì nước lèo không tanh."
 photos = [
   { file = "b4", alt = "Giã tôm khô trong cối" },
-  { file = "b4b", alt = "Xào bột cà ri trong nồi" },
+  { file = "b4b", alt = "Xào hỗn hợp tôm khô giã trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -6704,7 +6706,7 @@ body = [
 done = "Nước bắt đầu sôi nhẹ, màu cam đẹp."
 tip = "Không ăn bột ngọt thì bỏ, hoặc dùng bột nêm."
 photos = [
-  { file = "b5", alt = "Nồi nước cà ri có lá cà ri" },
+  { file = "b5", alt = "Nồi nước lèo màu cam đang nấu" },
 ]
 
 [[recipe.steps]]
@@ -6969,7 +6971,7 @@ body = [
 ]
 done = "Sợi bún khô ráo, săn, dai."
 photos = [
-  { file = "b4", alt = "Rổ để ráo bún" },
+  { file = "b4", alt = "Rổ inox đặt trong bồn rửa" },
 ]
 
 [[recipe.steps]]
@@ -7028,7 +7030,7 @@ body = [
 done = "Nước chấm mặn trước, ngọt sau, chua nhẹ, thơm tắc."
 tip = "Không có tắc thì dùng chanh."
 photos = [
-  { file = "b6", alt = "Lọc nước tắc qua rây" },
+  { file = "b6", alt = "Đặt rây lên miệng cối" },
 ]
 
 [[recipe.steps]]
@@ -7053,7 +7055,7 @@ body = [
 done = "Chả và bò trải mỏng, đều trong tô."
 why = "Đồ sống chỉ chín nhờ nước sôi nên phải thật mỏng."
 photos = [
-  { file = "b7", alt = "Múc chả tôm vào tô" },
+  { file = "b7", alt = "Tô đã phết chả tôm và xếp thịt bò" },
   { file = "b7b", alt = "Tô đã xếp bò, chả và hành" },
 ]
 
@@ -7078,7 +7080,7 @@ body = [
 ]
 done = "Chả đục, chuyển hồng cam, bò không còn đỏ; nước thật nóng."
 photos = [
-  { file = "b8", alt = "Tô bún vừa chan nước sôi" },
+  { file = "b8", alt = "Hành lá cắt nhỏ nổi trên mặt nước dùng" },
 ]
 
 [[recipe.steps]]
@@ -7333,7 +7335,7 @@ body = [
 done = "Tóp vàng giòn, hành thơm."
 tip = "Tóp mỡ làm từ sáng tới chiều vẫn giòn."
 photos = [
-  { file = "b6", alt = "Xá xíu, hẹ và tóp mỡ bày sẵn" },
+  { file = "b6", alt = "Xá xíu, dầu mè, hẹ và hành lá bày sẵn" },
 ]
 
 [[recipe.steps]]
@@ -7846,7 +7848,7 @@ body = [
 done = "Hỗn hợp nhuyễn đều, hơi sệt và kết dính."
 tip = "Đừng cho quá nhiều nấm, riêu dễ bể. Gluten nhiều thì riêu cứng hơn."
 photos = [
-  { file = "b4", alt = "Đậu hủ và chao trong tô trộn" },
+  { file = "b4", alt = "Đậu hủ trắng và nguyên liệu băm trong tô" },
   { file = "b4b", alt = "Riêu đang trộn với bột gluten" },
 ]
 
@@ -7925,7 +7927,7 @@ body = [
 done = "Riêu nổi lên, đông lại, nước có màu đỏ cam."
 why = "Riêu mềm nên dễ tan nếu khuấy mạnh."
 photos = [
-  { file = "b7", alt = "Nồi nước lèo có đậu hủ và dầu điều" },
+  { file = "b7", alt = "Nồi nước lèo có lát nấm và dầu điều" },
 ]
 
 [[recipe.steps]]
@@ -7991,7 +7993,6 @@ notes = [
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Gia vị bún riêu chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
 
@@ -8012,7 +8013,7 @@ items = [
   { name = "Gia vị bún riêu", g = 160.0, qty = 1.0, unit = "{0} hũ", assumed = true },
   { name = "Muối", food = "muoi-an", g = 15.0, qty = 2.5, unit = "{0} muỗng cà phê" },
   { name = "Đường phèn", food = "duong-kinh", g = 12.0, qty = 3.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Nước", qty = 2.5, unit = "{0} lít" },
 ]
 
@@ -8285,6 +8286,7 @@ tips = [
 summary = "Chả viên và thịt ba rọi ngâm coca nướng vàng, ăn với bún, rau sống, đồ chua và nước mắm ấm chua ngọt nhạt."
 photo = "xong"
 photo_alt = "Chén nước mắm với chả nướng và đồ chua"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 2/3 muỗng canh nước mắm ướp chả thay vì 1", food = "nuoc-mam", g = 6.0 },
   { text = "Dùng 1½ muỗng canh đường pha nước mắm thay vì 2½", food = "duong-kinh", g = 12.0 },
@@ -8294,7 +8296,7 @@ notes = [
   "Nước coca ngâm thịt được chắt bỏ, QHealth ước lượng thịt giữ khoảng 60 ml. Muối ướp rau củ chắt bỏ theo nước nên tính một phần.",
   "Kênh không ghi lượng bún, rau, tỏi, ớt. QHealth ước lượng.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "SQ1j8WkOUZM"
@@ -8460,7 +8462,7 @@ done = "Viên chả dẹp, chắc, không rời."
 why = "Viên dẹp nướng mau chín."
 photos = [
   { file = "b4", alt = "Thịt xay trong cối" },
-  { file = "b4b", alt = "Trộn hành và tiêu vào chả" },
+  { file = "b4b", alt = "Cho tiêu vào tô thịt xay" },
 ]
 
 [[recipe.steps]]
@@ -8565,7 +8567,7 @@ tips = [
 summary = "Nước xương trong, thơm nhờ hành tây nướng và giò sống chiên hành. Mọc nấm mèo luộc dai, thêm mọc chiên vàng."
 photo = "xong"
 photo_alt = "Tô bún mọc có mọc trắng, mọc chiên, hành lá và hành phi"
-warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, như rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Hãy trụng rau muống trong nước đang sôi tới khi chín hẳn rồi mới ăn."
+warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, như rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Hãy trụng rau muống trong nước đang sôi tới khi chín hẳn rồi mới ăn. Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 warning_more = "Trong các nguồn QHealth đã đọc, không có chỗ nào nói rửa muối hay ngâm giấm là đủ để ăn sống an toàn."
 lighter = [
   { text = "Dùng ½ muỗng cà phê muối thay vì 2 muỗng cà phê khi hầm xương", food = "muoi-an", g = 9.0 },
@@ -8577,7 +8579,7 @@ notes = [
   "Bắp chuối chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Nấm mèo khô, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
+refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "TbIXVr6eZtE"
@@ -8659,7 +8661,7 @@ body = [
 done = "Xương săn lại, sạch bọt bẩn."
 why = "Trụng xương giúp nước lèo trong và thơm hơn."
 photos = [
-  { file = "b1", alt = "Trụng xương trên bếp" },
+  { file = "b1", alt = "Bấm bếp từ để trụng xương" },
 ]
 
 [[recipe.steps]]
@@ -8872,6 +8874,7 @@ lighter = [
   { text = "Chấm 2 muỗng canh tương đen thay vì 4 muỗng", food = "tuong-den", g = 36.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh không ghi số người ăn. QHealth chia 5 tô theo 750 g bánh phở.",
   "Kênh không ghi lượng bò viên, 500 g là QHealth ước lượng.",
   "Xương không ăn nên tính theo khoảng 2 lít nước dùng. Muối ngâm xương đổ bỏ, không tính. Dầu ớt còn dư, chỉ tính khoảng 40 g dầu ăn vào.",
@@ -8890,7 +8893,7 @@ viewed = "2026-12-26"
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Xương ống bò", food = "nuoc-dung-bo", g = 2000.0, qty = 1.0, unit = "{0} kg", assumed = true },
+  { name = "Xương ống bò", food = "nuoc-dung-nhat", g = 2000.0, qty = 1.0, unit = "{0} kg", assumed = true },
   { name = "Nước", qty = 2.5, unit = "{0} lít" },
   { name = "Muối ngâm xương", qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Hành tây", qty = 3.0, unit = "{0} củ" },
@@ -8971,7 +8974,7 @@ body = [
 ]
 done = "Dầu đỏ, thơm, bột ớt không cháy đen."
 photos = [
-  { file = "b2", alt = "Hỗn hợp bột ớt và hành trong tô" },
+  { file = "b2", alt = "Bột ớt và gia vị khô trong tô" },
   { file = "b2b", alt = "Nồi dầu ớt đang sủi" },
 ]
 
@@ -9147,6 +9150,7 @@ tips = [
 summary = "Nước lèo hầm từ boa rô, cà rốt, táo, thêm nghệ và đậu phộng giã. Ăn với đậu hủ chiên, nấm bào ngư xào và sợi bánh phở nhuộm nghệ."
 photo = "xong"
 photo_alt = "Tô mì Quảng chay sợi vàng với đậu hủ, nấm, rau thơm và bánh tráng mè"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Nêm 1/2 muỗng cà phê muối thay vì 1 muỗng cà phê", food = "muoi-an", g = 3.0 },
   { text = "Dùng 2,5 muỗng cà phê hạt nêm cho cả món thay vì 3,5 muỗng", food = "bot-nem-ga", g = 4.0 },
@@ -9159,7 +9163,7 @@ notes = [
   "Bánh tráng tính theo bột gạo.",
   "Nghệ tươi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "V9z1JNKKq7g"
@@ -9452,7 +9456,7 @@ tips = [
 summary = "Vai bò ướp nước cam và ớt sa tế tự làm, xào săn rồi hầm với ngũ vị hương, sả. Nước lèo cay thơm, thịt mềm không khô."
 photo = "xong"
 photo_alt = "Tô bún bò sa tế nước đỏ cam với thịt bò và lá quế"
-warning = "Hũ này có tỏi, hành trong dầu. Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Mỹ (CDC) khuyên dầu tự làm có tỏi hoặc rau thơm phải cất tủ lạnh và bỏ sau 4 ngày, vì có thể sinh độc tố botulinum gây ngộ độc rất nặng. Hãy làm ít một, đừng để ngoài."
+warning = "Hũ này có tỏi, hành trong dầu. Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Mỹ (CDC) khuyên dầu tự làm có tỏi hoặc rau thơm phải cất tủ lạnh và bỏ sau 4 ngày, vì có thể sinh độc tố botulinum gây ngộ độc rất nặng. Hãy làm ít một, đừng để ngoài. Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 warning_more = "CDC nói về dầu ngâm tỏi, rau thơm. QHealth áp dụng cùng mức cho sốt có tỏi, hành phi trong dầu."
 lighter = [
   { text = "Xào sa tế với 60 ml dầu thay vì 100 ml", food = "dau-an", g = 35.0 },
@@ -9464,7 +9468,7 @@ notes = [
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Riềng, Ngũ vị hương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "X4DmmSvmOY8"
@@ -9806,10 +9810,10 @@ lighter = [
   { text = "Dùng 15 g đường phèn thay vì 25 g", food = "duong-kinh", g = 10.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức cho 4–5 tô, QHealth chia 5 phần.",
   "Kênh không ghi lượng tôm, mực, chả cá, bún và rau, các số gam này là ước lượng.",
   "Xương hầm để làm món khác, ở đây chỉ tính phần nước dùng. Nước chấm cũng chỉ tính phần cơ bản.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Tương ớt Thái tính tạm theo tương ớt vì không có số liệu riêng.",
   "Riềng chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
@@ -9826,7 +9830,7 @@ viewed = "2026-12-26"
 [[recipe.parts]]
 title = "Nước hầm"
 items = [
-  { name = "Nước hầm xương heo", food = "nuoc-dung-bo", g = 1800.0, unit = "~", assumed = true },
+  { name = "Nước hầm xương heo", food = "nuoc-dung-nhat", g = 1800.0, unit = "~", assumed = true },
   { name = "Hành tây", food = "hanh-tay", g = 240.0, qty = 2.0, unit = "{0} củ" },
 ]
 
@@ -10399,8 +10403,8 @@ items = [
   { name = "Tỏi", food = "toi", g = 9.0, qty = 3.0, unit = "{0} tép" },
   { name = "Hành tím", food = "hanh-tim", g = 60.0, qty = 6.0, unit = "{0} củ" },
   { name = "Nước", qty = 2.0, unit = "{0} lít" },
-  { name = "Muối", food = "muoi-an", g = 10.0, qty = 1.0, unit = "{0} 2/3 muỗng cà phê" },
-  { name = "Bột ngọt (tùy chọn)", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 10.0, qty = 1.67, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy chọn)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Đường phèn nêm", food = "duong-kinh", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
 
@@ -10445,7 +10449,7 @@ body = [
 done = "Phần bột gặp nước trong lại, kết thành khối."
 why = "Khối bột chín giúp gắn bột khô, sợi không bị rã."
 photos = [
-  { file = "b1", alt = "Chế nước sôi vào thau bột" },
+  { file = "b1", alt = "Thau bột trên cân, chờ chế 100 g nước sôi" },
 ]
 
 [[recipe.steps]]
@@ -10628,7 +10632,6 @@ lighter = [
 notes = [
   "Công thức không ghi số người ăn. QHealth chia 3 phần, mỗi phần khoảng 130 g mì tươi.",
   "Gà quay và nước lèo ăn cùng không tính.",
-  "Muối nở nướng chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -10652,7 +10655,7 @@ items = [
   { name = "Bột làm bánh mì", food = "bot-mi", g = 250.0, qty = 1.0, unit = "{0} phần" },
   { name = "Bột gluten", food = "bot-mi-can", g = 10.0, qty = 1.0, unit = "{0} phần" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở nướng", g = 1.3, qty = 0.33, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Muối nở nướng", food = "muoi-no", g = 1.3, qty = 0.33, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Trứng gà", food = "trung-ga", g = 54.0, qty = 1.0, unit = "{0} quả" },
   { name = "Nước", unit = "cho đủ 100 g" },
   { name = "Dầu mè", food = "dau-me", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê", assumed = true },
@@ -10864,6 +10867,7 @@ lighter = [
   { text = "Dùng 4 g đường phèn thay vì 8 g", food = "duong-kinh", g = 4.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức được 5 tô.",
   "Kênh không ghi lượng bánh phở và nước lèo ăn được, QHealth ước lượng 1 kg bánh phở đã chín và khoảng 2,5 lít nước lèo.",
   "Kênh chỉ xào thịt chín khoảng 70%. QHealth hướng dẫn xào tới khi hết hồng.",
@@ -10883,7 +10887,7 @@ viewed = "2026-12-26"
 title = "Nước lèo"
 items = [
   { name = "Xương bò", qty = 1.0, unit = "{0} kg" },
-  { name = "Nước hầm", food = "nuoc-dung-bo", g = 2500.0, unit = "đổ 3 lít", assumed = true },
+  { name = "Nước hầm", food = "nuoc-dung-nhat", g = 2500.0, unit = "đổ 3 lít", assumed = true },
   { name = "Hành tây", qty = 3.0, unit = "{0} củ" },
   { name = "Gừng lát hầm", qty = 10.0, unit = "{0} g" },
   { name = "Muối hầm xương", food = "muoi-an", g = 12.0, qty = 2.0, unit = "{0} muỗng cà phê" },
@@ -11951,18 +11955,19 @@ tips = [
 summary = "Hủ tiếu Nam Vang với thịt bằm, thịt lát, tôm và tỏi phi. Ăn nước hoặc trộn khô với nước sốt đậm đà."
 photo = "xong"
 photo_alt = "Tô hủ tiếu Nam Vang có tôm, thịt bằm, hẹ và tỏi phi"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Nêm nước lèo 2½ muỗng cà phê muối thay vì 3½ muỗng", food = "muoi-an", g = 6.0 },
   { text = "Dùng 2 muỗng canh dầu tỏi trong sốt khô thay vì 3 muỗng", food = "dau-an", g = 13.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh cho biết 2 lít nước được 5–6 tô. QHealth chia 6 tô.",
   "Xương chỉ để hầm, tính theo khoảng 1,5 lít nước dùng. Dầu tỏi còn dư, chỉ tính khoảng 60 g dầu ăn vào.",
   "Nước sốt khô đủ cho 2–3 tô. Ba muỗng canh dầu tỏi trong sốt lấy theo lời hướng dẫn, mô tả không ghi.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "ahQW01B2L0w"
@@ -11987,7 +11992,7 @@ items = [
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Xương heo", food = "nuoc-dung-bo", g = 1500.0, qty = 200.0, unit = "{0} g", assumed = true },
+  { name = "Xương heo", food = "nuoc-dung-nhat", g = 1500.0, qty = 200.0, unit = "{0} g", assumed = true },
   { name = "Tôm khô", g = 50.0, qty = 1.0, unit = "{0} nắm" },
   { name = "Khô mực nhỏ", qty = 4.0, unit = "{0} con" },
   { name = "Hành tây", qty = 1.0, unit = "{0} củ" },
@@ -12321,6 +12326,7 @@ tips = [
 summary = "Sợi mì làm từ bột gạo, bột năng và tinh bột khoai tây, ép bằng máy. Gà ướp xào nghệ, đậu phộng, nấu ít nước cho đậm đà."
 photo = "xong"
 photo_alt = "Tô mì Quảng gà sợi vàng với đùi gà, hành lá, đậu phộng"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Nêm 1 muỗng cà phê muối vào nồi thay vì 1,5 muỗng cà phê", food = "muoi-an", g = 3.0 },
   { text = "Dùng 2 muỗng cà phê đường phèn cho nồi thay vì 3 muỗng cà phê", food = "duong-kinh", g = 4.0 },
@@ -12334,7 +12340,7 @@ notes = [
   "Bánh tráng tính theo bột gạo.",
   "Nghệ tươi băm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "alvXbschVO8"
@@ -12656,6 +12662,7 @@ tips = [
 summary = "Tô mì bình dân với nước lèo trong từ sườn sụn và khô mực nướng, thêm thịt heo băm, xá xíu, tóp mỡ giòn và hẹ."
 photo = "xong"
 photo_alt = "Tô mì gõ có xá xíu, thịt băm, tóp mỡ, ớt sừng và xà lách"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 2 muỗng cà phê bột nêm thay vì 3 muỗng cho nước lèo", food = "bot-nem-ga", g = 4.0 },
   { text = "Bớt một nửa tóp mỡ và mỡ nước", food = "mo-lon", g = 100.0 },
@@ -12665,7 +12672,7 @@ notes = [
   "Kênh không ghi lượng mì, xá xíu, rau; QHealth ước lượng. Xương chỉ tính phần thịt, sụn ăn được. Muối và giấm dùng trần, rửa rồi đổ bỏ nên không tính.",
   "Khô mực chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "cFwRG18KjLM"
@@ -12739,7 +12746,7 @@ body = [
 ]
 done = "Sườn chuyển màu tái, sạch, không còn mùi hôi."
 photos = [
-  { file = "b1", alt = "Rổ sườn sau khi trần" },
+  { file = "b1", alt = "Rổ inox đặt trong bồn rửa" },
 ]
 
 [[recipe.steps]]
@@ -12966,10 +12973,10 @@ lighter = [
   { text = "Dùng 8 g đường phèn thay vì 12 g", food = "duong-kinh", g = 4.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức cho 3 phần ăn.",
   "Lượng bún khô, củ cải khô, sá sùng, nấm, mắm tôm và quẩy là ước lượng. Thời gian chờ chưa gồm 8–10 giờ sấy củ cải nếu tự làm.",
   "Muốn thêm 1 muỗng canh nước mắm vào nước lèo thì chỉ cho 2 muỗng cà phê muối.",
-  "Nước dùng gà tính theo nước dùng xương bò nấu tại nhà.",
   "Sá sùng khô chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Chả lụa tính tạm theo thịt nguội vì không có số liệu riêng.",
@@ -12990,7 +12997,7 @@ viewed = "2026-12-26"
 [[recipe.parts]]
 title = "Nước lèo"
 items = [
-  { name = "Nước luộc gà", food = "nuoc-dung-bo", g = 2200.0, qty = 2.2, unit = "{0} lít" },
+  { name = "Nước luộc gà", food = "nuoc-dung-nhat", g = 2200.0, qty = 2.2, unit = "{0} lít" },
   { name = "Nấm hương khô", food = "nam-huong-kho", g = 30.0, qty = 10.0, unit = "{0} tai", assumed = true },
   { name = "Sá sùng khô", g = 20.0, qty = 10.0, unit = "{0} con", assumed = true },
   { name = "Tôm khô", g = 20.0, qty = 2.0, unit = "{0} muỗng canh" },
@@ -13590,6 +13597,7 @@ tips = [
 summary = "Vịt luộc nhẹ lửa rồi ngâm nước muối giấm cho da săn. Gạo nếp rang nấu với nước luộc và mỡ vịt phi hành, ăn cùng gỏi vịt nước mắm gừng."
 photo = "xong"
 photo_alt = "Tô cháo vịt màu nâu nhạt rắc hành ngò, bên cạnh dĩa thịt vịt"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Nêm cháo ½ muỗng canh nước mắm thay vì 1 muỗng", food = "nuoc-mam", g = 10.0 },
   { text = "Pha nước gỏi 1 muỗng canh đường thay vì 2", food = "duong-kinh", g = 12.0 },
@@ -13599,9 +13607,9 @@ notes = [
   "Gam vịt là phần ăn được ước lượng từ con 1,8 kg. Muối trong cháo tính theo phần nước luộc đã dùng, khoảng nửa nồi; muối giấm ngâm vịt không tính. Gam bắp cải, giá, đậu phộng, hành phi là QHealth ước lượng.",
   "Thịt vịt tính cả da và mỡ khi còn sống. Mỡ chảy ra lúc nấu thì phần ăn thật ít calo hơn.",
   "Mỡ vịt tính theo mỡ lợn.",
-  "Bột ngọt, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "ekr3m3BKMLc"
@@ -13639,7 +13647,7 @@ items = [
   { name = "Mỡ vịt", food = "mo-lon", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Hành tím", food = "hanh-tim", g = 20.0, qty = 2.0, unit = "{0} củ" },
   { name = "Đường phèn", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Hành lá", food = "hanh-la", g = 30.0, qty = 5.0, unit = "{0} nhánh", assumed = true },
   { name = "Ngò", food = "rau-mui", g = 10.0, qty = 1.0, unit = "{0} nắm" },
@@ -14063,7 +14071,7 @@ body = [
 ]
 done = "Đậu vỡ nhỏ, nghệ băm thơm, màu cam đậm."
 photos = [
-  { file = "b3", alt = "Nghệ tươi và đậu phộng sống" },
+  { file = "b3", alt = "Củ nghệ tươi trong chén thủy tinh" },
 ]
 
 [[recipe.steps]]
@@ -14136,7 +14144,7 @@ body = [
 done = "Tôm cong đỏ, thịt không còn trong."
 why = "Vớt ra tôm còn chín thêm, vớt đúng lúc thì ngọt, không khô."
 photos = [
-  { file = "b6", alt = "Nồi nước nhưn với hành củ" },
+  { file = "b6", alt = "Nồi nước nhưn màu vàng với hành củ" },
   { file = "b6b", alt = "Vớt tôm vừa chín tới" },
 ]
 
@@ -14251,7 +14259,7 @@ notes = [
   "Thịt vịt tính cả da và mỡ khi còn sống. Mỡ chảy ra lúc nấu thì phần ăn thật ít calo hơn.",
   "Bắp chuối chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Ngó sen tính theo củ sen, ngó sen ít tinh bột hơn.",
-  "Bột ngọt, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
 
@@ -14269,7 +14277,7 @@ items = [
   { name = "Măng khô đã sơ chế", food = "mang", g = 250.0, qty = 250.0, unit = "{0} g" },
   { name = "Dầu ăn", food = "dau-an", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Hành tím cắt lát", food = "hanh-tim", g = 25.0, qty = 25.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước vo gạo", unit = "đủ ngập măng" },
 ]
@@ -14283,7 +14291,7 @@ items = [
   { name = "Rượu trắng rửa vịt", qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Dầu ăn", food = "dau-an", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Hành tím cắt lát", food = "hanh-tim", g = 25.0, qty = 25.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Muối nêm nước lèo", food = "muoi-an", g = 27.0, qty = 1.5, unit = "{0} muỗng canh" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
@@ -14646,7 +14654,7 @@ title = "Cá chiên"
 items = [
   { name = "Phi lê cá rô phi", food = "ca-ro-phi", g = 300.0, qty = 1.0, unit = "{0} con 700 g" },
   { name = "Muối ướp", food = "muoi-an", g = 1.0, qty = 0.2, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nghệ", qty = 0.2, unit = "{0} muỗng cà phê" },
   { name = "Bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
   { name = "Dầu chiên", food = "dau-an", g = 30.0, unit = "khoảng 1 lít", assumed = true },
@@ -14661,7 +14669,7 @@ items = [
   { name = "Hành tím", food = "hanh-tim", g = 20.0, qty = 2.0, unit = "{0} củ" },
   { name = "Cà chua", food = "ca-chua", g = 300.0, qty = 3.0, unit = "{0} trái" },
   { name = "Mắm tôm", food = "nuoc-mam", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Muối", food = "muoi-an", g = 10.0, qty = 1.0, unit = "{0} 2/3 muỗng cà phê" },
+  { name = "Muối", food = "muoi-an", g = 10.0, qty = 1.67, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê" },
   { name = "Nước", qty = 1.5, unit = "{0} lít" },
@@ -14785,7 +14793,7 @@ done = "Mắm tôm thơm, cà chua còn nguyên miếng."
 tip = "Đừng xào cà lâu, nấu lên cà sẽ nát."
 photos = [
   { file = "b4", alt = "Phi hành với tôm khô" },
-  { file = "b4b", alt = "Cà chua và mắm tôm trong nồi" },
+  { file = "b4b", alt = "Cà chua xào cùng tôm khô trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -14942,17 +14950,18 @@ tips = [
 summary = "Hầm gà già lấy nước ngọt rồi luộc gà tơ trong đó với gia vị rang. Nước trong vàng, thịt gà mềm, da săn."
 photo = "xong"
 photo_alt = "Tô phở gà nước trong vàng bên dĩa rau thơm"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 9 g muối thay vì 18 g khi nêm", food = "muoi-an", g = 9.0 },
   { text = "Dùng 1,5 kg bánh phở thay vì 2 kg, thêm giá", food = "banh-pho-bun", g = 500.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức được 10 tô.",
   "Gà già chỉ lấy nước, không tính thịt. Gà 1,7 kg ước lượng phần ăn được 1,1 kg, nước lèo ăn được khoảng 3 lít.",
   "Kênh không ghi lượng giá, QHealth ước lượng 300 g.",
-  "Nước dùng gà tính theo nước dùng xương bò nấu tại nhà.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "kOstLKz4x-E"
@@ -14975,7 +14984,7 @@ items = [
 title = "Nồi nước phở"
 items = [
   { name = "Gà tơ (1,7 kg)", food = "thit-ga", g = 1100.0, qty = 1.0, unit = "{0} con", assumed = true },
-  { name = "Nước lèo ăn được", food = "nuoc-dung-bo", g = 3000.0, assumed = true },
+  { name = "Nước lèo ăn được", food = "nuoc-dung-nhat", g = 3000.0, assumed = true },
   { name = "Hành tây", qty = 2.0, unit = "{0} củ" },
   { name = "Hành tím to", qty = 2.0, unit = "{0} củ" },
   { name = "Gừng", qty = 60.0, unit = "{0} g" },
@@ -15283,7 +15292,6 @@ notes = [
   "Kênh không ghi số phần. QHealth chia 4 phần theo 4 phần bột.",
   "Tinh bột bắp áo bột chỉ một phần dính lại trên mì, lượng tính dinh dưỡng là ước lượng.",
   "Không dùng trứng thì thay bằng 110 g nước.",
-  "Muối nở nướng chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -15298,11 +15306,11 @@ viewed = "2026-12-26"
 [[recipe.parts]]
 title = "Bột mì"
 items = [
-  { name = "Bột mì đạm 11-13%", food = "bot-mi", g = 250.0, qty = 1.0, unit = "{0} 2/3 cúp" },
+  { name = "Bột mì đạm 11-13%", food = "bot-mi", g = 250.0, qty = 1.67, unit = "{0} cúp" },
   { name = "Trứng gà", food = "trung-ga", g = 60.0, qty = 1.0, unit = "{0} quả" },
   { name = "Nước", unit = "khoảng 60 g" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở nướng", g = 2.0, qty = 0.67, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở nướng", food = "muoi-no", g = 2.0, qty = 0.67, unit = "{0} muỗng cà phê" },
   { name = "Tinh bột bắp áo", food = "bot-bap", g = 15.0, unit = "lấy 40 g", assumed = true },
 ]
 
@@ -15532,7 +15540,7 @@ notes = [
   "Dầu trộn chả lấy theo mô tả 24 g; lời kênh nói 30 g, thích béo mềm thì 40 g.",
   "Cá biển tính theo cá tuyết vì video không nêu loài.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột tỏi, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -15551,7 +15559,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 25.0, qty = 5.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột khoai tây", food = "bot-bap", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0, qty = 4.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu trộn chả", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
@@ -15932,7 +15940,7 @@ body = [
 done = "Hạt cơm áo bột, ráo, rời nhau."
 why = "Hơi nóng làm bột năng hơi dẻo lại, sợi bún chắc hơn."
 photos = [
-  { file = "b2", alt = "Trộn cơm nóng với bột năng" },
+  { file = "b2", alt = "Cơm nóng trong tô thủy tinh" },
   { file = "b2b", alt = "Cơm đã trộn để nghỉ" },
 ]
 
@@ -16095,6 +16103,8 @@ tips = [
 summary = "Con suông làm từ tôm xay dai ngon, nước lèo nấu từ đầu và vỏ tôm nên đỏ cam tự nhiên. Ăn kèm nước chấm me tương đen."
 photo = "xong"
 photo_alt = "Tô bún suông nước đỏ cam với con suông, hẹ và ớt"
+warning = "Bộ Y tế khuyên không ăn sống rau mọc dưới nước, như rau muống, vì rau có thể mang ấu trùng sán lá gan lớn. Hãy trụng rau muống trong nước đang sôi tới khi chín hẳn rồi mới ăn. Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
+warning_more = "Trong các nguồn QHealth đã đọc, không có chỗ nào nói rửa muối hay ngâm giấm là đủ để ăn sống an toàn."
 lighter = [
   { text = "Dùng 2 muỗng cà phê muối (12 g) thay vì 2½ muỗng trong nước lèo", food = "muoi-an", g = 3.0 },
 ]
@@ -16104,7 +16114,7 @@ notes = [
   "Kênh không ghi lượng bún, giá, tóp mỡ. Số gam các món này là ước lượng, tóp mỡ tùy thích.",
   "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "mMGMGpEbWm0"
@@ -16405,6 +16415,8 @@ tips = [
 summary = "Sợi mì từ bột mì, trứng và nước tro tàu, nhồi bằng tay rồi cán cắt bằng máy quay tay. Dai, giòn, làm được cả mì xào giòn."
 photo = "xong"
 photo_alt = "Hai vắt mì tàu tươi màu vàng nhạt trên khay"
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 1,5 g muối thay vì 3 g", food = "muoi-an", g = 1.5 },
 ]
@@ -16414,7 +16426,7 @@ notes = [
   "Lượng tinh bột áo 1 muỗng canh, dùng nhiều hơn thì số tính sẽ khác.",
   "Nước tro tàu chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-bong-hoa-chat"]
 
 [recipe.video]
 id = "oK_in78vO4Q"
@@ -16661,6 +16673,7 @@ tips = [
 summary = "Miến khoai lang trộn dầu mè, nước tương mật ong cùng rau củ, nấm và đậu hũ xào riêng. Ăn ấm hay nguội đều được."
 photo = "xong"
 photo_alt = "Khay miến trộn kiểu Hàn có cà rốt, ớt đỏ, rau xanh, nấm và đậu hũ"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 40 ml mật ong thay vì 80 ml", food = "mat-ong", g = 56.0 },
   { text = "Dùng 80 ml nước tương thay vì 100 ml", food = "nuoc-tuong", g = 24.0 },
@@ -16669,7 +16682,7 @@ notes = [
   "Kênh không ghi số người ăn. QHealth chia 8 phần cho 500 g miến khô, ăn kèm món khác.",
   "Muối trong nước luộc phần lớn bỏ đi nên chỉ tính một phần.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "q3rPIDOmYSM"
@@ -16834,7 +16847,7 @@ body = [
 ]
 done = "Miến trong, dai; sốt sánh đều."
 photos = [
-  { file = "b5", alt = "Miến trong nồi nước" },
+  { file = "b5", alt = "Nồi nước đang đun trên bếp" },
   { file = "b5b", alt = "Muỗng nước sốt tương mật ong" },
 ]
 
@@ -16911,6 +16924,7 @@ tips = [
 summary = "Nước lèo từ thơm, cà rốt, củ cải, boa rô nướng rồi hầm với sả, ăn với nấm, đậu hũ và sa tế chay."
 photo = "xong"
 photo_alt = "Tô bún Huế chay với nấm ngọc châm và đậu hũ"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 2 muỗng cà phê muối cho nước lèo thay vì 3", food = "muoi-an", g = 6.0 },
   { text = "Dùng ½ muỗng canh đường làm sa tế thay vì 1", food = "duong-kinh", g = 6.0 },
@@ -16924,7 +16938,7 @@ notes = [
   "Nấm ngọc châm tính tạm theo nấm sò vì không có số liệu riêng.",
   "Rau răm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "qWJiFDTpAwA"
@@ -17404,7 +17418,7 @@ body = [
 done = "Boa rô, gừng nâu vàng, dầu thơm."
 why = "Đổ dầu vào nồi quá nóng sẽ khét."
 photos = [
-  { file = "b6", alt = "Gừng và boa rô cháy sém trong nồi" },
+  { file = "b6", alt = "Gừng cắt lát và đầu boa rô trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -17525,18 +17539,19 @@ tips = [
 summary = "Xương ống bò ngâm, trụng kỹ rồi hầm lửa nhỏ, thêm quế hồi rang. Nước lèo trong vàng, ngọt thanh, thơm nhẹ."
 photo = "xong"
 photo_alt = "Tô phở bò với thịt, gân và bò viên trong nước lèo vàng"
-warning = "Thịt trong món này dễ còn tái ở giữa. Tổ chức Y tế Thế giới khuyên nấu chín kỹ, ít nhất 70 °C, nước thịt trong, không hồng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu nên ăn thịt chín hẳn."
+warning = "Thịt trong món này dễ còn tái ở giữa. Tổ chức Y tế Thế giới khuyên nấu chín kỹ, ít nhất 70 °C, nước thịt trong, không hồng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu nên ăn thịt chín hẳn. Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 18 g muối thay vì 27 g", food = "muoi-an", g = 9.0 },
   { text = "Dùng 500 g bánh phở thay vì 1 kg, thêm giá", food = "banh-pho-bun", g = 500.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh ghi 6 đến 8 tô, QHealth tính 7 phần.",
   "Xương không tính vào món. Nước lèo ăn được ước lượng khoảng 2 lít từ 2,8 lít nước ban đầu.",
   "Kênh chỉ trụng thịt khoảng 10 giây, còn tái. QHealth hướng dẫn trụng tới khi hết hồng.",
   "Bò viên tính tạm theo thịt bò xay vì không có số liệu riêng.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "uaNjTXKd_u8"
@@ -17550,7 +17565,7 @@ viewed = "2026-12-26"
 title = "Nước lèo"
 items = [
   { name = "Xương ống bò", qty = 1.2, unit = "{0} kg" },
-  { name = "Nước hầm", food = "nuoc-dung-bo", g = 2000.0, unit = "đổ 2,8 lít", assumed = true },
+  { name = "Nước hầm", food = "nuoc-dung-nhat", g = 2000.0, unit = "đổ 2,8 lít", assumed = true },
   { name = "Muối ngâm và trụng xương", qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Hành tây", qty = 4.0, unit = "{0} củ" },
   { name = "Gừng", qty = 80.0, unit = "{0} g" },
@@ -17654,7 +17669,7 @@ body = [
 done = "Hành, gừng cháy vàng nhiều mặt, mùi thơm."
 tip = "Đổ nước vào nồi còn quá nóng dễ bị hơi nước phỏng tay."
 photos = [
-  { file = "b3", alt = "Hành tây và gừng được làm cháy trong nồi" },
+  { file = "b3", alt = "Rang hành tây và gừng trong nồi lửa cao" },
 ]
 
 [[recipe.steps]]
@@ -17859,6 +17874,7 @@ tips = [
 summary = "Nước lèo rau củ vàng thơm nhờ boa rô phi, ăn với hủ tiếu dai, mì và hoành thánh chiên giòn nhân khoai môn."
 photo = "xong"
 photo_alt = "Tô hủ tiếu mì chay với cà rốt, nấm và hoành thánh chiên"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Phi boa rô với 1 muỗng canh dầu thay vì 2 muỗng", food = "dau-an", g = 13.0 },
   { text = "Xào nhân với 1 muỗng canh dầu thay vì 2 muỗng", food = "dau-an", g = 13.0 },
@@ -17869,7 +17885,7 @@ notes = [
   "Rau củ hầm nước lọc bỏ nên không tính dinh dưỡng.",
   "Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "w5bCjmisdLE"
@@ -18206,7 +18222,7 @@ items = [
   { name = "Nước", qty = 2.0, unit = "{0} lít" },
   { name = "Muối", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Đường phèn", food = "duong-kinh", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", qty = 4.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, qty = 4.0, unit = "{0} g" },
 ]
 
 [[recipe.parts]]
@@ -18223,7 +18239,7 @@ items = [
   { name = "Nước lèo", qty = 200.0, unit = "{0} ml" },
   { name = "Muối cho 5 tô", food = "muoi-an", g = 5.0, unit = "pha 20 g", assumed = true },
   { name = "Đường phèn cho 5 tô", food = "duong-kinh", g = 10.0, unit = "pha 40 g", assumed = true },
-  { name = "Bột ngọt", unit = "pha 20 g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 5.0, unit = "pha 20 g", assumed = true },
 ]
 
 [[recipe.parts]]
@@ -18468,7 +18484,7 @@ notes = [
   "Nước mắm chay tính theo nước mắm; mỗi nhãn mặn khác nhau.",
   "Nấm đùi gà tính theo nấm sò, cùng họ nấm.",
   "Bắp chuối chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
-  "Thì là, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Thì là chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
 
@@ -18513,7 +18529,7 @@ items = [
   { name = "Nước mắm chay", food = "nuoc-mam", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê", meatless = true },
   { name = "Thì là", g = 5.0, qty = 5.0, unit = "{0} g" },
   { name = "Tinh bột bắp", food = "bot-bap", g = 20.0, qty = 2.0, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột mì", food = "bot-mi", g = 60.0, qty = 5.0, unit = "{0} muỗng canh" },
   { name = "Nước", qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu chiên chả", food = "dau-an", g = 20.0, unit = "vừa đủ", assumed = true },
@@ -19572,7 +19588,7 @@ body = [
 done = "Nước cốt sánh nhẹ, trắng mịn, không vón."
 tip = "Thích mặn hơn thì cho 1/3 muỗng cà phê muối."
 photos = [
-  { file = "b9", alt = "Cho muối đường vào nồi nước cốt dừa" },
+  { file = "b9", alt = "Cho bột bắp vào nồi nước cốt dừa" },
 ]
 
 [[recipe.steps]]
@@ -19704,7 +19720,7 @@ body = [
 done = "Nồi nhảy nút, cơm chín, hạt tơi và không sống."
 photos = [
   { file = "b1", alt = "Cân gạo basmati vào tô" },
-  { file = "b1b", alt = "Đổ nước vào nồi cơm điện" },
+  { file = "b1b", alt = "Nồi cơm điện mở nắp" },
 ]
 
 [[recipe.steps]]

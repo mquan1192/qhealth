@@ -55,3 +55,5 @@
 | 2026-12-30 | Adult figures that Viện Dinh dưỡng quotes from the 2026 recommendations replace those of 2016; the tables by age stay on the 2016 book and say so | The full 2026 tables were not found | content/nutrients/all.toml, nhu-cau-nang-luong.md |
 | 2026-12-30 | "Chữ to" is a cookie, like the theme | The first paint has the right size and it works without JavaScript | `TEXT_COOKIE` in app.rs |
 | 2026-12-30 | The emergency page, medicines and prescriptions have no transition between pages | Nothing may delay first aid; no picture of a prescription may stay on screen | `STILL` in app.js |
+| 2026-12-30 | Recipes count bone stock as unsalted (USDA low-sodium chicken broth), because the salt and fish sauce that go in are listed on their own; `nuoc-dung-bo` stays as a food page | The beef stock of SR28 is salted, so a bowl of noodle soup counted up to 1.2 g of sodium twice | Put `nuoc-dung-bo` back in the recipes |
+| 2026-12-30 | Baking powder is left out of the lists "foods rich in", except for sodium | It would lead the list for calcium, and a dish holds a few grams of it | `foods_rich_in` in lib.rs |

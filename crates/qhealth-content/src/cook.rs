@@ -100,12 +100,13 @@ impl Main {
 }
 
 /// Made from animals although they are no meat or fish by group.
-const ANIMAL: [&str; 5] = [
+const ANIMAL: [&str; 6] = [
     "nuoc-mam",
     "dau-hao",
     "mo-lon",
     "bot-nem-ga",
     "nuoc-dung-bo",
+    "nuoc-dung-nhat",
 ];
 
 /// What the list knows of one recipe.

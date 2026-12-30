@@ -617,7 +617,7 @@ body = [
 ]
 done = "Dầu sủi bọt trắng nhiều, mùi thơm, hết tanh."
 photos = [
-  { file = "b4", alt = "Chảo dầu tôm khô khi cho mắm tôm vào tán" },
+  { file = "b4", alt = "Khuấy tán mắm tôm trong chảo dầu sủi bọt" },
 ]
 
 [[recipe.steps]]
@@ -773,7 +773,7 @@ items = [
   { name = "Dầu ăn", food = "dau-an", g = 87.0, qty = 100.0, unit = "{0} ml" },
   { name = "Muối", food = "muoi-an", g = 5.0, qty = 5.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 50.0, qty = 50.0, unit = "{0} g" },
-  { name = "Bột ngọt", qty = 5.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 5.0, qty = 5.0, unit = "{0} g" },
   { name = "Nước mắm", food = "nuoc-mam", g = 25.0, qty = 25.0, unit = "{0} g" },
   { name = "Tương ớt", food = "tuong-ot", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Rượu trắng", qty = 5.0, unit = "{0} g" },
@@ -991,7 +991,7 @@ tips = [
 summary = "Trứng luộc lòng đào, bóc láng rồi ngâm nước tương pha đường nâu, mật ong, hành ớt. Trứng bóng, đậm đà, ăn với cơm."
 photo = "xong"
 photo_alt = "Trứng lòng đào ngâm nước tương cắt đôi trên muỗng gỗ"
-warning = "Trứng trong món này luộc lòng đào, lòng đỏ chưa chín. Tổ chức Y tế Thế giới khuyên nấu chín kỹ trứng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu dễ bệnh nặng hơn: hãy luộc trứng chín hẳn."
+warning = "Trứng trong món này luộc lòng đào, lòng đỏ chưa chín. Tổ chức Y tế Thế giới khuyên nấu chín kỹ trứng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu dễ bệnh nặng hơn: hãy luộc trứng chín hẳn. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Chỉ ăn kèm 1/2 lượng nước tương tính trong công thức", food = "nuoc-tuong", g = 48.0 },
   { text = "Dùng 45 g đường nâu khi pha thay vì 65 g", food = "duong-nau", g = 8.0 },
@@ -1000,7 +1000,7 @@ notes = [
   "Công thức làm 10 quả, QHealth chia 5 phần, mỗi phần 2 quả.",
   "Pha 200 ml nước tương, 65 g đường nâu, 20 g mật ong. Nước ngâm còn lại nhiều nên chỉ tính khoảng 40% phần ăn vào, là ước lượng.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-fda-trung"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-fda-trung", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "e48V-tw7BBM"
@@ -1257,7 +1257,7 @@ items = [
   { name = "Sả non", food = "sa", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Lá cà ri tươi", qty = 5.0, unit = "{0} g" },
   { name = "Mắm tôm đặc", food = "nuoc-mam", g = 35.0, qty = 35.0, unit = "{0} g" },
-  { name = "Bột ngọt", qty = 4.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, qty = 4.0, unit = "{0} g" },
   { name = "Dầu ăn", food = "dau-an", g = 430.0, unit = "khoảng 495 ml", assumed = true },
 ]
 
@@ -1807,7 +1807,7 @@ body = [
 done = "Sốt đặc nhưng vẫn mềm, mịn."
 why = "Nước làm sốt bớt cứng để nhận thêm dầu."
 photos = [
-  { file = "b4", alt = "Sốt đặc khi đã vào một phần dầu" },
+  { file = "b4", alt = "Thêm nước vào sốt rồi đánh tiếp" },
 ]
 
 [[recipe.steps]]
@@ -1911,7 +1911,6 @@ notes = [
   "Sò điệp khô chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
   "Cá mặn chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
@@ -1939,7 +1938,7 @@ items = [
   { name = "Tỏi băm", food = "toi", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Ớt bột Hàn Quốc", food = "ot-bot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 10.0, qty = 10.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Dầu xào từng thứ", food = "dau-an", g = 200.0, qty = 200.0, unit = "{0} g", assumed = true },
   { name = "Dầu rim sốt", food = "dau-an", g = 180.0, qty = 200.0, unit = "{0} ml", assumed = true },
   { name = "Nước ngâm ớt", qty = 1.0, unit = "{0} muỗng canh" },
@@ -2152,7 +2151,7 @@ body = [
 done = "Dầu đỏ cam sôi lăn tăn, sốt thơm đậm."
 tip = "Để nguội sốt hút dầu, khô thì thêm dầu cho ngập."
 photos = [
-  { file = "b9", alt = "Cho cá mặn vào sốt" },
+  { file = "b9", alt = "Cho phần băm đã chiên vào chảo sốt" },
   { file = "b9b", alt = "Sốt XO rim ngập dầu" },
 ]
 
@@ -2225,7 +2224,7 @@ title = "Xào và nêm"
 items = [
   { name = "Dầu chiên tôm", food = "dau-an", g = 87.0, qty = 100.0, unit = "{0} ml" },
   { name = "Dầu xào ớt", food = "dau-an", g = 174.0, qty = 200.0, unit = "{0} ml" },
-  { name = "Bột ngọt", qty = 10.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Tương hoisin", food = "tuong-den", g = 25.0, qty = 25.0, unit = "{0} g" },
   { name = "Dầu thêm cuối", food = "dau-an", g = 43.0, qty = 50.0, unit = "{0} ml" },
 ]
@@ -2524,7 +2523,7 @@ body = [
 done = "Nước muối trong, sờ nồi không còn ấm."
 tip = "Đổ nước còn ấm vào thì trứng bị hư."
 photos = [
-  { file = "b2", alt = "Đong muối biển vào nồi" },
+  { file = "b2", alt = "Nồi trên cân để đong muối pha nước" },
   { file = "b2b", alt = "Nước muối đang sôi trong nồi" },
 ]
 
@@ -2547,7 +2546,7 @@ body = [
 done = "Trứng xếp gọn trong hũ, không quả nào nứt."
 why = "Cồn giúp bớt mùi tanh. Thả mạnh tay dễ làm nứt, ngâm xong trứng hư."
 photos = [
-  { file = "b3", alt = "Lăn trứng qua rượu" },
+  { file = "b3", alt = "Chén rượu và trứng chuẩn bị để lăn" },
 ]
 
 [[recipe.steps]]

@@ -142,7 +142,7 @@ aliases = ["thịt ba rọi", "ba chỉ", "ba rọi"]
 group = "meat"
 summary = "Thịt ba chỉ có hơn một nửa là chất béo, nên nhiều calo hơn thịt nạc nhiều lần."
 notes = [
-  "Số liệu cho thịt sống.",
+  "Số liệu cho thịt sống. Bản ghi là ba chỉ rất nhiều mỡ của Mỹ; miếng có nhiều nạc thì ít calo hơn.",
   "Folate (vitamin B9) tính theo µg DFE.",
 ]
 refs = ["tp-usda-sr28-10005"]

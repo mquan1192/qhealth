@@ -295,7 +295,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 8.0 },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0 },
   { name = "Nước", qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Vụn bánh mì", food = "vun-banh-mi", g = 20.0 },
   { name = "Hành phi", g = 12.0 },
@@ -862,6 +862,7 @@ tips = [
 summary = "Đùi gà ướp sữa chua và bột cà ri, nướng mềm, chan sốt cà chua, hạt điều, bơ và kem xay mịn."
 photo = "xong"
 photo_alt = "Tô gà sốt bơ màu cam, rắc ngò"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Cho 20 g mật ong thay vì 40 g", food = "mat-ong", g = 20.0 },
   { text = "Nêm sốt 6 g muối thay vì 10 g", food = "muoi-an", g = 4.0 },
@@ -870,7 +871,7 @@ notes = [
   "Kênh không ghi số người ăn. QHealth chia 5 phần.",
   "Cơm và bánh naan ăn kèm chưa tính vào số dinh dưỡng.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "XVZJTR5jFq4"
@@ -974,7 +975,7 @@ body = [
 ]
 done = "Cà chua mềm nhừ."
 photos = [
-  { file = "b3", alt = "Cà chua xào với hành và cà ri" },
+  { file = "b3", alt = "Cà chua xào với hành, thêm muối" },
 ]
 
 [[recipe.steps]]
@@ -2260,7 +2261,7 @@ body = [
 ]
 done = "Sườn áo bột đều, không còn nước đọng."
 photos = [
-  { file = "b3", alt = "Sườn ướp nước tương và bột" },
+  { file = "b3", alt = "Sườn sống để nghỉ trong thau" },
 ]
 
 [[recipe.steps]]
@@ -2449,7 +2450,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 12.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Đường nâu", food = "duong-nau", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 5.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 5.0, unit = "tùy thích" },
 ]
 
 [[recipe.parts]]
@@ -2857,7 +2858,7 @@ body = [
 ]
 done = "Mỡ trong nổi trên mặt, gân dẻo, mùi thơm."
 photos = [
-  { file = "b5", alt = "Xào thịt giò với nước mắm tỏi ớt" },
+  { file = "b5", alt = "Chế nước vào nồi thịt giò đã xào săn" },
   { file = "b5b", alt = "Nước thịt kho đang sôi trong nồi" },
 ]
 
@@ -3324,6 +3325,7 @@ lighter = [
   { text = "Dùng 16 g đường thay vì 24 g", food = "duong-kinh", g = 8.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh ghi công thức cho 8 đến 10 phần ăn. QHealth tính 9 phần.",
   "Bánh mì, rau thơm ăn kèm chưa tính vào món. Nước muối ngâm xương và xương bỏ đi nên không tính.",
 ]
@@ -3359,7 +3361,7 @@ items = [
   { name = "Rượu vang đỏ", food = "ruou-vang-do", g = 45.0, qty = 45.0, unit = "{0} ml" },
   { name = "Rượu trắng", food = "ruou-sake", g = 15.0, qty = 15.0, unit = "{0} ml" },
   { name = "Muối", food = "muoi-an", g = 12.0, qty = 2.0, unit = "{0} mcf" },
-  { name = "Đường", food = "duong-kinh", g = 24.0, qty = 1.0, unit = "{0} 2/3 mc" },
+  { name = "Đường", food = "duong-kinh", g = 24.0, qty = 1.67, unit = "{0} muỗng canh" },
 ]
 
 [[recipe.parts]]
@@ -3375,7 +3377,7 @@ items = [
 [[recipe.parts]]
 title = "Nấu và hoàn tất"
 items = [
-  { name = "Nước hầm xương", food = "nuoc-dung-bo", g = 1100.0, qty = 1.1, unit = "{0} lít" },
+  { name = "Nước hầm xương", food = "nuoc-dung-nhat", g = 1100.0, qty = 1.1, unit = "{0} lít" },
   { name = "Bơ", food = "bo", g = 15.0, qty = 1.0, unit = "{0} mc" },
   { name = "Tỏi băm", food = "toi", g = 10.0, qty = 1.0, unit = "{0} mc" },
   { name = "Hành tây băm", food = "hanh-tay", g = 100.0, qty = 0.67, unit = "{0} củ" },
