@@ -12,17 +12,11 @@ use qhealth_vault::{KdfParams, Pepper, seal};
 
 const SAMPLE: &str = include_str!("../../../config/example/vault-sample.toml");
 const PIN: &str = "246810";
-/// Made up for the tests; the real one is only on the server.
-const PASSWORD: &str = "mat khau thu";
-/// In front of the vault; made up as well.
-const VAULT_PASSWORD: &str = "cua nha thu";
+/// A signed-in person with both switches, for [`as_person`].
+const BOTH: &str = "an health-thuoc,health-don";
 
 struct Fixture {
     app: Router,
-    /// The cookie of a visitor who gave the medicine password.
-    inside: String,
-    /// The cookie of a visitor who gave the password of the vault.
-    door: String,
     dir: std::path::PathBuf,
 }
 
@@ -37,8 +31,6 @@ fn fixture(name: &str, with_vault: bool) -> Fixture {
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
     let mut cfg = Config::local();
-    cfg.medicine_password = Some(PASSWORD.into());
-    cfg.vault_password = Some(VAULT_PASSWORD.into());
     if with_vault {
         let pepper = Pepper::generate().unwrap();
         std::fs::write(dir.join("pepper"), pepper.to_file_text()).unwrap();
@@ -54,8 +46,6 @@ fn fixture(name: &str, with_vault: bool) -> Fixture {
     }
     let state = crate::state(cfg).unwrap();
     Fixture {
-        inside: state.gate.inside(),
-        door: state.vault_gate.inside(),
         app: crate::app::router(state),
         dir,
     }
@@ -65,38 +55,20 @@ async fn get(app: &Router, uri: &str) -> (StatusCode, axum::http::HeaderMap, Str
     send(app, Request::get(uri).body(Body::empty()).unwrap()).await
 }
 
-/// Like [`get`], for a visitor who gave both passwords.
-async fn get_inside(f: &Fixture, uri: &str) -> (StatusCode, axum::http::HeaderMap, String) {
-    let req = Request::get(uri)
-        .header(header::COOKIE, &f.inside)
-        .body(Body::empty())
-        .unwrap();
-    send_in(f, req).await
-}
-
-/// Like [`send`], for a visitor who gave the password of the vault.
-async fn send_in(
-    f: &Fixture,
-    mut req: Request<Body>,
-) -> (StatusCode, axum::http::HeaderMap, String) {
-    let cookies = match req.headers().get(header::COOKIE) {
-        Some(c) => format!("{}; {}", c.to_str().unwrap(), f.door),
-        None => f.door.clone(),
-    };
+fn as_person(mut req: Request<Body>, who: &str) -> Request<Body> {
     req.headers_mut()
-        .insert(header::COOKIE, cookies.parse().unwrap());
-    send(&f.app, req).await
+        .insert(crate::gate::tests::HEADER, who.parse().unwrap());
+    req
 }
 
-fn post_password(password: &str, back: &str) -> Request<Body> {
-    Request::post("/thuoc/mo-khoa")
-        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
-        .header("sec-fetch-site", "same-origin")
-        .body(Body::from(format!(
-            "mat_khau={}&ve={back}",
-            password.replace(' ', "+")
-        )))
-        .unwrap()
+/// Like [`get`], for a person with both switches.
+async fn get_inside(f: &Fixture, uri: &str) -> (StatusCode, axum::http::HeaderMap, String) {
+    send_in(f, Request::get(uri).body(Body::empty()).unwrap()).await
+}
+
+/// Like [`send`], for a person with both switches.
+async fn send_in(f: &Fixture, req: Request<Body>) -> (StatusCode, axum::http::HeaderMap, String) {
+    send(&f.app, as_person(req, BOTH)).await
 }
 
 async fn send(app: &Router, req: Request<Body>) -> (StatusCode, axum::http::HeaderMap, String) {
@@ -977,11 +949,11 @@ async fn hidden_languages_lead_to_vietnamese() {
             assert_eq!(status, StatusCode::TEMPORARY_REDIRECT, "{uri}");
             assert_eq!(h[header::LOCATION], to, "{uri}");
         }
-        let mut req = post_password(VAULT_PASSWORD, "");
-        *req.uri_mut() = format!("{base}/don-thuoc/mat-khau").parse().unwrap();
+        let mut req = post_pin(PIN, None);
+        *req.uri_mut() = format!("{base}/don-thuoc/mo-khoa").parse().unwrap();
         let (status, h, _) = send(&f.app, req).await;
         assert_eq!(status, StatusCode::TEMPORARY_REDIRECT);
-        assert_eq!(h[header::LOCATION], "/don-thuoc/mat-khau");
+        assert_eq!(h[header::LOCATION], "/don-thuoc/mo-khoa");
         assert!(h.get(header::SET_COOKIE).is_none());
         for uri in all_pages() {
             let (_, _, body) = get_inside(&f, &uri).await;
@@ -1006,20 +978,20 @@ async fn four_medicines_are_open() {
             let uri = format!("{base}/thuoc/{slug}");
             let (status, h, body) = get(&f.app, &uri).await;
             assert_eq!(status, StatusCode::OK, "{uri}");
-            assert!(!body.contains("name=\"mat_khau\""), "{uri}");
+            assert!(!body.contains("class=\"vault-card\""), "{uri}");
             assert!(h.get("x-robots-tag").is_none(), "{uri}");
         }
     }
     let (_, _, body) = get(&f.app, "/tim-kiem?q=paracetamol").await;
     assert!(body.contains("/thuoc/paracetamol\""));
     let (_, _, body) = get(&f.app, "/thuoc").await;
-    assert!(body.contains("/thuoc/oresol\"") && body.contains("name=\"mat_khau\""));
+    assert!(body.contains("/thuoc/oresol\"") && body.contains("class=\"vault-card\""));
 }
 
-/// No way to another medicine without the password: pages, search, suggestions,
-/// in every language.
+/// No way to another medicine without its switch: pages, search, suggestions,
+/// in every language. The switch of the vault is not enough.
 #[tokio::test]
-async fn medicines_need_the_password() {
+async fn medicines_need_the_switch() {
     let f = fixture("gate", false);
     let state = crate::state(Config::local()).unwrap();
     for lib in &state.libs {
@@ -1027,13 +999,23 @@ async fn medicines_need_the_password() {
         let mut uris = vec![format!("{base}/thuoc"), format!("{base}/thuoc/khong-co")];
         uris.extend(locked(lib).map(|m| format!("{base}/thuoc/{}", m.slug)));
         for uri in uris {
-            let (status, h, body) = get(&f.app, &uri).await;
-            assert_eq!(status, StatusCode::OK, "{uri}");
-            assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE, "{uri}");
-            assert_eq!(h["x-robots-tag"], "noindex, nofollow", "{uri}");
-            assert!(body.contains("name=\"mat_khau\""), "{uri}");
-            for m in locked(lib) {
-                assert!(!body.contains(&m.summary), "{uri} shows {}", m.slug);
+            for (who, want) in [
+                (None, StatusCode::OK),
+                (Some("binh health-don"), StatusCode::FORBIDDEN),
+                (Some("down"), StatusCode::SERVICE_UNAVAILABLE),
+            ] {
+                let req = Request::get(&uri).body(Body::empty()).unwrap();
+                let req = match who {
+                    Some(who) => as_person(req, who),
+                    None => req,
+                };
+                let (status, h, body) = send(&f.app, req).await;
+                assert_eq!(status, want, "{uri}");
+                assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE, "{uri}");
+                assert_eq!(h["x-robots-tag"], "noindex, nofollow", "{uri}");
+                for m in locked(lib) {
+                    assert!(!body.contains(&m.summary), "{uri} shows {}", m.slug);
+                }
             }
         }
         for m in locked(lib) {
@@ -1046,12 +1028,18 @@ async fn medicines_need_the_password() {
                     let Ok(uri) = uri.parse::<axum::http::Uri>() else {
                         continue;
                     };
-                    let (_, _, body) = get(&f.app, &uri.to_string()).await;
-                    for m in locked(lib) {
-                        let link = format!("/thuoc/{}\"", m.slug);
-                        assert!(!body.contains(&link), "{uri} leads to {}", m.slug);
+                    for who in ["", "binh health-don", "down"] {
+                        let mut req = Request::get(&uri).body(Body::empty()).unwrap();
+                        if !who.is_empty() {
+                            req = as_person(req, who);
+                        }
+                        let (_, _, body) = send(&f.app, req).await;
+                        for m in locked(lib) {
+                            let link = format!("/thuoc/{}\"", m.slug);
+                            assert!(!body.contains(&link), "{uri} leads to {}", m.slug);
+                        }
+                        assert!(!body.contains(&m.summary), "{uri}");
                     }
-                    assert!(!body.contains(&m.summary), "{uri}");
                 }
             }
         }
@@ -1059,87 +1047,57 @@ async fn medicines_need_the_password() {
     let (_, h, body) = get(&f.app, "/tim-kiem?q=omeprazol").await;
     assert!(body.contains("Có kết quả trong mục thuốc"));
     assert!(body.contains("/thuoc?ve=/tim-kiem%3Fq%3Domeprazol"));
-    assert_eq!(h[header::CACHE_CONTROL], "private, no-cache");
+    assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
     let (_, _, body) = get(&f.app, "/api/goi-y?q=omeprazol").await;
-    assert!(body.contains("cần mật khẩu"), "{body}");
-    let (_, _, body) = get(&f.app, "/thuoc?ve=/tim-kiem%3Fq%3Dvitamin%2520c").await;
-    assert!(body.contains("value=\"/tim-kiem?q=vitamin%20c\""), "{body}");
+    assert!(body.contains("mở mục thuốc để xem"), "{body}");
     let (_, _, body) = get_inside(&f, "/tim-kiem?q=omeprazol").await;
     assert!(body.contains("/thuoc/omeprazol\""));
-}
-
-#[tokio::test]
-async fn the_password_opens_the_medicines() {
-    let f = fixture("gateopen", false);
-    let (status, h, _) = send(&f.app, post_password(PASSWORD, "/thuoc/omeprazol")).await;
-    assert_eq!(status, StatusCode::SEE_OTHER);
-    assert_eq!(h[header::LOCATION], "/thuoc/omeprazol");
-    let set = h[header::SET_COOKIE].to_str().unwrap();
-    assert!(set.contains("HttpOnly") && set.contains("SameSite=Lax"));
-    assert!(!set.contains(PASSWORD));
-    assert_eq!(set.split(';').next().unwrap(), f.inside);
-    let (_, _, body) = get_inside(&f, "/thuoc").await;
-    assert!(body.contains("/thuoc/omeprazol\"") && !body.contains("name=\"mat_khau\""));
-    // Never to another site.
-    for back in ["https://evil.example", "//evil.example", ""] {
-        let (_, h, _) = send(&f.app, post_password(PASSWORD, back)).await;
-        assert_eq!(h[header::LOCATION], "/thuoc", "{back}");
-    }
-    // A made-up cookie opens nothing.
-    for made_up in ["qh_thuoc=", "qh_thuoc=1", "qh_thuoc=mat khau thu"] {
-        let req = Request::get("/thuoc")
-            .header(header::COOKIE, made_up)
-            .body(Body::empty())
-            .unwrap();
-        let (_, _, body) = send(&f.app, req).await;
-        assert!(body.contains("name=\"mat_khau\""), "{made_up}");
-    }
-    let mut req = post_password(PASSWORD, "/thuoc");
-    req.headers_mut()
-        .insert("sec-fetch-site", "cross-site".parse().unwrap());
-    let (status, h, _) = send(&f.app, req).await;
-    assert_eq!(status, StatusCode::FORBIDDEN);
-    assert!(h.get(header::SET_COOKIE).is_none());
-}
-
-#[tokio::test]
-async fn guessing_the_password_is_slowed_down() {
-    let f = fixture("gateguess", false);
-    for _ in 0..5 {
-        let (status, _, body) = send(&f.app, post_password("000000", "/thuoc")).await;
-        assert_eq!(status, StatusCode::UNAUTHORIZED);
-        assert!(body.contains("Sai mật khẩu"));
-    }
-    let (status, h, body) = send(&f.app, post_password(PASSWORD, "/thuoc")).await;
-    assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
-    assert!(h.get(header::SET_COOKIE).is_none());
-    assert!(body.contains("Thử lại sau 15 phút"), "{body}");
-    // Who is inside stays inside.
     let (_, _, body) = get_inside(&f, "/thuoc").await;
     assert!(body.contains("/thuoc/omeprazol\""));
 }
 
-/// A server without a password keeps the medicines closed.
+/// Once inside, a visitor gets back to the search, never to another site.
 #[tokio::test]
-async fn no_password_means_closed() {
-    for password in [None, Some(String::new()), Some("  ".into())] {
-        let mut cfg = Config::local();
-        cfg.medicine_password = password;
-        let state = crate::state(cfg).unwrap();
-        let inside = state.gate.inside();
-        let app = crate::app::router(state);
-        let req = Request::get("/thuoc/omeprazol")
-            .header(header::COOKIE, inside)
-            .body(Body::empty())
-            .unwrap();
-        let (_, _, body) = send(&app, req).await;
-        assert!(body.contains("Mục này đang khoá.") && !body.contains("name=\"mat_khau\""));
-        for guess in ["", "++"] {
-            let (status, h, _) = send(&app, post_password(guess, "/thuoc")).await;
-            assert_eq!(status, StatusCode::UNAUTHORIZED);
-            assert!(h.get(header::SET_COOKIE).is_none());
-        }
+async fn the_medicines_lead_back() {
+    let f = fixture("back", false);
+    let (status, h, _) = get_inside(&f, "/thuoc?ve=/tim-kiem%3Fq%3Dvitamin%2520c").await;
+    assert_eq!(status, StatusCode::SEE_OTHER);
+    assert_eq!(h[header::LOCATION], "/tim-kiem?q=vitamin%20c");
+    for back in ["https://evil.example", "//evil.example", "/%5Cevil.example"] {
+        let (status, h, _) = get_inside(&f, &format!("/thuoc?ve={back}")).await;
+        assert_eq!(status, StatusCode::OK, "{back}");
+        assert!(h.get(header::LOCATION).is_none());
     }
+}
+
+/// Without sign-in on the server both parts are closed; with it, a guest is
+/// asked to sign in even when guests see no other button for it.
+#[tokio::test]
+async fn a_closed_door_says_what_to_do() {
+    let f = fixture("noqid", true);
+    for uri in ["/thuoc/omeprazol", "/don-thuoc"] {
+        let (_, _, body) = get(&f.app, uri).await;
+        assert!(body.contains("Mục này đang khoá.") && !body.contains("/auth/login"));
+    }
+    let (app, dir) = with_account("door", "0");
+    for (uri, next) in [
+        ("/thuoc", "%2Fthuoc"),
+        ("/thuoc/omeprazol", "%2Fthuoc%2Fomeprazol"),
+        ("/thuoc?ve=/tim-kiem%3Fq%3Da", "%2Ftim-kiem%3Fq%3Da"),
+        ("/thuoc?ve=//evil.example", "%2Fthuoc"),
+        ("/don-thuoc", "%2Fdon-thuoc"),
+    ] {
+        let (status, _, body) = get(&app, uri).await;
+        assert_eq!(status, StatusCode::OK, "{uri}");
+        assert!(
+            body.contains(&format!("class=\"btn\" href=\"/auth/login?next={next}\"")),
+            "{uri}"
+        );
+    }
+    let req = Request::get("/don-thuoc").body(Body::empty()).unwrap();
+    let (_, _, body) = send(&app, as_person(req, "binh health-thuoc")).await;
+    assert!(body.contains("binh@example.com") && body.contains("/auth/logout"));
+    std::fs::remove_dir_all(dir).unwrap();
 }
 
 #[tokio::test]
@@ -1155,8 +1113,8 @@ async fn https_sites_ask_for_https_only() {
     assert_eq!(h["strict-transport-security"], "max-age=31536000");
 }
 
-/// The vault asks for a password first; the PIN form and the PIN
-/// itself are out of reach until then, in every language.
+/// The vault asks who is there first; the PIN form and the PIN itself are out
+/// of reach until then, in every language.
 #[tokio::test]
 async fn the_vault_has_a_door_before_the_pin() {
     let f = fixture("door", true);
@@ -1165,42 +1123,50 @@ async fn the_vault_has_a_door_before_the_pin() {
         assert_eq!(status, StatusCode::OK);
         assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
         assert_eq!(h["x-robots-tag"], "noindex, nofollow");
-        assert!(body.contains("name=\"mat_khau\"") && !body.contains("name=\"pin\""));
-        assert!(body.contains(&format!("action=\"{base}/don-thuoc/mat-khau\"")));
+        assert!(!body.contains("name=\"pin\""));
     }
     // Not even the right PIN, and no guess is counted for the family.
     for pin in [PIN, "000000"] {
-        let (status, h, body) = send(&f.app, post_pin(pin, None)).await;
-        assert_eq!(status, StatusCode::UNAUTHORIZED);
-        assert!(h.get(header::SET_COOKIE).is_none() && !body.contains("Thành viên A"));
+        for (who, want) in [
+            ("", StatusCode::UNAUTHORIZED),
+            ("binh health-thuoc", StatusCode::FORBIDDEN),
+            ("down", StatusCode::SERVICE_UNAVAILABLE),
+        ] {
+            let mut req = post_pin(pin, None);
+            if !who.is_empty() {
+                req = as_person(req, who);
+            }
+            let (status, h, body) = send(&f.app, req).await;
+            assert_eq!(status, want);
+            assert!(h.get(header::SET_COOKIE).is_none() && !body.contains("Thành viên A"));
+        }
     }
     assert!(!f.dir.join("guard.json").exists());
-
-    let post = |word: &str| {
-        let mut req = post_password(word, "");
-        *req.uri_mut() = "/don-thuoc/mat-khau".parse().unwrap();
-        req
-    };
-    // The medicine password opens the medicines only, and the other way round.
-    let (status, _, _) = send(&f.app, post(PASSWORD)).await;
-    assert_eq!(status, StatusCode::UNAUTHORIZED);
-    let (status, _, _) = send(&f.app, post_password(VAULT_PASSWORD, "/thuoc")).await;
-    assert_eq!(status, StatusCode::UNAUTHORIZED);
-    let (status, h, _) = send(&f.app, post(VAULT_PASSWORD)).await;
-    assert_eq!(status, StatusCode::SEE_OTHER);
-    assert_eq!(h[header::LOCATION], "/don-thuoc");
-    let set = h[header::SET_COOKIE].to_str().unwrap();
-    assert_eq!(set.split(';').next().unwrap(), f.door);
     let (_, _, body) = get_inside(&f, "/don-thuoc").await;
     assert!(body.contains("name=\"pin\""));
 }
 
-/// Without that password on the server nobody reaches the PIN.
+/// The cookie of an open vault is worth nothing without the switch, and
+/// nothing for another account.
 #[tokio::test]
-async fn no_password_keeps_the_vault_closed() {
-    let app = crate::app::router(crate::state(Config::local()).unwrap());
-    let (_, _, body) = get(&app, "/don-thuoc").await;
-    assert!(body.contains("Mục này đang khoá.") && !body.contains("name=\"pin\""));
+async fn an_open_vault_belongs_to_one_account() {
+    let f = fixture("owner", true);
+    let (_, h, _) = send_in(&f, post_pin(PIN, None)).await;
+    let set = h[header::SET_COOKIE].to_str().unwrap().to_owned();
+    let cookie = set.split(';').next().unwrap();
+    let show = |who: &str| {
+        let req = Request::get("/don-thuoc")
+            .header(header::COOKIE, cookie)
+            .body(Body::empty())
+            .unwrap();
+        as_person(req, who)
+    };
+    for who in ["an", "an health-thuoc", "down", "binh health-don"] {
+        let (_, _, body) = send(&f.app, show(who)).await;
+        assert!(!body.contains("Thành viên A"), "{who}");
+    }
+    let (_, _, body) = send(&f.app, show("an health-don")).await;
+    assert!(body.contains("Thành viên A"));
 }
 
 /// The open vault tells the script when to hide it; without script it reloads.
@@ -1281,7 +1247,7 @@ async fn pages_have_a_rail_with_their_parts_and_neighbours() {
     assert!(body.contains("Trong trang này") && body.contains("<li data-sex=\"nu\"><a href=\"#p"));
 }
 
-/// The rail of an open medicine must not name the ones behind the password.
+/// The rail of an open medicine must not name the ones behind the door.
 #[tokio::test]
 async fn the_rail_keeps_locked_medicines_out() {
     let f = fixture("rail-lock", false);
@@ -1298,5 +1264,111 @@ async fn the_rail_keeps_locked_medicines_out() {
                 m.slug
             );
         }
+    }
+}
+
+/// The site with sign-in set up, and a sign-in service that never answers.
+/// Signing in for real is tried with a stand-in outside this repository
+/// (docs/brief/06-ACCOUNT.md).
+fn with_account(name: &str, guests: &str) -> (Router, std::path::PathBuf) {
+    let dir = std::env::temp_dir().join(format!("qhealth-with-{name}-{}", std::process::id()));
+    let mut cfg = Config::local();
+    cfg.public_origin = "https://health.example".into();
+    cfg.secure_cookies = true;
+    cfg.account = crate::account::Settings::from_lookup(&cfg.public_origin, |k| {
+        Some(match k {
+            "QID_ISSUER" => "http://localhost:1/".into(),
+            "QID_CLIENT_ID" | "QID_CLIENT_SECRET" => "x".into(),
+            "QID_REDIRECT_URL" => "https://health.example/auth/callback".into(),
+            "QHEALTH_ACCOUNT_DIR" => dir.to_str()?.to_owned(),
+            "QHEALTH_GUEST_LOGIN" => guests.to_owned(),
+            _ => return None,
+        })
+    })
+    .unwrap();
+    (crate::app::router(crate::state(cfg).unwrap()), dir)
+}
+
+#[tokio::test]
+async fn without_sign_in_the_site_has_no_trace_of_it() {
+    let f = fixture("noaccount", false);
+    for uri in ["/", "/nau-an", "/nau-an/bo-luc-lac", "/mon-an", "/muc"] {
+        let (_, _, body) = get(&f.app, uri).await;
+        for trace in ["data-heart=", "/auth/", "mon-cua-toi", "data-guests"] {
+            assert!(!body.contains(trace), "{uri}: {trace}");
+        }
+    }
+    for uri in [
+        "/mon-cua-toi",
+        "/api/mon-yeu-thich",
+        "/api/me",
+        "/auth/login",
+    ] {
+        assert_eq!(get(&f.app, uri).await.0, StatusCode::NOT_FOUND, "{uri}");
+    }
+}
+
+#[tokio::test]
+async fn guests_read_everything_and_keep_nothing() {
+    let (app, dir) = with_account("guests", "0");
+    let heart = r#"data-heart="nau-an/bo-luc-lac""#;
+    let (status, h, body) = get(&app, "/nau-an/bo-luc-lac").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains(heart) && !body.contains("data-guests"));
+    // A shared cache may keep the page, so a cookie must not change it.
+    assert_eq!(h[header::CACHE_CONTROL], crate::pages::PAGE_CACHE);
+    let req = Request::get("/nau-an/bo-luc-lac")
+        .header(header::COOKIE, "__Host-qid_session=x; qid_sso=1")
+        .body(Body::empty())
+        .unwrap();
+    assert_eq!(send(&app, req).await.2, body);
+    // Health topics have no heart.
+    for uri in [
+        "/thuoc/paracetamol",
+        "/benh",
+        "/thuc-pham-chuc-nang",
+        "/huong-dan/khan-cap",
+    ] {
+        let (status, _, body) = get(&app, uri).await;
+        assert_eq!(status, StatusCode::OK, "{uri}");
+        assert!(!body.contains("data-heart="), "{uri}");
+    }
+    let (status, h, body) = get(&app, "/mon-cua-toi").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains("/auth/login?next=/mon-cua-toi"));
+    assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+    let key = "/api/mon-yeu-thich/nau-an/bo-luc-lac";
+    for (method, uri, origin, want) in [
+        ("GET", "/api/mon-yeu-thich", "", StatusCode::UNAUTHORIZED),
+        ("GET", "/mon-cua-toi/tai-ve", "", StatusCode::UNAUTHORIZED),
+        (
+            "PUT",
+            key,
+            "https://health.example",
+            StatusCode::UNAUTHORIZED,
+        ),
+        ("PUT", key, "https://law.example", StatusCode::FORBIDDEN),
+        ("DELETE", key, "", StatusCode::FORBIDDEN),
+        (
+            "POST",
+            "/mon-cua-toi/xoa-het",
+            "null",
+            StatusCode::FORBIDDEN,
+        ),
+    ] {
+        let mut req = Request::builder().method(method).uri(uri);
+        if !origin.is_empty() {
+            req = req.header(header::ORIGIN, origin);
+        }
+        let (status, h, _) = send(&app, req.body(Body::empty()).unwrap()).await;
+        assert_eq!(status, want, "{method} {uri} {origin}");
+        assert_eq!(h[header::CACHE_CONTROL], "no-store", "{uri}");
+    }
+    let (_, _, body) = get(&with_account("guests-on", "1").0, "/nau-an").await;
+    assert!(body.contains(" data-guests>"));
+    assert_eq!(std::fs::read_dir(dir.join("saved")).unwrap().count(), 0);
+    for d in ["guests", "guests-on"] {
+        let d = std::env::temp_dir().join(format!("qhealth-with-{d}-{}", std::process::id()));
+        std::fs::remove_dir_all(d).unwrap();
     }
 }

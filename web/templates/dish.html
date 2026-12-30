@@ -7,6 +7,7 @@
   <p class="eyebrow">{{ page.t(group) }}{% if !d.name_en.is_empty() %} · <span lang="{{ page.other() }}">{{ d.name_en }}</span>{% endif %}</p>
   <h1>{{ page.f("{0}: bao nhiêu calo?", d.name) }}</h1>
   <p class="lead">{{ d.summary }}</p>
+  {% let heart = page.dish("mon-an", d.slug.as_str()) %}{% let heart_name = d.name.as_str() %}{% let heart_text = true %}{% include "partials/heart.html" %}
 </header>
 <section class="block dish-facts" aria-labelledby="df-h">
   <h2 id="df-h">{{ d.serving }}: {{ page.f("khoảng {0} kcal", facts.kcal) }}</h2>

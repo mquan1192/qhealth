@@ -49,6 +49,10 @@ jobs:
           rustup target add "$TARGET"
           cargo --version
 
+      # `ring` (TLS to the sign-in service) has C and assembly parts.
+      - name: C compiler for musl
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq musl-tools
+
       - name: Version and tag checks
         id: version
         run: |
@@ -80,6 +84,7 @@ jobs:
           SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
           RUSTFLAGS="--remap-path-prefix=$GITHUB_WORKSPACE=/build --remap-path-prefix=$HOME/.cargo=/cargo"
           export SOURCE_DATE_EPOCH RUSTFLAGS
+          export CC_x86_64_unknown_linux_musl=musl-gcc
           cargo build --release --locked --target "$TARGET" -p qhealth
           echo "SOURCE_DATE_EPOCH=$SOURCE_DATE_EPOCH" >>"$GITHUB_ENV"
           echo "BIN=$GITHUB_WORKSPACE/target/$TARGET/release/qhealth" >>"$GITHUB_ENV"

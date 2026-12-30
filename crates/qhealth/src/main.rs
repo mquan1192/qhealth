@@ -15,6 +15,7 @@
 
 #![forbid(unsafe_code)]
 
+mod account;
 mod app;
 mod assets;
 mod bmi;
@@ -26,6 +27,7 @@ mod poster;
 mod rail;
 mod recipe_list;
 mod recipes;
+mod saved;
 mod sun;
 mod vault_web;
 
@@ -95,16 +97,16 @@ pub fn state(cfg: Config) -> Result<app::Shared, String> {
         ),
         None => None,
     };
-    let secure = cfg.secure_cookies;
-    let gate = gate::Gate::new(&gate::MEDICINES, cfg.medicine_password.clone(), secure)?;
-    let vault_gate = gate::Gate::new(&gate::VAULT, cfg.vault_password.clone(), secure)?;
+    let account = match &cfg.account {
+        Some(a) => Some(account::Account::new(a).map_err(|e| format!("account: {e}"))?),
+        None => None,
+    };
     Ok(Arc::new(AppState {
         libs,
         cfg,
         assets: assets::Assets::load()?,
         vault,
-        gate,
-        vault_gate,
+        account,
         pictures: recipes::Pictures::default(),
     }))
 }
@@ -118,14 +120,12 @@ fn serve(args: &[String]) -> Result<(), String> {
         }
         _ => return Err("usage: qhealth serve [--config FILE]".into()),
     };
-    cfg.medicine_password = std::env::var(gate::MEDICINES.env).ok();
-    cfg.vault_password = std::env::var(gate::VAULT.env).ok();
+    cfg.account = account::Settings::from_lookup(&cfg.public_origin, |k| std::env::var(k).ok())
+        .map_err(|e| format!("account: {e}"))?;
     let listen = cfg.listen;
     let state = state(cfg)?;
-    for g in [&state.gate, &state.vault_gate] {
-        if !g.configured() {
-            eprintln!("qhealth: {} is not set, that part stays closed", g.door.env);
-        }
+    if state.account.is_none() {
+        eprintln!("qhealth: sign-in (QID_…) is not set, medicines and prescriptions stay closed");
     }
     let rt = tokio::runtime::Builder::new_multi_thread()
         .enable_all()
@@ -139,16 +139,28 @@ fn serve(args: &[String]) -> Result<(), String> {
             "qhealth {} listening on http://{listen}",
             env!("CARGO_PKG_VERSION")
         );
-        axum::serve(
-            listener,
-            app::router(state).into_make_service_with_connect_info::<std::net::SocketAddr>(),
-        )
-        .with_graceful_shutdown(async {
-            let _ = tokio::signal::ctrl_c().await;
-        })
-        .await
-        .map_err(|e| e.to_string())
+        if let Some(a) = &state.account {
+            tokio::spawn(back_up(a.store.clone()));
+        }
+        axum::serve(listener, app::router(state).into_make_service())
+            .with_graceful_shutdown(async {
+                let _ = tokio::signal::ctrl_c().await;
+            })
+            .await
+            .map_err(|e| e.to_string())
     })
+}
+
+/// Looks every hour whether tonight's copy of the kept dishes is there.
+async fn back_up(store: Arc<saved::Store>) {
+    loop {
+        let store = store.clone();
+        let done = tokio::task::spawn_blocking(move || store.back_up(sun::now())).await;
+        if let Err(e) = done.map_err(std::io::Error::other).and_then(|r| r) {
+            eprintln!("account: nightly copy: {e}");
+        }
+        tokio::time::sleep(std::time::Duration::from_secs(3600)).await;
+    }
 }
 
 #[cfg(test)]

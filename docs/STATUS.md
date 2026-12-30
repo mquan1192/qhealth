@@ -1,6 +1,6 @@
 # qhealth status
-Updated: 2026-12-29 by Opus 5.6
-Phase: v0.1.11 runs at the owner's home since 2026-12-26. Next: 0.1.12 (new favicon, host name).
+Updated: 2026-12-30 by Opus 5.6
+Phase: v0.1.12 runs at the owner's home since 2026-12-29. Next: 0.1.13 (sign-in, kept dishes, medicines and prescriptions by personal permission).
 
 ## Owner decisions
 - 2026-12-20 (answered): host `health.qhome.cloud` (changed by the owner on 2026-12-22 to `qhealth.qhome.cloud`; site id, user, paths and port stay; back to `health.qhome.cloud` on 2026-12-27, the old name redirects); Cloudflare Access in front of `/don-thuoc` (operator side; owner wrote "/suc-khoe", read as the vault); keep Dr Trần Văn Phúc's channel labelled "ý kiến cá nhân"; Vietnamese only.
@@ -11,6 +11,7 @@ Phase: v0.1.11 runs at the owner's home since 2026-12-26. Next: 0.1.12 (new favi
 - 2026-12-23: approved round 1 of the audit of v0.1.1 (T-026) before the first installation; `/don-thuoc` asks for a password first, the same way as QStock.
 - 2026-12-24: merge the theme and layout PRs (#12, #13) and queue the result for installation.
 - 2026-12-25: the site is in Vietnamese only for now; English and Japanese are hidden and need no work.
+- 2026-12-28: approved the plan for one QHome account: favourite dishes by account, a switch for each person instead of the two passwords, PIN stays (06-ACCOUNT).
 
 ## Tasks
 | ID | Task | Tier | Model used | Files | State |
@@ -57,10 +58,14 @@ Phase: v0.1.11 runs at the owner's home since 2026-12-26. Next: 0.1.12 (new favi
 | T-041 | 363 cakes, sweet soups and drinks of the channel; 41 foods; 8 drawings; 96 dishes with a safety warning; filter by kind of cake; no sideways scroll on phones when a far chip is picked | T2 | Sonnet 5.6 (dish texts, fixed format), Opus 5.6 (safety, foods, code, review) | content/recipes, content/foods, recipe_list.rs, app.css, web/art, web/recipes | in PR 29; VERIFIED: fmt, clippy, workspace tests, `qhealth check`; all 667 pages, photos and pictures answer 200; every new finished-dish photo and 216 of the 3,478 step photos compared with their text; 5 dishes in Chromium at 390 and 1920 px. Not checked: Safari, Firefox, real phones |
 | T-042 | Favicon tile in the QHome palette blue (`#2A62C6`, `#052F7E`, `#021435`); drawing unchanged; ships in 0.1.12 | T3 | Opus 5.6 | tools/logo/make_logo.py, web/static/favicon.svg | VERIFIED: tests, clippy, check, file identical to logo/health/ in qhome-network, viewed at 16 and 32 px |
 | T-043 | Host name `health.qhome.cloud` in the sample configuration, install guide and tests; version 0.1.12 | T3 | Opus 5.6 | config/example/, deploy/README.md, crates/qhealth/src/, Cargo.toml | VERIFIED: fmt, clippy, tests, check, release build run locally |
+| T-044 | Sign-in with the QHome account (06-ACCOUNT): kept dishes ("Món của tôi"); medicines and prescriptions by personal permission instead of the two passwords, PIN unchanged; install guide without the dropped Cloudflare Access; version 0.1.13 | T2 | Opus 5.6 | account.rs, saved.rs, gate.rs, vault_web.rs, vendor/qid-client, app.js, app.css, web/templates/, release.yml, deploy/README.md | in PR; VERIFIED: fmt, clippy, 129 tests, check, cargo deny, static musl build, 122 MB at most with a vault unlock; in Chromium with a stand-in sign-in service: guests, one switch, both switches, a switch turned off while the vault is open, another account in the same browser, a vault sealed by the older build, kept dishes on two devices, the service down; 320, 390, 1280x560 and 1440 px, light and dark. UNKNOWN: the real sign-in service, Safari, Firefox, real phones |
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2026-12-30 | An open vault is bound to the account that opened it | After signing out, the next person in the same browser must not see the prescriptions without the PIN | `sub` of `Session` in vault_web.rs |
+| 2026-12-30 | Sign-in brings about 180 more crates in the lock file, `ring` among them, which needs a C compiler for the musl release | The shared QHome library is used instead of a sign-in of our own | Remove `vendor/qid-client`, account.rs, saved.rs |
+| 2026-12-30 | Settings of the account are in the environment, not in `health.toml` | An older release refuses unknown keys, so a roll back would not start | `Settings::from_lookup` in account.rs |
 | 2026-12-26 | Layout for short windows lives only in the block `(min-width: 1000px) and (max-height: 699px) and (hover: hover) and (pointer: fine)`; text is never made smaller there | Owner request: readers with weak eyes zoom to 150 %, other screens must not change | Delete the block at the end of app.css |
 | 2026-12-25 | In the site search "sốt" next to food is indexed as "xốt" (sauce) | With "sườn sốt dầu hào" added, "thuoc ha sot cho tre em" no longer found paracetamol; a test keeps it | `build_index` in lib.rs and `PHRASES` in search.rs |
 | 2026-12-25 | Recipes whose video leaves beef pink, or brushes used marinade on chicken, carry a warning | WHO: cook to 70 °C, keep raw and cooked food apart. The source does not name marinades; the page says that this step is our reading | `warning` in the recipe |

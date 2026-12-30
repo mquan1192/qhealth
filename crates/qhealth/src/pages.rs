@@ -4,13 +4,13 @@
 use askama::Template;
 use axum::extract::{Path, Query};
 use axum::http::StatusCode;
-use axum::http::header::CACHE_CONTROL;
+use axum::http::header::{CACHE_CONTROL, LOCATION};
 use axum::response::{IntoResponse, Response};
 use qhealth_content::law::Law;
 use qhealth_content::*;
 use serde::Deserialize;
 
-use crate::app::{Site, html};
+use crate::app::{Site, html, is_local_path};
 use crate::gate;
 use crate::rail::{Near, with_toc};
 use crate::sun::Sun;
@@ -40,6 +40,10 @@ pub struct Chrome<'a> {
     pub js: &'a str,
     pub icon: &'a str,
     pub noindex: bool,
+    /// Sign-in is set up: the page loads its script and has the hearts.
+    pub account: bool,
+    /// Guests see "Đăng nhập" and the hearts too.
+    pub guests: bool,
     pub q: String,
     /// Pages of the same group, for the rail.
     pub near: Vec<Near>,
@@ -175,6 +179,11 @@ impl Chrome<'_> {
         }
     }
 
+    /// The key of a dish for its heart (account.rs).
+    pub fn dish(&self, kind: &str, slug: &str) -> String {
+        format!("{kind}/{slug}")
+    }
+
     /// The decimal separator.
     pub fn point(&self) -> &'static str {
         if self.translated() { "." } else { "," }
@@ -264,6 +273,8 @@ pub fn chrome<'a>(
         js: s.assets.url("js/app.js"),
         icon: s.assets.url("static/favicon.svg"),
         noindex: false,
+        account: s.account.is_some(),
+        guests: s.account.as_ref().is_some_and(|a| a.guests),
         q: String::new(),
         near: Vec::new(),
     }
@@ -663,7 +674,7 @@ pub struct FactsView {
 }
 
 impl FactsView {
-    fn of(s: &Site, d: &Dish) -> Self {
+    pub fn of(s: &Site, d: &Dish) -> Self {
         let f = s.lib().dish_facts(d);
         let n = |v: f64| s.lang.num(v);
         Self {
@@ -899,14 +910,18 @@ struct MedicinesPage<'a> {
 
 #[derive(Deserialize)]
 pub struct MedicinesQuery {
-    /// Where to go after the password, e.g. back to a search.
+    /// Where to go once inside, e.g. back to a search.
     #[serde(default)]
     ve: String,
 }
 
 pub async fn medicines(s: Site, Query(q): Query<MedicinesQuery>) -> Response {
-    if !s.gate.open(&s.headers) {
-        return gate::ask(&s, &s.gate, StatusCode::OK, "", &q.ve);
+    if let Err(shut) = gate::pass(&s, &gate::MEDICINES).await {
+        return gate::ask(&s, &gate::MEDICINES, shut, StatusCode::OK, &q.ve);
+    }
+    if is_local_path(&q.ve) {
+        let to = [(LOCATION, q.ve.as_str()), (CACHE_CONTROL, gate::CACHE)];
+        return (StatusCode::SEE_OTHER, to).into_response();
     }
     let mut groups: Vec<(String, Vec<&Medicine>)> = Vec::new();
     for m in &s.lib().medicines {
@@ -939,9 +954,9 @@ struct MedicinePage<'a> {
 
 pub async fn medicine(s: Site, Path(slug): Path<String>) -> Response {
     let free = gate::OPEN_MEDICINES.contains(&slug.as_str());
-    if !free && !s.gate.open(&s.headers) {
+    if !free && let Err(shut) = gate::pass(&s, &gate::MEDICINES).await {
         let back = format!("{}/thuoc/{slug}", s.lang.base());
-        return gate::ask(&s, &s.gate, StatusCode::OK, "", &back);
+        return gate::ask(&s, &gate::MEDICINES, shut, StatusCode::OK, &back);
     }
     let Some(m) = s.lib().medicine(&slug) else {
         return missing(&s);
@@ -1408,7 +1423,7 @@ pub struct SearchQuery {
 struct SearchPage<'a> {
     page: Chrome<'a>,
     hits: Vec<&'a Entry>,
-    /// Medicines match, but this visitor has not given the password.
+    /// Medicines match, but this visitor may not see them.
     locked: bool,
     /// The search kept only the best recipes: offer the recipe list.
     more_recipes: bool,
@@ -1434,7 +1449,7 @@ pub const TOPICS: [&str; 10] = [
 pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let query: String = q.q.chars().take(100).collect();
     let mut hits = s.lib().search(&query, 50);
-    let locked = hide_medicines(&s, &mut hits);
+    let locked = hide_medicines(&s, &mut hits).await;
     let recipes = hits.iter().filter(|e| e.url.contains("/nau-an/")).count();
     let mut page = chrome(
         &s,
@@ -1461,26 +1476,25 @@ pub async fn search(s: Site, Query(q): Query<SearchQuery>) -> Response {
             topics: &TOPICS,
         }
         .render(),
-        "private, no-cache",
+        gate::CACHE,
     )
 }
 
-/// Whether a search result is a medicine page that needs the password.
+/// Whether a search result is a medicine page behind the door.
 fn is_medicine(e: &Entry) -> bool {
     e.url
         .split_once("/thuoc/")
         .is_some_and(|(_, slug)| !gate::OPEN_MEDICINES.contains(&slug))
 }
 
-/// Takes the medicines out of search results for a visitor without the
-/// password; true when there were any.
-fn hide_medicines(s: &Site, hits: &mut Vec<&Entry>) -> bool {
-    if s.gate.open(&s.headers) {
+/// Takes the medicines out of search results for a visitor who may not see
+/// them; true when there were any. Asks who is there only when it matters.
+async fn hide_medicines(s: &Site, hits: &mut Vec<&Entry>) -> bool {
+    if !hits.iter().any(|e| is_medicine(e)) || gate::pass(s, &gate::MEDICINES).await.is_ok() {
         return false;
     }
-    let all = hits.len();
     hits.retain(|e| !is_medicine(e));
-    hits.len() < all
+    true
 }
 
 #[derive(serde::Serialize)]
@@ -1497,8 +1511,8 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     // Enough to fill the list again when medicines are hidden.
     let mut hits = s.lib().suggest(&query, 40);
     let few = hits.len().min(8);
-    let locked = hits[..few].iter().any(|e| is_medicine(e)) && !s.gate.open(&s.headers);
-    hide_medicines(&s, &mut hits);
+    let near = hits[..few].iter().any(|e| is_medicine(e));
+    let locked = hide_medicines(&s, &mut hits).await && near;
     let door = format!("{}/thuoc", s.lang.base());
     let urgent = emergency::find(&query, s.lang).map(|t| {
         let title = s
@@ -1525,7 +1539,7 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     if locked {
         list.push(Suggestion {
             kind: s.lib().t("Thuốc"),
-            title: s.lib().t("Tên thuốc: cần mật khẩu để xem"),
+            title: s.lib().t("Có thuốc khớp: mở mục thuốc để xem"),
             url: &door,
         });
     }

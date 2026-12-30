@@ -11,6 +11,7 @@ publish.workspace = true
 [dependencies]
 qhealth-content.workspace = true
 qhealth-vault.workspace = true
+qid-client.workspace = true
 askama.workspace = true
 axum.workspace = true
 tokio.workspace = true

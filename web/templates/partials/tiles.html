@@ -2,7 +2,8 @@
   <h2 id="sec-h" class="sr">{{ page.t("Các mục") }}</h2>
   <div class="tiles">
     <a class="tile tile-wide t-food" href="{{ page.lang.base() }}/nau-an"><span class="tile-title">{{ page.t("Công thức nấu ăn") }}</span><span class="tile-sub">{{ page.f("{0} món, từng bước có hình và calo", lib.recipes.len()) }}</span></a>
-    <a class="tile t-nutri" href="{{ page.lang.base() }}/dinh-duong"><span class="tile-title">{{ page.t("Dinh dưỡng") }}</span><span class="tile-sub">{{ page.f("{0} chất", lib.nutrients.len()) }}</span></a>
+    {% if page.account %}<a class="tile t-food tile-mine" href="{{ page.lang.base() }}/mon-cua-toi"><span class="tile-title">{{ page.t("Món của tôi") }}</span><span class="tile-sub">{{ page.t("Món bạn đã lưu") }}</span></a>
+    {% endif %}<a class="tile t-nutri" href="{{ page.lang.base() }}/dinh-duong"><span class="tile-title">{{ page.t("Dinh dưỡng") }}</span><span class="tile-sub">{{ page.f("{0} chất", lib.nutrients.len()) }}</span></a>
     <a class="tile t-food" href="{{ page.lang.base() }}/thuc-pham"><span class="tile-title">{{ page.t("Thực phẩm") }}</span><span class="tile-sub">{{ page.f("{0} loại", lib.foods.len()) }}</span></a>
     <a class="tile t-food" href="{{ page.lang.base() }}/mon-an"><span class="tile-title">{{ page.t("Món ăn") }}</span><span class="tile-sub">{{ page.f("Calo của {0} món", lib.dishes.len()) }}</span></a>
     <a class="tile t-med" href="{{ page.lang.base() }}/benh"><span class="tile-title">{{ page.t("Bệnh thường gặp") }}</span><span class="tile-sub">{{ page.t("Ăn gì, khi nào đi khám") }}</span></a>

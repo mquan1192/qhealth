@@ -7,7 +7,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.1.12"
+version = "0.1.13"
 edition = "2024"
 rust-version = "1.100"
 license = "Apache-2.0"
@@ -19,6 +19,8 @@ publish = false
 [workspace.dependencies]
 qhealth-content = { path = "crates/qhealth-content" }
 qhealth-vault = { path = "crates/qhealth-vault" }
+# Sign-in with the QHome account; a copy, see vendor/qid-client/NGUON.txt.
+qid-client = { path = "vendor/qid-client" }
 
 # Server: the same stack as qdash (axum + tokio, HTTP/1.1).
 axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "form", "query", "tokio", "matched-path", "original-uri"] }

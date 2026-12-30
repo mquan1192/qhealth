@@ -3,21 +3,26 @@
 <section class="vault">
   <div class="vault-card">
     <svg class="vault-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
-    <h1>{{ page.t(door.heading) }}</h1>
-    {% if configured %}
+    <h1>{{ page.t(door.title) }}</h1>
+    {% match shut %}
+    {% when Shut::Off %}
+    <p class="muted">{{ page.t("Mục này đang khoá.") }}</p>
+    {% when Shut::SignedOut %}
     <p class="muted">{{ page.t(door.ask) }}</p>
-    {% if !message.is_empty() %}<p class="callout error" role="alert">{{ message }}</p>{% endif %}
-    <form method="post" action="{{ page.lang.base() }}{{ door.action }}" class="pin-form word-form">
-      <label for="mk">{{ page.t("Mật khẩu") }}</label>
-      <input id="mk" name="mat_khau" type="password" autocomplete="current-password" maxlength="128" required autofocus>
-      <input type="hidden" name="ve" value="{{ back }}">
-      <button type="submit">{{ page.t("Mở khoá") }}</button>
-    </form>
-    {% else %}
-    <p class="muted">{{ page.t(door.closed) }}</p>
-    {% endif %}
+    <p><a class="btn" href="{{ login }}">{{ page.t("Đăng nhập") }}</a></p>
+    {% when Shut::Denied with (email) %}
+    <p class="callout warn">{% if email.is_empty() %}{{ page.t("Tài khoản này chưa được mở mục này.") }}{% else %}{{ page.t("Tài khoản chưa được mở mục này:") }} <strong>{{ email }}</strong>{% endif %}</p>
+    <p class="muted">{{ page.t("Nhờ người quản trị bật quyền, rồi bấm Vào lại. Hoặc đăng xuất để dùng tài khoản khác.") }}</p>
+    <div class="door-acts">
+      <a class="btn" href="{{ login }}">{{ page.t("Vào lại") }}</a>
+      <form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form>
+    </div>
+    {% when Shut::Unavailable %}
+    <p class="callout warn" role="alert">{{ page.t("Nơi đăng nhập chưa trả lời nên mục này tạm đóng. Thử lại sau ít phút.") }}</p>
+    <p><a class="btn" href="{{ back }}">{{ page.t("Thử lại") }}</a></p>
+    {% endmatch %}
     {% if !open.is_empty() %}
-    <p class="fine">{{ page.t("Xem được ngay, không cần mật khẩu:") }}</p>
+    <p class="fine">{{ page.t("Xem được ngay, không cần đăng nhập:") }}</p>
     <ul class="topics">{% for m in open %}<li><a href="{{ page.lang.base() }}/thuoc/{{ m.slug }}">{{ m.name }}</a></li>{% endfor %}</ul>
     <p class="fine">{{ page.h("Cần thông tin về thuốc ngay? Hỏi bác sĩ, dược sĩ hoặc đọc tờ hướng dẫn trong hộp thuốc. Khẩn cấp: gọi <strong>115</strong>.")|safe }}</p>
     {% endif %}

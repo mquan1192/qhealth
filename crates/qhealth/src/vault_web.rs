@@ -42,6 +42,8 @@ pub struct VaultRuntime {
 }
 
 struct Session {
+    /// The account that opened it; for another one the PIN is asked again.
+    sub: String,
     data: Arc<VaultData>,
     created: Instant,
     last: Instant,
@@ -85,12 +87,12 @@ impl VaultRuntime {
     }
 
     /// The data of an open session and the seconds until it must end.
-    fn session(&self, headers: &HeaderMap) -> Option<(Arc<VaultData>, u64)> {
+    fn session(&self, headers: &HeaderMap, sub: &str) -> Option<(Arc<VaultData>, u64)> {
         let id = cookie(headers, self.cookie_name())?;
         let mut map = self.sessions.lock().ok()?;
         let now = Instant::now();
         self.prune(&mut map, now);
-        let s = map.get_mut(id)?;
+        let s = map.get_mut(id).filter(|s| s.sub == sub)?;
         s.last = now;
         let max = Duration::from_secs(self.cfg.max_minutes * 60);
         let left = max.saturating_sub(now.duration_since(s.created));
@@ -103,7 +105,7 @@ impl VaultRuntime {
         map.retain(|_, s| now.duration_since(s.last) < idle && now.duration_since(s.created) < max);
     }
 
-    fn start(&self, data: VaultData) -> Option<String> {
+    fn start(&self, sub: String, data: VaultData) -> Option<String> {
         let mut raw = [0u8; 32];
         qhealth_vault::random(&mut raw).ok()?;
         let id: String = raw.iter().map(|b| format!("{b:02x}")).collect();
@@ -123,6 +125,7 @@ impl VaultRuntime {
         map.insert(
             id.clone(),
             Session {
+                sub,
                 data: Arc::new(data),
                 created: now,
                 last: now,
@@ -156,7 +159,7 @@ fn now_secs() -> u64 {
 }
 
 /// Accepts a form post only when the browser says it comes from this site.
-pub fn same_origin(s: &Site) -> bool {
+fn same_origin(s: &Site) -> bool {
     let header = |n: &str| s.headers.get(n).and_then(|v| v.to_str().ok());
     match header("sec-fetch-site") {
         Some("same-origin") => true,
@@ -176,7 +179,7 @@ fn wait_text(lib: &Library, secs: u64) -> String {
     lib.f(text, &[&n.to_string()])
 }
 
-pub fn locked_text(lib: &Library, secs: u64) -> String {
+fn locked_text(lib: &Library, secs: u64) -> String {
     lib.f(
         "Tạm khoá do nhập sai nhiều lần. Thử lại sau {0}.",
         &[&wait_text(lib, secs)],
@@ -247,13 +250,14 @@ fn locked_page(s: &Site, status: StatusCode, message: String, locked: bool) -> R
 }
 
 pub async fn show(s: Site) -> Response {
-    if !s.vault_gate.open(&s.headers) {
-        return gate::ask(&s, &s.vault_gate, StatusCode::OK, "", "");
-    }
+    let sub = match gate::pass(&s, &gate::VAULT).await {
+        Ok(sub) => sub,
+        Err(shut) => return gate::ask(&s, &gate::VAULT, shut, StatusCode::OK, ""),
+    };
     let Some(v) = &s.vault else {
         return locked_page(&s, StatusCode::OK, String::new(), false);
     };
-    if let Some((data, left)) = v.session(&s.headers) {
+    if let Some((data, left)) = v.session(&s.headers, &sub) {
         let members = data
             .members
             .iter()
@@ -296,9 +300,10 @@ pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
     if !same_origin(&s) {
         return forbidden(s.lib());
     }
-    if !s.vault_gate.open(&s.headers) {
-        return gate::ask(&s, &s.vault_gate, StatusCode::UNAUTHORIZED, "", "");
-    }
+    let sub = match gate::pass(&s, &gate::VAULT).await {
+        Ok(sub) => sub,
+        Err(shut) => return gate::ask(&s, &gate::VAULT, shut, StatusCode::UNAUTHORIZED, ""),
+    };
     let Some(v) = &s.vault else {
         return locked_page(&s, StatusCode::NOT_FOUND, String::new(), false);
     };
@@ -330,7 +335,7 @@ pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
     };
     match outcome {
         Outcome::Opened(data) => {
-            let Some(id) = v.start(data) else {
+            let Some(id) = v.start(sub, data) else {
                 return locked_page(
                     &s,
                     StatusCode::INTERNAL_SERVER_ERROR,
@@ -465,7 +470,7 @@ fn home(lang: Lang) -> HeaderValue {
     })
 }
 
-pub fn forbidden(lib: &Library) -> Response {
+fn forbidden(lib: &Library) -> Response {
     (
         StatusCode::FORBIDDEN,
         [("cache-control", NO_STORE)],

@@ -22,14 +22,10 @@ pub struct Config {
     /// The prescription vault. Absent: `/don-thuoc` says it is not set up.
     #[serde(default)]
     pub vault: Option<VaultConfig>,
-    /// The password of the medicine pages. Never in the file: `serve` reads it
-    /// from the environment ([`crate::gate::MEDICINES`]).
+    /// Sign-in with the QHome account, from the environment. `None`: off, and
+    /// the medicines and the vault stay closed ([`crate::gate`]).
     #[serde(skip)]
-    pub medicine_password: Option<String>,
-    /// Password in front of the vault, from the environment
-    /// ([`crate::gate::VAULT`]).
-    #[serde(skip)]
-    pub vault_password: Option<String>,
+    pub account: Option<crate::account::Settings>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -97,8 +93,7 @@ impl Config {
             public_origin: "http://127.0.0.1:8095".into(),
             secure_cookies: false,
             vault: None,
-            medicine_password: None,
-            vault_password: None,
+            account: None,
         }
     }
 }

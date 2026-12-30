@@ -1,24 +1,23 @@
 //! Router, shared state and response helpers.
 
 use std::convert::Infallible;
-use std::net::{IpAddr, SocketAddr};
 use std::sync::Arc;
 
 use axum::Router;
-use axum::extract::{ConnectInfo, FromRequestParts, OriginalUri, Path, Query, Request, State};
+use axum::extract::{FromRequestParts, OriginalUri, Path, Query, Request, State};
 use axum::http::header::{CACHE_CONTROL, CONTENT_TYPE, COOKIE, LOCATION, SET_COOKIE};
 use axum::http::request::Parts;
 use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode, Uri};
 use axum::middleware::{self, Next};
 use axum::response::{IntoResponse, Redirect, Response};
-use axum::routing::{any, get, post};
+use axum::routing::{any, get, post, put};
 use qhealth_content::{Lang, Library};
 use serde::Deserialize;
 use tower_http::compression::CompressionLayer;
 
+use crate::account::{self, Account};
 use crate::assets::Assets;
 use crate::config::Config;
-use crate::gate::{self, Gate};
 use crate::recipes::Pictures;
 use crate::sun::{self, Sun};
 use crate::vault_web::VaultRuntime;
@@ -36,10 +35,8 @@ pub struct AppState {
     pub cfg: Config,
     pub assets: Assets,
     pub vault: Option<VaultRuntime>,
-    /// The password of the medicine pages.
-    pub gate: Gate,
-    /// The password in front of the vault, before its PIN.
-    pub vault_gate: Gate,
+    /// Sign-in and the kept dishes; `None` when it is not set up.
+    pub account: Option<Account>,
     pub pictures: Pictures,
 }
 
@@ -60,8 +57,6 @@ pub struct Site {
     state: Shared,
     pub lang: Lang,
     pub headers: HeaderMap,
-    /// The visitor's address, only to slow down guessing.
-    pub client: Option<IpAddr>,
 }
 
 impl Site {
@@ -87,6 +82,15 @@ impl Site {
     pub fn shared(&self) -> Shared {
         self.state.clone()
     }
+
+    #[cfg(test)]
+    pub fn for_test(state: Shared, headers: HeaderMap) -> Self {
+        Self {
+            state,
+            lang: Lang::Vi,
+            headers,
+        }
+    }
 }
 
 impl std::ops::Deref for Site {
@@ -110,29 +114,8 @@ impl FromRequestParts<Shared> for Site {
             state: state.clone(),
             lang: Lang::of_path(uri.path()),
             headers: parts.headers.clone(),
-            client: client(
-                parts
-                    .extensions
-                    .get::<ConnectInfo<SocketAddr>>()
-                    .map(|c| c.0.ip()),
-                &parts.headers,
-            ),
         })
     }
-}
-
-/// The address of the visitor. The reverse proxy on this machine names it in
-/// `CF-Connecting-IP`; from anywhere else the header proves nothing.
-fn client(peer: Option<IpAddr>, headers: &HeaderMap) -> Option<IpAddr> {
-    let peer = peer?;
-    if !peer.to_canonical().is_loopback() {
-        return Some(peer);
-    }
-    headers
-        .get("cf-connecting-ip")
-        .and_then(|v| v.to_str().ok())
-        .and_then(|v| v.trim().parse().ok())
-        .or(Some(peer))
 }
 
 /// The pages, the same for every language.
@@ -154,7 +137,6 @@ fn site() -> Router<Shared> {
         .route("/theo-tuoi/{slug}", get(pages::stage))
         .route("/thuoc", get(pages::medicines))
         .route("/thuoc/{slug}", get(pages::medicine))
-        .route("/thuoc/mo-khoa", post(gate::unlock_medicines))
         .route("/thuc-pham-chuc-nang", get(pages::supplements))
         .route("/thuc-pham-chuc-nang/{slug}", get(pages::supplement))
         .route("/bac-si", get(pages::videos))
@@ -164,8 +146,10 @@ fn site() -> Router<Shared> {
         .route("/nguon", get(pages::sources))
         .route("/tim-kiem", get(pages::search))
         .route("/api/goi-y", get(pages::suggest))
+        .route("/mon-cua-toi", get(account::mine))
+        .route("/mon-cua-toi/tai-ve", get(account::download))
+        .route("/mon-cua-toi/xoa-het", post(account::erase))
         .route("/don-thuoc", get(vault_web::show))
-        .route("/don-thuoc/mat-khau", post(gate::unlock_vault))
         .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
         .route("/don-thuoc/khoa", post(vault_web::lock))
 }
@@ -189,6 +173,15 @@ pub fn router(state: Shared) -> Router {
                 .route(&home, hidden.clone())
                 .route(&format!("{base}/{{*rest}}"), hidden)
         };
+    }
+    if let Some(a) = &state.account {
+        router = router
+            .merge(a.qid.routes())
+            .route("/api/mon-yeu-thich", get(account::keys))
+            .route(
+                "/api/mon-yeu-thich/{kind}/{slug}",
+                put(account::keep).delete(account::drop_one),
+            );
     }
     router
         .route("/giao-dien", get(theme))
@@ -372,17 +365,5 @@ mod tests {
         assert_eq!(choice_of(&h), "auto", "the old cookie");
         h.insert(COOKIE, HeaderValue::from_static("qh_giao_dien=dark"));
         assert_eq!(choice_of(&h), "dark");
-    }
-
-    #[test]
-    fn only_the_proxy_names_the_visitor() {
-        let mut h = HeaderMap::new();
-        h.insert("cf-connecting-ip", "203.0.113.7".parse().unwrap());
-        let ip = |s: &str| Some(s.parse::<IpAddr>().unwrap());
-        assert_eq!(client(ip("127.0.0.1"), &h), ip("203.0.113.7"));
-        assert_eq!(client(ip("::1"), &h), ip("203.0.113.7"));
-        assert_eq!(client(ip("192.0.2.5"), &h), ip("192.0.2.5"));
-        assert_eq!(client(ip("127.0.0.1"), &HeaderMap::new()), ip("127.0.0.1"));
-        assert_eq!(client(None, &h), None);
     }
 }
