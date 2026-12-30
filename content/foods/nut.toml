@@ -430,3 +430,35 @@ vitamin-b12 = 0.0
 acid-beo-bao-hoa = 3.33
 cholesterol = 0.0
 nuoc = 5.8
+
+[[food]]
+slug = "hat-sen-tuoi"
+name = "Hạt sen tươi"
+name_en = "Lotus seeds, raw"
+aliases = ["hột sen tươi"]
+group = "nut"
+summary = "Hạt sen tươi nhiều nước nên ít calo hơn hạt sen khô."
+notes = [
+  "Số liệu cho 100 g hạt tươi, chưa nấu. Nguồn không có số liệu chất xơ.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-12205"]
+[food.per_100g]
+nang-luong = 89.0
+protein = 4.13
+lipid = 0.53
+glucid = 17.28
+canxi = 44.0
+sat = 0.95
+magie = 56.0
+kali = 367.0
+natri = 1.0
+kem = 0.28
+vitamin-c = 0.0
+vitamin-b9 = 28.0
+vitamin-b12 = 0.0
+vitamin-a = 1.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.09
+cholesterol = 0.0
+nuoc = 77.0

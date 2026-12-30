@@ -122,7 +122,7 @@ body = [
 done = "Sợi rau cong lại, bẻ thấy giòn."
 why = "Nước lạnh giữ cho rau giòn và không bị thâm."
 photos = [
-  { file = "b2", alt = "Thái vát cọng rau muống trên thớt" },
+  { file = "b2", alt = "Chẻ cọng rau muống trên thớt" },
   { file = "b2b", alt = "Rau muống chẻ ngâm trong thau nước lạnh" },
 ]
 
@@ -382,7 +382,7 @@ body = [
 ]
 done = "Lát thịt mỏng, đều, không dính gân."
 photos = [
-  { file = "b2", alt = "Cắt miếng phi lê bò trên thớt" },
+  { file = "b2", alt = "Miếng phi lê bò trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -432,7 +432,7 @@ body = [
 done = "Nước sôi, thơm mùi sả tỏi."
 tip = "Dùng dầu chiên hành thì thơm hơn."
 photos = [
-  { file = "b4", alt = "Sả và hành đang phi trong chảo" },
+  { file = "b4", alt = "Sả và hành tím đang nấu trong nước" },
 ]
 
 [[recipe.steps]]
@@ -1906,7 +1906,7 @@ body = [
 ]
 done = "Bánh trong, mặt hơi phồng."
 photos = [
-  { file = "b5", alt = "Đổ bột lên dĩa trong xửng tre" },
+  { file = "b5", alt = "Tay cầm dĩa trên xửng tre đang để trống" },
 ]
 
 [[recipe.steps]]
@@ -2683,7 +2683,6 @@ notes = [
   "Công thức của anh Hùng, đang bán ở nhà hàng.",
   "Chân vịt tính tạm theo chân gà vì không có số liệu riêng.",
   "Sa tế tính tạm theo tương ớt vì không có số liệu riêng. Sa tế có dầu nên thật ra nhiều calo hơn.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -2717,7 +2716,7 @@ items = [
   { name = "Tỏi", qty = 2.0, unit = "{0} tép to" },
   { name = "Hành lá", qty = 1.0, unit = "{0} nhánh" },
   { name = "Muối", food = "muoi-an", g = 6.0, qty = 30.0, unit = "{0} g", assumed = true },
-  { name = "Bột ngọt", g = 2.0, qty = 10.0, unit = "{0} g", assumed = true },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 10.0, unit = "{0} g", assumed = true },
   { name = "Nước", qty = 2.0, unit = "{0} lít" },
   { name = "Màu thực phẩm cam", qty = 1.0, unit = "{0} nhúm nhỏ" },
   { name = "Rượu mai quế lộ", qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -2740,7 +2739,7 @@ items = [
   { name = "Ớt hiểm băm", food = "ot-tuoi", g = 20.0, unit = "băm" },
   { name = "Dầu ăn", food = "dau-an", g = 60.0, qty = 60.0, unit = "{0} g" },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 20.0, qty = 20.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 15.0, qty = 15.0, unit = "{0} g" },
   { name = "Dầu hào", food = "dau-hao", g = 60.0, qty = 60.0, unit = "{0} g" },
   { name = "Ớt sa tế", food = "tuong-ot", g = 30.0, qty = 30.0, unit = "{0} g" },
@@ -2992,7 +2991,6 @@ notes = [
   "Kênh nói nhà mát thì ngâm chân gà qua đêm ở ngoài cũng được. QHealth hướng dẫn ngâm trong tủ lạnh cho an toàn.",
   "Tương ớt ngọt tính tạm theo sốt mận vì không có số liệu riêng.",
   "Gia vị tom yum chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -3020,7 +3018,7 @@ items = [
 title = "Sốt Thái"
 items = [
   { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.5, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột ngọt", food = "bot-ngot", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Tương ớt tỏi", food = "tuong-ot", g = 40.0, qty = 2.0, unit = "{0} muỗng canh", assumed = true },
   { name = "Tương ớt ngọt", food = "sot-man", g = 120.0, qty = 0.5, unit = "{0} chén", assumed = true },
   { name = "Tương tom yum", g = 25.0, qty = 1.5, unit = "{0} muỗng canh", assumed = true },
@@ -3216,7 +3214,7 @@ body = [
 done = "Chân gà dai giòn, rau giòn, sốt bóng."
 photos = [
   { file = "b8", alt = "Cà rốt bào sợi và dưa leo cắt que" },
-  { file = "b8b", alt = "Rưới sốt lên đĩa chân gà" },
+  { file = "b8b", alt = "Múc chân gà trộn ra đĩa lót lá chuối" },
 ]
 
 [[recipe]]
@@ -3259,7 +3257,6 @@ notes = [
   "Ngó sen tính theo củ sen, ngó sen ít tinh bột hơn.",
   "Tương ớt ngọt tính tạm theo sốt mận vì không có số liệu riêng.",
   "Gia vị tom yum chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
-  "Bột ngọt (tùy ý) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "bn-qd1203-san-la-gan-lon", "bn-who-san-la"]
 
@@ -3287,7 +3284,7 @@ items = [
 title = "Nước trộn gỏi"
 items = [
   { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt (tùy ý)", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy ý)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Ớt sừng băm", food = "ot-tuoi", g = 30.0, unit = "vài trái" },
   { name = "Tỏi băm", food = "toi", g = 10.0, qty = 3.0, unit = "{0} tép" },
   { name = "Tương ớt ngọt", food = "sot-man", g = 120.0, qty = 1.0, unit = "{0} chén" },
@@ -3483,7 +3480,7 @@ done = "Sốt áo đều, rau còn giòn, thơm mùi lá chanh."
 tip = "Ăn kèm bánh phồng tôm rất hợp."
 photos = [
   { file = "b8", alt = "Cho tôm vào thau gỏi" },
-  { file = "b8b", alt = "Gỏi đã bày ra, trang trí lá chanh" },
+  { file = "b8b", alt = "Cho lá chanh thái sợi vào thau gỏi tôm" },
 ]
 
 [[recipe]]
@@ -4077,7 +4074,7 @@ body = [
 ]
 done = "Mắm thơm mùi thính, tàu hủ ky phồng giòn."
 photos = [
-  { file = "b9", alt = "Gói tàu hủ ky ăn kèm" },
+  { file = "b9", alt = "Gói tàu hủ ky khô" },
 ]
 
 [[recipe]]
@@ -4384,7 +4381,7 @@ title = "Nước chấm"
 items = [
   { name = "Đường", food = "duong-kinh", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước sôi", qty = 4.0, unit = "{0} muỗng canh" },
-  { name = "Nước mắm chay", food = "nuoc-mam", g = 30.0, qty = 1.0, unit = "{0} 2/3 muỗng canh", meatless = true },
+  { name = "Nước mắm chay", food = "nuoc-mam", g = 30.0, qty = 1.67, unit = "{0} muỗng canh", meatless = true },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 8.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Ớt bằm", qty = 1.0, unit = "{0} trái" },
 ]

@@ -465,7 +465,7 @@ body = [
 done = "Bánh nguội hẳn, mặt ráo, sờ thấy chắc."
 why = "Cắt khi còn nóng bánh sẽ nhão và dính dao."
 photos = [
-  { file = "b6", alt = "Khuôn bánh ngâm trong nước lạnh" },
+  { file = "b6", alt = "Khuôn bánh đã hấp chín, để nguội" },
 ]
 
 [[recipe.steps]]
@@ -806,7 +806,6 @@ notes = [
   "Kênh không ghi số người ăn. Công thức chiên được khoảng 16 bánh nhỏ, QHealth chia 3 phần.",
   "Dầu chiên tính cả 3–4 muỗng canh cho vào chảo. Mè rang kênh không ghi lượng, QHealth ước lượng.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -856,7 +855,7 @@ items = [
   { name = "Bột hành khô", qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Bột tỏi khô", qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Tiêu trắng", qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Ớt", food = "ot-tuoi", g = 15.0, qty = 1.0, unit = "{0} trái" },
   { name = "Hành lá", food = "hanh-la", g = 25.0, qty = 1.0, unit = "{0} nhánh lớn" },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
@@ -1773,7 +1772,7 @@ done = "Bột mềm, dẻo hơn, màu nhạt hơn lúc mới trộn."
 tip = "Trời nóng thì cất ngăn mát vì bột có trứng sống."
 why = "Nghỉ đủ thì nước thấm đều, cán không rách."
 photos = [
-  { file = "b3", alt = "Khối bột được gói màng bọc" },
+  { file = "b3", alt = "Khối bột đặt trên màng bọc" },
 ]
 
 [[recipe.steps]]
@@ -1868,7 +1867,7 @@ body = [
 done = "Luộc: vỏ mướt, trơn, nhân chín hẳn. Chiên: vàng, giòn xốp."
 tip = "Lửa quá thấp hoặc chiên lâu, nhân tôm nở làm nứt vỏ."
 photos = [
-  { file = "b7", alt = "Vớt hoành thánh chiên vàng bằng vợt" },
+  { file = "b7", alt = "Vớt hoành thánh luộc chín bằng vợt" },
 ]
 
 [[recipe]]
@@ -1896,6 +1895,7 @@ tips = [
 summary = "Thịt bò và heo xay viên dẹp, nướng nồi chiên không dầu, kẹp bánh mì với đồ chua và sốt bơ, cà phê, me đậm đà."
 photo = "xong"
 photo_alt = "Ổ bánh mì kẹp thịt viên nướng, rau và ớt, đang rưới sốt"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 25 g đường nâu cho sốt thay vì 50 g", food = "duong-nau", g = 25.0 },
   { text = "Dùng 20 g bơ thay vì 40 g cho sốt", food = "bo", g = 20.0 },
@@ -1905,7 +1905,7 @@ notes = [
   "Kênh không ghi lượng bánh mì, rau ăn kèm. Bánh mì tính khoảng 80 g mỗi ổ là ước lượng của QHealth.",
   "Sốt chỉ rưới 1–2 muỗng canh mỗi ổ, có thể còn dư; số liệu tính cả phần sốt và nước đồ chua.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "GWKUb2yM5P4"
@@ -2013,7 +2013,7 @@ body = [
 ]
 done = "Đồ chua ngấm, vẫn giòn."
 photos = [
-  { file = "b2", alt = "Trộn cà rốt su hào với giấm" },
+  { file = "b2", alt = "Thêm nước vào tô cà rốt, su hào" },
 ]
 
 [[recipe.steps]]
@@ -2040,7 +2040,7 @@ done = "Thịt dẻo, kết dính."
 why = "Vụn bánh mì và mật ong giữ ẩm cho thịt."
 photos = [
   { file = "b3", alt = "Thêm dầu vào thịt xay" },
-  { file = "b3b", alt = "Giã hành tỏi" },
+  { file = "b3b", alt = "Hành tím và gia vị trong cối xay" },
 ]
 
 [[recipe.steps]]
@@ -2176,7 +2176,6 @@ notes = [
   "Công thức 500 g thịt kẹp được khoảng 10 ổ, mỗi phần là 1 ổ.",
   "Bánh mì tính khoảng 80 g mỗi ổ là ước lượng của QHealth; kênh không ghi lượng rau ăn kèm.",
   "Sốt chan được hớt bớt mỡ, tương ớt có thể còn dư; số liệu tính cả phần.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -2193,7 +2192,7 @@ title = "Thịt xíu"
 items = [
   { name = "Thịt vai heo", food = "thit-vai-lon", g = 500.0, qty = 500.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Hành tím băm", food = "hanh-tim", g = 30.0, qty = 30.0, unit = "{0} g" },
   { name = "Rượu trắng", qty = 6.0, unit = "{0} g" },
@@ -3322,6 +3321,8 @@ tips = [
 summary = "Đậu phộng nướng giòn rồi rim đường, áo 3 vị trà xanh, sô cô la và bơ sữa phô mai. Giòn lâu, hợp đãi Tết."
 photo = "xong"
 photo_alt = "Ba phần đậu phộng tẩm màu xanh, nâu và vàng đặt cạnh nhau"
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 20 g đường mỗi vị thay vì 30 g", food = "duong-kinh", g = 30.0 },
 ]
@@ -3330,7 +3331,7 @@ notes = [
   "Bớt đường thì lớp áo mỏng hơn, đường rất dễ khét, nên để lửa nhỏ.",
   "Bột trà xanh, Bột cacao chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-do-an-de-hoc"]
 
 [recipe.video]
 id = "WeCPx0lDlbw"
@@ -3556,7 +3557,7 @@ tips = [
   { title = "Làm trước", text = "Ngâm gạo từ sáng để chiều xay. Trời nóng trên 30 °C thì ngâm trong tủ lạnh." },
   { title = "Lỗi hay gặp", text = "Xay với quá nhiều nước thì gạo khó nhuyễn. Quên khuấy bột trước khi đổ thì bột lắng, bánh không đều." },
 ]
-summary = "Bánh bèo chén làm từ gạo ngâm xay, chắc nước nhiều lần cho dai, ăn với tôm cháy, mỡ hành và nước mắm chua ngọt."
+summary = "Bánh bèo chén làm từ gạo ngâm xay, chắt nước nhiều lần cho dai, ăn với tôm cháy, mỡ hành và nước mắm chua ngọt."
 photo = "xong"
 photo_alt = "Nhiều chén bánh bèo trắng rắc tôm cháy cam và mỡ hành"
 lighter = [
@@ -3635,11 +3636,11 @@ photos = [
 ]
 
 [[recipe.steps]]
-title = "Chắc nước 3 lần"
+title = "Chắt nước 3 lần"
 art = "loc-nuoc"
 start = 119
 end = 239
-brief = "Để bột lắng 8 tiếng, chắc bỏ nước trong, thay nước mới, khuấy đều. Ngâm tiếp 2–3 tiếng rồi chắc và thay nước, ít nhất 3 lần."
+brief = "Để bột lắng 8 tiếng, chắt bỏ nước trong, thay nước mới, khuấy đều. Ngâm tiếp 2–3 tiếng rồi chắt và thay nước, ít nhất 3 lần."
 time = "8 tiếng + 2–3 tiếng mỗi lần"
 uses = [
   "Bột gạo xay",
@@ -3655,7 +3656,7 @@ body = [
 done = "Bột lắng chặt dưới đáy, lớp nước trên trong."
 why = "Thay nước nhiều lần làm bánh dai và ngon hơn."
 photos = [
-  { file = "b2", alt = "Chắc lớp nước trong khỏi bình bột gạo" },
+  { file = "b2", alt = "Chắt lớp nước trong khỏi bình bột gạo" },
 ]
 
 [[recipe.steps]]
@@ -5795,6 +5796,8 @@ tips = [
 summary = "Lá rong biển phết sốt, kẹp hạnh nhân, hạt hướng dương và mè rang rồi sấy lò. Miếng mỏng, giòn rụm, bùi thơm."
 photo = "xong"
 photo_alt = "Hai tay bẻ miếng rong biển kẹp hạt giòn"
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 5 g mật ong thay vì 10 g", food = "mat-ong", g = 5.0 },
   { text = "Dùng 5 g dầu hào thay vì 10 g", food = "dau-hao", g = 5.0 },
@@ -5805,7 +5808,7 @@ notes = [
   "Món có hạt cây và mè, người dị ứng hạt không nên ăn.",
   "Rong biển sushi, Bột hành, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-do-an-de-hoc", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "iOwhK7K7J-M"
@@ -6303,6 +6306,8 @@ tips = [
 summary = "Đậu phộng trần nước sôi, xóc nước ngọt ăn kiêng và nước muối, sấy khô rồi nướng, sau cùng ủ bột húng lìu. Giòn tan, thơm, ngọt thanh."
 photo = "xong"
 photo_alt = "Đậu phộng rang trong túi vải có rắc bột húng lìu"
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 2 g muối thay vì 5 g", food = "muoi-an", g = 3.0 },
 ]
@@ -6311,7 +6316,7 @@ notes = [
   "5 viên đường ăn kiêng tương đương khoảng 5 muỗng cà phê đường theo loại kênh dùng. Loại khác ngọt khác nhau.",
   "Lượng húng lìu lấy theo lời hướng dẫn: 1 muỗng cà phê lúc ủ và ½ muỗng cà phê sau cùng, tổng 1½.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-do-an-de-hoc"]
 
 [recipe.video]
 id = "oqjqp7mNX-Q"
@@ -6377,7 +6382,7 @@ done = "Đậu còn ấm nóng, vỏ lụa còn nguyên, hạt hơi mềm."
 tip = "Ngâm lâu thì vỏ lụa mềm và tróc."
 why = "Đậu vừa mềm thì thấm đường muối."
 photos = [
-  { file = "b2", alt = "Đậu phộng ngâm trong rổ nước sôi" },
+  { file = "b2", alt = "Đậu phộng trong rổ inox sau khi trần" },
 ]
 
 [[recipe.steps]]
@@ -7005,7 +7010,7 @@ body = [
 ]
 done = "Miếng bột mỏng, mịn, mềm, không dính chùm."
 photos = [
-  { file = "b6", alt = "Cắt miếng bánh ở miệng khuôn" },
+  { file = "b6", alt = "Lấy miếng bánh ở miệng khuôn" },
 ]
 
 [[recipe.steps]]
@@ -7536,7 +7541,7 @@ body = [
 done = "Bánh trong, phới đẩy mép là tróc dễ."
 tip = "Đĩa đầu còn nguội nên hấp lâu hơn. Thích bánh dày kiểu người Hoa thì đổ nhiều bột và hấp lâu hơn."
 photos = [
-  { file = "b5", alt = "Rót bột lên đĩa" },
+  { file = "b5", alt = "Lớp bánh trên đĩa đã hấp chín" },
 ]
 
 [[recipe.steps]]
@@ -7657,7 +7662,7 @@ items = [
   { name = "Nước", qty = 250.0, unit = "{0} ml" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 30.0, qty = 1.5, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt (tùy chọn)", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy chọn)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Tiêu", qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
 
@@ -8541,7 +8546,7 @@ done = "40 viên cao đều, đứng vững."
 why = "Viên thấp quá thì khi hấp nhân nở ra, không đẹp."
 photos = [
   { file = "b5", alt = "Cho nhân vào giữa lá" },
-  { file = "b5b", alt = "Dùng muỗng nén mặt viên siu mai" },
+  { file = "b5b", alt = "Nắn lá quanh nhân thành viên siu mai" },
 ]
 
 [[recipe.steps]]
@@ -8879,6 +8884,7 @@ tips = [
 summary = "Bánh trung thu nhỏ vỏ cacao mật ong, nhân đậu xanh cà phê bọc kem mascarpone hương rum. Bánh giữ nét hoa, nhân mềm."
 photo = "xong"
 photo_alt = "Bánh trung thu tiramisu hình hoa màu nâu cacao"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 40 g đường thay vì 60 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 25 g dầu trong nhân thay vì 40 g", food = "dau-an", g = 15.0 },
@@ -8889,7 +8895,7 @@ notes = [
   "Mascarpone tính theo phô mai kem, thật ra béo hơn.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "-6u8nCNNf6Q"
@@ -10576,7 +10582,7 @@ lighter = [
 notes = [
   "Mẻ này làm 1 bánh đường kính 28 cm, 3 lớp. Kênh không ghi số người ăn, QHealth chia 20 phần.",
   "Lượng dâu và việt quất trang trí do QHealth ước lượng.",
-  "Bột nổi, Đường vani, Gelatin lá chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani, Gelatin lá chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -10595,7 +10601,7 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 175.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 140.0 },
   { name = "Tinh bột bắp", food = "bot-bap", g = 35.0 },
-  { name = "Bột nổi", g = 4.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0 },
   { name = "Đường vani", g = 4.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 70.0 },
   { name = "Dầu ăn", food = "dau-an", g = 70.0 },
@@ -10748,7 +10754,7 @@ body = [
   "Đổ bột vào khuôn, gõ nhẹ cho vỡ bọt khí to.",
   "Để khuôn ở giữa lò hoặc thấp hơn chút.",
   "Nướng đến khi mặt phồng, vàng nâu; xiên que thử.",
-  "Lấy bánh ra khỏi khuôn ngay, để nguội trên rắc.",
+  "Lấy bánh ra khỏi khuôn ngay, để nguội trên giá lưới.",
 ]
 done = "Que xiên rút ra khô, mặt bánh vàng nâu."
 photos = [
@@ -11296,7 +11302,7 @@ body = [
 done = "Bột đặc, mịn, ít bọt lớn."
 tip = "Trộn lâu thì bánh dai, nở kém."
 photos = [
-  { file = "b5", alt = "Rây bột vào hỗn hợp trứng" },
+  { file = "b5", alt = "Cầm rây phía trên âu hỗn hợp trứng" },
 ]
 
 [[recipe.steps]]
@@ -11644,6 +11650,8 @@ tips = [
 summary = "Vỏ bánh dẻo ít ngọt, để lạnh vẫn mềm, bọc nhân kem trứng muối béo dẻo và một lòng đỏ trứng muối ở giữa."
 photo = "xong"
 photo_alt = "Chiếc bánh dẻo màu đen in hoa hồng nổi rõ từng cánh"
+warning = "Vỏ bánh có tinh than tre. Theo MedlinePlus (Thư viện Y khoa Quốc gia Mỹ), than hoạt tính có thể làm giảm hấp thu thuốc uống, kể cả thuốc tránh thai. Đang uống thuốc thì bỏ tinh than tre, hoặc hỏi bác sĩ, dược sĩ trước."
+warning_more = "MedlinePlus viết về than hoạt tính; tinh than tre làm bánh là QHealth xếp cùng nhóm."
 lighter = [
   { text = "Dùng 30 g đường bột trong nhân thay vì 50 g", food = "duong-bot", g = 20.0 },
   { text = "Dùng 130 g đường vỏ bánh thay vì 160 g", food = "duong-kinh", g = 30.0 },
@@ -11657,7 +11665,7 @@ notes = [
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Bột bánh dẻo tính theo bột gạo, lượng tinh bột gần bằng nhau.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-medlineplus-than-hoat-tinh"]
 
 [recipe.video]
 id = "1-kYvJpAH_M"
@@ -11745,7 +11753,7 @@ body = [
 done = "Hỗn hợp sệt, mịn, không còn cục bột."
 photos = [
   { file = "b2", alt = "Cho trứng và sữa vào hỗn hợp trứng muối" },
-  { file = "b2b", alt = "Rây hỗn hợp nhân qua lưới" },
+  { file = "b2b", alt = "Đặt rây lưới lên nồi" },
 ]
 
 [[recipe.steps]]
@@ -11816,7 +11824,7 @@ body = [
 ]
 done = "Nước đường nguội, màu đều, không còn hạt đường."
 photos = [
-  { file = "b5", alt = "Rót nước sôi vào thau đường" },
+  { file = "b5", alt = "Rót nước sôi vào thau có bột màu đen" },
 ]
 
 [[recipe.steps]]
@@ -11921,7 +11929,7 @@ notes = [
   "Mẻ này ra khoảng 100 cái nhỏ. QHealth chia 12 phần, mỗi phần khoảng 8 cái.",
   "Dầu chiên ngập dùng 1 lít, chỉ tính phần thấm vào bánh, QHealth ước lượng khoảng 70 g.",
   "Trứng cân cả vỏ 66 g, phần ăn được QHealth ước lượng 58 g.",
-  "Bột nổi, Muối nở, Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -11939,8 +11947,8 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 500.0 },
   { name = "Muối mịn", food = "muoi-an", g = 6.0, unit = "~1 muỗng cà phê" },
   { name = "Đường cát mịn", food = "duong-kinh", g = 30.0, qty = 2.5, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Bột khai", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Trứng gà", food = "trung-ga", g = 58.0, qty = 1.0, unit = "{0} quả", assumed = true },
   { name = "Nước thường", qty = 200.0, unit = "{0} ml" },
@@ -12957,7 +12965,7 @@ body = [
 done = "Mặt bánh chuyển xanh trong, không còn đục."
 why = "Khoai mì phải chín kỹ mới ăn được."
 photos = [
-  { file = "b7", alt = "Phủ khăn lên nắp xửng" },
+  { file = "b7", alt = "Xửng tre đậy nắp đang hấp trên bếp" },
 ]
 
 [[recipe.steps]]
@@ -14116,7 +14124,7 @@ done = "Bọt sôi nhỏ và chậm lại, nước đường còn khoảng 130�
 tip = "Không có nhiệt kế thì nhỏ vài giọt vào chén nước, giọt đường không tan là được."
 why = "Nước đường quá đặc sẽ vón cục trong lòng trắng."
 photos = [
-  { file = "b3", alt = "Nồi nước đường sôi có nhiệt kế" },
+  { file = "b3", alt = "Nồi nước đường đang sôi" },
 ]
 
 [[recipe.steps]]
@@ -14344,7 +14352,7 @@ body = [
 ]
 done = "Hỗn hợp mịn như kem đặc, không còn hạt."
 photos = [
-  { file = "b2", alt = "Nấu tan đường phèn trong chảo" },
+  { file = "b2", alt = "Đun tan đường phèn trong chảo" },
 ]
 
 [[recipe.steps]]
@@ -14391,7 +14399,7 @@ body = [
 ]
 done = "Sầu riêng trong màu, còn khoảng 250 g, thơm đậm."
 photos = [
-  { file = "b4", alt = "Cho sầu riêng và đường vào chảo" },
+  { file = "b4", alt = "Cho sầu riêng vào chảo" },
 ]
 
 [[recipe.steps]]
@@ -15129,7 +15137,7 @@ lighter = [
 notes = [
   "Một mẻ khoảng 15 bánh nhỏ, mỗi khuôn 40 ml bột. QHealth chia 7 phần, mỗi phần khoảng 2 cái.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Men ngọt, Bột nổi, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men ngọt, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -15163,7 +15171,7 @@ items = [
 title = "Hoàn tất"
 items = [
   { name = "Dầu dừa", food = "dau-dua", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu dừa thoa khuôn" },
   { name = "Mè rang (tùy chọn)" },
@@ -15329,7 +15337,7 @@ done = "Khuôn nóng, chạm nhanh thấy bỏng tay."
 tip = "Khuôn dày thì làm nóng lâu hơn."
 why = "Khuôn nóng thì bánh có rễ tre đẹp."
 photos = [
-  { file = "b7", alt = "Thoa khuôn và đặt vào xửng" },
+  { file = "b7", alt = "Làm nóng khuôn trong xửng tre trên bếp" },
 ]
 
 [[recipe.steps]]
@@ -15833,6 +15841,7 @@ tips = [
 summary = "Bột pha nước lạnh, rất ít men, ủ qua đêm rồi kéo gấp tạo ổ. Vỏ giòn, ruột dai và xốp."
 photo = "xong"
 photo_alt = "Ổ bánh mì tròn vỏ nâu vàng trên vỉ"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 4 g muối thay vì 5 g", food = "muoi-an", g = 1.0 },
 ]
@@ -15842,7 +15851,7 @@ notes = [
   "Bột lúa mạch đen tính theo bột mì nguyên cám.",
   "Men nở khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "4S7g9PMww4o"
@@ -16098,7 +16107,6 @@ notes = [
   "Kênh không ghi số bánh hay số người ăn. QHealth chia cả hai mẻ cho khoảng 10 người.",
   "Gam trứng là ước lượng: kênh dùng trứng lớn, khoảng 70 g cả vỏ.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -16131,7 +16139,7 @@ items = [
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 200.0, qty = 200.0, unit = "{0} ml" },
   { name = "Bột năng", food = "bot-bap", g = 100.0 },
   { name = "Bột bánh (số 8)", food = "bot-mi-banh", g = 50.0 },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Lá ngò", qty = 1.0, unit = "{0} nắm" },
 ]
 
@@ -16242,12 +16250,12 @@ body = [
   "Đổ xong mẻ kế thì quay lại cuộn liền.",
   "Cuộn bằng tay hoặc dụng cụ cuộn hình nón, coi chừng phỏng.",
   "Giữ mối cuộn vài giây cho chắc.",
-  "Để trên rắc đến khi nguội.",
+  "Để trên giá lưới đến khi nguội.",
 ]
 done = "Bánh giữ được hình phễu, nguội thì giòn rụm."
 why = "Để lâu bánh cứng lại, cuộn sẽ gãy."
 photos = [
-  { file = "b5", alt = "Cuộn bánh thành hình phễu trên rắc" },
+  { file = "b5", alt = "Cuộn bánh thành hình phễu cạnh vỉ lưới" },
 ]
 
 [[recipe.steps]]
@@ -16308,7 +16316,7 @@ title = "Xếp bánh và để giòn"
 art = "de-rao"
 start = 533
 end = 570
-brief = "Gấp bánh ngay trên máy, đóng máy giữ thêm khoảng 5 giây rồi lấy ra, để trên rắc cho nguội."
+brief = "Gấp bánh ngay trên máy, đóng máy giữ thêm khoảng 5 giây rồi lấy ra, để trên giá lưới cho nguội."
 time = "5 giây, chờ nguội"
 heat = "Máy kẹp nóng"
 uses = [
@@ -16317,7 +16325,7 @@ uses = [
 body = [
   "Dùng xẻng silicon gấp bánh thành hình vuông.",
   "Đóng máy giữ thêm khoảng 5 giây.",
-  "Lấy ra, để trên rắc, không chồng lên nhau.",
+  "Lấy ra, để trên giá lưới, không chồng lên nhau.",
   "Nguội hẳn mới cho vào túi.",
 ]
 done = "Bánh nguội giòn rụm, gõ nghe cứng."
@@ -17283,7 +17291,7 @@ body = [
   "Làm nóng lò, lửa trên dưới, không quạt.",
   "Trải bột đều, đập khuôn xuống bàn cho vỡ bọt khí to.",
   "Rải sầu riêng thành từng chút đều khắp mặt, đừng để dồn một chỗ.",
-  "Nướng ở giữa lò, rồi lấy ra ngay, để nguội trên rắc.",
+  "Nướng ở giữa lò, rồi lấy ra ngay, để nguội trên giá lưới.",
 ]
 done = "Bánh vàng, xiên tăm không dính bột."
 tip = "Nướng lâu quá bánh khô; kênh nướng đúng 30 phút."
@@ -17872,8 +17880,8 @@ tips = [
 summary = "Bột năng pha nước cốt dừa và nước lá dứa, khuấy chín tới rồi trộn vân và hấp. Bánh dai giòn, chan nước đường thốt nốt và nước cốt dừa."
 photo = "xong"
 photo_alt = "Đĩa bánh đúc gân màu xanh vân trắng chan nước cốt dừa và rắc đậu phộng"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 10 g đường thay vì 20 g trong nước cốt dừa", food = "duong-kinh", g = 10.0 },
   { text = "Dùng 250 ml nước cốt dừa và 150 ml nước thay vì 400 ml nước cốt dừa để làm sốt", food = "nuoc-cot-dua", g = 150.0 },
@@ -18082,7 +18090,7 @@ body = [
 done = "Mặt bánh có vân trắng xanh xen kẽ, không còn bọt lớn."
 tip = "Trộn ít thôi để vân không bị hòa mất."
 photos = [
-  { file = "b6", alt = "Trộn bột trắng vào bột xanh trong khuôn" },
+  { file = "b6", alt = "Thêm bột xanh vào bột trắng trong khuôn để tạo vân" },
 ]
 
 [[recipe.steps]]
@@ -18314,7 +18322,7 @@ body = [
 ]
 done = "Nhân dẻo, mịn, không dính chảo, nặng khoảng 480 g."
 photos = [
-  { file = "b1", alt = "Nhân xoài trong chảo và viên nhân" },
+  { file = "b1", alt = "Nhân vàng trong chảo phủ màng bọc" },
 ]
 
 [[recipe.steps]]
@@ -18670,7 +18678,7 @@ body = [
 ]
 done = "Nếp óng, thấm mật, còn nóng."
 photos = [
-  { file = "b4", alt = "Nếp nóng trong tô mật chuối" },
+  { file = "b4", alt = "Nếp nóng và lá dứa trong tô inox" },
 ]
 
 [[recipe.steps]]
@@ -19025,6 +19033,8 @@ tips = [
 summary = "Cốt bông lan nướng bằng máy kẹp sandwich, nhân xúc xích, chà bông, pa tê và phô mai. Nóng thì phô mai kéo sợi."
 photo = "xong"
 photo_alt = "Bánh hot dog tam giác bẻ đôi thấy phô mai kéo sợi"
+warning = "Gan có rất nhiều vitamin A. Cơ quan Y tế Quốc gia Anh (NHS) khuyên người mang thai không ăn gan và món làm từ gan, vì quá nhiều vitamin A có thể hại thai nhi."
+warning_more = "Gan phải nấu chín kỹ, ít nhất 70 °C."
 lighter = [
   { text = "Dùng 75 g đường thay vì 90 g", food = "duong-kinh", g = 15.0 },
   { text = "Dùng 40 g phô mai thay vì 80 g", food = "pho-mai", g = 40.0 },
@@ -19036,7 +19046,7 @@ notes = [
   "Chà bông chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-thai-ky-tranh", "tp-who-an-toan-mua-he"]
 
 [recipe.video]
 id = "6iMNpEsyWjU"
@@ -19153,7 +19163,7 @@ body = [
 ]
 done = "Hỗn hợp đồng màu, không còn vệt bơ."
 photos = [
-  { file = "b4", alt = "Cho bơ vào trứng đánh" },
+  { file = "b4", alt = "Đánh hỗn hợp trứng ở tốc độ thấp" },
 ]
 
 [[recipe.steps]]
@@ -19401,7 +19411,7 @@ body = [
 ]
 done = "Hai thau bột mịn, một tím một trắng."
 photos = [
-  { file = "b4", alt = "Xay khoai môn với nước cốt dừa" },
+  { file = "b4", alt = "Đong nước cốt dừa vào cối có khoai môn" },
   { file = "b4b", alt = "Pha bột trắng với nước" },
 ]
 
@@ -20100,7 +20110,7 @@ items = [
   { name = "Nước", qty = 4.0, unit = "{0} g" },
   { name = "Mạch nha", food = "mach-nha", g = 80.0 },
   { name = "Bột mì số 8", food = "bot-mi-banh", g = 150.0 },
-  { name = "Muối nở", qty = 2.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 2.0, qty = 2.0, unit = "{0} g" },
   { name = "Trứng gà phết mặt", food = "trung-ga", g = 25.0, assumed = true },
 ]
 
@@ -20483,7 +20493,7 @@ body = [
 done = "Đường tan hết, chạm tay chỉ còn ấm."
 tip = "Nước đường còn nóng làm men chết."
 photos = [
-  { file = "b4", alt = "Nấu đường thốt nốt với cốt dừa" },
+  { file = "b4", alt = "Múc nước cốt dừa vào nồi" },
 ]
 
 [[recipe.steps]]
@@ -20553,7 +20563,7 @@ body = [
 ]
 done = "Bột mịn, khuôn nóng."
 photos = [
-  { file = "b7", alt = "Lọc bột qua rây" },
+  { file = "b7", alt = "Đặt rây lên ca thủy tinh để lọc bột" },
 ]
 
 [[recipe.steps]]
@@ -20576,7 +20586,7 @@ body = [
 ]
 done = "Bánh chín, mặt có nhiều lỗ khí."
 photos = [
-  { file = "b8", alt = "Hấp bánh bằng xửng tre" },
+  { file = "b8", alt = "Làm nóng khuôn trong xửng tre" },
 ]
 
 [[recipe.steps]]
@@ -20776,7 +20786,7 @@ body = [
 done = "Rau câu đông chắc, mặt bóng, màu xanh tươi."
 tip = "Đậy nắp khi còn nóng làm hơi nước đọng, rau câu dễ chảy nước."
 photos = [
-  { file = "b3", alt = "Đổ rau câu lá dứa vào khuôn" },
+  { file = "b3", alt = "Chuẩn bị đổ rau câu lá dứa vào hộp" },
 ]
 
 [[recipe.steps]]
@@ -20918,7 +20928,7 @@ body = [
 ]
 done = "Tô chè đủ màu, flan còn nguyên trên mặt."
 photos = [
-  { file = "b9", alt = "Chan caramel và flan lên tô chè" },
+  { file = "b9", alt = "Chan caramel lên bánh flan trong tô chè" },
 ]
 
 [[recipe]]
@@ -21633,7 +21643,7 @@ done = "Cốt bánh vàng đều, phẳng, giòn, không phồng cong."
 tip = "Bột cán mỏng thì không cần đè vỉ, nướng rãnh thứ hai 15–20 phút."
 why = "Vỉ đè giữ cốt bánh phẳng, dễ trang trí."
 photos = [
-  { file = "b6", alt = "Cho khay bánh vào lò" },
+  { file = "b6", alt = "Đẩy khay nướng vào lò" },
   { file = "b6b", alt = "Cốt bánh vàng để nguội trên vỉ" },
 ]
 
@@ -22079,7 +22089,7 @@ body = [
 done = "Hành vàng thơm; đậu và nếp ráo, không còn đọng nước."
 tip = "Đừng phi hành quá nâu, nhân sẽ kém thơm."
 photos = [
-  { file = "b4", alt = "Hành tím phi vàng trong nồi" },
+  { file = "b4", alt = "Phi hành tím trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -22105,7 +22115,7 @@ done = "Mặt nếp phẳng, nén chắc, nhân nằm giữa không lòi ra cạ
 why = "Nhân không sát rìa thì bánh cắt ra đẹp và khó bung."
 photos = [
   { file = "b5", alt = "Khuôn bìa đã lót lá chuối" },
-  { file = "b5b", alt = "Đặt miếng thịt lên lớp đậu xanh" },
+  { file = "b5b", alt = "Múc thêm nếp phủ lên miếng nhân thịt" },
 ]
 
 [[recipe.steps]]
@@ -22239,7 +22249,7 @@ notes = [
   "Mẻ ra 16 bánh nhỏ, mỗi bánh khoảng 30 g bột và 20 g nhân. QHealth tính 2 bánh mỗi người.",
   "Nhân có trứng và sữa, bánh chưa ăn để tủ lạnh, không để ngoài quá 2 tiếng.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
-  "Vani, Bột nổi, Men nở khô, Bột trà xanh chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani, Men nở khô, Bột trà xanh chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -22270,7 +22280,7 @@ title = "Vỏ bánh"
 items = [
   { name = "Bột bánh bao", food = "bot-mi", g = 300.0 },
   { name = "Đường cát", food = "duong-kinh", g = 20.0 },
-  { name = "Bột nổi", g = 3.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0 },
   { name = "Men nở khô", g = 3.0 },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 190.0 },
 ]
@@ -22518,7 +22528,7 @@ notes = [
   "Mẻ ra 9 bánh, mỗi viên bột khoảng 33 g (chia 10 cũng được). QHealth chia 4 phần ăn, mỗi phần khoảng 2 bánh.",
   "Dầu chiên ngập cần khoảng 1 lít; chỉ tính phần thấm vào bánh, do QHealth ước lượng.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -22536,7 +22546,7 @@ items = [
   { name = "Bột bánh (số 8)", food = "bot-mi-banh", g = 120.0, qty = 1.0, unit = "{0} cup" },
   { name = "Bột gạo", food = "bot-gao", g = 10.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Bột năng", food = "bot-bap", g = 20.0, qty = 2.5, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Muối nhuyễn", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} nhúm" },
   { name = "Đường cát nhuyễn", food = "duong-kinh", g = 50.0, qty = 0.25, unit = "{0} cup" },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
@@ -22739,6 +22749,7 @@ tips = [
 summary = "Bánh trung thu nướng nhân hạt, lạp xưởng, mứt trái cây và lá chanh. Nướng nhiệt cao trong thời gian ngắn cho vỏ vàng đều, ít nứt."
 photo = "xong"
 photo_alt = "Bánh trung thu thập cẩm vàng nâu xếp trên khay"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 9 g nước tương thay vì 18 g", food = "nuoc-tuong", g = 9.0 },
   { text = "Dùng 30 g dầu trong vỏ thay vì 40 g", food = "dau-an", g = 10.0 },
@@ -22751,7 +22762,7 @@ notes = [
   "Mỡ đường tính theo mỡ lợn, nên số calo ghi ở đây hơi cao hơn thật.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "8RGWkpkVuAw"
@@ -22827,7 +22838,7 @@ body = [
 done = "Mè vàng nhạt, hạt dưa hơi phồng và ngả vàng, bột nếp chín thơm."
 tip = "Rang bột kèm vài lá dứa, khi lá khô giòn là bột đạt."
 photos = [
-  { file = "b1", alt = "Hạt dưa và hạnh nhân nướng vàng trên khay" },
+  { file = "b1", alt = "Hạnh nhân lát nướng vàng trên khay" },
 ]
 
 [[recipe.steps]]
@@ -23661,7 +23672,6 @@ lighter = [
 notes = [
   "Mẻ này ra 15 bánh đóng khuôn 50 g. QHealth tính mỗi người ăn 1 bánh.",
   "Bánh không dùng đường cát nhưng vẫn ngọt từ mạch nha, mật dừa nước và táo đỏ.",
-  "Hạt sen tươi chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
 refs = ["tp-usda-sr28"]
@@ -23679,7 +23689,7 @@ title = "Nhân"
 items = [
   { name = "Táo đỏ khô", food = "tao-do-kho", g = 100.0 },
   { name = "Nước nấu táo", qty = 400.0, unit = "{0} ml" },
-  { name = "Hạt sen tươi", g = 200.0 },
+  { name = "Hạt sen tươi", food = "hat-sen-tuoi", g = 200.0 },
   { name = "Nước luộc sen", qty = 500.0, unit = "{0} ml" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 50.0 },
@@ -23868,7 +23878,7 @@ body = [
 ]
 done = "Vỏ chín đục, hoa văn xém vàng cạnh."
 photos = [
-  { file = "b7", alt = "Khay bánh vào lò lần đầu" },
+  { file = "b7", alt = "Khay bánh đã đóng khuôn, chờ nướng" },
 ]
 
 [[recipe.steps]]
@@ -24491,9 +24501,6 @@ body = [
 ]
 done = "Bơ tan hết, hỗn hợp ấm."
 why = "Trứng và bơ sữa cùng ấm thì bánh nở tốt, không xẹp."
-photos = [
-  { file = "b2", alt = "Trứng đã ấm, chuẩn bị đánh" },
-]
 
 [[recipe.steps]]
 title = "Đánh bông trứng"
@@ -24513,6 +24520,7 @@ body = [
 done = "Bột đặc, mịn, chảy xuống từ que thành dải."
 why = "Bánh không có bột nổi, nên nở nhờ bọt khí trong trứng."
 photos = [
+  { file = "b2", alt = "Đánh trứng bằng máy ở tốc độ cao nhất" },
   { file = "b3", alt = "Hỗn hợp trứng bông đặc" },
 ]
 
@@ -24537,7 +24545,7 @@ done = "Bột mịn, không còn cục khô, vẫn bông."
 tip = "Trộn lâu làm vỡ bọt khí, bánh nở kém."
 photos = [
   { file = "b4", alt = "Rây bột vào trứng đã đánh" },
-  { file = "b4b", alt = "Hòa một phần bột vào bơ sữa" },
+  { file = "b4b", alt = "Múc riêng 200 ml hỗn hợp trứng ra tô nhỏ" },
 ]
 
 [[recipe.steps]]
@@ -24545,7 +24553,7 @@ title = "Nướng cốt bánh"
 art = "lo-nuong"
 start = 419
 end = 474
-brief = "Đổ bột vào khuôn 20 cm, gõ nhẹ, nướng 160 °C ở rãnh thứ 2 từ dưới lên, 30–35 phút. Để nguội trên rắc."
+brief = "Đổ bột vào khuôn 20 cm, gõ nhẹ, nướng 160 °C ở rãnh thứ 2 từ dưới lên, 30–35 phút. Để nguội trên giá lưới."
 time = "30–35 phút"
 heat = "Lò 160 °C"
 uses = [
@@ -25144,7 +25152,7 @@ notes = [
   "Mẻ ra 20 bánh, mỗi bánh khoảng 50 g bột. QHealth chia mỗi người 2 bánh.",
   "Chiên cần khoảng 1 lít dầu; chỉ tính phần dầu ước thấm vào bánh.",
   "Công thức có tham khảo của chị Thảo Phạm.",
-  "Men nở, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -25171,7 +25179,7 @@ items = [
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 200.0, qty = 200.0, unit = "{0} g" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 475.0, qty = 475.0, unit = "{0} g" },
   { name = "Men nở", g = 6.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
 ]
 
@@ -25911,8 +25919,8 @@ tips = [
 summary = "Bánh nhiều lớp gồm cốm xào dừa, mochi sữa mềm dẻo và kem trứng muối bùi béo, phủ sốt dầu trứng và trứng muối nghiền."
 photo = "xong"
 photo_alt = "Bánh cốm mochi nhiều lớp phủ sốt vàng và trứng muối nghiền"
-warning = "Sốt trong món này làm từ trứng sống. FDA (Mỹ) khuyên món dùng trứng sống thì chọn trứng đã tiệt trùng. Nhà có trẻ nhỏ, người mang thai, người lớn tuổi hoặc có hệ miễn dịch yếu nên dùng mayonnaise mua sẵn."
-warning_more = "Sốt tự làm: cất ngăn mát ngay và làm vừa đủ ăn, đừng để dành lâu như video."
+warning = "Sốt trong món này làm từ trứng sống. FDA (Mỹ) khuyên món dùng trứng sống thì chọn trứng đã tiệt trùng. Nhà có trẻ nhỏ, người mang thai, người lớn tuổi hoặc có hệ miễn dịch yếu nên dùng mayonnaise mua sẵn. Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
+warning_more = "Sốt tự làm: cất ngăn mát ngay và làm vừa đủ ăn, đừng để dành lâu như video. Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Ngào cốm với 35 g đường thay vì 50 g", food = "duong-kinh", g = 15.0 },
   { text = "Nấu kem với 18 g đường thay vì 25 g", food = "duong-kinh", g = 7.0 },
@@ -25928,7 +25936,7 @@ notes = [
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
   "Bột tàn mì tính theo bột bắp, lượng tinh bột gần bằng nhau.",
 ]
-refs = ["tp-usda-sr28", "tp-fda-trung"]
+refs = ["tp-usda-sr28", "tp-fda-trung", "tp-cdc-do-an-de-hoc", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "AZKEILSMyYw"
@@ -26035,7 +26043,7 @@ body = [
 ]
 done = "Lòng đỏ chín, bở, tán ra mịn."
 photos = [
-  { file = "b2", alt = "Rây tán lòng đỏ muối đã hấp" },
+  { file = "b2", alt = "Rây đặt trên cốc, lòng đỏ muối để phía sau" },
 ]
 
 [[recipe.steps]]
@@ -26216,6 +26224,7 @@ tips = [
 summary = "Nhân gà quay, hạt, mứt, lạp xưởng và lá chanh kết bằng bột bánh dẻo, mềm thơm. Vỏ mật ong sắc nét."
 photo = "xong"
 photo_alt = "Bánh trung thu thập cẩm màu nâu vàng in hình hoa hồng"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 35 g mỡ đường (phần mỡ) thay vì 50 g, bớt phần mỡ", food = "mo-lon", g = 10.0 },
   { text = "Dùng 20 g mứt bí thay vì 40 g", food = "mut-trai-cay", g = 20.0 },
@@ -26230,7 +26239,7 @@ notes = [
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "A_oSxaAenmA"
@@ -26325,7 +26334,7 @@ body = [
 ]
 done = "Hành tỏi vàng nhạt, dầu thơm."
 photos = [
-  { file = "b1", alt = "Rây lọc dầu hành tỏi" },
+  { file = "b1", alt = "Đặt rây lên tô để lọc dầu hành tỏi" },
 ]
 
 [[recipe.steps]]
@@ -27084,7 +27093,7 @@ body = [
 done = "Lớp sốt nằm gọn trên mặt sữa chua."
 tip = "Không dùng gelatin thì lớp này giống như mứt."
 photos = [
-  { file = "b9", alt = "Các hũ sữa chua đã có lớp trái cây" },
+  { file = "b9", alt = "Các hũ sữa chua xếp trong khay" },
 ]
 
 [[recipe.steps]]
@@ -27320,7 +27329,7 @@ body = [
 ]
 done = "Bánh gọn, kín, không lòi nhân."
 photos = [
-  { file = "b7", alt = "Múc đậu lên bắp nếp trong lá" },
+  { file = "b7", alt = "Dùng muỗng dàn bắp nếp trên lá bắp" },
   { file = "b8", alt = "Bánh gói bằng vỏ bắp" },
 ]
 
@@ -27562,7 +27571,7 @@ body = [
 ]
 done = "Đòn bánh tròn đều, hai đầu kín."
 photos = [
-  { file = "b6", alt = "Cuốn đòn bánh tét" },
+  { file = "b6", alt = "Dùng kéo cắt lá ở đầu đòn bánh" },
 ]
 
 [[recipe.steps]]
@@ -27906,7 +27915,7 @@ lighter = [
 notes = [
   "Mẻ khuôn 32 × 24 cm, QHealth chia 12 phần.",
   "Đường đánh lòng trắng đã được bớt so với công thức gốc.",
-  "Vani, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -27956,7 +27965,7 @@ items = [
   { name = "Lòng đỏ trứng", food = "long-do-trung", g = 72.0, qty = 4.0, unit = "{0} cái" },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 60.0, qty = 4.0, unit = "{0} muỗng canh" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 100.0, unit = "rây mịn" },
 ]
 
@@ -28032,7 +28041,7 @@ body = [
 ]
 done = "Bơ ấn lún, lòng trắng không dính lòng đỏ."
 photos = [
-  { file = "b3", alt = "Khuôn chữ nhật lót giấy" },
+  { file = "b3", alt = "Khuôn chữ nhật 32 x 24 cm" },
 ]
 
 [[recipe.steps]]
@@ -28155,7 +28164,7 @@ body = [
 done = "Kem mịn, đặc, thơm rum."
 tip = "Trẻ em ăn thì dùng tinh chất rum, không dùng rượu."
 photos = [
-  { file = "b8", alt = "Trộn kem vani với kem tươi" },
+  { file = "b8", alt = "Tô kem tươi đã đánh bông" },
 ]
 
 [[recipe.steps]]
@@ -28178,7 +28187,7 @@ body = [
 ]
 done = "Bánh hai tầng, kem đều, mặt trên còn giòn."
 photos = [
-  { file = "b9", alt = "Cắt đôi bánh" },
+  { file = "b9", alt = "Bánh nướng xong còn nguyên tấm trên giấy" },
   { file = "b9b", alt = "Bánh đã kẹp kem" },
 ]
 
@@ -28930,7 +28939,7 @@ body = [
 done = "Vỏ ôm gọn, cắt ra thấy rõ lớp, kem không chảy."
 photos = [
   { file = "b7", alt = "Phủ crepe lớn lên bánh" },
-  { file = "b7b", alt = "Cắt bánh thành phần" },
+  { file = "b7b", alt = "Bánh crepe sầu riêng được cắt đôi" },
 ]
 
 [[recipe]]
@@ -29346,7 +29355,7 @@ body = [
 ]
 done = "Bơ mềm ấn lún nhưng không chảy nước."
 photos = [
-  { file = "b3", alt = "Bơ cắt miếng để mềm" },
+  { file = "b3", alt = "Cắt bơ thành miếng, để mềm" },
 ]
 
 [[recipe.steps]]
@@ -29513,7 +29522,7 @@ notes = [
   "Mẻ ra 1 bánh khuôn tròn đường kính 20 cm. QHealth chia 8 phần.",
   "Nước ngâm và nước xay được chắt bỏ, nên không tính lượng.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Men nở instant, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men nở instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -29539,7 +29548,7 @@ title = "Nước đường và hoàn tất"
 items = [
   { name = "Đường", food = "duong-kinh", g = 150.0 },
   { name = "Nước sôi", unit = "150–180 g" },
-  { name = "Bột nổi", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
   { name = "Dầu ăn", food = "dau-an", g = 8.0 },
   { name = "Dầu thoa khuôn", food = "dau-an", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
 ]
@@ -29768,6 +29777,7 @@ tips = [
 summary = "Vỏ bánh ủ bột cái qua đêm nở xốp nhẹ như bông, nhân thịt heo, hành tây, hành phi thơm. Kèm cách làm nhanh bằng bột khai không cần ủ."
 photo = "xong"
 photo_alt = "Bánh bao bẻ đôi thấy nhân thịt heo và vỏ trắng xốp"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 70 g đường trong vỏ thay vì 100 g", food = "duong-kinh", g = 30.0 },
   { text = "Dùng 3 g muối trong nhân thay vì 5 g", food = "muoi-an", g = 2.0 },
@@ -29778,7 +29788,7 @@ notes = [
   "Bột khai (ammonium bicarbonate) là chất nở dùng trong thực phẩm, khi hấp khí amoniac bay ra. Dùng đúng lượng.",
   "Men nở khô, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "BajrL-D9AKE"
@@ -30295,7 +30305,7 @@ notes = [
   "Mẻ ra 1 bánh khuôn tròn đường kính 20 cm. QHealth chia 12 phần.",
   "Gam của nước cốt dừa và kem tươi tính theo thể tích, là ước lượng.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Lá dứa, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Lá dứa chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -30326,7 +30336,7 @@ items = [
   { name = "Bột gạo", food = "bot-gao", g = 20.0 },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu dừa", food = "dau-dua", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu dừa thoa khuôn", food = "dau-dua", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
 ]
 
@@ -30400,7 +30410,7 @@ body = [
 done = "Bột mịn, xanh đều, không còn cục."
 photos = [
   { file = "b3", alt = "Khuấy bột với nước lá dứa" },
-  { file = "b3b", alt = "Rây bột qua rây" },
+  { file = "b3b", alt = "Nhấc phới, bột xanh mịn chảy xuống thau" },
 ]
 
 [[recipe.steps]]
@@ -31124,6 +31134,7 @@ tips = [
 summary = "Bánh tiêu kiểu xưa dùng bột cái và bột khai, chỉ kéo gấp bột chứ không nhồi. Vỏ giòn, ruột mềm xốp có rễ tre."
 photo = "xong"
 photo_alt = "Khay bánh tiêu vàng áo mè có vài cái xé đôi"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 120 g đường thay vì 150 g", food = "duong-kinh", g = 30.0 },
 ]
@@ -31132,7 +31143,7 @@ notes = [
   "Kênh dùng 1 lít dầu để chiên. QHealth ước lượng phần thấm vào bánh khoảng 80 g.",
   "Men nở khô, Bột khai, Men nở ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "CCw0EB6SW6c"
@@ -31404,7 +31415,7 @@ title = "Vỏ bánh"
 items = [
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 150.0, qty = 150.0, unit = "{0} g" },
   { name = "Đường bột", food = "duong-bot", g = 60.0, qty = 60.0, unit = "{0} g" },
-  { name = "Muối nở", qty = 2.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 2.0, qty = 2.0, unit = "{0} g" },
   { name = "Trứng gà đánh tan", food = "trung-ga", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Dầu ăn", food = "dau-an", g = 80.0, qty = 80.0, unit = "{0} g" },
 ]
@@ -31637,7 +31648,6 @@ notes = [
   "Dầu chiên ngập không tính hết, chỉ tính phần thấm vào bánh ram khoảng 30 g.",
   "Nước mắm pha còn lại, chỉ tính khoảng hai phần ba lượng pha.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -31672,7 +31682,7 @@ items = [
   { name = "Bột nếp", food = "gao-nep", g = 100.0 },
   { name = "Bột gạo", food = "bot-gao", g = 10.0 },
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 10.0 },
-  { name = "Bột nổi", g = 1.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0 },
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Nước sôi", qty = 50.0, unit = "{0} ml" },
@@ -31967,7 +31977,6 @@ notes = [
   "Mẻ ra 3 bánh khuôn 8,5 cm (chia 4 khuôn cũng được, bánh nhỏ và nở ít hơn). QHealth chia mỗi người 1 bánh.",
   "Công thức theo bạn Thụy Vũ chia sẻ. Bản gốc dùng kem tươi, có thể dùng thay nước cốt dừa để bánh xốp hơn.",
   "Bột tàn mì tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -31987,7 +31996,7 @@ items = [
   { name = "Đường cát mịn", food = "duong-kinh", g = 90.0, qty = 90.0, unit = "{0} g" },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 100.0, qty = 100.0, unit = "{0} g" },
   { name = "Bột tàn mì", food = "bot-bap", g = 150.0, qty = 150.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 3.0, qty = 3.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0, qty = 3.0, unit = "{0} g" },
   { name = "Nước thường", qty = 2.0, unit = "{0} muỗng cà phê" },
 ]
 
@@ -32450,7 +32459,8 @@ tips = [
 summary = "Bánh nướng vỏ mật ong, nhân khoai môn dẻo ôm lớp mochi mềm và trứng muối chà bông mặn ngọt."
 photo = "xong"
 photo_alt = "Bánh Trung Thu bẻ đôi thấy nhân khoai môn tím, mochi và trứng muối"
-warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
+warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ. Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 75 g đường phèn thay vì 100 g", food = "duong-kinh", g = 25.0 },
   { text = "Dùng 75 g sữa đặc thay vì 100 g", food = "sua-dac", g = 25.0 },
@@ -32465,7 +32475,7 @@ notes = [
   "Mạch nha glucose tính theo si rô bắp.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-do-an-de-hoc", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "DSt6fcSMijc"
@@ -32628,7 +32638,7 @@ body = [
 ]
 done = "Bột chín trong đều từ đáy tới mặt."
 photos = [
-  { file = "b4", alt = "Rây bột mochi vào khuôn" },
+  { file = "b4", alt = "Rây lọc và khuôn silicone tím để hấp mochi" },
 ]
 
 [[recipe.steps]]
@@ -32830,7 +32840,7 @@ items = [
 [[recipe.parts]]
 title = "Nước cốt dừa đường"
 items = [
-  { name = "Đường cát", food = "duong-kinh", g = 280.0, qty = 1.0, unit = "{0} 2/3 cúp", assumed = true },
+  { name = "Đường cát", food = "duong-kinh", g = 280.0, qty = 1.67, unit = "{0} cúp", assumed = true },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 170.0, qty = 0.5, unit = "{0} lon", assumed = true },
   { name = "Kem tươi", food = "kem-tuoi", g = 130.0, qty = 130.0, unit = "{0} ml", assumed = true },
   { name = "Vani nước", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
@@ -33049,7 +33059,6 @@ notes = [
   "Phi hành dùng 50 ml dầu, phần dầu thu lại cân được 40 g và trộn hết vào nhân.",
   "Chà bông chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -33084,7 +33093,7 @@ items = [
   { name = "Bơ động vật", food = "bo", g = 70.0 },
   { name = "Muối", food = "muoi-an", g = 3.0 },
   { name = "Đường bột", food = "duong-bot", g = 20.0 },
-  { name = "Bột nổi", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 200.0 },
 ]
 
@@ -34116,7 +34125,6 @@ notes = [
   "Mè kênh ghi 100–150 g, QHealth tính 100 g.",
   "Bột sữa dừa tính tạm theo sữa bột, thật ra béo hơn.",
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -34144,7 +34152,7 @@ title = "Vỏ bánh"
 items = [
   { name = "Bột nếp", food = "bot-gao", g = 400.0 },
   { name = "Bột gạo", food = "bot-gao", g = 30.0 },
-  { name = "Bột nổi", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Nước", qty = 300.0, unit = "{0} g" },
   { name = "Đường cát", food = "duong-kinh", g = 150.0 },
   { name = "Khoai lang chín", food = "khoai-lang", g = 80.0 },
@@ -34416,6 +34424,7 @@ tips = [
 summary = "Vỏ su nở phồng, giòn chắc, ruột rỗng; bơm nhân kem caramel đặc mịn, thơm mùi đường thắng."
 photo = "xong"
 photo_alt = "Bánh su kem caramel rắc đường bột trên thớt"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bỏ mật ong, bớt 21 g đường ngọt", food = "mat-ong", g = 21.0 },
 ]
@@ -34423,7 +34432,7 @@ notes = [
   "Mẻ ra 16 bánh su nhỏ. QHealth chia 8 phần, mỗi phần 2 bánh.",
   "Thích ăn lạt thì bỏ mật ong trong nhân.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "Evl5nT2HTMU"
@@ -34947,7 +34956,7 @@ tips = [
 ]
 summary = "Cốt cupcake có kem tươi nên mềm ẩm, không khô khi để qua đêm. Trang trí kem mascarpone béo nhẹ, ít ngọt."
 photo = "xong"
-photo_alt = "Cupcake vani phủ kem mascarpone trắng trên rây"
+photo_alt = "Cupcake vani phủ kem mascarpone trắng trên vỉ"
 lighter = [
   { text = "Dùng 120 g đường cho cốt bánh thay vì 150 g", food = "duong-kinh", g = 30.0 },
 ]
@@ -34955,7 +34964,7 @@ notes = [
   "Mẻ ra 12 cupcake khuôn thường (khuôn lớn hơn được 10 cái). QHealth tính mỗi người 1 cái.",
   "Công thức kênh tham khảo từ sách Det Søte Liv của Kristine Ilstad.",
   "Mascarpone tính theo phô mai kem, thật ra béo hơn.",
-  "Bột nổi, Muối nở, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -34971,8 +34980,8 @@ viewed = "2026-12-26"
 title = "Cốt cupcake"
 items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 165.0, qty = 1.5, unit = "{0} cup" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 4.0, qty = 0.75, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0, qty = 0.75, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} nhúm" },
   { name = "Đường cát", food = "duong-kinh", g = 150.0, qty = 0.75, unit = "{0} cup" },
   { name = "Bơ lạt mềm", food = "bo", g = 125.0, qty = 9.0, unit = "{0} muỗng canh" },
@@ -35083,7 +35092,7 @@ body = [
 done = "Các ô bột đều nhau."
 tip = "Khuôn giấy đứng một mình dễ để bột chảy ra, nên đặt trong khuôn."
 photos = [
-  { file = "b4", alt = "Khuôn cupcake lót giấy" },
+  { file = "b4", alt = "Khuôn cupcake, một ô đã đặt giấy lót" },
 ]
 
 [[recipe.steps]]
@@ -35303,7 +35312,7 @@ body = [
 ]
 done = "Hạt nếp nở nhẹ, ráo nước."
 photos = [
-  { file = "b3", alt = "Nếp ngâm đổ ra rây để ráo" },
+  { file = "b3", alt = "Sắp đổ thau nếp ngâm ra rây để ráo" },
 ]
 
 [[recipe.steps]]
@@ -35425,7 +35434,7 @@ body = [
 ]
 done = "Ba bánh vuông vức, chắc tay."
 photos = [
-  { file = "b8", alt = "Bánh chưng bọc giấy nhôm cột dây" },
+  { file = "b8", alt = "Bánh chưng đã bọc giấy nhôm, chưa cột dây" },
 ]
 
 [[recipe.steps]]
@@ -35505,7 +35514,7 @@ lighter = [
 notes = [
   "Ra 12 cookies óc chó (25–26 g bột mỗi viên) và 20 cookies đậu phộng (20 g mỗi viên), mỗi người khoảng 2 cái.",
   "Gam trứng phết mặt là QHealth ước lượng phần bám trên bánh.",
-  "Bột nổi, Đường vani (tùy chọn) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani (tùy chọn) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -35522,7 +35531,7 @@ title = "Cookies óc chó"
 items = [
   { name = "Dầu ăn", food = "dau-an", g = 60.0 },
   { name = "Trứng gà", food = "trung-ga", g = 55.0, qty = 1.0, unit = "{0} quả", assumed = true },
-  { name = "Bột nổi", g = 3.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0 },
   { name = "Đường vani (tùy chọn)", g = 4.0 },
   { name = "Đường cát", food = "duong-kinh", g = 50.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 120.0 },
@@ -35538,7 +35547,7 @@ items = [
   { name = "Trứng gà", food = "trung-ga", g = 55.0, qty = 1.0, unit = "{0} quả", assumed = true },
   { name = "Đường cát", food = "duong-kinh", g = 60.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 175.0 },
-  { name = "Bột nổi", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
   { name = "Đậu phộng rang", food = "lac", g = 10.0 },
   { name = "Trứng phết mặt", food = "trung-ga", g = 20.0, qty = 1.0, unit = "{0} quả", assumed = true },
 ]
@@ -35598,7 +35607,7 @@ title = "Phết trứng, nướng 175 °C"
 art = "lo-nuong"
 start = 285
 end = 365
-brief = "Phết trứng đánh tan lên mặt, gắn nửa hạt óc chó. Nướng 175 °C, hai lửa, không quạt, giữa lò, 20 phút. Để nguội trên rắc."
+brief = "Phết trứng đánh tan lên mặt, gắn nửa hạt óc chó. Nướng 175 °C, hai lửa, không quạt, giữa lò, 20 phút. Để nguội trên giá lưới."
 time = "20 phút"
 heat = "Lò 175 °C"
 uses = [
@@ -35612,10 +35621,10 @@ body = [
   "Chuyển bánh ra rắc.",
 ]
 done = "Bánh nở, mặt vàng bóng."
-why = "Để trên rắc bánh không đọng hơi, giòn lâu."
+why = "Để trên giá lưới bánh không đọng hơi, giòn lâu."
 photos = [
   { file = "b3", alt = "Gắn óc chó lên viên bột" },
-  { file = "b3b", alt = "Cookies óc chó nguội trên rắc" },
+  { file = "b3b", alt = "Cookies óc chó để nguội trên vỉ" },
 ]
 
 [[recipe.steps]]
@@ -35671,7 +35680,7 @@ title = "Nướng cookies đậu phộng"
 art = "lo-nuong"
 start = 552
 end = 610
-brief = "Nướng 180 °C có quạt (không quạt thì 200 °C), giữa lò, 16–18 phút. Để trên rắc khoảng 10 phút cho giòn rồi cất hộp kín."
+brief = "Nướng 180 °C có quạt (không quạt thì 200 °C), giữa lò, 16–18 phút. Để trên giá lưới khoảng 10 phút cho giòn rồi cất hộp kín."
 time = "16–18 phút"
 heat = "Lò 180 °C quạt"
 uses = [
@@ -35997,7 +36006,7 @@ lighter = [
 notes = [
   "Cả hai mẻ bánh và mứt, QHealth chia khoảng 12 phần ăn tráng miệng. Số bánh tùy bạn đổ lớn hay nhỏ.",
   "Sữa chua loãng là loại buttermilk hoặc sữa chua uống không đường, để ấm bằng nhiệt độ phòng.",
-  "Bột nổi, Muối nở, Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -36023,7 +36032,7 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 80.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 260.0 },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 206.0, qty = 200.0, unit = "{0} ml" },
   { name = "Bơ tráng chảo", food = "bo", g = 5.0, unit = "ít", assumed = true },
 ]
@@ -36034,7 +36043,7 @@ items = [
   { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả" },
   { name = "Đường cát", food = "duong-kinh", g = 100.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 280.0 },
-  { name = "Muối nở", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Muối nở", food = "muoi-no", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Bột khai", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Sữa chua loãng", food = "sua-chua", g = 460.0, qty = 450.0, unit = "{0} ml", assumed = true },
   { name = "Bơ đun chảy", food = "bo", g = 28.0, qty = 2.0, unit = "{0} muỗng canh" },
@@ -36182,7 +36191,7 @@ body = [
 done = "Bột đều, không vón cục, đặc vừa."
 tip = "Sữa chua quá lạnh làm bơ đông lại, nên để ấm phòng."
 photos = [
-  { file = "b6", alt = "Bột sveler đã trộn đều" },
+  { file = "b6", alt = "Bột khô rây lên hỗn hợp trứng, chưa trộn" },
 ]
 
 [[recipe.steps]]
@@ -36226,7 +36235,7 @@ body = [
 ]
 done = "Bánh còn ấm, mứt chua ngọt đã nguội bớt."
 photos = [
-  { file = "b8", alt = "Bánh được phết mứt trên đĩa" },
+  { file = "b8", alt = "Phết mứt lên bánh, bánh bày trên thớt gỗ" },
 ]
 
 [[recipe]]
@@ -38162,6 +38171,7 @@ tips = [
 summary = "Vỏ bột hấp dẻo mềm cả khi để lạnh, nhân kem phô mai trộn đậu xanh, cà phê sữa và bánh Oreo, lăn vụn Oreo bên ngoài."
 photo = "xong"
 photo_alt = "Bánh dẻo lạnh lăn vụn Oreo cắt đôi thấy nhân kem lốm đốm bánh"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 160 g kem phô mai thay vì 200 g", food = "pho-mai-kem", g = 40.0 },
   { text = "Dùng 10 g đường bột trong vỏ thay vì 20 g", food = "duong-bot", g = 10.0 },
@@ -38175,7 +38185,7 @@ notes = [
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
   "Bột tàn mì tính theo bột bắp, lượng tinh bột gần bằng nhau.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "J892TIznPhs"
@@ -39865,7 +39875,7 @@ body = [
 done = "Thịt tơi, ráo nước; nấm nở mềm."
 tip = "Muốn thịt đỡ khô, thêm ½ muỗng cà phê bột nổi lúc ngâm. Ăn nhà có thể xào thẳng."
 photos = [
-  { file = "b3", alt = "Thịt heo xay ngâm trong nồi nước" },
+  { file = "b3", alt = "Thịt heo xay trong nồi, rắc bột trắng" },
 ]
 
 [[recipe.steps]]
@@ -40652,7 +40662,7 @@ body = [
 done = "Lòng đỏ chín mềm, tán mịn."
 tip = "Nướng chín cũng được."
 photos = [
-  { file = "b1", alt = "Rây lòng đỏ trứng muối" },
+  { file = "b1", alt = "Rây lưới đặt trên chén sứ trắng" },
 ]
 
 [[recipe.steps]]
@@ -41842,7 +41852,7 @@ body = [
 ]
 done = "Cùi bưởi thấm đều nước đường."
 photos = [
-  { file = "b5", alt = "Đảo cùi bưởi với nước đường" },
+  { file = "b5", alt = "Đảo cùi bưởi trong nồi trên lửa lớn" },
 ]
 
 [[recipe.steps]]
@@ -41999,7 +42009,6 @@ lighter = [
 notes = [
   "Mẻ ra 16 bánh, khuôn miệng 7 cm, mỗi người 1 bánh.",
   "Bột sữa loại cho bé trên 1 tuổi dùng được; loại nguyên kem thì ngon hơn.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -42031,7 +42040,7 @@ items = [
   { name = "Đường bột", food = "duong-bot", g = 100.0, qty = 100.0, unit = "{0} g" },
   { name = "Bột sữa", food = "sua-bot", g = 40.0, qty = 40.0, unit = "{0} g" },
   { name = "Bột bắp", food = "bot-bap", g = 4.0, qty = 4.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 2.0, qty = 2.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 2.0, unit = "{0} g" },
   { name = "Sữa béo", food = "sua-beo", g = 120.0, qty = 120.0, unit = "{0} g" },
   { name = "Trứng gà", food = "trung-ga", g = 110.0, qty = 2.0, unit = "{0} quả", assumed = true },
 ]
@@ -42510,7 +42519,7 @@ notes = [
   "Bột tàn mì tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
-  "Nấm mèo khô, Bột nổi, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Nấm mèo khô, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -42542,7 +42551,7 @@ items = [
   { name = "Muối ướp thịt", food = "muoi-an", g = 1.5, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm ướp", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.5, qty = 0.33, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.5, qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Nước", qty = 100.0, unit = "{0} ml" },
   { name = "Hành tây", food = "hanh-tay", g = 400.0, qty = 400.0, unit = "{0} g" },
   { name = "Dầu xào hành", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -42716,7 +42725,7 @@ body = [
 ]
 done = "Thịt chín hẳn, không còn hồng, mướt và tươm dầu."
 photos = [
-  { file = "b6", alt = "Xào thịt cùng tôm khô trong chảo" },
+  { file = "b6", alt = "Phi hành tỏi băm trong chảo dầu" },
 ]
 
 [[recipe.steps]]
@@ -43234,7 +43243,7 @@ body = [
 ]
 done = "Lòng trắng bóng dẻo, nhấc que có chóp hơi cong; bột mịn, còn phồng."
 photos = [
-  { file = "b3", alt = "Trộn lòng trắng đánh bông vào lòng đỏ" },
+  { file = "b3", alt = "Trộn hỗn hợp trắng bông trong tô thủy tinh" },
 ]
 
 [[recipe.steps]]
@@ -43308,7 +43317,7 @@ body = [
 ]
 done = "Khối bột dẻo lại, không còn chỗ bột trắng."
 photos = [
-  { file = "b6", alt = "Rây bột màu hồng vào khuôn hấp" },
+  { file = "b6", alt = "Đặt rây lên khuôn để lọc bột" },
 ]
 
 [[recipe.steps]]
@@ -43356,7 +43365,7 @@ body = [
 done = "Bánh tròn, kín, không lòi kem."
 photos = [
   { file = "b8", alt = "Đặt vỏ mochi vào chén" },
-  { file = "b8b", alt = "Đặt nhân lên lớp kem trong vỏ" },
+  { file = "b8b", alt = "Đặt miếng cốt bánh lên vỏ có nhân đỏ" },
 ]
 
 [[recipe.steps]]
@@ -43695,7 +43704,7 @@ notes = [
   "Ba mẻ ra 20 cái sô cô la phủ đường, 12 cái nam việt quất, 20 cái nhân biscoff. QHealth chia 26 phần, mỗi phần 2 cái.",
   "Bột ca cao 50 g của vị thứ ba lấy theo lời hướng dẫn, bảng nguyên liệu của kênh không ghi. Đường bột áo bánh có thể còn dư.",
   "Bơ biscoff tính tạm theo kem hạt phỉ sô cô la.",
-  "Vani, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -43719,7 +43728,7 @@ items = [
   { name = "Bột mì", food = "bot-mi", g = 120.0, qty = 120.0, unit = "{0} g" },
   { name = "Bột sữa", food = "sua-bot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường bột áo", food = "duong-bot", g = 40.0, qty = 40.0, unit = "{0} g" },
 ]
 
@@ -43735,7 +43744,7 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0, qty = 180.0, unit = "{0} g" },
   { name = "Bột sữa", food = "sua-bot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Nam việt quất khô", food = "nam-viet-quat-kho", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Sô cô la chip", food = "so-co-la", g = 50.0, qty = 50.0, unit = "{0} g" },
 ]
@@ -43752,7 +43761,7 @@ items = [
   { name = "Bột ca cao (vị 3)", food = "bot-cacao", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Bột sữa", food = "sua-bot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bơ biscoff", food = "kem-hat-phi", g = 150.0, qty = 150.0, unit = "{0} g" },
 ]
 
@@ -43846,7 +43855,7 @@ body = [
 done = "Mặt bánh nứt hoa, vỏ se giòn, ruột còn mềm."
 tip = "Bánh mới ra lò rất mềm. Nướng lâu thì khô."
 photos = [
-  { file = "b4", alt = "Bánh trên khay trước khi nướng" },
+  { file = "b4", alt = "Bánh đã nứt mặt trên khay nướng" },
   { file = "b4b", alt = "Bánh nứt mặt sau khi nướng" },
 ]
 
@@ -44707,7 +44716,7 @@ body = [
 ]
 done = "Nước đục, đậu mềm bùi, vỏ mềm hơi dai."
 photos = [
-  { file = "b3", alt = "Hớt bọt nồi đậu" },
+  { file = "b3", alt = "Nồi đậu xanh sôi nổi bọt" },
   { file = "b3b", alt = "Muỗng đậu xanh đã mềm" },
 ]
 
@@ -45058,7 +45067,7 @@ body = [
 done = "Kem bơ mịn, bông, không tách nước."
 why = "Nước đường còn nóng sẽ làm chảy bơ."
 photos = [
-  { file = "b7", alt = "Nấu nước đường trên bếp" },
+  { file = "b7", alt = "Chỉnh mức lửa trên bảng điều khiển bếp từ" },
   { file = "b7b", alt = "Đánh kem bơ dừa" },
 ]
 
@@ -45658,6 +45667,7 @@ tips = [
 summary = "Bánh nướng nặn tay hình heo con, không cần khuôn, vỏ mật ong, nhân đậu xanh sữa trà xanh mịn dẻo."
 photo = "xong"
 photo_alt = "Chiếc bánh Trung Thu hình heo con vàng nâu"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 70 g đường phèn thay vì 100 g", food = "duong-kinh", g = 30.0 },
   { text = "Dùng 70 g sữa đặc thay vì 100 g", food = "sua-dac", g = 30.0 },
@@ -45668,7 +45678,7 @@ notes = [
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Bột trà xanh, Màu nâu thực phẩm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "NukAbXdft0Q"
@@ -45762,7 +45772,7 @@ body = [
 ]
 done = "Nhân dẻo mịn, sờ không dính, còn khoảng 720 g."
 photos = [
-  { file = "b2", alt = "Rây hỗn hợp trà xanh" },
+  { file = "b2", alt = "Rây lưới đặt trên miệng nồi" },
   { file = "b2b", alt = "Sên nhân trà xanh trong chảo" },
 ]
 
@@ -46155,7 +46165,6 @@ notes = [
   "Mẻ ra 3 bánh khuôn 8 x 14 cm. QHealth chia 6 phần, mỗi phần nửa bánh.",
   "Nướng nồi chiên không dầu, kênh khuyên giảm còn 130 g bột năng và 9 g bột mì cho bánh dẻo hơn.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -46176,8 +46185,8 @@ items = [
   { name = "Kem tươi", food = "kem-tuoi", g = 45.0 },
   { name = "Bột năng", food = "bot-bap", g = 150.0 },
   { name = "Bột mì", food = "bot-mi-banh", g = 15.0 },
-  { name = "Bột nổi", g = 4.0 },
-  { name = "Muối nở", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0 },
+  { name = "Muối nở", food = "muoi-no", g = 2.0 },
 ]
 
 [[recipe.parts]]
@@ -46725,7 +46734,7 @@ notes = [
   "Hai bánh làm riêng, làm một loại cũng được.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Men khô ngọt, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men khô ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -46757,7 +46766,7 @@ items = [
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 200.0, unit = "số 8" },
   { name = "Bột năng", food = "bot-bap", g = 200.0, qty = 1.0, unit = "{0} gói nhỏ", assumed = true },
   { name = "Men khô ngọt", g = 4.0, qty = 1.0, unit = "{0} gói nhỏ", assumed = true },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu hướng dương", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
 ]
 
@@ -47130,7 +47139,7 @@ body = [
 ]
 done = "Miếng vỏ tròn, giữa dày, mép mỏng."
 photos = [
-  { file = "b5", alt = "Cán viên bột thành miếng vỏ tròn" },
+  { file = "b5", alt = "Cắt khối bột chia phần" },
 ]
 
 [[recipe.steps]]
@@ -47813,8 +47822,8 @@ tips = [
 summary = "Nếp ngâm thẳng với nước vôi trong và chất kiềm nên chỉ cần vài tiếng tới qua đêm, rồi gói lá tre, nấu nồi áp suất. Bánh trong, dẻo, chấm mật."
 photo = "xong"
 photo_alt = "Đĩa bánh tro trong màu hổ phách cắt khoanh"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Trộn nếp với 2 g muối thay vì 3 g", food = "muoi-an", g = 1.0 },
 ]
@@ -47921,7 +47930,7 @@ done = "Bóp nhẹ hạt nếp thì bể dễ dàng, miết thấy hơi dẻo."
 tip = "Đừng cho nhiều nước, kiềm bị loãng thì phải ngâm lâu hơn."
 why = "Nếp khô hút nước kiềm nhanh nên không cần ngâm 2–3 ngày."
 photos = [
-  { file = "b3", alt = "Nếp nở sau khi nghỉ 45 phút" },
+  { file = "b3", alt = "Cận cảnh nước trắng đục đang để lắng" },
   { file = "b3b", alt = "Thố nếp đậy nắp đang ngâm" },
 ]
 
@@ -48259,7 +48268,7 @@ body = [
 ]
 done = "Bột lỏng sánh, mịn, không hột."
 photos = [
-  { file = "b5", alt = "Cân bột nếp vào tô nước dầu" },
+  { file = "b5", alt = "Cân tinh bột bắp vào tô thủy tinh" },
 ]
 
 [[recipe.steps]]
@@ -48345,7 +48354,7 @@ body = [
 ]
 done = "Bánh phủ đậu vàng đều, không còn dính nhau."
 photos = [
-  { file = "b9", alt = "Lăn bánh trong đậu xanh" },
+  { file = "b9", alt = "Đậu xanh tán tơi trong khay" },
 ]
 
 [[recipe]]
@@ -48695,7 +48704,7 @@ lighter = [
 notes = [
   "Mẻ này ra 5 bánh trong chén đường kính 7 cm, cao 4 cm, mỗi người 1 bánh.",
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
-  "Men instant, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -48722,7 +48731,7 @@ items = [
 [[recipe.parts]]
 title = "Thêm sau khi ủ"
 items = [
-  { name = "Bột nổi", g = 5.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 5.0 },
   { name = "Nước pha bột nổi", qty = 5.0, unit = "{0} g" },
   { name = "Mỡ heo", food = "mo-lon", g = 8.0 },
   { name = "Tinh chất lá dứa", unit = "tùy thích" },
@@ -48748,7 +48757,7 @@ body = [
 ]
 done = "Không còn thấy hạt men."
 photos = [
-  { file = "b1", alt = "Đổ nước cốt dừa vào tô men và sữa" },
+  { file = "b1", alt = "Đổ nước cốt dừa từ lon vào tô thủy tinh" },
 ]
 
 [[recipe.steps]]
@@ -49924,7 +49933,7 @@ notes = [
   "Một mẻ khuôn 34,5x24 cm. Kênh không ghi số người ăn; QHealth chia 24 miếng.",
   "Cần hơn 500 g cà rốt nguyên củ để được 400 g sợi. Nước cam 50 ml kênh dùng trong video, mô tả không ghi.",
   "Cà rốt rắc mặt 1 củ, QHealth ước lượng 80 g.",
-  "Bột nổi, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -49941,7 +49950,7 @@ title = "Cốt bánh"
 items = [
   { name = "Cà rốt bào sợi", food = "ca-rot", g = 400.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 280.0 },
-  { name = "Bột nổi", g = 7.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 7.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Bột quế", qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Đường cát", food = "duong-kinh", g = 280.0 },
   { name = "Dầu ăn", food = "dau-an", g = 260.0, qty = 300.0, unit = "{0} ml" },
@@ -50808,7 +50817,7 @@ body = [
 ]
 done = "Có một nồi cà phê sữa dừa và 200 ml nước lá dứa xanh."
 photos = [
-  { file = "b2", alt = "Lọc nước lá dứa qua rây" },
+  { file = "b2", alt = "Rây đặt trên ca đong thủy tinh còn trống" },
 ]
 
 [[recipe.steps]]
@@ -50954,6 +50963,7 @@ tips = [
 summary = "Ổ bánh nhỏ có yến mạch, hạt lanh và mè, nướng sát nhau trong khuôn. Vỏ giòn xốp, ruột mềm và hơi dai."
 photo = "xong"
 photo_alt = "Rổ bánh mì tròn rắc yến mạch, vỏ vàng nâu"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 4 g muối thay vì 6 g", food = "muoi-an", g = 2.0 },
   { text = "Dùng 15 g dầu thay vì 30 g", food = "dau-an", g = 15.0 },
@@ -50964,7 +50974,7 @@ notes = [
   "Hạt lanh tính theo hạt chia.",
   "Men nở khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "QaxVC7rpc2A"
@@ -51777,7 +51787,7 @@ body = [
 ]
 done = "Mặt bánh vàng, hoa văn sắc."
 photos = [
-  { file = "b10", alt = "Rây hỗn hợp trứng phết mặt" },
+  { file = "b10", alt = "Rây đặt trên ly, bên cạnh là chén trứng" },
 ]
 
 [[recipe.steps]]
@@ -51830,6 +51840,7 @@ tips = [
 summary = "Bánh nướng chay không trứng, không mỡ đường, nhân nhiều loại hạt và trái cây khô dẻo thơm, vỏ mật ong mềm dần sau 2 ngày."
 photo = "xong"
 photo_alt = "Bánh Trung Thu chay bẻ đôi thấy nhân hạt và trái cây khô"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 20 g mật ong trong nhân thay vì 40 g", food = "mat-ong", g = 20.0 },
   { text = "Dùng 20 g dầu trong nhân thay vì 30 g", food = "dau-an", g = 10.0 },
@@ -51840,7 +51851,7 @@ notes = [
   "Bột bánh dẻo tính theo bột gạo, lượng tinh bột gần bằng nhau.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "RNnZ8nM4YJY"
@@ -52939,7 +52950,7 @@ lighter = [
 notes = [
   "Mẻ được 10 bánh, mỗi chén cao 4 cm, đường kính 6 cm, dung tích 70 ml, đổ 60 ml bột. QHealth chia 5 người ăn, mỗi người 2 bánh.",
   "Nước lá dứa xay từ 40 g lá dứa và 100 ml nước, chỉ dùng 50–70 ml.",
-  "Men instant, Lá dứa, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men instant, Lá dứa chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -52963,7 +52974,7 @@ items = [
   { name = "Nước lá dứa", unit = "50–70 ml" },
   { name = "Lá dứa", g = 40.0, qty = 40.0, unit = "{0} g" },
   { name = "Dầu dừa", food = "dau-dua", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
-  { name = "Muối nở", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 7.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Dầu thoa chén", food = "dau-an", g = 3.0, unit = "ít", assumed = true },
 ]
@@ -53031,7 +53042,7 @@ done = "Bột hơi đặc, chảy xuống thành dải, không loãng."
 tip = "Bột loãng thì hấp xong bánh bị xẹp."
 photos = [
   { file = "b3", alt = "Rót nước lá dứa vào bột" },
-  { file = "b3b", alt = "Bột màu xanh mịn, hơi đặc" },
+  { file = "b3b", alt = "Bột trắng loang vệt nước lá dứa đang trộn" },
 ]
 
 [[recipe.steps]]
@@ -53350,7 +53361,7 @@ body = [
 ]
 done = "Bánh chín, hơi phồng lên, để nguội sẽ co lại."
 photos = [
-  { file = "b6", alt = "Lớp mặt xanh sau khi hấp" },
+  { file = "b6", alt = "Xửng tre đậy nắp đang hấp bánh" },
 ]
 
 [[recipe.steps]]
@@ -54197,7 +54208,7 @@ body = [
 done = "Bánh tròn, mí kín và mịn."
 tip = "Mí không mịn thì nướng dễ nứt."
 photos = [
-  { file = "b7", alt = "Đặt nhân vào vỏ bột" },
+  { file = "b7", alt = "Viên bột vỏ ấn lõm trên tay, chờ gói nhân" },
 ]
 
 [[recipe.steps]]
@@ -54418,7 +54429,7 @@ body = [
 done = "Cân được 1.150–1.200 g; còn nóng thì loãng, nguội sẽ sệt."
 why = "Cân là cách chắc nhất để biết nước đường đã đạt."
 photos = [
-  { file = "b6", alt = "Hớt bọt khi nước đường gần đạt" },
+  { file = "b6", alt = "Nồi nước đường sậm màu đang sôi nổi bọt" },
 ]
 
 [[recipe.steps]]
@@ -54476,7 +54487,6 @@ lighter = [
 notes = [
   "Mẻ này được khoảng 34–35 bánh nhỏ, mỗi bánh 12 g bột. QHealth chia 10 phần, mỗi phần hơn 3 bánh.",
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -54496,7 +54506,7 @@ items = [
   { name = "Rượu khử tanh", unit = "một ít" },
   { name = "Bột mì số 8", food = "bot-mi-banh", g = 180.0, qty = 180.0, unit = "{0} g" },
   { name = "Bột bắp", food = "bot-bap", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 2.0, qty = 2.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 2.0, unit = "{0} g" },
   { name = "Đường cát", food = "duong-kinh", g = 30.0, qty = 30.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} g" },
   { name = "Đường bột", food = "duong-bot", g = 30.0, qty = 30.0, unit = "{0} g" },
@@ -54636,7 +54646,7 @@ body = [
 ]
 done = "Bánh chắc, đều nhau, không nứt vỡ."
 photos = [
-  { file = "b6", alt = "Ấn bột vào khuôn hoa" },
+  { file = "b6", alt = "Tay cầm khuôn cắt hình hoa trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -54711,6 +54721,7 @@ tips = [
 summary = "Nhân đậu xanh sên mịn, vỏ mật ong, nướng hai lần ở 200 °C. Bánh giữ nét, để 1–2 ngày vỏ mềm ngon."
 photo = "xong"
 photo_alt = "Hai bánh trung thu nướng vàng in hoa văn rõ nét"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 160 g đường thay vì 200 g trong nhân", food = "duong-kinh", g = 40.0 },
   { text = "Dùng 110 g dầu dừa thay vì 140 g", food = "dau-dua", g = 30.0 },
@@ -54725,7 +54736,7 @@ notes = [
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "TcR4b8_vhlk"
@@ -54835,7 +54846,7 @@ done = "Nhân gom khối, ấn tay không dính; được khoảng 1050 g."
 tip = "Đừng sên khô quá, nguội nhân sẽ cứng."
 why = "Cho dầu lúc còn lỏng thì nhân không tách dầu."
 photos = [
-  { file = "b3", alt = "Cho dầu vào chảo nhân đang sên" },
+  { file = "b3", alt = "Cho bột pha nước vào chảo nhân đang sên" },
   { file = "b3b", alt = "Khối nhân đậu xanh đã đạt" },
 ]
 
@@ -54979,7 +54990,7 @@ lighter = [
 ]
 notes = [
   "Mẻ này được khoảng 6 cái bánh đường kính 16 cm, kẹp đôi thành 3 cặp. QHealth chia 6 phần ăn.",
-  "Bột nổi, Muối nở (tùy chọn), Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -55006,8 +55017,8 @@ items = [
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 120.0, qty = 0.5, unit = "{0} cup" },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 120.0, qty = 0.5, unit = "{0} cup" },
   { name = "Bột bánh", food = "bot-mi-banh", g = 180.0, qty = 1.25, unit = "{0} cup" },
-  { name = "Bột nổi", g = 3.0 },
-  { name = "Muối nở (tùy chọn)", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0 },
+  { name = "Muối nở (tùy chọn)", food = "muoi-no", g = 2.0 },
   { name = "Vani", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
 ]
@@ -55079,7 +55090,7 @@ body = [
 done = "Trứng đường đều màu, không còn lợn cợn đường."
 photos = [
   { file = "b3", alt = "Cho bột nổi vào tô bột bánh" },
-  { file = "b3b", alt = "Đánh trứng với đường trong tô" },
+  { file = "b3b", alt = "Đổ đường vào tô trứng" },
 ]
 
 [[recipe.steps]]
@@ -55317,7 +55328,7 @@ body = [
 ]
 done = "Sợi phổ tai nở mềm, không còn nhớt và cát."
 photos = [
-  { file = "b3", alt = "Phổ tai ngâm trong tô" },
+  { file = "b3", alt = "Phổ tai khô trong tô thủy tinh" },
 ]
 
 [[recipe.steps]]
@@ -55466,6 +55477,7 @@ tips = [
 summary = "Bánh mì ngọt nhồi bằng sữa nấu với kem phô mai, không dùng trứng. Ruột mềm xốp, thơm béo, mặt phết bơ mặn."
 photo = "xong"
 photo_alt = "Khay bánh mì tròn mặt vàng bóng vừa nướng xong"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 90 g đường bột thay vì 120 g", food = "duong-bot", g = 30.0 },
 ]
@@ -55475,7 +55487,7 @@ notes = [
   "Bột làm bánh mì tính theo bột mì thường, thật ra nhiều đạm hơn một chút.",
   "Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "TqyjLkbV5OY"
@@ -56265,7 +56277,7 @@ notes = [
   "Mẻ này được 36 bánh nhỏ (mỗi viên bột khoảng 27 g, 20 g nhân), mỗi vị 12 bánh. QHealth chia 18 phần, mỗi phần 2 bánh.",
   "Kênh để bánh ở ngăn mát khoảng 15–18 °C vì lạnh 4–5 °C bánh bị cứng. Vì nhân có trứng sữa, QHealth khuyên cất tủ lạnh và để bớt lạnh ít phút trước khi ăn.",
   "Bột làm bánh mì tính theo bột mì thường, thật ra nhiều đạm hơn một chút.",
-  "Lá dứa, Tinh chất lá dứa, Bột nổi, Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Lá dứa, Tinh chất lá dứa, Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -56290,7 +56302,7 @@ title = "Nhân sầu riêng"
 items = [
   { name = "Sầu riêng", food = "sau-rieng", g = 100.0, unit = "cơm" },
   { name = "Đường", food = "duong-kinh", g = 15.0, unit = "để sên" },
-  { name = "Sữa tươi", food = "sua-bo-tuoi", g = 250.0, qty = 50.0, unit = "{0} + 200 g" },
+  { name = "Sữa tươi", food = "sua-bo-tuoi", g = 250.0 },
   { name = "Bột bắp", food = "bot-bap", g = 20.0 },
   { name = "Lòng đỏ", food = "long-do-trung", g = 36.0, qty = 2.0, unit = "{0} cái" },
   { name = "Kem tươi", food = "kem-tuoi", g = 80.0 },
@@ -56311,7 +56323,7 @@ items = [
 [[recipe.parts]]
 title = "Nhân cà phê"
 items = [
-  { name = "Sữa tươi", food = "sua-bo-tuoi", g = 250.0, qty = 50.0, unit = "{0} + 200 g" },
+  { name = "Sữa tươi", food = "sua-bo-tuoi", g = 250.0 },
   { name = "Bột bắp", food = "bot-bap", g = 20.0 },
   { name = "Lòng đỏ", food = "long-do-trung", g = 36.0, qty = 2.0, unit = "{0} cái" },
   { name = "Kem tươi", food = "kem-tuoi", g = 80.0 },
@@ -56327,7 +56339,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 1.0 },
   { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả" },
   { name = "Bột mì", food = "bot-mi", g = 110.0, unit = "35+40+35 g" },
-  { name = "Bột nổi", g = 3.0, qty = 0.75, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0, qty = 0.75, unit = "{0} muỗng cà phê" },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 10.0, unit = "vị cà phê" },
   { name = "Cà phê hòa tan", food = "ca-phe-hoa-tan", g = 4.0 },
   { name = "Nước lá dứa", qty = 10.0, unit = "{0} g" },
@@ -56401,7 +56413,7 @@ body = [
 done = "Sầu riêng đặc, trong bóng."
 why = "Không sên thì sầu riêng ra nước làm nhân bị lỏng."
 photos = [
-  { file = "b2", alt = "Nồi sầu riêng đang sên trên bếp" },
+  { file = "b2", alt = "Tay bấm chỉnh bếp từ cạnh nồi" },
 ]
 
 [[recipe.steps]]
@@ -56584,7 +56596,7 @@ body = [
 ]
 done = "Bánh căng nhẹ, vụn phủ đều, tơi."
 photos = [
-  { file = "b10", alt = "Rây vụn bông lan lên bánh" },
+  { file = "b10", alt = "Chà bông lan qua rây thành vụn trên đĩa" },
 ]
 
 [[recipe]]
@@ -57160,7 +57172,7 @@ body = [
 ]
 done = "Nước sánh, còn khoảng 50 ml."
 photos = [
-  { file = "b6", alt = "Nồi nhỏ nước sốt đang được cô" },
+  { file = "b6", alt = "Múc nước kho từ hộp sang nồi nhỏ" },
 ]
 
 [[recipe.steps]]
@@ -57230,7 +57242,7 @@ body = [
 ]
 done = "Bánh mềm nóng, kẹp đầy đặn, ăn ngay."
 photos = [
-  { file = "b9", alt = "Bánh bao kẹp thịt được chan nước sốt" },
+  { file = "b9", alt = "Gắp hành lá vào bánh bao kẹp thịt" },
 ]
 
 [[recipe]]
@@ -57934,7 +57946,7 @@ body = [
 done = "Bột xanh mịn, không còn hạt đường hay cục bột."
 tip = "Không có tinh chất lá dứa thì nhỏ 2 giọt màu xanh và 1 giọt màu vàng."
 photos = [
-  { file = "b2", alt = "Rây bột lá dứa" },
+  { file = "b2", alt = "Thêm tinh chất lá dứa vào bột xanh qua rây" },
 ]
 
 [[recipe.steps]]
@@ -58035,7 +58047,7 @@ body = [
 done = "Lớp dưới trong và khô mặt mới đổ lớp tiếp theo."
 why = "Lớp vàng như lớp nhân, dày quá thì bánh kém đẹp."
 photos = [
-  { file = "b6", alt = "Lớp bột vàng trong chén" },
+  { file = "b6", alt = "Lớp bột trắng đã hấp chín trong chén" },
   { file = "b6b", alt = "Khuấy bột xanh vào bột trắng" },
 ]
 
@@ -58350,6 +58362,7 @@ tips = [
 summary = "Cốt bông lan bơ có chuối nghiền, nướng trên lớp caramel mật ong và chuối lát, úp ra mặt vàng nâu bóng."
 photo = "xong"
 photo_alt = "Bánh bông lan tròn với lát chuối caramel vàng bóng trên mặt"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bớt 15 g đường nâu ở lớp caramel, còn 25 g", food = "duong-nau", g = 15.0 },
   { text = "Dùng 60 g đường bột thay vì 75 g", food = "duong-bot", g = 15.0 },
@@ -58358,9 +58371,9 @@ notes = [
   "Một bánh khuôn tròn 20 cm (18 cm cũng được), chia 8 phần.",
   "Cần khoảng 3 trái chuối tây. Gam chuối lót khuôn là QHealth ước lượng.",
   "Bơ trong công thức là bơ có muối.",
-  "Bột nổi, Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "V4PJMGUXhoQ"
@@ -58389,7 +58402,7 @@ items = [
   { name = "Đường bột", food = "duong-bot", g = 75.0 },
   { name = "Kem tươi", food = "kem-tuoi", g = 30.0 },
   { name = "Hạnh nhân xay nhuyễn", food = "hanh-nhan", g = 20.0 },
-  { name = "Bột nổi", g = 4.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0 },
   { name = "Tinh chất vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bơ thoa thành khuôn", qty = 1.0, unit = "{0} ít" },
 ]
@@ -58505,7 +58518,7 @@ body = [
 done = "Bột mềm, hơi đặc, hơi lợn cợn chuối, không còn bột khô."
 why = "Trộn lâu thì gluten nở, bánh dai và kém xốp."
 photos = [
-  { file = "b5", alt = "Bột bánh chuối sau khi trộn" },
+  { file = "b5", alt = "Máy đánh hỗn hợp bột trong tô" },
 ]
 
 [[recipe.steps]]
@@ -59096,7 +59109,7 @@ body = [
 ]
 done = "Bánh khô ráo, dẻo, tách được từng lớp."
 photos = [
-  { file = "b8", alt = "Phủ màng bọc lên bánh" },
+  { file = "b8", alt = "Tay đeo găng chạm mặt bánh trong khuôn" },
 ]
 
 [[recipe]]
@@ -59443,6 +59456,7 @@ tips = [
 summary = "Tiramisu xếp ly với bánh ladyfingers tự nướng tẩm cà phê và kem mascarpone mềm. Lòng đỏ trong kem được nấu chín, không dùng gelatin."
 photo = "xong"
 photo_alt = "Các ly tiramisu rắc ca cao, gắn ngôi sao sô cô la"
+warning = "Món này có rượu không nấu và cà phê đậm. Cơ quan Y tế Quốc gia Anh (NHS) khuyên người mang thai không uống rượu và dùng không quá 200 mg caffeine mỗi ngày. Người mang thai và trẻ em thì bỏ rượu, dùng cà phê đã khử caffeine."
 lighter = [
   { text = "Dùng 100 g đường pha cà phê thay vì 120 g", food = "duong-kinh", g = 15.0 },
   { text = "Dùng 40 g đường nấu kem thay vì 55 g", food = "duong-kinh", g = 15.0 },
@@ -59454,7 +59468,7 @@ notes = [
   "Mascarpone tính theo phô mai kem, thật ra béo hơn.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-thai-ky-tranh"]
 
 [recipe.video]
 id = "Vsd-NHbOcdo"
@@ -60229,8 +60243,8 @@ tips = [
 summary = "Vỏ bột năng lá dứa trong, dai, giòn nhẹ; nhân cốm dẹp sên nước cốt dừa béo thơm, giữa có dừa sợi."
 photo = "xong"
 photo_alt = "Mâm bánh xu xê xanh lá dứa bọc màng, mặt rắc mè"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115. Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113. Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 40 g đường sên cốm thay vì 60 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 70 g đường cho vỏ thay vì 90 g", food = "duong-kinh", g = 20.0 },
@@ -60301,7 +60315,7 @@ body = [
 ]
 done = "Cốm xanh đều, hút hết nước, hạt nở mềm."
 photos = [
-  { file = "b2", alt = "Cốm dẹp nhuộm xanh trong chảo" },
+  { file = "b2", alt = "Cốm dẹp nhuộm xanh trong tô" },
 ]
 
 [[recipe.steps]]
@@ -60370,7 +60384,7 @@ body = [
 done = "Bột lắng xuống đáy, mặt nước trong hơn."
 tip = "Đong đúng nước tro tàu dùng cho thực phẩm, không quá tay."
 photos = [
-  { file = "b5", alt = "Pha bột năng với nước lá dứa" },
+  { file = "b5", alt = "Cho nước tro tàu vào nồi bột lá dứa" },
 ]
 
 [[recipe.steps]]
@@ -60499,7 +60513,7 @@ notes = [
   "Mẻ này được 16 bánh nhỏ, mỗi bánh khoảng 25–28 g bột và 23–25 g nhân. QHealth chia 8 phần, mỗi phần 2 bánh.",
   "Dầu chiên ngập chỉ tính phần ngấm vào bánh, khoảng 70 g là ước lượng.",
   "Kênh ghi hành tây 200 g ở phần tiếng Việt và 250 g ở phần tiếng Anh; QHealth lấy 200 g như lời kênh nói.",
-  "Men instant, Bột nổi, Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men instant, Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -60519,7 +60533,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 250.0 },
   { name = "Men instant", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 25.0 },
 ]
 
@@ -60585,7 +60599,7 @@ body = [
 ]
 done = "Bột nở gấp đôi."
 photos = [
-  { file = "b2", alt = "Tay đập khối bột trong thau" },
+  { file = "b2", alt = "Nhồi bột trong thau inox" },
   { file = "b2b", alt = "Khối bột đang ủ trong thau" },
 ]
 
@@ -62710,7 +62724,6 @@ notes = [
   "Dầu chiên ngập chỉ tính phần thấm vào bánh, ước lượng 55 g.",
   "Thời gian nấu đậu xanh là ước lượng của QHealth.",
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -62741,7 +62754,7 @@ items = [
   { name = "Bột nếp", food = "bot-gao", g = 200.0 },
   { name = "Bột gạo", food = "bot-gao", g = 20.0 },
   { name = "Đường cát", food = "duong-kinh", g = 80.0 },
-  { name = "Bột nổi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Khoai tây chín", food = "khoai-tay", g = 40.0 },
   { name = "Nước", unit = "140–150 ml" },
 ]
@@ -63582,8 +63595,8 @@ tips = [
 summary = "Nếp ngâm nước tro vài ngày cho trong và dẻo, gói nhỏ với nhân đậu xanh sên nước cốt dừa. Có cách thay bằng muối nở."
 photo = "xong"
 photo_alt = "Bánh ú tro lột lá, ruột nếp trong màu hổ phách"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 130 ml nước cốt dừa sên nhân thay vì 165 ml", food = "nuoc-cot-dua", g = 35.0 },
 ]
@@ -64078,8 +64091,8 @@ tips = [
 summary = "Mochi khoai mì hấp chín, dẻo mềm, nấu trong nước đường thốt nốt thơm gừng, ăn với đậu xanh nguyên hạt và nước cốt dừa."
 photo = "xong"
 photo_alt = "Chén chè mochi khoai mì với đậu xanh, nước cốt dừa, dừa sợi và mè rang"
-warning = "Khoai mì sống có chất tự nhiên có thể sinh ra xyanua, theo Tổ chức Y tế Thế giới. Khoai mì tươi phải lột sạch cả hai lớp vỏ, bỏ lõi, ngâm nước, đổ bỏ nước ngâm và nấu chín hẳn. Không nếm bột hay khoai còn sống."
-warning_more = "Trang của Tổ chức Y tế Thế giới chỉ nêu chất độc; cách gọt vỏ và ngâm là cách làm phổ biến ở Việt Nam, QHealth ghi thêm."
+warning = "Khoai mì sống có chất tự nhiên có thể sinh ra xyanua, theo Tổ chức Y tế Thế giới. Khoai mì tươi phải lột sạch cả hai lớp vỏ, bỏ lõi, ngâm nước, đổ bỏ nước ngâm và nấu chín hẳn. Không nếm bột hay khoai còn sống. Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
+warning_more = "Trang của Tổ chức Y tế Thế giới chỉ nêu chất độc; cách gọt vỏ và ngâm là cách làm phổ biến ở Việt Nam, QHealth ghi thêm. Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 15 g đường cho nước cốt dừa thay vì 30 g", food = "duong-kinh", g = 15.0 },
 ]
@@ -64089,7 +64102,7 @@ notes = [
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
 ]
-refs = ["tp-usda-sr28", "tp-who-doc-to-tu-nhien"]
+refs = ["tp-usda-sr28", "tp-who-doc-to-tu-nhien", "tp-cdc-do-an-de-hoc"]
 
 [recipe.video]
 id = "Yn4-f7vEoqg"
@@ -64673,7 +64686,7 @@ body = [
 ]
 done = "16 bánh tròn, kín, không lộ nhân."
 photos = [
-  { file = "b9", alt = "Miếng vỏ cán tròn để gói" },
+  { file = "b9", alt = "Miếng bột cán dẹt để gói" },
 ]
 
 [[recipe.steps]]
@@ -64722,22 +64735,24 @@ tips = [
   { title = "Giữ vị béo", text = "Nước cốt dừa vừa sôi là nhấc xuống ngay, nấu lâu mất béo." },
   { title = "Đóng khi bột còn ấm", text = "Trộn và đóng lúc bột còn nóng ấm thì bánh mịn, rõ nét hơn bột đã nguội." },
   { title = "Thay khuôn", text = "Không có khuôn phục linh thì dùng khuôn bánh trung thu lò xo, chọn hoa văn rõ, đừng quá nhiều chi tiết." },
-  { title = "Bảo quản", text = "Gói kín, để nhiệt độ phòng được 2 ngày." },
+  { title = "Bảo quản", text = "Gói kín, ăn trong ngày. Chưa ăn thì cất ngăn mát trong 2 giờ." },
 ]
 summary = "Bột năng rang lá dứa trộn nước đường cốt dừa rồi đóng khuôn. Bánh thơm béo, cắn vào tan trong miệng, làm xong ăn được ngay."
 photo = "xong"
 photo_alt = "Bánh phục linh hình hoa ba màu trắng, xanh, hồng trên thớt gỗ"
+warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
 lighter = [
   { text = "Dùng ít hơn 15 g đường so với công thức", food = "duong-kinh", g = 15.0 },
 ]
 notes = [
+  "Kênh để bánh ở nhiệt độ phòng 2 ngày. QHealth khuyên cất tủ lạnh vì bánh ẩm, dễ hỏng.",
   "Ba màu, mỗi màu 80 g bột chín và khoảng 70 g nước đường cốt dừa, được chừng 20 cái nhỏ. QHealth chia 12 phần, mỗi phần khoảng 35 g.",
   "Gam ở bảng là phần vào bánh. Rang 300 g bột và nấu 90 g đường, 165 ml cốt dừa thì còn dư một ít.",
   "Phần tinh chất, kênh ghi trong mô tả và lời nói hơi khác nhau. Bài này theo lời nói: chút lá dứa cho màu xanh, ¼ muỗng cà phê vani cho mỗi phần trắng và đỏ.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
 [recipe.video]
 id = "Z0SetjDG-MU"
@@ -65278,7 +65293,7 @@ body = [
 done = "Hạt cốm hút hết nước, chuyển xanh nhạt đều."
 tip = "Cốm đóng gói sạch thì không cần rửa, rửa sẽ làm cốm dính bết."
 photos = [
-  { file = "b2", alt = "Rưới nước lá dứa vào cốm" },
+  { file = "b2", alt = "Muỗng đong trên tô cốm đã rưới nước lá dứa" },
   { file = "b2b", alt = "Cốm đã thấm, được bọc lại" },
 ]
 
@@ -65450,7 +65465,7 @@ lighter = [
 notes = [
   "Mẻ này ra 6–7 bánh, chén 70 ml. QHealth tính mỗi người 1 bánh.",
   "Kênh ghi 200–240 g sữa; bài này dùng 240 g cho bánh mềm. Hấp bột đặc (200 ml sữa) thì khoảng 25 phút.",
-  "Bột nổi, Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -65468,7 +65483,7 @@ items = [
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 220.0, qty = 220.0, unit = "{0} g" },
   { name = "Bột bắp", food = "bot-bap", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Đường cát mịn", food = "duong-kinh", g = 120.0, qty = 120.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 9.0, qty = 9.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 9.0, qty = 9.0, unit = "{0} g" },
   { name = "Đường vani", g = 5.0, qty = 5.0, unit = "{0} g" },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 240.0, qty = 240.0, unit = "{0} g" },
   { name = "Màu vàng hay đỏ", unit = "một ít" },
@@ -65494,7 +65509,7 @@ body = [
 done = "Lòng chén bóng nhẹ một lớp dầu."
 why = "Có dầu thì bánh chín lấy ra dễ."
 photos = [
-  { file = "b1", alt = "Thoa dầu vào chén" },
+  { file = "b1", alt = "Chén thủy tinh nhỏ 70 ml" },
 ]
 
 [[recipe.steps]]
@@ -65645,7 +65660,7 @@ notes = [
   "Kênh không ghi mẻ này ra mấy cây hay mấy người ăn. QHealth tính 5 phần.",
   "Dầu chiên ngập chỉ tính phần thấm vào bánh, ước khoảng 50 g.",
   "Bề ngang từng thanh bột khi cắt do QHealth gợi ý.",
-  "Bột khai, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -65663,7 +65678,7 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 300.0 },
   { name = "Bột gạo", food = "bot-gao", g = 20.0 },
   { name = "Bột khai", g = 4.0, qty = 1.5, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 200.0 },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Muối", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -65792,7 +65807,7 @@ body = [
 ]
 done = "Bọt nhỏ nổi đều quanh đũa, dầu không bốc khói."
 photos = [
-  { file = "b5", alt = "Dải bột nghỉ trên thảm cán" },
+  { file = "b5", alt = "Tay ấn dẹt khối bột trên thảm" },
 ]
 
 [[recipe.steps]]
@@ -65839,7 +65854,7 @@ tip = "Bật hút mùi hoặc mở cửa, vì bột khai bốc mùi khi chiên."
 why = "Lửa to làm bánh vàng trước khi nở hết, còn mùi bột khai."
 photos = [
   { file = "b7", alt = "Thả cây bột vào chảo dầu" },
-  { file = "b7b", alt = "Quẩy phồng vàng trong dầu" },
+  { file = "b7b", alt = "Cây quẩy chiên vàng, chưa phồng nhiều" },
 ]
 
 [[recipe]]
@@ -66034,7 +66049,7 @@ done = "Viên tròn chắc, kín nhân, không nứt."
 tip = "Đậu hơi bở, dễ nứt, nên miết mép cho kỹ."
 photos = [
   { file = "b6", alt = "Cân 30 g đậu xanh trên tay" },
-  { file = "b6b", alt = "Cho nhân thơm vào giữa" },
+  { file = "b6b", alt = "Ấn lõm giữa viên đậu để đặt nhân" },
 ]
 
 [[recipe.steps]]
@@ -66265,7 +66280,7 @@ body = [
 ]
 done = "Nước cốt dừa bắt đầu sôi nhẹ, bốc hơi."
 photos = [
-  { file = "b6", alt = "Rót nước cốt dừa vào nồi" },
+  { file = "b6", alt = "Cho đường vào nồi nước cốt dừa" },
 ]
 
 [[recipe.steps]]
@@ -66597,7 +66612,7 @@ lighter = [
 notes = [
   "Một khuôn tròn 22 cm, bánh cao khoảng 4–5 cm, cắt 8 miếng, mỗi người 1 miếng. Khuôn vuông lớn thì làm gấp đôi công thức.",
   "Cân táo đã gọt bỏ lõi do QHealth ước lượng. Kem ăn kèm không tính trong dinh dưỡng.",
-  "Bột nổi, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -66616,7 +66631,7 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 120.0, unit = "120g" },
   { name = "Trứng gà", food = "trung-ga", g = 150.0, qty = 3.0, unit = "{0} quả" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 125.0, unit = "125g" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Vỏ cam bào", qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
@@ -67004,7 +67019,7 @@ body = [
 done = "Khuôn nóng, hơi nước lên mạnh."
 tip = "Khuôn dày hay mỏng hơn thì chỉnh thời gian làm nóng."
 photos = [
-  { file = "b6", alt = "Thoa dầu vào khuôn nhỏ" },
+  { file = "b6", alt = "Khuôn nhôm nhỏ 40 ml" },
 ]
 
 [[recipe.steps]]
@@ -67502,7 +67517,7 @@ body = [
 ]
 done = "Miếng vỏ tròn, dày đều, không co lại."
 photos = [
-  { file = "b7", alt = "Cân viên bột 25 g" },
+  { file = "b7", alt = "Tay vo khối bột mochi" },
 ]
 
 [[recipe.steps]]
@@ -67897,7 +67912,7 @@ lighter = [
 notes = [
   "Kênh để bánh ở nhiệt độ phòng 2 ngày. QHealth khuyên cất tủ lạnh vì bánh ẩm, dễ hỏng.",
   "Một khuôn tròn 22 cm, QHealth chia 8 phần ăn.",
-  "Men ngọt instant, Muối nở, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men ngọt instant, Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -67925,7 +67940,7 @@ items = [
   { name = "Men ngọt instant", g = 4.0 },
   { name = "Nước thường", g = 120.0, qty = 0.5, unit = "{0} cup" },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 165.0, qty = 1.0, unit = "{0} lon nhỏ" },
-  { name = "Muối nở", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
@@ -68130,7 +68145,7 @@ lighter = [
 notes = [
   "Một mẻ được khoảng 12 bánh nhỏ, mỗi khuôn khoảng 40 ml bột. QHealth chia 3 phần, mỗi phần 4 bánh.",
   "Thời gian nướng là cho khuôn gang. Dùng khuôn khác thì kiểm tra sớm.",
-  "Muối nở, Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -68152,7 +68167,7 @@ items = [
   { name = "Dầu ăn", food = "dau-an", g = 14.0 },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 1.0 },
-  { name = "Muối nở", g = 1.0 },
+  { name = "Muối nở", food = "muoi-no", g = 1.0 },
   { name = "Tinh chất vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dầu thoa khuôn", qty = 1.0, unit = "{0} ít" },
 ]
@@ -68198,7 +68213,7 @@ body = [
 done = "Trứng nổi bọt, ngả vàng nhạt, hơi đặc."
 why = "Trứng còn loãng mà cho đường thì khó bông mịn."
 photos = [
-  { file = "b2", alt = "Đánh trứng với muối và chanh" },
+  { file = "b2", alt = "Đánh trứng nguyên quả trong tô" },
 ]
 
 [[recipe.steps]]
@@ -68549,8 +68564,8 @@ body = [
 ]
 done = "Nhân thấm, mềm, không khô, vị ngọt nhẹ hơi mặn."
 photos = [
-  { file = "b7", alt = "Nhêm dầu hào vào chảo nhân" },
-  { file = "b7b", alt = "Nhân củ cải tôm khô đã xào xong" },
+  { file = "b7", alt = "Nêm dầu hào vào chảo nhân" },
+  { file = "b7b", alt = "Chảo nhân củ cải tôm khô vừa rắc tiêu" },
 ]
 
 [[recipe.steps]]
@@ -68612,7 +68627,6 @@ lighter = [
 notes = [
   "Một mẻ được 24 viên, mỗi viên khoảng 25 g bột; QHealth tính 4 viên một người.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi (tùy) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -68628,7 +68642,7 @@ viewed = "2026-12-26"
 title = "Bột bánh"
 items = [
   { name = "Bột năng", food = "bot-bap", g = 200.0 },
-  { name = "Bột nổi (tùy)", g = 2.0 },
+  { name = "Bột nổi (tùy)", food = "bot-noi", g = 2.0 },
   { name = "Parmesan bào", food = "pho-mai", g = 50.0 },
   { name = "Cheddar lát", food = "pho-mai", g = 20.0, qty = 1.0, unit = "{0} lát" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
@@ -69413,7 +69427,7 @@ lighter = [
 notes = [
   "Mẻ được 12 cupcake, khuôn miệng 7 cm, mỗi khuôn đầy khoảng 2/3. QHealth tính mỗi người ăn 1 bánh.",
   "Lượng kem phủ đủ cho cả 12 bánh, khoảng 40 g mỗi bánh.",
-  "Bột nổi, Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -69433,7 +69447,7 @@ items = [
   { name = "Đường xay với bí", food = "duong-kinh", g = 100.0, qty = 100.0, unit = "{0} g" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0, qty = 180.0, unit = "{0} g" },
   { name = "Bột quế", qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 6.0, qty = 6.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 6.0, qty = 6.0, unit = "{0} g" },
   { name = "Trứng gà lớn", food = "trung-ga", g = 110.0, qty = 2.0, unit = "{0} quả", assumed = true },
   { name = "Đường đánh trứng", food = "duong-kinh", g = 80.0, qty = 80.0, unit = "{0} g" },
   { name = "Dầu ăn", food = "dau-an", g = 120.0, qty = 120.0, unit = "{0} g" },
@@ -70756,6 +70770,7 @@ tips = [
 summary = "Ổ bánh mì tròn nhỏ có bột nguyên cám và mật ong, mặt rắc mè hoặc hạt anh túc. Ruột mềm thơm, hợp ăn sáng với bơ, phô mai."
 photo = "xong"
 photo_alt = "Giỏ bánh mì tròn nhỏ mặt vàng rắc mè và hạt anh túc"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng ½ muỗng cà phê muối thay vì 1 muỗng", food = "muoi-an", g = 3.0 },
 ]
@@ -70765,7 +70780,7 @@ notes = [
   "Hạt anh túc tính theo mè.",
   "Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "cYqvFJbiFlA"
@@ -71711,7 +71726,7 @@ body = [
 done = "Bột ướt mềm, dẻo, khoai môn rải đều."
 why = "Bột mềm ướt giúp bánh để nguội vẫn dẻo."
 photos = [
-  { file = "b5", alt = "Trộn khoai môn sợi vào bột" },
+  { file = "b5", alt = "Trộn dừa sợi vào bột bánh" },
 ]
 
 [[recipe.steps]]
@@ -71817,7 +71832,7 @@ notes = [
   "Một ổ khuôn 21x10 cm. Kênh không ghi số người ăn; QHealth chia 8 phần.",
   "Hạnh nhân lát 2 muỗng canh QHealth ước lượng 12 g. Rượu ngâm tính cả 100 ml vì phần dư được phết lên bánh.",
   "Rượu ngọt tính theo rượu mạnh, chưa tính phần đường.",
-  "Vani, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -71848,7 +71863,7 @@ items = [
   { name = "Vỏ cam (chanh) bào", qty = 1.0, unit = "{0} trái" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 125.0 },
   { name = "Bột hạnh nhân", food = "hanh-nhan", g = 25.0 },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Hạnh nhân lát", food = "hanh-nhan", g = 12.0, qty = 2.0, unit = "{0} muỗng canh", assumed = true },
 ]
 
@@ -72823,7 +72838,7 @@ body = [
 done = "Bánh phồng, mặt vàng nhẹ, rung khuôn không còn lỏng ở giữa."
 photos = [
   { file = "b7", alt = "Khuôn bánh đang nướng trong lò" },
-  { file = "b7b", alt = "Hẹn lò 45 đến 50 phút" },
+  { file = "b7b", alt = "Chỉnh nhiệt độ lò 150°C" },
 ]
 
 [[recipe.steps]]
@@ -72960,7 +72975,7 @@ body = [
 ]
 done = "Bột thấm đều, gần như không còn bột khô."
 photos = [
-  { file = "b1", alt = "Ca nước ấm đã hòa men" },
+  { file = "b1", alt = "Ca đong chứa chất lỏng trắng đục" },
 ]
 
 [[recipe.steps]]
@@ -73153,7 +73168,7 @@ notes = [
   "Mẻ ra 1 bánh khuôn oval 21 x 10 x 5 cm. QHealth chia 6 phần.",
   "Nguyên liệu chính dùng 4 g muối nở. Bơ 15 g gồm 2 muỗng cà phê trộn bột và 1 muỗng cà phê thoa khuôn.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Vani, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -73182,7 +73197,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 2.0 },
   { name = "Bơ tan chảy", food = "bo", g = 15.0, qty = 3.0, unit = "{0} muỗng cà phê" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 4.0 },
+  { name = "Muối nở", food = "muoi-no", g = 4.0 },
 ]
 
 [[recipe.steps]]
@@ -73631,7 +73646,7 @@ notes = [
   "Mẻ này được 16 bánh, mỗi bánh 58–60 g bột và 35–38 g nhân. QHealth tính mỗi phần 1 bánh.",
   "Muối trong nước trụng cải phần lớn bỏ đi, chỉ tính phần nhỏ ngấm vào cải.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -73668,7 +73683,7 @@ items = [
   { name = "Bột mì", food = "bot-mi", g = 500.0 },
   { name = "Muối", food = "muoi-an", g = 3.0 },
   { name = "Đường cát", food = "duong-kinh", g = 100.0 },
-  { name = "Bột nổi", g = 3.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0 },
   { name = "Men instant", g = 6.0, unit = "men ngọt" },
   { name = "Kem tươi", food = "kem-tuoi", g = 45.0, qty = 50.0, unit = "{0} ml" },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 230.0, unit = "220–250 ml" },
@@ -74149,7 +74164,6 @@ lighter = [
 ]
 notes = [
   "Mẻ này ra khoảng 18 bánh, mỗi bánh 25 g bột, đường kính 7–8 cm. QHealth chia 9 phần, mỗi phần 2 bánh.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -74181,7 +74195,7 @@ items = [
 title = "Bột và hạt"
 items = [
   { name = "Bột mì số 8", food = "bot-mi-banh", g = 165.0 },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột khai", qty = 1.0, unit = "{0} nhúm" },
   { name = "Mè", food = "vung", g = 40.0 },
   { name = "Nước rang mè", qty = 1.0, unit = "{0} muỗng canh" },
@@ -74534,7 +74548,7 @@ body = [
 done = "Ba nồi đều nóng bốc hơi, không đông, không đóng màng."
 why = "Đổ nóng thì các lớp bám chặt, rau câu ít ra nước."
 photos = [
-  { file = "b4", alt = "Cho nước tím vào nồi rau câu" },
+  { file = "b4", alt = "Đổ ly nước vào nồi rau câu màu tím" },
   { file = "b4b", alt = "Cho sữa đặc vào nồi cốt dừa" },
 ]
 
@@ -74660,7 +74674,7 @@ notes = [
   "Kênh dùng 1 lít dầu để chiên. QHealth ước lượng phần thấm vào bánh khoảng 80 g.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
-  "Gelatin lá, Men nở ngọt, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Gelatin lá, Men nở ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -74692,7 +74706,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 1.0, qty = 1.0, unit = "{0} g" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 250.0, qty = 250.0, unit = "{0} g" },
   { name = "Men nở ngọt", g = 3.0, qty = 3.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 25.0, qty = 25.0, unit = "{0} g" },
 ]
 
@@ -75162,8 +75176,8 @@ tips = [
 summary = "Vỏ bánh làm từ nếp hạt xào với nước lá dứa, nước cốt dừa rồi trộn bột năng, ăn dẻo, dai giòn nhẹ. Nhân dừa đậu xanh rim đường thốt nốt, thơm gừng."
 photo = "xong"
 photo_alt = "Mẹt bánh ít gói lá chuối hình chóp và một bánh vỏ xanh lá dứa"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Bỏ hẳn 30 g đường trong vỏ bánh", food = "duong-kinh", g = 30.0 },
 ]
@@ -76066,6 +76080,8 @@ tips = [
 summary = "Bánh pate chaud nhân thịt heo, pate gan và rau củ làm từ bột mua sẵn, kèm bánh ngọt nhân kem phô mai và mứt. Vỏ phồng nhiều lớp, giòn nhẹ."
 photo = "xong"
 photo_alt = "Khay bánh pate chaud vàng ruộm và bánh ngàn lớp nhân mứt đỏ"
+warning = "Gan có rất nhiều vitamin A. Cơ quan Y tế Quốc gia Anh (NHS) khuyên người mang thai không ăn gan và món làm từ gan, vì quá nhiều vitamin A có thể hại thai nhi."
+warning_more = "Gan phải nấu chín kỹ, ít nhất 70 °C."
 lighter = [
   { text = "Dùng 30 g đường thay vì 45 g cho nhân kem", food = "duong-kinh", g = 15.0 },
 ]
@@ -76075,7 +76091,7 @@ notes = [
   "Lượng mứt kênh không ghi, QHealth ước lượng.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-thai-ky-tranh", "tp-who-an-toan-mua-he"]
 
 [recipe.video]
 id = "hMbysITghp4"
@@ -76196,7 +76212,7 @@ body = [
 done = "Bột mềm, uốn được nhưng vẫn còn mát."
 tip = "Giữ lại phần bột cắt dư để làm bánh mứt."
 photos = [
-  { file = "b4", alt = "Bột ngàn lớp và dao trên thớt" },
+  { file = "b4", alt = "Con dao đặt trên thớt gỗ" },
 ]
 
 [[recipe.steps]]
@@ -76323,7 +76339,7 @@ lighter = [
 notes = [
   "Mỗi vị ra 9 bánh, mỗi viên 60–65 g, cả 4 vị là 36 bánh. QHealth tính mỗi người 1 bánh.",
   "Sô cô la, kẹo trang trí trên mặt tùy thích, không tính vào dinh dưỡng.",
-  "Bột nổi, Vani, Tinh chất red velvet, Bột trà xanh chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani, Tinh chất red velvet, Bột trà xanh chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -76342,8 +76358,8 @@ items = [
   { name = "Đường nâu", food = "duong-nau", g = 75.0 },
   { name = "Đường cát", food = "duong-kinh", g = 50.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0 },
-  { name = "Muối nở (baking soda)", qty = 1.0, unit = "{0} chút" },
-  { name = "Bột nổi", g = 1.0, qty = 1.0, unit = "{0} chút" },
+  { name = "Muối nở (baking soda)", food = "muoi-no", g = 1.0, qty = 1.0, unit = "{0} chút", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 1.0, unit = "{0} chút" },
   { name = "Sô cô la chip", food = "so-co-la", g = 100.0 },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -76357,8 +76373,8 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 50.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0 },
   { name = "Bột ca cao", food = "bot-cacao", g = 10.0 },
-  { name = "Muối nở (baking soda)", qty = 1.0, unit = "{0} chút" },
-  { name = "Bột nổi", g = 1.0, qty = 1.0, unit = "{0} chút" },
+  { name = "Muối nở (baking soda)", food = "muoi-no", g = 1.0, qty = 1.0, unit = "{0} chút", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 1.0, unit = "{0} chút" },
   { name = "Sô cô la chip trắng", food = "so-co-la-trang", g = 100.0 },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
   { name = "Tinh chất red velvet", g = 15.0 },
@@ -76372,8 +76388,8 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 65.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0 },
   { name = "Bột trà xanh", g = 5.0 },
-  { name = "Muối nở (baking soda)", qty = 1.0, unit = "{0} chút" },
-  { name = "Bột nổi", g = 1.0, qty = 1.0, unit = "{0} chút" },
+  { name = "Muối nở (baking soda)", food = "muoi-no", g = 1.0, qty = 1.0, unit = "{0} chút", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 1.0, unit = "{0} chút" },
   { name = "Sô cô la chip trắng", food = "so-co-la-trang", g = 100.0 },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
 ]
@@ -76385,8 +76401,8 @@ items = [
   { name = "Đường nâu", food = "duong-nau", g = 50.0 },
   { name = "Đường cát", food = "duong-kinh", g = 65.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0 },
-  { name = "Muối nở (baking soda)", qty = 1.0, unit = "{0} chút" },
-  { name = "Bột nổi", g = 1.0, qty = 1.0, unit = "{0} chút" },
+  { name = "Muối nở (baking soda)", food = "muoi-no", g = 1.0, qty = 1.0, unit = "{0} chút", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 1.0, unit = "{0} chút" },
   { name = "Sô cô la chip trắng", food = "so-co-la-trang", g = 100.0 },
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
   { name = "Tinh chất khoai môn", qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -79760,7 +79776,7 @@ notes = [
   "Bột làm bánh mì tính theo bột mì thường, thật ra nhiều đạm hơn một chút.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
   "Mỡ thực vật tính theo mỡ lợn, số calo gần bằng nhau.",
-  "Men nở, Vani, Bột khai, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men nở, Vani, Bột khai chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -79804,7 +79820,7 @@ items = [
   { name = "Bột bông lan", food = "bot-mi-banh", g = 150.0, qty = 150.0, unit = "{0} g" },
   { name = "Bột kem trứng", food = "bot-bap", g = 15.0, qty = 15.0, unit = "{0} g" },
   { name = "Bột khai", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê", assumed = true },
-  { name = "Muối nở", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Muối nở", food = "muoi-no", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Trứng gà", food = "trung-ga", g = 30.0, qty = 30.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 75.0, qty = 75.0, unit = "{0} g" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
@@ -80113,7 +80129,7 @@ body = [
 done = "Hạt đậu bùi, chín mềm, còn nguyên hạt và săn."
 tip = "Đừng nấu nhừ, bánh sẽ kém đẹp và kém bùi."
 photos = [
-  { file = "b2", alt = "Rưới nước sôi lên đậu đang hấp" },
+  { file = "b2", alt = "Đậu đỏ trong xửng hấp" },
 ]
 
 [[recipe.steps]]
@@ -80690,7 +80706,7 @@ body = [
 done = "Khối bột mềm dẻo, khô ráo, không dính tay."
 tip = "Nước phải thật sôi thì bột mới kết dính. Đừng nhồi quá khô."
 photos = [
-  { file = "b3", alt = "Chế nước sôi và khuấy bột năng" },
+  { file = "b3", alt = "Dùng tay nhồi khối bột trắng" },
 ]
 
 [[recipe.steps]]
@@ -81140,6 +81156,8 @@ tips = [
 summary = "Viên chè bột nếp tự xay, dẻo thơm, nhân đậu phộng, mè đen, dừa và đậu xanh, ăn với nước đường tán nấu gừng lá dứa."
 photo = "xong"
 photo_alt = "Chén chè sủi dìn hai viên trắng trong nước đường nâu, rắc mè và đậu phộng"
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 200 g đường tán thay vì 250 g", food = "duong-nau", g = 50.0 },
   { text = "Dùng 50 g đường xào dừa thay vì 80 g", food = "duong-kinh", g = 30.0 },
@@ -81148,7 +81166,7 @@ notes = [
   "Mẻ này được 20 viên, mỗi viên khoảng 35 g vỏ và 23 g nhân. QHealth tính 10 phần, mỗi phần 2 viên.",
   "Bột nếp thu được khoảng 700 g bột ướt từ 400 g nếp khô.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-do-an-de-hoc"]
 
 [recipe.video]
 id = "kP3K63hr01c"
@@ -81339,9 +81357,6 @@ body = [
   "Đeo bao tay nếu bột dính.",
 ]
 done = "Viên tròn, kín, không lộ nhân."
-photos = [
-  { file = "b6", alt = "Viên chè vo tròn trên tay" },
-]
 
 [[recipe.steps]]
 title = "Luộc viên chè"
@@ -81362,6 +81377,7 @@ body = [
 ]
 done = "Viên nổi hẳn, vỏ bóng và trong hơn."
 photos = [
+  { file = "b6", alt = "Nồi nước đang sôi, sắp thả viên chè" },
   { file = "b7", alt = "Viên chè đang luộc" },
 ]
 
@@ -81762,7 +81778,7 @@ items = [
   { name = "Lòng đỏ trứng", food = "long-do-trung", g = 72.0, qty = 4.0, unit = "{0} cái", assumed = true },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 100.0 },
   { name = "Bột bắp", food = "bot-bap", g = 20.0 },
-  { name = "Muối nở", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
 
@@ -82647,7 +82663,7 @@ done = "Nước đường trắng đục, sánh nhẹ, không ngả vàng."
 tip = "Không thích cốt dừa thì dùng nước lạnh bình thường."
 why = "Nấu lâu thì cốt dừa mất độ béo."
 photos = [
-  { file = "b3", alt = "Nước đường sau khi cho cốt dừa" },
+  { file = "b3", alt = "Nồi nước đường đang sôi" },
 ]
 
 [[recipe.steps]]
@@ -83016,7 +83032,7 @@ body = [
 ]
 done = "Bánh căng bóng, mè dính đều trên mặt."
 photos = [
-  { file = "b8", alt = "Đặt bánh lên mè trên màng bọc" },
+  { file = "b8", alt = "Tay cầm bánh xanh đã rắc mè" },
 ]
 
 [[recipe]]
@@ -83045,6 +83061,7 @@ tips = [
 summary = "Bánh trung thu vỏ bơ bùi, tan trong miệng, nhân đậu xanh sên chanh dây dẻo chua ngọt. Nướng hai lần, nguội là ăn được."
 photo = "xong"
 photo_alt = "Bánh trung thu vàng in hoa cầm trên tay"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Sên nhân với 70 g đường thay vì 100 g", food = "duong-kinh", g = 30.0 },
 ]
@@ -83054,7 +83071,7 @@ notes = [
   "Mạch nha glucose tính theo si rô bắp.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "lq9HURTBRMI"
@@ -83369,7 +83386,7 @@ notes = [
   "Gam trứng muối và dầu mè lúc hấp trứng là QHealth ước lượng.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
-  "Bột nổi, Nấm mèo khô, Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Nấm mèo khô, Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -83388,7 +83405,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0 },
   { name = "Tinh bột khoai", food = "bot-bap", g = 6.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Nước lạnh", qty = 20.0, unit = "{0} g" },
   { name = "Dầu ăn", food = "dau-an", g = 15.0 },
@@ -84128,7 +84145,7 @@ body = [
 ]
 done = "30 viên nhân tròn, khoảng 25 g mỗi viên."
 photos = [
-  { file = "b6", alt = "Cân viên nhân kem trứng muối 10 g" },
+  { file = "b6", alt = "Chia nhân kem trứng muối thành viên 10 g" },
 ]
 
 [[recipe.steps]]
@@ -86364,7 +86381,6 @@ lighter = [
 notes = [
   "Kênh không ghi mẻ này ra mấy cây hay mấy người ăn. QHealth tính 5 phần.",
   "Dầu chiên ngập cần khoảng 1 lít, chỉ tính phần thấm vào bánh, ước khoảng 55 g.",
-  "Bột nổi, Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -86381,8 +86397,8 @@ title = "Bột"
 items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 300.0 },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 210.0 },
-  { name = "Bột nổi", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 4.0, qty = 0.67, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0, qty = 0.67, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 4.0 },
   { name = "Dầu trộn và thoa", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
 ]
@@ -88019,7 +88035,7 @@ body = [
 done = "Được hơn 2 lít sữa mịn, bã khô."
 photos = [
   { file = "b2", alt = "Đong 1 lít nước vào cối đậu" },
-  { file = "b2b", alt = "Tráng cối và lọc bằng túi vải" },
+  { file = "b2b", alt = "Đổ thêm nước vào cối đậu nành đã xay" },
 ]
 
 [[recipe.steps]]
@@ -88241,7 +88257,7 @@ lighter = [
 notes = [
   "Mẻ bánh làm trong khuôn chữ nhật 30 x 40 cm. QHealth chia 16 phần.",
   "Kênh chỉ giảm đường ở cốt bánh, giữ nguyên đường bột của lớp dừa.",
-  "Bột nổi, Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -88260,7 +88276,7 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 160.0 },
   { name = "Lòng đỏ trứng", food = "long-do-trung", g = 54.0, qty = 3.0, unit = "{0} cái" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 350.0 },
-  { name = "Bột nổi", g = 4.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0 },
   { name = "Đường vani", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Dừa sấy vụn", food = "dua-nao-say", g = 50.0 },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 258.0, qty = 250.0, unit = "{0} ml" },
@@ -88807,6 +88823,7 @@ tips = [
 summary = "Giỏ ốc quế giòn lót sô cô la, bên trong là bông lan mềm, pudding dâu, sốt dâu, kem tươi và hạnh nhân caramel. Giòn, béo, chua ngọt."
 photo = "xong"
 photo_alt = "Nhiều bánh kem giỏ ốc quế trang trí dâu tây và việt quất"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Sốt dâu dùng 60 g đường bột thay vì 100 g", food = "duong-bot", g = 40.0 },
   { text = "Pudding dùng 70 g đường thay vì 100 g", food = "duong-kinh", g = 30.0 },
@@ -88815,9 +88832,9 @@ notes = [
   "Mẻ này làm 10 bánh, QHealth tính mỗi người 1 bánh.",
   "Kênh có cho thêm 150 g kem tươi vào pudding (lời nói và chữ trên hình), dù danh sách nguyên liệu không ghi.",
   "Lượng trái cây trang trí do QHealth ước lượng. Công thức ốc quế đổ được 11–12 cái, chỉ cần 10.",
-  "Vani, Gelatin lá, Đường vani, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Vani, Gelatin lá, Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "plNfbS70vOw"
@@ -88867,7 +88884,7 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 80.0 },
   { name = "Tinh bột bắp", food = "bot-bap", g = 20.0 },
   { name = "Đường vani", g = 2.0 },
-  { name = "Bột nổi", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 40.0 },
   { name = "Dầu ăn", food = "dau-an", g = 40.0 },
   { name = "Trứng gà", food = "trung-ga", g = 200.0, qty = 4.0, unit = "{0} quả" },
@@ -88929,7 +88946,7 @@ body = [
   "Làm nóng máy, mở ra đợi 10 giây rồi múc bột.",
   "Đóng máy, canh đến khi bánh vàng.",
   "Lấy bánh ra, đặt ngay vào chén, ấn giữ thành hình giỏ.",
-  "Đợi bánh cứng mới lấy ra, để nguội trên rắc.",
+  "Đợi bánh cứng mới lấy ra, để nguội trên giá lưới.",
 ]
 done = "Giỏ vàng, cứng, giòn."
 tip = "Bánh nguội là cứng, nên phải tạo hình ngay. Có 2 chén để xoay vòng."
@@ -89295,7 +89312,7 @@ body = [
 done = "12 con sâu có khoanh đều, mí kín."
 tip = "Cho nhiều nhân ngọt quá ăn dễ ngán."
 photos = [
-  { file = "b5", alt = "Cuốn bột quanh cây xúc xích" },
+  { file = "b5", alt = "Cuộn và véo kín miếng bột trên thảm" },
   { file = "b5b", alt = "Phết kem hạt phỉ lên bột" },
 ]
 
@@ -89926,7 +89943,7 @@ lighter = [
 notes = [
   "Công thức ra 2 bánh: bánh có trứng cắt 12 miếng, bánh chay một ổ. QHealth chia 12 phần cho cả hai.",
   "Muốn làm một loại thì làm một phần và chia 6.",
-  "Bột nổi, Muối nở, Tinh chất vani, Bột quế chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani, Bột quế chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -89948,8 +89965,8 @@ items = [
   { name = "Trứng gà", food = "trung-ga", g = 50.0, qty = 1.0, unit = "{0} quả" },
   { name = "Sữa tươi", food = "sua-bo-tuoi", g = 51.0, qty = 50.0, unit = "{0} ml" },
   { name = "Socola hạt", food = "so-co-la", g = 30.0 },
-  { name = "Bột nổi", g = 2.0 },
-  { name = "Muối nở", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
+  { name = "Muối nở", food = "muoi-no", g = 2.0 },
   { name = "Muối", food = "muoi-an", g = 2.0 },
   { name = "Tinh chất vani", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Rượu rum (tùy chọn)", food = "ruou-manh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
@@ -89963,8 +89980,8 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 120.0 },
   { name = "Đường bột", food = "duong-bot", g = 120.0 },
   { name = "Dầu ăn", food = "dau-an", g = 45.0 },
-  { name = "Bột nổi", g = 2.0 },
-  { name = "Muối nở", g = 2.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0 },
+  { name = "Muối nở", food = "muoi-no", g = 2.0 },
   { name = "Muối", food = "muoi-an", g = 2.0 },
   { name = "Bột quế", g = 2.0 },
 ]
@@ -90163,7 +90180,7 @@ notes = [
   "Công thức kênh dựa theo công thức của chị Anh Thy Trần.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
-  "Bột nổi, Muối nở, Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -90181,8 +90198,8 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 180.0, qty = 180.0, unit = "{0} g" },
   { name = "Bột khoai tây", food = "bot-bap", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Bột kem trứng", food = "bot-bap", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 4.0, qty = 4.0, unit = "{0} g" },
-  { name = "Muối nở", g = 2.0, qty = 2.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 4.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 2.0, qty = 2.0, unit = "{0} g" },
 ]
 
 [[recipe.parts]]
@@ -90538,7 +90555,7 @@ body = [
 done = "Cục đường mềm ra."
 why = "Đường thốt nốt khó tan, ngâm trước thì nấu nhanh."
 photos = [
-  { file = "b4", alt = "Đường thốt nốt ngâm trong nồi rau câu" },
+  { file = "b4", alt = "Đường thốt nốt ngâm trong nồi nước" },
 ]
 
 [[recipe.steps]]
@@ -91390,7 +91407,7 @@ body = [
 done = "Bánh nở bung, vàng nhạt, vỏ giòn, thơm bơ tỏi."
 photos = [
   { file = "b7", alt = "Khay bánh trong lò" },
-  { file = "b7b", alt = "Xé bánh mì bơ tỏi mới nướng" },
+  { file = "b7b", alt = "Cầm ổ bánh mì bơ tỏi mới nướng trên tay" },
 ]
 
 [[recipe]]
@@ -91415,22 +91432,24 @@ tips = [
   { title = "Chọn cốm", text = "Dùng cốm dẹp trắng hoặc xanh bán ở tiệm thực phẩm châu Á. Cốm xanh cho màu đậm hơn." },
   { title = "Nước lá dứa", text = "Xay 40 g lá dứa với 160 ml nước rồi lọc lấy 150 ml." },
   { title = "Lỗi hay gặp", text = "Để bột nguội hẳn mới gói thì bột cứng, khó tạo hình. Gói khi bột còn ấm tay." },
-  { title = "Bảo quản", text = "Để tủ lạnh được 4–5 ngày. Để ngoài khoảng 2–3 ngày, tùy nhà mát hay nóng." },
+  { title = "Bảo quản", text = "Ngon nhất là ăn trong ngày. Chưa ăn thì bọc kín, cất ngăn mát trong 2 giờ. Kênh ghi để tủ lạnh được 4–5 ngày." },
 ]
 summary = "Bánh cốm vỏ dẻo thơm lá dứa, nhân đậu xanh dừa ngọt bùi. Kiểu vỏ chính không cần xay, xào nhanh, ăn hơi giòn."
 photo = "xong"
 photo_alt = "Chồng bánh cốm xanh gói trong túi ni lông trong"
+warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
 lighter = [
   { text = "Ngào nhân với 70 g đường phèn thay vì 90 g", food = "duong-kinh", g = 20.0 },
   { text = "Xào vỏ với 55 g đường phèn thay vì 70 g", food = "duong-kinh", g = 15.0 },
 ]
 notes = [
+  "Kênh để bánh ở nhiệt độ phòng 2–3 ngày. QHealth khuyên cất tủ lạnh vì bánh ẩm, dễ hỏng.",
   "Mẻ ra 13 bánh, mỗi người 1 bánh. Dùng 13 miếng ni lông 20 x 20 cm.",
   "Lượng ở bảng nguyên liệu là của kiểu vỏ nhanh (không xay). Kiểu vỏ mịn dùng 300 g cốm, 150 ml nước lá dứa, 200 ml nước, 80 g đường phèn, 165 ml cốt dừa, 1 muỗng canh dầu dừa.",
   "Nước hoa bưởi có thể thay bằng tinh chất vani.",
   "Tinh chất lá dứa chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
 [recipe.video]
 id = "qqa2VxJGzjY"
@@ -92126,7 +92145,7 @@ body = [
 done = "Bánh kín nhân, mặt mịn."
 photos = [
   { file = "b6", alt = "Nhồi lại bột cho mịn" },
-  { file = "b6b", alt = "Đặt nhân vào bột" },
+  { file = "b6b", alt = "Ấn dẹt viên bột trên tay" },
 ]
 
 [[recipe.steps]]
@@ -92762,6 +92781,7 @@ tips = [
 summary = "Bánh trung thu 50 g vỏ mật ong, nhân đậu xanh trứng sữa bọc lõi trứng muối sánh. Cấp đông kỹ rồi nướng nhanh ở 220 °C."
 photo = "xong"
 photo_alt = "Bánh trung thu vàng cắt đôi lộ nhân trứng muối sánh"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 20 g đường thay vì 40 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 25 g dầu thay vì 40 g", food = "dau-an", g = 15.0 },
@@ -92772,7 +92792,7 @@ notes = [
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "sCxE1L84-O8"
@@ -92877,7 +92897,7 @@ body = [
 done = "Hỗn hợp mịn mượt, màu vàng đều."
 why = "Đậu xanh thay trứng và bột mì cho nhân dẻo, ít bể."
 photos = [
-  { file = "b2", alt = "Xay đậu xanh với trứng muối trong nồi" },
+  { file = "b2", alt = "Xay nhuyễn hỗn hợp trứng muối trong nồi" },
 ]
 
 [[recipe.steps]]
@@ -93055,7 +93075,7 @@ notes = [
   "Muốn làm một loại thì làm nửa công thức và chia 8 phần.",
   "Bơ trong công thức là bơ có muối. Dùng bơ lạt thì thêm 1 g muối mỗi mẻ. Ăn chay không dùng bơ sữa thì thay bằng dầu ăn hay dầu dừa.",
   "Bột sữa ca cao tính tạm theo sữa bột.",
-  "Muối nở, Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -93076,7 +93096,7 @@ items = [
   { name = "Sữa tươi nguyên kem", food = "sua-bo-tuoi", g = 77.0, qty = 75.0, unit = "{0} ml" },
   { name = "Bơ", food = "bo", g = 75.0 },
   { name = "Bột sữa", food = "sua-bot", g = 50.0 },
-  { name = "Muối nở", g = 6.0 },
+  { name = "Muối nở", food = "muoi-no", g = 6.0 },
   { name = "Đường vani", g = 4.0 },
 ]
 
@@ -93088,7 +93108,7 @@ items = [
   { name = "Sữa lên men chua", food = "sua-chua", g = 375.0 },
   { name = "Bơ", food = "bo", g = 75.0 },
   { name = "Bột sữa ca cao", food = "sua-bot", g = 50.0 },
-  { name = "Muối nở", g = 6.0 },
+  { name = "Muối nở", food = "muoi-no", g = 6.0 },
   { name = "Đường vani", g = 4.0 },
 ]
 
@@ -93379,7 +93399,7 @@ body = [
 ]
 done = "Bí tán ra mềm nhuyễn."
 photos = [
-  { file = "b1", alt = "Bí đỏ hấp trong xửng tre" },
+  { file = "b1", alt = "Đặt xửng tre lên chảo nước sôi" },
 ]
 
 [[recipe.steps]]
@@ -93652,7 +93672,7 @@ body = [
 ]
 done = "Giấy ôm sát khuôn, lò đủ nhiệt, khay nước sẵn sàng."
 photos = [
-  { file = "b1", alt = "Lót giấy vào khuôn oval" },
+  { file = "b1", alt = "Quét bơ chảy vào lòng khuôn oval" },
 ]
 
 [[recipe.steps]]
@@ -93830,7 +93850,7 @@ body = [
 ]
 done = "Bánh mềm, ruột mịn, lắc nhẹ thấy rung."
 photos = [
-  { file = "b9", alt = "Cắt bánh bông lan phô mai" },
+  { file = "b9", alt = "Dùng thớt gỗ lấy bánh bông lan ra" },
 ]
 
 [[recipe]]
@@ -94097,7 +94117,7 @@ body = [
 done = "Vỏ trắng đục."
 tip = "Vỏ hơi nứt lúc còn nóng thường khép lại khi nguội."
 photos = [
-  { file = "b8", alt = "Phun nước lên mẻ bánh mới nướng" },
+  { file = "b8", alt = "Phun nước lên khay bánh trung thu" },
 ]
 
 [[recipe.steps]]
@@ -94479,7 +94499,7 @@ notes = [
   "Một mẻ ra khoảng 32 bánh nhỏ. QHealth chia 8 phần, mỗi phần khoảng 4 bánh kèm nước cốt dừa.",
   "Lượng nước còn trong bột gạo quyết định bánh dai hay nhão. Bớt đường có thể làm bánh bớt mềm một chút.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Men khô instant, Bột nổi, Vani nước chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men khô instant, Vani nước chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -94500,7 +94520,7 @@ items = [
   { name = "Men khô instant", g = 6.0, qty = 2.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 200.0, qty = 0.5, unit = "{0} lon" },
   { name = "Dầu dừa", food = "dau-dua", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Vani nước", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
 ]
 
@@ -95015,7 +95035,6 @@ lighter = [
 notes = [
   "Mẻ dùng 4–6 trái chuối, cắt đôi được khoảng 8–12 miếng. QHealth chia 8 phần.",
   "Cân nặng chuối bóc vỏ và lượng dầu thấm là QHealth ước lượng; dầu chiên nhiều hơn số đã tính.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -95033,7 +95052,7 @@ items = [
   { name = "Bột gạo", food = "bot-gao", g = 100.0, qty = 0.67, unit = "{0} cup" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 40.0, qty = 0.33, unit = "{0} cup" },
   { name = "Đường cát trắng", food = "duong-kinh", g = 70.0, qty = 0.33, unit = "{0} cup" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 1.5, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Nước", g = 150.0 },
   { name = "Mè (tùy thích)", food = "vung", g = 15.0 },
@@ -95470,7 +95489,7 @@ body = [
 done = "Ly chè nhiều lớp màu, mát lạnh."
 tip = "Nước cốt dừa loại ăn chè dùng ngay, muốn nấu lên cũng được."
 photos = [
-  { file = "b8", alt = "Chan nước đường lên chén chè" },
+  { file = "b8", alt = "Chén chè có sương sáo, bánh lọt và bột báng đỏ" },
 ]
 
 [[recipe]]
@@ -96047,7 +96066,7 @@ notes = [
   "Mẻ ra 8 bánh, mỗi bánh khoảng 45 g nhân và 1 trứng cút. QHealth tính mỗi người 1 bánh.",
   "Cân nặng rau củ có thể khác, chia đều nhân theo số cân được.",
   "Xúc xích tính tạm theo thịt nguội.",
-  "Men instant, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men instant chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -96068,7 +96087,7 @@ items = [
   { name = "Bột sữa", food = "sua-bot", g = 10.0 },
   { name = "Đường", food = "duong-kinh", g = 60.0 },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 30.0, unit = "{0} ml" },
 ]
 
@@ -96131,7 +96150,7 @@ body = [
 done = "Khối bột mịn."
 tip = "Dầu càng nhạt màu thì bánh càng trắng."
 photos = [
-  { file = "b2", alt = "Cho bột vào máy nhồi" },
+  { file = "b2", alt = "Nhồi bột bằng máy" },
 ]
 
 [[recipe.steps]]
@@ -96314,7 +96333,7 @@ notes = [
   "Nước chấm pha với 35 g đường, 55 g nước mắm, 7 g giấm; đồ chua pha 30 g đường, 30 g giấm. Số gam trong bảng là phần ước lượng ăn vào.",
   "Bột thừa khoảng 130 g có thể vo viên không nhân, chiên ăn riêng.",
   "Bột nếp tính theo bột gạo, lượng tinh bột gần bằng nhau.",
-  "Nấm mèo khô, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Nấm mèo khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -96347,7 +96366,7 @@ title = "Vỏ bánh"
 items = [
   { name = "Bột nếp", food = "bot-gao", g = 400.0 },
   { name = "Bột gạo", food = "bot-gao", g = 40.0, qty = 4.0, unit = "{0} muỗng canh" },
-  { name = "Bột nổi", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Đường cát", food = "duong-kinh", g = 140.0 },
   { name = "Khoai tây chín", food = "khoai-tay", g = 60.0 },
   { name = "Nước thường", qty = 240.0, unit = "{0} g" },
@@ -96769,7 +96788,7 @@ done = "Bột sệt, màu vàng nhạt."
 why = "Nhân trộn vào vỏ giúp thơm và để nguội vẫn mềm."
 photos = [
   { file = "b3", alt = "Khuấy bột nếp bằng phới lồng" },
-  { file = "b3b", alt = "Múc nhân sầu riêng để cân" },
+  { file = "b3b", alt = "Múc 50 g nhân sầu riêng để cân" },
 ]
 
 [[recipe.steps]]
@@ -97298,7 +97317,7 @@ body = [
 done = "Hỗn hợp bắt đầu kết vón, bốc hơi nhiều."
 why = "Bột năng giúp thạch dai và không ra nước."
 photos = [
-  { file = "b5", alt = "Hỗn hợp sương sáo đang kết vón" },
+  { file = "b5", alt = "Khuấy xoáy nồi nước sương sáo" },
 ]
 
 [[recipe.steps]]
@@ -97394,11 +97413,13 @@ tips = [
 summary = "Bánh dày làm từ bột nếp pha thêm khoai tây, nhân đậu xanh sên với dừa sợi, hấp chín. Vỏ dẻo mềm, để sang ngày vẫn ngon."
 photo = "xong"
 photo_alt = "Đĩa bánh dày ngọt trắng mướt xếp chồng trên lá chuối"
+warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
 lighter = [
   { text = "Dùng 50 g đường thay vì 75 g", food = "duong-kinh", g = 25.0 },
   { text = "Dùng 15 g dầu sên nhân thay vì 25 g", food = "dau-an", g = 10.0 },
 ]
 notes = [
+  "Kênh để bánh ở nhiệt độ phòng 1 ngày. QHealth khuyên cất tủ lạnh vì bánh ẩm, dễ hỏng.",
   "Mẻ ra 25 bánh, mỗi bánh khoảng 33–34 g bột và 16–18 g nhân. QHealth tính 12 phần, mỗi phần khoảng 2 bánh.",
   "Muối trong bột lấy 2 g theo bản ghi nguyên liệu của kênh; khi làm kênh có nói 4 g.",
   "Dầu thoa bánh là QHealth ước lượng.",
@@ -97406,7 +97427,7 @@ notes = [
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
 [recipe.video]
 id = "vh5E3JGwRJA"
@@ -97583,7 +97604,7 @@ body = [
 ]
 done = "Đủ 25 viên nhân và 25 viên bột đều nhau."
 photos = [
-  { file = "b6", alt = "Xửng tre lót sẵn để xếp bánh" },
+  { file = "b6", alt = "Xửng tre trống chuẩn bị xếp bánh" },
 ]
 
 [[recipe.steps]]
@@ -97652,7 +97673,7 @@ body = [
   "Cầm nhẹ tay khi gỡ bánh ra đĩa.",
 ]
 done = "Bánh bóng mướt, ấn vào mềm, không dính tay."
-tip = "Bánh để nhiệt độ phòng được 1 ngày vẫn mềm."
+tip = "Ngon nhất là ăn trong ngày. Chưa ăn thì bọc kín, cất ngăn mát trong 2 giờ."
 photos = [
   { file = "b9", alt = "Cầm chiếc bánh dày mềm dẻo trên tay" },
 ]
@@ -98271,7 +98292,6 @@ notes = [
   "Lòng đỏ muối tính theo lòng đỏ thường, thật ra mặn hơn nhiều.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột làm bánh mì tính theo bột mì thường, thật ra nhiều đạm hơn một chút.",
-  "Bột nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -98311,7 +98331,7 @@ title = "Bột chính"
 items = [
   { name = "Bột bánh mì", food = "bot-mi", g = 200.0 },
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 50.0 },
-  { name = "Bột nở", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nở", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Nước ấm", g = 100.0 },
   { name = "Đường cát", food = "duong-kinh", g = 50.0 },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
@@ -98575,7 +98595,7 @@ lighter = [
 notes = [
   "Mẻ ra 12 bánh khuôn oval nhỏ (khuôn MD03), mỗi người 1 bánh. Khuôn oval lớn thì được khoảng 3 bánh.",
   "Gam trứng và chuối xếp mặt là QHealth ước lượng.",
-  "Bột nổi, Muối nở, Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Đường vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -98595,8 +98615,8 @@ items = [
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 165.0, qty = 165.0, unit = "{0} ml" },
   { name = "Chuối chín bỏ vỏ", food = "chuoi", g = 400.0 },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 300.0 },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 4.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 4.0 },
   { name = "Đường vani", g = 5.0 },
   { name = "Trứng gà", food = "trung-ga", g = 200.0, qty = 4.0, unit = "{0} quả", assumed = true },
   { name = "Đường cát", food = "duong-kinh", g = 100.0 },
@@ -98729,7 +98749,7 @@ body = [
 done = "Bột đều màu, không còn đốm bột khô, vẫn xốp nhẹ."
 tip = "Thấy đều là ngưng, đừng đánh lâu."
 photos = [
-  { file = "b5", alt = "Cho bột khô vào thau trứng" },
+  { file = "b5", alt = "Khuấy thau trứng đường đã đánh bông" },
   { file = "b5b", alt = "Hỗn hợp bột bánh đã trộn đều" },
 ]
 
@@ -98782,7 +98802,7 @@ title = "Để nguội, lấy bánh"
 art = "de-rao"
 start = 585
 end = 636
-brief = "Để bánh nguội 30 phút trong khuôn. Lách dao quanh thành, đẩy nhẹ đáy, lấy bánh ra rồi để nguội hẳn trên rắc."
+brief = "Để bánh nguội 30 phút trong khuôn. Lách dao quanh thành, đẩy nhẹ đáy, lấy bánh ra rồi để nguội hẳn trên giá lưới."
 time = "30 phút"
 uses = [
   "bánh vừa nướng",
@@ -98795,7 +98815,7 @@ body = [
 done = "Bánh tróc khỏi khuôn nguyên vẹn, ruột xốp, không bết."
 why = "Ra lò bánh co lại và mặt phẳng hơn là bình thường."
 photos = [
-  { file = "b8", alt = "Lấy bánh ra đặt trên rắc" },
+  { file = "b8", alt = "Lấy bánh ra đặt trên giá lưới" },
   { file = "b8b", alt = "Ruột bánh xốp mềm" },
 ]
 
@@ -98985,7 +99005,7 @@ body = [
 done = "Bột mịn, đều trong các khuôn."
 why = "Đổ mỏng thì rễ tre cao, bánh dai mềm."
 photos = [
-  { file = "b6", alt = "Đổ bột vào khuôn trong xửng" },
+  { file = "b6", alt = "Khuôn nhôm rỗng xếp sẵn trong xửng tre" },
 ]
 
 [[recipe.steps]]
@@ -99207,7 +99227,7 @@ body = [
 ]
 done = "Hỗn hợp nóng, mịn, không còn mảng đông."
 photos = [
-  { file = "b4", alt = "Đổ sữa đậu nành vào nồi rau câu" },
+  { file = "b4", alt = "Khuấy nồi sữa đậu nành bằng phới lồng" },
 ]
 
 [[recipe.steps]]
@@ -99254,7 +99274,7 @@ body = [
 done = "Mặt tàu hủ se lại, lắc ly thấy rung mềm."
 why = "Đậy lúc còn nóng thì hơi nước đọng nhỏ xuống mặt."
 photos = [
-  { file = "b6", alt = "Rót tàu hủ vào ly" },
+  { file = "b6", alt = "Rót hỗn hợp tàu hủ từ nồi vào ca" },
   { file = "b6b", alt = "Các ly tàu hủ chờ đông" },
 ]
 
@@ -99628,6 +99648,7 @@ tips = [
 summary = "Bánh mì ổ nhỏ thơm lừng nhờ bơ nấu cho ngả nâu, kẹp thanh bơ lạnh giữa ruột. Mặt giòn ngọt nhẹ, ruột mềm xốp, để nguội vẫn mềm."
 photo = "xong"
 photo_alt = "Ổ bánh mì bơ vàng óng rắc đường trên mặt"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bỏ 9 thanh bơ kẹp ruột (90 g)", food = "bo", g = 90.0 },
   { text = "Dùng 12 g đường rắc mặt thay vì 24 g", food = "duong-kinh", g = 12.0 },
@@ -99637,7 +99658,7 @@ notes = [
   "Bột làm bánh mì tính theo bột mì thường, thật ra nhiều đạm hơn một chút.",
   "Men khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "xOVjeuIDRE4"
@@ -99884,7 +99905,7 @@ lighter = [
 ]
 notes = [
   "Một mẻ ra 16 bánh, mỗi viên bột 58–60 g. QHealth tính 8 người ăn, mỗi người 2 bánh. Phần nhân kẹp không tính trong món.",
-  "Men khô, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -99913,7 +99934,7 @@ items = [
   { name = "Đường cát", food = "duong-kinh", g = 80.0 },
   { name = "Men khô", g = 8.0, qty = 3.0, unit = "{0} muỗng cà phê" },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 180.0 },
-  { name = "Bột nổi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Kem tươi", food = "kem-tuoi", g = 40.0 },
   { name = "Lòng trắng", food = "long-trang-trung", g = 33.0, qty = 1.0, unit = "{0} cái" },
   { name = "Dầu ăn", food = "dau-an", g = 25.0 },
@@ -100551,7 +100572,7 @@ body = [
 done = "Bột mịn, không còn hạt bột khô, không dính bàn."
 tip = "Mỗi loại bột hút nước khác nhau, chỉnh sữa thêm bớt 5–10 g."
 photos = [
-  { file = "b4", alt = "Khối bột đang được nhồi mịn" },
+  { file = "b4", alt = "Khối bột trắng trên mặt bàn" },
 ]
 
 [[recipe.steps]]
@@ -100722,7 +100743,7 @@ lighter = [
 notes = [
   "Công thức múc được 10–12 ly tùy cỡ. QHealth tính 11 phần.",
   "Cách nấu đậu xanh và làm hạt lựu kênh chỉ nhắc ngắn; QHealth viết theo lượng trong phần mô tả.",
-  "Đậu đen hộp chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
+  "Đậu đen hộp tính theo đậu đen luộc không muối; loại hộp thường có thêm muối.",
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Rau câu giòn, Đường vani, Màu đỏ thực phẩm chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
@@ -100748,7 +100769,7 @@ items = [
 [[recipe.parts]]
 title = "Đậu rim"
 items = [
-  { name = "Đậu đen hộp, chắt", g = 350.0, qty = 2.0, unit = "{0} hộp" },
+  { name = "Đậu đen hộp, chắt", food = "dau-den-luoc", g = 350.0, qty = 2.0, unit = "{0} hộp" },
   { name = "Đường", food = "duong-kinh", g = 50.0 },
   { name = "Nước", qty = 100.0, unit = "{0} ml" },
 ]
@@ -101016,8 +101037,8 @@ tips = [
 summary = "Pretzel mềm kiểu tiệm, vỏ nâu vàng giòn xốp, ruột ẩm mềm, phủ hạnh nhân đường thơm bùi."
 photo = "xong"
 photo_alt = "Tay cầm bánh pretzel vàng phủ hạnh nhân trên giá lưới"
-warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115."
-warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); số 115 là cấp cứu ở Việt Nam."
+warning = "Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 70 g đường trong bột thay vì 100 g", food = "duong-kinh", g = 30.0 },
   { text = "Dùng 15 g đường trộn hạnh nhân thay vì 30 g", food = "duong-kinh", g = 15.0 },
@@ -101214,7 +101235,7 @@ body = [
 done = "Mặt bánh ướt đều, hạt bám kín."
 why = "Môi trường kiềm cho vỏ màu nâu vàng và mùi đặc trưng của pretzel."
 photos = [
-  { file = "b7", alt = "Phết nước kiềm lên bánh" },
+  { file = "b7", alt = "Tay chạm vào bánh pretzel sống trên khay" },
   { file = "b7b", alt = "Bánh đã rắc hạnh nhân đường" },
 ]
 
@@ -101268,6 +101289,7 @@ tips = [
 summary = "Bánh con sò kiểu Pháp thơm mùi bơ nấu nâu, rìa giòn, ruột mềm xốp. Có thêm công thức hạnh nhân kem phô mai."
 photo = "xong"
 photo_alt = "Dĩa bánh madeleine vàng nâu hình con sò"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 60 g đường cho công thức 1 thay vì 75 g", food = "duong-kinh", g = 15.0 },
 ]
@@ -101275,9 +101297,9 @@ notes = [
   "Hai công thức làm chung được khoảng 40 bánh (công thức 2 nặn lỗ 1 cm được 24 bánh). QHealth ước tính 10 phần, mỗi phần khoảng 4 bánh.",
   "130 g bơ sống nấu nâu lọc được khoảng 100 g. Làm cả hai công thức cần 175 g bơ nâu, tức khoảng 230 g bơ sống.",
   "Nguyên liệu và các bước chính là công thức 1; phần công thức 2 làm tương tự, khác ở kem phô mai và hạnh nhân.",
-  "Bột nổi, Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Tinh chất vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "yZvTyiUsId0"
@@ -101291,7 +101313,7 @@ viewed = "2026-12-26"
 title = "Công thức 1"
 items = [
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 100.0, qty = 100.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 4.0, qty = 4.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 4.0, unit = "{0} g" },
   { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả", assumed = true },
   { name = "Đường cát mịn", food = "duong-kinh", g = 75.0, qty = 75.0, unit = "{0} g" },
   { name = "Mật ong", food = "mat-ong", g = 20.0, qty = 20.0, unit = "{0} g" },
@@ -101306,7 +101328,7 @@ title = "Công thức 2"
 items = [
   { name = "Bột bánh bông lan", food = "bot-mi-banh", g = 80.0, qty = 80.0, unit = "{0} g" },
   { name = "Hạnh nhân xay", food = "hanh-nhan", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 4.0, qty = 4.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 4.0, unit = "{0} g" },
   { name = "Trứng gà", food = "trung-ga", g = 100.0, qty = 2.0, unit = "{0} quả", assumed = true },
   { name = "Đường cát", food = "duong-kinh", g = 75.0, qty = 75.0, unit = "{0} g" },
   { name = "Mật ong", food = "mat-ong", g = 20.0, qty = 20.0, unit = "{0} g" },
@@ -101495,7 +101517,7 @@ body = [
 done = "Bột sệt, đều."
 why = "Công thức này béo hơn, vỏ vẫn giòn nhưng kém giòn hơn công thức 1."
 photos = [
-  { file = "b8", alt = "Đổ bơ kem phô mai vào tô bột" },
+  { file = "b8", alt = "Đổ hỗn hợp vàng lỏng vào tô bột" },
 ]
 
 [[recipe]]
@@ -101773,7 +101795,7 @@ tips = [
 summary = "Chuối tây nấu sơ với rượu rum, trộn bánh mì ngâm cốt dừa, sữa đặc rồi nướng lửa thấp thật lâu. Chuối lên màu đỏ hồng, bánh mềm béo, mặt bóng bơ mật ong."
 photo = "xong"
 photo_alt = "Bánh chuối nướng tròn vàng nâu, một miếng được nhấc ra thấy chuối hồng bên trong"
-warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ."
+warning = "Món này ẩm, có đậu, thịt, trứng, sữa hoặc nước cốt dừa nên dễ hỏng. Tổ chức Y tế Thế giới khuyên không để đồ ăn đã nấu ở nhiệt độ phòng quá 2 giờ. Chưa ăn thì cất ngăn mát và hâm nóng kỹ. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Không cho 30 g đường thêm, chỉ ngọt bằng sữa đặc và chuối", food = "duong-kinh", g = 30.0 },
   { text = "Dùng 300 ml nước cốt dừa thay vì 400 ml", food = "nuoc-cot-dua", g = 100.0 },
@@ -101785,7 +101807,7 @@ notes = [
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Vani chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "z0JVeFzMZ_M"
@@ -101968,7 +101990,7 @@ body = [
 ]
 done = "Bánh nở thêm, mặt bắt đầu vàng."
 photos = [
-  { file = "b6", alt = "Lấy giấy nhôm khỏi khuôn bánh" },
+  { file = "b6", alt = "Khuôn bánh bọc giấy nhôm trong lò nướng" },
 ]
 
 [[recipe.steps]]
@@ -102042,6 +102064,7 @@ tips = [
 summary = "Bánh dứa nhỏ với vỏ bơ thực vật giòn thơm, không dùng trứng và bơ động vật, bọc nhân thơm táo sên dẻo."
 photo = "xong"
 photo_alt = "Bánh dứa chay vàng rắc mè, có chiếc bẻ đôi thấy nhân thơm"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Sên nhân với 50 g đường thay vì 80 g", food = "duong-kinh", g = 30.0 },
 ]
@@ -102051,7 +102074,7 @@ notes = [
   "Mạch nha glucose tính theo si rô bắp.",
   "Bơ thực vật tính theo bơ, số calo gần bằng nhau.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "zCvyC_BSu-c"
@@ -102979,7 +103002,7 @@ body = [
 done = "Đậu chín mềm, khô ráo, không dính đáy nồi."
 tip = "Nên nấu đậu trước khi pha bột chính."
 photos = [
-  { file = "b2", alt = "Nồi đậu trên bếp từ để lửa nhỏ" },
+  { file = "b2", alt = "Tay chỉnh mức lửa trên bếp từ" },
 ]
 
 [[recipe.steps]]
@@ -103058,7 +103081,7 @@ body = [
 done = "Hai tô bột nâu và xanh đều màu."
 why = "Nước thật lạnh giúp nước lá dứa không bị đắng."
 photos = [
-  { file = "b4", alt = "Lọc nước lá dứa qua rây" },
+  { file = "b4", alt = "Rây đặt sẵn trên ca đong" },
 ]
 
 [[recipe.steps]]
@@ -103499,7 +103522,7 @@ lighter = [
 notes = [
   "Mẻ ra 10 bánh, mỗi bánh khoảng 60 g bột và 50 g nhân. QHealth tính 1 bánh mỗi người.",
   "Kênh cân ức gà sống khoảng 220 g cho 150 g thịt xé.",
-  "Men nở khô, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Men nở khô chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -103542,7 +103565,7 @@ items = [
   { name = "Đường bột", food = "duong-bot", g = 60.0 },
   { name = "Muối", food = "muoi-an", g = 1.0 },
   { name = "Men nở khô", g = 4.0 },
-  { name = "Bột nổi", g = 1.0 },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0 },
   { name = "Dầu ăn", food = "dau-an", g = 12.0 },
   { name = "Sữa chua", food = "sua-chua", g = 20.0 },
   { name = "Sữa tươi lạnh", food = "sua-bo-tuoi", g = 90.0, unit = "80–100 g" },
@@ -103782,7 +103805,6 @@ notes = [
   "Công thức làm được khoảng 20 cái; dinh dưỡng tính cho 1 cái.",
   "Dầu chiên ngập cần khoảng 1 lít, chỉ tính phần thấm vào bánh, QHealth ước khoảng 80 g.",
   "Bột áo kênh dùng 2–3 muỗng canh, tính khoảng 20 g.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -103798,7 +103820,7 @@ viewed = "2026-12-26"
 title = "Bột"
 items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 500.0, unit = "khoảng 3 cup" },
-  { name = "Bột nổi", g = 7.0, qty = 1.0, unit = "{0} gói nhỏ" },
+  { name = "Bột nổi", food = "bot-noi", g = 7.0, qty = 1.0, unit = "{0} gói nhỏ" },
   { name = "Muối", food = "muoi-an", g = 8.0, qty = 1.5, unit = "{0} tsp" },
   { name = "Đường cát mịn", food = "duong-kinh", g = 10.0, qty = 2.0, unit = "{0} tsp" },
   { name = "Bột khai", qty = 5.0, unit = "{0} g" },
