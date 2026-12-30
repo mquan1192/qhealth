@@ -27,7 +27,7 @@ summary = "Đùi gà ướp sả, lá chanh, rễ ngò và nước cốt dừa, 
 photo = "xong"
 photo_alt = "Gà xiên nướng trên lá chuối, bên cạnh là gỏi bắp cải"
 cover = "nuong"
-warning = "Video dùng nước ướp phết lên gà lúc nướng. Nước ướp đã chạm gà sống có thể mang vi khuẩn. Hãy múc riêng một chén nước ướp trước khi cho gà vào để phết, và nướng tới khi gà chín hẳn: Tổ chức Y tế Thế giới khuyên ít nhất 70 °C và nước thịt trong, không hồng."
+warning = "Video dùng nước ướp phết lên gà lúc nướng. Nước ướp đã chạm gà sống có thể mang vi khuẩn. Hãy múc riêng một chén nước ướp trước khi cho gà vào để phết, và nướng tới khi gà chín hẳn: Tổ chức Y tế Thế giới khuyên ít nhất 70 °C và nước thịt trong, không hồng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 warning_more = "Dùng đũa, đĩa riêng cho gà sống và gà chín. Lời nhắc về nước ướp là QHealth suy ra từ khuyến cáo để riêng thực phẩm sống và chín; nguồn không nhắc riêng nước ướp."
 lighter = [
   { text = "Dùng 20 g đường ướp thay vì 40 g", food = "duong-kinh", g = 20.0 },
@@ -41,7 +41,7 @@ notes = [
   "Số liệu tính như khi ăn hết nước ướp; phần chảy xuống than và còn trong hộp không trừ ra, nên calo và muối thật thấp hơn.",
   "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "WC_pEWxfrtI"
@@ -173,7 +173,7 @@ body = [
 done = "Các miếng dày đều nhau để chín cùng lúc."
 why = "Cắt ngang thớ thì gà dễ khô khi nướng."
 photos = [
-  { file = "b4", alt = "Thịt đùi gà trên thớt" },
+  { file = "b4", alt = "Thịt gà lóc xương trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -352,7 +352,7 @@ items = [
   { name = "Tỏi", food = "toi", g = 10.0 },
   { name = "Hành tím", food = "hanh-tim", g = 20.0 },
   { name = "Ớt", food = "ot-tuoi", g = 15.0, qty = 1.0, unit = "{0} trái" },
-  { name = "Bột ngọt", g = 2.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, unit = "tùy thích" },
   { name = "Tiêu", g = 1.0 },
   { name = "Mắm tôm", food = "nuoc-mam", g = 10.0 },
   { name = "Nước mắm", food = "nuoc-mam", g = 10.0 },
@@ -614,7 +614,7 @@ items = [
   { name = "Thịt ba chỉ đã luộc", food = "thit-ba-chi", g = 600.0 },
   { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 2.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, unit = "tùy thích" },
   { name = "Tiêu", g = 1.0 },
   { name = "Hành tây, hành tím, tỏi", unit = "mỗi thứ 1 củ" },
 ]
@@ -625,7 +625,7 @@ items = [
   { name = "Tôm lột vỏ", food = "tom", g = 600.0 },
   { name = "Tỏi", food = "toi", g = 6.0, qty = 2.0, unit = "{0} tép" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 2.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, unit = "tùy thích" },
   { name = "Tiêu", g = 1.0 },
 ]
 
@@ -867,7 +867,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 30.0 },
   { name = "Dầu hào", food = "dau-hao", g = 20.0 },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0 },
-  { name = "Bột ngọt", g = 5.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 5.0, unit = "tùy thích" },
   { name = "Dầu ăn", food = "dau-an", g = 25.0 },
   { name = "Tỏi", food = "toi", g = 25.0 },
   { name = "Hành tím", food = "hanh-tim", g = 25.0 },
@@ -891,7 +891,7 @@ items = [
   { name = "Bột chiên xù", food = "vun-banh-mi", g = 50.0 },
   { name = "Tỏi phi", g = 30.0, unit = "lấy từ phần trên" },
   { name = "Tiêu sọ trắng xay", g = 12.0 },
-  { name = "Bột ngọt", g = 10.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 10.0, unit = "tùy thích" },
   { name = "Bột ớt Hàn Quốc", food = "ot-bot", g = 30.0 },
 ]
 
@@ -900,7 +900,7 @@ title = "Muối ớt xiêm xanh"
 items = [
   { name = "Muối", food = "muoi-an", g = 15.0 },
   { name = "Đường", food = "duong-kinh", g = 45.0 },
-  { name = "Bột ngọt", g = 5.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 5.0, unit = "tùy thích" },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 45.0 },
   { name = "Sữa đặc có đường", food = "sua-dac", g = 30.0 },
   { name = "Ớt xiêm xanh", food = "ot-tuoi", g = 10.0 },
@@ -1945,6 +1945,8 @@ tips = [
 summary = "Thịt heo xay quết dai, nướng thành tảng trong lò, cắt lát cuốn bánh tráng, rau sống, chấm sốt nếp bơ đậu phộng."
 photo = "xong"
 photo_alt = "Đĩa nem nướng cắt lát cùng rau sống, táo xanh và chén sốt"
+warning = "Gan có rất nhiều vitamin A. Cơ quan Y tế Quốc gia Anh (NHS) khuyên người mang thai không ăn gan và món làm từ gan, vì quá nhiều vitamin A có thể hại thai nhi. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
+warning_more = "Gan phải nấu chín kỹ, ít nhất 70 °C."
 lighter = [
   { text = "Cho 10 g mật ong vào thịt thay vì 20 g", food = "mat-ong", g = 10.0 },
   { text = "Nêm sốt 12 g nước mắm thay vì 18 g", food = "nuoc-mam", g = 6.0 },
@@ -1955,7 +1957,7 @@ notes = [
   "Dầu màu điều chỉ tính phần dùng (khoảng 1,5 muỗng canh). Bánh tráng chiên giòn chưa tính dầu thấm.",
   "Bánh tráng tính theo bột gạo.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-thai-ky-tranh", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "lUP1R0gMCZY"
@@ -1972,7 +1974,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 12.0 },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 5.0 },
-  { name = "Bột nổi", g = 1.0, unit = "tùy chọn" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, unit = "tùy chọn" },
   { name = "Nước lạnh", qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Vụn bánh mì", food = "vun-banh-mi", g = 25.0 },
   { name = "Dầu ăn", food = "dau-an", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -2004,7 +2006,7 @@ items = [
   { name = "Pa tê", food = "pate-gan", g = 25.0, unit = "tùy chọn" },
   { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Đường", food = "duong-kinh", g = 15.0 },
-  { name = "Bột ngọt", g = 4.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, unit = "tùy thích" },
 ]
 
 [[recipe.parts]]
@@ -2264,7 +2266,6 @@ notes = [
   "Tương ớt: mô tả ghi 20 g, lời nói ghi 30 g. QHealth dùng 20 g.",
   "Dầu chiên ngập chỉ tính phần thấm vào tôm. Gam tôm, rau, bơ, sốt teriyaki do QHealth ước lượng.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-fda-trung"]
 
@@ -2295,7 +2296,7 @@ items = [
   { name = "Tôm size 16/20", food = "tom", g = 400.0, qty = 20.0, unit = "{0} con", assumed = true },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 90.0, qty = 180.0, unit = "{0} g", assumed = true },
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 8.0, qty = 15.0, unit = "{0} g", assumed = true },
-  { name = "Bột nổi", g = 3.0, qty = 5.0, unit = "{0} g", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 3.0, qty = 5.0, unit = "{0} g", assumed = true },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 1.0, qty = 2.0, unit = "{0} g", assumed = true },
   { name = "Nước", qty = 260.0, unit = "{0} ml" },
   { name = "Dầu chiên", food = "dau-an", g = 50.0, unit = "đủ ngập tôm", assumed = true },
@@ -2493,7 +2494,7 @@ tips = [
 summary = "Sườn non ướp mật ong, coca và Mai Quế Lộ, nướng bóng thơm, ăn với xôi lá dứa đậu xanh dẻo."
 photo = "xong"
 photo_alt = "Sườn nướng mật ong màu nâu bóng"
-warning = "Nước ướp đã chạm sườn sống có thể mang vi khuẩn. Hãy múc riêng một chén nước ướp trước khi cho sườn vào để nhúng hay phết lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng."
+warning = "Nước ướp đã chạm sườn sống có thể mang vi khuẩn. Hãy múc riêng một chén nước ướp trước khi cho sườn vào để nhúng hay phết lúc nướng, và nướng tới khi thịt chín hẳn: ít nhất 70 °C, nước thịt trong, không hồng. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 warning_more = "Lời nhắc về nước ướp là QHealth suy ra từ khuyến cáo để riêng thực phẩm sống và chín."
 lighter = [
   { text = "Ướp sườn với 50 g mật ong thay vì 80 g", food = "mat-ong", g = 30.0 },
@@ -2506,7 +2507,7 @@ notes = [
   "Số dinh dưỡng tính cả nước ướp, thực tế ăn vào ít hơn. Gam hành phi là QHealth ước lượng.",
   "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "0BO1nmPhjw4"
@@ -2701,7 +2702,7 @@ body = [
 done = "Thịt săn, không còn nước đỏ sát xương."
 tip = "Miếng to thì nướng lâu hơn."
 photos = [
-  { file = "b7", alt = "Than hồng dưới vỉ nướng" },
+  { file = "b7", alt = "Bếp than và vỉ nướng, chưa đặt sườn" },
 ]
 
 [[recipe.steps]]
@@ -2776,7 +2777,7 @@ items = [
   { name = "Tôm đã lột vỏ", food = "tom", g = 400.0 },
   { name = "Muối", food = "muoi-an", g = 3.0 },
   { name = "Đường", food = "duong-kinh", g = 4.0 },
-  { name = "Bột ngọt", g = 4.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, unit = "tùy thích" },
   { name = "Lòng trắng trứng gà", food = "trung-ga", g = 20.0 },
   { name = "Dầu hào", food = "dau-hao", g = 10.0 },
   { name = "Dầu mè", food = "dau-me", g = 10.0 },
@@ -2982,6 +2983,7 @@ tips = [
 summary = "Nạc dăm ướp sữa đặc, mật ong, rượu mai quế lộ rồi nướng nồi chiên. Ăn cùng cơm tấm tự làm, đồ chua, mỡ hành."
 photo = "xong"
 photo_alt = "Đĩa cơm tấm với thịt nướng, đồ chua và mỡ hành"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 7 g đường ướp thay vì 15 g", food = "duong-kinh", g = 8.0 },
   { text = "Dùng 40 g nước mắm pha thay vì 50 g", food = "nuoc-mam", g = 10.0 },
@@ -2991,9 +2993,8 @@ notes = [
   "Kênh không ghi số phần. QHealth chia 6 phần theo 400 ml gạo.",
   "Kênh cho ướp thịt 2–3 tiếng, lâu hơn mới cất lạnh. QHealth viết lại thành ướp trong ngăn mát suốt thời gian.",
   "Gam gạo và dầu mỡ hành là QHealth ước lượng. Nước nấu cơm theo mô tả và công thức gạo nhân 0,8 là 320 ml.",
-  "Bột ngọt (tùy), Bột nổi (tùy) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "2h4mDqUOi8E"
@@ -3008,9 +3009,9 @@ title = "Ướp thịt"
 items = [
   { name = "Thịt nạc dăm", food = "thit-vai-lon", g = 1000.0, qty = 1.0, unit = "{0} kg" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt (tùy)", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy)", food = "bot-ngot", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Ngũ vị hương", qty = 1.0, unit = "{0} g" },
-  { name = "Bột nổi (tùy)", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi (tùy)", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu hào", food = "dau-hao", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Sữa đặc", food = "sua-dac", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Mật ong", food = "mat-ong", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -3280,7 +3281,7 @@ notes = [
   "Kênh để sườn ướp ở nhiệt độ phòng. QHealth khuyên cất ngăn mát trong lúc nghỉ và ướp.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
-  "Muối nở, Bột ngọt, Ngũ vị hương, Bột sa cương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Ngũ vị hương, Bột sa cương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -3296,12 +3297,12 @@ viewed = "2026-12-26"
 title = "Sườn và ướp"
 items = [
   { name = "Sườn heo", food = "suon-lon", g = 650.0, unit = "mua 1 kg", assumed = true },
-  { name = "Muối nở", g = 2.0, qty = 2.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 2.0, qty = 2.0, unit = "{0} g" },
   { name = "Hành tím", food = "hanh-tim", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Gừng", food = "gung", g = 5.0, qty = 5.0, unit = "{0} g" },
   { name = "Chao đỏ", food = "chao", g = 20.0, unit = "1–2 viên" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 6.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 6.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Ngũ vị hương", g = 1.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột sa cương", g = 1.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Rượu Mai Quế Lộ", food = "ruou-manh", g = 4.0, qty = 4.0, unit = "{0} g" },
@@ -3533,6 +3534,7 @@ tips = [
 summary = "Nạc dăm cắt lát ướp dầu hành, sả, tỏi và ngũ vị hương rồi xiên que nướng than. Ăn với bún, mỡ hành, đậu phộng, nước mắm chua ngọt."
 photo = "xong"
 photo_alt = "Những xiên thịt heo đang nướng trên bếp than"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Ướp 2 muỗng canh dầu hành thay vì 4", food = "dau-an", g = 26.0 },
   { text = "Bớt đường pha nước mắm, dùng 25 g thay vì 40 g", food = "duong-kinh", g = 15.0 },
@@ -3542,7 +3544,7 @@ notes = [
   "Kênh không ghi lượng bún, mỡ hành, đậu phộng; các số này là ước lượng. Dầu chiên hành còn dư để dành, chỉ tính 4 muỗng canh ướp thịt.",
   "Kênh cho ướp ở ngoài vài tiếng; QHealth hướng dẫn ướp trong ngăn mát cho an toàn.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "5YkSGqrw_a4"
@@ -4647,7 +4649,7 @@ body = [
 done = "Miếng gà phủ kín một lớp bột khô."
 why = "Để lâu, bột khô hút ẩm ngược vào gà, chiên kém giòn."
 photos = [
-  { file = "b3", alt = "Pha bột chiên giòn với nước" },
+  { file = "b3", alt = "Đổ bột chiên giòn từ gói ra dĩa" },
   { file = "b3b", alt = "Dĩa bột khô cạnh tô gà" },
 ]
 
@@ -4772,7 +4774,7 @@ tips = [
 ]
 summary = "Thịt gà xay trộn rau củ, bọc nhân phô mai, áo trứng và bột chiên xù rồi chiên. Ngoài giòn, trong dai, phô mai kéo sợi."
 photo = "xong"
-photo_alt = "Tô chả gà viên chiên vàng, có viên tách đôi lộ phô mai"
+photo_alt = "Tô chả gà viên chiên vàng, kèm chén sốt"
 lighter = [
   { text = "Dùng 70 g phô mai thay vì 100 g", food = "pho-mai", g = 30.0 },
   { text = "Dùng 1 g muối thay vì 2 g", food = "muoi-an", g = 1.0 },
@@ -5887,6 +5889,7 @@ tips = [
 summary = "Một con gà làm ba món: đùi nướng, súp gà trứng và gỏi gà. Dọn chung mâm với xôi bắp và muối ớt xanh."
 photo = "xong"
 photo_alt = "Mâm gà gồm gà nướng, tô súp, gỏi gà, xôi bắp, chả giò và rau"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 3 g muối trong súp thay vì 10 g", food = "muoi-an", g = 7.0 },
   { text = "Dùng 25 g đường cho xôi thay vì 45 g", food = "duong-kinh", g = 20.0 },
@@ -5899,7 +5902,7 @@ notes = [
   "Bột năng tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "EUNxOe5vP4I"
@@ -6216,6 +6219,7 @@ tips = [
 summary = "Ba rọi bỏ da ướp nước riềng, sả, chút mắm tôm và mật ong rồi nướng than. Thịt mềm thơm, cuốn bánh hỏi rau sống."
 photo = "xong"
 photo_alt = "Đĩa thịt ba rọi nướng màu cam đỏ xếp trên lá chuối"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 15 g mật ong thay vì 25 g", food = "mat-ong", g = 10.0 },
   { text = "Pha nước chấm với 70 g đường thay vì 100 g, phần ăn vào bớt khoảng 15 g", food = "duong-kinh", g = 15.0 },
@@ -6225,9 +6229,9 @@ notes = [
   "Kênh ướp 2 tiếng ở nhiệt độ phòng. QHealth viết lại thành ướp trong ngăn mát cho an toàn.",
   "Nước chấm thường còn dư nên chỉ tính khoảng một nửa lượng pha. Gam bánh hỏi và mỡ hành là QHealth ước lượng.",
   "Mắm tôm tính theo nước mắm vì không có số liệu riêng.",
-  "Muối nở (baking soda), Riềng, Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Riềng chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "GZa5MBBBQHQ"
@@ -6241,14 +6245,14 @@ viewed = "2026-12-26"
 title = "Ướp thịt"
 items = [
   { name = "Ba rọi bỏ da", food = "thit-ba-chi", g = 500.0, qty = 500.0, unit = "{0} g" },
-  { name = "Muối nở", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Sả", food = "sa", g = 40.0, qty = 2.0, unit = "{0} nhánh" },
   { name = "Tỏi", food = "toi", g = 5.0, qty = 1.0, unit = "{0} tép" },
   { name = "Hành tím", food = "hanh-tim", g = 15.0, qty = 2.0, unit = "{0} củ" },
   { name = "Riềng", g = 40.0, qty = 40.0, unit = "{0} g" },
   { name = "Nước", qty = 50.0, unit = "{0} ml" },
   { name = "Nước mắm", food = "nuoc-mam", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Mắm tôm", food = "nuoc-mam", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Mật ong", food = "mat-ong", g = 25.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Màu cam thực phẩm (tùy)", qty = 1.0, unit = "{0} chút" },
@@ -6343,7 +6347,7 @@ body = [
 done = "Sả hành nhuyễn; nước riềng đục, thơm."
 photos = [
   { file = "b3", alt = "Băm sả trên thớt" },
-  { file = "b3b", alt = "Rây lọc nước riềng" },
+  { file = "b3b", alt = "Rây đặt trên chén, chuẩn bị lọc riềng" },
 ]
 
 [[recipe.steps]]
@@ -6493,6 +6497,7 @@ tips = [
 summary = "Gà mổ phẳng ướp chao đỏ, rượu mai quế lộ, sả và lá dứa rồi nướng lò. Thịt đậm đà, thơm rất riêng."
 photo = "xong"
 photo_alt = "Gà nướng chao vàng nâu bóng bày trên lá chuối"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 10 g đường thay vì 20 g", food = "duong-kinh", g = 10.0 },
   { text = "Bỏ 4 g muối, chỉ nêm bằng chao và bột nêm", food = "muoi-an", g = 4.0 },
@@ -6502,7 +6507,7 @@ notes = [
   "Thịt gà tính phần ăn được, khoảng 65% con gà 1,5 kg.",
   "Kênh để gà ngoài tủ lạnh khoảng 2 tiếng trước khi nướng. QHealth rút còn 30 phút cho an toàn, vì vậy nên canh chín kỹ và nướng thêm nếu cần.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "HENhJ9Tg0Ng"
@@ -6738,7 +6743,7 @@ notes = [
   "Dầu chiên chỉ tính phần thấm vào chả, ước khoảng 40 g.",
   "Nước mắm dùng loại Thái, mặn hơn thường thấy ở nước mắm Việt độ đạm cao.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột hành chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột hành chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -6761,7 +6766,7 @@ items = [
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 35.0, qty = 2.5, unit = "{0} muỗng canh" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 4.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 1.0, unit = "một nhúm" },
   { name = "Bột hành", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Tiêu trắng", qty = 1.0, unit = "{0} muỗng cà phê" },
@@ -7009,6 +7014,7 @@ tips = [
 summary = "Trứng gà nêm mật ong, nước mắm, rót lại vào vỏ rồi nướng lửa thấp. Ruột mịn, dai nhẹ, vỏ không nứt, dễ lột."
 photo = "xong"
 photo_alt = "Trứng gà nướng trong vỏ bày cùng rau răm và tắc"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bỏ 3 g muối trong trứng, chỉ dùng nước mắm", food = "muoi-an", g = 3.0 },
   { text = "Chấm 1,5 g muối thay vì 3 g", food = "muoi-an", g = 1.5 },
@@ -7016,9 +7022,8 @@ lighter = [
 notes = [
   "Công thức làm 12 trứng, QHealth chia 6 phần, mỗi phần 2 trứng.",
   "Muối chấm chỉ tính phần ăn vào, là ước lượng. Rau răm và tắc không tính.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "HyzgNgRQvxE"
@@ -7033,7 +7038,7 @@ title = "Trứng"
 items = [
   { name = "Trứng gà (bỏ vỏ)", food = "trung-ga", g = 675.0, qty = 12.0, unit = "{0} quả" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Mật ong", food = "mat-ong", g = 20.0, qty = 3.0, unit = "{0} muỗng cà phê" },
   { name = "Nước mắm", food = "nuoc-mam", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê" },
 ]
@@ -7343,7 +7348,7 @@ body = [
 done = "Tôm kết thành khối dẻo, còn hơi lợn cợn."
 tip = "Đừng cho nhiều trứng, chả sẽ bị mềm."
 photos = [
-  { file = "b3", alt = "Cho lòng đỏ trứng vào cối tôm" },
+  { file = "b3", alt = "Cho 1 muỗng trứng đánh tan vào cối tôm" },
   { file = "b3b", alt = "Máy đang xay tôm" },
 ]
 
@@ -7467,6 +7472,7 @@ tips = [
 summary = "Thịt heo xay quết với tôm giã và mỡ hạt lựu, không dùng gói gia vị hay thính. Vo viên xiên đũa, nướng than, rưới mỡ hành."
 photo = "xong"
 photo_alt = "Xiên nem nướng rưới mỡ hành bày trên bánh hỏi"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bỏ 1 muỗng cà phê bột nêm gà", food = "bot-nem-ga", g = 4.0 },
   { text = "Dùng 25 ml dầu thay vì 50 ml làm mỡ hành", food = "dau-an", g = 22.0 },
@@ -7475,9 +7481,9 @@ notes = [
   "Công thức ra 12 xiên, mỗi xiên 5 viên. QHealth chia 6 phần, mỗi phần 2 xiên.",
   "Đậu phộng rang kênh không ghi lượng, 20 g là QHealth ước lượng. Bánh hỏi, bún ăn kèm không tính.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "L-wvzM5PQQk"
@@ -7495,7 +7501,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 6.0, qty = 1.5, unit = "{0} m cà phê" },
   { name = "Muối", food = "muoi-an", g = 5.0 },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} m cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} m cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} m cà phê", assumed = true },
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} m canh" },
   { name = "Nước thật lạnh", qty = 3.0, unit = "{0} m canh" },
   { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} m canh" },
@@ -7736,6 +7742,7 @@ tips = [
 summary = "Bò xay trộn thịt heo, sả phi thơm, cuốn lá lốt xiên que rồi nướng. Rưới mỡ hành, chấm mắm nêm thơm dứa."
 photo = "xong"
 photo_alt = "Xiên bò lá lốt rưới mỡ hành, rắc mè, bày trên bánh hỏi"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 20 g mayonnaise thay vì 40 g", food = "mayonnaise", g = 20.0 },
   { text = "Rưới mỡ hành với 25 g dầu thay vì 45 g", food = "dau-an", g = 20.0 },
@@ -7745,7 +7752,7 @@ notes = [
   "Mắm nêm chỉ tính phần ăn vào. Gam bánh hỏi, rau, thơm ăn kèm, mè là QHealth ước lượng.",
   "Mắm nêm tính tạm theo nước mắm vì không có số liệu riêng.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "MibHnAN2icE"
@@ -8131,7 +8138,7 @@ body = [
 ]
 done = "Thịt vàng màu nghệ đều, thơm sả."
 photos = [
-  { file = "b2", alt = "Cắt đùi gà thành miếng" },
+  { file = "b2", alt = "Cắt thịt gà thành miếng" },
   { file = "b2b", alt = "Gà trộn gia vị và sả" },
 ]
 
@@ -8314,7 +8321,7 @@ lighter = [
 notes = [
   "Kênh không ghi số phần. QHealth chia 4 phần ăn với cơm.",
   "Dầu chiên dùng nửa đến 1 lít, chỉ tính phần thấm vào món, là ước lượng. Muối trong sốt lấy 2/3 muỗng cà phê theo mô tả.",
-  "Bột tỏi, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -8335,7 +8342,7 @@ items = [
   { name = "Bột tỏi", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
   { name = "Bột mì đa dụng", food = "bot-mi", g = 240.0, qty = 240.0, unit = "{0} g" },
   { name = "Tinh bột bắp", food = "bot-bap", g = 120.0, qty = 120.0, unit = "{0} g" },
-  { name = "Bột nổi", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Nước pha bột", qty = 360.0, unit = "{0} ml" },
   { name = "Dầu trộn bột", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu chiên thấm", food = "dau-an", g = 80.0, unit = "0,5-1 lít", assumed = true },
@@ -8618,7 +8625,7 @@ notes = [
   "Kênh cho biết chả để tủ mát được 1 tuần. QHealth khuyên ăn trong 3–4 ngày cho chắc an toàn.",
   "Màu thực phẩm chỉ để đẹp, không thích thì bỏ.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột hành, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột hành, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -8637,7 +8644,7 @@ items = [
   { name = "Thịt gà xay", food = "thit-ga", g = 400.0, qty = 1.0, unit = "{0} hộp" },
   { name = "Đường", food = "duong-kinh", g = 12.0, qty = 3.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 24.0, qty = 3.0, unit = "{0} muỗng canh" },
   { name = "Nước đá lạnh", qty = 5.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
@@ -8685,7 +8692,7 @@ body = [
 ]
 done = "Hỗn hợp sệt nhẹ, không còn cục bột."
 photos = [
-  { file = "b1", alt = "Khuấy tinh bột và dầu trong tô" },
+  { file = "b1", alt = "Thêm dầu ăn vào tô hỗn hợp" },
 ]
 
 [[recipe.steps]]
@@ -8850,6 +8857,7 @@ tips = [
 summary = "Thịt heo xay quết dẻo, cán mỏng, nướng sơ rồi sấy và phết sốt mật ong ba lớp. Khô dai, thơm, đỏ bóng."
 photo = "xong"
 photo_alt = "Đĩa khô heo miếng vuông đỏ bóng rắc mè"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 8 g đường thay vì 15 g", food = "duong-kinh", g = 7.0 },
   { text = "Bỏ 1 muỗng canh mè rắc mặt", food = "vung", g = 9.0 },
@@ -8860,7 +8868,7 @@ notes = [
   "Sốt xá xíu tính theo tương đen vì không có số liệu riêng.",
   "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "RW95DYdEoBk"
@@ -9033,7 +9041,7 @@ body = [
 done = "Mặt thịt bóng đều."
 photos = [
   { file = "b6", alt = "Cắt tấm thịt thành miếng" },
-  { file = "b6b", alt = "Phết sốt mật ong" },
+  { file = "b6b", alt = "Ly sốt mật ong bên các miếng thịt trên vỉ" },
 ]
 
 [[recipe.steps]]
@@ -9119,7 +9127,7 @@ notes = [
   "Khối lượng bánh tráng và phần cốt dừa bám vào bánh do QHealth ước lượng.",
   "Nước chấm tính cả chén, thực tế thường còn dư. Nước mắm mỗi loại mặn khác nhau, nên nêm dần.",
   "Bánh tráng tính theo bột gạo.",
-  "Nấm mèo khô, Hành phi, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Nấm mèo khô, Hành phi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -9158,7 +9166,7 @@ items = [
   { name = "Tinh bột bắp", food = "bot-bap", g = 10.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Bột gạo", food = "bot-gao", g = 10.0, qty = 4.0, unit = "{0} muỗng cà phê" },
   { name = "Bột mì", food = "bot-mi", g = 10.0, qty = 4.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.0, unit = "một nhúm" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, unit = "một nhúm" },
   { name = "Nước pha bột", qty = 40.0, unit = "{0} g" },
   { name = "Dầu phết", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
 ]
@@ -9412,7 +9420,7 @@ body = [
 ]
 done = "Tỏi ớt nổi lên mặt chén, vị chua ngọt hài hòa."
 photos = [
-  { file = "b10", alt = "Vắt chanh vào chén nước mắm" },
+  { file = "b10", alt = "Đổ nước cốt chanh vào chén nước chấm" },
 ]
 
 [[recipe]]
@@ -9712,6 +9720,7 @@ tips = [
 summary = "Lát nạc dăm mỏng ngâm coca, ướp mật ong và dầu ngũ vị, cuộn miếng mỡ ướp đường rồi xiên nướng. Ăn với bánh hỏi, rau sống, nước mắm thơm."
 photo = "xong"
 photo_alt = "Các xiên thịt cuộn nướng vàng bóng trên lá chuối"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Cuộn 25 g mỡ heo thay vì 50 g", food = "mo-lon", g = 25.0 },
   { text = "Bớt đường nấu nước mắm phần ăn vào, dùng 25 g thay vì 40 g", food = "duong-kinh", g = 15.0 },
@@ -9720,7 +9729,7 @@ notes = [
   "Công thức của kênh cho 3 người ăn, được 6–7 xiên. Chưa tính bánh hỏi, bún và rau.",
   "Nước chấm còn dư nhiều nên chỉ tính khoảng một nửa. Coca ngâm thịt đổ bỏ, ước khoảng 80 g thấm vào thịt.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "SRGVI3ywXuo"
@@ -10500,6 +10509,7 @@ tips = [
 summary = "Vịt ướp ngũ vị trong bụng, trần da bằng nước giấm balsamic mật ong, để khô rồi nướng lò cho da vàng giòn."
 photo = "xong"
 photo_alt = "Con vịt quay nguyên con màu nâu bóng trên dĩa đen"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Ướp với ½ muỗng cà phê muối thay vì 1 muỗng cà phê", food = "muoi-an", g = 3.0 },
   { text = "Ướp với 1 muỗng cà phê đường thay vì 2 muỗng cà phê", food = "duong-kinh", g = 5.0 },
@@ -10512,7 +10522,7 @@ notes = [
   "Thịt vịt tính cả da và mỡ khi còn sống. Mỡ chảy ra lúc nấu thì phần ăn thật ít calo hơn.",
   "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "T2tnfkDDC4k"
@@ -10657,7 +10667,7 @@ body = [
 ]
 done = "Da săn lại, đổi màu đỏ nâu đều."
 photos = [
-  { file = "b4", alt = "Chế nước giấm lên da vịt" },
+  { file = "b4", alt = "Nhấc vịt sống trên rổ trong bồn rửa" },
 ]
 
 [[recipe.steps]]
@@ -10802,6 +10812,7 @@ tips = [
 summary = "Thịt heo xay quết dẻo với mỡ và gia vị, ép nguyên tảng lên vỉ rồi nướng. Dai, béo, khỏi xiên que hay vo viên."
 photo = "xong"
 photo_alt = "Các tảng nem nướng vàng cháy cạnh xếp trên lá chuối"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 15 g mật ong thay vì 30 g", food = "mat-ong", g = 15.0 },
   { text = "Pha nước chấm với 25 g đường thay vì 50 g", food = "duong-kinh", g = 25.0 },
@@ -10812,9 +10823,8 @@ notes = [
   "Nước mắm chấm cho trước 60 ml, nếm rồi thêm tới 75 ml nếu cần.",
   "Tương ớt ngọt tính tạm theo sốt mận vì không có số liệu riêng.",
   "Bánh tráng tính theo bột gạo.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "UCgsnm1q9vc"
@@ -10833,7 +10843,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 20.0, qty = 5.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 10.0, qty = 2.5, unit = "{0} muỗng cà phê" },
   { name = "Bột ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Mật ong", food = "mat-ong", g = 30.0, qty = 30.0, unit = "{0} g" },
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 10.0, qty = 0.67, unit = "{0} muỗng canh" },
   { name = "Nước đá lạnh", qty = 100.0, unit = "{0} ml" },
@@ -11344,6 +11354,7 @@ tips = [
 summary = "Nạc dăm cắt lát, dần mềm, ướp mật ong và sả rồi ép miếng dẹp đem nướng than. Ăn với bún, mỡ hành, nước mắm chua ngọt."
 photo = "xong"
 photo_alt = "Đĩa thịt heo nướng miếng vàng nâu trên lá chuối"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bớt đường pha nước mắm, dùng 30 g thay vì 50 g", food = "duong-kinh", g = 20.0 },
   { text = "Làm mỡ hành với 30 ml dầu thay vì 50 ml", food = "dau-an", g = 13.0 },
@@ -11351,9 +11362,8 @@ lighter = [
 notes = [
   "Kênh làm được 12 miếng, mỗi miếng khoảng 120 g. QHealth chia 6 phần, mỗi phần 2 miếng.",
   "Kênh không ghi lượng bún, QHealth ước 150 g bún đã luộc mỗi người. Rau thơm, xà lách, giá tùy thích.",
-  "Bột ngọt (tùy chọn), Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "V0N0FIbgkzI"
@@ -11374,9 +11384,9 @@ items = [
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 10.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Nước lạnh", qty = 100.0, unit = "{0} ml" },
-  { name = "Bột ngọt (tùy chọn)", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy chọn)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
 ]
 
@@ -11635,7 +11645,7 @@ notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth ước lượng 4 phần.",
   "Đùi gà mua 500 đến 600 g, tính phần ăn được khoảng 390 g. Nước ướp đổ bỏ phần lớn nên chỉ tính phần ngấm. Dầu chiên chỉ tính phần thấm vào gà.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột tỏi, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -11668,7 +11678,7 @@ items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 70.0, qty = 0.5, unit = "{0} cup dư" },
   { name = "Bột bắp", food = "bot-bap", g = 15.0, qty = 15.0, unit = "{0} g" },
   { name = "Bột gạo", food = "bot-gao", g = 5.0, qty = 1.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 3.0, qty = 3.0, unit = "{0} g" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 2.0, unit = "{0} g" },
 ]
@@ -11797,7 +11807,7 @@ body = [
 ]
 done = "Miếng gà sần sùi nhiều vảy bột."
 photos = [
-  { file = "b5", alt = "Lắc gà trong túi bột" },
+  { file = "b5", alt = "Gắp miếng gà vào túi bột" },
 ]
 
 [[recipe.steps]]
@@ -11877,7 +11887,6 @@ lighter = [
 notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth chia 6 phần, chưa tính cơm và đồ ăn kèm.",
   "Nước ngọt ngâm thịt được đổ bỏ, QHealth ước khoảng 60 g thấm vào thịt.",
-  "Bột ngọt (tùy chọn) chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -11904,7 +11913,7 @@ items = [
   { name = "Hành tím", food = "hanh-tim", g = 40.0, qty = 4.0, unit = "{0} củ" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Hạt nêm gà", food = "bot-nem-ga", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt (tùy chọn)", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy chọn)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Sữa đặc", food = "sua-dac", g = 40.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Dầu hào", food = "dau-hao", g = 20.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Tương ớt", food = "tuong-ot", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -12019,7 +12028,7 @@ body = [
 done = "Sốt sệt, màu nâu đỏ, thơm hành tỏi."
 tip = "Không có tương ớt thì dùng ớt tươi."
 photos = [
-  { file = "b5", alt = "Thêm sữa đặc vào hỗn hợp hành tỏi" },
+  { file = "b5", alt = "Đổ nước mắm vào túi gia vị ướp" },
 ]
 
 [[recipe.steps]]
@@ -13394,6 +13403,7 @@ tips = [
 summary = "Nem lụi từ thịt heo xay ít mỡ, thêm nước sả, vụn bánh mì và mật ong cho khỏi khô. Nướng lò hay than đều được."
 photo = "xong"
 photo_alt = "Cây nem lụi rắc đậu phộng đặt trên bánh hỏi mỡ hành"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Pha nước chấm với 25 g đường thay vì 45 g", food = "duong-kinh", g = 20.0 },
   { text = "Làm mỡ hành với 30 ml dầu thay vì 50 ml", food = "dau-an", g = 17.0 },
@@ -13401,9 +13411,8 @@ lighter = [
 notes = [
   "Công thức cho 4 phần ăn, xiên được 10 cây, mỗi cây khoảng 45 g.",
   "Kênh không ghi lượng bánh hỏi của 1 gói, xoài và đậu phộng; số gam là QHealth ước lượng.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "aVTZUMebQ4M"
@@ -13420,7 +13429,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 1.0, qty = 1.0, unit = "{0} g" },
+  { name = "Bột nổi", food = "bot-noi", g = 1.0, qty = 1.0, unit = "{0} g" },
   { name = "Sả (lấy nước)", food = "sa", g = 30.0, qty = 30.0, unit = "{0} g" },
   { name = "Nước thật lạnh", qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu ăn", food = "dau-an", g = 12.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -13659,7 +13668,7 @@ body = [
 done = "Mặt trên se lại, bắt đầu vàng."
 tip = "Nồi chiên không dầu thì để 200 °C, làm tương tự."
 photos = [
-  { file = "b8", alt = "Nem xếp trên vỉ, đã phết" },
+  { file = "b8", alt = "Nem xiên xếp trên vỉ, mặt bóng" },
 ]
 
 [[recipe.steps]]
@@ -13737,6 +13746,7 @@ tips = [
 summary = "Gà ướp ngũ vị hương, mật ong và tương ớt nướng nồi chiên không dầu. Ăn với cơm chiên cà chua màu đỏ cam."
 photo = "xong"
 photo_alt = "Dĩa cơm đỏ với gà nướng ngũ vị, cà chua và dưa leo"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 1 muỗng canh mật ong thay vì 2", food = "mat-ong", g = 21.0 },
   { text = "Dùng 1 muỗng canh nước tương thay vì 2", food = "nuoc-tuong", g = 18.0 },
@@ -13745,7 +13755,7 @@ notes = [
   "Kênh ghi 3 phần.",
   "Thịt gà tính phần ăn được, khoảng 65% con gà 600 g. Cà chua, dưa leo ăn kèm do QHealth ước lượng.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "asd1e-NRszQ"
@@ -14284,7 +14294,6 @@ notes = [
   "Công thức làm 15 bánh, kênh không ghi cho mấy người. QHealth chia 5 phần, mỗi phần 3 bánh.",
   "Dầu chỉ tính phần thấm vào bánh (ước lượng). Nước mắm tính khoảng một nửa phần pha.",
   "Gam tôm là phần ăn được do QHealth ước lượng.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -14305,7 +14314,7 @@ items = [
   { name = "Bột mì", food = "bot-mi", g = 50.0, qty = 0.33, unit = "{0} cúp" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
 
 [[recipe.parts]]
@@ -14361,7 +14370,7 @@ body = [
 ]
 done = "Hạt gạo và đậu nở, bấm móng tay gãy dễ."
 photos = [
-  { file = "b1", alt = "Tô đậu nành ngâm nước" },
+  { file = "b1", alt = "Rây đậu nành đã rửa sạch trên tô" },
 ]
 
 [[recipe.steps]]
@@ -14626,7 +14635,7 @@ title = "Muối ướp bụng"
 items = [
   { name = "Muối", food = "muoi-an", g = 12.0, qty = 12.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 5.0, qty = 5.0, unit = "{0} g" },
-  { name = "Bột ngọt", qty = 10.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Bột sa cương", qty = 3.0, unit = "{0} g" },
   { name = "Bột ngũ vị hương", qty = 2.0, unit = "{0} g" },
 ]
@@ -14650,7 +14659,7 @@ items = [
   { name = "Mạch nha", food = "mach-nha", g = 12.0, unit = "nấu 40 g", assumed = true },
   { name = "Giấm trắng 5%", food = "giam", g = 18.0, unit = "nấu 60 g", assumed = true },
   { name = "Giấm đỏ", qty = 5.0, unit = "{0} g" },
-  { name = "Muối nở", qty = 2.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 0.5, qty = 2.0, unit = "{0} g", assumed = true },
 ]
 
 [[recipe.parts]]
@@ -14679,7 +14688,7 @@ body = [
 ]
 done = "Vịt sạch, da không trầy, cổ kín."
 photos = [
-  { file = "b1", alt = "Cắt gọn cánh và da cổ vịt" },
+  { file = "b1", alt = "Tay làm sạch phần da cổ vịt" },
 ]
 
 [[recipe.steps]]
@@ -14727,7 +14736,7 @@ body = [
 done = "Bụng vịt đủ sốt và hương liệu."
 why = "Nước sốt nóng lên sinh hơi, đẩy da căng mà không cần bơm."
 photos = [
-  { file = "b3", alt = "Chén sốt xá xíu trộn chao đỏ" },
+  { file = "b3", alt = "Thêm nước vào chén sốt" },
 ]
 
 [[recipe.steps]]
@@ -15171,6 +15180,8 @@ tips = [
 summary = "Giò sống trộn thịt heo xay, xiên đũa rồi nướng chảo, ăn cuốn bánh tráng chiên giòn, rau và nước chấm sánh từ nếp, đậu xanh, pa tê gan."
 photo = "xong"
 photo_alt = "Mâm nem nướng có bánh tráng chiên, rau, đồ chua và chén nước chấm"
+warning = "Gan có rất nhiều vitamin A. Cơ quan Y tế Quốc gia Anh (NHS) khuyên người mang thai không ăn gan và món làm từ gan, vì quá nhiều vitamin A có thể hại thai nhi. Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
+warning_more = "Gan phải nấu chín kỹ, ít nhất 70 °C."
 lighter = [
   { text = "Dùng ½ muỗng canh nước mắm thay vì 1 muỗng canh trong nước chấm", food = "nuoc-mam", g = 9.0 },
   { text = "Bỏ 1 muỗng cà phê bột nêm gà phần trộn nem", food = "bot-nem-ga", g = 4.0 },
@@ -15181,9 +15192,9 @@ notes = [
   "Tương đen, bơ đậu phộng trong nước chấm lấy theo chữ trên hình (muỗng canh).",
   "Rau sống, đậu thơm, đồ chua, bánh tráng cuốn không ghi lượng nên không tính.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-nhs-thai-ky-tranh", "tp-who-an-toan-mua-he", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "gJT9EIcwoq0"
@@ -15200,7 +15211,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 6.0, qty = 1.5, unit = "{0} m cà phê" },
   { name = "Muối", food = "muoi-an", g = 4.0, qty = 0.67, unit = "{0} m cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} m cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} m cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} m cà phê", assumed = true },
   { name = "Tinh bột khoai tây", food = "bot-bap", g = 8.0, qty = 1.0, unit = "{0} m canh" },
   { name = "Nước thật lạnh", qty = 3.0, unit = "{0} m canh" },
   { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} m canh" },
@@ -15728,7 +15739,7 @@ title = "Muối ướp bụng"
 items = [
   { name = "Muối", food = "muoi-an", g = 6.0, qty = 6.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 20.0, qty = 20.0, unit = "{0} g" },
-  { name = "Bột ngọt", qty = 10.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 10.0, qty = 10.0, unit = "{0} g" },
   { name = "Bột sa cương", qty = 2.0, unit = "{0} g" },
   { name = "Bột ngũ vị hương", qty = 1.0, unit = "{0} g" },
   { name = "Tiêu đen hạt", qty = 6.0, unit = "{0} g" },
@@ -15753,7 +15764,7 @@ items = [
   { name = "Mạch nha", food = "mach-nha", g = 12.0, unit = "nấu 40 g", assumed = true },
   { name = "Giấm trắng", food = "giam", g = 18.0, unit = "nấu 60 g", assumed = true },
   { name = "Giấm đỏ", qty = 5.0, unit = "{0} g" },
-  { name = "Muối nở", qty = 2.0, unit = "{0} g" },
+  { name = "Muối nở", food = "muoi-no", g = 0.5, qty = 2.0, unit = "{0} g", assumed = true },
 ]
 
 [[recipe.steps]]
@@ -15973,6 +15984,7 @@ tips = [
 summary = "Gà nguyên con mổ phẳng, ướp hành tỏi ớt và ngũ vị hương rồi nướng lò. Ăn với xôi bắp dẻo ngọt và muối ớt xanh."
 photo = "xong"
 photo_alt = "Gà nướng da vàng bóng bày trên lá chuối cạnh chén muối ớt xanh"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 25 g đường cho xôi thay vì 45 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 100 ml nước cốt dừa thay vì 165 ml, bù thêm nước", food = "nuoc-cot-dua", g = 65.0 },
@@ -15981,7 +15993,7 @@ notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth ước lượng 6 phần.",
   "Thịt gà tính phần ăn được, khoảng 65% con gà 1,5 kg. Muối và rượu chà rửa gà xả bỏ nên không tính. Muối ớt chấm chỉ tính phần ăn vào.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "n0yFgB60iCc"
@@ -16538,6 +16550,7 @@ tips = [
 summary = "Nạc dăm ướp sốt xá xíu, ngũ vị hương và rễ ngò qua đêm rồi nướng lò. Thịt mềm, màu đỏ đẹp, ăn với bánh mì, cơm hay xôi."
 photo = "xong"
 photo_alt = "Thịt xá xíu cắt lát, mặt ngoài nâu đỏ"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bớt mật ong, dùng 5 g thay vì 10 g", food = "mat-ong", g = 5.0 },
   { text = "Rưới 1 muỗng canh dầu thay vì 2", food = "dau-an", g = 13.0 },
@@ -16548,7 +16561,7 @@ notes = [
   "Sốt xá xíu tính theo tương đen vì không có số liệu riêng.",
   "Bột xá xíu chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "nWjJDZEn4bo"
@@ -16772,6 +16785,7 @@ tips = [
 summary = "Nạc dăm cắt mỏng ướp sả, mật ong, sữa tươi và dầu điều, nướng than nhanh lửa. Thịt thấm, mềm ẩm, vàng thơm."
 photo = "xong"
 photo_alt = "Xiên thịt heo nướng vàng bóng trên vỉ than"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 40 g nước mắm thay vì 45 g", food = "nuoc-mam", g = 5.0 },
   { text = "Dùng 20 g mật ong thay vì 40 g", food = "mat-ong", g = 20.0 },
@@ -16780,7 +16794,7 @@ lighter = [
 notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth chia 6 phần.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "osYYaQIzjAA"
@@ -17243,7 +17257,7 @@ notes = [
   "Công thức ghi 15 g bột ngọt. Người làm chỉ dùng 7 g khi ăn ở nhà.",
   "Kênh để thịt khô ở nhiệt độ phòng 20–23 độ trong 2 ngày. QHealth hướng dẫn để trong tủ lạnh cho an toàn.",
   "Sốt xá xíu tính theo tương đen vì không có số liệu riêng.",
-  "Bột ngọt, Bột tỏi, Bột ngò, Ngũ vị hương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi, Bột ngò, Ngũ vị hương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -17261,7 +17275,7 @@ items = [
   { name = "Thịt ba rọi", food = "thit-ba-chi", g = 1500.0, qty = 1.5, unit = "{0} kg" },
   { name = "Muối", food = "muoi-an", g = 15.0, qty = 15.0, unit = "{0} g" },
   { name = "Đường", food = "duong-kinh", g = 15.0, qty = 15.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 15.0, qty = 15.0, unit = "{0} g" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 15.0, qty = 15.0, unit = "{0} g" },
   { name = "Bột tỏi", g = 3.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột ngò", g = 2.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Ngũ vị hương", g = 1.0, qty = 0.5, unit = "{0} muỗng cà phê", assumed = true },
@@ -17776,7 +17790,6 @@ notes = [
   "Dầu chiên chỉ tính phần thấm vào chả, ước khoảng 40 g.",
   "Cốm dẹp chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -17801,7 +17814,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Tiêu trắng", qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu chiên (phần thấm)", food = "dau-an", g = 40.0, unit = "vừa đủ", assumed = true },
 ]
@@ -18330,7 +18343,6 @@ notes = [
   "Giấm ghi ½ muỗng canh trong công thức, lời hướng dẫn nói 5 g. QHealth lấy khoảng 7 g, chua quá thì bớt.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột sư tử tính theo bột bắp, thành phần chính là tinh bột bắp.",
-  "Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -18358,7 +18370,7 @@ title = "Bột và chiên"
 items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 30.0, qty = 3.0, unit = "{0} tbsp" },
   { name = "Bột khoai tây", food = "bot-bap", g = 30.0, qty = 3.0, unit = "{0} tbsp" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} tsp" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} tsp" },
   { name = "Dầu thấm gà", food = "dau-an", g = 60.0, unit = "chiên ngập", assumed = true },
 ]
 
@@ -18422,7 +18434,7 @@ body = [
 done = "Mỗi miếng phủ một lớp bột mỏng, không còn bột khô."
 why = "Lòng trắng giữ ẩm cho gà và giúp bột bám."
 photos = [
-  { file = "b2", alt = "Gà đã trộn lòng trắng trứng" },
+  { file = "b2", alt = "Cho lòng trắng trứng vào tô gà" },
   { file = "b2b", alt = "Rắc bột vào tô gà" },
 ]
 
@@ -18573,6 +18585,7 @@ tips = [
 summary = "Gà tây 6 kg rã đông chậm, ướp một ngày, nhét bơ tỏi dưới da ức rồi đút lò. Da vàng thơm, ức không khô."
 photo = "xong"
 photo_alt = "Con gà tây nướng da vàng nâu bày cùng chanh, quít và hương thảo"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Dùng 80 g bơ thay vì 120 g", food = "bo", g = 40.0 },
   { text = "Dùng 24 g đường ướp thay vì 36 g", food = "duong-kinh", g = 12.0 },
@@ -18582,7 +18595,7 @@ notes = [
   "Gà tây tính phần ăn được, khoảng 65% con 6 kg. Chanh, quít, hành tỏi nhét bụng để tạo mùi, không tính. Bột bắp làm sốt do QHealth ước lượng.",
   "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "xok28atWSPU"
@@ -18880,7 +18893,7 @@ items = [
   { name = "Gừng", food = "gung", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Nước nấu vịt", qty = 1.5, unit = "{0} lít" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
-  { name = "Bột ngọt", qty = 2.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 3.0, qty = 2.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Dầu chiên", food = "dau-an", g = 80.0, unit = "đủ ngập", assumed = true },
 ]
 
@@ -19669,7 +19682,7 @@ notes = [
   "Kênh không ghi món này cho mấy người ăn. QHealth chia 5 phần.",
   "Dầu chiên ngập nên chỉ tính phần thấm vào bánh, do QHealth ước lượng. Đường, giấm, muối ngâm đồ chua tính khoảng một nửa vì phần nước bỏ lại.",
   "Tôm ăn cả vỏ nên tính nguyên lượng 400 g.",
-  "Bột tỏi, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -19703,7 +19716,7 @@ items = [
   { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Bột hành", qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nghệ", qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
+  { name = "Bột nổi", food = "bot-noi", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Nước", qty = 250.0, unit = "{0} g" },
   { name = "Dầu chiên", food = "dau-an", g = 100.0, unit = "đủ ngập", assumed = true },
 ]
@@ -19984,7 +19997,7 @@ notes = [
   "Mẻ 1 kg cá ra khoảng 5 miếng, mỗi miếng 200 g. QHealth chia 10 phần, mỗi phần nửa miếng.",
   "Dầu chiên chỉ tính phần thấm vào chả, ước khoảng 60 g.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Bột nổi, Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột tỏi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -20003,7 +20016,7 @@ items = [
   { name = "Muối", food = "muoi-an", g = 9.0, qty = 2.0, unit = "{0} muỗng cà phê lưng", assumed = true },
   { name = "Đường", food = "duong-kinh", g = 24.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 8.0, qty = 2.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột khoai tây", food = "bot-bap", g = 16.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu ăn", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },

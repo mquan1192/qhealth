@@ -626,7 +626,7 @@ items = [
   { name = "Nước dừa tươi", food = "nuoc-dua", g = 500.0, qty = 500.0, unit = "{0} ml" },
   { name = "Đường", food = "duong-kinh", g = 30.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Nước mắm", food = "nuoc-mam", g = 65.0, qty = 3.0, unit = "{0} muỗng canh" },
-  { name = "Bột ngọt", g = 4.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, unit = "tùy thích" },
   { name = "Màu cam thực phẩm", qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Dầu ăn", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Hành tím", food = "hanh-tim", g = 40.0 },
@@ -650,7 +650,7 @@ items = [
   { name = "Tỏi", food = "toi", g = 16.0, unit = "đập dập và băm", assumed = true },
   { name = "Muối", food = "muoi-an", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Đường", food = "duong-kinh", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 2.0, unit = "tùy thích" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, unit = "tùy thích" },
   { name = "Thính", food = "bot-gao", g = 24.0, qty = 8.0, unit = "{0} muỗng cà phê", assumed = true },
 ]
 
@@ -810,7 +810,7 @@ body = [
 ]
 done = "Thịt chín hẳn; bì giòn."
 photos = [
-  { file = "b6", alt = "Thịt nạc cắt sợi trong chảo" },
+  { file = "b6", alt = "Rắc muối vào thịt nạc cắt sợi trong dĩa" },
 ]
 
 [[recipe.steps]]
@@ -880,7 +880,7 @@ body = [
 ]
 done = "Dĩa cơm đủ thịt, trứng, mỡ hành."
 photos = [
-  { file = "b9", alt = "Thịt bì trộn thính trong chảo" },
+  { file = "b9", alt = "Thêm thính vào thịt cắt sợi trong dĩa" },
 ]
 
 [[recipe]]
@@ -1968,7 +1968,7 @@ notes = [
   "Gà ủ kiểu này còn đỏ trong xương; QHealth hướng dẫn kiểm tra và luộc thêm tới khi chín hẳn.",
   "Gam gà là phần ăn được; 2 lon gạo ước lượng 300 g. Muối và bột nêm nước luộc chỉ tính khoảng một nửa. Nước ngâm gà không tính.",
   "Mỡ gà tính theo mỡ lợn.",
-  "Bột ngọt, Bột sa khương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột sa khương chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
 
@@ -2015,7 +2015,7 @@ items = [
   { name = "Ớt sừng", food = "ot-tuoi", g = 15.0, qty = 1.0, unit = "{0} trái" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 2.0, unit = "chút xíu", assumed = true },
   { name = "Nước cốt chanh", food = "nuoc-cot-chanh", g = 10.0, qty = 2.0, unit = "{0} muỗng cà phê" },
 ]
@@ -2161,7 +2161,7 @@ body = [
 done = "Cơm chín dẻo, hạt bóng, thơm gừng hành."
 photos = [
   { file = "b5", alt = "Gạo và nước luộc gà trong nồi" },
-  { file = "b5b", alt = "Cho mỡ gà vào cơm" },
+  { file = "b5b", alt = "Xới cơm trong nồi cơm điện" },
 ]
 
 [[recipe.steps]]
@@ -3102,7 +3102,7 @@ body = [
 ]
 done = "Bột sệt vừa, không lỏng, bám đều miếng gà, hết bột khô."
 photos = [
-  { file = "b6", alt = "Trộn trứng vào gà đã áo bột" },
+  { file = "b6", alt = "Đập trứng gà vào thau bột" },
 ]
 
 [[recipe.steps]]
@@ -3178,7 +3178,9 @@ tips = [
 ]
 summary = "Đậu phộng ngâm muối nở nấu mềm, xào chung với nếp và nước cốt dừa rồi hấp 15 phút. Có thêm cách nấu nhanh bằng nồi cơm điện."
 photo = "xong"
-photo_alt = "Đĩa xôi đậu phộng trên lá chuối, rắc dừa sợi"
+photo_alt = "Đĩa xôi đậu phộng trên lá chuối"
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng."
+warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Muối mè dùng 12 g đường thay vì 24 g", food = "duong-kinh", g = 12.0 },
   { text = "Dùng 25 g nước cốt dừa thay vì 50 g", food = "nuoc-cot-dua", g = 25.0 },
@@ -3187,9 +3189,8 @@ notes = [
   "Kênh không ghi số phần. QHealth ước 300 g nếp chia 4 phần.",
   "Muối nấu đậu phần lớn theo nước bỏ đi nên chỉ tính một phần. Dừa sợi kênh không ghi lượng.",
   "Công thức cân theo cách hấp. Cách nồi cơm điện thay nước cốt dừa và 120 g nước bằng 6 g dầu và 300 g nước.",
-  "Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-do-an-de-hoc"]
 
 [recipe.video]
 id = "7b83hesB19Q"
@@ -4237,7 +4238,7 @@ body = [
 done = "Xôi giữ khuôn tròn, hạt vẫn còn rõ."
 tip = "Nén mạnh tay thì hạt dính bết, ăn kém ngon."
 photos = [
-  { file = "b8", alt = "Úp xôi lá dứa từ chén ra" },
+  { file = "b8", alt = "Cho xôi lá dứa vào chén để tạo hình" },
 ]
 
 [[recipe]]
@@ -4523,7 +4524,6 @@ notes = [
   "Kênh ghi 8–10 phần. QHealth tính 8 phần.",
   "Bánh tiêu làm theo công thức riêng hoặc mua sẵn, số lượng và cân nặng ở đây là ước lượng. Dừa sợi kênh không ghi lượng.",
   "Bánh tiêu tính tạm theo bánh mì vì không có số liệu riêng. Bánh chiên nên thật ra nhiều calo hơn.",
-  "Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -4541,7 +4541,7 @@ items = [
   { name = "Đậu đen", food = "dau-den", g = 100.0, qty = 0.5, unit = "{0} cup" },
   { name = "Nước", qty = 500.0, unit = "{0} ml" },
   { name = "Muối", food = "muoi-an", g = 1.5, qty = 0.25, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 1.5, qty = 0.33, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 1.5, qty = 0.33, unit = "{0} muỗng cà phê" },
 ]
 
 [[recipe.parts]]
@@ -4761,10 +4761,8 @@ lighter = [
 notes = [
   "Kênh không ghi số phần. QHealth chia 8 phần từ 500 g nếp.",
   "Gam đùi gà là phần thịt ăn được, ước lượng. Nước luộc hạt sen bỏ đi nên muối chỉ tính một phần nhỏ.",
-  "Hạt sen chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Lạp xưởng chưa tính vào dinh dưỡng vì nguồn không có số liệu riêng.",
   "Tôm khô chưa tính vào dinh dưỡng vì nguồn không có số liệu; tôm khô có muối.",
-  "Bột ngọt chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -4780,7 +4778,7 @@ viewed = "2026-12-26"
 title = "Sơ chế"
 items = [
   { name = "Nấm hương khô", food = "nam-huong-kho", g = 15.0, qty = 5.0, unit = "{0} cái", assumed = true },
-  { name = "Hạt sen khô", g = 50.0, qty = 50.0, unit = "{0} g" },
+  { name = "Hạt sen khô", food = "hat-sen-kho", g = 50.0, qty = 50.0, unit = "{0} g" },
   { name = "Muối nấu sen", food = "muoi-an", g = 0.5, qty = 0.33, unit = "{0} muỗng cà phê", assumed = true },
   { name = "Nước nấu sen", qty = 500.0, unit = "{0} ml" },
   { name = "Lạp xưởng", g = 150.0, qty = 150.0, unit = "{0} g" },
@@ -4809,7 +4807,7 @@ items = [
   { name = "Dầu hay mỡ gà", food = "dau-an", g = 26.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Hành tím lát", food = "hanh-tim", g = 20.0, qty = 2.0, unit = "{0} củ" },
   { name = "Đường", food = "duong-kinh", g = 10.0, qty = 10.0, unit = "{0} g" },
-  { name = "Bột ngọt", g = 4.0, unit = "tùy chọn" },
+  { name = "Bột ngọt", food = "bot-ngot", g = 4.0, unit = "tùy chọn" },
   { name = "Dầu hào", food = "dau-hao", g = 20.0, qty = 20.0, unit = "{0} g" },
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 5.0, qty = 1.0, unit = "{0} muỗng cà phê" },
   { name = "Rượu nấu ăn", food = "ruou-sake", g = 10.0, qty = 10.0, unit = "{0} g" },
@@ -5278,7 +5276,7 @@ body = [
 done = "Hạt xôi bóng, rời, dẻo mềm và thơm."
 tip = "Đừng hấp lâu hơn, xôi dễ nhão."
 photos = [
-  { file = "b7", alt = "Xôi vàng trong xửng đang trộn mỡ gà" },
+  { file = "b7", alt = "Gắp da gà chiên trên xửng xôi vàng" },
 ]
 
 [[recipe.steps]]
@@ -5642,7 +5640,7 @@ tips = [
 ]
 summary = "Gà ướp sốt ớt rồi hấp trên lớp sả, rau răm, lá chanh. Cơm nấu bằng nước hấp gà, nghệ và mỡ gà nên vàng, dẻo, thơm."
 photo = "xong"
-photo_alt = "Dĩa cơm vàng với miếng gà hấp, đồ chua và chén sốt ớt"
+photo_alt = "Dĩa cơm vàng với cánh gà hấp và đồ chua"
 lighter = [
   { text = "Nấu sốt 15 g đường, ăn phần này ít lại", food = "duong-kinh", g = 8.0 },
   { text = "Nấu cơm không cho 2 g muối", food = "muoi-an", g = 2.0 },
@@ -5792,7 +5790,7 @@ body = [
 ]
 done = "Da săn, nước đùi chảy ra trong, thịt sát xương không còn hồng, ít nhất 70 °C."
 photos = [
-  { file = "b4", alt = "Lót sả và rau răm trong xửng" },
+  { file = "b4", alt = "Xếp lá chanh và rau thơm lót xửng" },
   { file = "b4b", alt = "Gà hấp vừa chín" },
 ]
 
@@ -6561,7 +6559,7 @@ body = [
 ]
 done = "Hạt nếp chín mềm, còn nguyên, không nhão."
 photos = [
-  { file = "b1", alt = "Khuôn nếp đang hấp trong nồi" },
+  { file = "b1", alt = "Nồi hấp nếp đậy nắp" },
 ]
 
 [[recipe.steps]]
@@ -6585,7 +6583,7 @@ done = "Bánh tròn mỏng, chắc tay."
 tip = "Dày quá thì chiên lâu và cứng."
 why = "Làm lạnh thì chiên giòn và xốp hơn."
 photos = [
-  { file = "b2", alt = "Lấy bánh xôi ra khỏi nắp tròn" },
+  { file = "b2", alt = "Lấy bánh xôi tròn ra bằng phới" },
 ]
 
 [[recipe.steps]]
@@ -7191,7 +7189,7 @@ body = [
 ]
 done = "Miếng cứng, khô giòn, bẻ không còn dẻo bên trong."
 photos = [
-  { file = "b5", alt = "Miếng nếp trên vỉ sấy" },
+  { file = "b5", alt = "Vỉ lưới trống đặt trên khay sấy" },
 ]
 
 [[recipe.steps]]
@@ -7467,7 +7465,7 @@ body = [
 ]
 done = "Sốt đặc sánh, sầu riêng hòa vào cốt dừa."
 photos = [
-  { file = "b5", alt = "Cho nước cốt dừa vào sầu riêng" },
+  { file = "b5", alt = "Đổ nước cốt dừa vào nồi" },
   { file = "b5b", alt = "Sốt sầu riêng đặc sánh" },
 ]
 
@@ -7488,7 +7486,7 @@ body = [
 ]
 done = "Mè thơm, hơi nhuyễn, còn hạt."
 photos = [
-  { file = "b6", alt = "Muối mè trong cối" },
+  { file = "b6", alt = "Cho đường vào cối" },
 ]
 
 [[recipe.steps]]
@@ -7715,7 +7713,7 @@ body = [
 ]
 done = "Nước cốt hơi sánh, thơm mùi hành."
 photos = [
-  { file = "b6", alt = "Xào hành lá làm nước cốt dừa" },
+  { file = "b6", alt = "Phi hành lá trong chảo" },
 ]
 
 [[recipe.steps]]
@@ -8308,7 +8306,7 @@ body = [
 ]
 done = "Cơm bóng, tơi mà dính, còn hơi ấm hoặc vừa nguội."
 photos = [
-  { file = "b2", alt = "Rưới giấm qua rây lên tô cơm" },
+  { file = "b2", alt = "Rưới giấm gạo lên tô cơm" },
 ]
 
 [[recipe.steps]]
@@ -8804,7 +8802,7 @@ body = [
 ]
 done = "Hạt nếp nở trắng, nấm mềm tới cuống."
 photos = [
-  { file = "b1", alt = "Nấm hương khô và nếp chuẩn bị ngâm" },
+  { file = "b1", alt = "Nấm hương khô chuẩn bị ngâm" },
 ]
 
 [[recipe.steps]]
@@ -8996,7 +8994,7 @@ lighter = [
 notes = [
   "Kênh không ghi số phần. QHealth ước 500 g nếp và 350 g bột chia 8 phần.",
   "Bơ chống dính kênh không ghi lượng.",
-  "Bột gừng, Bột nổi chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Bột gừng chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -9025,7 +9023,7 @@ title = "Bánh tàn ong"
 items = [
   { name = "Bột mì đa dụng", food = "bot-mi", g = 350.0, unit = "~" },
   { name = "Bột gừng", g = 2.0, qty = 0.67, unit = "{0} muỗng cà phê" },
-  { name = "Bột nổi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột nổi", food = "bot-noi", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Nước cốt dừa", food = "nuoc-cot-dua", g = 200.0, unit = "~" },
   { name = "Sữa đặc", food = "sua-dac", g = 100.0, unit = "~" },
   { name = "Nước", qty = 200.0, unit = "{0} ml" },
@@ -9707,7 +9705,7 @@ body = [
 ]
 done = "Bánh chắc, ba lớp rõ, gỡ khỏi khuôn không vỡ."
 photos = [
-  { file = "b7", alt = "Cho nhân vào giữa khuôn trung thu" },
+  { file = "b7", alt = "Xôi gấc ép khuôn bánh trung thu" },
   { file = "b7b", alt = "Dàn xôi trong khuôn tròn" },
 ]
 

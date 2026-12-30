@@ -272,13 +272,15 @@ impl Library {
             .filter(move |g| g.meta.section == section)
     }
 
-    /// Foods ranked by their amount of `nutrient`, highest first.
+    /// Foods ranked by their amount of `nutrient`, highest first. Baking
+    /// powder is no source of calcium: a dish holds a few grams of it. For
+    /// sodium those few grams count.
     pub fn foods_rich_in(&self, nutrient: &str, limit: usize) -> Vec<(&Food, f64)> {
         let mut list: Vec<_> = self
             .foods
             .iter()
             .filter_map(|f| f.per_100g.get(nutrient).map(|&v| (f, v)))
-            .filter(|(_, v)| *v > 0.0)
+            .filter(|(f, v)| *v > 0.0 && (nutrient == "natri" || f.slug != "bot-noi"))
             .collect();
         list.sort_by(|a, b| b.1.total_cmp(&a.1));
         list.truncate(limit);
@@ -475,6 +477,12 @@ impl Library {
                 fail(known, format!("unknown food {:?}", i.food));
                 let g = i.g.map_or(i.food.is_empty(), |g| g.is_finite() && g > 0.0);
                 fail(g, format!("{} needs grams > 0", i.name));
+                // "1" and "{0} 2/3 cúp" would make "2 2/3 cúp" of a double batch.
+                let split = i
+                    .unit
+                    .strip_prefix("{0} ")
+                    .is_some_and(|u| u.starts_with(|c: char| c.is_ascii_digit()));
+                fail(!split, format!("{}: the whole number goes in qty", i.name));
             }
             for l in &r.lighter {
                 let used: f64 = r

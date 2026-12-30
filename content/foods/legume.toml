@@ -397,3 +397,37 @@ vitamin-d = 0.0
 acid-beo-bao-hoa = 0.22
 cholesterol = 0.0
 nuoc = 11.32
+
+[[food]]
+slug = "dau-den-luoc"
+name = "Đậu đen (đã luộc)"
+name_en = "Black beans, cooked, boiled, without salt"
+aliases = ["đậu đen chín", "đậu đen hộp"]
+group = "legume"
+summary = "Đậu đen luộc có đạm thực vật, nhiều chất xơ và folate."
+notes = [
+  "Số liệu cho hạt đã luộc, không muối. Đậu đóng hộp thường có thêm muối.",
+  "Folate (vitamin B9) tính theo µg DFE.",
+]
+refs = ["tp-usda-sr28-16015"]
+[food.per_100g]
+nang-luong = 132.0
+protein = 8.86
+lipid = 0.54
+glucid = 23.71
+chat-xo = 8.7
+duong = 0.32
+canxi = 27.0
+sat = 2.1
+magie = 70.0
+kali = 355.0
+natri = 1.0
+kem = 1.12
+vitamin-c = 0.0
+vitamin-b9 = 149.0
+vitamin-b12 = 0.0
+vitamin-a = 0.0
+vitamin-d = 0.0
+acid-beo-bao-hoa = 0.14
+cholesterol = 0.0
+nuoc = 65.74

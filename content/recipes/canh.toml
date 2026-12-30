@@ -118,8 +118,7 @@ body = [
 done = "Củ cải trong lại và mềm, nước có vị ngọt rõ."
 why = "Nấu lửa nhỏ và đậy nắp thì nước trong, ngọt mà không cạn nhiều."
 photos = [
-  { file = "b2", alt = "Củ cải, cà rốt và boa rô trong nồi" },
-  { file = "b2b", alt = "Nồi nước dùng rau củ đang nấu" },
+  { file = "b3", alt = "Nồi nước dùng với boa rô và cà rốt" },
 ]
 
 [[recipe.steps]]
@@ -141,7 +140,7 @@ body = [
 ]
 done = "Các miếng nấm nhỏ, múc một muỗng có đủ loại."
 photos = [
-  { file = "b3", alt = "Các loại nấm đã cắt nhỏ" },
+  { file = "b2", alt = "Cắt lát nấm đùi gà trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -165,7 +164,7 @@ body = [
 done = "Chén bột lỏng như sữa, không còn hạt bột."
 tip = "Đậu hũ non thay cho trứng trong súp thường, làm súp béo và mềm."
 photos = [
-  { file = "b4", alt = "Đậu hũ non cắt khối nhỏ" },
+  { file = "b2b", alt = "Cắt 300 g đậu hũ non trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -183,7 +182,7 @@ body = [
 done = "Trong nồi chỉ còn nước trong, màu vàng nhạt."
 tip = "Rau củ vớt ra vẫn ăn được, chấm nước tương."
 photos = [
-  { file = "b5", alt = "Vớt rau củ ra khỏi nồi nước dùng" },
+  { file = "b4", alt = "Vớt củ cải và rau củ khỏi nồi bằng vợt" },
 ]
 
 [[recipe.steps]]
@@ -213,7 +212,7 @@ done = "Nấm chín mềm, nước ngọt và vừa miệng."
 tip = "Khuấy mạnh sau khi cho đậu hũ thì đậu hũ nát."
 why = "Nêm từ từ thì không bị lỡ tay mặn."
 photos = [
-  { file = "b6", alt = "Nồi súp có nấm, bắp và đậu hũ non" },
+  { file = "b5", alt = "Khuấy nồi súp nấm và bắp" },
 ]
 
 [[recipe.steps]]
@@ -238,7 +237,7 @@ body = [
 done = "Súp trong lại và sánh, không còn màu trắng đục của bột sống."
 why = "Rót hết một lần thì bột vón cục."
 photos = [
-  { file = "b7", alt = "Rót bột bắp vào nồi súp" },
+  { file = "b6", alt = "Rót chén nước bột vào nồi súp nấm, bắp" },
 ]
 
 [[recipe.steps]]
@@ -256,7 +255,9 @@ body = [
   "Rắc ngò, hành lá cắt nhỏ và tiêu.",
   "Dọn ăn ngay khi còn nóng.",
 ]
-photos = []
+photos = [
+  { file = "b7", alt = "Thố súp nấm hoàn thành, rắc ngò và tiêu" },
+]
 
 [[recipe]]
 slug = "canh-chua-ca"
@@ -284,6 +285,7 @@ tips = [
 summary = "Canh chua miền Nam nấu với me, thơm và cà chua, cá không tanh, rau còn giòn. Đây là cách nấu nhanh hằng ngày trong hai cách ở video."
 photo = "xong"
 photo_alt = "Tô canh chua cá có thơm, cà chua, đậu bắp, giá và tỏi phi"
+warning = "Món này ăn kèm giá sống. FDA (Mỹ) khuyên trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu không ăn giá sống. Hãy trụng giá chín kỹ cho những người này."
 lighter = [
   { text = "Dùng 25 g đường thay vì 45 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 5 g muối thay vì 10 g, nếm rồi mới thêm", food = "muoi-an", g = 5.0 },
@@ -296,7 +298,7 @@ notes = [
   "Nếu chừa lại nước canh thì muối và đường giảm theo.",
   "Số gam có dấu ≈ là QHealth ước lượng vì kênh không cân.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-fda-gia-song"]
 
 [recipe.video]
 id = "ReoUhiPv8HQ"
@@ -416,7 +418,7 @@ done = "Cá hết trơn, thịt săn hơn và gần như không còn mùi tanh."
 tip = "Cá thật tươi thì có thể bỏ bước xát đường."
 why = "Đường kéo bớt nước và nhớt ra, thịt cá săn lại và bớt tanh."
 photos = [
-  { file = "b3", alt = "Rửa đầu cá dưới vòi nước" },
+  { file = "b3", alt = "Làm sạch đầu cá trong tô đen" },
   { file = "b3b", alt = "Rắc đường lên đầu cá để khử tanh" },
 ]
 
@@ -624,10 +626,10 @@ lighter = [
   { text = "Nêm 8 g bột nêm thay vì 16 g", food = "bot-nem-ga", g = 8.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Công thức ra 15 phần theo kênh.",
   "Xương, hành tây, gừng chỉ để lấy nước nên không tính dinh dưỡng.",
   "Gam thanh cua và bắp do QHealth ước lượng vì kênh không ghi.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
 ]
 refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
@@ -652,7 +654,7 @@ items = [
 [[recipe.parts]]
 title = "Súp"
 items = [
-  { name = "Nước hầm xương", food = "nuoc-dung-bo", g = 2000.0, qty = 2.0, unit = "{0} lít" },
+  { name = "Nước hầm xương", food = "nuoc-dung-nhat", g = 2000.0, qty = 2.0, unit = "{0} lít" },
   { name = "Muối", food = "muoi-an", g = 15.0, qty = 2.5, unit = "{0} muỗng cà phê" },
   { name = "Đường phèn", food = "duong-kinh", g = 15.0, qty = 3.0, unit = "{0} muỗng cà phê" },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 16.0, qty = 4.0, unit = "{0} muỗng cà phê" },
@@ -969,7 +971,7 @@ body = [
 ]
 done = "Khoai và cà rốt áo đều dầu, boa rô thơm."
 photos = [
-  { file = "b2", alt = "Cho cà rốt lát vào nồi" },
+  { file = "b2", alt = "Cho khoai lang và cà rốt lát vào nồi" },
 ]
 
 [[recipe.steps]]
@@ -1216,7 +1218,7 @@ body = [
 done = "Miếng gà còn nguyên da, không còn xương vụn."
 why = "Lóc thịt rời thì da dễ tuột khi nấu."
 photos = [
-  { file = "b1", alt = "Cắt đùi gà trên thớt" },
+  { file = "b1", alt = "Đùi gà sống trên thớt" },
 ]
 
 [[recipe.steps]]
@@ -1440,9 +1442,9 @@ lighter = [
   { text = "Bỏ bớt muối lúc hầm xương, dùng 1/2 muỗng cà phê thay vì 1 muỗng", food = "muoi-an", g = 3.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Kênh cho biết 1,2 lít nước nấu được khoảng 10 đến 12 chén nhỏ. QHealth tính 10 chén.",
   "Xương heo và hành tây chỉ để hầm lấy ngọt rồi vớt ra. Gam nước hầm là ước lượng.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -1458,7 +1460,7 @@ viewed = "2026-12-26"
 title = "Nước hầm"
 items = [
   { name = "Xương heo", qty = 500.0, unit = "{0} g" },
-  { name = "Nước để hầm", food = "nuoc-dung-bo", g = 1200.0, qty = 1.2, unit = "{0} lít", assumed = true },
+  { name = "Nước để hầm", food = "nuoc-dung-nhat", g = 1200.0, qty = 1.2, unit = "{0} lít", assumed = true },
   { name = "Hành tây", qty = 2.0, unit = "{0} củ" },
   { name = "Muối", food = "muoi-an", g = 6.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
@@ -1832,7 +1834,7 @@ body = [
 ]
 done = "Muối, tiêu phủ đều trên lớp thịt."
 photos = [
-  { file = "b4", alt = "Lớp thịt cừu trên bắp cải" },
+  { file = "b4", alt = "Rắc muối lên lớp thịt cừu trên bắp cải" },
 ]
 
 [[recipe.steps]]
@@ -2034,7 +2036,7 @@ body = [
 ]
 done = "Nước súp thơm, ngọt, gà chín mềm, mỡ vàng nổi trên mặt."
 photos = [
-  { file = "b1", alt = "Gà và hành tây trong nồi nước hầm" },
+  { file = "b1", alt = "Đổ nước vào nồi gà nguyên con" },
 ]
 
 [[recipe.steps]]

@@ -696,7 +696,7 @@ items = [
   { name = "Nước tương", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 36.0, qty = 2.0, unit = "{0} muỗng canh" },
   { name = "Đường", food = "duong-kinh", g = 6.0, qty = 1.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt (tùy thích)", qty = 1.0, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy thích)", food = "bot-ngot", g = 4.0, qty = 1.0, unit = "{0} muỗng cà phê" },
 ]
 
 [[recipe.parts]]
@@ -2047,10 +2047,10 @@ lighter = [
   { text = "Ướp tôm 2 g đường thay vì 4 g", food = "duong-kinh", g = 2.0 },
 ]
 notes = [
+  "Nước hầm tính theo nước dùng gà ít muối, vì muối và nước mắm nêm vào đã tính riêng.",
   "Chia 3 phần: 2 phần mì giòn (260 g mì) và 1 phần mì xào rau cải (200 g mì). Số phần mì giòn theo cách chia đĩa của kênh.",
   "Sốt tính theo nước canh xương. Dùng nước lạnh thì cho 4 g bột nêm và 2 g muối.",
   "Dầu chiên chỉ tính phần ngấm vào mì, lượng ước lượng. Dầu và muối trong nước luộc, trụng phần lớn bỏ đi nên chỉ tính chút ít.",
-  "Nước hầm xương heo tính theo nước dùng xương bò nấu tại nhà.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
 ]
 refs = ["tp-usda-sr28"]
@@ -2088,7 +2088,7 @@ items = [
 [[recipe.parts]]
 title = "Nước sốt"
 items = [
-  { name = "Nước canh xương", food = "nuoc-dung-bo", g = 280.0 },
+  { name = "Nước canh xương", food = "nuoc-dung-nhat", g = 280.0 },
   { name = "Bột nêm gà", food = "bot-nem-ga", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Muối", food = "muoi-an", g = 3.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Đường", food = "duong-kinh", g = 1.0, qty = 0.25, unit = "{0} muỗng cà phê" },
@@ -2109,7 +2109,7 @@ items = [
   { name = "Hắc xì dầu", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Nước tương", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Đường", food = "duong-kinh", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Bột ngọt (tùy thích)", qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Bột ngọt (tùy thích)", food = "bot-ngot", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Dầu tỏi trộn mì", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu ăn xào mì", food = "dau-an", g = 13.0, qty = 1.0, unit = "{0} muỗng canh" },
   { name = "Dầu tỏi trụng rau", food = "dau-an", g = 2.0, qty = 1.0, unit = "{0} muỗng canh", assumed = true },
@@ -2373,7 +2373,6 @@ lighter = [
 notes = [
   "Công thức cho 2 đến 3 phần ăn, QHealth tính 3 phần.",
   "Nước tương dùng loại nhạt. Bột bắp có thể thay bằng bột năng.",
-  "Muối nở chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
 refs = ["tp-usda-sr28"]
 
@@ -2668,7 +2667,8 @@ tips = [
 summary = "Thịt bò ướp ngậm nước nên mềm ẩm, xào lửa lớn cho xém cạnh, rồi đảo chung với sợi hủ tiếu dai và cải thìa."
 photo = "xong"
 photo_alt = "Dĩa hủ tiếu xào bò với cải thìa và giá"
-warning = "Thịt trong món này dễ còn tái ở giữa. Tổ chức Y tế Thế giới khuyên nấu chín kỹ, ít nhất 70 °C, nước thịt trong, không hồng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu nên ăn thịt chín hẳn."
+warning = "Thịt trong món này dễ còn tái ở giữa. Tổ chức Y tế Thế giới khuyên nấu chín kỹ, ít nhất 70 °C, nước thịt trong, không hồng. Trẻ nhỏ, người mang thai, người lớn tuổi, người có hệ miễn dịch yếu nên ăn thịt chín hẳn. Nước tro tàu là chất kiềm mạnh, có thể làm bỏng da và mắt. Chỉ dùng loại cho thực phẩm, đong đúng lượng, đeo găng, để xa trẻ nhỏ. Dính vào da hay mắt thì xả nước sạch liên tục khoảng 1 giờ và gọi 115 hoặc 113."
+warning_more = "Thời gian xả nước theo hướng dẫn bỏng hóa chất của Cơ quan Y tế Quốc gia Anh (NHS); 115 hoặc 113 là số cấp cứu ở Việt Nam."
 lighter = [
   { text = "Dùng 1 muỗng canh nước tương trong sốt thay vì 2", food = "nuoc-tuong", g = 18.0 },
   { text = "Xào bò với 2 muỗng canh dầu thay vì 4", food = "dau-an", g = 26.0 },
@@ -2678,9 +2678,9 @@ notes = [
   "Kênh có nói thêm 1 muỗng cà phê bột ngọt vào nước ướp, không ăn thì bỏ. Bảng nguyên liệu không ghi nên ở đây không tính.",
   "Nước, muối và dầu trụng cải phần lớn bỏ đi, chỉ tính phần bám vào rau.",
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
-  "Muối nở, Nước tro tàu chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
+  "Nước tro tàu chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he"]
+refs = ["tp-usda-sr28", "tp-who-an-toan-mua-he", "tp-nhs-bong-hoa-chat"]
 
 [recipe.video]
 id = "jffqanw1RVI"
@@ -2697,7 +2697,7 @@ items = [
   { name = "Tỏi", food = "toi", g = 9.0, qty = 3.0, unit = "{0} tép" },
   { name = "Muối", food = "muoi-an", g = 2.0, qty = 0.33, unit = "{0} muỗng cà phê" },
   { name = "Bột ngũ vị hương", qty = 0.5, unit = "{0} muỗng cà phê" },
-  { name = "Muối nở", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
+  { name = "Muối nở", food = "muoi-no", g = 2.0, qty = 0.5, unit = "{0} muỗng cà phê" },
   { name = "Bột khoai tây", food = "bot-bap", g = 5.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Nước tương", food = "nuoc-tuong", g = 9.0, qty = 0.5, unit = "{0} muỗng canh" },
   { name = "Dầu hào", food = "dau-hao", g = 18.0, qty = 1.0, unit = "{0} muỗng canh" },
@@ -2992,6 +2992,7 @@ tips = [
 summary = "Tôm áo bột khoai tây chiên nhanh rồi đảo với sốt bơ, mật ong, tương ớt và hành tây. Đậm đà, thơm, làm nhanh để đãi tiệc."
 photo = "xong"
 photo_alt = "Đĩa tôm áo sốt đỏ cam với hành tây và ngò"
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ."
 lighter = [
   { text = "Bớt mật ong, dùng 30 g thay vì 50 g", food = "mat-ong", g = 20.0 },
   { text = "Dùng 30 g bơ thay vì 50 g", food = "bo", g = 20.0 },
@@ -3003,7 +3004,7 @@ notes = [
   "Tinh bột khoai tây tính theo bột bắp, lượng tinh bột gần bằng nhau.",
   "Bột ớt chuông, Bột tỏi, Bột hành chưa tính vào dinh dưỡng vì lượng nhỏ hoặc nguồn không có số liệu.",
 ]
-refs = ["tp-usda-sr28"]
+refs = ["tp-usda-sr28", "tp-cdc-botulinum"]
 
 [recipe.video]
 id = "tN2NXxAYSss"
@@ -3429,7 +3430,7 @@ body = [
 done = "Sốt đặc, bám quanh hải sản, mì dưới còn giòn."
 photos = [
   { file = "b5", alt = "Chảo sốt chua ngọt có hải sản và ớt chuông" },
-  { file = "b5b", alt = "Đĩa mì giòn chua ngọt" },
+  { file = "b5b", alt = "Đĩa mì giòn đã phủ hải sản sốt chua ngọt" },
 ]
 
 [[recipe.steps]]
