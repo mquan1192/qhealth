@@ -31,7 +31,7 @@ deficiency = [
 ]
 excess = [
   "Năng lượng thừa được tích thành mỡ, lâu ngày gây thừa cân, béo phì.",
-  "Thừa cân làm tăng nguy cơ tiểu đường týp 2, tăng huyết áp, bệnh tim mạch.",
+  "Thừa cân làm tăng nguy cơ tiểu đường típ 2, tăng huyết áp, bệnh tim mạch.",
 ]
 intake = [
   { who = "Trẻ 1–2 tuổi", amount = "1.000 kcal (trai); 930 kcal (gái)" },
@@ -81,6 +81,7 @@ excess = [
 ]
 intake = [
   { who = "Trẻ 1–2 tuổi", amount = "20 g (trai); 19 g (gái)" },
+  { who = "Người trưởng thành (bản 2026)", amount = "Khoảng 0,93 g cho mỗi kg cân nặng", ref = "dd-vdd-nhu-cau-2026", note = "Không nên quá 2 g/kg trong thời gian dài. Các dòng theo tuổi dưới đây là bản 2016, tính 1,13 g/kg." },
   { who = "Nam 20–29 tuổi", amount = "69 g" },
   { who = "Nữ 20–29 tuổi", amount = "60 g" },
   { who = "Nam 30–49 tuổi", amount = "68 g" },
@@ -95,7 +96,7 @@ tips = [
   "Bữa sáng có trứng, sữa hoặc đậu giúp no lâu hơn.",
   "Người cao tuổi nên có món giàu đạm trong mỗi bữa chính (cá, trứng, đậu phụ mềm) để giữ cơ.",
 ]
-refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016", "dd-byt-qd776-2017"]
 
 [[nutrient]]
 slug = "lipid"
@@ -138,7 +139,7 @@ tips = [
   "Chiên rán nhiều lần bằng một chảo dầu cũ là thói quen nên bỏ.",
   "Trẻ nhỏ nên có thêm một ít dầu ăn hoặc mỡ trong bát bột, bát cháo.",
 ]
-refs = ["dd-byt-nhu-cau-2016"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016"]
 
 [[nutrient]]
 slug = "acid-beo-bao-hoa"
@@ -193,6 +194,7 @@ excess = [
   "Viên dầu cá liều cao có thể làm tăng nguy cơ chảy máu ở người đang dùng thuốc chống đông; hỏi bác sĩ trước khi dùng.",
 ]
 intake = [
+  { who = "Người trưởng thành (bản 2026)", amount = "250 mg EPA và DHA", ref = "dd-vdd-nhu-cau-2026", note = "Nguồn chính là cá biển. Các dòng ALA dưới đây là bản 2016." },
   { who = "Trẻ 1–3 tuổi", amount = "0,5 g", note = "Acid alpha-linolenic (ALA)." },
   { who = "Người trưởng thành", amount = "0,5 g", note = "Acid alpha-linolenic (ALA), các nhóm 20–29, 30–49 và từ 70 tuổi." },
   { who = "Phụ nữ có thai, bà mẹ cho con bú", amount = "0,5 g", note = "Acid alpha-linolenic (ALA)." },
@@ -201,7 +203,7 @@ tips = [
   "Ăn cá 2–3 bữa mỗi tuần; cá nục, cá thu kho hoặc hấp đều tốt và rẻ.",
   "Dầu đậu nành là nguồn ALA sẵn có trong bếp Việt.",
 ]
-refs = ["dd-byt-nhu-cau-2016"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016"]
 
 [[nutrient]]
 slug = "cholesterol"
@@ -222,12 +224,16 @@ food_sources = [
 excess = [
   "LDL-cholesterol cao trong máu làm đọng mảng bám ở thành động mạch, dẫn tới bệnh mạch vành.",
 ]
+intake = [
+  { who = "Người trưởng thành (bản 2026)", amount = "Dưới 300 mg", ref = "dd-vdd-nhu-cau-2026" },
+  { who = "Người có nguy cơ tim mạch (bản 2026)", amount = "Dưới 200 mg", ref = "dd-vdd-nhu-cau-2026", note = "Hỏi bác sĩ về mức phù hợp với bạn." },
+]
 tips = [
   "Không cần kiêng hẳn trứng; người có mỡ máu cao nên hỏi bác sĩ về lượng phù hợp.",
   "Giảm mỡ động vật, đồ chiên rán và thịt chế biến sẵn có tác dụng lớn hơn với mỡ máu.",
   "Thử mỡ máu khi đi khám sức khỏe định kỳ theo chỉ định của bác sĩ.",
 ]
-refs = ["dd-medlineplus-cholesterol"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-medlineplus-cholesterol"]
 
 [[nutrient]]
 slug = "glucid"
@@ -236,7 +242,7 @@ name_en = "Carbohydrate"
 aliases = ["tinh bột", "carbohydrate", "carb", "gluxit", "chất bột"]
 group = "macro"
 unit = "g"
-summary = "Chất bột đường là nguồn năng lượng chính trong bữa ăn Việt, từ cơm, bún, phở, khoai. Người trưởng thành nên lấy khoảng 55–65% năng lượng từ nhóm này, ưu tiên ngũ cốc nguyên hạt, khoai củ và đậu."
+summary = "Chất bột đường là nguồn năng lượng chính trong bữa ăn Việt, từ cơm, bún, phở, khoai. Người trưởng thành nên lấy khoảng 50–65% năng lượng từ nhóm này (bản khuyến nghị 2026), ưu tiên ngũ cốc nguyên hạt, khoai củ và đậu."
 roles = [
   "Nguồn năng lượng chính, đặc biệt cho não và cơ.",
   "Ngũ cốc nguyên hạt, khoai, đậu còn mang theo chất xơ, vitamin nhóm B và khoáng chất.",
@@ -253,6 +259,7 @@ excess = [
   "Ăn quá nhiều cơm trắng, bánh ngọt, đồ uống có đường gây tăng cân và tăng đường huyết.",
 ]
 intake = [
+  { who = "Từ 6 tuổi (bản 2026)", amount = "50–65% năng lượng", ref = "dd-vdd-nhu-cau-2026", note = "Các dòng tính bằng gam dưới đây là bản 2016." },
   { who = "Trẻ 1–2 tuổi", amount = "140–150 g (trai); 135–145 g (gái)" },
   { who = "Nam 20–29 tuổi", amount = "370–400 g" },
   { who = "Nữ 20–29 tuổi", amount = "320–360 g" },
@@ -268,7 +275,7 @@ tips = [
   "Ăn rau trước, cơm sau giúp bữa ăn no lâu và đường huyết lên chậm hơn.",
   "Người tiểu đường nên chia đều lượng cơm giữa các bữa theo hướng dẫn của bác sĩ.",
 ]
-refs = ["dd-byt-nhu-cau-2016"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016"]
 
 [[nutrient]]
 slug = "duong"
@@ -299,7 +306,7 @@ tips = [
   "Ăn trái cây nguyên quả thay cho nước ép.",
   "Đọc nhãn: đường có thể mang tên khác như siro ngô, mạch nha, sucrose.",
 ]
-refs = ["dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
 
 [[nutrient]]
 slug = "chat-xo"
@@ -327,13 +334,12 @@ excess = [
 ]
 intake = [
   { who = "Trẻ 1–2 tuổi", amount = "19 g" },
-  { who = "Nam 20–29 và 30–49 tuổi", amount = "38 g" },
-  { who = "Nữ 20–29 và 30–49 tuổi", amount = "25 g" },
-  { who = "Nam từ 70 tuổi", amount = "30 g" },
-  { who = "Nữ từ 70 tuổi", amount = "21 g" },
+  { who = "Nam 18–49 tuổi (bản 2026)", amount = "Trên 21 g", ref = "dd-vdd-nhu-cau-2026" },
+  { who = "Nữ 18–49 tuổi (bản 2026)", amount = "Trên 18 g", ref = "dd-vdd-nhu-cau-2026" },
+  { who = "Nam từ 50 tuổi (bản 2026)", amount = "Trên 20 g", ref = "dd-vdd-nhu-cau-2026" },
+  { who = "Nữ từ 50 tuổi (bản 2026)", amount = "Trên 17 g", ref = "dd-vdd-nhu-cau-2026", note = "Bản 2016 ghi mức cao hơn: nam 38 g, nữ 25 g ở tuổi 20–49." },
   { who = "Phụ nữ có thai", amount = "28 g" },
   { who = "Bà mẹ cho con bú", amount = "29 g" },
-  { who = "Người trưởng thành, mức tối thiểu", amount = "20–22 g", note = "Phần lời của cùng cuốn sách nêu mức tối thiểu này; bảng cho mức cao hơn ở trên." },
   { who = "Từ 10 tuổi trở lên (WHO)", amount = "Ít nhất 25 g", ref = "dd-who-che-do-an", note = "Chất xơ tự nhiên trong thức ăn." },
 ]
 tips = [
@@ -341,7 +347,7 @@ tips = [
   "Ăn cả vỏ với quả có vỏ ăn được (ổi, táo) sau khi rửa sạch.",
   "Thay một phần cơm trắng bằng gạo lứt, khoai lang hoặc ngô.",
 ]
-refs = ["dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
+refs = ["dd-vdd-nhu-cau-2026", "dd-byt-nhu-cau-2016", "dd-who-che-do-an"]
 
 # ───────────────────────── Vitamin ─────────────────────────
 
@@ -1000,7 +1006,7 @@ tips = [
   "Nêm nhạt dần, không chấm thêm nước mắm khi món đã đậm.",
   "Không để lọ muối, bát nước mắm sẵn trên mâm.",
   "Hạn chế dưa cà muối, mì ăn liền; khi ăn mì bỏ bớt gói gia vị.",
-  "Dùng muối iod hoặc bột canh iod cho đủ iod.",
+  "Dùng muối i-ốt hoặc bột canh i-ốt cho đủ i-ốt.",
 ]
 refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017", "dd-who-che-do-an"]
 
@@ -1127,18 +1133,18 @@ refs = ["dd-byt-nhu-cau-2016", "dd-nih-zinc"]
 
 [[nutrient]]
 slug = "iod"
-name = "Iod"
+name = "I-ốt"
 name_en = "Iodine"
-aliases = ["i-ốt", "iốt", "iodine", "muối iod"]
+aliases = ["iod", "iốt", "iodine", "muối iod"]
 group = "mineral"
 unit = "µg"
-summary = "Iod cần để tuyến giáp tạo hormone điều hòa chuyển hóa và phát triển não của thai nhi, trẻ nhỏ. Dùng muối iod hoặc bột canh iod là cách đơn giản nhất để đủ iod."
+summary = "I-ốt cần để tuyến giáp tạo hormone điều hòa chuyển hóa và phát triển não của thai nhi, trẻ nhỏ. Dùng muối i-ốt hoặc bột canh i-ốt là cách đơn giản nhất để đủ i-ốt."
 roles = [
   "Là thành phần của hormone tuyến giáp.",
   "Cần cho phát triển não và xương của thai nhi và trẻ nhỏ.",
 ]
 food_sources = [
-  "Muối iod, bột canh iod, nước mắm có iod.",
+  "Muối i-ốt, bột canh i-ốt, nước mắm có i-ốt.",
   "Rong biển, cá biển, tôm, trứng, sữa.",
 ]
 deficiency = [
@@ -1146,7 +1152,7 @@ deficiency = [
   "Thiếu khi mang thai có thể gây sảy thai, thai chết lưu, trẻ chậm phát triển trí tuệ.",
 ]
 excess = [
-  "Quá nhiều iod cũng có thể gây bướu cổ, rối loạn chức năng tuyến giáp, nhất là ở người có bệnh tuyến giáp.",
+  "Quá nhiều i-ốt cũng có thể gây bướu cổ, rối loạn chức năng tuyến giáp, nhất là ở người có bệnh tuyến giáp.",
 ]
 intake = [
   { who = "Trẻ 1–2 tuổi", amount = "90 µg" },
@@ -1157,9 +1163,9 @@ intake = [
 ]
 upper_limit = "1.100 µg/ngày cho người trưởng thành, phụ nữ có thai và cho con bú; 250 µg/ngày cho trẻ 1–2 tuổi; 350 µg/ngày cho trẻ 3–5 tuổi (Bộ Y tế – Viện Dinh dưỡng, 2016)."
 tips = [
-  "Mua muối, bột canh có ghi iod trên bao bì; đậy kín, để nơi khô mát.",
-  "Cho muối iod vào cuối khi nấu thay vì rang muối lâu.",
-  "Giảm muối vẫn đủ iod nếu muối bạn dùng là muối iod.",
+  "Mua muối, bột canh có ghi i-ốt trên bao bì; đậy kín, để nơi khô mát.",
+  "Cho muối i-ốt vào cuối khi nấu thay vì rang muối lâu.",
+  "Giảm muối vẫn đủ i-ốt nếu muối bạn dùng là muối i-ốt.",
 ]
 refs = ["dd-byt-nhu-cau-2016", "dd-byt-qd776-2017", "dd-nih-iodine"]
 

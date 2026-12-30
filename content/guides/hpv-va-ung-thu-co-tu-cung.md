@@ -11,7 +11,7 @@ refs = ["yt-tu-du-co-tu-cung", "bn-who-co-tu-cung", "yt-who-hpv", "yt-tt13-2026-
 
 ## HPV là gì
 
-HPV là nhóm vi rút rất phổ biến, lây chủ yếu qua quan hệ tình dục. Khoảng 90% người nhiễm tự hết trong 1–2 năm. Khi vi rút tồn tại dai dẳng, tế bào có thể biến đổi và thường mất 15–20 năm mới thành ung thư. Người có hệ miễn dịch yếu có thể nhanh hơn, 5–10 năm.
+HPV là nhóm virus rất phổ biến, lây chủ yếu qua quan hệ tình dục. Khoảng 90% người nhiễm tự hết trong 1–2 năm. Khi virus tồn tại dai dẳng, tế bào có thể biến đổi và thường mất 15–20 năm mới thành ung thư. Người có hệ miễn dịch yếu có thể nhanh hơn, 5–10 năm.
 
 HPV cũng gây ung thư hậu môn, dương vật và miệng họng. Theo WHO, năm 2019 HPV gây khoảng 620.000 ca ung thư ở nữ và 70.000 ca ở nam. Bao cao su giúp giảm nguy cơ lây nhưng không chặn hoàn toàn.
 

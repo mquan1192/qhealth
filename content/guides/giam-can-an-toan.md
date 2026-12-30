@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["cc-qd2892-beo-phi", "bn-who-glp1", "bn-mp-semaglutide", "bn-sggp-but-tiem", "bn-baolaocai-but-tiem", "bn-nccih-detox", "bn-niddk-trao-nguoc-dau-hieu"]
 +++
 
-> **Đang tiêm hoặc uống thuốc giảm cân mà đau bụng dữ dội kéo dài, có thể lan ra lưng, khó thở, sưng mặt hoặc họng, ngất:** gọi **115** hoặc đến bệnh viện ngay và mang theo thuốc.
+> **Đang tiêm hoặc uống thuốc giảm cân mà đau bụng dữ dội kéo dài, có thể lan ra lưng, khó thở, sưng mặt hoặc họng, ngất:** gọi **115 hoặc 113**, hoặc đến bệnh viện ngay và mang theo thuốc.
 >
 > **Gọi bác sĩ ngay** nếu nhìn mờ hoặc thay đổi thị lực, tiểu ít, vàng da hoặc vàng mắt, sốt kèm đau bụng trên, tim đập nhanh, nôn hoặc tiêu chảy nặng, nổi cục ở cổ, khàn tiếng hoặc nuốt khó.
 

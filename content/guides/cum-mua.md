@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["bn-qd1840-cum-mua", "bn-cdc-cum-dau-hieu", "bn-cdc-cum-cham-soc", "yt-who-cum", "yt-tt13-2026-tiem-chung"]
 +++
 
-> **Đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**
+> **Đến bệnh viện ngay, hoặc gọi 115 (hay 113), nếu có một trong các dấu hiệu:**
 >
 > - **Khó thở, thở nhanh**, thở gắng sức, lõm ngực khi thở, môi hoặc mặt tím
 > - **Đau hoặc tức ngực, đau bụng** kéo dài; chóng mặt kéo dài
@@ -39,7 +39,7 @@ Bảng theo CDC. Không phải ai bị cúm cũng sốt. Triệu chứng thườ
 - Phụ nữ có thai, đặc biệt 3 tháng cuối, và mới sinh trong 2 tuần.
 - Người có bệnh tim, phổi, thận, xơ gan, [tiểu đường](/huong-dan/tieu-duong-nen-an-gi) hoặc suy giảm miễn dịch.
 
-Nếu bạn thuộc nhóm này, hãy **đi khám sớm**. Thuốc kháng vi rút cúm là thuốc bác sĩ kê, nên dùng càng sớm càng tốt và có ích nhất trong 2 ngày đầu; quá 2 ngày vẫn nên đi khám. Bộ Y tế khuyên dùng cho người bị cúm nặng hoặc có nguy cơ trở nặng, không phải cho mọi người.
+Nếu bạn thuộc nhóm này, hãy **đi khám sớm**. Thuốc kháng virus cúm là thuốc bác sĩ kê, nên dùng càng sớm càng tốt và có ích nhất trong 2 ngày đầu; quá 2 ngày vẫn nên đi khám. Bộ Y tế khuyên dùng cho người bị cúm nặng hoặc có nguy cơ trở nặng, không phải cho mọi người.
 
 ## Chăm sóc tại nhà
 

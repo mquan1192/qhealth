@@ -51,6 +51,6 @@ Công tắc ở đầu trang có ba nấc. **Tự động** (chữ A trong mặt
 
 ## Lưu ý quan trọng
 
-QHealth cung cấp kiến thức chung để bạn hiểu và hỏi bác sĩ tốt hơn. QHealth **không thay thế** việc khám, chẩn đoán và điều trị của nhân viên y tế. Khi có dấu hiệu nặng hoặc cấp cứu, hãy gọi **115** hoặc đến cơ sở y tế gần nhất.
+QHealth cung cấp kiến thức chung để bạn hiểu và hỏi bác sĩ tốt hơn. QHealth **không thay thế** việc khám, chẩn đoán và điều trị của nhân viên y tế. Khi có dấu hiệu nặng hoặc cấp cứu, hãy gọi **115 hoặc 113**, hoặc đến cơ sở y tế gần nhất.
 
 Nếu bạn thấy một thông tin sai hoặc đã cũ, hãy báo cho chúng tôi kèm nguồn; chúng tôi sẽ kiểm tra và sửa.

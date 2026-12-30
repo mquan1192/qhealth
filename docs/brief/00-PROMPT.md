@@ -13,6 +13,6 @@ The owner (anh Quân) asked, in Vietnamese:
 
 ## Start of every session
 
-1. Read `CLAUDE.md`, this brief (00 → 05) and `docs/STATUS.md`.
-2. Take the next task in STATUS; record your model and effort there.
-3. Before stopping, update STATUS: done, left, next step, owner questions.
+1. Read `CLAUDE.md`, this brief (00 → 07) and `docs/STATUS.md`.
+2. Take the next open item in STATUS; record the task, your model and effort in HISTORY.
+3. Before stopping, update STATUS (and DECISIONS): done, left, next step, owner questions.

@@ -8,14 +8,14 @@ name_en = "Multivitamin/mineral supplements"
 aliases = ["vitamin tổng hợp", "multivitamin", "vitamin khoáng chất", "MVM"]
 nutrient = ""
 evidence = "limited"
-summary = "Viên phối hợp nhiều vitamin và chất khoáng, không có công thức chuẩn. Với người khoẻ mạnh ăn uống đủ, phần lớn nghiên cứu thấy ít hoặc không có tác dụng lên nguy cơ bệnh mạn tính hay tử vong. USPSTF (Hoa Kỳ, 2022) kết luận chưa đủ bằng chứng để khuyên hay không khuyên dùng vitamin tổng hợp để phòng bệnh tim mạch và ung thư."
+summary = "Viên phối hợp nhiều vitamin và chất khoáng, không có công thức chuẩn. Với người khỏe mạnh ăn uống đủ, phần lớn nghiên cứu thấy ít hoặc không có tác dụng lên nguy cơ bệnh mạn tính hay tử vong. USPSTF (Hoa Kỳ, 2022) kết luận chưa đủ bằng chứng để khuyên hay không khuyên dùng vitamin tổng hợp để phòng bệnh tim mạch và ung thư."
 may_help = [
-  "Phụ nữ có thể mang thai và phụ nữ có thai: loại dành cho thai kỳ giúp đủ acid folic, sắt, iod, vitamin D.",
+  "Phụ nữ có thể mang thai và phụ nữ có thai: loại dành cho thai kỳ giúp đủ acid folic, sắt, i-ốt, vitamin D.",
   "Người ăn chay trường, người ăn rất ít hoặc kém ăn.",
   "Người trên 50 tuổi có thể cần thêm vitamin B12 từ thực phẩm tăng cường hoặc viên bổ sung.",
 ]
 not_shown = [
-  "Không thấy giảm bệnh tim mạch ở người khoẻ mạnh.",
+  "Không thấy giảm bệnh tim mạch ở người khỏe mạnh.",
   "Tác dụng phòng ung thư chưa rõ, các nghiên cứu cho kết quả trái ngược.",
   "Không thay được bữa ăn đa dạng, vì thực phẩm còn có chất xơ và nhiều chất có lợi khác.",
 ]
@@ -39,17 +39,17 @@ summary = "Thiếu vitamin C hiếm gặp ở người ăn đủ rau quả. Uố
 may_help = [
   "Người hút thuốc hoặc hít khói thuốc thụ động (nhu cầu cao hơn).",
   "Người ăn rất hạn chế, kém hấp thu nặng, một số bệnh ung thư, người chạy thận nhân tạo: theo bác sĩ.",
-  "Người có nguy cơ cao thoái hoá điểm vàng giai đoạn muộn: dùng trong công thức phối hợp riêng theo bác sĩ mắt.",
+  "Người có nguy cơ cao thoái hóa điểm vàng giai đoạn muộn: dùng trong công thức phối hợp riêng theo bác sĩ mắt.",
 ]
 not_shown = [
   "Không phòng được cảm lạnh ở người bình thường.",
   "Viên bổ sung không cho thấy phòng được ung thư.",
-  "Chưa rõ có giảm bệnh tim mạch hay đục thuỷ tinh thể.",
+  "Chưa rõ có giảm bệnh tim mạch hay đục thủy tinh thể.",
 ]
 cautions = [
   "Dùng liều cao có thể gây tiêu chảy, buồn nôn, đau quặn bụng.",
   "Người bị bệnh ứ sắt (hemochromatosis) có thể nặng thêm.",
-  "Đang hoá trị hoặc xạ trị: hỏi bác sĩ trước.",
+  "Đang hóa trị hoặc xạ trị: hỏi bác sĩ trước.",
 ]
 food_first = "Cam, quýt, bưởi, ổi, ớt chuông, kiwi, bông cải xanh, dâu tây, cà chua. Nấu lâu và để lâu làm mất vitamin C; hấp ít mất hơn luộc lâu."
 refs = ["th-ods-vitc", "th-uspstf-2022"]
@@ -94,7 +94,7 @@ may_help = [
   "Người được bác sĩ chỉ định trong điều trị loãng xương.",
 ]
 not_shown = [
-  "Chưa rõ có giảm gãy xương ở người khoẻ mạnh.",
+  "Chưa rõ có giảm gãy xương ở người khỏe mạnh.",
   "Kết quả về ung thư đại trực tràng và bệnh tim còn trái ngược.",
 ]
 cautions = [
@@ -117,7 +117,7 @@ summary = "Rõ lợi ích cho đúng đối tượng: WHO khuyến nghị phụ 
 may_help = [
   "Phụ nữ có thai: sắt kèm acid folic hằng ngày theo khuyến nghị của WHO và nhân viên y tế.",
   "Người được chẩn đoán thiếu sắt hoặc thiếu máu thiếu sắt.",
-  "Nhóm hay thiếu sắt: trẻ nhỏ, phụ nữ dưới 50 tuổi, người mất máu, người ăn chay không ăn thịt cá, người bệnh tiêu hoá kém hấp thu: hỏi nhân viên y tế.",
+  "Nhóm hay thiếu sắt: trẻ nhỏ, phụ nữ dưới 50 tuổi, người mất máu, người ăn chay không ăn thịt cá, người bệnh tiêu hóa kém hấp thu: hỏi nhân viên y tế.",
 ]
 not_shown = [
   "Không cải thiện thiếu máu do bệnh mạn tính.",
@@ -168,7 +168,7 @@ summary = "Kẽm rút ngắn thời gian tiêu chảy ở trẻ em ở các nư�
 may_help = [
   "Trẻ bị tiêu chảy: dùng kẽm 10–14 ngày kèm ORS theo hướng dẫn của nhân viên y tế; tác dụng có thể ít ở trẻ đủ dinh dưỡng.",
   "Nhóm dễ thiếu kẽm: người ăn chay, phụ nữ có thai và cho con bú, trẻ bú mẹ hoàn toàn sau 6 tháng, người bệnh viêm ruột hoặc đã phẫu thuật dạ dày ruột, người nghiện rượu.",
-  "Người thoái hoá điểm vàng mức trung bình: kẽm nằm trong công thức AREDS theo chỉ định bác sĩ mắt.",
+  "Người thoái hóa điểm vàng mức trung bình: kẽm nằm trong công thức AREDS theo chỉ định bác sĩ mắt.",
 ]
 not_shown = [
   "Không rõ phòng được cảm lạnh; có thể rút ngắn cơn cảm khi dùng sớm, bằng chứng độ tin cậy thấp.",
@@ -190,7 +190,7 @@ nutrient = "magie"
 evidence = "limited"
 summary = "Magie có nhiều trong thức ăn. Viên bổ sung có thể làm huyết áp giảm nhẹ và giảm nhẹ tần suất đau nửa đầu trong vài nghiên cứu nhỏ; các tác dụng khác còn đang được nghiên cứu."
 may_help = [
-  "Người dễ thiếu magie: bệnh tiêu hoá (Crohn, celiac), tiểu đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ.",
+  "Người dễ thiếu magie: bệnh tiêu hóa (Crohn, celiac), tiểu đường típ 2, nghiện rượu lâu năm, người cao tuổi: hỏi bác sĩ.",
   "Đau nửa đầu: chỉ dùng khi có bác sĩ theo dõi.",
 ]
 not_shown = [
@@ -245,7 +245,7 @@ may_help = [
 ]
 not_shown = [
   "B6 và B12 làm giảm homocystein nhưng không giảm bệnh tim, đột quỵ.",
-  "Không cải thiện trí nhớ hay tâm trạng ở người khoẻ hoặc người sa sút trí tuệ.",
+  "Không cải thiện trí nhớ hay tâm trạng ở người khỏe hoặc người sa sút trí tuệ.",
   "Không phòng được ung thư.",
 ]
 cautions = [
@@ -272,7 +272,7 @@ may_help = [
 not_shown = [
   "Không giảm tử vong chung hay biến cố tim mạch nói chung.",
   "Không giảm nguy cơ ung thư chung trong thử nghiệm lớn.",
-  "Không làm chậm thoái hoá điểm vàng đã có; khô mắt không cải thiện hơn giả dược trong thử nghiệm lớn.",
+  "Không làm chậm thoái hóa điểm vàng đã có; khô mắt không cải thiện hơn giả dược trong thử nghiệm lớn.",
   "Tác dụng lên trí nhớ, sa sút trí tuệ chưa thống nhất.",
 ]
 cautions = [

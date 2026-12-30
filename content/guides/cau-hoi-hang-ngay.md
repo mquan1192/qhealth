@@ -24,7 +24,7 @@ Theo bác sĩ Viện Dinh dưỡng Quốc gia, **người khỏe mạnh có th�
 - Dùng [paracetamol](/thuoc/paracetamol) đúng theo tờ thuốc hoặc bác sĩ. **Không dùng [aspirin](/thuoc/aspirin)** cho trẻ, không tự phối hợp nhiều thuốc.
 - Không lau bằng cồn hoặc nước lạnh, không ủ quá kín, không ép ăn.
 
-> **Trẻ dưới 3 tháng tuổi sốt từ 38°C: đưa đến bệnh viện ngay, không tự cho uống thuốc.** Ở mọi tuổi, đến bệnh viện hoặc gọi **115** nếu trẻ co giật, li bì khó đánh thức, khó thở, tím tái, bỏ bú hoặc không uống được, nôn không giữ được nước, cứng cổ, sợ ánh sáng, đau đầu liên tục, phát ban ấn vào không mất, hoặc trẻ suy giảm miễn dịch bị sốt. Sốt 2 ngày không đỡ thì đi khám.
+> **Trẻ dưới 3 tháng tuổi sốt từ 38°C: đưa đến bệnh viện ngay, không tự cho uống thuốc.** Ở mọi tuổi, đến bệnh viện hoặc gọi **115 (hay 113)** nếu trẻ co giật, li bì khó đánh thức, khó thở, tím tái, bỏ bú hoặc không uống được, nôn không giữ được nước, cứng cổ, sợ ánh sáng, đau đầu liên tục, phát ban ấn vào không mất, hoặc trẻ suy giảm miễn dịch bị sốt. Sốt 2 ngày không đỡ thì đi khám.
 
 ## Mất ngủ thì làm gì
 
@@ -44,7 +44,7 @@ Tăng dần [chất xơ](/dinh-duong/chat-xo) từ rau, quả, đậu đỗ, ng�
 - Ăn xong **ít nhất 3 giờ** mới nằm.
 - Để ý món làm bạn khó chịu. Hay gặp: đồ chua, cà chua, đồ cay, nhiều dầu mỡ, sô-cô-la, bạc hà, cà phê, rượu bia.
 - Thừa cân thì giảm cân có thể giúp đỡ hơn. Xem [giảm cân an toàn](/huong-dan/giam-can-an-toan).
-- Nuốt nghẹn, nôn ra máu, phân đen, sụt cân: đi khám ngay. **Đau ngực** thì gọi **115**, đừng tự cho là trào ngược.
+- Nuốt nghẹn, nôn ra máu, phân đen, sụt cân: đi khám ngay. **Đau ngực** thì gọi **115 hoặc 113**, đừng tự cho là trào ngược.
 
 ## Khi nào cho trẻ ăn dặm
 

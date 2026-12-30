@@ -415,3 +415,52 @@ url = "https://www.aao.org/clinical-statement/frequency-of-ocular-examinations"
 date = "2015-02"
 accessed = "2026-12-19"
 kind = "reference"
+
+[[source]]
+id = "yt-vdd-nhu-cau-2026"
+title = "Người trưởng thành (19-59 tuổi)"
+publisher = "Viện Dinh dưỡng"
+url = "https://viendinhduong.vn/vi/proper-nutrition-and-health/nguoi-truong-thanh-19-59-tuoi/6a70094d06fb0c475f0ac123"
+date = "2026-08-03"
+accessed = "2026-12-30"
+kind = "official"
+note = "Bài của Viện dẫn bản 2026; chưa đọc được toàn văn bản 2026 và số quyết định."
+
+[[source]]
+id = "yt-qd95-2026-tiem-chung"
+title = "Quyết định 95/QĐ-PB ban hành hướng dẫn chuyên môn kỹ thuật về tổ chức thực hiện tiêm chủng, bảo đảm an toàn, giám sát tai biến nặng sau tiêm chủng và báo cáo trong hoạt động tiêm chủng"
+publisher = "Cục Phòng bệnh, Bộ Y tế (đăng trên LuatVietnam)"
+url = "https://luatvietnam.vn/y-te/quyet-dinh-95-qd-pb-2026-huong-dan-to-chuc-thuc-hien-tiem-chung-va-giam-sat-an-toan-444325-d1.html"
+date = "2026-06-30"
+accessed = "2026-12-30"
+kind = "law"
+note = "Hiệu lực 01/07/2026; được đính chính bằng Quyết định 126/QĐ-PB ngày 12/08/2026. Văn bản này không có lịch tiêm theo tuổi."
+
+[[source]]
+id = "yt-kh2398-phe-cau"
+title = "Kế hoạch 2398/KH-VSDTTƯ triển khai vắc xin phế cầu trong Chương trình Tiêm chủng mở rộng"
+publisher = "Viện Vệ sinh dịch tễ Trung ương (đăng trên LuatVietnam)"
+url = "https://luatvietnam.vn/y-te/ke-hoach-2398-kh-vsdttu-2026-trien-khai-vac-xin-phe-cau-trong-chuong-trinh-tiem-chung-mo-rong-457416-d6.html"
+date = "2026-11-12"
+accessed = "2026-12-30"
+kind = "official"
+
+[[source]]
+id = "yt-tt34-2026"
+title = "Thông tư 34/2026/TT-BYT hướng dẫn một số nội dung thực hiện Chương trình mục tiêu quốc gia về chăm sóc sức khỏe, dân số và phát triển giai đoạn 2026–2035"
+publisher = "Bộ Y tế"
+url = "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/34-byt.signed.pdf"
+date = "2026-09"
+accessed = "2026-12-30"
+kind = "law"
+note = "Bản PDF để trống số và ngày; số 34 theo tên tệp và theo báo chí. Đã đọc Phụ lục II, mục 2.1 (phụ nữ mang thai)."
+
+[[source]]
+id = "yt-tt30-2026-nhan"
+title = "Thông tư 30/2026/TT-BYT hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm"
+publisher = "Bộ Y tế"
+url = "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-byt.signed.pdf"
+date = "2026-07"
+accessed = "2026-12-30"
+kind = "law"
+note = "Hiệu lực 10/07/2026, thay Thông tư 29/2023/TT-BYT. Đã đọc phần điều khoản, chưa đọc phụ lục."

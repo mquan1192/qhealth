@@ -23,7 +23,7 @@ avoid = [
   "Người đang hoặc đã từng bị bệnh gan: hỏi bác sĩ trước.",
   "Người uống rượu thường xuyên (từ 3 ly trở lên mỗi ngày): hỏi bác sĩ trước.",
   "Phụ nữ có thai, định có thai hoặc đang cho con bú: hỏi bác sĩ trước.",
-  "Người bị phenylceton niệu (bệnh chuyển hoá bẩm sinh, phải tránh phenylalanin): một số viên nhai có chứa aspartam.",
+  "Người bị phenylceton niệu (bệnh chuyển hóa bẩm sinh, phải tránh phenylalanin): một số viên nhai có chứa aspartam.",
 ]
 interactions = [
   "Thuốc cảm, cúm, ho có sẵn paracetamol: dùng cùng dễ quá liều.",
@@ -31,7 +31,7 @@ interactions = [
   "Báo bác sĩ, dược sĩ mọi thuốc và thực phẩm bảo vệ sức khỏe đang dùng.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-mp-acetaminophen", "th-tt12-2025", "th-tt32-2026-thanhtra"]
+refs = ["th-tt07-2017", "th-mp-acetaminophen", "th-tt12-2025", "th-tt32-2026"]
 
 [[medicine]]
 slug = "ibuprofen"
@@ -46,7 +46,7 @@ summary = "Thuốc chống viêm không steroid (NSAID): hạ sốt, giảm đau
 uses = [
   "Hạ sốt.",
   "Giảm đau nhẹ: đau đầu, đau răng, đau cơ, đau lưng, đau bụng kinh, đau nhức khi cảm.",
-  "Theo đơn bác sĩ: giảm đau, sưng, cứng khớp trong thoái hoá khớp và viêm khớp dạng thấp.",
+  "Theo đơn bác sĩ: giảm đau, sưng, cứng khớp trong thoái hóa khớp và viêm khớp dạng thấp.",
 ]
 warnings = [
   "Có thể gây loét, chảy máu hoặc thủng dạ dày, ruột mà không báo trước. Nguy cơ cao hơn khi dùng lâu, ở người lớn tuổi, người hút thuốc hoặc uống nhiều rượu.",
@@ -72,7 +72,7 @@ interactions = [
   "Rượu: uống nhiều làm tăng nguy cơ chảy máu dạ dày.",
 ]
 cabinet = true
-refs = ["th-tt07-2017", "th-mp-ibuprofen", "th-mp-losartan", "th-tt12-2025", "th-tt32-2026-thanhtra"]
+refs = ["th-tt07-2017", "th-mp-ibuprofen", "th-mp-losartan", "th-tt12-2025", "th-tt32-2026"]
 
 [[medicine]]
 slug = "aspirin"
@@ -88,7 +88,7 @@ uses = [
   "Theo chỉ định của bác sĩ: phòng nhồi máu cơ tim, đột quỵ ở người có nguy cơ và một số bệnh khác.",
 ]
 warnings = [
-  "Trẻ em và thiếu niên dùng aspirin, nhất là khi đang mắc bệnh do virus như thuỷ đậu hoặc cúm, có thể bị hội chứng Reye (bệnh hiếm gặp, tổn thương não và gan nặng). Hỏi bác sĩ trước khi cho trẻ dùng.",
+  "Trẻ em và thiếu niên dùng aspirin, nhất là khi đang mắc bệnh do virus như thủy đậu hoặc cúm, có thể bị hội chứng Reye (bệnh hiếm gặp, tổn thương não và gan nặng). Hỏi bác sĩ trước khi cho trẻ dùng.",
   "Có thể gây chảy máu và loét dạ dày. Nôn ra máu hoặc chất như bã cà phê, phân đen hoặc có máu đỏ tươi: đi khám ngay.",
   "Người uống từ 3 ly rượu trở lên mỗi ngày: hỏi bác sĩ trước.",
 ]
@@ -106,4 +106,4 @@ interactions = [
 ]
 not_for_children = true
 cabinet = false
-refs = ["th-tt07-2017", "th-mp-aspirin", "th-tt12-2025", "th-tt32-2026-thanhtra"]
+refs = ["th-tt07-2017", "th-mp-aspirin", "th-tt12-2025", "th-tt32-2026"]

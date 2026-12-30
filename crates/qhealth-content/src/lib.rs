@@ -564,7 +564,7 @@ impl Library {
         for g in &self.guides {
             unique("guide", &g.meta.slug, &mut errors);
             check_refs(&format!("guide {}", g.meta.slug), &g.meta.refs, &mut errors);
-            if !is_day(&g.meta.reviewed) {
+            if day_number(&g.meta.reviewed).is_none() {
                 errors.push(format!(
                     "guide {}: reviewed must be YYYY-MM-DD",
                     g.meta.slug
@@ -576,6 +576,17 @@ impl Library {
         } else {
             Err(errors)
         }
+    }
+
+    /// Guides whose review is due on `today` ([`day_number`]): slug and days late.
+    pub fn reviews_due(&self, today: i64) -> Vec<(&str, i64)> {
+        self.guides
+            .iter()
+            .filter_map(|g| {
+                let due = day_number(&g.meta.reviewed)? + review_days(&g.meta.section);
+                (today > due).then_some((g.meta.slug.as_str(), today - due))
+            })
+            .collect()
     }
 
     fn build_index(&mut self) {
@@ -855,6 +866,34 @@ fn is_video_id(s: &str) -> bool {
             .all(|b| b.is_ascii_alphanumeric() || b == b'-' || b == b'_')
 }
 
+/// Days since 1970-01-01 of an ISO date ("2026-12-30").
+pub fn day_number(iso: &str) -> Option<i64> {
+    if !is_day(iso) {
+        return None;
+    }
+    let n = |a: usize, b: usize| iso[a..b].parse::<i64>().ok();
+    let (y, m, d) = (n(0, 4)?, n(5, 7)?, n(8, 10)?);
+    if !(1..=12).contains(&m) || !(1..=31).contains(&d) {
+        return None;
+    }
+    // Howard Hinnant's days_from_civil: the year starts in March.
+    let y = if m <= 2 { y - 1 } else { y };
+    let era = y.div_euclid(400);
+    let yoe = y - era * 400;
+    let doy = (153 * ((m + 9) % 12) + 2) / 5 + d - 1;
+    let doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
+    Some(era * 146_097 + doe - 719_468)
+}
+
+/// How many days a guide may go without a review. Official rules change fast,
+/// the rest once a year.
+fn review_days(section: &str) -> i64 {
+    match section {
+        "bo-y-te" | "khan-cap" => 180,
+        _ => 365,
+    }
+}
+
 fn is_day(s: &str) -> bool {
     let b = s.as_bytes();
     b.len() == 10
@@ -885,6 +924,35 @@ kind = "official"
         let lib = Library::load().unwrap_or_else(|e| panic!("content errors:\n{}", e.join("\n")));
         assert!(!lib.sources.is_empty());
         assert!(!lib.entries.is_empty());
+    }
+
+    #[test]
+    fn a_review_falls_due() {
+        assert_eq!(day_number("1970-01-01"), Some(0));
+        assert_eq!(day_number("2000-03-01"), Some(11_017));
+        assert_eq!(day_number("2026-13-01"), None);
+        let from = day_number("2026-12-30").unwrap();
+        assert_eq!(from - day_number("2025-12-30").unwrap(), 365);
+        let lib = Library::load().unwrap();
+        assert!(lib.reviews_due(from).is_empty());
+        assert_eq!(lib.reviews_due(from + 3650).len(), lib.guides.len());
+    }
+
+    #[test]
+    fn no_text_gives_one_emergency_number_alone() {
+        let lib = Library::load().unwrap();
+        for g in &lib.guides {
+            let b = g.body.replace("**", "");
+            for (i, _) in b.match_indices("ọi 115") {
+                let rest = &b[i..];
+                assert!(
+                    rest.starts_with("ọi 115 hoặc 113") || rest.starts_with("ọi 115 (hay 113)"),
+                    "{}: {}",
+                    g.meta.slug,
+                    rest.chars().take(40).collect::<String>()
+                );
+            }
+        }
     }
 
     #[test]

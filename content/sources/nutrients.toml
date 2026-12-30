@@ -301,3 +301,13 @@ url = "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/"
 date = "2022-06-02"
 accessed = "2026-12-19"
 kind = "reference"
+
+[[source]]
+id = "dd-vdd-nhu-cau-2026"
+title = "Người trưởng thành (19-59 tuổi)"
+publisher = "Viện Dinh dưỡng"
+url = "https://viendinhduong.vn/vi/proper-nutrition-and-health/nguoi-truong-thanh-19-59-tuoi/6a70094d06fb0c475f0ac123"
+date = "2026-08-03"
+accessed = "2026-12-30"
+kind = "official"
+note = "Bài của Viện dẫn bản 2026; chưa đọc được toàn văn bản 2026 và số quyết định."

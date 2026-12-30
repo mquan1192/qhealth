@@ -11,7 +11,7 @@ refs = ["bn-bvnghean-gut", "bn-mayo-gut-an-uong", "bn-mayo-gut-trieu-chung", "bn
 
 > **Khớp sưng nóng, đỏ và đau kèm sốt:** đi khám ngay, vì có thể là nhiễm trùng khớp chứ không chỉ là gút.
 
-Gút xảy ra khi axit uric trong máu cao, tạo tinh thể trong khớp. Axit uric sinh ra từ purin, một chất có nhiều trong một số món ăn.
+Gút xảy ra khi acid uric trong máu cao, tạo tinh thể trong khớp. Acid uric sinh ra từ purin, một chất có nhiều trong một số món ăn.
 
 ## Chọn món theo lượng purin
 
@@ -41,5 +41,5 @@ Các nguồn chưa thống nhất về **nấm và măng tây**: bảng của B�
 ## Khi nào đi khám
 
 - Một khớp đột ngột đau dữ dội, nhất là ngón chân cái: đi khám để được chẩn đoán. Gút không điều trị có thể làm hỏng khớp.
-- Đã bị gút: xét nghiệm axit uric theo hẹn; mục tiêu thường là dưới 6 mg/dL.
-- Không tự ngừng hoặc đổi liều thuốc hạ axit uric, kể cả trong cơn cấp hay khi đã hết đau. Báo bác sĩ về mọi thuốc đang dùng.
+- Đã bị gút: xét nghiệm acid uric theo hẹn; mục tiêu thường là dưới 6 mg/dL.
+- Không tự ngừng hoặc đổi liều thuốc hạ acid uric, kể cả trong cơn cấp hay khi đã hết đau. Báo bác sĩ về mọi thuốc đang dùng.

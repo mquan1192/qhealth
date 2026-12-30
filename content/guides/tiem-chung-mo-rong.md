@@ -4,11 +4,11 @@ title = "Lịch tiêm chủng mở rộng và các thay đổi 2025–2026"
 summary = "Lịch tiêm cho trẻ em và phụ nữ có thai trong Chương trình tiêm chủng mở rộng, cùng ba văn bản thay đổi trong hai năm 2025–2026: thêm Rota, phế cầu và HPV."
 section = "bo-y-te"
 order = 5
-reviewed = "2026-12-19"
-refs = ["yt-tt52-2025-tiem-chung", "yt-tt13-2026-tiem-chung", "yt-luat-phong-benh-2025", "yt-hpv-bat-buoc-2026", "yt-ke-hoach-tcmr-2026-2028", "yt-who-hpv", "yt-who-cum"]
+reviewed = "2026-12-30"
+refs = ["yt-tt52-2025-tiem-chung", "yt-tt13-2026-tiem-chung", "yt-qd95-2026-tiem-chung", "yt-kh2398-phe-cau", "yt-luat-phong-benh-2025", "yt-hpv-bat-buoc-2026", "yt-ke-hoach-tcmr-2026-2028", "yt-who-hpv", "yt-who-cum"]
 +++
 
-## Đọc trước: tình trạng văn bản (cập nhật 19/12/2026)
+## Đọc trước: tình trạng văn bản (cập nhật 30/12/2026)
 
 Trong khoảng một năm, quy định về tiêm chủng thay đổi ba lần:
 
@@ -20,11 +20,11 @@ Trong khoảng một năm, quy định về tiêm chủng thay đổi ba lần:
 
 Luật Phòng bệnh 2025 (hiệu lực 01/07/2026) giao Bộ trưởng Bộ Y tế quy định danh mục bệnh phải tiêm chủng bắt buộc.
 
-**Điều chưa xác nhận:** Thông tư 13/2026 không in lịch tiêm theo tuổi mà giao cho hướng dẫn chuyên môn của Cục Phòng bệnh. Chúng tôi **chưa đọc được** hướng dẫn đó. Vì vậy bảng dưới đây là lịch theo Thông tư 52/2025, mốc tham chiếu gần nhất; lịch thực tế có thể đã được điều chỉnh. Hãy luôn theo lịch hẹn của trạm y tế xã, phường.
+**Điều chưa xác nhận:** Thông tư 13/2026 không in lịch tiêm theo tuổi mà giao cho hướng dẫn chuyên môn của Cục Phòng bệnh. Cục đã ban hành Quyết định 95/QĐ-PB ngày 30/06/2026 về tổ chức tiêm chủng và an toàn tiêm chủng, nhưng văn bản này không có lịch theo tuổi. Hướng dẫn về lịch tiêm chúng tôi **chưa đọc được bản gốc**. Vì vậy bảng dưới đây là lịch theo Thông tư 52/2025, mốc tham chiếu gần nhất; lịch thực tế có thể đã được điều chỉnh. Hãy luôn theo lịch hẹn của trạm y tế xã, phường.
 
 ## Danh mục bệnh trong tiêm chủng mở rộng (từ 01/07/2026)
 
-Theo Điều 3 Thông tư 13/2026/TT-BYT: viêm gan B, lao, bạch hầu, ho gà, uốn ván, bại liệt, bệnh do Hib (Haemophilus influenzae týp b), sởi, rubella, viêm não Nhật Bản, tiêu chảy do virus Rota, bệnh do phế cầu, bệnh do virus HPV, và bệnh khác theo quyết định của Bộ trưởng.
+Theo Điều 3 Thông tư 13/2026/TT-BYT: viêm gan B, lao, bạch hầu, ho gà, uốn ván, bại liệt, bệnh do Hib (Haemophilus influenzae típ b), sởi, rubella, viêm não Nhật Bản, tiêu chảy do virus Rota, bệnh do phế cầu, bệnh do virus HPV, và bệnh khác theo quyết định của Bộ trưởng.
 
 Cúm **không** thuộc tiêm chủng mở rộng; cúm chỉ nằm trong danh mục tiêm chống dịch (Điều 4).
 
@@ -51,14 +51,16 @@ Tiêm uốn ván theo tiền sử: số mũi tùy số mũi đã tiêm trước 
 
 ## Phế cầu: triển khai dần theo tỉnh
 
-Theo kế hoạch tiêm chủng mở rộng 2026–2028 (Quyết định 2780/QĐ-BYT, theo Báo Lào Cai):
+Theo Kế hoạch 2398/KH-VSDTTƯ ngày 12/11/2026 của Viện Vệ sinh dịch tễ Trung ương, vắc xin phế cầu (PCV13) được tiêm miễn phí từ tháng 11/2026:
 
-- 2025: thí điểm ở 5 tỉnh (tên trước sáp nhập): Bắc Kạn, Lạng Sơn, Quảng Nam, Đắk Nông, Sóc Trăng.
-- Nửa đầu 2026: 10 tỉnh, thêm Lào Cai, Tuyên Quang, Cao Bằng, Sơn La, Quảng Ngãi.
-- 2027: 13 tỉnh, thêm Điện Biên, Phú Thọ, Nghệ An.
-- 2028: 16 tỉnh, thêm Đắk Lắk, Gia Lai, Lai Châu.
+- **Ở đâu:** toàn tỉnh Thái Nguyên, Lạng Sơn, Tuyên Quang, Lào Cai, Cao Bằng, Sơn La, Quảng Ngãi, Lâm Đồng; một phần Đà Nẵng và Cần Thơ.
+- **Cho ai:** trẻ sinh từ 01/01/2026, đủ 2 tháng tuổi.
+- **Lịch:** mũi 1 khi đủ 2 tháng, mũi 2 cách mũi 1 ít nhất 2 tháng. Trẻ bắt đầu muộn, từ 3 đến dưới 24 tháng: 2 mũi cách nhau ít nhất 2 tháng.
+- Mũi nhắc lúc 12 tháng chỉ làm khi lộ trình được phê duyệt.
 
-Mục tiêu đến năm 2030: "bảo đảm tỷ lệ tiêm chủng mở rộng đạt 95% với 14 loại vaccine" (theo kế hoạch của Bộ Y tế, Báo Lào Cai đưa tin). Nếu tỉnh bạn chưa có phế cầu miễn phí, hỏi bác sĩ về tiêm dịch vụ.
+Các năm sau, theo kế hoạch 2026–2028 (Quyết định 2780/QĐ-BYT, theo Báo Lào Cai): năm 2027 là 13 tỉnh, thêm Điện Biên, Phú Thọ, Nghệ An; năm 2028 là 16 tỉnh, thêm Đắk Lắk, Gia Lai, Lai Châu.
+
+Mục tiêu đến năm 2030 là đạt tỷ lệ tiêm chủng mở rộng 95% với 14 loại vắc xin (Báo Lào Cai đưa tin). Nếu tỉnh bạn chưa có phế cầu miễn phí, hỏi bác sĩ về tiêm dịch vụ.
 
 ## HPV: mới vào danh mục bắt buộc
 

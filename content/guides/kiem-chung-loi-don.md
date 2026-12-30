@@ -33,7 +33,7 @@ refs = ["bn-vtc-chanh-muoi", "bn-vietnamnet-chanh-muoi", "bn-nccih-detox", "bn-n
 
 ## "Bị cúm, cảm thì uống kháng sinh cho mau khỏi"
 
-**Sai.** Cúm và cảm lạnh do vi rút, còn kháng sinh chỉ diệt vi khuẩn. Bộ Y tế không khuyến cáo kháng sinh cho người bị cúm nhẹ, và chỉ dùng kháng sinh khi bác sĩ kê đơn. Xem [cúm mùa](/huong-dan/cum-mua).
+**Sai.** Cúm và cảm lạnh do virus, còn kháng sinh chỉ diệt vi khuẩn. Bộ Y tế không khuyến cáo kháng sinh cho người bị cúm nhẹ, và chỉ dùng kháng sinh khi bác sĩ kê đơn. Xem [cúm mùa](/huong-dan/cum-mua).
 
 ## "Thuốc nam gia truyền chữa khỏi hẳn tiểu đường"
 

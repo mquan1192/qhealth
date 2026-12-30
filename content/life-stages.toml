@@ -26,10 +26,10 @@ refs = ["yt-tt12-2026-sang-loc-bam-sinh"]
 
 [[stage.actions]]
 kind = "screening"
-title = "Xét nghiệm viêm gan B khi mang thai"
-detail = "Phụ nữ có thai thuộc nhóm được xét nghiệm viêm gan B theo hướng dẫn năm 2026 của Bộ Y tế; WHO cũng khuyến nghị xét nghiệm cho mọi phụ nữ có thai. Biết sớm giúp bác sĩ phòng lây cho bé ngay khi sinh."
-when = "Mỗi lần mang thai"
-refs = ["yt-tt34-2026-viem-gan", "yt-who-viem-gan-b"]
+title = "Xét nghiệm viêm gan B, HIV và giang mai khi mang thai"
+detail = "Thông tư 34/2026/TT-BYT: phụ nữ mang thai được tư vấn, xét nghiệm HIV, viêm gan B và giang mai trong lần khám thai đầu tiên. WHO cũng khuyến nghị xét nghiệm viêm gan B cho mọi phụ nữ có thai. Biết sớm giúp bác sĩ phòng lây cho bé."
+when = "Lần khám thai đầu tiên của mỗi lần mang thai"
+refs = ["yt-tt34-2026", "yt-who-viem-gan-b"]
 
 [[stage.actions]]
 kind = "vaccine"
@@ -54,8 +54,8 @@ refs = ["yt-rni-2016", "yt-rni-2016-ban-2", "yt-10-loi-khuyen-dbnd"]
 
 [[stage.actions]]
 kind = "nutrition"
-title = "Bổ sung sắt và axit folic theo hướng dẫn"
-detail = "Lời khuyên số 5 của Bộ Y tế (2024): phụ nữ có thai và cho con bú ăn uống hợp lý, bổ sung sắt và axit folic hoặc đa vi chất theo hướng dẫn của nhân viên y tế. Đừng tự mua liều cao."
+title = "Bổ sung sắt và acid folic theo hướng dẫn"
+detail = "Lời khuyên số 5 của Bộ Y tế (2024): phụ nữ có thai và cho con bú ăn uống hợp lý, bổ sung sắt và acid folic hoặc đa vi chất theo hướng dẫn của nhân viên y tế. Đừng tự mua liều cao."
 when = "Hằng ngày, theo chỉ dẫn"
 refs = ["yt-10-loi-khuyen-vdd", "yt-10-loi-khuyen-nnmt"]
 
@@ -98,9 +98,9 @@ refs = ["yt-tt52-2025-tiem-chung"]
 [[stage.actions]]
 kind = "vaccine"
 title = "Uống vắc xin Rota và tiêm phế cầu nếu địa phương đã triển khai"
-detail = "Vắc xin Rota (phòng tiêu chảy) uống liều 1 lúc 2 tháng, liều 2 cách ít nhất 1 tháng và phải xong trước 6 tháng tuổi. Phế cầu tiêm mũi 1 lúc 2 tháng, mũi 2 cách ít nhất 2 tháng; vắc xin phế cầu đang được mở rộng dần theo tỉnh (10 tỉnh trong nửa đầu năm 2026), hãy hỏi trạm y tế."
+detail = "Vắc xin Rota (phòng tiêu chảy) uống liều 1 lúc 2 tháng, liều 2 cách ít nhất 1 tháng và phải xong trước 6 tháng tuổi. Phế cầu tiêm mũi 1 lúc 2 tháng, mũi 2 cách ít nhất 2 tháng; vắc xin phế cầu được mở rộng dần theo tỉnh: từ tháng 11/2026 có ở 8 tỉnh cùng một phần Đà Nẵng và Cần Thơ, cho trẻ sinh từ 01/01/2026. Hãy hỏi trạm y tế."
 when = "Từ 2 tháng tuổi"
-refs = ["yt-tt52-2025-tiem-chung", "yt-ke-hoach-tcmr-2026-2028"]
+refs = ["yt-kh2398-phe-cau", "yt-tt52-2025-tiem-chung", "yt-ke-hoach-tcmr-2026-2028"]
 
 [[stage.actions]]
 kind = "vaccine"
@@ -399,7 +399,7 @@ refs = ["yt-uspstf-ab", "yt-ha-noi-sang-loc-2026"]
 kind = "screening"
 title = "Tầm soát ung thư cổ tử cung từ 21 tuổi (đã có quan hệ tình dục)"
 sex = "nu"
-detail = "Phác đồ dựa trên tài liệu của Bộ Y tế: phết tế bào từ 21 tuổi; xét nghiệm HPV từ 25 tuổi, âm tính thì làm lại sau 3 năm; nơi không có xét nghiệm có thể quan sát cổ tử cung với axit axetic (VIA), âm tính làm lại sau 2 năm. WHO khuyến nghị bắt đầu xét nghiệm HPV từ 30 tuổi."
+detail = "Phác đồ dựa trên tài liệu của Bộ Y tế: phết tế bào từ 21 tuổi; xét nghiệm HPV từ 25 tuổi, âm tính thì làm lại sau 3 năm; nơi không có xét nghiệm có thể quan sát cổ tử cung với acid axetic (VIA), âm tính làm lại sau 2 năm. WHO khuyến nghị bắt đầu xét nghiệm HPV từ 30 tuổi."
 when = "2–3 năm một lần tùy phương pháp"
 refs = ["yt-tu-du-co-tu-cung", "yt-who-hpv"]
 

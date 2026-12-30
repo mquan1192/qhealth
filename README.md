@@ -8,9 +8,9 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/mquan1192/qhealth/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/mquan1192/qhealth/actions/workflows/ci.yml)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt rồi mở trang Paracetamol" />
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, rồi mở một món và nấu từng bước" />
 
-<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước của bản 0.1.0; nút chọn ngôn ngữ trong ảnh nay đã ẩn.</sub>
+<sub>Trang chạy thật trên khung điện thoại, ghép từ ảnh chụp từng bước ngày 30/12/2026.</sub>
 
 </div>
 
@@ -25,16 +25,17 @@
 |---|---|
 | 🔎 **Hỏi như nói chuyện** | Gõ "rau nào nhiều sắt", "cao huyết áp" hay "40 tuổi cần khám gì", có dấu hoặc không dấu. |
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
-| 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất. |
+| 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất, lọc nhanh theo tên; cách đọc nhãn dinh dưỡng. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
-| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Có 667 món, lọc theo nhóm, loại bánh, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
+| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, chế độ **Nấu từng bước** chữ to, tải cả công thức về trong một ảnh. Có 667 món, lọc theo nhóm, loại bánh, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
-| 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
+| 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115, 113 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này chỉ mở cho người được bật quyền, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, phải đăng nhập, được bật quyền rồi nhập mã PIN 6 số, tự ẩn và khóa lại. |
 | ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.13. |
 | 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
+| 🔠 **Chữ to** | Một nút ở đầu trang, nhớ cho lần sau. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
 
 ## 🧠 Kỹ thuật nổi bật
@@ -45,10 +46,10 @@
 | 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
 | 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
 | 🌏 **Bật, ẩn một thứ tiếng ở một chỗ** | Bản dịch gắn với đúng câu tiếng Việt gốc; thứ tiếng đang bật mà thiếu bản dịch là báo lỗi | Anh và Nhật đang ẩn (`Lang::SHOWN`): địa chỉ `/en`, `/ja` dẫn về trang tiếng Việt | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
-| ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, ảnh món ăn trong thư mục `recipes/` kế bên, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 18,8 KB (HTML, CSS, JS đã nén gzip); máy chủ trả trong 0,16 ms (p95) | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
+| ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, ảnh món ăn trong thư mục `recipes/` kế bên, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 37 KB (HTML, CSS, JS đã nén gzip, chưa kể ảnh món); máy chủ trả trong 0,5 ms (p95) ² | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
 | 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
 
-<sub>Đo ngày 22/12/2026, bản build release 0.1.0, trên máy ảo 4 nhân, gọi ngay trong máy nên chưa tính đường mạng. ¹ Câu hỏi và đáp án do Claude soạn, chưa phải câu hỏi thật của người dùng.</sub>
+<sub>Đo ngày 22/12/2026, bản build release 0.1.0, trên máy ảo 4 nhân, gọi ngay trong máy nên chưa tính đường mạng. ¹ Câu hỏi và đáp án do Claude soạn, chưa phải câu hỏi thật của người dùng. ² Đo lại ngày 30/12/2026 với mã trên nhánh chính sau bản 0.1.13, 1.000 lần gọi trang chủ liên tiếp.</sub>
 
 ```mermaid
 flowchart LR
@@ -59,14 +60,14 @@ flowchart LR
 
 ## 🚦 Trạng thái
 
-| Mục | Hiện tại (ngày 28/12/2026) |
+| Mục | Hiện tại (ngày 30/12/2026) |
 |---|---|
-| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.11](https://github.com/mquan1192/qhealth/releases/tag/v0.1.11) (cài 26/12/2026). Phiên bản đang chạy ghi ở chân trang |
-| Đã có | 38 chất dinh dưỡng, 233 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 9 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 467 nguồn |
+| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.12](https://github.com/mquan1192/qhealth/releases/tag/v0.1.12) (cài 29/12/2026). Phiên bản đang chạy ghi ở chân trang |
+| Đã có | 38 chất dinh dưỡng, 233 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 475 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |
 
-Chi tiết và việc còn mở: [`docs/STATUS.md`](docs/STATUS.md).
+Việc còn mở: [`docs/STATUS.md`](docs/STATUS.md). Việc đã làm: [`docs/HISTORY.md`](docs/HISTORY.md).
 
 ## 📸 Ảnh
 
@@ -127,16 +128,20 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 | Kiến trúc | [`docs/brief/03-ARCHITECTURE.md`](docs/brief/03-ARCHITECTURE.md) |
 | Bảo mật khu đơn thuốc | [`docs/brief/04-VAULT.md`](docs/brief/04-VAULT.md) |
 | Đăng nhập và món yêu thích | [`docs/brief/06-ACCOUNT.md`](docs/brief/06-ACCOUNT.md) |
+| Cách viết thống nhất các từ | [`docs/brief/07-WORDS.md`](docs/brief/07-WORDS.md) |
+| Vì sao làm như vậy | [`docs/DECISIONS.md`](docs/DECISIONS.md) |
 | Quy tắc cho Claude | [`CLAUDE.md`](CLAUDE.md) |
 
 ## ⚠️ Giới hạn
 
 - Bản tiếng Anh và tiếng Nhật đang ẩn, do Claude dịch, chưa có người có chuyên môn y khoa đọc lại và có thể cũ hơn bản tiếng Việt.
-- Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
+- Bảng nhu cầu dinh dưỡng theo tuổi là bản 2016, chưa đối chiếu với sách in; bản 2026 mới có các con số Viện Dinh dưỡng đã nêu trên trang của Viện;
+  số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
 - Đăng nhập mới thử với nơi đăng nhập giả, chưa thử với tài khoản thật.
 - Khóa mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa cấu hình đăng nhập trên máy chủ thì mục thuốc và đơn thuốc đóng.
 - Người được bật quyền xem đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
+- Lịch tiêm chủng theo tuổi lấy từ Thông tư 52/2025; chưa đọc được hướng dẫn lịch tiêm mới của Cục Phòng bệnh.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
 - Calo của công thức nấu ăn là ước tính; vài lượng kênh không ghi do QHealth tự ước lượng, có dấu ≈.
 

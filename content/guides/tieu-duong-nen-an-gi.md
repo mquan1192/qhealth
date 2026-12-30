@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["yt-qd5481-dai-thao-duong", "bn-niddk-ha-duong-huyet", "bn-who-dai-thao-duong"]
 +++
 
-> **Run tay, đói cồn cào, tim đập nhanh, lú lẫn** ở người đang dùng thuốc tiểu đường có thể là hạ đường huyết. Xem cách xử trí ở dưới. Nếu người bệnh bất tỉnh, co giật hoặc không tự nuốt được, gọi **115** ngay và không đổ nước hay thức ăn vào miệng.
+> **Run tay, đói cồn cào, tim đập nhanh, lú lẫn** ở người đang dùng thuốc tiểu đường có thể là hạ đường huyết. Xem cách xử trí ở dưới. Nếu người bệnh bất tỉnh, co giật hoặc không tự nuốt được, gọi **115 hoặc 113** ngay và không đổ nước hay thức ăn vào miệng.
 
 ## Nên ăn
 
@@ -54,7 +54,7 @@ Bộ Y tế khuyên đi bộ tổng cộng 150 phút mỗi tuần (khoảng 30 p
 Đường huyết dưới 3,9 mmol/L (70 mg/dL) là thấp. Nếu người bệnh còn tỉnh táo và tự nuốt được:
 
 1. Ăn hoặc uống ngay 15–20 g đường glucose hoặc đồ ngọt hấp thu nhanh, ví dụ 1 thìa canh (15 ml) đường hoặc mật ong, hay nửa lon nước ngọt thường (không phải loại ăn kiêng).
-2. Đo lại sau 15 phút; còn thấp thì lặp lại. Vẫn thấp sau khi lặp lại hoặc lú lẫn hơn thì gọi 115.
+2. Đo lại sau 15 phút; còn thấp thì lặp lại. Vẫn thấp sau khi lặp lại hoặc lú lẫn hơn thì gọi 115 hoặc 113.
 3. Khi đã ổn, ăn một bữa nhẹ để không bị hạ lại.
 4. Báo bác sĩ, vì có thể cần chỉnh thuốc.
 

@@ -8,6 +8,16 @@ use crate::words;
 /// The page that holds every topic.
 pub const PAGE: &str = "/huong-dan/khan-cap";
 
+/// The numbers to call, the medical one first. Both work while 113, 114 and 115
+/// are joined into 113; the sources are on the emergency page. The one place to
+/// change when 115 closes, with `content/guides/khan-cap.md`.
+pub const NUMBERS: [&str; 2] = ["115", "113"];
+
+/// The numbers inside a sentence: "115 hoặc 113".
+pub fn numbers() -> String {
+    NUMBERS.join(" hoặc ")
+}
+
 /// A part of the emergency page.
 #[derive(Debug, PartialEq, Eq)]
 pub struct Topic {
@@ -127,7 +137,7 @@ static ANY: Topic = Topic {
     anchor: "",
     name: "Khẩn cấp và sơ cứu",
     says: [
-        "cấp cứu, sơ cứu, khẩn cấp, xe cứu thương, gọi 115, số 115, khó thở, rắn cắn, say nắng, sốc nhiệt",
+        "cấp cứu, sơ cứu, khẩn cấp, xe cứu thương, gọi 115, số 115, gọi 113, số 113, khó thở, rắn cắn, say nắng, sốc nhiệt",
         "emergency, first aid, ambulance, call 115, trouble breathing, difficulty breathing, shortness of breath, cant breathe, snake bite, heat stroke, heatstroke",
         "救急, 応急, 緊急, 115に電話, 呼吸困難, 息が苦しい, 息苦しい, 蛇にかまれ, 熱中症",
     ],
@@ -159,6 +169,9 @@ pub fn find(query: &str, lang: Lang) -> Option<&'static Topic> {
         Lang::En => (1, words::english),
         Lang::Ja => (2, words::japanese),
     };
+    if NUMBERS.contains(&query.trim()) {
+        return Some(&ANY);
+    }
     let q = cut(query);
     let accented = q.iter().any(Syllable::accented);
     // How many words of the question the best phrase of a list covers.
@@ -231,6 +244,10 @@ mod tests {
             ("sơ cứu đuối nước", "duoi-nuoc"),
             ("số điện thoại cấp cứu", ""),
             ("khó thở", ""),
+            ("115", ""),
+            (" 113 ", ""),
+            ("gọi 113", ""),
+            ("so 113", ""),
             ("dấu hiệu nhồi máu", "dau-nguc"),
             ("bé bị nghẹn", "hoc"),
             ("trẻ bị sặc", "hoc"),
@@ -290,6 +307,8 @@ mod tests {
             "bi bong gan",
             "phỏng vấn",
             "thuốc tránh thai khẩn cấp",
+            "huyết áp 115/75",
+            "113 kcal",
             "tai biến sản khoa",
             "",
         ] {

@@ -1,6 +1,6 @@
 # qhealth: rules for every agent
 
-QHealth is the family health knowledge site of QHome (host `https://health.qhome.cloud/`): one Rust binary that serves nutrition, foods, life-stage prevention, medicines, supplements, doctor videos and a PIN-locked prescription vault. Read [docs/brief/00-PROMPT.md](docs/brief/00-PROMPT.md), the brief (01 → 05) and `docs/STATUS.md` first.
+QHealth is the family health knowledge site of QHome (host `https://health.qhome.cloud/`): one Rust binary that serves nutrition, foods, life-stage prevention, medicines, supplements, doctor videos and a PIN-locked prescription vault. Read [docs/brief/00-PROMPT.md](docs/brief/00-PROMPT.md), the brief (01 → 07) and `docs/STATUS.md` first. To look something up: `q kb search "<words>" --top 5` (docs and guides; build the index once with `q kb build`).
 
 ## Non-negotiable
 
@@ -13,7 +13,7 @@ QHealth is the family health knowledge site of QHome (host `https://health.qhome
 
 ## Roles and models
 
-Same model as qdash ([10-TEAM there](https://github.com/mquan1192/qdash/blob/main/docs/brief/10-TEAM.md)): default Opus 5.5 high for code and content; Fable 5.2 for research, architecture, security and gate reviews (fresh context); Sonnet 5.5 / Haiku 5.5 for routine, fully specified work. Record every model choice in `docs/STATUS.md`. Use the Q Kit plugins in `.claude/settings.json` (`q-research`, `q-code:rust`, `q-design:web`, `q-review:code`, `q-write:edit`).
+Same model as qdash ([10-TEAM there](https://github.com/mquan1192/qdash/blob/main/docs/brief/10-TEAM.md)): default Opus 5.5 high for code and content; Fable 5.2 for research, architecture, security and gate reviews (fresh context); Sonnet 5.5 / Haiku 5.5 for routine, fully specified work. Record every task and model choice in `docs/HISTORY.md`, decisions in `docs/DECISIONS.md`; `docs/STATUS.md` holds only the present. Use the Q Kit plugins in `.claude/settings.json` (`q-research`, `q-code:rust`, `q-design:web`, `q-review:code`, `q-write:edit`).
 
 ## Working rules
 

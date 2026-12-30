@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["bn-qd1019-soi", "bn-who-soi", "bn-vnexpress-tam-soi", "yt-tt52-2025-tiem-chung", "th-mp-aspirin"]
 +++
 
-> **Đưa đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**
+> **Đưa đến bệnh viện ngay, hoặc gọi 115 (hay 113), nếu có một trong các dấu hiệu:**
 >
 > - **Thở nhanh**, khó thở, tím tái
 > - Không ăn uống được hoặc bỏ bú; **nôn tất cả mọi thứ**
