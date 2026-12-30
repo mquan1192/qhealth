@@ -36,6 +36,7 @@ Các nguồn chưa thống nhất về **nấm và măng tây**: bảng của B�
 - Hạn chế [nước dùng](/thuc-pham/nuoc-dung-bo) phở, bún, lẩu; ăn cái, để lại nước.
 - Bỏ lòng, gan, tiết canh; hải sản có vỏ ăn tối đa 1–2 lần mỗi tuần.
 - Lấy đạm từ [trứng](/thuc-pham/trung-ga), sữa ít béo và lượng thịt vừa phải.
+- Khi tự nấu, xem [món qua bộ lọc của QHealth](/nau-an?benh=gut) ở mục Công thức nấu ăn và [cách lọc](/huong-dan/loc-mon-theo-benh).
 - Giảm cân từ từ nếu thừa cân.
 
 ## Khi nào đi khám

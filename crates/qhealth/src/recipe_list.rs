@@ -7,12 +7,13 @@ use axum::extract::Query;
 use axum::http::StatusCode;
 use axum::response::Response;
 use qhealth_content::cook::{self, CAKE_KINDS, Main, Traits, Wish};
+use qhealth_content::fit::{Condition, Level, Topic};
 use qhealth_content::*;
 use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::pages::{Chrome, PAGE_CACHE, chrome};
-use crate::recipes::{Facts, SMALL_PHOTO, duration};
+use crate::recipes::{Facts, SMALL_PHOTO, duration, level_text, over_text};
 
 const PER_PAGE: usize = 24;
 /// Grams of protein in one portion for the filter. Label texts carry the
@@ -40,6 +41,12 @@ pub struct ListQuery {
     muoi: String,
     #[serde(default)]
     chay: String,
+    #[serde(default)]
+    duong: String,
+    #[serde(default)]
+    beo: String,
+    #[serde(default)]
+    benh: String,
     #[serde(default)]
     trang: String,
 }
@@ -90,7 +97,10 @@ enum Choice {
     Energy(Energy),
     Protein,
     Salt,
+    Sugar,
+    SatFat,
     Meatless,
+    For(Condition),
 }
 
 impl Choice {
@@ -99,7 +109,14 @@ impl Choice {
         all.extend((0..CAKE_KINDS.len()).map(Self::Kind));
         all.extend(Main::ALL.map(Self::Main));
         all.extend(Energy::ALL.map(Self::Energy));
-        all.extend([Self::Protein, Self::Salt, Self::Meatless]);
+        all.extend([
+            Self::Protein,
+            Self::Salt,
+            Self::Sugar,
+            Self::SatFat,
+            Self::Meatless,
+        ]);
+        all.extend(Condition::ALL.map(Self::For));
         all
     }
 
@@ -111,12 +128,20 @@ impl Choice {
             Self::Energy(e) => e.label(),
             Self::Protein => "Đạm từ 20 g",
             Self::Salt => "Muối dưới 1,5 g",
+            Self::Sugar => "Đường thêm vào dưới 10% calo",
+            Self::SatFat => "Béo bão hòa dưới 10% calo",
             Self::Meatless => "Món chay",
+            Self::For(c) => c.label(),
         }
     }
 
     /// Choices of one filter add up ("bò" or "gà"); filters narrow down.
+    /// Every condition is a filter of its own: somebody with two needs dishes
+    /// for both.
     fn same_filter(self, other: Self) -> bool {
+        if let (Self::For(a), Self::For(b)) = (self, other) {
+            return a == b;
+        }
         std::mem::discriminant(&self) == std::mem::discriminant(&other)
     }
 
@@ -131,7 +156,10 @@ impl Choice {
             Self::Protein => t.facts.protein.round() >= PROTEIN,
             // By the printed figure too.
             Self::Salt => (t.facts.salt * 10.0).round() / 10.0 < SALT,
+            Self::Sugar => t.within(Topic::FreeSugar),
+            Self::SatFat => t.within(Topic::SatFat),
             Self::Meatless => t.meatless,
+            Self::For(c) => t.fit(c).is_some_and(fit::Fit::listed),
         }
     }
 }
@@ -162,6 +190,9 @@ impl Pick {
                 }
                 Choice::Protein => q.dam == "20" || wishes.contains(&Wish::HighProtein),
                 Choice::Salt => q.muoi == "1.5" || wishes.contains(&Wish::LowSalt),
+                Choice::Sugar => q.duong == "10",
+                Choice::SatFat => q.beo == "10",
+                Choice::For(c) => listed(&q.benh, c.key()) || wishes.contains(&Wish::For(*c)),
                 Choice::Meatless => q.chay == "1" || wishes.contains(&Wish::Meatless),
             })
             .collect();
@@ -228,6 +259,15 @@ impl Pick {
             ),
             ("dam", list(|c| (*c == Choice::Protein).then_some("20"))),
             ("muoi", list(|c| (*c == Choice::Salt).then_some("1.5"))),
+            ("duong", list(|c| (*c == Choice::Sugar).then_some("10"))),
+            ("beo", list(|c| (*c == Choice::SatFat).then_some("10"))),
+            (
+                "benh",
+                list(|c| match c {
+                    Choice::For(c) => Some(c.key()),
+                    _ => None,
+                }),
+            ),
             ("chay", list(|c| (*c == Choice::Meatless).then_some("1"))),
         ]
         .into_iter()
@@ -301,6 +341,9 @@ pub struct RecipeCard<'a> {
     /// From the first step to the plate, waiting included.
     pub time: String,
     pub facts: Facts,
+    /// For each picked condition: its name, where the dish stands, and
+    /// whether it is within every limit.
+    pub fits: Vec<(&'static str, String, bool)>,
 }
 
 pub fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
@@ -310,6 +353,7 @@ pub fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
         photo: s.assets.url(&r.photo_file(SMALL_PHOTO)),
         time: lib.f("≈{0}", &[&duration(lib, r.work + r.wait)]),
         facts: Facts::of(lib, r),
+        fits: Vec::new(),
     }
 }
 
@@ -338,6 +382,11 @@ struct RecipesPage<'a> {
     /// The picked filters, kept when a new text is searched.
     hidden: Vec<(&'static str, String)>,
     rows: Vec<ChipRow>,
+    /// The picked conditions: name and guide.
+    conditions: Vec<(&'static str, &'static str)>,
+    /// Dishes within every limit of every picked condition.
+    within: usize,
+    fit_guide: &'static str,
     any: bool,
     clear: String,
     total: usize,
@@ -398,19 +447,50 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
         row("Nhóm món", |c| matches!(c, Choice::Group(_))),
         row("Nguyên liệu chính", |c| matches!(c, Choice::Main(_))),
         row("Mỗi phần ăn", |c| {
-            !matches!(c, Choice::Group(_) | Choice::Kind(_) | Choice::Main(_))
+            !matches!(
+                c,
+                Choice::Group(_) | Choice::Kind(_) | Choice::Main(_) | Choice::For(_)
+            )
         }),
+        row("Khi có bệnh", |c| matches!(c, Choice::For(_))),
     ];
     // The kinds only show once their group is picked.
     if pick.on.contains(&Choice::Group(RecipeGroup::Cake)) {
         rows.insert(1, row("Loại bánh, chè", |c| matches!(c, Choice::Kind(_))));
     }
 
-    let shown: Vec<usize> = found
+    let conditions: Vec<Condition> = pick
+        .on
+        .iter()
+        .filter_map(|c| match c {
+            Choice::For(c) => Some(*c),
+            _ => None,
+        })
+        .collect();
+    let mut shown: Vec<usize> = found
         .iter()
         .copied()
         .filter(|&i| pick.passes(&lib.recipes[i], lib.traits(i), None))
         .collect();
+    // For a condition: the worst of the picked ones decides, best dish first.
+    let stands = |i: usize| {
+        conditions
+            .iter()
+            .filter_map(|&c| lib.traits(i).fit(c))
+            .fold((Level::Within, 1.0f64), |(level, by), f| {
+                (level.max(f.level), by.max(f.excess()))
+            })
+    };
+    if !conditions.is_empty() {
+        shown.sort_by(|&a, &b| {
+            let (a, b) = (stands(a), stands(b));
+            a.0.cmp(&b.0).then(a.1.total_cmp(&b.1))
+        });
+    }
+    let within = shown
+        .iter()
+        .filter(|&&i| stands(i).0 == Level::Within)
+        .count();
     let mut drops = Vec::new();
     if shown.is_empty() {
         for &c in &pick.on {
@@ -430,7 +510,20 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
         .iter()
         .skip((at - 1) * PER_PAGE)
         .take(PER_PAGE)
-        .map(|&i| card(&s, &lib.recipes[i]))
+        .map(|&i| {
+            let mut card = card(&s, &lib.recipes[i]);
+            let fits = conditions.iter().filter_map(|&c| lib.traits(i).fit(c));
+            card.fits = fits
+                .map(|f| {
+                    let text = match f.over().next() {
+                        Some(over) => over_text(lib, over),
+                        None => level_text(lib, f),
+                    };
+                    (f.condition.label(), text, f.level == Level::Within)
+                })
+                .collect();
+            card
+        })
         .collect();
     let page = chrome(
         &s,
@@ -445,6 +538,9 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
         page,
         hidden,
         rows,
+        conditions: conditions.iter().map(|c| (c.label(), c.guide())).collect(),
+        within,
+        fit_guide: fit::GUIDE,
         any: pick != Pick::default(),
         clear: format!("{base}/nau-an"),
         total: shown.len(),
@@ -472,6 +568,9 @@ mod tests {
             kcal: kcal.into(),
             dam: String::new(),
             muoi: String::new(),
+            duong: String::new(),
+            beo: String::new(),
+            benh: String::new(),
             chay: String::new(),
             trang: String::new(),
         }
@@ -522,6 +621,26 @@ mod tests {
     fn words_turn_filters_on() {
         let p = Pick::of(&query("canh ít muối", "", "", ""));
         assert_eq!((p.q.as_str(), &p.on[..]), ("canh", &[Choice::Salt][..]));
+    }
+
+    #[test]
+    fn two_conditions_need_both() {
+        let lib = Library::load().unwrap();
+        let mut q = query("", "", "", "");
+        let mut n = |benh: &str| {
+            q.benh = benh.into();
+            let p = Pick::of(&q);
+            (0..lib.recipes.len())
+                .filter(|&i| p.passes(&lib.recipes[i], lib.traits(i), None))
+                .count()
+        };
+        let (one, other, both) = (n("huyet-ap"), n("gut"), n("huyet-ap,gut"));
+        assert!(
+            both > 0 && both < one && both < other,
+            "{one} {other} {both}"
+        );
+        q.benh = "gut,nope,tieu-duong".into();
+        assert_eq!(Pick::of(&q).href("", 1), "/nau-an?benh=tieu-duong,gut");
     }
 
     #[test]

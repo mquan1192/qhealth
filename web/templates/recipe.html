@@ -27,7 +27,7 @@
 {% if !r.warning.is_empty() %}<div class="callout warn recipe-warn" role="note"><p><strong>{{ page.t("Lưu ý an toàn") }}.</strong> {{ r.warning }}</p>{% if !r.warning_more.is_empty() %}<p>{{ r.warning_more }}</p>{% endif %}</div>{% endif %}
 
 
-<nav class="recipe-jump" aria-label="{{ page.t("Trong trang này") }}"><a href="#ri-h">{{ page.t("Nguyên liệu") }}</a><a href="#rs-h">{{ page.t("Cách làm") }}</a><a href="#rt-h">{{ page.t("Mẹo") }}</a><a href="#rn-h">{{ page.t("Dinh dưỡng") }}</a></nav>
+<nav class="recipe-jump" aria-label="{{ page.t("Trong trang này") }}"><a href="#ri-h">{{ page.t("Nguyên liệu") }}</a><a href="#rs-h">{{ page.t("Cách làm") }}</a><a href="#rt-h">{{ page.t("Mẹo") }}</a><a href="#rn-h">{{ page.t("Dinh dưỡng") }}</a><a href="#rf-h">{{ page.t("Khi có bệnh") }}</a></nav>
 <div class="recipe-cols">
 <section class="block recipe-need" aria-labelledby="ri-h" data-portions="{{ r.servings }}" data-lang="{{ page.lang.code() }}" data-dish="{{ r.slug }}">
   <div class="block-head">
@@ -92,6 +92,20 @@
       <p class="muted">{{ page.t("Tính như khi ăn hết cả phần nước.") }} <a href="{{ page.lang.base() }}/huong-dan/muoi-duong-chat-beo">{{ page.t("Người lớn nên ăn không quá 5 g muối mỗi ngày") }}</a>.</p>
       <h3>{{ page.t("Muốn nhẹ hơn") }}</h3>
       <ul class="checks">{% for l in lighter %}<li>{{ l.text }}: <strong>{{ l.saves }}</strong></li>{% endfor %}</ul>
+</section>
+
+<section class="block panel recipe-fit" aria-labelledby="rf-h">
+  <h2 id="rf-h">{{ page.t("Khi có bệnh") }}</h2>
+{% if fits.is_empty() %}
+  <p>{{ page.t("Đây là đồ ăn kèm hoặc một phần của món khác nên không so với mức cho người có bệnh.") }}</p>
+{% else %}
+  <p class="muted">{{ page.t("So một phần ăn với mức lọc do QHealth tự chia từ hướng dẫn cho cả ngày. Số ước tính, không phải chỉ định y tế.") }}</p>
+  {% for f in fits %}<details class="fit"><summary><span>{{ page.t(f.name) }}</span><span class="fit-level fit-{{ f.kind }}">{{ f.level }}</span></summary>
+    <ul>{% for c in f.checks %}<li class="fit-{{ c.kind }}"><span class="sr">{{ page.t(c.said) }}: </span>{{ c.text }}</li>{% endfor %}</ul>
+    <p><a href="{{ page.lang.base() }}/huong-dan/{{ f.guide }}">{{ page.f("{0}: nên ăn gì", page.t(f.name)) }}</a></p>
+  </details>{% endfor %}
+{% endif %}
+  <p><a href="{{ page.lang.base() }}/huong-dan/{{ fit_guide }}">{{ page.t("Các mức lọc và nguồn") }}</a></p>
 </section>
 
 <section class="block panel recipe-from" aria-labelledby="rc-h">

@@ -9,6 +9,7 @@ use axum::extract::Path;
 use axum::http::StatusCode;
 use axum::http::header::{CACHE_CONTROL, CONTENT_TYPE};
 use axum::response::{IntoResponse, Response};
+use qhealth_content::fit::{Check, Fit, Level, State, Topic};
 use qhealth_content::*;
 use tokio::sync::Mutex;
 
@@ -186,6 +187,120 @@ pub fn amount_text(lang: Lang, i: &RecipeItem, scale: f64) -> String {
         .join(" · ")
 }
 
+// ---------------------------------------------------------------- illnesses
+
+/// Where a dish stands for a condition, in a few words.
+pub fn level_text(lib: &Library, f: &Fit) -> String {
+    match f.level {
+        Level::Within => lib.t("Trong mức lọc").to_owned(),
+        Level::Unsure => lib.t("Chưa đủ dữ liệu").to_owned(),
+        Level::Near | Level::Over => lib.f("Vượt {0} mức", &[&f.over().count().to_string()]),
+    }
+}
+
+/// "Muối 1,8 g, mức lọc 1 g".
+pub fn over_text(lib: &Library, c: &Check) -> String {
+    let text = match c.topic {
+        Topic::Salt => "Muối {0} g, mức lọc không quá {1} g",
+        Topic::SatFat => "Béo bão hòa {0}% năng lượng, mức lọc dưới {1}%",
+        Topic::FreeSugar => "Đường thêm vào {0}% năng lượng, mức lọc dưới {1}%",
+        Topic::Carb => "Bột đường {0}% năng lượng, mức lọc không quá {1}%",
+        Topic::Cholesterol => "Cholesterol {0} mg, mức lọc không quá {1} mg",
+        Topic::PurineFoods => "Thịt, cá, đậu {0} g, mức lọc không quá {1} g",
+        Topic::Fried => {
+            return lib
+                .t(if c.state == State::Over {
+                    "Món chiên, rán"
+                } else {
+                    "Không phải món chiên, rán"
+                })
+                .to_owned();
+        }
+        Topic::Cake => {
+            return lib
+                .t(if c.state == State::Over {
+                    "Thuộc nhóm bánh, chè: nên hạn chế khi bị tiểu đường"
+                } else {
+                    "Không thuộc nhóm bánh, chè"
+                })
+                .to_owned();
+        }
+        Topic::Avoid if c.state != State::Over => {
+            return lib
+                .t(if c.state == State::Within {
+                    "Không có nội tạng, nước hầm xương thịt, hải sản có vỏ, rượu"
+                } else {
+                    "Nội tạng, nước hầm xương thịt, hải sản có vỏ, rượu"
+                })
+                .to_owned();
+        }
+        Topic::Avoid => {
+            let names = c.names.join(", ");
+            return lib.f("Có món nên tránh hoặc hạn chế khi bị gút: {0}", &[&names]);
+        }
+        Topic::Disputed => {
+            let names = c.names.join(", ");
+            return lib.f("Có {0}: các nguồn chưa thống nhất", &[&names]);
+        }
+    };
+    lib.f(text, &[&lib.lang.num(c.value), &lib.lang.num(c.limit)])
+}
+
+pub struct CheckView {
+    /// `ok`, `over` or `unsure`, for the mark.
+    pub kind: &'static str,
+    /// The mark in words.
+    pub said: &'static str,
+    pub text: String,
+}
+
+pub struct FitView {
+    pub name: &'static str,
+    pub guide: &'static str,
+    pub kind: &'static str,
+    pub level: String,
+    pub checks: Vec<CheckView>,
+}
+
+fn fit_views(lib: &Library, fits: &[Fit]) -> Vec<FitView> {
+    let check = |c: &Check| {
+        let mut text = over_text(lib, c);
+        if c.state == State::Unsure && c.topic != Topic::Disputed {
+            text.push_str(&if c.names.is_empty() {
+                lib.t(". Sát mức, mà lượng nguyên liệu là ước tính")
+                    .to_owned()
+            } else {
+                lib.f(". Chưa tính được: {0}", &[&c.names.join(", ")])
+            });
+        }
+        let (kind, said) = match c.state {
+            State::Within => ("ok", "Đạt"),
+            State::Over => ("over", "Vượt"),
+            State::Unsure => ("unsure", "Chưa rõ"),
+        };
+        CheckView { kind, said, text }
+    };
+    fits.iter()
+        .map(|f| FitView {
+            name: f.condition.label(),
+            guide: f.condition.guide(),
+            kind: match f.level {
+                Level::Within => "ok",
+                Level::Near | Level::Over => "over",
+                Level::Unsure => "unsure",
+            },
+            level: level_text(lib, f),
+            checks: f
+                .checks
+                .iter()
+                // Without mushrooms there is nothing to say of them.
+                .filter(|c| c.topic != Topic::Disputed || c.state != State::Within)
+                .map(check)
+                .collect(),
+        })
+        .collect()
+}
+
 // ---------------------------------------------------------------- one recipe
 
 /// One line of the energy chart.
@@ -241,6 +356,9 @@ struct RecipePage<'a> {
     parts: Vec<PartView<'a>>,
     steps: Vec<StepView<'a>>,
     lighter: Vec<LighterView<'a>>,
+    /// Empty for what is not eaten alone.
+    fits: Vec<FitView>,
+    fit_guide: &'static str,
     refs: Vec<&'a Source>,
 }
 
@@ -293,9 +411,10 @@ fn saves(lib: &Library, r: &Recipe, l: &Lighter) -> String {
 
 pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
     let lib = s.lib();
-    let Some(r) = lib.recipe(&slug) else {
+    let Some(at) = lib.recipes.iter().position(|r| r.slug == slug) else {
         return missing(&s);
     };
+    let r = &lib.recipes[at];
     let facts = Facts::of(lib, r);
     let about = lib.f(
         "Cách làm {0} từng bước có hình, theo kênh YouTube {1}. Mỗi phần khoảng {2} kcal.",
@@ -367,6 +486,8 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
         parts,
         steps,
         lighter,
+        fits: fit_views(lib, lib.traits(at).fits.as_deref().unwrap_or_default()),
+        fit_guide: fit::GUIDE,
         refs: lib.sources_of(&r.refs),
     };
     html(StatusCode::OK, view.render(), PAGE_CACHE)
