@@ -1,40 +1,44 @@
 +++
 slug = "tieu-duong-nen-an-gi"
 title = "Tiểu đường nên ăn gì, hạn chế gì"
-summary = "Người bị tiểu đường típ 2 vẫn ăn được cơm và trái cây, quan trọng là lượng và loại. Trang này tóm tắt hướng dẫn của Bộ Y tế về ăn uống, vận động và cách xử trí khi hạ đường huyết."
+summary = "Người bị tiểu đường típ 2 vẫn ăn được cơm và trái cây, quan trọng là lượng và loại. Trang này tóm tắt hướng dẫn tháng 12/2026 của Bộ Y tế về ăn uống, vận động và cách xử trí khi hạ đường huyết."
 keywords = "hạ đường huyết, đường huyết cao, kiêng gì, HbA1c"
 section = "benh"
 order = 1
-reviewed = "2026-12-22"
-refs = ["yt-qd5481-dai-thao-duong", "bn-niddk-ha-duong-huyet", "bn-who-dai-thao-duong"]
+reviewed = "2026-12-30"
+refs = ["bn-qd4031-dai-thao-duong", "bn-niddk-ha-duong-huyet", "bn-who-dai-thao-duong"]
 +++
 
 > **Run tay, đói cồn cào, tim đập nhanh, lú lẫn** ở người đang dùng thuốc tiểu đường có thể là hạ đường huyết. Xem cách xử trí ở dưới. Nếu người bệnh bất tỉnh, co giật hoặc không tự nuốt được, gọi **115 hoặc 113** ngay và không đổ nước hay thức ăn vào miệng.
 
 ## Nên ăn
 
-- **Ngũ cốc nguyên hạt** thay một phần cơm trắng: [gạo lứt](/thuc-pham/gao-lut), ngô, yến mạch.
+- **Ngũ cốc nguyên hạt** thay một phần cơm trắng: [gạo lứt](/thuc-pham/gao-lut), bánh mì đen.
 - **Rau** trong mọi bữa, để đủ [chất xơ](/dinh-duong/chat-xo).
 - **Trái cây nguyên quả**, ưu tiên loại làm đường huyết tăng chậm: [ổi](/thuc-pham/oi), lê, táo, [cam](/thuc-pham/cam).
 - **Cá, thịt nạc, đậu phụ, đậu đỗ** để có đủ đạm.
 
-## Nên hạn chế
+## Nên hạn chế hoặc tránh
 
 - Nước ngọt, trà sữa, nước ép: nên ăn cả quả thay vì uống nước ép.
 - Trái cây làm đường huyết tăng nhanh: [dưa hấu](/thuc-pham/dua-hau), vải, nhãn, [xoài](/thuc-pham/xoai). Chuối và đu đủ ở mức trung bình.
-- Thịt mỡ, da, nội tạng, đồ rán.
+- Bánh kẹo, mứt sấy khô, mật ong. Đường không bị cấm hẳn nhưng cần hạn chế.
+- Nên tránh: thịt mỡ, da, nội tạng, đồ chiên rán kỹ, dầu cọ, dầu dừa.
+- Bánh mì trắng, khoai lang nướng. Bánh mì đen nằm trong nhóm nên chọn.
+- Trứng: 2–4 quả mỗi tuần.
 - Rượu bia: có thể gây hạ đường huyết.
 
 ## Mục tiêu mỗi ngày
 
-| Mục | Mức trong hướng dẫn của Bộ Y tế (2020) |
+| Mục | Mức trong hướng dẫn của Bộ Y tế (Quyết định 4031/QĐ-BYT, 25/12/2026) |
 |---|---|
-| Bột đường | 50–60% năng lượng, không dưới 130 g |
-| Đạm | 15–20% năng lượng; người có biến chứng thận cần ít hơn, theo bác sĩ |
-| Chất béo | 20–30% năng lượng (có chỗ trong cùng văn bản ghi 20–25%); chất béo bão hòa dưới 10% |
+| Bột đường | không có con số chung; nguồn và chất lượng quan trọng hơn lượng |
+| Đạm | mức chung cho người dân: 15–20% năng lượng, hoặc 0,8–1,5 g cho mỗi kg cân nặng; người có bệnh thận hỏi bác sĩ |
+| Chất béo | không có con số chung; hạn chế chất béo bão hòa |
+| Trái cây | không quá 20% năng lượng |
 | Chất xơ | 20–30 g |
 | Muối | dưới 5 g |
-| Rượu bia | tối đa 1–2 đơn vị, mỗi đơn vị khoảng 300 ml bia hoặc 120 ml vang |
+| Rượu bia | không quá 1–2 đơn vị (văn bản không ghi mỗi ngày hay mỗi tuần), mỗi đơn vị khoảng 300 ml bia, 120 ml vang hoặc 30 ml rượu mạnh |
 
 Nếu thừa cân, hướng dẫn khuyên giảm 5–10% cân nặng trong 3–6 tháng. Bạn có thể xem [chỉ số BMI](/bmi) của mình.
 
@@ -60,6 +64,7 @@ Bộ Y tế khuyên đi bộ tổng cộng 150 phút mỗi tuần (khoảng 30 p
 
 ## Khi nào đi khám
 
+- Chưa có triệu chứng: xét nghiệm từ 35 tuổi, sớm hơn nếu BMI từ 23 kèm yếu tố nguy cơ như người thân ruột thịt bị tiểu đường. Bình thường thì làm lại sau 3 năm, sớm hơn tùy nguy cơ.
 - Khát nhiều, đi tiểu nhiều, mờ mắt, mệt, sụt cân không rõ lý do: đi xét nghiệm đường huyết.
 - Đã có bệnh: khám đúng hẹn, kiểm tra mắt, thận và bàn chân định kỳ.
 - Bị hạ đường huyết: báo bác sĩ sớm.

@@ -6,7 +6,7 @@ keywords = "ăn mấy quả trứng, trẻ sốt bao nhiêu độ, mất ngủ, 
 section = "hoi-dap"
 order = 1
 reviewed = "2026-12-22"
-refs = ["dd-byt-qd776-2017", "bn-vnexpress-trung", "bn-tuoitre-trung", "bn-tamanh-sot-tre", "bn-rch-sot-tre", "yt-aasm-nguoi-lon-2015", "bn-nhlbi-mat-ngu", "bn-nhlbi-mat-ngu-chan-doan", "bn-niddk-tao-bon", "bn-niddk-tao-bon-dau-hieu", "bn-niddk-trao-nguoc", "bn-niddk-trao-nguoc-dau-hieu", "bn-who-an-dam", "yt-10-loi-khuyen-vdd", "yt-who-van-dong-2020"]
+refs = ["dd-byt-qd776-2017", "bn-vnexpress-trung", "bn-tuoitre-trung", "bn-qd4031-dai-thao-duong", "bn-tamanh-sot-tre", "bn-rch-sot-tre", "yt-aasm-nguoi-lon-2015", "bn-nhlbi-mat-ngu", "bn-nhlbi-mat-ngu-chan-doan", "bn-niddk-tao-bon", "bn-niddk-tao-bon-dau-hieu", "bn-niddk-trao-nguoc", "bn-niddk-trao-nguoc-dau-hieu", "bn-who-an-dam", "yt-10-loi-khuyen-vdd", "yt-who-van-dong-2020"]
 +++
 
 ## Mỗi ngày uống bao nhiêu nước
@@ -15,7 +15,7 @@ Người trưởng thành cần **khoảng 2.200–2.700 ml mỗi ngày**, tính
 
 ## Mỗi ngày ăn mấy quả trứng
 
-Theo bác sĩ Viện Dinh dưỡng Quốc gia, **người khỏe mạnh có thể ăn tối đa 1 quả mỗi ngày**, trẻ em cũng vậy. Người bị [gan nhiễm mỡ](/huong-dan/gan-nhiem-mo-nen-an-gi) chỉ nên ăn 2–3 quả mỗi tuần. Người bị tiểu đường, bệnh tim mạch hoặc mỡ máu cao cũng thường được khuyên 2–3 quả mỗi tuần; hãy hỏi bác sĩ của bạn.
+Theo bác sĩ Viện Dinh dưỡng Quốc gia, **người khỏe mạnh có thể ăn tối đa 1 quả mỗi ngày**, trẻ em cũng vậy. Người bị [gan nhiễm mỡ](/huong-dan/gan-nhiem-mo-nen-an-gi) chỉ nên ăn 2–3 quả mỗi tuần. Người bị bệnh tim mạch hoặc mỡ máu cao cũng thường được khuyên 2–3 quả mỗi tuần. Với người bị [tiểu đường](/huong-dan/tieu-duong-nen-an-gi), Bộ Y tế (12/2026) ghi 2–4 quả mỗi tuần. Hãy hỏi bác sĩ của bạn.
 
 ## Trẻ sốt bao nhiêu độ thì uống thuốc hạ sốt
 
