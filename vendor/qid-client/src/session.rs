@@ -78,6 +78,22 @@ pub struct User {
     pub sub: String,
     pub email: String,
     pub name: String,
+    /// `None`: phiên đang được giữ tạm vì nơi đăng nhập không trả lời.
+    groups: Option<Vec<String>>,
+}
+
+impl User {
+    /// Người này có được mở mục `section` không, tức có nhóm `app:<section>`. Mục luôn tắt sẵn, kể cả
+    /// ở trang bật sẵn, và đóng ngay khi không kiểm lại được với nơi đăng nhập.
+    ///
+    /// Trong handler: `user.may("health-thuoc")?`.
+    pub fn may(&self, section: &str) -> Result<(), Refused> {
+        match &self.groups {
+            None => Err(Refused::Unavailable),
+            Some(g) if Access::ClosedByDefault.allows(section, g) => Ok(()),
+            Some(_) => Err(Refused::Denied),
+        }
+    }
 }
 
 /// Vì sao không vào được.
@@ -85,7 +101,7 @@ pub struct User {
 pub enum Refused {
     /// Chưa đăng nhập, hết phiên, hoặc nơi đăng nhập không cấp mã nữa.
     SignedOut,
-    /// Đăng nhập đúng nhưng bị tắt ở trang này.
+    /// Đăng nhập đúng nhưng bị tắt ở trang này, hoặc chưa được bật ở mục này.
     Denied,
     /// Nơi đăng nhập không trả lời.
     Unavailable,
@@ -257,6 +273,12 @@ impl Qid {
         i64::try_from(self.0.config.session_max_age.as_secs()).unwrap_or(i64::MAX)
     }
 
+    /// Các mục của trang mà người này được mở, cho `/api/me`.
+    pub(crate) fn open_sections(&self, user: &User) -> Vec<&str> {
+        let all = self.0.config.sections.iter().map(String::as_str);
+        all.filter(|s| user.may(s).is_ok()).collect()
+    }
+
     pub(crate) fn has_hint(&self) -> bool {
         self.0.config.idp_hint.is_some()
     }
@@ -363,7 +385,8 @@ impl Qid {
                 }
             };
             let c = &self.0.config;
-            if !c.access.allows(&c.site, &claims.additional_claims().groups) {
+            let groups = &claims.additional_claims().groups;
+            if !c.access.allows(&c.site, groups) {
                 return Err(Refused::Denied);
             }
             let part = |n: Option<&str>| n.unwrap_or_default().trim().to_owned();
@@ -383,6 +406,7 @@ impl Qid {
                 sub: claims.subject().as_str().to_owned(),
                 email: claims.email().map_or("", |e| e.as_str()).to_owned(),
                 name: format!("{given} {family}").trim().to_owned(),
+                groups: Some(groups.clone()),
             };
             return Ok((user, token.clone(), claims.expiration().timestamp()));
         }
@@ -418,7 +442,10 @@ impl Qid {
         }
         let grace = i64::try_from(self.0.config.offline_grace.as_secs()).unwrap_or(i64::MAX);
         if self.open_by_default() && now < s.checked_until.saturating_add(grace) {
-            return Ok(s.user.clone());
+            return Ok(User {
+                groups: None,
+                ..s.user.clone()
+            });
         }
         Err(Refused::Unavailable)
     }

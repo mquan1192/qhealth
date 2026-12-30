@@ -2,7 +2,8 @@
 
 This follows the QHome site contract. Site id `health`, host
 `health.qhome.cloud`, public since 2026-12-22, listening on `127.0.0.1:8095`.
-Medicines and prescriptions ask for a password (see "The two passwords"). Nothing here is specific to one machine; the operator
+Medicines and prescriptions open only to people who are switched on (see
+"Sign-in with the QHome account"). Nothing here is specific to one machine; the operator
 keeps the real files.
 
 ## Layout
@@ -13,7 +14,7 @@ keeps the real files.
 | `/opt/health/releases/<tag>/recipes/` | the recipe photos, read by the server; must stay beside the `qhealth` file of the same release (it does not start without them) | root, read-only |
 | `/opt/health/current` | symlink to the running release | root |
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
-| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc`; `QHEALTH_VAULT_PASSWORD=<text>`, the password asked for before the PIN on `/don-thuoc`; the settings of "Sign-in with the QHome account" | root, 0600 |
+| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; the settings of "Sign-in with the QHome account" | root, 0600 |
 | `/var/lib/health/vault.qhv` | the sealed prescription vault | health, 0600 |
 | `/var/lib/health/vault-guard.json` | failure counter, written by the server | health, 0600 |
 | `/var/lib/health/accounts/` | dishes kept by signed-in people, and seven nightly copies | health, 0700 |
@@ -45,40 +46,28 @@ curl -fsS http://127.0.0.1:8095/healthz      # ok
 
 The vault file is read on every unlock, so replacing it needs no restart.
 
-## The two passwords
-
-- `QHEALTH_MEDICINE_PASSWORD`: `/thuoc` and its search results. Four pages stay
-  open without it: paracetamol, ibuprofen, aspirin and oresol.
-- `QHEALTH_VAULT_PASSWORD`: `/don-thuoc`, asked for before the PIN.
-
-A part stays closed until its password is set (the log says which one is
-missing). To set or change one, as root (the text is not shown and does not
-land in the shell history); put the name of the variable in the first line:
-
-```sh
-name=QHEALTH_VAULT_PASSWORD   # or QHEALTH_MEDICINE_PASSWORD
-f=/etc/qhome/health.env
-[ -e "$f" ] || install -m 0600 -o root -g root /dev/null "$f"
-read -rsp 'Password: ' p; echo
-sed -i "/^$name=/d" "$f"
-printf '%s=%s\n' "$name" "$p" >> "$f"; unset p
-systemctl restart qhealth
-```
-
-Use letters and digits. A restart asks every visitor again. Wrong passwords
-are limited to 5 per address and 50 in all within 15 minutes, for each part;
-the address is `CF-Connecting-IP`, believed only from a proxy on this machine.
-Choose two different passwords, neither of them the PIN. The medicine password
-is a light lock for passers-by. The vault password keeps strangers away from
-the PIN form, so that they cannot lock the family out by guessing PINs; the
-prescriptions themselves are protected by the PIN and the pepper.
-
 ## Sign-in with the QHome account
 
-Off until the three settings below are in `/etc/qhome/health.env`; without them
-the site behaves as before. With them, a signed-in person can keep dishes in
-"Món của tôi" and find them on every device. The two passwords and the PIN do
-not change: signing in opens neither medicines nor prescriptions.
+Since 0.1.13 the medicines and the prescriptions open by personal permission; the
+two passwords of older versions are gone. **Without the settings below both parts
+stay closed for everybody**, the owner included, and nobody can keep dishes. All
+other pages work without them.
+
+| Part | Who gets in |
+|---|---|
+| `/thuoc` and its search results | people with the switch `app:health-thuoc`; paracetamol, ibuprofen, aspirin and oresol are open to everybody |
+| `/don-thuoc` | people with the switch `app:health-don`, and then the PIN |
+| "Món của tôi" | everybody who is signed in |
+
+Before installing 0.1.13, in this order:
+
+1. The sign-in service runs a version that has the client `health` and both
+   switches, and its privacy page names the kept dishes.
+2. Both switches are on for the people who need them.
+3. The settings below are in `/etc/qhome/health.env`.
+
+Keep `QHEALTH_MEDICINE_PASSWORD` and `QHEALTH_VAULT_PASSWORD` in that file until no
+roll back to 0.1.12 is planned: this version does not read them, 0.1.12 needs them.
 
 | Variable | What |
 |---|---|
@@ -90,14 +79,17 @@ not change: signing in opens neither medicines nor prescriptions.
 
 - The server needs outgoing HTTPS to `id.qhome.cloud` and the CA certificates of
   the system (`ca-certificates`).
-- If the sign-in service is down, every public page stays open.
+- Turning a switch off takes effect within ten minutes. If the sign-in service is
+  down, both parts close at once and every public page stays open.
+- An open vault belongs to the account that opened it; another account in the same
+  browser is asked for the PIN again.
 - Kept dishes: `accounts/saved/<hash>.json`, one file for each person, holding
   only addresses of dishes and times. No name, no email. A copy is made each
   night after 03:00 (Vietnam) in `accounts/backup/<date>/`, seven are kept. A
   person who erases the list is gone from the copies after seven nights.
 - To restore: stop the service, copy the files of one night back to
   `accounts/saved/` (owner `health`, 0600), start it.
-- To switch it off: remove the `QID_…` lines and restart. The files stay.
+- Without the `QID_…` lines sign-in is off and both parts are closed. The files stay.
 
 ## Upgrade and roll back
 

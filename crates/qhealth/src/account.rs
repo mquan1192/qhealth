@@ -2,11 +2,11 @@
 //! (docs/brief/06-ACCOUNT.md).
 //!
 //! - Sign-in, sessions and `/auth/…`, `/api/me` come from `vendor/qid-client`.
-//!   Without its settings in the environment nothing here exists and the site
-//!   is the same as before.
+//!   Without its settings in the environment nothing here exists.
 //! - Pages stay the same for everybody, so they can be cached: `app.js` asks
-//!   who is there and fills the hearts. Only `/mon-cua-toi` and the endpoints
-//!   here depend on the person, and nobody may cache them.
+//!   who is there and fills the hearts. Only `/mon-cua-toi`, the endpoints
+//!   here and what is behind a door (gate.rs) depend on the person, and nobody
+//!   may cache them.
 //! - Only dishes can be kept. Medicines, conditions and supplements have no
 //!   heart: the account must not hold health data.
 
@@ -23,7 +23,7 @@ use qid_client::{Access, Qid, Refused, User};
 use serde::{Deserialize, Serialize};
 
 use crate::app::{Site, html};
-use crate::gate::{CACHE, noindex};
+use crate::gate::{self, CACHE, noindex};
 use crate::pages::{Chrome, FactsView, chrome, missing};
 use crate::recipe_list::{MAX_QUERY, card, encode};
 use crate::saved::{Item, Store};
@@ -56,7 +56,10 @@ impl Settings {
         if keys.iter().all(|k| get(k).is_none()) {
             return Ok(None);
         }
-        let qid = qid_client::Config::from_lookup(SITE, Access::OpenByDefault, get)?;
+        let mut qid = qid_client::Config::from_lookup(SITE, Access::OpenByDefault, get)?;
+        qid.sections = [&gate::MEDICINES, &gate::VAULT]
+            .map(|d| d.section.to_owned())
+            .to_vec();
         // Another host here would refuse every write as coming from elsewhere.
         let want = format!("{origin}/auth/callback");
         if qid.redirect_url != want {

@@ -84,6 +84,12 @@ impl Qid {
     }
 }
 
+/// Địa chỉ của nút Đăng nhập, xong thì về `next`. Đặt thẳng vào HTML được: chỉ còn chữ, số và `%`.
+pub fn login_url(next: &str) -> String {
+    let next: String = form_urlencoded::byte_serialize(next.as_bytes()).collect();
+    format!("/auth/login?next={next}")
+}
+
 /// Chưa đăng nhập: mở trang thì được đưa đi đăng nhập, gọi API thì nhận 401.
 impl<S> FromRequestParts<S> for User
 where
@@ -107,11 +113,7 @@ where
         }
         Err(if why == Refused::SignedOut {
             let next = parts.uri.path_and_query().map_or("/", |p| p.as_str());
-            let next: String = form_urlencoded::byte_serialize(next.as_bytes()).collect();
-            reply(
-                Redirect::to(&format!("/auth/login?next={next}")),
-                Vec::new(),
-            )
+            reply(Redirect::to(&login_url(next)), Vec::new())
         } else {
             refused_page(&why, Vec::new())
         })
@@ -409,7 +411,10 @@ async fn logout(State(qid): State<Qid>, headers: HeaderMap) -> Response {
 
 async fn me(State(qid): State<Qid>, headers: HeaderMap) -> Response {
     let body = match qid.user(&headers).await {
-        Ok(u) => json!({ "signed_in": true, "email": u.email, "name": u.name }),
+        Ok(u) => json!({
+            "signed_in": true, "email": u.email, "name": u.name,
+            "sections": qid.open_sections(&u),
+        }),
         Err(why) => {
             let try_sso = why == Refused::SignedOut
                 && qid.open_by_default()

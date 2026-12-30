@@ -16,7 +16,7 @@
   <p class="urgent-acts"><a class="call" href="tel:115">{{ page.t("Gọi 115") }}</a> <a href="{{ page.lang.base() }}{{ e.path() }}">{{ page.f("Việc cần làm: {0}", page.t(e.name)) }}</a></p>
 </section>
 {% endif %}
-{% if locked %}<p class="callout"><a href="{{ page.lang.base() }}/thuoc?ve={{ page.lang.base() }}/tim-kiem%3Fq%3D{{ page.q.trim()|urlencode|urlencode }}">{{ page.t("Có kết quả trong mục thuốc. Nhập mật khẩu để xem.") }}</a></p>{% endif %}
+{% if locked %}<p class="callout"><a href="{{ page.lang.base() }}/thuoc?ve={{ page.lang.base() }}/tim-kiem%3Fq%3D{{ page.q.trim()|urlencode|urlencode }}">{{ page.t("Có kết quả trong mục thuốc. Mở mục thuốc để xem.") }}</a></p>{% endif %}
 {% if page.q.trim().is_empty() %}
 <p class="muted">{{ page.t("Gõ câu hỏi như bạn vẫn nói, ví dụ “thiếu sắt ăn gì”. Không cần gõ dấu.") }}</p>
 {% else if hits.is_empty() && (locked || urgent.is_some()) %}

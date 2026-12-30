@@ -30,10 +30,10 @@
 | 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, tải cả công thức về trong một ảnh. Có 667 món, lọc theo nhóm, loại bánh, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115 và cách sơ cứu hiện lên đầu. |
-| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
+| 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này chỉ mở cho người được bật quyền, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
-| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, hỏi mật khẩu rồi mã PIN 6 số, tự ẩn và khóa lại. |
-| ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có trong mã từ bản 0.1.13, tắt cho tới khi máy chủ được đặt cấu hình. |
+| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, phải đăng nhập, được bật quyền rồi nhập mã PIN 6 số, tự ẩn và khóa lại. |
+| ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.13. |
 | 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
 
@@ -94,8 +94,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | Kiểm sống | `/healthz` trả `ok` |
 | Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
 | Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
-| Đặt, đổi mật khẩu mục thuốc, đơn thuốc | `QHEALTH_MEDICINE_PASSWORD`, `QHEALTH_VAULT_PASSWORD` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
-| Bật, tắt đăng nhập và món yêu thích | `QID_…`, `QHEALTH_GUEST_LOGIN` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
+| Cấu hình đăng nhập (mục thuốc, đơn thuốc, món yêu thích) | `QID_…`, `QHEALTH_GUEST_LOGIN` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
 | Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
 
 ## 📁 Cấu trúc
@@ -136,8 +135,8 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
 - Đăng nhập mới thử với nơi đăng nhập giả, chưa thử với tài khoản thật.
-- Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
-- Người đã biết mật khẩu đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
+- Khóa mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa cấu hình đăng nhập trên máy chủ thì mục thuốc và đơn thuốc đóng.
+- Người được bật quyền xem đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
 - Calo của công thức nấu ăn là ước tính; vài lượng kênh không ghi do QHealth tự ước lượng, có dấu ≈.
 

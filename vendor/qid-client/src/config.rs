@@ -9,6 +9,9 @@ pub struct Config {
     /// Mã trang, ví dụ `qlaw`. Quyết định nhóm `block:<mã>` hoặc `app:<mã>`.
     pub site: String,
     pub access: Access,
+    /// Các mục bật riêng từng người trong trang, ví dụ `health-thuoc`. Chỉ dùng cho `/api/me`; quyền
+    /// thật kiểm bằng [`User::may`](crate::User::may).
+    pub sections: Vec<String>,
     /// Đúng từng ký tự như nơi đăng nhập trả về, có dấu `/` ở cuối.
     pub issuer: String,
     pub client_id: String,
@@ -40,6 +43,7 @@ impl Config {
         Ok(Self {
             site: site.to_owned(),
             access,
+            sections: Vec::new(),
             issuer: get("QID_ISSUER").unwrap_or_else(|| DEFAULT_ISSUER.to_owned()),
             client_id: need("QID_CLIENT_ID")?,
             client_secret: need("QID_CLIENT_SECRET")?,

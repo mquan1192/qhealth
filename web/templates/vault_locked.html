@@ -8,7 +8,7 @@
     <p class="muted">{{ page.t("Khu vực riêng của gia đình. Nhập mã PIN 6 chữ số để mở.") }}</p>
     {% if !message.is_empty() %}<p class="callout {% if locked %}warn{% else %}error{% endif %}" role="alert">{{ message }}</p>{% endif %}
     {% if !locked %}
-    <form method="post" action="{{ page.lang.base() }}/don-thuoc/mo-khoa" class="pin-form">
+    <form method="post" action="{{ page.lang.base() }}/don-thuoc/mo-khoa" class="pin-form" data-busy="{{ page.t("Đang mở…") }}">
       <label for="pin">{{ page.t("Mã PIN") }}</label>
       <input id="pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="off" required autofocus>
       <button type="submit">{{ page.t("Mở khoá") }}</button>
