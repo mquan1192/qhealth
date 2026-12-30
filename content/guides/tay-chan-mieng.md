@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["bn-qd292-tay-chan-mieng"]
 +++
 
-> **Đưa trẻ đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**
+> **Đưa trẻ đến bệnh viện ngay, hoặc gọi 115 (hay 113), nếu có một trong các dấu hiệu:**
 >
 > - **Giật mình**, nhất là lúc thiu thiu ngủ
 > - Sốt trên 39°C, hoặc sốt quá 48 giờ

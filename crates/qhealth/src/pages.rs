@@ -36,9 +36,13 @@ pub struct Chrome<'a> {
     pub canonical: String,
     /// The path without the language: `/thuoc`, never `/en/thuoc`.
     pub path: String,
+    /// Large text, chosen with the button in the header.
+    pub large: bool,
     pub css: &'a str,
     pub js: &'a str,
     pub icon: &'a str,
+    /// The picture a messenger shows beside a shared link.
+    pub og_image: &'a str,
     pub noindex: bool,
     /// Sign-in is set up: the page loads its script and has the hearts.
     pub account: bool,
@@ -72,6 +76,27 @@ impl Chrome<'_> {
         } else {
             "only light"
         }
+    }
+
+    /// `<meta name="theme-color">`: the page's own background (`--bg` in
+    /// `app.css`), so that the bar of a phone's browser is part of the page.
+    /// `app.js` writes the same values.
+    pub fn theme_color(&self) -> &'static str {
+        if self.theme == "dark" {
+            "#0f1513"
+        } else {
+            "#f6f4ee"
+        }
+    }
+
+    /// The emergency numbers, one button for each.
+    pub fn sos_numbers(&self) -> &'static [&'static str] {
+        &emergency::NUMBERS
+    }
+
+    /// A date of the content the way it is read here: `30/12/2026`.
+    pub fn day(&self, iso: impl AsRef<str>) -> String {
+        day(iso.as_ref())
     }
 
     /// The version of this build (workspace `Cargo.toml`), for the footer.
@@ -128,10 +153,12 @@ impl Chrome<'_> {
     }
 
     /// A text with markup from the templates and `ui.toml`, never from a
-    /// visitor. Links in it are written for the Vietnamese site.
+    /// visitor. Links in it are written for the Vietnamese site; `{sos}` stands
+    /// for the emergency numbers.
     pub fn h(&self, vi: &str) -> String {
         self.t(vi)
             .replace("href='/", &format!("href='{}/", self.lang.base()))
+            .replace("{sos}", &emergency::numbers())
     }
 
     /// A text of ours as HTML, with links to QLaw where it names a legal
@@ -184,9 +211,24 @@ impl Chrome<'_> {
         format!("{kind}/{slug}")
     }
 
+    pub fn num(&self, v: &f64) -> String {
+        self.lang.num(*v)
+    }
+
     /// The decimal separator.
     pub fn point(&self) -> &'static str {
         if self.translated() { "." } else { "," }
+    }
+}
+
+/// `2026-12-30` as `30/12/2026`, `2026-12` as `12/2026`; anything else, such as
+/// a year or `2020–2025`, stays.
+pub fn day(iso: &str) -> String {
+    let number = |s: &str, len: usize| s.len() == len && s.bytes().all(|b| b.is_ascii_digit());
+    match iso.split('-').collect::<Vec<_>>()[..] {
+        [y, m, d] if number(y, 4) && number(m, 2) && number(d, 2) => format!("{d}/{m}/{y}"),
+        [y, m] if number(y, 4) && number(m, 2) => format!("{m}/{y}"),
+        _ => iso.to_owned(),
     }
 }
 
@@ -269,9 +311,11 @@ pub fn chrome<'a>(
         origin: &s.cfg.public_origin,
         canonical: format!("{}{}{path}", s.cfg.public_origin, s.lang.base()),
         path,
+        large: s.large_text(),
         css: s.assets.url("css/app.css"),
         js: s.assets.url("js/app.js"),
         icon: s.assets.url("static/favicon.svg"),
+        og_image: s.assets.url("static/chia-se.png"),
         noindex: false,
         account: s.account.is_some(),
         guests: s.account.as_ref().is_some_and(|a| a.guests),
@@ -444,7 +488,7 @@ pub async fn nutrient(s: Site, Path(slug): Path<String>) -> Response {
         .collect();
     let mut page = chrome(
         &s,
-        n.name.clone(),
+        s.lib().f("{0}: vai trò và nhu cầu mỗi ngày", &[&n.name]),
         n.summary.clone(),
         "dinh-duong",
         format!("/dinh-duong/{}", n.slug),
@@ -1036,7 +1080,7 @@ pub async fn supplement(s: Site, Path(slug): Path<String>) -> Response {
     };
     let mut page = chrome(
         &s,
-        sp.name.clone(),
+        s.lib().f("{0}: thực phẩm chức năng", &[&sp.name]),
         sp.summary.clone(),
         "tpcn",
         format!("/thuc-pham-chuc-nang/{}", sp.slug),
@@ -1328,7 +1372,9 @@ impl BmiPage<'_> {
             .bands
             .get(*i + 1)
             .map_or(100.0, |b| crate::bmi::position(b.from));
-        vn_dot(end - start)
+        // A gap to the next band: neighbours differ in hue, hardly in lightness.
+        let gap = if *i + 1 < self.bands.len() { 0.7 } else { 0.0 };
+        vn_dot(end - start - gap)
     }
 }
 
@@ -1515,9 +1561,10 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
     let locked = hide_medicines(&s, &mut hits).await && near;
     let door = format!("{}/thuoc", s.lang.base());
     let urgent = emergency::find(&query, s.lang).map(|t| {
-        let title = s
-            .lib()
-            .f("Gọi 115. Việc cần làm: {0}", &[s.lib().t(t.name)]);
+        let title = s.lib().f(
+            "Gọi {0}. Việc cần làm: {1}",
+            &[&emergency::numbers(), s.lib().t(t.name)],
+        );
         (title, format!("{}{}", s.lang.base(), t.path()))
     });
     let mut list: Vec<Suggestion> = Vec::new();
@@ -1544,6 +1591,68 @@ pub async fn suggest(s: Site, Query(q): Query<SearchQuery>) -> Response {
         });
     }
     ([(CACHE_CONTROL, "no-store")], axum::Json(list)).into_response()
+}
+
+// ---------------------------------------------------------------- sitemap
+
+/// Every public page that search engines may keep, without the language.
+/// Medicines behind the password stay out.
+fn public_paths(lib: &Library) -> Vec<String> {
+    let mut out: Vec<String> = ["/", "/muc", "/mon-an", "/bmi", "/nguon"]
+        .map(str::to_owned)
+        .into();
+    out.extend(
+        NAV.iter()
+            .filter(|n| n.key != "thuoc")
+            .map(|n| n.href.to_owned()),
+    );
+    let mut add = |dir: &str, slugs: &mut dyn Iterator<Item = &String>| {
+        out.extend(slugs.map(|slug| format!("{dir}/{slug}")));
+    };
+    add("/dinh-duong", &mut lib.nutrients.iter().map(|x| &x.slug));
+    add("/thuc-pham", &mut lib.foods.iter().map(|x| &x.slug));
+    add("/mon-an", &mut lib.dishes.iter().map(|x| &x.slug));
+    add("/nau-an", &mut lib.recipes.iter().map(|x| &x.slug));
+    add("/theo-tuoi", &mut lib.stages.iter().map(|x| &x.slug));
+    add(
+        "/thuc-pham-chuc-nang",
+        &mut lib.supplements.iter().map(|x| &x.slug),
+    );
+    add("/huong-dan", &mut lib.guides.iter().map(|x| &x.meta.slug));
+    add(
+        "/thuoc",
+        &mut lib
+            .medicines
+            .iter()
+            .map(|x| &x.slug)
+            .filter(|slug| gate::OPEN_MEDICINES.contains(&slug.as_str())),
+    );
+    out
+}
+
+/// `/sitemap.xml`. Paths are slugs, so nothing needs escaping.
+pub async fn sitemap(s: Site) -> Response {
+    let mut xml = String::from(
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n",
+    );
+    for path in public_paths(s.lib()) {
+        xml.push_str(&format!(
+            "<url><loc>{}{path}</loc></url>\n",
+            s.cfg.public_origin
+        ));
+    }
+    xml.push_str("</urlset>\n");
+    (
+        [
+            (
+                axum::http::header::CONTENT_TYPE,
+                "application/xml; charset=utf-8",
+            ),
+            (CACHE_CONTROL, PAGE_CACHE),
+        ],
+        xml,
+    )
+        .into_response()
 }
 
 // ---------------------------------------------------------------- 404

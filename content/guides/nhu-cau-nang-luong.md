@@ -5,9 +5,17 @@ summary = "Bảng năng lượng (kcal/ngày) và chất đạm (g/ngày) khuy�
 keywords = "mỗi ngày, một ngày cần bao nhiêu calo, calo theo tuổi"
 section = "bo-y-te"
 order = 4
-reviewed = "2026-12-19"
-refs = ["yt-rni-2016", "yt-rni-2016-ban-2"]
+reviewed = "2026-12-30"
+refs = ["yt-vdd-nhu-cau-2026", "yt-rni-2016", "yt-rni-2016-ban-2"]
 +++
+
+## Đọc trước: đã có bản 2026
+
+Viện Dinh dưỡng đã dẫn bản *Nhu cầu dinh dưỡng khuyến nghị* **năm 2026** trong bài ngày 03/08/2026. Chúng tôi **chưa đọc được bảng đầy đủ** của bản mới, nên các bảng dưới đây vẫn là bản 2016. Những điểm bài của Viện đã nêu cho người trưởng thành:
+
+- **Chất đạm:** khoảng 0,93 g cho mỗi kg cân nặng mỗi ngày, thấp hơn mức 1,13 g của bản 2016; không nên quá 2 g/kg trong thời gian dài.
+- **Chất bột đường:** 50–65% năng lượng. **Chất béo:** 20–25% năng lượng.
+- **Chất xơ:** nam 18–49 tuổi trên 21 g, nữ trên 18 g; từ 50 tuổi, nam trên 20 g, nữ trên 17 g.
 
 ## Nguồn số liệu
 
@@ -67,4 +75,4 @@ Từ 6 tháng tuổi, đạm nên cung cấp 13–20% tổng năng lượng.
 
 - Chọn dòng theo tuổi và cột theo giới, mức hoạt động. Nếu không chắc mình thuộc mức nào, hỏi nhân viên y tế; đừng tự cắt bớt nhiều so với bảng.
 - Muốn đổi ra món ăn cụ thể, xem cách quy đổi "đơn vị ăn" ở trang [Tháp dinh dưỡng](/huong-dan/thap-dinh-duong).
-- QHealth dùng bản 2016, bản mới nhất chúng tôi tìm được. Có những bảng cũ hơn với nhóm tuổi và con số khác; khi gặp số khác, hãy xem năm của tài liệu.
+- Bảng ở đây là bản 2016; chúng tôi sẽ thay khi đọc được bảng của bản 2026. Có những bảng cũ hơn với nhóm tuổi và con số khác; khi gặp số khác, hãy xem năm của tài liệu.

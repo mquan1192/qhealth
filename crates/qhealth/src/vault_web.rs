@@ -181,7 +181,7 @@ fn wait_text(lib: &Library, secs: u64) -> String {
 
 fn locked_text(lib: &Library, secs: u64) -> String {
     lib.f(
-        "Tạm khoá do nhập sai nhiều lần. Thử lại sau {0}.",
+        "Tạm khóa do nhập sai nhiều lần. Thử lại sau {0}.",
         &[&wait_text(lib, secs)],
     )
 }
@@ -361,7 +361,7 @@ pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
             &s,
             StatusCode::UNAUTHORIZED,
             s.lib()
-                .f("Sai mã PIN. Tạm khoá {0}.", &[&wait_text(s.lib(), secs)]),
+                .f("Sai mã PIN. Tạm khóa {0}.", &[&wait_text(s.lib(), secs)]),
             true,
         ),
         Outcome::Wrong(Verdict::Allowed, failures) => {
@@ -370,7 +370,7 @@ pub async fn unlock(s: Site, Form(form): Form<PinForm>) -> Response {
                 &s,
                 StatusCode::UNAUTHORIZED,
                 s.lib().f(
-                    "Sai mã PIN. Còn {0} lần thử trước khi bị tạm khoá.",
+                    "Sai mã PIN. Còn {0} lần thử trước khi bị tạm khóa.",
                     &[&left.to_string()],
                 ),
                 false,
@@ -401,7 +401,7 @@ async fn attempt(s: Shared, pin: String, _permit: tokio::sync::OwnedMutexGuard<(
         Ok(g) => g,
         Err(_) => {
             eprintln!("vault: guard file unreadable; vault closed until it is fixed or reset");
-            return Outcome::Unavailable("Máy chủ đang lỗi, chưa thể mở khoá.".into());
+            return Outcome::Unavailable("Máy chủ đang lỗi, chưa thể mở khóa.".into());
         }
     };
     if let Verdict::Locked(secs) = guard.check(now_secs()) {
@@ -419,7 +419,7 @@ async fn attempt(s: Shared, pin: String, _permit: tokio::sync::OwnedMutexGuard<(
         Ok(verdict) => verdict,
         Err(_) => {
             eprintln!("vault: guard file cannot be written; vault closed");
-            return Outcome::Unavailable("Máy chủ đang lỗi, chưa thể mở khoá.".into());
+            return Outcome::Unavailable("Máy chủ đang lỗi, chưa thể mở khóa.".into());
         }
     };
     let pepper = v.pepper.clone();

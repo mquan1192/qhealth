@@ -3,7 +3,7 @@
 <nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/thuoc">{{ page.t("Thuốc") }}</a> › <span>{{ m.group }}</span></nav>
 <div class="doc">
 <article class="article">
-<header class="page-head t-med">
+<header class="page-head t-drug">
   <p class="eyebrow">{{ m.group }}{% if page.translated() && m.name_en != m.name %} · <span lang="vi">{{ m.name_en }}</span>{% endif %}</p>
   <h1>{{ m.name }}</h1>
   <p class="lead">{{ m.summary }}</p>
@@ -12,7 +12,7 @@
 </header>
 {% if !m.avoid.is_empty() %}<section class="panel panel-warn"><h2>{{ page.t("Không dùng hoặc hỏi bác sĩ trước") }}</h2><ul>{% for r in m.avoid %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
 {% if !m.warnings.is_empty() %}<section class="block"><h2>{{ page.t("Lưu ý an toàn") }}</h2><ul class="warns">{% for r in m.warnings %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
-<p class="callout warn">{{ page.h("<strong>Khẩn cấp</strong> (khó thở, sưng môi, lưỡi, uống quá liều, trẻ uống nhầm thuốc): gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất ngay.")|safe }}</p>
+<p class="callout warn">{{ page.h("<strong>Khẩn cấp</strong> (khó thở, sưng môi, lưỡi, uống quá liều, trẻ uống nhầm thuốc): gọi <strong>{sos}</strong> hoặc đến cơ sở y tế gần nhất ngay.")|safe }}</p>
 <div class="duo even">
 {% if !m.uses.is_empty() %}<section class="block"><h2>{{ page.t("Dùng khi") }}</h2><ul>{% for r in m.uses %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}
 {% if !m.interactions.is_empty() %}<section class="block"><h2>{{ page.t("Tương tác cần biết") }}</h2><ul>{% for r in m.interactions %}<li>{{ r }}</li>{% endfor %}</ul></section>{% endif %}

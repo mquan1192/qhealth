@@ -4,8 +4,8 @@ title = "Muối, đường và chất béo: giới hạn mỗi ngày"
 summary = "Người lớn nên ăn không quá 5 g muối mỗi ngày, đường tự do dưới 10% năng lượng và chất béo bão hòa không quá 10%. Trang này giải thích các con số và cách giảm trong bữa ăn Việt."
 section = "bo-y-te"
 order = 3
-reviewed = "2026-12-19"
-refs = ["yt-rni-2016", "yt-who-che-do-an", "yt-qd02-chien-luoc-dinh-duong", "yt-thap-dd-tam-anh", "yt-10-loi-khuyen-nnmt"]
+reviewed = "2026-12-30"
+refs = ["yt-vdd-nhu-cau-2026", "yt-rni-2016", "yt-who-che-do-an", "yt-qd02-chien-luoc-dinh-duong", "yt-thap-dd-tam-anh", "yt-10-loi-khuyen-nnmt"]
 +++
 
 ## Các giới hạn chính
@@ -13,10 +13,11 @@ refs = ["yt-rni-2016", "yt-who-che-do-an", "yt-qd02-chien-luoc-dinh-duong", "yt-
 | Chất | Giới hạn cho người lớn | Nguồn |
 |---|---|---|
 | Muối (tính mọi nguồn) | không quá 5 g/ngày | Nhu cầu dinh dưỡng khuyến nghị 2016 (Bộ Y tế); WHO: dưới 5 g, tức dưới 2 g natri |
-| Đường tự do | dưới 10% năng lượng, tốt hơn dưới 5% | Nhu cầu dinh dưỡng khuyến nghị 2016; WHO |
-| Tổng chất béo | 20–25% năng lượng | Nhu cầu dinh dưỡng khuyến nghị 2016 |
+| Đường tự do | dưới 10% năng lượng, tốt hơn dưới 5% | Viện Dinh dưỡng, bản 2026; WHO |
+| Tổng chất béo | 20–25% năng lượng | Viện Dinh dưỡng, bản 2026 |
 | Chất béo bão hòa | không quá 10% năng lượng | Nhu cầu dinh dưỡng khuyến nghị 2016; WHO |
-| Chất béo chuyển hóa (trans) | không quá 1% năng lượng | WHO (chưa thấy con số riêng của Việt Nam) |
+| Chất béo chuyển hóa (trans) | không quá 1% năng lượng | Viện Dinh dưỡng, bản 2026; WHO |
+| Cholesterol trong thức ăn | dưới 300 mg/ngày; người có nguy cơ tim mạch dưới 200 mg | Viện Dinh dưỡng, bản 2026 |
 | Rau và quả | ít nhất 400 g/ngày (từ 10 tuổi) | WHO |
 
 Theo WHO, "đường tự do" là đường do nhà sản xuất, người nấu hay người ăn cho thêm vào đồ ăn, nước uống, cộng với đường có sẵn trong mật ong, siro, nước ép và nước ép cô đặc. Đường tự nhiên trong quả tươi và sữa không tính. WHO quy đổi: 10% năng lượng ở mức 2.000 kcal là khoảng 50 g đường, tức khoảng 12 thìa cà phê.
@@ -41,7 +42,7 @@ Phần lớn muối đến từ gia vị. Theo bảng quy đổi trích từ Vi�
 - Nêm nhạt khi nấu; đặt ít nước chấm ra bát chung, chấm thay vì rưới.
 - Hạn chế mì gói, xúc xích, giò chả, dưa cà muối, đồ ăn vặt mặn.
 - Uống ít nước canh, nước dùng phở, bún.
-- Đọc nhãn: chọn sản phẩm ít natri. Lời khuyên số 2 của Bộ Y tế (2024) nhắc đọc kỹ nhãn trước khi mua.
+- [Đọc nhãn dinh dưỡng](/huong-dan/doc-nhan-dinh-duong): chọn sản phẩm ít natri. Lời khuyên số 2 của Bộ Y tế (2024) nhắc đọc kỹ nhãn trước khi mua.
 - WHO khuyên dùng muối có i-ốt: giảm lượng muối nhưng vẫn chọn muối i-ốt.
 
 ## Cách giảm đường

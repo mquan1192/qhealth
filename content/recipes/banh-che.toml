@@ -15383,7 +15383,7 @@ tips = [
 summary = "Kem tươi và sữa đông mềm bằng gelatin, thơm vani và mật ong, ăn kèm sốt mâm xôi hoặc xoài chua ngọt. Không cần lò nướng."
 photo = "xong"
 photo_alt = "Những ly panna cotta trắng phủ sốt xoài vàng và mâm xôi đỏ"
-warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ. Dâu, mâm xôi đông lạnh nhập khẩu có thể mang vi rút gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
+warning = "Không cho trẻ dưới 1 tuổi ăn món này vì có mật ong. CDC (Mỹ) cho biết mật ong có thể mang vi khuẩn gây ngộ độc botulinum ở trẻ nhỏ. Dâu, mâm xôi đông lạnh nhập khẩu có thể mang virus gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
 lighter = [
   { text = "Dùng 25 g đường thay vì 40 g", food = "duong-kinh", g = 15.0 },
   { text = "Dùng 200 ml kem và 300 ml sữa thay vì 300 ml kem", food = "kem-tuoi", g = 100.0 },
@@ -45912,7 +45912,7 @@ tips = [
 summary = "Rau câu dẻo hai lớp: mặt trái cây dâu, kiwi, thơm, việt quất và phần thân phô mai sữa béo nhẹ. Làm nhanh, hợp ngày nóng hay tiệc nhà."
 photo = "xong"
 photo_alt = "Các bánh rau câu phô mai nhỏ nhiều màu với lớp trái cây trên mặt"
-warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng. Dâu, mâm xôi đông lạnh nhập khẩu có thể mang vi rút gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
+warning = "Món này có miếng dẻo, trơn hoặc cứng, trẻ nhỏ dễ bị hóc. CDC (Mỹ) khuyên không cho trẻ nhỏ ăn đồ nhỏ, dính hoặc cứng khó nhai. Hãy cắt nhỏ, cho bé ngồi yên khi ăn và luôn trông chừng. Dâu, mâm xôi đông lạnh nhập khẩu có thể mang virus gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
 warning_more = "Trang CDC nêu tên kẹo dẻo, hạt, nho nguyên trái và đồ dính; thạch và bánh nếp là QHealth suy ra cùng nhóm."
 lighter = [
   { text = "Dùng 200 g đường thay vì 300 g", food = "duong-kinh", g = 100.0 },
@@ -90918,7 +90918,7 @@ tips = [
 summary = "Bánh mì ngọt kiểu Na Uy thơm bơ sữa và thảo quả, ruột mềm nhẹ, kẹp mứt và kem mâm xôi chua ngọt."
 photo = "xong"
 photo_alt = "Những chiếc bánh mì tròn kẹp kem hồng, mặt rắc đường bột"
-warning = "Dâu, mâm xôi đông lạnh nhập khẩu có thể mang vi rút gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
+warning = "Dâu, mâm xôi đông lạnh nhập khẩu có thể mang virus gây nôn, tiêu chảy hoặc viêm gan A. Cơ quan An toàn thực phẩm Ireland khuyên đun sôi 1 phút trước khi ăn. Hãy đun sôi, để nguội rồi mới cho vào món."
 lighter = [
   { text = "Dùng 30 g đường cho mứt thay vì 50 g", food = "duong-kinh", g = 20.0 },
   { text = "Dùng 45 g đường bột cho kem thay vì 75 g", food = "duong-bot", g = 30.0 },

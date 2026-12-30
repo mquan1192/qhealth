@@ -11,10 +11,10 @@
     <form method="post" action="{{ page.lang.base() }}/don-thuoc/mo-khoa" class="pin-form" data-busy="{{ page.t("Đang mở…") }}">
       <label for="pin">{{ page.t("Mã PIN") }}</label>
       <input id="pin" name="pin" type="password" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="off" required autofocus>
-      <button type="submit">{{ page.t("Mở khoá") }}</button>
+      <button type="submit">{{ page.t("Mở khóa") }}</button>
     </form>
     {% endif %}
-    <p class="fine">{{ page.t("Nhập sai nhiều lần sẽ bị tạm khoá, thời gian khoá tăng dần. Dữ liệu được mã hoá trên máy chủ.") }}</p>
+    <p class="fine">{{ page.t("Nhập sai nhiều lần sẽ bị tạm khóa, thời gian khóa tăng dần. Dữ liệu được mã hóa trên máy chủ.") }}</p>
     {% else %}
     <p class="muted">{{ page.t("Khu vực này chưa được bật trên máy chủ.") }}</p>
     {% endif %}

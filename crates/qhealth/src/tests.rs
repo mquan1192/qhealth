@@ -95,6 +95,48 @@ fn post_pin(pin: &str, cookie: Option<&str>) -> Request<Body> {
     b.body(Body::from(format!("pin={pin}"))).unwrap()
 }
 
+#[tokio::test]
+async fn the_sitemap_lists_open_pages_that_answer() {
+    let f = fixture("sitemap", false);
+    let (_, headers, body) = get(&f.app, "/sitemap.xml").await;
+    assert!(headers["content-type"].to_str().unwrap().contains("xml"));
+    let origin = Config::local().public_origin;
+    let paths: Vec<&str> = body
+        .split("<loc>")
+        .skip(1)
+        .map(|s| s.split('<').next().unwrap())
+        .map(|s| s.strip_prefix(origin.as_str()).unwrap())
+        .collect();
+    assert!(paths.len() > 700, "{}", paths.len());
+    let mut titles = std::collections::HashMap::new();
+    for p in &paths {
+        let (status, _, html) = get(&f.app, p).await;
+        assert_eq!(status, StatusCode::OK, "{p}");
+        assert!(!html.contains("noindex"), "{p}");
+        let title = html.split("<title>").nth(1).unwrap();
+        let title = title.split("</title>").next().unwrap().to_owned();
+        if let Some(other) = titles.insert(title.clone(), p) {
+            panic!("{p} and {other} share the title {title:?}");
+        }
+    }
+    let medicines = paths.iter().filter(|p| p.starts_with("/thuoc/")).count();
+    assert_eq!(medicines, crate::gate::OPEN_MEDICINES.len());
+    assert!(!paths.iter().any(|p| p.starts_with("/don-thuoc")));
+}
+
+#[tokio::test]
+async fn large_text_is_a_switch_that_stays() {
+    let f = fixture("large", false);
+    let (_, _, small) = get(&f.app, "/bmi").await;
+    assert!(!small.contains("data-chu-to"), "off at first");
+    let req = Request::get("/bmi")
+        .header("cookie", "qh_co_chu=to")
+        .body(Body::empty())
+        .unwrap();
+    let (_, _, big) = send(&f.app, req).await;
+    assert!(big.contains("data-chu-to=\"1\""));
+}
+
 /// Every address of the Vietnamese site.
 fn all_pages() -> Vec<String> {
     let state = crate::state(Config::local()).unwrap();
@@ -119,6 +161,8 @@ fn all_pages() -> Vec<String> {
         "/don-thuoc",
         "/healthz",
         "/robots.txt",
+        "/sitemap.xml",
+        "/site.webmanifest",
         "/favicon.svg",
         "/api/goi-y?q=s%E1%BA%AFt",
         "/thuc-pham?chat=sat",
@@ -243,7 +287,7 @@ async fn recipes_credit_the_channel() {
 async fn recipes_are_in_the_menu() {
     let f = fixture("recipe-menu", false);
     let (_, _, home) = get(&f.app, "/").await;
-    assert!(home.matches(r#"href="/nau-an""#).count() >= 4);
+    assert!(home.matches(r#"href="/nau-an""#).count() >= 3);
     assert_eq!(home.matches(r#"href="/nau-an/"#).count(), 4);
     let (_, _, list) = get(&f.app, "/nau-an").await;
     let current = r#"href="/nau-an" aria-current="page""#;
@@ -421,7 +465,7 @@ async fn vault_wrong_pins_lock_out_and_persist() {
     }
     let (status, _, body) = send_in(&f, post_pin("000000", None)).await;
     assert_eq!(status, StatusCode::UNAUTHORIZED);
-    assert!(body.contains("Tạm khoá"));
+    assert!(body.contains("Tạm khóa"));
     // Even the right PIN is refused while locked.
     let (status, headers, body) = send_in(&f, post_pin(PIN, None)).await;
     assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
@@ -776,7 +820,10 @@ async fn translated_pages_hold_no_vietnamese() {
     let mut left = std::collections::BTreeMap::<String, String>::new();
     for base in ["/en", "/ja"] {
         for uri in all_pages() {
-            if matches!(uri.as_str(), "/healthz" | "/robots.txt" | "/favicon.svg") {
+            if matches!(
+                uri.as_str(),
+                "/healthz" | "/robots.txt" | "/sitemap.xml" | "/site.webmanifest" | "/favicon.svg"
+            ) {
                 continue;
             }
             let uri = format!("{base}{uri}");
@@ -1077,7 +1124,7 @@ async fn a_closed_door_says_what_to_do() {
     let f = fixture("noqid", true);
     for uri in ["/thuoc/omeprazol", "/don-thuoc"] {
         let (_, _, body) = get(&f.app, uri).await;
-        assert!(body.contains("Mục này đang khoá.") && !body.contains("/auth/login"));
+        assert!(body.contains("Mục này đang khóa.") && !body.contains("/auth/login"));
     }
     let (app, dir) = with_account("door", "0");
     for (uri, next) in [

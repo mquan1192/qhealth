@@ -9,7 +9,7 @@ reviewed = "2026-12-23"
 refs = ["bn-qd3192-tang-huyet-ap", "bn-qd5904-tram-y-te", "bn-who-tang-huyet-ap", "bn-qd2879-che-do-an", "yt-rni-2016", "dd-nih-potassium", "yt-thap-dd-tam-anh"]
 +++
 
-> **Huyết áp rất cao (thường từ 180/120 mmHg) kèm đau ngực, khó thở, đau đầu dữ dội, nhìn mờ hoặc lú lẫn:** gọi **115** hoặc đến bệnh viện ngay.
+> **Huyết áp rất cao (thường từ 180/120 mmHg) kèm đau ngực, khó thở, đau đầu dữ dội, nhìn mờ hoặc lú lẫn:** gọi **115 hoặc 113**, hoặc đến bệnh viện ngay.
 
 ## Huyết áp bao nhiêu là cao
 

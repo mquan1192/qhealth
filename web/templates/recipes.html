@@ -4,7 +4,7 @@
 <header class="page-head t-food">
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
-  <form class="hero-search" action="{{ page.lang.base() }}/nau-an" method="get" role="search">
+  <form class="hero-search" action="{{ page.lang.base() }}/nau-an" method="get" role="search" aria-label="{{ page.t("Tìm món hoặc nguyên liệu") }}">
     <label class="sr" for="rq">{{ page.t("Tìm món hoặc nguyên liệu") }}</label>
     <input id="rq" name="q" type="search" value="{{ q }}" placeholder="{{ page.t("Tên món, nguyên liệu") }}" autocomplete="off" enterkeyhint="search" maxlength="100">
     {% for h in hidden %}<input type="hidden" name="{{ h.0 }}" value="{{ h.1 }}">{% endfor %}
@@ -15,7 +15,7 @@
 {% for row in rows %}
   <div class="filter">
     <h2 id="f-{{ loop.index }}">{{ page.t(row.label) }}</h2>
-    <ul class="age-chips" aria-labelledby="f-{{ loop.index }}">{% for c in row.chips %}
+    <ul class="age-chips" tabindex="0" aria-labelledby="f-{{ loop.index }}">{% for c in row.chips %}
       <li>{% if c.count == 0 && !c.on %}<span class="chip-off">{{ page.t(c.label) }} <span class="n">0</span></span>{% else %}<a href="{{ c.href }}"{% if c.on %} aria-current="true"{% endif %}>{{ page.t(c.label) }} <span class="n">{{ c.count }}</span>{% if c.on %} <span class="x" aria-hidden="true">×</span><span class="sr">{{ page.t("đang chọn, bấm để bỏ") }}</span>{% endif %}</a>{% endif %}</li>{% endfor %}
     </ul>
   </div>

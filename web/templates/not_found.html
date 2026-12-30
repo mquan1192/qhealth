@@ -1,7 +1,14 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="hero">
+<section class="hero not-found">
   <h1>{{ page.t("Không tìm thấy trang này") }}</h1>
-  <p class="lead">{{ page.h("Có thể đường dẫn đã đổi. Thử tìm kiếm hoặc về <a href='/'>trang chủ</a>.")|safe }}</p>
+  <p class="lead">{{ page.h("Có thể đường dẫn đã đổi. Tìm lại bằng tên bệnh, món ăn hoặc chất dinh dưỡng, hoặc về <a href='/'>trang chủ</a>.")|safe }}</p>
+  <form class="hero-search" data-search action="{{ page.lang.base() }}/tim-kiem" method="get" role="search" aria-label="{{ page.t("Tìm trong QHealth") }}">
+    <label class="sr" for="nq">{{ page.t("Tìm trong QHealth") }}</label>
+    <input id="nq" name="q" type="search" placeholder="{{ page.t("Ví dụ: vitamin D, rau ngót, 40 tuổi") }}" autocomplete="off" enterkeyhint="search" data-instant>
+    <button type="submit">{{ page.t("Tìm") }}</button>
+    <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
+  </form>
+  <nav aria-label="{{ page.t("Các mục") }}"><ul class="topics">{% for i in page.nav_items() %}<li><a href="{{ page.lang.base() }}{{ i.href }}">{{ page.t(i.label) }}</a></li>{% endfor %}<li><a href="{{ page.lang.base() }}/huong-dan/khan-cap">{{ page.t("Khẩn cấp và sơ cứu") }}</a></li></ul></nav>
 </section>
 {% endblock %}

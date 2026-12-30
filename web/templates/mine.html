@@ -49,9 +49,9 @@
   <h3>{{ page.t("Dữ liệu của bạn") }}</h3>
   <p class="muted">{{ page.t("QHealth chỉ lưu tên món và lúc bạn thêm, trên máy chủ của trang. Người vận hành trang đọc được danh sách này. Không lưu thuốc, bệnh hay đơn thuốc theo tài khoản.") }}</p>
   {% if all > 0 %}<p><a class="btn btn-line" href="{{ page.lang.base() }}/mon-cua-toi/tai-ve">{{ page.t("Tải dữ liệu về") }}</a></p>
-  <details class="erase"><summary>{{ page.t("Xoá hết món đã lưu") }}</summary>
-    <p>{{ page.f("Xoá cả {0} món trên mọi máy. Không lấy lại được. Bản sao lưu hằng đêm giữ 7 bản rồi tự hết.", all) }}</p>
-    <form method="post" action="{{ page.lang.base() }}/mon-cua-toi/xoa-het"><button class="btn btn-danger">{{ page.f("Xoá {0} món", all) }}</button></form>
+  <details class="erase"><summary>{{ page.t("Xóa hết món đã lưu") }}</summary>
+    <p>{{ page.f("Xóa cả {0} món trên mọi máy. Không lấy lại được. Bản sao lưu hằng đêm giữ 7 bản rồi tự hết.", all) }}</p>
+    <form method="post" action="{{ page.lang.base() }}/mon-cua-toi/xoa-het"><button class="btn btn-danger">{{ page.f("Xóa {0} món", all) }}</button></form>
   </details>{% endif %}
 </section>
 {% endblock %}

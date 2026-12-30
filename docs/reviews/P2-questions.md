@@ -1,7 +1,7 @@
 # P2 review: flu, measles, weight loss, everyday questions, health claims
 
 - **Verdict: PASS WITH FIXES.** No blocker. Nine major and eight minor findings, fixed in the same PR except where noted.
-- Date: 2026-12-22. Reviewer: fresh context (model in STATUS.md, T-021), read-only. Fixes by the author of the pages.
+- Date: 2026-12-22. Reviewer: fresh context (model in HISTORY.md, T-021), read-only. Fixes by the author of the pages.
 - Scope: `cum-mua`, `soi`, `giam-can-an-toan`, `cau-hoi-hang-ngay`, `kiem-chung-loi-don` in three languages, compared with the cited pages.
 - The fixes were not checked by a second independent reader. No medical professional and no medical translator has read these pages.
 

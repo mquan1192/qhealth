@@ -79,6 +79,11 @@ impl Site {
         (choice, theme, sun)
     }
 
+    /// The visitor chose large text.
+    pub fn large_text(&self) -> bool {
+        cookie(&self.headers, TEXT_COOKIE) == Some("to")
+    }
+
     pub fn shared(&self) -> Shared {
         self.state.clone()
     }
@@ -185,6 +190,8 @@ pub fn router(state: Shared) -> Router {
     }
     router
         .route("/giao-dien", get(theme))
+        .route("/co-chu", get(text_size))
+        .route("/sitemap.xml", get(pages::sitemap))
         .route(
             "/healthz",
             get(|| async { ([(CACHE_CONTROL, "no-store")], "ok") }),
@@ -256,14 +263,27 @@ pub struct ThemeQuery {
 /// (`app.js` sets the same cookie). Light and dark stay until the visitor
 /// changes them; auto forgets the choice, and the theme follows the sun.
 async fn theme(Query(q): Query<ThemeQuery>) -> Response {
-    let back = if is_local_path(&q.ve) {
-        q.ve.as_str()
+    remember(&theme_cookie(&q.chon), &q.ve)
+}
+
+/// `/co-chu?chon=to|thuong&ve=/path`: large or normal text, without JavaScript.
+async fn text_size(Query(q): Query<ThemeQuery>) -> Response {
+    let (value, age) = if q.chon == "to" {
+        ("to", 31_536_000)
     } else {
-        "/"
+        ("", 0)
     };
-    let cookie = theme_cookie(&q.chon);
+    remember(
+        &format!("{TEXT_COOKIE}={value}; Path=/; Max-Age={age}; SameSite=Lax"),
+        &q.ve,
+    )
+}
+
+/// Sets a cookie of the visitor's choice and goes back to the page.
+fn remember(cookie: &str, back: &str) -> Response {
+    let back = if is_local_path(back) { back } else { "/" };
     let mut res = StatusCode::SEE_OTHER.into_response();
-    if let (Ok(c), Ok(l)) = (HeaderValue::from_str(&cookie), HeaderValue::from_str(back)) {
+    if let (Ok(c), Ok(l)) = (HeaderValue::from_str(cookie), HeaderValue::from_str(back)) {
         res.headers_mut().insert(SET_COOKIE, c);
         res.headers_mut().insert(LOCATION, l);
     }
@@ -305,6 +325,9 @@ pub fn cookie<'a>(headers: &'a HeaderMap, name: &str) -> Option<&'a str> {
 /// and would keep old visitors from following the sun.
 const THEME_COOKIE: &str = "qh_giao_dien";
 
+/// Large text: `to`, or no cookie. `app.js` writes the same.
+const TEXT_COOKIE: &str = "qh_co_chu";
+
 /// The place of the switch: `light`, `dark`, or `auto` to follow the sun.
 fn choice_of(headers: &HeaderMap) -> &'static str {
     match cookie(headers, THEME_COOKIE) {
@@ -326,7 +349,7 @@ pub fn html(
             [
                 (CONTENT_TYPE, "text/html; charset=utf-8"),
                 (CACHE_CONTROL, cache),
-                // The theme cookie changes the HTML (`data-theme`).
+                // The theme and text cookies change the HTML.
                 (axum::http::header::VARY, "Cookie"),
             ],
             body,

@@ -170,3 +170,21 @@ url = "https://soha.vn/tat-ca-nguoi-dan-luu-y-quy-trinh-cap-cuu-moi-nhat-tu-1-11
 date = "2026-11-02"
 accessed = "2026-12-23"
 kind = "news"
+
+[[source]]
+id = "kc-longchau-113"
+title = "Cần cấp cứu gọi 113 hay 115? Hiểu đúng quy định từ 1/11/2026"
+publisher = "Nhà thuốc FPT Long Châu"
+url = "https://nhathuoclongchau.com.vn/bai-viet/can-cap-cuu-goi-113-hay-115-hieu-dung-quy-dinh-tu-1-11-2026-10009.html"
+date = "2026-11-04"
+accessed = "2026-12-30"
+kind = "news"
+
+[[source]]
+id = "kc-vietnamnet-113"
+title = "Từ 1/8/2027 dự kiến xóa sổ đầu số 115, gọi xe cứu thương như gọi xe công nghệ"
+publisher = "VietNamNet"
+url = "https://vietnamnet.vn/tu-1-8-2027-du-kien-xoa-so-dau-so-115-goi-xe-cuu-thuong-nhu-goi-xe-cong-nghe-2588268.html"
+date = "2026-12-24"
+accessed = "2026-12-30"
+kind = "news"

@@ -6,7 +6,7 @@
     <h1>{{ page.t(door.title) }}</h1>
     {% match shut %}
     {% when Shut::Off %}
-    <p class="muted">{{ page.t("Mục này đang khoá.") }}</p>
+    <p class="muted">{{ page.t("Mục này đang khóa.") }}</p>
     {% when Shut::SignedOut %}
     <p class="muted">{{ page.t(door.ask) }}</p>
     <p><a class="btn" href="{{ login }}">{{ page.t("Đăng nhập") }}</a></p>
@@ -24,7 +24,7 @@
     {% if !open.is_empty() %}
     <p class="fine">{{ page.t("Xem được ngay, không cần đăng nhập:") }}</p>
     <ul class="topics">{% for m in open %}<li><a href="{{ page.lang.base() }}/thuoc/{{ m.slug }}">{{ m.name }}</a></li>{% endfor %}</ul>
-    <p class="fine">{{ page.h("Cần thông tin về thuốc ngay? Hỏi bác sĩ, dược sĩ hoặc đọc tờ hướng dẫn trong hộp thuốc. Khẩn cấp: gọi <strong>115</strong>.")|safe }}</p>
+    <p class="fine">{{ page.h("Cần thông tin về thuốc ngay? Hỏi bác sĩ, dược sĩ hoặc đọc tờ hướng dẫn trong hộp thuốc. Khẩn cấp: gọi <strong>{sos}</strong>.")|safe }}</p>
     {% endif %}
   </div>
 </section>

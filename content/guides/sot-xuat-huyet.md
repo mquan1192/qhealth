@@ -9,7 +9,7 @@ reviewed = "2026-12-22"
 refs = ["bn-qd3848-sot-xuat-huyet", "bn-skds-sxh-2026"]
 +++
 
-> **Đến bệnh viện ngay, hoặc gọi 115, nếu có một trong các dấu hiệu:**
+> **Đến bệnh viện ngay, hoặc gọi 115 (hay 113), nếu có một trong các dấu hiệu:**
 >
 > - Hết sốt hoặc bớt sốt mà lại **thấy khó chịu hơn**
 > - **Đau bụng nhiều**, nôn nhiều, không ăn uống được

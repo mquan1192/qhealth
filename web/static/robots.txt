@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /don-thuoc
 Disallow: /tim-kiem
+Disallow: /mon-cua-toi
+Sitemap: https://health.qhome.cloud/sitemap.xml

@@ -1,7 +1,7 @@
 # P1 review: condition pages and dishes
 
 - **Verdict: PASS WITH FIXES.** No dangerous error. Seven major findings, all fixed in the same PR.
-- Date: 2026-12-22. Reviewer: fresh context (model in STATUS.md, T-020), read-only. Fixes by the author of the pages.
+- Date: 2026-12-22. Reviewer: fresh context (model in HISTORY.md, T-020), read-only. Fixes by the author of the pages.
 - Scope: the eight guides of section `benh`, `content/sources/conditions.toml` and the notes in `content/dishes/dishes.toml`, compared with the cited pages.
 - The fixes were checked by the author against the review and the source notes, not by a second independent reader. No medical professional and no medical translator has read these pages.
 
