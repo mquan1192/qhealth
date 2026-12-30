@@ -1827,7 +1827,7 @@ checksum = "007d8adb5ddab6f8e3f491ac63566a7d5002cc7ed73901f72057943fa71ae1ae"
 
 [[package]]
 name = "qhealth"
-version = "0.1.13"
+version = "0.1.14"
 dependencies = [
  "askama",
  "axum",
@@ -1849,7 +1849,7 @@ dependencies = [
 
 [[package]]
 name = "qhealth-content"
-version = "0.1.13"
+version = "0.1.14"
 dependencies = [
  "pulldown-cmark",
  "serde",
@@ -1858,7 +1858,7 @@ dependencies = [
 
 [[package]]
 name = "qhealth-vault"
-version = "0.1.13"
+version = "0.1.14"
 dependencies = [
  "argon2",
  "chacha20poly1305",
@@ -1872,7 +1872,7 @@ dependencies = [
 
 [[package]]
 name = "qid-client"
-version = "0.2.0"
+version = "0.2.2"
 dependencies = [
  "axum",
  "openidconnect",

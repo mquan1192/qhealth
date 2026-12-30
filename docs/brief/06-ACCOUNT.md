@@ -2,7 +2,8 @@
 
 Plan approved by the owner on 2026-12-28: one QHome account (QId) for all QHome
 sites, a switch for each person instead of shared passwords, and favourite
-dishes on every device. Both parts are in version 0.1.13.
+dishes on every device. Both parts are in version 0.1.14
+(0.1.13 was never tagged: its library left people without a page while the sign-in service was down).
 
 ## Sign-in and kept dishes
 
