@@ -5,7 +5,7 @@ summary = "Từ 01/07/2026, người dân được khám sức khỏe định k�
 section = "bo-y-te"
 order = 6
 reviewed = "2026-12-19"
-refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026", "yt-qd1675-tre-duoi-6", "yt-ha-noi-sang-loc-2026", "yt-qd5481-dai-thao-duong", "yt-quy-trinh-sang-loc-vu-2026", "yt-tu-du-co-tu-cung", "yt-who-hpv", "yt-uspstf-ab", "yt-uspstf-dai-trang", "yt-who-viem-gan-b", "yt-aao-kham-mat"]
+refs = ["yt-luat-phong-benh-2025", "yt-kham-dinh-ky-2026", "yt-qd1675-tre-duoi-6", "yt-ha-noi-sang-loc-2026", "bn-qd4031-dai-thao-duong", "yt-quy-trinh-sang-loc-vu-2026", "yt-tu-du-co-tu-cung", "yt-who-hpv", "yt-uspstf-ab", "yt-uspstf-dai-trang", "yt-who-viem-gan-b", "yt-aao-kham-mat"]
 +++
 
 ## Luật nói gì
@@ -37,7 +37,7 @@ Lưu ý: một số bài báo tháng 5/2026 dẫn Quyết định 1284/QĐ-BYT c
 Gói miễn phí là phần nền. Tùy tuổi, hãy hỏi bác sĩ về các mục dưới đây (có thể phải trả tiền nếu không nằm trong gói của địa phương):
 
 - **Huyết áp và cân nặng (BMI):** mỗi lần khám. USPSTF (Hoa Kỳ) khuyên sàng lọc tăng huyết áp cho mọi người từ 18 tuổi.
-- **Đường huyết:** gói từ 18 tuổi đã có. Bộ Y tế khuyên xét nghiệm tiểu đường cho mọi người từ 45 tuổi, và ở mọi tuổi nếu BMI từ 23 kèm yếu tố nguy cơ.
+- **Đường huyết:** gói từ 18 tuổi đã có. Bộ Y tế (Quyết định 4031/QĐ-BYT, 25/12/2026) khuyên xét nghiệm tiểu đường cho mọi người từ 35 tuổi, trước đây là 45, và sớm hơn nếu BMI từ 23 kèm yếu tố nguy cơ. Bình thường thì làm lại sau 3 năm, sớm hơn tùy nguy cơ.
 - **Mỡ máu:** không có trong gói. Việt Nam chưa có quy định tuổi bắt đầu mà chúng tôi tìm được; USPSTF dùng mức nguy cơ tim mạch ở tuổi 40–75 để quyết định dùng statin.
 - **Ung thư cổ tử cung (nữ):** phác đồ dựa trên tài liệu Bộ Y tế bắt đầu từ 21 tuổi (nữ đã quan hệ tình dục), 2–3 năm một lần tùy phương pháp; WHO khuyên xét nghiệm HPV từ 30 tuổi, 5–10 năm một lần.
 - **Ung thư tuyến vú (nữ):** khám tuyến vú 1–3 năm một lần từ 25 tuổi; từ 40 tuổi khám mỗi năm và chụp X-quang tuyến vú 1–2 năm một lần nếu có điều kiện (hướng dẫn của Bộ Y tế, 8/2026).

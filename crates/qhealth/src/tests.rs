@@ -1424,3 +1424,11 @@ async fn guests_read_everything_and_keep_nothing() {
         std::fs::remove_dir_all(d).unwrap();
     }
 }
+
+/// Safari before 16.4 cannot read lookbehind in a regular expression and drops
+/// the whole script with it.
+#[test]
+fn the_script_has_no_lookbehind() {
+    let script = include_str!("../../../web/js/app.js");
+    assert!(!script.contains("(?<!") && !script.contains("(?<="));
+}

@@ -13,8 +13,7 @@ Updated: 2026-12-30. Tasks done: [HISTORY.md](HISTORY.md). Why things are as the
 |---|---|---|
 | Read the emergency page and the medicine pages | a medical professional, asked by the owner | Written from the listed sources, never read by one |
 | Read the dish filter by illness and its limits (`/huong-dan/loc-mon-theo-benh`) before it is installed | a medical professional, asked by the owner | The limits per dish are our own split |
-| Diabetes screening on the life-stage pages and `kham-suc-khoe-dinh-ky` still follows Decision 5481/QĐ-BYT | next review | Replaced by Decision 4031/QĐ-BYT on 2026-12-25; the starting age may have changed, only read in the press |
-| Try Safari, Firefox and real phones | owner | Only Chromium so far |
+| Try a real iPhone and a real Mac | owner | The engines of Safari and Firefox were tried on Linux on 2026-12-30 (T-048); the keyboard, the notch, long press on the picture and the screen lock need a phone |
 | Sign-in with the real service | after 0.1.13 is installed | Tried with a stand-in service only |
 | Vaccination schedule by age | next review | The 2026 guidance of Cục Phòng bệnh on the schedule was not found; the page shows Circular 52/2025 and says so |
 | Tables by age of the 2026 nutrition recommendations | when published | See DECISIONS, 2026-12-30 |

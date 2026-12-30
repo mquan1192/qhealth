@@ -13,18 +13,18 @@ refs = ["bn-qd4031-dai-thao-duong", "bn-niddk-ha-duong-huyet", "bn-who-dai-thao-
 
 ## Nên ăn
 
-- **Ngũ cốc nguyên hạt** thay một phần cơm trắng: [gạo lứt](/thuc-pham/gao-lut), ngô, yến mạch.
+- **Ngũ cốc nguyên hạt** thay một phần cơm trắng: [gạo lứt](/thuc-pham/gao-lut), bánh mì đen.
 - **Rau** trong mọi bữa, để đủ [chất xơ](/dinh-duong/chat-xo).
 - **Trái cây nguyên quả**, ưu tiên loại làm đường huyết tăng chậm: [ổi](/thuc-pham/oi), lê, táo, [cam](/thuc-pham/cam).
 - **Cá, thịt nạc, đậu phụ, đậu đỗ** để có đủ đạm.
 
-## Nên hạn chế
+## Nên hạn chế hoặc tránh
 
 - Nước ngọt, trà sữa, nước ép: nên ăn cả quả thay vì uống nước ép.
 - Trái cây làm đường huyết tăng nhanh: [dưa hấu](/thuc-pham/dua-hau), vải, nhãn, [xoài](/thuc-pham/xoai). Chuối và đu đủ ở mức trung bình.
 - Bánh kẹo, mứt sấy khô, mật ong. Đường không bị cấm hẳn nhưng cần hạn chế.
-- Thịt mỡ, da, nội tạng, đồ chiên rán kỹ, dầu cọ, dầu dừa.
-- Bánh mì, khoai lang nướng.
+- Nên tránh: thịt mỡ, da, nội tạng, đồ chiên rán kỹ, dầu cọ, dầu dừa.
+- Bánh mì trắng, khoai lang nướng. Bánh mì đen nằm trong nhóm nên chọn.
 - Trứng: 2–4 quả mỗi tuần.
 - Rượu bia: có thể gây hạ đường huyết.
 
@@ -33,12 +33,12 @@ refs = ["bn-qd4031-dai-thao-duong", "bn-niddk-ha-duong-huyet", "bn-who-dai-thao-
 | Mục | Mức trong hướng dẫn của Bộ Y tế (Quyết định 4031/QĐ-BYT, 25/12/2026) |
 |---|---|
 | Bột đường | không có con số chung; nguồn và chất lượng quan trọng hơn lượng |
-| Đạm | 15–20% năng lượng, hoặc 0,8–1,5 g cho mỗi kg cân nặng; người có bệnh thận hỏi bác sĩ |
+| Đạm | mức chung cho người dân: 15–20% năng lượng, hoặc 0,8–1,5 g cho mỗi kg cân nặng; người có bệnh thận hỏi bác sĩ |
 | Chất béo | không có con số chung; hạn chế chất béo bão hòa |
 | Trái cây | không quá 20% năng lượng |
 | Chất xơ | 20–30 g |
 | Muối | dưới 5 g |
-| Rượu bia | tối đa 1–2 đơn vị, mỗi đơn vị khoảng 300 ml bia, 120 ml vang hoặc 30 ml rượu mạnh |
+| Rượu bia | không quá 1–2 đơn vị (văn bản không ghi mỗi ngày hay mỗi tuần), mỗi đơn vị khoảng 300 ml bia, 120 ml vang hoặc 30 ml rượu mạnh |
 
 Nếu thừa cân, hướng dẫn khuyên giảm 5–10% cân nặng trong 3–6 tháng. Bạn có thể xem [chỉ số BMI](/bmi) của mình.
 
@@ -65,6 +65,7 @@ Bộ Y tế khuyên đi bộ tổng cộng 150 phút mỗi tuần (khoảng 30 p
 
 ## Khi nào đi khám
 
+- Chưa có triệu chứng: xét nghiệm từ 35 tuổi, sớm hơn nếu BMI từ 23 kèm yếu tố nguy cơ như người thân ruột thịt bị tiểu đường. Bình thường thì làm lại sau 3 năm, sớm hơn tùy nguy cơ.
 - Khát nhiều, đi tiểu nhiều, mờ mắt, mệt, sụt cân không rõ lý do: đi xét nghiệm đường huyết.
 - Đã có bệnh: khám đúng hẹn, kiểm tra mắt, thận và bàn chân định kỳ.
 - Bị hạ đường huyết: báo bác sĩ sớm.

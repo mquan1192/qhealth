@@ -61,3 +61,4 @@
 | 2026-12-30 | A dish with an ingredient that has no figures, or is counted as a milder one (salted yolk, salted butter, lạp xưởng), is "not enough data", never "within" | A wrong "within" on salt can harm | `STAND_INS`, `plain` in fit.rs |
 | 2026-12-30 | Fried dishes are never offered, and for diabetes no bread, cakes or sweet soups | Oil lowers the share of carbohydrate, so fried dough passed; Decision 4031 limits bread, sweets and deep-fried food | `Condition::main` in fit.rs |
 | 2026-12-30 | Gout goes by kinds of food, not milligrams of purine | Our food table has no purines. USDA has a purine database (release 3.0, 2026) that could be added | `Checks::purine` in fit.rs |
+| 2026-12-30 | "Again after 3 years" for a normal glucose test, with "sooner depending on results and risk" | Decision 4031 says at least after 3 years, sooner by earlier results and risk; the old text said 1 to 3 years | life-stages.toml |
