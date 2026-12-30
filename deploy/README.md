@@ -48,7 +48,7 @@ The vault file is read on every unlock, so replacing it needs no restart.
 
 ## Sign-in with the QHome account
 
-Since 0.1.13 the medicines and the prescriptions open by personal permission; the
+Since 0.1.14 the medicines and the prescriptions open by personal permission; the
 two passwords of older versions are gone. **Without the settings below both parts
 stay closed for everybody**, the owner included, and nobody can keep dishes. All
 other pages work without them.
@@ -59,7 +59,7 @@ other pages work without them.
 | `/don-thuoc` | people with the switch `app:health-don`, and then the PIN |
 | "Món của tôi" | everybody who is signed in |
 
-Before installing 0.1.13, in this order:
+Before installing 0.1.14, in this order:
 
 1. The sign-in service runs a version that has the client `health` and both
    switches, and its privacy page names the kept dishes.
@@ -80,7 +80,8 @@ roll back to 0.1.12 is planned: this version does not read them, 0.1.12 needs th
 - The server needs outgoing HTTPS to `id.qhome.cloud` and the CA certificates of
   the system (`ca-certificates`).
 - Turning a switch off takes effect within ten minutes. If the sign-in service is
-  down, both parts close at once and every public page stays open.
+  down, both parts close at once and every public page stays open, also for people
+  who are signed in at another QHome site.
 - An open vault belongs to the account that opened it; another account in the same
   browser is asked for the PIN again.
 - Kept dishes: `accounts/saved/<hash>.json`, one file for each person, holding
