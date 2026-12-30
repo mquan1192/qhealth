@@ -2,8 +2,8 @@
 {% block content %}
 <header class="page-head">
   <h1>{{ page.t("Tìm kiếm") }}</h1>
-  <form class="hero-search" data-search action="{{ page.lang.base() }}/tim-kiem" method="get" role="search">
-    <label class="sr" for="sq">{{ page.t("Từ khoá") }}</label>
+  <form class="hero-search" data-search action="{{ page.lang.base() }}/tim-kiem" method="get" role="search" aria-label="{{ page.t("Tìm trong QHealth") }}">
+    <label class="sr" for="sq">{{ page.t("Từ khóa") }}</label>
     <input id="sq" name="q" type="search" value="{{ page.q }}" placeholder="{{ page.t("Ví dụ: canxi, trứng, tiêm phòng") }}" autocomplete="off" enterkeyhint="search" data-instant>
     <button type="submit">{{ page.t("Tìm") }}</button>
     <div class="instant" data-none="{{ page.t("Chưa có trang nào khớp. Thử tên bệnh, món ăn hoặc hoạt chất.") }}" role="listbox" aria-label="{{ page.t("Gợi ý") }}" hidden></div>
@@ -11,9 +11,9 @@
 </header>
 {% if let Some(e) = urgent %}
 <section class="urgent" aria-labelledby="urgent-h">
-  <h2 id="urgent-h">{{ page.t("Đang khẩn cấp? Gọi 115 ngay") }}</h2>
+  <h2 id="urgent-h">{{ page.h("Đang khẩn cấp? Gọi {sos} ngay")|safe }}</h2>
   <p>{{ page.t("Đừng chờ đọc xong. Gọi trước, rồi làm theo hướng dẫn sơ cứu.") }}</p>
-  <p class="urgent-acts"><a class="call" href="tel:115">{{ page.t("Gọi 115") }}</a> <a href="{{ page.lang.base() }}{{ e.path() }}">{{ page.f("Việc cần làm: {0}", page.t(e.name)) }}</a></p>
+  <p class="urgent-acts">{% include "partials/call.html" %} <a href="{{ page.lang.base() }}{{ e.path() }}">{{ page.f("Việc cần làm: {0}", page.t(e.name)) }}</a></p>
 </section>
 {% endif %}
 {% if locked %}<p class="callout"><a href="{{ page.lang.base() }}/thuoc?ve={{ page.lang.base() }}/tim-kiem%3Fq%3D{{ page.q.trim()|urlencode|urlencode }}">{{ page.t("Có kết quả trong mục thuốc. Mở mục thuốc để xem.") }}</a></p>{% endif %}
@@ -22,7 +22,7 @@
 {% else if hits.is_empty() && (locked || urgent.is_some()) %}
 {% else if hits.is_empty() %}
 <p role="status"><strong>{{ page.f("Chưa có trang nào về “{0}”.", page.q.trim()) }}</strong></p>
-<p class="muted">{{ page.h("Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>115</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
+<p class="muted">{{ page.h("Thử tên bệnh, món ăn hoặc hoạt chất ghi trên hộp thuốc. Nếu đang có triệu chứng nặng, đừng chờ tra cứu: gọi <strong>{sos}</strong> hoặc đến cơ sở y tế gần nhất.")|safe }}</p>
 {% else %}
 <p class="muted" role="status">{{ page.f2("{0} kết quả cho “{1}”", hits.len(), page.q.trim()) }}</p>
 <div class="split">

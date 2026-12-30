@@ -11,7 +11,7 @@
 {% for g in groups %}
 <section class="block" aria-labelledby="dg-{{ loop.index }}">
   <h2 id="dg-{{ loop.index }}">{{ page.t(g.label) }}</h2>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.t(g.label) }}">
+  <div class="table-wrap" tabindex="0" role="region" aria-label="{{ page.f("Bảng {0}", page.low(page.t(g.label))) }}">
   <table class="food-table">
     <thead><tr><th scope="col">{{ page.t("Món ăn") }}</th><th scope="col" class="num">kcal</th><th scope="col" class="num">{{ page.t("Đạm (g)") }}</th><th scope="col" class="num">{{ page.t("Muối (g)") }}</th></tr></thead>
     <tbody>{% for r in g.items %}<tr><th scope="row"><a href="{{ page.lang.base() }}/mon-an/{{ r.dish.slug }}">{{ r.dish.name }}</a> <span class="muted serving">{{ r.dish.serving }}</span>{% let heart = page.dish("mon-an", r.dish.slug.as_str()) %}{% let heart_name = r.dish.name.as_str() %}{% let heart_text = false %}{% include "partials/heart.html" %}</th><td class="num">{{ r.facts.kcal }}</td><td class="num">{{ r.facts.protein }}</td><td class="num">{{ r.facts.salt }}</td></tr>{% endfor %}</tbody>

@@ -82,6 +82,12 @@ fn check() -> Result<(), String> {
         lib.guides.len(),
         langs.join(", ")
     );
+    let today = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map_or(0, |t| (t.as_secs() / 86_400) as i64);
+    for (slug, late) in lib.reviews_due(today) {
+        println!("review due: guide {slug}, {late} days late");
+    }
     assets::Assets::load()?;
     println!("photos ok: {}", assets::PHOTOS.len());
     Ok(())

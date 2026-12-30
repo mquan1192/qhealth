@@ -303,7 +303,8 @@ pub async fn show(s: Site, Path(slug): Path<String>) -> Response {
     );
     let title = lib.f("Cách làm {0}", &[&lower_first(&r.name)]);
     let path = format!("/nau-an/{}", r.slug);
-    let page = chrome(&s, title, about, "nau-an", path);
+    let mut page = chrome(&s, title, about, "nau-an", path);
+    page.og_image = s.assets.url(&r.photo_file(&r.photo));
     // From the salt as printed, so that the page adds up.
     let salt = (lib.recipe_facts(r).salt * 10.0).round() / 10.0;
     let share = salt / SALT_A_DAY * 100.0;

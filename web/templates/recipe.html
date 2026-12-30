@@ -17,8 +17,8 @@
     <p class="credit">{{ page.t("Công thức và ảnh chụp từ video của kênh YouTube") }} <a href="{{ r.video.channel_url }}" rel="noopener" target="_blank"><strong lang="vi">{{ r.video.channel }}</strong></a>, {{ page.t("đăng lại với sự đồng ý của chủ kênh.") }}</p>
     <p class="recipe-acts">
       {% let heart = page.dish("nau-an", r.slug.as_str()) %}{% let heart_name = r.name.as_str() %}{% let heart_text = true %}{% include "partials/heart.html" %}
-      <a class="btn" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" download="{{ r.slug }}.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Tải ảnh công thức") }}</a>
-      <a class="btn btn-line" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" data-preview="xem-truoc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>{{ page.t("Xem trước ảnh") }}</a>
+      <button type="button" class="btn" data-cook="nau" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14v6.500a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3ZM2.500 11.500H5M19 11.500h2.500M9 7c0-1.500 1.200-1.500 1.200-3M13.500 7c0-1.500 1.200-1.500 1.200-3"/></svg>{{ page.t("Nấu từng bước") }}</button>
+      <a class="btn btn-line" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" data-preview="xem-truoc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Lưu công thức thành ảnh") }}</a>
       <a class="btn btn-line" href="https://www.youtube.com/watch?v={{ r.video.id }}" rel="noopener" target="_blank">{{ page.t("Xem video gốc") }}</a>
     </p>
   </div>
@@ -29,7 +29,7 @@
 
 <nav class="recipe-jump" aria-label="{{ page.t("Trong trang này") }}"><a href="#ri-h">{{ page.t("Nguyên liệu") }}</a><a href="#rs-h">{{ page.t("Cách làm") }}</a><a href="#rt-h">{{ page.t("Mẹo") }}</a><a href="#rn-h">{{ page.t("Dinh dưỡng") }}</a></nav>
 <div class="recipe-cols">
-<section class="block recipe-need" aria-labelledby="ri-h" data-portions="{{ r.servings }}" data-lang="{{ page.lang.code() }}">
+<section class="block recipe-need" aria-labelledby="ri-h" data-portions="{{ r.servings }}" data-lang="{{ page.lang.code() }}" data-dish="{{ r.slug }}">
   <div class="block-head">
     <h2 id="ri-h">{{ page.t("Nguyên liệu") }}</h2>
     <div class="portions" role="group" aria-label="{{ page.t("Số phần") }}" hidden>
@@ -38,7 +38,7 @@
       <button type="button" data-step="1" aria-label="{{ page.t("Thêm một phần") }}">+</button>
     </div>
   </div>
-  <p class="muted">{{ page.f("Lượng cho {0} phần. Chạm vào từng món để đánh dấu đã chuẩn bị xong.", r.servings) }} <span data-scaled hidden>{{ page.t("Danh sách này đã đổi theo số phần; các bước bên dưới vẫn ghi lượng gốc.") }}</span></p>
+  <p class="muted">{{ page.f("Lượng cho {0} phần. Chạm vào từng món để đánh dấu đã chuẩn bị xong.", r.servings) }} <span data-scaled hidden>{{ page.t("Danh sách này và dòng “Cần có” ở mỗi bước đã đổi theo số phần; thời gian và lời hướng dẫn vẫn theo lượng gốc.") }}</span></p>
   <div class="parts">{% for p in parts %}
     <fieldset class="panel part"><legend>{{ p.title }}</legend>
       <ul>{% for i in p.items %}<li><label><input type="checkbox"><span class="part-name">{{ i.item.name }}</span><span class="part-amount" data-unit="{{ i.item.unit }}"{% if let Some(g) = i.item.g %} data-g="{{ g }}"{% endif %}{% if let Some(q) = i.item.qty %} data-qty="{{ q }}"{% endif %}{% if i.item.assumed %} data-about{% endif %}>{{ i.amount }}</span></label></li>{% endfor %}</ul>
@@ -54,14 +54,14 @@
   </div>
   <ol class="steps">{% for s in steps %}
     <li class="step" id="buoc-{{ loop.index }}">
-      <div class="step-media step-media-{{ s.photos.len() }}">
+      <div class="step-media step-media-{{ s.photos.len() }}" data-label="{{ page.f("Ảnh bước {0}", loop.index) }}">
         {% for p in s.photos %}<img src="{{ p.url }}" alt="{{ p.alt }}" width="960" height="540" loading="lazy">{% endfor %}
         <svg class="art" viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{{ s.art|safe }}</svg>
       </div>
       <div class="step-text">
         <h3><span class="step-no" aria-hidden="true">{{ loop.index }}</span>{{ s.step.title }}</h3>
         {% if !s.step.time.is_empty() || !s.step.heat.is_empty() %}<p class="step-how">{% if !s.step.time.is_empty() %}<span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="sr">{{ page.t("Thời gian") }}: </span>{{ s.step.time }}</span>{% endif %}{% if !s.step.heat.is_empty() %}<span class="hot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5.5 6 5.5 11a5.5 5.5 0 0 1-11 0c0-2 1-3.5 2.2-4.5.3 1.5 1 2.3 1.8 2.5C10.5 9 10.5 6 12 3Z"/></svg><span class="sr">{{ page.t("Mức lửa") }}: </span>{{ s.step.heat }}</span>{% endif %}</p>{% endif %}
-        {% if !s.step.uses.is_empty() %}<p class="step-uses"><strong>{{ page.t("Cần có") }}:</strong> {{ s.step.uses.join("; ") }}</p>{% endif %}
+        {% if !s.step.uses.is_empty() %}<p class="step-uses"><strong>{{ page.t("Cần có") }}:</strong> <span data-uses>{{ s.step.uses.join("; ") }}</span></p>{% endif %}
         <ol class="step-do">{% for b in s.step.body %}<li>{{ b }}</li>{% endfor %}</ol>
         {% if !s.step.done.is_empty() %}<p class="step-done"><strong>{{ page.t("Đạt khi") }}:</strong> {{ s.step.done }}</p>{% endif %}
         {% if !s.step.tip.is_empty() %}<p class="step-tip"><strong>{{ page.t("Mẹo") }}:</strong> {{ s.step.tip }}</p>{% endif %}
@@ -107,7 +107,13 @@
   <div class="block-head"><h2 id="rp-h">{{ page.t("Cả công thức trong một ảnh") }}</h2><form method="dialog"><button class="btn btn-line">{{ page.t("Đóng") }}</button></form></div>
   <p class="muted">{{ page.t("Trên iPhone: chạm vào ảnh để mở bản lớn, nhấn giữ ảnh rồi chọn lưu vào Ảnh.") }}</p>
   <a href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" target="_blank"><img src="{{ page.lang.base() }}/nau-an/{{ r.slug }}/xem-truoc.png" alt="{{ page.f("Ảnh công thức {0}", r.name) }}" width="900" height="1950" loading="lazy"></a>
-  <a class="btn" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" download="{{ r.slug }}.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Tải ảnh công thức") }}</a>
+  <a class="btn" data-save data-busy-text="{{ page.t("Đang tạo ảnh…") }}" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" download="{{ r.slug }}.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Tải ảnh công thức") }}</a>
+</dialog>
+<dialog class="cook" id="nau" aria-labelledby="nau-h" data-of="{{ page.t("Bước {0} / {1}") }}">
+  <div class="cook-head"><p class="cook-at" aria-live="polite" data-cook-at></p><form method="dialog"><button class="btn btn-line">{{ page.t("Đóng") }}</button></form></div>
+  <h2 class="sr" id="nau-h">{{ page.f("Nấu từng bước: {0}", r.name) }}</h2>
+  <div class="cook-body" data-cook-body tabindex="-1"></div>
+  <div class="cook-nav"><button type="button" class="btn btn-line" data-cook-go="-1">{{ page.t("Bước trước") }}</button><button type="button" class="btn" data-cook-go="1" data-last="{{ page.t("Xong món") }}" data-next="{{ page.t("Bước tiếp") }}">{{ page.t("Bước tiếp") }}</button></div>
 </dialog>
 </article>
 {% endblock %}

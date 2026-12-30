@@ -5,8 +5,8 @@
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.description }}</p>
 </header>
-<p class="callout">{{ page.h("Video chỉ phát khi bạn bấm vào (chế độ không cookie của YouTube). Lời khuyên trong video là của người nói; với liều vitamin hay thuốc, hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trong mục <a href='/dinh-duong'>Dinh dưỡng</a>.")|safe }}</p>
-{% if !any_videos %}<p class="callout">{{ page.t("Video đang được xem và đối chiếu người đăng trước khi đưa lên. Trong lúc chờ, bạn có thể mở trực tiếp các kênh dưới đây.") }}</p>{% endif %}
+{% if any_videos %}<p class="callout">{{ page.h("Video chỉ phát khi bạn bấm vào (chế độ không cookie của YouTube). Lời khuyên trong video là của người nói; với liều vitamin hay thuốc, hãy đối chiếu với nhu cầu khuyến nghị của Bộ Y tế trong mục <a href='/dinh-duong'>Dinh dưỡng</a>.")|safe }}</p>{% endif %}
+<p class="callout">{{ page.t("Danh sách này giúp bạn tìm kênh có người đứng tên rõ ràng. Mỗi kênh mở trên YouTube; lời khuyên trong video là của người nói, không phải của QHealth.") }}</p>
 {% for cv in channels %}{% if !cv.videos.is_empty() %}
 <section class="block channel" aria-labelledby="ch-{{ cv.c.slug }}">
   <div class="block-head">
@@ -22,7 +22,7 @@
       <div class="video-body">
         <h3><a href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener" target="_blank"{{ page.mark(v.title)|safe }}>{{ v.title }}</a></h3>
         {% if !v.summary.is_empty() %}<p>{{ v.summary }}</p>{% endif %}
-        <p class="tags">{% if !v.date.is_empty() %}<span>{{ v.date }}</span>{% endif %}{% for t in v.tags %}<span>{{ t }}</span>{% endfor %}</p>
+        <p class="tags">{% if !v.date.is_empty() %}<span>{{ page.day(v.date) }}</span>{% endif %}{% for t in v.tags %}<span>{{ t }}</span>{% endfor %}</p>
       </div>
     </li>
   {% endfor %}
