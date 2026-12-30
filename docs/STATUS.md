@@ -5,8 +5,7 @@ Updated: 2026-12-30. Tasks done: [HISTORY.md](HISTORY.md). Why things are as the
 ## Now
 
 - Running at the owner's home: 0.1.12, since 2026-12-29.
-- On main, not tagged: 0.1.13 (sign-in, kept dishes, medicines and prescriptions by personal permission).
-- In review: the fixes of the audit of 0.1.12 (T-045).
+- On main, waiting for its tag and the install: 0.1.13 (sign-in, kept dishes, medicines and prescriptions by personal permission; the fixes of the audit of 0.1.12, T-045). The sign-in service has to be ready first, see `deploy/README.md`.
 
 ## Open
 
