@@ -11,11 +11,12 @@ use axum::http::request::Parts;
 use axum::http::{HeaderMap, HeaderName, HeaderValue, StatusCode, Uri};
 use axum::middleware::{self, Next};
 use axum::response::{IntoResponse, Redirect, Response};
-use axum::routing::{any, get, post};
+use axum::routing::{any, get, post, put};
 use qhealth_content::{Lang, Library};
 use serde::Deserialize;
 use tower_http::compression::CompressionLayer;
 
+use crate::account::{self, Account};
 use crate::assets::Assets;
 use crate::config::Config;
 use crate::gate::{self, Gate};
@@ -40,6 +41,8 @@ pub struct AppState {
     pub gate: Gate,
     /// The password in front of the vault, before its PIN.
     pub vault_gate: Gate,
+    /// Sign-in and the kept dishes; `None` when it is not set up.
+    pub account: Option<Account>,
     pub pictures: Pictures,
 }
 
@@ -86,6 +89,16 @@ impl Site {
 
     pub fn shared(&self) -> Shared {
         self.state.clone()
+    }
+
+    #[cfg(test)]
+    pub fn for_test(state: Shared, headers: HeaderMap) -> Self {
+        Self {
+            state,
+            lang: Lang::Vi,
+            headers,
+            client: None,
+        }
     }
 }
 
@@ -164,6 +177,9 @@ fn site() -> Router<Shared> {
         .route("/nguon", get(pages::sources))
         .route("/tim-kiem", get(pages::search))
         .route("/api/goi-y", get(pages::suggest))
+        .route("/mon-cua-toi", get(account::mine))
+        .route("/mon-cua-toi/tai-ve", get(account::download))
+        .route("/mon-cua-toi/xoa-het", post(account::erase))
         .route("/don-thuoc", get(vault_web::show))
         .route("/don-thuoc/mat-khau", post(gate::unlock_vault))
         .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
@@ -189,6 +205,15 @@ pub fn router(state: Shared) -> Router {
                 .route(&home, hidden.clone())
                 .route(&format!("{base}/{{*rest}}"), hidden)
         };
+    }
+    if let Some(a) = &state.account {
+        router = router
+            .merge(a.qid.routes())
+            .route("/api/mon-yeu-thich", get(account::keys))
+            .route(
+                "/api/mon-yeu-thich/{kind}/{slug}",
+                put(account::keep).delete(account::drop_one),
+            );
     }
     router
         .route("/giao-dien", get(theme))

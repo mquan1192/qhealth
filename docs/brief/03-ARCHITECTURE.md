@@ -11,6 +11,7 @@
 crates/
   qhealth/           binary: config, router, pages, vault pages, CLI
   qhealth-content/   content model, embedded files, validation, search, Markdown
+  (vendor/qid-client  sign-in with the QHome account, copied; see 06-ACCOUNT)
   qhealth-vault/     envelope crypto, vault data model, PIN guard
 web/
   templates/         Askama templates
@@ -25,7 +26,7 @@ config/example/      qhealth.toml, vault-sample.toml (fake data)
 
 Only Vietnamese is shown (`Lang::SHOWN`, since 2026-12-25): `/en/…` and `/ja/…` redirect (307) to the Vietnamese page, and translations are not read. With those languages shown, every page is also at `/en/…` and `/ja/…` with the same slug. The address alone decides the language: no cookie, no redirect by browser language. At start-up `Library::load_all` builds one library with its own search index per language; a missing or stale translation stops the build in tests and in `qhealth check`.
 
-`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/muc` (every section, for the tab bar of phones) · `/thuoc[/<slug>]` (password, except four pages), `/thuoc/mo-khoa` (POST) · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mat-khau`, `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
+`/` · `/dinh-duong[/<slug>]` · `/thuc-pham[/<slug>]` (`?chat=<nutrient>` ranks) · `/theo-tuoi[/<slug>]` · `/muc` (every section, for the tab bar of phones) · `/thuoc[/<slug>]` (password, except four pages), `/thuoc/mo-khoa` (POST) · `/thuc-pham-chuc-nang[/<slug>]` · `/bac-si` · `/bo-y-te` · `/huong-dan/<slug>` · `/nguon` · `/tim-kiem?q=` · `/api/goi-y?q=` · `/don-thuoc` (GET), `/don-thuoc/mat-khau`, `/don-thuoc/mo-khoa` and `/don-thuoc/khoa` (POST) · `/mon-cua-toi`, `/mon-cua-toi/tai-ve`, `/mon-cua-toi/xoa-het` (POST) and, with sign-in set up, `/auth/…`, `/api/me`, `/api/mon-yeu-thich[/<kind>/<slug>]` · `/giao-dien?chon=` · `/healthz` · `/assets/<hashed>` · `/favicon.svg`, `/robots.txt`.
 
 ## Search
 
@@ -47,7 +48,7 @@ CSS/JS/images are embedded with content-hashed names (`app.<16 hex>.css`, `immut
 
 ## Crates (all MIT or Apache-2.0; `deny.toml` enforces licences)
 
-axum, tokio, tower, tower-http (compression), askama, serde, toml, serde_json, pulldown-cmark, sha2; vault: argon2, chacha20poly1305, hkdf, getrandom (RustCrypto).
+axum, tokio, tower, tower-http (compression), askama, serde, toml, serde_json, pulldown-cmark, sha2; vault: argon2, chacha20poly1305, hkdf, getrandom (RustCrypto); sign-in: openidconnect, reqwest with rustls and ring (through qid-client).
 
 ## Release and deploy
 

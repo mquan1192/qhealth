@@ -39,7 +39,7 @@
       <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }} · {{ c.time }}</span>
       <span class="card-sub">{{ c.r.summary }}</span>
       <span class="card-meta">{{ page.f2("{0} · kênh {1}", page.t(c.r.group.label()), c.r.video.channel) }}</span>
-    </a></li>{% endfor %}
+    </a>{% let heart = page.dish("nau-an", c.r.slug.as_str()) %}{% let heart_name = c.r.name.as_str() %}{% let heart_text = false %}{% include "partials/heart.html" %}</li>{% endfor %}
   </ul>
 {% if last > 1 %}
   <nav class="pager" aria-label="{{ page.t("Trang") }}">

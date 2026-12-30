@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="vault">
+  <div class="vault-card">
+    <svg class="vault-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15.2 4 9.4A4.4 4.4 0 0 1 12 6.8a4.4 4.4 0 0 1 8 2.6C20 15.2 12 20 12 20Z"/></svg>
+    <h1>{{ page.title }}</h1>
+    <p class="muted">{{ page.t("Đăng nhập để lưu món yêu thích. Lưu ở máy tính thì điện thoại cũng thấy.") }}</p>
+    <p><a class="btn" href="/auth/login?next={{ page.here() }}">{{ page.t("Đăng nhập") }}</a></p>
+    <p class="fine">{{ page.t("QHealth chỉ lưu tên món và lúc bạn thêm. Các mục còn lại vẫn xem được, không cần đăng nhập.") }}</p>
+  </div>
+</section>
+{% endblock %}

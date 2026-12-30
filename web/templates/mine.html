@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block content %}
+<nav class="crumbs" aria-label="{{ page.t("Đường dẫn") }}"><a href="{{ page.lang.base() }}/">{{ page.t("Trang chủ") }}</a> › <span>{{ page.title }}</span></nav>
+<header class="page-head t-food">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.description }}</p>
+  {% if all > 0 %}<form class="hero-search" action="{{ page.lang.base() }}/mon-cua-toi" method="get" role="search">
+    <label class="sr" for="mq">{{ page.t("Tìm trong món đã lưu") }}</label>
+    <input id="mq" name="q" type="search" value="{{ q }}" placeholder="{{ page.t("Tên món đã lưu") }}" autocomplete="off" enterkeyhint="search" maxlength="100">
+    {% if !group.is_empty() %}<input type="hidden" name="nhom" value="{{ group }}">{% endif %}
+    <button type="submit">{{ page.t("Tìm món") }}</button>
+  </form>{% endif %}
+</header>
+{% if all == 0 %}
+<section class="block">
+  <h2>{{ page.t("Chưa lưu món nào") }}</h2>
+  <p>{{ page.t("Bấm hình trái tim ở một món để lưu món đó vào đây.") }}</p>
+  <p><a class="btn" href="{{ page.lang.base() }}/nau-an">{{ page.t("Xem công thức nấu ăn") }}</a></p>
+</section>
+{% else %}
+{% if chips.len() > 1 || !group.is_empty() %}<section class="filters" aria-label="{{ page.t("Lọc món") }}">
+  <div class="filter">
+    <h2 id="mf">{{ page.t("Nhóm món") }}</h2>
+    <ul class="age-chips" aria-labelledby="mf">{% for c in chips %}
+      <li>{% if c.count == 0 && !c.on %}<span class="chip-off">{{ page.t(c.label) }} <span class="n">0</span></span>{% else %}<a href="{{ c.href }}"{% if c.on %} aria-current="true"{% endif %}>{{ page.t(c.label) }} <span class="n">{{ c.count }}</span>{% if c.on %} <span class="x" aria-hidden="true">×</span><span class="sr">{{ page.t("đang chọn, bấm để bỏ") }}</span>{% endif %}</a>{% endif %}</li>{% endfor %}
+    </ul>
+  </div>
+</section>{% endif %}
+<section class="block" aria-labelledby="found">
+  <div class="found">
+    <h2 id="found">{% if q.is_empty() %}{{ page.f("{0} món", cards.len()) }}{% else %}{{ page.f2("{0} món cho “{1}”", cards.len(), q) }}{% endif %}</h2>
+    {% if !q.is_empty() || !group.is_empty() %}<a href="{{ page.lang.base() }}/mon-cua-toi">{{ page.t("Xem tất cả món đã lưu") }}</a>{% endif %}
+  </div>
+  {% if cards.is_empty() %}<p>{{ page.t("Không món đã lưu nào khớp. Thử tên khác hoặc bỏ nhóm đang chọn.") }}</p>{% endif %}
+  <ul class="cards recipe-cards">{% for c in cards %}
+    <li><a class="card recipe-card{% if c.photo.is_none() %} no-photo{% endif %}" href="{{ page.lang.base() }}/{{ c.key }}">
+      {% if let Some(p) = c.photo %}<img src="{{ p }}" alt="" width="480" height="270"{% if loop.index > 4 %} loading="lazy"{% endif %} decoding="async">{% endif %}
+      <span class="card-title">{{ c.name }}</span>
+      <span class="card-meta">{{ c.meta }}</span>
+      <span class="card-meta">{{ page.t(c.group.1) }}</span>
+    </a>{% let heart = c.key.as_str() %}{% let heart_name = c.name %}{% let heart_text = false %}{% include "partials/heart.html" %}</li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+<section class="block panel account" aria-labelledby="ac-h">
+  <h2 id="ac-h">{{ page.t("Tài khoản") }}</h2>
+  <p>{{ page.t("Đang đăng nhập bằng") }} <strong>{{ email }}</strong></p>
+  <form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form>
+  <h3>{{ page.t("Dữ liệu của bạn") }}</h3>
+  <p class="muted">{{ page.t("QHealth chỉ lưu tên món và lúc bạn thêm, trên máy chủ của trang. Không lưu thuốc, bệnh hay đơn thuốc theo tài khoản.") }}</p>
+  {% if all > 0 %}<p><a class="btn btn-line" href="{{ page.lang.base() }}/mon-cua-toi/tai-ve">{{ page.t("Tải dữ liệu về") }}</a></p>
+  <details class="erase"><summary>{{ page.t("Xoá hết món đã lưu") }}</summary>
+    <p>{{ page.f("Xoá cả {0} món trên mọi máy. Không lấy lại được. Bản sao lưu hằng đêm giữ 7 bản rồi tự hết.", all) }}</p>
+    <form method="post" action="{{ page.lang.base() }}/mon-cua-toi/xoa-het"><button class="btn btn-danger">{{ page.f("Xoá {0} món", all) }}</button></form>
+  </details>{% endif %}
+</section>
+{% endblock %}

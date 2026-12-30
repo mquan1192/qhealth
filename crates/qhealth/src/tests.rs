@@ -1300,3 +1300,109 @@ async fn the_rail_keeps_locked_medicines_out() {
         }
     }
 }
+
+/// The site with sign-in set up, and a sign-in service that never answers.
+/// Signing in for real is tried with a stand-in outside this repository
+/// (docs/brief/06-ACCOUNT.md).
+fn with_account(name: &str, guests: &str) -> (Router, std::path::PathBuf) {
+    let dir = std::env::temp_dir().join(format!("qhealth-with-{name}-{}", std::process::id()));
+    let mut cfg = Config::local();
+    cfg.public_origin = "https://health.example".into();
+    cfg.secure_cookies = true;
+    cfg.account = crate::account::Settings::from_lookup(&cfg.public_origin, |k| {
+        Some(match k {
+            "QID_ISSUER" => "http://localhost:1/".into(),
+            "QID_CLIENT_ID" | "QID_CLIENT_SECRET" => "x".into(),
+            "QID_REDIRECT_URL" => "https://health.example/auth/callback".into(),
+            "QHEALTH_ACCOUNT_DIR" => dir.to_str()?.to_owned(),
+            "QHEALTH_GUEST_LOGIN" => guests.to_owned(),
+            _ => return None,
+        })
+    })
+    .unwrap();
+    (crate::app::router(crate::state(cfg).unwrap()), dir)
+}
+
+#[tokio::test]
+async fn without_sign_in_the_site_has_no_trace_of_it() {
+    let f = fixture("noaccount", false);
+    for uri in ["/", "/nau-an", "/nau-an/bo-luc-lac", "/mon-an", "/muc"] {
+        let (_, _, body) = get(&f.app, uri).await;
+        for trace in ["data-heart=", "/auth/", "mon-cua-toi", "data-guests"] {
+            assert!(!body.contains(trace), "{uri}: {trace}");
+        }
+    }
+    for uri in [
+        "/mon-cua-toi",
+        "/api/mon-yeu-thich",
+        "/api/me",
+        "/auth/login",
+    ] {
+        assert_eq!(get(&f.app, uri).await.0, StatusCode::NOT_FOUND, "{uri}");
+    }
+}
+
+#[tokio::test]
+async fn guests_read_everything_and_keep_nothing() {
+    let (app, dir) = with_account("guests", "0");
+    let heart = r#"data-heart="nau-an/bo-luc-lac""#;
+    let (status, h, body) = get(&app, "/nau-an/bo-luc-lac").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains(heart) && !body.contains("data-guests"));
+    // A shared cache may keep the page, so a cookie must not change it.
+    assert_eq!(h[header::CACHE_CONTROL], crate::pages::PAGE_CACHE);
+    let req = Request::get("/nau-an/bo-luc-lac")
+        .header(header::COOKIE, "__Host-qid_session=x; qid_sso=1")
+        .body(Body::empty())
+        .unwrap();
+    assert_eq!(send(&app, req).await.2, body);
+    // Health topics have no heart.
+    for uri in [
+        "/thuoc/paracetamol",
+        "/benh",
+        "/thuc-pham-chuc-nang",
+        "/huong-dan/khan-cap",
+    ] {
+        let (status, _, body) = get(&app, uri).await;
+        assert_eq!(status, StatusCode::OK, "{uri}");
+        assert!(!body.contains("data-heart="), "{uri}");
+    }
+    let (status, h, body) = get(&app, "/mon-cua-toi").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains("/auth/login?next=/mon-cua-toi"));
+    assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+    let key = "/api/mon-yeu-thich/nau-an/bo-luc-lac";
+    for (method, uri, origin, want) in [
+        ("GET", "/api/mon-yeu-thich", "", StatusCode::UNAUTHORIZED),
+        ("GET", "/mon-cua-toi/tai-ve", "", StatusCode::UNAUTHORIZED),
+        (
+            "PUT",
+            key,
+            "https://health.example",
+            StatusCode::UNAUTHORIZED,
+        ),
+        ("PUT", key, "https://law.example", StatusCode::FORBIDDEN),
+        ("DELETE", key, "", StatusCode::FORBIDDEN),
+        (
+            "POST",
+            "/mon-cua-toi/xoa-het",
+            "null",
+            StatusCode::FORBIDDEN,
+        ),
+    ] {
+        let mut req = Request::builder().method(method).uri(uri);
+        if !origin.is_empty() {
+            req = req.header(header::ORIGIN, origin);
+        }
+        let (status, h, _) = send(&app, req.body(Body::empty()).unwrap()).await;
+        assert_eq!(status, want, "{method} {uri} {origin}");
+        assert_eq!(h[header::CACHE_CONTROL], "no-store", "{uri}");
+    }
+    let (_, _, body) = get(&with_account("guests-on", "1").0, "/nau-an").await;
+    assert!(body.contains(" data-guests>"));
+    assert_eq!(std::fs::read_dir(dir.join("saved")).unwrap().count(), 0);
+    for d in ["guests", "guests-on"] {
+        let d = std::env::temp_dir().join(format!("qhealth-with-{d}-{}", std::process::id()));
+        std::fs::remove_dir_all(d).unwrap();
+    }
+}

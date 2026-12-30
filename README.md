@@ -33,6 +33,7 @@
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này cần mật khẩu, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, hỏi mật khẩu rồi mã PIN 6 số, tự ẩn và khóa lại. |
+| ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có trong mã từ bản 0.1.13, tắt cho tới khi máy chủ được đặt cấu hình. |
 | 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
 
@@ -94,6 +95,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
 | Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
 | Đặt, đổi mật khẩu mục thuốc, đơn thuốc | `QHEALTH_MEDICINE_PASSWORD`, `QHEALTH_VAULT_PASSWORD` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
+| Bật, tắt đăng nhập và món yêu thích | `QID_…`, `QHEALTH_GUEST_LOGIN` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
 | Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
 
 ## 📁 Cấu trúc
@@ -103,6 +105,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | `crates/qhealth` | Máy chủ, các trang, dòng lệnh |
 | `crates/qhealth-content` | Mô hình nội dung, kiểm tra, tìm kiếm, bản dịch |
 | `crates/qhealth-vault` | Mã hóa đơn thuốc, chống dò PIN |
+| `vendor/qid-client` | Thư viện đăng nhập chung của QHome, chép từ repo khác, không sửa ở đây |
 | `content/` | Nội dung kèm nguồn; bản dịch ở `content/i18n/` |
 | `web/` | Khung trang, CSS, JavaScript |
 | `docs/` | Mục tiêu, kiến trúc, nghiên cứu, kết quả rà soát |
@@ -124,6 +127,7 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 | Quy tắc nội dung và nguồn | [`docs/brief/02-CONTENT.md`](docs/brief/02-CONTENT.md) |
 | Kiến trúc | [`docs/brief/03-ARCHITECTURE.md`](docs/brief/03-ARCHITECTURE.md) |
 | Bảo mật khu đơn thuốc | [`docs/brief/04-VAULT.md`](docs/brief/04-VAULT.md) |
+| Đăng nhập và món yêu thích | [`docs/brief/06-ACCOUNT.md`](docs/brief/06-ACCOUNT.md) |
 | Quy tắc cho Claude | [`CLAUDE.md`](CLAUDE.md) |
 
 ## ⚠️ Giới hạn
@@ -131,6 +135,7 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Bản tiếng Anh và tiếng Nhật đang ẩn, do Claude dịch, chưa có người có chuyên môn y khoa đọc lại và có thể cũ hơn bản tiếng Việt.
 - Số liệu nhu cầu dinh dưỡng chưa đối chiếu với sách in năm 2016; số liệu thực phẩm chủ yếu lấy từ dữ liệu của Bộ Nông nghiệp Mỹ (USDA).
 - Mới thử trên Chromium, chưa thử Safari, Firefox và điện thoại thật.
+- Đăng nhập mới thử với nơi đăng nhập giả, chưa thử với tài khoản thật.
 - Mật khẩu mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa đặt mật khẩu trên máy chủ thì mục thuốc đóng.
 - Người đã biết mật khẩu đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.

@@ -40,6 +40,10 @@ pub struct Chrome<'a> {
     pub js: &'a str,
     pub icon: &'a str,
     pub noindex: bool,
+    /// Sign-in is set up: the page loads its script and has the hearts.
+    pub account: bool,
+    /// Guests see "Đăng nhập" and the hearts too.
+    pub guests: bool,
     pub q: String,
     /// Pages of the same group, for the rail.
     pub near: Vec<Near>,
@@ -175,6 +179,11 @@ impl Chrome<'_> {
         }
     }
 
+    /// The key of a dish for its heart (account.rs).
+    pub fn dish(&self, kind: &str, slug: &str) -> String {
+        format!("{kind}/{slug}")
+    }
+
     /// The decimal separator.
     pub fn point(&self) -> &'static str {
         if self.translated() { "." } else { "," }
@@ -264,6 +273,8 @@ pub fn chrome<'a>(
         js: s.assets.url("js/app.js"),
         icon: s.assets.url("static/favicon.svg"),
         noindex: false,
+        account: s.account.is_some(),
+        guests: s.account.as_ref().is_some_and(|a| a.guests),
         q: String::new(),
         near: Vec::new(),
     }
@@ -663,7 +674,7 @@ pub struct FactsView {
 }
 
 impl FactsView {
-    fn of(s: &Site, d: &Dish) -> Self {
+    pub fn of(s: &Site, d: &Dish) -> Self {
         let f = s.lib().dish_facts(d);
         let n = |v: f64| s.lang.num(v);
         Self {

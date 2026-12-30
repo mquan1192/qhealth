@@ -30,6 +30,9 @@ pub struct Config {
     /// ([`crate::gate::VAULT`]).
     #[serde(skip)]
     pub vault_password: Option<String>,
+    /// Sign-in with the QHome account, from the environment. `None`: off.
+    #[serde(skip)]
+    pub account: Option<crate::account::Settings>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -99,6 +102,7 @@ impl Config {
             vault: None,
             medicine_password: None,
             vault_password: None,
+            account: None,
         }
     }
 }

@@ -16,6 +16,7 @@
     </dl>
     <p class="credit">{{ page.t("Công thức và ảnh chụp từ video của kênh YouTube") }} <a href="{{ r.video.channel_url }}" rel="noopener" target="_blank"><strong lang="vi">{{ r.video.channel }}</strong></a>, {{ page.t("đăng lại với sự đồng ý của chủ kênh.") }}</p>
     <p class="recipe-acts">
+      {% let heart = page.dish("nau-an", r.slug.as_str()) %}{% let heart_name = r.name.as_str() %}{% let heart_text = true %}{% include "partials/heart.html" %}
       <a class="btn" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" download="{{ r.slug }}.png"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 20h14"/></svg>{{ page.t("Tải ảnh công thức") }}</a>
       <a class="btn btn-line" href="{{ page.lang.base() }}/nau-an/{{ r.slug }}/cong-thuc.png" data-preview="xem-truoc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>{{ page.t("Xem trước ảnh") }}</a>
       <a class="btn btn-line" href="https://www.youtube.com/watch?v={{ r.video.id }}" rel="noopener" target="_blank">{{ page.t("Xem video gốc") }}</a>

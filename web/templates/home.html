@@ -21,7 +21,7 @@
       <img src="{{ c.photo }}" alt="" width="480" height="270" loading="lazy" decoding="async">
       <span class="card-title">{{ c.r.name }}</span>
       <span class="card-meta">≈{{ c.facts.kcal }} kcal · {{ c.time }}</span>
-    </a></li>{% endfor %}
+    </a>{% let heart = page.dish("nau-an", c.r.slug.as_str()) %}{% let heart_name = c.r.name.as_str() %}{% let heart_text = false %}{% include "partials/heart.html" %}</li>{% endfor %}
   </ul>
 </section>
 

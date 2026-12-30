@@ -8,6 +8,8 @@ secure_cookies = true
 # Hai mật khẩu không ghi ở đây mà đặt trong /etc/qhome/health.env (deploy/README.md):
 # QHEALTH_MEDICINE_PASSWORD (mục thuốc) và QHEALTH_VAULT_PASSWORD (đơn thuốc,
 # hỏi trước mã PIN). Chưa đặt thì mục đó đóng.
+# Đăng nhập bằng tài khoản QHome cũng đặt ở health.env (QID_…, QHEALTH_GUEST_LOGIN);
+# chưa đặt thì tắt, trang chạy như không có đăng nhập.
 
 [vault]
 # Tệp đơn thuốc đã mã hoá (kết quả của `qhealth vault seal`).

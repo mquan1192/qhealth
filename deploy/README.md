@@ -1,8 +1,8 @@
 # Installing QHealth on a QHome web host
 
 This follows the QHome site contract. Site id `health`, host
-`health.qhome.cloud`, public since 2026-12-22 except `/don-thuoc` (see
-"Cloudflare Access"), listening on `127.0.0.1:8095`. Nothing here is specific to one machine; the operator
+`health.qhome.cloud`, public since 2026-12-22, listening on `127.0.0.1:8095`.
+Medicines and prescriptions ask for a password (see "The two passwords"). Nothing here is specific to one machine; the operator
 keeps the real files.
 
 ## Layout
@@ -13,9 +13,10 @@ keeps the real files.
 | `/opt/health/releases/<tag>/recipes/` | the recipe photos, read by the server; must stay beside the `qhealth` file of the same release (it does not start without them) | root, read-only |
 | `/opt/health/current` | symlink to the running release | root |
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
-| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc`; `QHEALTH_VAULT_PASSWORD=<text>`, the password asked for before the PIN on `/don-thuoc` | root, 0600 |
+| `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; `QHEALTH_MEDICINE_PASSWORD=<text>`, the password of `/thuoc`; `QHEALTH_VAULT_PASSWORD=<text>`, the password asked for before the PIN on `/don-thuoc`; the settings of "Sign-in with the QHome account" | root, 0600 |
 | `/var/lib/health/vault.qhv` | the sealed prescription vault | health, 0600 |
 | `/var/lib/health/vault-guard.json` | failure counter, written by the server | health, 0600 |
+| `/var/lib/health/accounts/` | dishes kept by signed-in people, and seven nightly copies | health, 0700 |
 
 Keep `health.env` out of the backups that hold `vault.qhv`: the vault opens
 only with both the PIN and the pepper.
@@ -72,20 +73,31 @@ is a light lock for passers-by. The vault password keeps strangers away from
 the PIN form, so that they cannot lock the family out by guessing PINs; the
 prescriptions themselves are protected by the PIN and the pepper.
 
-## Cloudflare Access
+## Sign-in with the QHome account
 
-The site is public; only the prescription vault stays behind Access. One
-self-hosted application with these three destinations (each covers the paths
-below it):
+Off until the three settings below are in `/etc/qhome/health.env`; without them
+the site behaves as before. With them, a signed-in person can keep dishes in
+"Món của tôi" and find them on every device. The two passwords and the PIN do
+not change: signing in opens neither medicines nor prescriptions.
 
-- `health.qhome.cloud/don-thuoc`
-- `health.qhome.cloud/en/don-thuoc`
-- `health.qhome.cloud/ja/don-thuoc`
+| Variable | What |
+|---|---|
+| `QID_CLIENT_ID`, `QID_CLIENT_SECRET` | the client of this site at `https://id.qhome.cloud` |
+| `QID_REDIRECT_URL` | `<public_origin>/auth/callback`; the server does not start with another value |
+| `QID_IDP_HINT` | id of the Google provider there; goes straight to Google |
+| `QHEALTH_GUEST_LOGIN` | `1` shows "Đăng nhập" and the hearts to guests; `0` or missing hides them. A signed-in person always sees the hearts |
+| `QHEALTH_ACCOUNT_DIR` | optional, default `/var/lib/health/accounts` |
 
-They hold every route of the vault in `crates/qhealth/src/app.rs`: `GET
-/don-thuoc` (the only one that shows prescriptions), `POST
-/don-thuoc/mat-khau`, `POST /don-thuoc/mo-khoa`, `POST /don-thuoc/khoa`. No JSON endpoint returns vault
-data. Create the application before the host name goes public.
+- The server needs outgoing HTTPS to `id.qhome.cloud` and the CA certificates of
+  the system (`ca-certificates`).
+- If the sign-in service is down, every public page stays open.
+- Kept dishes: `accounts/saved/<hash>.json`, one file for each person, holding
+  only addresses of dishes and times. No name, no email. A copy is made each
+  night after 03:00 (Vietnam) in `accounts/backup/<date>/`, seven are kept. A
+  person who erases the list is gone from the copies after seven nights.
+- To restore: stop the service, copy the files of one night back to
+  `accounts/saved/` (owner `health`, 0600), start it.
+- To switch it off: remove the `QID_…` lines and restart. The files stay.
 
 ## Upgrade and roll back
 
@@ -104,7 +116,8 @@ ln -sfn /opt/health/releases/<old tag> /opt/health/current && systemctl restart 
 - The vault cookie is `__Host-qh_vault`: no `Domain`, `Secure`, `Path=/`.
 - Wrong PINs are counted in the guard file for the whole site, so the limit
   does not depend on the client address.
-- No call leaves the host: no AI service, no analytics. Doctor videos load
+- The server calls only the sign-in service, and only when sign-in is set up: no
+  AI service, no analytics. Doctor videos load
   from YouTube only in the visitor's browser, after a click.
 - Peak memory measured 2026-12-20: about 7 MB idle, 29 MB after serving every
   page, 92 MB during an unlock (Argon2id uses 64 MiB). `MemoryMax=192M`.

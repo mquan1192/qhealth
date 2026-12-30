@@ -4,7 +4,8 @@
 // 3. click-to-load YouTube videos (no request to YouTube before a click),
 // 4. the BMI result while typing (same bands as the server, read from the page),
 // 5. on the home page, a quick look at one age group (remembered on this device only).
-// 6. on the prescriptions, hiding them when the session ends.
+// 6. on the prescriptions, hiding them when the session ends,
+// 7. with sign-in set up: the hearts, filled for the person who is signed in.
 // Every text comes from the page, in the page's language.
 // No inline handlers (CSP script-src 'self'); text is set with textContent.
 
@@ -381,6 +382,71 @@ function setupVault(box) {
   document.addEventListener("visibilitychange", check);
 }
 
+// ---------------------------------------------------------------- hearts
+// The page is the same for everybody; /auth/qid.js says who is there
+// (window.qid) and sets data-qid on <html>, which shows the hearts.
+const HEARTS = "/api/mon-yeu-thich";
+const PENDING = "qh_tim";
+
+function setupHearts(hearts) {
+  const toast = document.querySelector("[data-toast]");
+  if (!window.qid || !toast) return;
+  let timer = 0;
+  const say = (text) => {
+    clearTimeout(timer);
+    toast.textContent = text;
+    timer = setTimeout(() => { toast.textContent = ""; }, 3500);
+  };
+  const mark = (key, on) => hearts.filter((h) => h.dataset.heart === key)
+    .forEach((h) => h.setAttribute("aria-pressed", String(on)));
+  // The sign-in page leads back here; the dish waits in this tab, not in the
+  // address, so that no link from elsewhere can save one.
+  const signIn = (key) => {
+    try { sessionStorage.setItem(PENDING, JSON.stringify({ key, at: Date.now() })); } catch { /* private mode */ }
+    location.href = `/auth/login?next=${encodeURIComponent(location.pathname + location.search)}`;
+  };
+  const set = async (key, on) => {
+    mark(key, on);
+    let status = 0;
+    try { status = (await fetch(`${HEARTS}/${key}`, { method: on ? "PUT" : "DELETE" })).status; } catch { /* offline */ }
+    if (status === 204) { say(on ? toast.dataset.on : toast.dataset.off); return; }
+    mark(key, !on);
+    if (status === 401) signIn(key); else say(toast.dataset.fail);
+  };
+  const load = async () => {
+    try {
+      const r = await fetch(HEARTS, { cache: "no-store" });
+      if (!r.ok) return;
+      const kept = new Set((await r.json()).mon);
+      hearts.forEach((h) => h.setAttribute("aria-pressed", String(kept.has(h.dataset.heart))));
+    } catch { /* offline: the hearts stay empty */ }
+  };
+  const waiting = () => {
+    try {
+      const p = JSON.parse(sessionStorage.getItem(PENDING));
+      sessionStorage.removeItem(PENDING);
+      return p && Date.now() - p.at < 600000 ? p.key : null;
+    } catch { return null; }
+  };
+  window.qid.then(async (me) => {
+    const key = waiting();
+    const busy = new Set();
+    hearts.forEach((h) => h.addEventListener("click", async () => {
+      const dish = h.dataset.heart;
+      if (!me.signed_in) { signIn(dish); return; }
+      if (busy.has(dish)) return;
+      busy.add(dish);
+      await set(dish, h.getAttribute("aria-pressed") !== "true");
+      busy.delete(dish);
+    }));
+    if (!me.signed_in) return;
+    if (hearts.length) await load();
+    if (hearts.some((h) => h.dataset.heart === key)) await set(key, true);
+    // Back from a page where a heart was pressed.
+    window.addEventListener("pageshow", (e) => { if (e.persisted && hearts.length) load(); });
+  });
+}
+
 document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-switch]").forEach(setupTheme);
@@ -392,3 +458,4 @@ document.querySelectorAll("a[data-preview]").forEach(setupPreview);
 document.querySelectorAll("[data-bmi]").forEach(setupBmi);
 document.querySelectorAll("[data-peeks]").forEach(setupPeeks);
 setupSexFilters([...document.querySelectorAll("[data-sex-filter]")]);
+setupHearts([...document.querySelectorAll("button[data-heart]")]);

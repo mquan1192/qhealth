@@ -20,7 +20,7 @@ const PER_PAGE: usize = 24;
 const PROTEIN: f64 = 20.0;
 const SALT: f64 = 1.5;
 /// Longer texts are cut: nobody searches a dish with more.
-const MAX_QUERY: usize = 100;
+pub const MAX_QUERY: usize = 100;
 
 #[derive(Deserialize)]
 pub struct ListQuery {
@@ -267,7 +267,7 @@ impl Pick {
 }
 
 /// Percent-encodes a query value; commas stay readable.
-fn encode(v: &str) -> String {
+pub fn encode(v: &str) -> String {
     use std::fmt::Write;
     v.bytes().fold(String::new(), |mut out, b| {
         match b {
@@ -303,7 +303,7 @@ pub struct RecipeCard<'a> {
     pub facts: Facts,
 }
 
-fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
+pub fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
     let lib = s.lib();
     RecipeCard {
         r,
