@@ -697,7 +697,10 @@ thead th.num { text-align: right; }
 .fit li.fit-unsure::before { content: "?"; color: var(--muted); }
 .fit + p, .recipe-fit > p:last-child { margin-top: .75rem; }
 .card-fit { font-size: .93rem; }
-.card-fit-ok { color: var(--brand); }
+.card-fit { display: flex; flex-wrap: wrap; gap: .1rem .8rem; }
+.card-fit > strong { flex-basis: 100%; }
+.card-fit > .fit-ok::before { content: "✓ " / ""; color: var(--brand); font-weight: 700; }
+.card-fit > .fit-over::before { content: "↑ " / ""; color: var(--c-food); font-weight: 700; }
 .fit-note { margin-bottom: 1rem; }
 .fit-note p { margin: 0; }
 .fit-note p + p { margin-top: .4rem; }

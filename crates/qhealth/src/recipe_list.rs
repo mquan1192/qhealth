@@ -7,13 +7,13 @@ use axum::extract::Query;
 use axum::http::StatusCode;
 use axum::response::Response;
 use qhealth_content::cook::{self, CAKE_KINDS, Main, Traits, Wish};
-use qhealth_content::fit::{Condition, Level, Topic};
+use qhealth_content::fit::{Condition, Level, State, Topic};
 use qhealth_content::*;
 use serde::Deserialize;
 
 use crate::app::{Site, html};
 use crate::pages::{Chrome, PAGE_CACHE, chrome};
-use crate::recipes::{Facts, SMALL_PHOTO, duration, level_text, over_text};
+use crate::recipes::{Facts, SMALL_PHOTO, duration, short_text};
 
 const PER_PAGE: usize = 24;
 /// Grams of protein in one portion for the filter. Label texts carry the
@@ -341,9 +341,9 @@ pub struct RecipeCard<'a> {
     /// From the first step to the plate, waiting included.
     pub time: String,
     pub facts: Facts,
-    /// For each picked condition: its name, where the dish stands, and
-    /// whether it is within every limit.
-    pub fits: Vec<(&'static str, String, bool)>,
+    /// For each picked condition: its name, and every figure with whether it
+    /// is within the limit.
+    pub fits: Vec<(&'static str, Vec<(String, bool)>)>,
 }
 
 pub fn card<'a>(s: &'a Site, r: &'a Recipe) -> RecipeCard<'a> {
@@ -515,11 +515,12 @@ pub async fn list(s: Site, Query(query): Query<ListQuery>) -> Response {
             let fits = conditions.iter().filter_map(|&c| lib.traits(i).fit(c));
             card.fits = fits
                 .map(|f| {
-                    let text = match f.over().next() {
-                        Some(over) => over_text(lib, over),
-                        None => level_text(lib, f),
-                    };
-                    (f.condition.label(), text, f.level == Level::Within)
+                    let figure =
+                        |c| short_text(lib, c).map(|text| (text, c.state == State::Within));
+                    (
+                        f.condition.label(),
+                        f.checks.iter().filter_map(figure).collect(),
+                    )
                 })
                 .collect();
             card

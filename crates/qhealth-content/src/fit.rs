@@ -147,8 +147,8 @@ impl Check {
 pub enum Level {
     /// Every check is within.
     Within,
-    /// One check is over, by no more than [`NEAR`] times its limit; it is
-    /// not one of [`Condition::main`], and the others are within.
+    /// The checks of [`Condition::main`] are within, and what is over is so
+    /// by no more than [`NEAR`] times its limit.
     Near,
     Over,
     /// Nothing decides against it, but something is not known.
@@ -893,14 +893,15 @@ impl Checks {
                 .cloned()
                 .collect(),
         };
-        let over: Vec<&Check> = checks.iter().filter(|c| c.state == State::Over).collect();
+        let near = |c: &Check| {
+            c.state == State::Within || (c.excess() <= NEAR && !condition.main().contains(&c.topic))
+        };
+        let over = checks.iter().any(|c| c.state == State::Over);
         let unsure = checks.iter().any(|c| c.state == State::Unsure);
-        let level = match over[..] {
-            [] if unsure => Level::Unsure,
-            [] => Level::Within,
-            [one] if one.excess() <= NEAR && !unsure && !condition.main().contains(&one.topic) => {
-                Level::Near
-            }
+        let level = match (over, unsure) {
+            (false, true) => Level::Unsure,
+            (false, false) => Level::Within,
+            (true, false) if checks.iter().all(near) => Level::Near,
             _ => Level::Over,
         };
         Fit {
@@ -1035,10 +1036,10 @@ mod tests {
                     assert!(f.checks.iter().all(|c| c.state == State::Within));
                 }
                 if f.level == Level::Near {
-                    assert_eq!(f.over().count(), 1);
-                    assert!(f.excess() <= NEAR);
-                    let over = f.over().next().unwrap().topic;
-                    assert!(!f.condition.main().contains(&over), "{}", r.slug);
+                    assert!(f.over().count() > 0 && f.excess() <= NEAR);
+                    assert!(f.checks.iter().all(|c| c.state != State::Unsure));
+                    let main = f.condition.main();
+                    assert!(f.over().all(|c| !main.contains(&c.topic)), "{}", r.slug);
                 }
             }
         }

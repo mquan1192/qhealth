@@ -47,7 +47,7 @@ Nếu thừa cân, hướng dẫn khuyên giảm 5–10% cân nặng trong 3–6
 - Ăn ba bữa đều đặn; có cần bữa phụ hay không là tùy từng người và thuốc đang dùng.
 - Một đĩa [cơm tấm](/mon-an/com-tam) có 250 g cơm: bớt cơm, thêm rau, bớt nước mắm ngọt.
 - Ăn [phở](/mon-an/pho-bo), bún thì bớt bánh, thêm rau và thịt nạc.
-- Khi tự nấu, mở phần "Khi có bệnh" ở trang từng món trong mục [Công thức nấu ăn](/nau-an) để xem món đó vượt mức nào. Rất ít món [qua bộ lọc](/nau-an?benh=tieu-duong); xem [cách lọc](/huong-dan/loc-mon-theo-benh).
+- Khi tự nấu, xem [các món đạt mức chính](/nau-an?benh=tieu-duong) của bộ lọc QHealth và [cách lọc](/huong-dan/loc-mon-theo-benh). Trang mỗi món có phần "Khi có bệnh" ghi món đó vượt mức nào.
 - [Chè](/mon-an/che-dau-xanh) và [cà phê sữa](/mon-an/ca-phe-sua-da) chứa nhiều đường thêm vào.
 
 ## Vận động

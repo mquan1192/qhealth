@@ -28,7 +28,7 @@
   </div>
 {% if !conditions.is_empty() %}
   <div class="callout fit-note" role="note">
-    <p>{% if total == 0 %}{{ page.t("Không món nào qua bộ lọc này.") }}{% else if within == 0 %}{{ page.t("Không món nào đạt hết các mức lọc. Dưới đây là các món chỉ vượt một mức phụ, ghi trên thẻ.") }}{% else %}{{ page.f("{0} món đạt hết các mức lọc, xếp trước. Sau đó là các món chỉ vượt một mức phụ, ghi trên thẻ.", within) }}{% endif %} {{ page.t("Món thiếu số liệu thì không có trong danh sách này.") }}</p>
+    <p>{% if total == 0 %}{{ page.t("Không món nào qua bộ lọc này.") }}{% else if within == 0 %}{{ page.t("Không món nào đạt hết các mức lọc. Các món dưới đây đạt mức chính, còn vượt mức phụ.") }}{% else %}{{ page.f("{0} món đạt hết các mức lọc, xếp trước. Các món sau đạt mức chính, còn vượt mức phụ.", within) }}{% endif %} {{ page.t("Trên thẻ: ✓ là trong mức, ↑ là vượt mức; số % tính trên calo của món. Món thiếu số liệu không có ở đây.") }}</p>
     <p>{{ page.t("Mức cho từng món do QHealth tự chia từ hướng dẫn cho cả ngày, số là ước tính, không phải chỉ định y tế.") }} <a href="{{ page.lang.base() }}/huong-dan/{{ fit_guide }}">{{ page.t("Các mức lọc và nguồn") }}</a>{% for c in conditions %} · <a href="{{ page.lang.base() }}/huong-dan/{{ c.1 }}">{{ page.f("{0}: nên ăn gì", page.t(c.0)) }}</a>{% endfor %}</p>
   </div>
 {% endif %}
@@ -43,7 +43,7 @@
       <img src="{{ c.photo }}" alt="{{ c.r.photo_alt }}" width="480" height="270"{% if loop.index > 4 %} loading="lazy"{% endif %} decoding="async">
       <span class="card-title">{{ c.r.name }}</span>
       <span class="card-meta">{{ page.f2("Mỗi phần khoảng {0} kcal, {1} g muối", c.facts.kcal, c.facts.salt) }} · {{ c.time }}</span>
-      {% for f in c.fits %}<span class="card-fit{% if f.2 %} card-fit-ok{% endif %}"><strong>{{ page.t(f.0) }}:</strong> {{ f.1 }}</span>{% endfor %}
+      {% for f in c.fits %}<span class="card-fit"><strong>{{ page.t(f.0) }}</strong>{% for c in f.1 %} <span class="{% if c.1 %}fit-ok{% else %}fit-over{% endif %}"><span class="sr">{% if c.1 %}{{ page.t("Đạt") }}{% else %}{{ page.t("Vượt") }}{% endif %}: </span>{{ c.0 }}</span>{% endfor %}</span>{% endfor %}
       <span class="card-sub">{{ c.r.summary }}</span>
       <span class="card-meta">{{ page.f2("{0} · kênh {1}", page.t(c.r.group.label()), c.r.video.channel) }}</span>
     </a>{% let heart = page.dish("nau-an", c.r.slug.as_str()) %}{% let heart_name = c.r.name.as_str() %}{% let heart_text = false %}{% include "partials/heart.html" %}</li>{% endfor %}

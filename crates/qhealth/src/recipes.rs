@@ -246,6 +246,21 @@ pub fn over_text(lib: &Library, c: &Check) -> String {
     lib.f(text, &[&lib.lang.num(c.value), &lib.lang.num(c.limit)])
 }
 
+/// "Muối 1,8 g" for a card; `None` for the kinds of food, which every listed
+/// dish passes.
+pub fn short_text(lib: &Library, c: &Check) -> Option<String> {
+    let text = match c.topic {
+        Topic::Salt => "Muối {0} g",
+        Topic::SatFat => "Béo bão hòa {0}%",
+        Topic::FreeSugar => "Đường thêm vào {0}%",
+        Topic::Carb => "Bột đường {0}%",
+        Topic::Cholesterol => "Cholesterol {0} mg",
+        Topic::PurineFoods => "Thịt, cá, đậu {0} g",
+        Topic::Fried | Topic::Cake | Topic::Avoid | Topic::Disputed => return None,
+    };
+    Some(lib.f(text, &[&lib.lang.num(c.value)]))
+}
+
 pub struct CheckView {
     /// `ok`, `over` or `unsure`, for the mark.
     pub kind: &'static str,

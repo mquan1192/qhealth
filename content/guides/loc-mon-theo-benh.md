@@ -46,7 +46,7 @@ Không hướng dẫn nào ở trên ghi mức cho từng món. **QHealth tự c
 ## Cách xếp món
 
 - **Trong mức lọc:** đạt tất cả các mức của bệnh đó.
-- **Vượt mức:** danh sách chỉ hiện món vượt đúng một mức phụ và không quá gấp đôi mức đó (cách xếp này cũng do QHealth chọn). Món vượt mức chính của bệnh thì không hiện, chỉ ghi ở trang của món.
+- **Vượt mức:** danh sách chỉ hiện món đạt hết mức chính, và không vượt mức phụ nào quá gấp đôi (cách xếp này cũng do QHealth chọn). Thẻ món ghi từng số đạt hay vượt. Món vượt mức chính của bệnh thì không hiện, chỉ ghi ở trang của món.
 - **Chưa đủ dữ liệu:** có nguyên liệu chưa có số liệu, như tôm khô, chà bông; hoặc phải tính tạm theo loại nhạt hơn, như trứng muối, bơ mặn, lạp xưởng. Món như vậy không được tính là đạt.
 - Nguyên liệu do QHealth ước lượng (dấu ≈) thì món phải còn đạt khi lượng thật nhiều hoặc ít hơn 1,5 lần.
 - Nước chấm, đồ chua, vỏ bánh, nhân bánh và sợi bún, sợi mì không ăn riêng nên không xếp.
