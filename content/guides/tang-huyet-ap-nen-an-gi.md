@@ -54,6 +54,7 @@ Bảng theo hướng dẫn của Bộ Y tế (2010). Nếu hai số rơi vào ha
 - Một tô [phở bò](/mon-an/pho-bo) hay [bún bò Huế](/mon-an/bun-bo-hue) ăn hết nước có thể đã gần hoặc bằng lượng muối cả ngày. Hãy để lại nước dùng.
 - Chấm nhẹ thay vì rưới; pha loãng nước chấm.
 - Khoảng 25 g nước mắm đã là 5 g muối.
+- Khi tự nấu, xem [món qua bộ lọc của QHealth](/nau-an?benh=huyet-ap) ở mục Công thức nấu ăn và [cách lọc](/huong-dan/loc-mon-theo-benh).
 - Xem [món nào nhiều muối](/mon-an) và [cách giảm muối](/huong-dan/muoi-duong-chat-beo).
 
 ## Khi nào đi khám

@@ -232,6 +232,11 @@ async fn recipe_filters() {
         assert_eq!(status, StatusCode::OK, "{q}");
         body
     };
+    let (_, _, body) = get(&f.app, "/nau-an?benh=tieu-duong").await;
+    assert!(body.contains("fit-note") && body.contains("QHealth tự chia"));
+    assert!(!body.contains("/nau-an/dau-chao-quay"));
+    let (_, _, body) = get(&f.app, "/nau-an/bo-luc-lac").await;
+    assert_eq!(body.matches(r#"<details class="fit">"#).count(), 4);
     let soup = "/nau-an/sup-nam-chay";
     let beef = "/nau-an/bo-luc-lac";
     let all = page("").await;

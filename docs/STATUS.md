@@ -12,6 +12,7 @@ Updated: 2026-12-31. Tasks done: [HISTORY.md](HISTORY.md). Why things are as the
 | What | Who | Note |
 |---|---|---|
 | Read the emergency page and the medicine pages | a medical professional, asked by the owner | Written from the listed sources, never read by one |
+| Read the dish filter by illness and its limits (`/huong-dan/loc-mon-theo-benh`) before it is installed | a medical professional, asked by the owner | The limits per dish are our own split |
 | Try a real iPhone and a real Mac | owner | The engines of Safari and Firefox were tried on Linux on 2026-12-30 (T-048); the keyboard, the notch, long press on the picture and the screen lock need a phone |
 | Sign-in with the real service | after 0.1.14 is installed | Tried with a stand-in service only |
 | Vaccination schedule by age | next review | The 2026 guidance of Cục Phòng bệnh on the schedule was not found; the page shows Circular 52/2025 and says so |

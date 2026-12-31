@@ -43,6 +43,7 @@ Các mức này theo Viện Dinh dưỡng Quốc gia (2025). Với người đã
 - [Thịt kho](/mon-an/thit-kho-trung) nên dùng thịt nạc hơn, hớt bớt mỡ.
 - Chọn [gỏi cuốn](/mon-an/goi-cuon) thay [nem rán](/mon-an/nem-ran), món luộc hấp thay món rán.
 - Phở, bún: không thêm nước béo.
+- Khi tự nấu, xem [món qua bộ lọc của QHealth](/nau-an?benh=mo-mau) ở mục Công thức nấu ăn và [cách lọc](/huong-dan/loc-mon-theo-benh).
 - Xem [thực phẩm nhiều chất xơ](/thuc-pham?chat=chat-xo) và [thực phẩm nhiều cholesterol](/thuc-pham?chat=cholesterol).
 
 ## Khi nào đi khám

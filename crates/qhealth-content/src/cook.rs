@@ -1,6 +1,7 @@
 //! What the recipe list filters by. Every trait is computed from the
 //! ingredients, so nobody has to tag a recipe by hand.
 
+use crate::fit::{Condition, Fit, State, Topic};
 use crate::model::{Food, FoodGroup, Recipe};
 use crate::text::{self, Syllable};
 use crate::{DishFacts, Library, search};
@@ -117,6 +118,25 @@ pub struct Traits {
     pub main: Vec<Main>,
     /// No meat, fish or sauce made from them; eggs and milk may be there.
     pub meatless: bool,
+    /// One for each condition; `None` for dips, pickles, doughs and fillings,
+    /// which are not eaten alone.
+    pub fits: Option<Vec<Fit>>,
+}
+
+impl Traits {
+    pub fn fit(&self, c: Condition) -> Option<&Fit> {
+        self.fits.as_ref()?.iter().find(|f| f.condition == c)
+    }
+
+    /// Whether a dish is known to stay within a limit that holds for
+    /// everybody (for saturated fat the one of 10 %).
+    pub fn within(&self, topic: Topic) -> bool {
+        self.fit(Condition::Pressure).is_some_and(|f| {
+            f.checks
+                .iter()
+                .any(|c| c.topic == topic && c.state == State::Within)
+        })
+    }
 }
 
 /// Filters that a search text asks for.
@@ -126,9 +146,11 @@ pub enum Wish {
     LowEnergy,
     HighProtein,
     Meatless,
+    For(Condition),
 }
 
-const WISHES: [(&str, Wish); 13] = [
+/// Longer phrases first: "cao huyết áp" before "huyết áp".
+const WISHES: [(&str, Wish); 28] = [
     ("ít muối", Wish::LowSalt),
     ("ít mặn", Wish::LowSalt),
     ("ăn nhạt", Wish::LowSalt),
@@ -142,7 +164,73 @@ const WISHES: [(&str, Wish); 13] = [
     ("món chay", Wish::Meatless),
     ("ăn chay", Wish::Meatless),
     ("chay", Wish::Meatless),
+    ("bệnh tiểu đường", Wish::For(Condition::Diabetes)),
+    ("tiểu đường", Wish::For(Condition::Diabetes)),
+    ("đái tháo đường", Wish::For(Condition::Diabetes)),
+    ("huyết áp cao", Wish::For(Condition::Pressure)),
+    ("cao huyết áp", Wish::For(Condition::Pressure)),
+    ("tăng huyết áp", Wish::For(Condition::Pressure)),
+    ("huyết áp", Wish::For(Condition::Pressure)),
+    ("mỡ máu cao", Wish::For(Condition::Lipids)),
+    ("mỡ máu", Wish::For(Condition::Lipids)),
+    ("máu nhiễm mỡ", Wish::For(Condition::Lipids)),
+    ("bệnh gút", Wish::For(Condition::Gout)),
+    ("gút", Wish::For(Condition::Gout)),
+    ("bệnh gout", Wish::For(Condition::Gout)),
+    ("gout", Wish::For(Condition::Gout)),
+    ("bệnh gut", Wish::For(Condition::Gout)),
 ];
+
+/// What stands before the name of an illness, longest first: "cho người bị
+/// tiểu đường".
+const BEFORE: [&str; 9] = [
+    "cho người bị bệnh",
+    "cho người bị",
+    "cho người bệnh",
+    "cho người",
+    "người bị",
+    "bị bệnh",
+    "cho",
+    "bệnh",
+    "và",
+];
+/// Dropped only when nothing else is left before the illness: "món" may be
+/// "khoai môn" typed without accents, "người" "thịt nguội", "bị" "bí".
+const ALONE: [&str; 7] = ["món ăn", "món hợp", "món", "ăn", "người", "bị", "hợp"];
+/// What stands after it.
+const AFTER: [&str; 4] = ["nên ăn gì", "ăn được gì", "ăn gì", "nên ăn"];
+
+fn same(words: &[&str], phrase: &str, accented: bool) -> bool {
+    let want = text::syllables(phrase);
+    words.len() == want.len()
+        && words.iter().zip(&want).all(|(w, f)| {
+            matches!(&text::syllables(w)[..], [one]
+                if if accented { one.exact == f.exact } else { one.folded == f.folded })
+        })
+}
+
+/// Drops the words around an illness that was at `at`. Without this, "món
+/// cho người gút" would look for "món cho người".
+fn drop_around(words: &mut Vec<&str>, at: usize, accented: bool) {
+    let len = |p: &str| p.split(' ').count();
+    if let Some(p) = AFTER
+        .iter()
+        .find(|p| at + len(p) <= words.len() && same(&words[at..at + len(p)], p, accented))
+    {
+        words.drain(at..at + len(p));
+    }
+    let mut end = at;
+    if let Some(p) = BEFORE
+        .iter()
+        .find(|p| len(p) <= end && same(&words[end - len(p)..end], p, accented))
+    {
+        words.drain(end - len(p)..end);
+        end -= len(p);
+    }
+    if ALONE.iter().any(|p| same(&words[..end], p, accented)) {
+        words.drain(..end);
+    }
+}
 
 /// Takes the wishes out of a search text: "canh ít muối" is "canh" with the
 /// low-salt filter on. The rest keeps the visitor's spelling.
@@ -160,6 +248,9 @@ pub fn wishes(query: &str) -> (String, Vec<Wish>) {
         });
         if let Some(at) = at {
             words.drain(at..at + want.len());
+            if matches!(wish, Wish::For(_)) {
+                drop_around(&mut words, at, accented);
+            }
             if !found.contains(&wish) {
                 found.push(wish);
             }
@@ -228,6 +319,7 @@ impl Library {
                 .filter(|&m| by_kind[m as usize] > 0.0 && by_kind[m as usize] >= whole * m.enough())
                 .collect(),
             meatless,
+            fits: self.fits_of(r),
         }
     }
 }
@@ -286,5 +378,27 @@ mod tests {
         // Burnt is not meatless.
         assert_eq!(w("cơm cháy"), ("cơm cháy".into(), vec![]));
         assert_eq!(w(""), (String::new(), vec![]));
+        let sugar = vec![Wish::For(Condition::Diabetes)];
+        assert_eq!(
+            w("món cho người tiểu đường"),
+            (String::new(), sugar.clone())
+        );
+        for (query, rest) in [
+            ("canh cho nguoi tieu duong", "canh"),
+            ("tiểu đường nên ăn gì", ""),
+            ("người bị bệnh tiểu đường", ""),
+            // Words of the dish stay.
+            ("canh bi dao tieu duong", "canh bi dao"),
+            ("khoai mon cho nguoi tieu duong", "khoai mon"),
+            ("bi do tieu duong", "bi do"),
+            ("thit nguoi tieu duong", "thit nguoi"),
+            ("đồ ăn sáng tiểu đường", "đồ ăn sáng"),
+        ] {
+            assert_eq!(w(query), (rest.into(), sugar.clone()), "{query}");
+        }
+        let two = vec![Wish::For(Condition::Diabetes), Wish::For(Condition::Gout)];
+        assert_eq!(w("món cho người gút và tiểu đường"), (String::new(), two));
+        let both = vec![Wish::For(Condition::Pressure), Wish::For(Condition::Gout)];
+        assert_eq!(w("cá cao huyết áp gout"), ("cá".into(), both));
     }
 }

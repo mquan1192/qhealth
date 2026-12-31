@@ -8,6 +8,7 @@
 
 pub mod cook;
 pub mod emergency;
+pub mod fit;
 pub mod i18n;
 pub mod law;
 pub mod model;
