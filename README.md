@@ -8,7 +8,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/mquan1192/qhealth/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/mquan1192/qhealth/actions/workflows/ci.yml)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y_ph%C3%A9p-Apache_2.0-555?style=for-the-badge)](LICENSE)
 
-<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở một món nấu từng bước, rồi lưu vào Món của tôi" />
+<img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở một món nấu từng bước, lưu vào Món của tôi, rồi lọc món cho người tiểu đường" />
 
 <sub>Bản 0.1.14 chạy trên khung điện thoại, đăng nhập bằng tài khoản giả, ghép từ ảnh chụp từng bước ngày 31/12/2026.</sub>
 
@@ -27,7 +27,7 @@
 | 🎂 **Bao nhiêu tuổi, cần làm gì** | Tiêm chủng, khám định kỳ, tầm soát, ăn uống cho từng giai đoạn, lọc theo nam hoặc nữ. |
 | 🥬 **Ăn gì để đủ chất** | Nhu cầu từng chất theo tuổi; xếp hạng thực phẩm theo chất, lọc nhanh theo tên; cách đọc nhãn dinh dưỡng. |
 | 🍜 **Món ăn Việt** | Calo, đạm, muối ước tính của một tô phở, đĩa cơm, ổ bánh mì. |
-| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, chế độ **Nấu từng bước** chữ to, tải cả công thức về trong một ảnh. Có 667 món, lọc theo nhóm, loại bánh, nguyên liệu chính, calo, đạm, muối, món chay. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
+| 👩‍🍳 **Nấu ăn** | Có ngay ở menu chính và trang chủ. Công thức từng bước có ảnh thật và hình động, thời gian, mức lửa, dấu hiệu đạt và mẹo, calo từng nguyên liệu, đổi số phần, chế độ **Nấu từng bước** chữ to, tải cả công thức về trong một ảnh. Có 667 món, lọc theo nhóm, loại bánh, nguyên liệu chính, calo, đạm, muối, món chay. Lọc được món cho người tiểu đường, huyết áp cao, mỡ máu cao, gút, có ghi mức nào đạt, mức nào vượt. Theo kênh YouTube [Diễm Nauy](https://www.youtube.com/@Di%E1%BB%85mNauy). |
 | 🩺 **Bệnh thường gặp** | Ăn gì khi bị tiểu đường, huyết áp cao, mỡ máu, gan nhiễm mỡ, gút; dấu hiệu nguy hiểm của sốt xuất huyết, tay chân miệng. |
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115, 113 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này chỉ mở cho người được bật quyền, trừ paracetamol, ibuprofen, aspirin và oresol. |
@@ -63,7 +63,7 @@ flowchart LR
 | Mục | Hiện tại (ngày 31/12/2026) |
 |---|---|
 | Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.12](https://github.com/mquan1192/qhealth/releases/tag/v0.1.12) (cài 29/12/2026). Bản 0.1.14 chờ cài. Phiên bản đang chạy ghi ở chân trang |
-| Đã có | 38 chất dinh dưỡng, 239 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 2 trang hỏi đáp và kiểm chứng lời đồn, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 483 nguồn |
+| Đã có | 38 chất dinh dưỡng, 239 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 3 trang hỏi đáp, kiểm chứng lời đồn và cách lọc món theo bệnh, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 484 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |
 
@@ -143,6 +143,7 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Người được bật quyền xem đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
 - Lịch tiêm chủng theo tuổi lấy từ Thông tư 52/2025; chưa đọc được hướng dẫn lịch tiêm mới của Cục Phòng bệnh.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
+- Bộ lọc món theo bệnh dùng mức cho từng món do QHealth tự chia từ hướng dẫn cho cả ngày, số liệu là ước tính, chưa có người ngành y đọc duyệt.
 - Calo của công thức nấu ăn là ước tính; vài lượng kênh không ghi do QHealth tự ước lượng, có dấu ≈.
 
 ## 📄 Giấy phép
