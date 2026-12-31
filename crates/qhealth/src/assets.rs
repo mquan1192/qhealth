@@ -1,5 +1,6 @@
 //! Embedded assets: hashed CSS and JS under `/assets/`, fixed names from
-//! `web/static/` at the root (`/favicon.svg`, `/robots.txt`). Recipe photos are
+//! `web/static/` at the root (`/favicon.svg`, `/robots.txt`), linked with a
+//! version (`?v=`) so that no cache keeps an old icon. Recipe photos are
 //! also under `/assets/`, but read from a folder: hundreds of dishes would
 //! make the binary, and the memory it is mapped into, far too large.
 
@@ -64,7 +65,7 @@ impl Assets {
             let url = if hashed {
                 format!("/assets/{served}")
             } else {
-                format!("/{served}")
+                format!("/{served}?v={:x}", fnv(bytes))
             };
             url_of.insert(logical, url);
         }
@@ -183,7 +184,7 @@ fn not_found() -> Response {
         .into_response()
 }
 
-/// FNV-1a, enough for an ETag of a file that never changes within a build.
+/// FNV-1a, enough for an ETag and the version in the link of a file that never changes within a build.
 fn fnv(bytes: &[u8]) -> u64 {
     bytes.iter().fold(0xcbf2_9ce4_8422_2325, |h, &b| {
         (h ^ u64::from(b)).wrapping_mul(0x0100_0000_01b3)
@@ -206,6 +207,22 @@ mod tests {
         let other = Assets::with_photos(&dir).err().unwrap();
         assert!(other.contains("not the photo of this build"), "{other}");
         std::fs::remove_dir_all(&dir).unwrap();
+    }
+
+    /// The manifest is a plain file, so its versions are written by hand.
+    #[test]
+    fn the_manifest_links_the_icons_of_this_build() {
+        let assets = Assets::load().unwrap();
+        let manifest = include_str!("../../../web/static/site.webmanifest");
+        for name in ["icon-192.png", "icon-512.png", "icon-maskable-512.png"] {
+            let url = assets.url(&format!("static/{name}"));
+            assert!(
+                manifest.contains(&format!("\"src\": \"{url}\"")),
+                "site.webmanifest should link {url}"
+            );
+        }
+        let url = assets.url("static/favicon.svg");
+        assert!(manifest.contains(url), "site.webmanifest should link {url}");
     }
 
     #[tokio::test]

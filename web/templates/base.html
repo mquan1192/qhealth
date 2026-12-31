@@ -18,8 +18,8 @@
 <meta property="og:image" content="{{ page.origin }}{{ page.og_image }}">
 <meta name="twitter:card" content="summary_large_image">
 {% endif %}<link rel="icon" href="{{ page.icon }}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/icon-180.png">
-<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="{{ page.icon_ios }}">
+<link rel="manifest" href="{{ page.manifest }}">
 {% block head %}{% endblock %}<link rel="stylesheet" href="{{ page.css }}">
 {% if page.account %}<script src="/auth/qid.js" defer></script>
 {% endif %}<script type="module" src="{{ page.js }}"></script>
