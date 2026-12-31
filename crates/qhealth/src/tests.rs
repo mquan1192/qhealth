@@ -164,6 +164,8 @@ fn all_pages() -> Vec<String> {
         "/sitemap.xml",
         "/site.webmanifest",
         "/favicon.svg",
+        "/favicon.ico",
+        "/apple-touch-icon.png",
         "/api/goi-y?q=s%E1%BA%AFt",
         "/thuc-pham?chat=sat",
         "/tim-kiem?q=viem+xoang",

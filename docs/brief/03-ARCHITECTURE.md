@@ -17,7 +17,7 @@ web/
   templates/         Askama templates
   css/app.css        one stylesheet, light + dark tokens
   js/app.js          instant search, theme switch, click-to-load video
-  static/            favicon.svg, robots.txt (fixed names)
+  static/            icons, robots.txt (fixed names; pages link them with ?v=<hash>)
 content/             sources, nutrients, foods, life stages, medicines, supplements, videos, guides
 config/example/      qhealth.toml, vault-sample.toml (fake data)
 ```

@@ -41,6 +41,8 @@ pub struct Chrome<'a> {
     pub css: &'a str,
     pub js: &'a str,
     pub icon: &'a str,
+    pub icon_ios: &'a str,
+    pub manifest: &'a str,
     /// The picture a messenger shows beside a shared link.
     pub og_image: &'a str,
     pub noindex: bool,
@@ -315,6 +317,8 @@ pub fn chrome<'a>(
         css: s.assets.url("css/app.css"),
         js: s.assets.url("js/app.js"),
         icon: s.assets.url("static/favicon.svg"),
+        icon_ios: s.assets.url("static/apple-touch-icon.png"),
+        manifest: s.assets.url("static/site.webmanifest"),
         og_image: s.assets.url("static/chia-se.png"),
         noindex: false,
         account: s.account.is_some(),
