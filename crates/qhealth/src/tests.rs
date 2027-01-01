@@ -118,12 +118,25 @@ async fn large_text_is_a_switch_that_stays() {
     let f = fixture("large", false);
     let (_, _, small) = get(&f.app, "/bmi").await;
     assert!(!small.contains("data-chu-to"), "off at first");
-    let req = Request::get("/bmi")
-        .header("cookie", "qh_co_chu=to")
-        .body(Body::empty())
-        .unwrap();
-    let (_, _, big) = send(&f.app, req).await;
-    assert!(big.contains("data-chu-to=\"1\""));
+    let ask = |uri: &str, cookie: &str| {
+        let req = Request::get(uri).header(header::COOKIE, cookie);
+        send(&f.app, req.body(Body::empty()).unwrap())
+    };
+    for cookie in ["qhome_ui=a1", "qh_co_chu=to"] {
+        let (_, _, big) = ask("/bmi", cookie).await;
+        assert!(big.contains("data-chu-to=\"1\""), "{cookie}");
+    }
+    // One press writes both choices: the other one stays.
+    for (uri, before, after) in [
+        ("/co-chu?chon=to&ve=/bmi", "qhome_ui=d0", "qhome_ui=d1;"),
+        ("/co-chu?chon=thuong", "qh_giao_dien=light", "qhome_ui=l0;"),
+        ("/giao-dien?chon=auto", "qh_co_chu=to", "qhome_ui=a1;"),
+    ] {
+        let (status, h, _) = ask(uri, before).await;
+        assert_eq!(status, StatusCode::SEE_OTHER);
+        let set = h[header::SET_COOKIE].to_str().unwrap();
+        assert!(set.starts_with(after), "{uri}: {set}");
+    }
 }
 
 /// Every address of the Vietnamese site.
@@ -345,12 +358,12 @@ async fn theme_cookie_and_redirect() {
             .unwrap()
             .to_str()
             .unwrap()
-            .starts_with("qh_giao_dien=dark; ")
+            .starts_with("qhome_ui=d0; ")
     );
     let (_, headers, _) = get(&f.app, "/giao-dien?chon=dark&ve=//evil.example").await;
     assert_eq!(headers.get(header::LOCATION).unwrap(), "/");
     let req = Request::get("/")
-        .header(header::COOKIE, "qh_giao_dien=dark")
+        .header(header::COOKIE, "qhome_ui=d0")
         .body(Body::empty())
         .unwrap();
     let (_, _, body) = send(&f.app, req).await;
@@ -370,10 +383,7 @@ async fn theme_cookie_and_redirect() {
 #[tokio::test]
 async fn forced_dark_mode_is_locked_out() {
     let f = fixture("darklock", false);
-    for (cookie, scheme) in [
-        ("qh_giao_dien=light", "only light"),
-        ("qh_giao_dien=dark", "only dark"),
-    ] {
+    for (cookie, scheme) in [("qhome_ui=l0", "only light"), ("qhome_ui=d1", "only dark")] {
         let req = Request::get("/")
             .header(header::COOKIE, cookie)
             .body(Body::empty())
@@ -512,7 +522,10 @@ async fn bmi_computes_on_the_server() {
 
     // The blank form is cacheable and lists its sources.
     let (_, h, body) = get(&f.app, "/bmi").await;
-    assert_eq!(h.get(header::CACHE_CONTROL).unwrap(), "public, max-age=300");
+    assert_eq!(
+        h.get(header::CACHE_CONTROL).unwrap(),
+        "private, max-age=300"
+    );
     assert!(body.contains("2892/QĐ-BYT"));
 }
 
@@ -1142,7 +1155,13 @@ async fn without_sign_in_the_site_has_no_trace_of_it() {
     let f = fixture("noaccount", false);
     for uri in ["/", "/nau-an", "/nau-an/bo-luc-lac", "/mon-an", "/muc"] {
         let (_, _, body) = get(&f.app, uri).await;
-        for trace in ["data-heart=", "/auth/", "mon-cua-toi", "data-guests"] {
+        for trace in [
+            "data-heart=",
+            "/auth/",
+            "mon-cua-toi",
+            "data-guests",
+            "data-me",
+        ] {
             assert!(!body.contains(trace), "{uri}: {trace}");
         }
     }
@@ -1163,13 +1182,23 @@ async fn guests_read_everything_and_keep_nothing() {
     let (status, h, body) = get(&app, "/nau-an/bo-luc-lac").await;
     assert_eq!(status, StatusCode::OK);
     assert!(body.contains(heart) && !body.contains("data-guests"));
-    // A shared cache may keep the page, so a cookie must not change it.
+    // The browser may keep the page, so a session must not change it. Being
+    // signed in at some QHome site only reserves the place of the button.
     assert_eq!(h[header::CACHE_CONTROL], crate::pages::PAGE_CACHE);
+    assert!(
+        h[header::CACHE_CONTROL]
+            .to_str()
+            .unwrap()
+            .contains("private")
+    );
+    assert!(h[header::VARY].to_str().unwrap().contains("Cookie"));
     let req = Request::get("/nau-an/bo-luc-lac")
         .header(header::COOKIE, "__Host-qid_session=x; qid_sso=1")
         .body(Body::empty())
         .unwrap();
-    assert_eq!(send(&app, req).await.2, body);
+    let known = send(&app, req).await.2;
+    assert!(known.contains(" data-likely-in>"));
+    assert_eq!(known.replace(" data-likely-in>", ">"), body);
     // Health topics have no heart.
     for uri in [
         "/thuoc/paracetamol",
@@ -1185,6 +1214,16 @@ async fn guests_read_everything_and_keep_nothing() {
     assert_eq!(status, StatusCode::OK);
     assert!(body.contains("/auth/login?next=/mon-cua-toi"));
     assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+    assert!(body.contains("data-guest-page"));
+    // The silent sign-in runs in a hidden frame: the page allows it, and the
+    // place where it ends keeps the headers that let this site frame it.
+    let csp = h["content-security-policy"].to_str().unwrap();
+    assert!(csp.contains("frame-src 'self' https://id.qhome.cloud "));
+    let (status, h, _) = get(&app, "/auth/silent-done").await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(h["x-frame-options"], "SAMEORIGIN");
+    let csp = h["content-security-policy"].to_str().unwrap();
+    assert!(csp.contains("frame-ancestors 'self'"));
     let key = "/api/mon-yeu-thich/nau-an/bo-luc-lac";
     for (method, uri, origin, want) in [
         ("GET", "/api/mon-yeu-thich", "", StatusCode::UNAUTHORIZED),

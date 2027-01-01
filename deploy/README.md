@@ -76,7 +76,8 @@ roll back to 0.1.12 is planned: this version does not read them, 0.1.12 needs th
 | `QID_CLIENT_ID`, `QID_CLIENT_SECRET` | the client of this site at `https://id.qhome.cloud` |
 | `QID_REDIRECT_URL` | `<public_origin>/auth/callback`; the server does not start with another value |
 | `QID_IDP_HINT` | id of the Google provider there; goes straight to Google |
-| `QHEALTH_GUEST_LOGIN` | `1` shows "Đăng nhập" and the hearts to guests; `0` or missing hides them. A signed-in person always sees the hearts |
+| `QID_SILENT` | `off` stops the hidden frame that signs in who is signed in at another QHome site; the page then goes to the service and back. Missing is on |
+| `QHEALTH_GUEST_LOGIN` | `1` shows "Đăng nhập" and the hearts to guests, as it should from 0.1.17 on; `0` or missing hides them. A signed-in person always sees the hearts |
 | `QHEALTH_ACCOUNT_DIR` | optional, default `/var/lib/health/accounts` |
 
 - The server needs outgoing HTTPS to `id.qhome.cloud` and the CA certificates of

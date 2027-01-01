@@ -7,7 +7,7 @@
     <h1>{{ page.t("Đơn thuốc gia đình") }}</h1>
     <p class="muted">{{ page.f("Tự ẩn sau {0} phút không dùng. Đây là đơn mẫu để tham khảo; mỗi lần ốm vẫn cần bác sĩ khám và kê đơn.", idle) }}</p>
   </div>
-  <form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form>
+  <noscript><form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form></noscript>
 </header>
 <div class="vault-cover" data-vault-cover hidden>
   <p class="callout warn" role="status">{{ page.t("Đơn thuốc đã được ẩn vì lâu không dùng.") }}</p>

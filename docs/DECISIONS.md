@@ -11,11 +11,15 @@
 - 2026-12-25: the site is in Vietnamese only for now; English and Japanese are hidden and need no work.
 - 2026-12-28: approved the plan for one QHome account: favourite dishes by account, a switch for each person instead of the two passwords, PIN stays (06-ACCOUNT).
 - 2026-12-30: fix every item of the audit of 0.1.12 (T-045).
+- 2027-01-01: one header for all QHome sites, with "Đăng nhập" shown to guests here too (said at QHome-Network, passed on: "Chốt, báo các project sửa").
 - 2027-01-01: the prescriptions open right after sign-in, no PIN ("cho đơn thuốc xem dc khi đăng nhập luôn").
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
+| 2027-01-01 | "Món của tôi" moved from the header into the account panel | The panel must have it; twice is once too many, and phones need the room | `.me` in base.html |
+| 2027-01-01 | One set of switches, in the header from 40rem, in the panel "Cài đặt" below | Nothing to keep in step; measured on one row from 320 to 1920 px, large text too | `.look` in app.css |
+| 2027-01-01 | Pages are `private` instead of `public`, five minutes as before | The HTML follows a cookie and a proxy may ignore `Vary` | `PAGE_CACHE` in pages.rs |
 | 2027-01-01 | Without the PIN the switch `app:health-don` still decides who sees the prescriptions | The owner said "after sign-in", not "everybody who signs in"; health data stays with the people he switched on | `VAULT` in gate.rs |
 | 2027-01-01 | The vault stays encrypted, with a key from the pepper alone; file version 2, version 1 is refused | A stolen data directory or backup still shows nothing; no vault file existed on the server yet, so nothing had to be converted | `envelope.rs`; 04-VAULT |
 | 2027-01-01 | Prescriptions are hidden after ten idle minutes, one tap brings them back | Not asked for; keeps them off an unattended screen without a second login | `idle_minutes`, `setupVault` in app.js |

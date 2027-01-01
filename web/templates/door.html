@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="vault">
+<section class="vault"{% if let Shut::SignedOut = shut %} data-guest-page{% endif %}>
   <div class="vault-card">
     <svg class="vault-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
     <h1>{{ page.t(door.title) }}</h1>
@@ -12,10 +12,10 @@
     <p><a class="btn" href="{{ login }}">{{ page.t("Đăng nhập") }}</a></p>
     {% when Shut::Denied with (email) %}
     <p class="callout warn">{% if email.is_empty() %}{{ page.t("Tài khoản này chưa được mở mục này.") }}{% else %}{{ page.t("Tài khoản chưa được mở mục này:") }} <strong>{{ email }}</strong>{% endif %}</p>
-    <p class="muted">{{ page.t("Nhờ người quản trị bật quyền, rồi bấm Vào lại. Hoặc đăng xuất để dùng tài khoản khác.") }}</p>
+    <p class="muted">{{ page.t("Nhờ người quản trị bật quyền, rồi bấm Vào lại. Muốn dùng tài khoản khác thì đăng xuất ở nút tài khoản đầu trang.") }}</p>
     <div class="door-acts">
       <a class="btn" href="{{ login }}">{{ page.t("Vào lại") }}</a>
-      <form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form>
+      <noscript><form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form></noscript>
     </div>
     {% when Shut::Unavailable %}
     <p class="callout warn" role="alert">{{ page.t("Nơi đăng nhập chưa trả lời nên mục này tạm đóng. Thử lại sau ít phút.") }}</p>
