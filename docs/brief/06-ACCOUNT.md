@@ -25,6 +25,13 @@ dishes on every device. Both parts are in version 0.1.14
   Until `/api/me` answers the place is kept empty; the cookie `qid_sso` only
   decides how wide (`data-likely-in`) and proves nothing. Without JavaScript:
   a link to `/mon-cua-toi`, and "Đăng xuất" on the pages themselves.
+- **Already signed in at another QHome site** (the cookie `qid_sso`): `/auth/qid.js`
+  asks the sign-in service in a hidden frame and the page stays as it is, then
+  sends `qid:change`; button and hearts follow that event. A page written for a
+  guest (`data-guest-page`: the closed doors, `/mon-cua-toi`) is loaded again
+  once. Should the service have no place for the frame, the page goes there and
+  comes back, as before 0.1.17; should the frame be blocked, the visitor stays a
+  guest and can press "Đăng nhập".
 - **Only dishes** (`/nau-an`, `/mon-an`) have a heart. Medicines, conditions and
   supplements have none and the server refuses them: the account holds no health
   data.

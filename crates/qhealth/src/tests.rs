@@ -1214,6 +1214,16 @@ async fn guests_read_everything_and_keep_nothing() {
     assert_eq!(status, StatusCode::OK);
     assert!(body.contains("/auth/login?next=/mon-cua-toi"));
     assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+    assert!(body.contains("data-guest-page"));
+    // The silent sign-in runs in a hidden frame: the page allows it, and the
+    // place where it ends keeps the headers that let this site frame it.
+    let csp = h["content-security-policy"].to_str().unwrap();
+    assert!(csp.contains("frame-src 'self' https://id.qhome.cloud "));
+    let (status, h, _) = get(&app, "/auth/silent-done").await;
+    assert_eq!(status, StatusCode::OK);
+    assert_eq!(h["x-frame-options"], "SAMEORIGIN");
+    let csp = h["content-security-policy"].to_str().unwrap();
+    assert!(csp.contains("frame-ancestors 'self'"));
     let key = "/api/mon-yeu-thich/nau-an/bo-luc-lac";
     for (method, uri, origin, want) in [
         ("GET", "/api/mon-yeu-thich", "", StatusCode::UNAUTHORIZED),

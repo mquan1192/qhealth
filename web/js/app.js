@@ -616,10 +616,33 @@ function setupVault(box) {
 }
 
 // ---------------------------------------------------------------- account
+// /auth/qid.js says who is there: window.qid once, and "qid:change" on every
+// change. Signing in through its hidden frame does not load the page again.
+function onAccount(act) {
+  let last;
+  const tell = (me) => { if (me !== last) { last = me; act(me); } };
+  document.addEventListener("qid:change", (e) => tell(e.detail));
+  window.qid?.then(tell);
+}
+
+// A page the server wrote for a guest (a closed door, "Món của tôi") is out of
+// date once the visitor turns out to be signed in: load it again, at most once
+// in a while, and never while something is being typed.
+function setupGuestPage() {
+  onAccount((me) => {
+    if (!me.signed_in || document.activeElement?.matches("input")) return;
+    try {
+      if (Date.now() - Number(sessionStorage.getItem("qh_vao")) < 30000) return;
+      sessionStorage.setItem("qh_vao", String(Date.now()));
+    } catch { return; /* no storage: nothing would stop a loop */ }
+    location.reload();
+  });
+}
+
 // The button in the header: the first letter of the name; the panel has the
 // name and the email. CSS shows it with data-qid="in".
 function setupAccount(box) {
-  window.qid?.then((me) => {
+  onAccount((me) => {
     if (!me.signed_in) return;
     const email = me.email ?? "";
     const name = me.name?.trim() || email;
@@ -677,22 +700,24 @@ function setupHearts(hearts) {
       return p && Date.now() - p.at < 600000 ? p.key : null;
     } catch { return null; }
   };
-  window.qid.then(async (me) => {
+  let me = { signed_in: false };
+  const busy = new Set();
+  hearts.forEach((h) => h.addEventListener("click", async () => {
+    const dish = h.dataset.heart;
+    if (!me.signed_in) { signIn(dish); return; }
+    if (busy.has(dish)) return;
+    busy.add(dish);
+    await set(dish, h.getAttribute("aria-pressed") !== "true");
+    busy.delete(dish);
+  }));
+  // Back from a page where a heart was pressed.
+  window.addEventListener("pageshow", (e) => { if (e.persisted && me.signed_in && hearts.length) load(); });
+  onAccount(async (now) => {
+    me = now;
     const key = waiting();
-    const busy = new Set();
-    hearts.forEach((h) => h.addEventListener("click", async () => {
-      const dish = h.dataset.heart;
-      if (!me.signed_in) { signIn(dish); return; }
-      if (busy.has(dish)) return;
-      busy.add(dish);
-      await set(dish, h.getAttribute("aria-pressed") !== "true");
-      busy.delete(dish);
-    }));
-    if (!me.signed_in) return;
+    if (!me.signed_in) { hearts.forEach((h) => h.setAttribute("aria-pressed", "false")); return; }
     if (hearts.length) await load();
     if (hearts.some((h) => h.dataset.heart === key)) await set(key, true);
-    // Back from a page where a heart was pressed.
-    window.addEventListener("pageshow", (e) => { if (e.persisted && hearts.length) load(); });
   });
 }
 
@@ -700,6 +725,7 @@ document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
 setupLook(document.querySelector("[data-theme-switch]"), document.querySelector("[data-text-size]"));
 document.querySelectorAll("[data-me]").forEach(setupAccount);
+if (document.querySelector("[data-guest-page]")) setupGuestPage();
 document.querySelectorAll("[data-food-find]").forEach(setupFoodFind);
 ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);

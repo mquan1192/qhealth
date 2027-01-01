@@ -24,9 +24,11 @@ use crate::vault_web::VaultRuntime;
 use crate::{pages, recipe_list, recipes, vault_web};
 
 /// Content Security Policy for every response. No inline script or style;
-/// the only third party is the YouTube no-cookie player, loaded on click.
+/// the only third party is the YouTube no-cookie player, loaded on click. The
+/// other two frame sources are the hidden frame of `/auth/qid.js`, which asks
+/// the QHome sign-in whether the visitor is signed in there.
 pub const CSP: &str = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; \
-font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; \
+font-src 'self'; connect-src 'self'; frame-src 'self' https://id.qhome.cloud https://www.youtube-nocookie.com; object-src 'none'; \
 base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
 
 pub struct AppState {

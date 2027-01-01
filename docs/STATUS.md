@@ -5,7 +5,7 @@ Updated: 2027-01-01. Tasks done: [HISTORY.md](HISTORY.md). Why things are as the
 ## Now
 
 - Running at the owner's home: 0.1.16, since 2027-01-01 (reported by the operator).
-- In a PR: 0.1.17, the shared header (T-053). Before it is merged, the new sign-in library without the flash of the sign-in page goes in: waiting for the project QId.
+- Merged, to be installed when the owner calls: 0.1.17, the shared header and sign-in without the flash of the sign-in page (T-053). The install sets `QHEALTH_GUEST_LOGIN=1`.
 
 ## Open
 
