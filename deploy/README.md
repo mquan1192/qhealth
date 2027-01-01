@@ -16,11 +16,11 @@ keeps the real files.
 | `/etc/qhome/health.toml` | configuration (from `config/qhealth.toml` in the archive) | root, 0644 |
 | `/etc/qhome/health.env` | `QHEALTH_VAULT_PEPPER=<64 hex>`, the vault's server secret; the settings of "Sign-in with the QHome account" | root, 0600 |
 | `/var/lib/health/vault.qhv` | the sealed prescription vault | health, 0600 |
-| `/var/lib/health/vault-guard.json` | failure counter, written by the server | health, 0600 |
 | `/var/lib/health/accounts/` | dishes kept by signed-in people, and seven nightly copies | health, 0700 |
 
-Keep `health.env` out of the backups that hold `vault.qhv`: the vault opens
-only with both the PIN and the pepper.
+Keep `health.env` out of the backups that hold `vault.qhv`: whoever has both can
+read the prescriptions. `vault-guard.json`, left from versions with a PIN, is not
+used any more; keep it until no roll back to 0.1.15 is planned.
 
 ## First install
 
@@ -37,14 +37,16 @@ install -m 0644 /opt/health/current/deploy/qhealth.service /etc/systemd/system/
 # The pepper, made once on a trusted machine and never replaced:
 #   qhealth vault pepper --out health.env --env
 install -m 0600 -o root -g root health.env /etc/qhome/health.env
-# The vault, sealed on a trusted machine with the same pepper:
+# The vault (optional, may come later), sealed with the same pepper:
 #   qhealth vault seal --in plain.toml --out vault.qhv --pepper health.env
 systemctl daemon-reload && systemctl enable --now qhealth.service
 install -m 0600 -o health -g health vault.qhv /var/lib/health/vault.qhv
 curl -fsS http://127.0.0.1:8095/healthz      # ok
 ```
 
-The vault file is read on every unlock, so replacing it needs no restart.
+The vault file is read at every view, so replacing it needs no restart. Until it
+is there, `/don-thuoc` says that there are no prescriptions. How to write and
+change it: `docs/brief/04-VAULT.md`.
 
 ## Sign-in with the QHome account
 
@@ -56,7 +58,7 @@ other pages work without them.
 | Part | Who gets in |
 |---|---|
 | `/thuoc` and its search results | people with the switch `app:health-thuoc`; paracetamol, ibuprofen, aspirin and oresol are open to everybody |
-| `/don-thuoc` | people with the switch `app:health-don`, and then the PIN |
+| `/don-thuoc` | people with the switch `app:health-don`; no PIN since 0.1.16 |
 | "Món của tôi" | everybody who is signed in |
 
 Before installing 0.1.14, in this order:
@@ -82,8 +84,6 @@ roll back to 0.1.12 is planned: this version does not read them, 0.1.12 needs th
 - Turning a switch off takes effect within ten minutes. If the sign-in service is
   down, both parts close at once and every public page stays open, also for people
   who are signed in at another QHome site.
-- An open vault belongs to the account that opened it; another account in the same
-  browser is asked for the PIN again.
 - Kept dishes: `accounts/saved/<hash>.json`, one file for each person, holding
   only addresses of dishes and times. No name, no email. A copy is made each
   night after 03:00 (Vietnam) in `accounts/backup/<date>/`, seven are kept. A
@@ -101,17 +101,18 @@ ln -sfn /opt/health/releases/<new tag> /opt/health/current && systemctl restart 
 ln -sfn /opt/health/releases/<old tag> /opt/health/current && systemctl restart qhealth
 ```
 
+From 0.1.16 back to 0.1.15 or older: keep `guard_file` in `health.toml` (older
+versions need it), and expect `/don-thuoc` to stay closed, because they cannot read
+the new vault file.
+
 ## Checks
 
 - `GET /healthz` answers 200 `ok` once the content is loaded (the server
   listens only after that).
 - The site sends its own CSP, HSTS, nosniff and Referrer-Policy headers.
-- The vault cookie is `__Host-qh_vault`: no `Domain`, `Secure`, `Path=/`.
-- Wrong PINs are counted in the guard file for the whole site, so the limit
-  does not depend on the client address.
 - The server calls only the sign-in service, and only when sign-in is set up: no
   AI service, no analytics. Doctor videos load
   from YouTube only in the visitor's browser, after a click.
 - Peak memory measured 2026-12-20: about 7 MB idle, 29 MB after serving every
-  page, 92 MB during an unlock (Argon2id uses 64 MiB). `MemoryMax=192M`.
+  page. `MemoryMax=192M`.
   2026-12-25: 50 MB at most while a recipe picture is drawn (one at a time).

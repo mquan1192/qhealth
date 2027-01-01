@@ -457,20 +457,6 @@ function setupFoodFind(box) {
   box.hidden = false;
 }
 
-// ---------------------------------------------------------------- busy forms
-// Checking a PIN takes a moment on purpose: say so (data-busy), send once.
-function setupBusy(form) {
-  const button = form.querySelector("button[type=submit]");
-  if (!button) return;
-  const text = button.textContent;
-  form.addEventListener("submit", (ev) => {
-    if (button.getAttribute("aria-busy") === "true") { ev.preventDefault(); return; }
-    button.setAttribute("aria-busy", "true");
-    button.textContent = form.dataset.busy || text;
-  });
-  window.addEventListener("pageshow", () => { button.removeAttribute("aria-busy"); button.textContent = text; });
-}
-
 // ---------------------------------------------------------------- page to page
 // The fade between pages is in app.css. No fade to or from the emergency page
 // (nothing may delay it) and the prescriptions (no picture of them is kept).
@@ -600,30 +586,29 @@ function setupSexFilters(filters) {
 }
 
 // ---------------------------------------------------------------- vault
-// The server ends the session after some idle minutes; the page must not keep
-// showing the prescriptions on an unattended screen. A timer may sleep with
-// the device, so the clock is also read when the page comes back.
+// The page must not keep showing the prescriptions on an unattended screen. A
+// timer may sleep with the device, so the clock is also read when the page comes
+// back. A page brought back by "back" is asked for again: the person may have
+// signed out since.
 function setupVault(box) {
-  const idle = Number(box.dataset.idle) * 1000, max = Number(box.dataset.max) * 1000;
-  const form = box.querySelector("[data-vault-lock]");
-  if (!(idle > 0) || !(max > 0) || !form) return;
-  const opened = Date.now();
-  let last = opened;
+  const idle = Number(box.dataset.idle) * 1000;
+  const cover = box.querySelector("[data-vault-cover]");
+  if (!(idle > 0) || !cover) return;
+  let last = Date.now();
   let done = false;
-  const check = () => {
-    const now = Date.now();
-    if (done || (now - last < idle && now - opened < max)) return false;
+  const hide = () => {
     done = true;
     clearInterval(timer);
     box.querySelectorAll(".member").forEach((el) => el.remove());
-    form.requestSubmit();
-    return true;
+    cover.hidden = false;
   };
+  const check = () => { if (!done && Date.now() - last >= idle) hide(); };
   // Look before counting the touch: the first touch after a sleep is late.
-  const touch = () => { if (!check()) last = Date.now(); };
+  const touch = () => { check(); last = Date.now(); };
   const timer = setInterval(check, 5000);
   ["pointerdown", "keydown", "scroll"].forEach((ev) => window.addEventListener(ev, touch, { passive: true }));
-  ["pageshow", "focus"].forEach((ev) => window.addEventListener(ev, check));
+  window.addEventListener("focus", check);
+  window.addEventListener("pageshow", (e) => { if (e.persisted) { hide(); location.reload(); } });
   document.addEventListener("visibilitychange", check);
 }
 
@@ -696,7 +681,6 @@ document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
 document.querySelectorAll("[data-theme-switch]").forEach(setupTheme);
 document.querySelectorAll("[data-text-size]").forEach(setupTextSize);
-document.querySelectorAll("form[data-busy]").forEach(setupBusy);
 document.querySelectorAll("[data-food-find]").forEach(setupFoodFind);
 ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);

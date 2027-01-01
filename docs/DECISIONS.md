@@ -11,11 +11,14 @@
 - 2026-12-25: the site is in Vietnamese only for now; English and Japanese are hidden and need no work.
 - 2026-12-28: approved the plan for one QHome account: favourite dishes by account, a switch for each person instead of the two passwords, PIN stays (06-ACCOUNT).
 - 2026-12-30: fix every item of the audit of 0.1.12 (T-045).
+- 2027-01-01: the prescriptions open right after sign-in, no PIN ("cho đơn thuốc xem dc khi đăng nhập luôn").
 
 ## Decisions and assumptions
 | Date | Decision / Assumption | Why | How to undo |
 |---|---|---|---|
-| 2026-12-30 | An open vault is bound to the account that opened it | After signing out, the next person in the same browser must not see the prescriptions without the PIN | `sub` of `Session` in vault_web.rs |
+| 2027-01-01 | Without the PIN the switch `app:health-don` still decides who sees the prescriptions | The owner said "after sign-in", not "everybody who signs in"; health data stays with the people he switched on | `VAULT` in gate.rs |
+| 2027-01-01 | The vault stays encrypted, with a key from the pepper alone; file version 2, version 1 is refused | A stolen data directory or backup still shows nothing; no vault file existed on the server yet, so nothing had to be converted | `envelope.rs`; 04-VAULT |
+| 2027-01-01 | Prescriptions are hidden after ten idle minutes, one tap brings them back | Not asked for; keeps them off an unattended screen without a second login | `idle_minutes`, `setupVault` in app.js |
 | 2026-12-30 | Sign-in brings about 180 more crates in the lock file, `ring` among them, which needs a C compiler for the musl release | The shared QHome library is used instead of a sign-in of our own | Remove `vendor/qid-client`, account.rs, saved.rs |
 | 2026-12-30 | Settings of the account are in the environment, not in `health.toml` | An older release refuses unknown keys, so a roll back would not start | `Settings::from_lookup` in account.rs |
 | 2026-12-26 | Layout for short windows lives only in the block `(min-width: 1000px) and (max-height: 699px) and (hover: hover) and (pointer: fine)`; text is never made smaller there | Owner request: readers with weak eyes zoom to 150 %, other screens must not change | Delete the block at the end of app.css |
@@ -32,7 +35,7 @@
 | 2026-12-23 | The vault password is its own variable, not the shared `QHOME_PASSPHRASE` | Rule 15a of the QHome contract forbids the shared passphrase for private data; "the same way as QStock" is read as the same method | Change `env` of `VAULT` in gate.rs |
 | 2026-12-23 | No dose of aspirin on the emergency page: ask the 115 operator | Site rule "no dosage"; aspirin is dangerous in a bleeding stroke | Edit khan-cap.md |
 | 2026-12-19 | Rust Axum + Askama SSR, plain CSS/JS, no framework | Content site; fastest on phones; same stack as qdash (03-ARCHITECTURE) | Add islands later |
-| 2026-12-19 | Vault: Argon2id + server pepper + XChaCha20-Poly1305; persistent global guard; in-memory sessions | 6-digit PIN needs both online and offline protection (04-VAULT) | Raise KDF params in the file header |
+| 2026-12-19 | Vault: Argon2id + server pepper + XChaCha20-Poly1305; persistent global guard; in-memory sessions | 6-digit PIN needs both online and offline protection (04-VAULT) | Replaced on 2027-01-01, see above |
 | 2026-12-19 | No dosage on public medicine pages | RQ-02 § 4.2; safety | — |
 | 2026-12-19 | Videos: click-to-load youtube-nocookie, no thumbnails | No third-party request before a click; CSP stays tight | Allow i.ytimg.com in img-src |
 | 2026-12-19 | Food data from USDA FoodData Central (public domain) where VN table is not openly licensed | RQ-01 § 3 | Switch per food when VN data licence is clarified |

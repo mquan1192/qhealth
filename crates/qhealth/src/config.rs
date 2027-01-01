@@ -32,7 +32,7 @@ pub struct Config {
 #[serde(deny_unknown_fields)]
 pub struct VaultConfig {
     /// The sealed vault file (`qhealth vault seal` output). Read on every
-    /// unlock, so replacing it needs no restart.
+    /// view, so replacing it needs no restart.
     pub file: PathBuf,
     /// The pepper file: 64 hex digits, readable only by the service user,
     /// kept outside the data directory and its backups. Optional: the
@@ -40,14 +40,18 @@ pub struct VaultConfig {
     /// `EnvironmentFile`, a root-owned 0600 file) takes precedence.
     #[serde(default)]
     pub pepper_file: Option<PathBuf>,
-    /// The failure counter (written by the server).
-    pub guard_file: PathBuf,
-    /// Minutes an unlocked session lives without activity (default 10).
+    /// Not used since the PIN is gone (0.1.16). Still accepted, so that the
+    /// file of an older installation works and a roll back needs no change.
+    #[serde(default)]
+    #[allow(dead_code)]
+    pub guard_file: Option<PathBuf>,
+    /// Minutes without a touch until the page hides the prescriptions (default 10).
     #[serde(default = "default_idle")]
     pub idle_minutes: u64,
-    /// Hard limit of an unlocked session in minutes (default 30).
-    #[serde(default = "default_max")]
-    pub max_minutes: u64,
+    /// Not used, like `guard_file`.
+    #[serde(default)]
+    #[allow(dead_code)]
+    pub max_minutes: Option<u64>,
 }
 
 fn default_listen() -> SocketAddr {
@@ -58,9 +62,6 @@ fn yes() -> bool {
 }
 fn default_idle() -> u64 {
     10
-}
-fn default_max() -> u64 {
-    30
 }
 
 impl Config {
@@ -79,9 +80,9 @@ impl Config {
             return Err("public_origin must not end with /".into());
         }
         if let Some(v) = &cfg.vault
-            && (v.idle_minutes == 0 || v.max_minutes < v.idle_minutes || v.max_minutes > 24 * 60)
+            && !(1..=24 * 60).contains(&v.idle_minutes)
         {
-            return Err("vault: need 0 < idle_minutes <= max_minutes <= 1440".into());
+            return Err("vault: need 1 <= idle_minutes <= 1440".into());
         }
         Ok(cfg)
     }
@@ -114,7 +115,9 @@ mod tests {
         assert!(Config::parse("public_origin = \"health.example\"").is_err());
         assert!(Config::parse("public_origin = \"https://a/\"").is_err());
         assert!(Config::parse("public_origin = \"https://a\"\nunknown = 1").is_err());
-        let bad_vault = "public_origin = \"https://a\"\n[vault]\nfile='a'\npepper_file='b'\nguard_file='c'\nidle_minutes=40\nmax_minutes=30\n";
+        let bad_vault = "public_origin = \"https://a\"\n[vault]\nfile='a'\npepper_file='b'\nguard_file='c'\nidle_minutes=0\nmax_minutes=30\n";
         assert!(Config::parse(bad_vault).is_err());
+        // The file of an installation from before 0.1.16.
+        assert!(Config::parse(&bad_vault.replace("=0", "=10")).is_ok());
     }
 }

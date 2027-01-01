@@ -155,8 +155,6 @@ fn site() -> Router<Shared> {
         .route("/mon-cua-toi/tai-ve", get(account::download))
         .route("/mon-cua-toi/xoa-het", post(account::erase))
         .route("/don-thuoc", get(vault_web::show))
-        .route("/don-thuoc/mo-khoa", post(vault_web::unlock))
-        .route("/don-thuoc/khoa", post(vault_web::lock))
 }
 
 pub fn router(state: Shared) -> Router {

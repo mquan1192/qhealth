@@ -16,7 +16,7 @@ ExecStart=/opt/health/current/qhealth serve --config /etc/qhome/health.toml
 Restart=on-failure
 RestartSec=2
 
-# Writes only to /var/lib/health (vault file, failure counter); logs go to journald.
+# Writes only to /var/lib/health (vault file, kept dishes); logs go to journald.
 StateDirectory=health
 StateDirectoryMode=0700
 ProtectSystem=strict

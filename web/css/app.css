@@ -138,11 +138,11 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 
 .search { position: relative; display: flex; flex: 1 1 18rem; max-width: 26rem; order: 3; }
 @media (min-width: 52rem) { .search { order: 0; } }
-.search input, .hero-search input, .pin-form input {
+.search input, .hero-search input {
   width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface-2);
   border: 1px solid var(--ctl); border-radius: 999px; padding: .55rem 2.75rem .55rem 1rem; min-height: 2.75rem;
 }
-:is(.search, .hero-search, .pin-form, .bmi-form, .food-find) input:not([type="radio"]):focus { background: var(--surface); border-color: var(--brand); outline: 3px solid var(--focus); outline-offset: 1px; }
+:is(.search, .hero-search, .bmi-form, .food-find) input:not([type="radio"]):focus { background: var(--surface); border-color: var(--brand); outline: 3px solid var(--focus); outline-offset: 1px; }
 .search button { position: absolute; right: .3rem; top: 50%; translate: 0 -50%; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 999px; background: transparent; color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 /* The switch: auto (sun with an A), light, dark; the knob is on the choice. */
 .theme { --knob: 2rem; position: relative; display: flex; margin: 0; padding-inline: 3px; isolation: isolate; }
@@ -222,13 +222,11 @@ main { padding-block: 1.5rem 3rem; }
 .hero h1 { max-width: 20ch; }
 .hero-search { position: relative; display: flex; gap: .5rem; max-width: 40rem; margin-top: 1.25rem; }
 .hero-search input { border-radius: var(--radius); padding-right: 1rem; min-height: 3.25rem; font-size: 1.05rem; background: var(--surface); box-shadow: var(--shadow); }
-.hero-search button, .pin-form button, .btn-ghost {
+.hero-search button {
   font: inherit; font-weight: 650; border-radius: var(--radius); padding: .6rem 1.3rem; min-height: 3.25rem; cursor: pointer;
   background: var(--brand); color: var(--brand-ink); border: 1px solid var(--brand);
 }
-@media (hover: hover) { .hero-search button:hover, .pin-form button:hover { filter: brightness(1.08); } }
-.btn-ghost { background: transparent; color: var(--ink); border-color: var(--ctl); min-height: 2.75rem; }
-@media (hover: hover) { .btn-ghost:hover { background: var(--surface-2); } }
+@media (hover: hover) { .hero-search button:hover { filter: brightness(1.08); } }
 
 .age-strip { list-style: none; padding: 0; display: flex; gap: .6rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; margin: 0; }
 .age-strip li { margin: 0; scroll-snap-align: start; }
@@ -396,9 +394,6 @@ thead th.num { text-align: right; }
 .vault-card { width: min(100%, 26rem); background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 2rem 1.75rem; text-align: center; box-shadow: var(--shadow); }
 .vault-ico { width: 3rem; height: 3rem; color: var(--c-vault); background: var(--c-vault-soft); border-radius: 14px; padding: .6rem; }
 .vault-card h1 { font-size: 1.6rem; margin-top: .8rem; }
-.pin-form { display: grid; gap: .6rem; text-align: left; margin-block: 1.25rem .75rem; }
-.pin-form label { font-weight: 600; }
-.pin-form input { border-radius: var(--radius); font-size: 1.6rem; letter-spacing: .5em; text-align: center; padding: .5rem; font-variant-numeric: tabular-nums; }
 .fine { font-size: .82rem; color: var(--muted); margin: 0; }
 .vault-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
 .rx { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: .6rem; }
@@ -892,7 +887,7 @@ aside.side { background: var(--surface); border: 1px solid var(--line); border-r
   .bmi-page { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
   .bmi-page > .block { margin-top: 1rem; }
   [data-vault] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; align-items: start; }
-  .vault-head { grid-column: 1 / -1; }
+  .vault-head, .vault-cover { grid-column: 1 / -1; }
 }
 
 @media (min-width: 137.5rem) {
@@ -962,7 +957,7 @@ button.btn { font-size: inherit; }
 
 /* ---------- movement: short, and only to show what a touch did */
 :is(a, button, summary, input, select) { transition: background-color .12s ease-out, border-color .12s ease-out, color .12s ease-out; }
-:is(.btn, .btn-ghost, .card, .tile, .call, .play, .hero-search button, .pin-form button, .bmi-form button, .pick button, .portions button, .topics a, .age-chips a, .near a, .sex-filter button, .text-size button):active { translate: 0 1px; }
+:is(.btn, .card, .tile, .call, .play, .hero-search button, .bmi-form button, .pick button, .portions button, .topics a, .age-chips a, .near a, .sex-filter button, .text-size button):active { translate: 0 1px; }
 @keyframes show { from { opacity: 0; } }
 .instant:not([hidden]) { animation: show .15s ease-out; }
 .peek:not([hidden]) { animation: show .18s ease-out; }
@@ -1055,11 +1050,7 @@ button.btn { font-size: inherit; }
   .bmi-result { padding: .9rem 1.25rem; gap: .5rem; }
   .bmi-waist { margin: 0; padding-block: .5rem; }
 
-  /* Password and PIN: the text on the left, the form on the right. */
   .vault { padding-block: .75rem; }
-  .vault-card:has(.pin-form) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(7, auto) 1fr; column-gap: 2.5rem; width: min(100%, 52rem); padding: 1.5rem 1.75rem; text-align: left; }
-  .vault-card:has(.pin-form) > * { grid-column: 1; }
-  .vault-card > .pin-form { grid-column: 2; grid-row: 1 / -1; align-content: center; margin-block: 0; }
 
   .recipe-acts { gap: .5rem; }
   .recipe-acts .btn { padding-inline: .8rem; }

@@ -17,7 +17,6 @@ file = "/var/lib/health/vault.qhv"
 # EnvironmentFile. KHÔNG nằm cùng thư mục dữ liệu, KHÔNG nằm trong bản sao lưu
 # của vault. Không dùng systemd thì có thể chỉ tới một tệp:
 # pepper_file = "/etc/qhome/health.pepper"
-# Bộ đếm nhập sai (server tự ghi).
-guard_file = "/var/lib/health/vault-guard.json"
+# Số phút không chạm vào trang thì đơn thuốc tự ẩn.
 idle_minutes = 10
-max_minutes = 30
+# Cấu hình cũ còn guard_file, max_minutes (thời có mã PIN) vẫn chạy, hai dòng đó bị bỏ qua.

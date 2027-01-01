@@ -1,72 +1,39 @@
 //! Sealing and opening the vault file.
 //!
 //! ```text
-//! ikm = Argon2id(PIN, salt, m, t, p) -> 32 bytes
-//! key = HKDF-SHA256(salt = pepper, ikm).expand("qhealth vault v1 key") -> 32 bytes
+//! key = HKDF-SHA256(salt, ikm = pepper).expand("qhealth vault v2 key") -> 32 bytes
 //! ct  = XChaCha20-Poly1305(key, nonce 24 bytes, plaintext, aad = header)
 //! ```
 //!
+//! The pepper is 32 random bytes, so the key needs no slow derivation. Files of
+//! version 1 (up to 0.1.15) also needed a PIN; this build refuses them by name.
+//!
 //! The file is JSON (hex fields) so it can be inspected and backed up as text.
-//! The header (format, version, KDF parameters, salt) is bound to the
-//! ciphertext as associated data: changing any of it makes opening fail.
+//! The header (format, version, KDF, salt) is bound to the ciphertext as
+//! associated data: changing any of it makes opening fail.
 
-use argon2::{Algorithm, Argon2, Params, Version};
 use chacha20poly1305::aead::{Aead, KeyInit, Payload};
 use chacha20poly1305::{XChaCha20Poly1305, XNonce};
 use hkdf::Hkdf;
 use serde::{Deserialize, Serialize};
 use sha2::Sha256;
 
-use crate::{Error, check_pin, hex, random};
+use crate::{Error, hex, random};
 
 /// The `format` field of every vault file.
 pub const FORMAT: &str = "qhealth-vault";
 /// The only version this build writes and reads.
-pub const VERSION: u32 = 1;
-const HKDF_INFO: &[u8] = b"qhealth vault v1 key";
+pub const VERSION: u32 = 2;
+const ALG: &str = "hkdf-sha256";
+const HKDF_INFO: &[u8] = b"qhealth vault v2 key";
 const SALT_LEN: usize = 16;
 const NONCE_LEN: usize = 24;
 const KEY_LEN: usize = 32;
 const PEPPER_LEN: usize = 32;
 
-/// Argon2id cost parameters, stored in the file so they can be raised later.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
-pub struct KdfParams {
-    /// Memory in KiB.
-    pub m: u32,
-    /// Passes.
-    pub t: u32,
-    /// Lanes.
-    pub p: u32,
-}
-
-impl KdfParams {
-    /// Production cost: 64 MiB, 3 passes, 1 lane (about 0.2–0.5 s on a small
-    /// server). Together with the lockout this keeps guessing impractical.
-    pub const DEFAULT: Self = Self {
-        m: 64 * 1024,
-        t: 3,
-        p: 1,
-    };
-    /// Cheapest cost Argon2 accepts; for tests only.
-    pub const TEST: Self = Self { m: 8, t: 1, p: 1 };
-
-    /// Refuses parameters that are absurdly low (a downgraded file) or high
-    /// (a file that would exhaust memory). Tests may use [`Self::TEST`].
-    fn check(self) -> Result<(), Error> {
-        let sane = self.p >= 1 && self.p <= 8 && self.t >= 1 && self.t <= 20;
-        let memory = self.m >= 8 * self.p && self.m <= 1024 * 1024;
-        if sane && memory {
-            Ok(())
-        } else {
-            Err(Error::Format("KDF parameters out of range".into()))
-        }
-    }
-}
-
-/// The server-side secret mixed into the key. 32 random bytes, kept in a file
-/// readable only by the service user, outside the data directory and outside
-/// any backup of the vault file.
+/// The server-side secret the key comes from: whoever has it and the vault file
+/// can read the vault. 32 random bytes, kept in a file readable only by the
+/// service, outside the data directory and outside any backup of the vault file.
 #[derive(Clone)]
 pub struct Pepper([u8; PEPPER_LEN]);
 
@@ -141,25 +108,33 @@ pub struct Envelope {
 #[serde(deny_unknown_fields)]
 pub struct Kdf {
     pub alg: String,
-    #[serde(flatten)]
-    pub params: KdfParams,
     pub salt: String,
 }
 
 impl Envelope {
     /// Parses the vault file text.
     pub fn parse(text: &str) -> Result<Self, Error> {
-        let env: Self = serde_json::from_str(text).map_err(|e| Error::Format(e.to_string()))?;
+        // The version first: an older file has other fields.
+        #[derive(Deserialize)]
+        struct Head {
+            v: u32,
+        }
+        let bad = |e: serde_json::Error| Error::Format(e.to_string());
+        if serde_json::from_str::<Head>(text).map_err(bad)?.v == 1 {
+            return Err(Error::Format(
+                "made with a PIN by version 0.1.15 or older; open it with that version and seal it again".into(),
+            ));
+        }
+        let env: Self = serde_json::from_str(text).map_err(bad)?;
         if env.format != FORMAT {
             return Err(Error::Format("not a qhealth-vault file".into()));
         }
         if env.v != VERSION {
             return Err(Error::Format(format!("unsupported version {}", env.v)));
         }
-        if env.kdf.alg != "argon2id" {
+        if env.kdf.alg != ALG {
             return Err(Error::Format("unsupported KDF".into()));
         }
-        env.kdf.params.check()?;
         Ok(env)
     }
 
@@ -172,44 +147,24 @@ impl Envelope {
 
     /// The associated data: every header field, in a fixed order.
     fn aad(&self) -> Vec<u8> {
-        let p = self.kdf.params;
         format!(
-            "{}|{}|{}|{}|{}|{}|{}",
-            self.format, self.v, self.kdf.alg, p.m, p.t, p.p, self.kdf.salt
+            "{}|{}|{}|{}",
+            self.format, self.v, self.kdf.alg, self.kdf.salt
         )
         .into_bytes()
     }
 }
 
-fn derive_key(
-    pin: &str,
-    salt: &[u8],
-    params: KdfParams,
-    pepper: &Pepper,
-) -> Result<[u8; KEY_LEN], Error> {
-    let argon_params = Params::new(params.m, params.t, params.p, Some(KEY_LEN))
-        .map_err(|e| Error::Format(format!("KDF parameters: {e}")))?;
-    let mut ikm = [0u8; KEY_LEN];
-    Argon2::new(Algorithm::Argon2id, Version::V0x13, argon_params)
-        .hash_password_into(pin.as_bytes(), salt, &mut ikm)
-        .map_err(|e| Error::Format(format!("KDF: {e}")))?;
+fn derive_key(salt: &[u8], pepper: &Pepper) -> Result<[u8; KEY_LEN], Error> {
     let mut key = [0u8; KEY_LEN];
-    Hkdf::<Sha256>::new(Some(&pepper.0), &ikm)
+    Hkdf::<Sha256>::new(Some(salt), &pepper.0)
         .expand(HKDF_INFO, &mut key)
         .map_err(|_| Error::Format("HKDF length".into()))?;
-    ikm.fill(0);
     Ok(key)
 }
 
-/// Encrypts `plaintext` under `pin` and `pepper` with a fresh salt and nonce.
-pub fn seal(
-    plaintext: &[u8],
-    pin: &str,
-    pepper: &Pepper,
-    params: KdfParams,
-) -> Result<Envelope, Error> {
-    check_pin(pin)?;
-    params.check()?;
+/// Encrypts `plaintext` under `pepper` with a fresh salt and nonce.
+pub fn seal(plaintext: &[u8], pepper: &Pepper) -> Result<Envelope, Error> {
     let mut salt = [0u8; SALT_LEN];
     let mut nonce = [0u8; NONCE_LEN];
     random(&mut salt)?;
@@ -218,14 +173,13 @@ pub fn seal(
         format: FORMAT.into(),
         v: VERSION,
         kdf: Kdf {
-            alg: "argon2id".into(),
-            params,
+            alg: ALG.into(),
             salt: hex::encode(&salt),
         },
         nonce: hex::encode(&nonce),
         ct: String::new(),
     };
-    let mut key = derive_key(pin, &salt, params, pepper)?;
+    let mut key = derive_key(&salt, pepper)?;
     let cipher = XChaCha20Poly1305::new(&key.into());
     key.fill(0);
     let aad = env.aad();
@@ -242,11 +196,9 @@ pub fn seal(
     Ok(env)
 }
 
-/// Decrypts the envelope. A wrong PIN, a wrong pepper and a modified file all
-/// give [`Error::Refused`].
-pub fn open(env: &Envelope, pin: &str, pepper: &Pepper) -> Result<Vec<u8>, Error> {
-    check_pin(pin)?;
-    env.kdf.params.check()?;
+/// Decrypts the envelope. A wrong pepper and a modified file both give
+/// [`Error::Refused`].
+pub fn open(env: &Envelope, pepper: &Pepper) -> Result<Vec<u8>, Error> {
     let salt = hex::decode(&env.kdf.salt)
         .filter(|s| s.len() == SALT_LEN)
         .ok_or_else(|| Error::Format("salt".into()))?;
@@ -254,7 +206,7 @@ pub fn open(env: &Envelope, pin: &str, pepper: &Pepper) -> Result<Vec<u8>, Error
         .and_then(|n| n.try_into().ok())
         .ok_or_else(|| Error::Format("nonce".into()))?;
     let ct = hex::decode(&env.ct).ok_or_else(|| Error::Format("ciphertext".into()))?;
-    let mut key = derive_key(pin, &salt, env.kdf.params, pepper)?;
+    let mut key = derive_key(&salt, pepper)?;
     let cipher = XChaCha20Poly1305::new(&key.into());
     key.fill(0);
     let aad = env.aad();
@@ -291,51 +243,53 @@ mod tests {
 
     #[test]
     fn seal_then_open() {
-        let env = seal(b"hello", "123456", &pepper(), KdfParams::TEST).unwrap();
+        let env = seal(b"hello", &pepper()).unwrap();
         let text = env.to_file_text();
         let parsed = Envelope::parse(&text).unwrap();
-        assert_eq!(open(&parsed, "123456", &pepper()).unwrap(), b"hello");
+        assert_eq!(open(&parsed, &pepper()).unwrap(), b"hello");
         assert!(!text.contains("hello"));
     }
 
     #[test]
-    fn wrong_pin_wrong_pepper_and_tamper_are_refused() {
-        let env = seal(b"hello", "123456", &pepper(), KdfParams::TEST).unwrap();
-        assert_eq!(open(&env, "123457", &pepper()), Err(Error::Refused));
+    fn wrong_pepper_and_tamper_are_refused() {
+        let env = seal(b"hello", &pepper()).unwrap();
         let other = Pepper::parse(&"cd".repeat(32)).unwrap();
-        assert_eq!(open(&env, "123456", &other), Err(Error::Refused));
+        assert_eq!(open(&env, &other), Err(Error::Refused));
 
-        let mut tampered = env.clone();
-        tampered.kdf.params.t = 2;
-        assert_eq!(open(&tampered, "123456", &pepper()), Err(Error::Refused));
-
-        let mut flipped = env.clone();
-        let last = flipped.ct.pop().unwrap();
-        flipped.ct.push(if last == '0' { '1' } else { '0' });
-        assert_eq!(open(&flipped, "123456", &pepper()), Err(Error::Refused));
+        let flip = |s: &mut String| {
+            let last = s.pop().unwrap();
+            s.push(if last == '0' { '1' } else { '0' });
+        };
+        let changes: [fn(&mut Envelope) -> &mut String; 3] =
+            [|e| &mut e.ct, |e| &mut e.nonce, |e| &mut e.kdf.salt];
+        for field in changes {
+            let mut bad = env.clone();
+            flip(field(&mut bad));
+            assert_eq!(open(&bad, &pepper()), Err(Error::Refused));
+        }
+        let mut header = env.clone();
+        header.v = 3;
+        assert_eq!(open(&header, &pepper()), Err(Error::Refused));
     }
 
     #[test]
     fn fresh_salt_and_nonce_each_time() {
-        let a = seal(b"x", "000000", &pepper(), KdfParams::TEST).unwrap();
-        let b = seal(b"x", "000000", &pepper(), KdfParams::TEST).unwrap();
+        let a = seal(b"x", &pepper()).unwrap();
+        let b = seal(b"x", &pepper()).unwrap();
         assert_ne!(a.kdf.salt, b.kdf.salt);
         assert_ne!(a.nonce, b.nonce);
         assert_ne!(a.ct, b.ct);
     }
 
     #[test]
-    fn rejects_bad_files_and_pins() {
+    fn rejects_bad_files() {
         assert!(matches!(Envelope::parse("{}"), Err(Error::Format(_))));
-        let mut env = seal(b"x", "000000", &pepper(), KdfParams::TEST).unwrap();
-        env.kdf.params.m = 4 * 1024 * 1024;
-        assert!(matches!(
-            Envelope::parse(&env.to_file_text()),
-            Err(Error::Format(_))
-        ));
-        assert_eq!(
-            seal(b"x", "12345", &pepper(), KdfParams::TEST).err(),
-            Some(Error::PinFormat)
+        let old = r#"{"format":"qhealth-vault","v":1,"kdf":{"alg":"argon2id","m":65536,"t":3,"p":1,"salt":"00"},"nonce":"00","ct":"00"}"#;
+        assert!(matches!(Envelope::parse(old), Err(Error::Format(m)) if m.contains("PIN")));
+        let new = seal(b"x", &pepper()).unwrap().to_file_text();
+        let later = new.replace("\"v\": 2", "\"v\": 3");
+        assert!(
+            matches!(Envelope::parse(&later), Err(Error::Format(m)) if m.contains("version 3"))
         );
         assert!(Pepper::parse("abcd").is_err());
         assert!(Pepper::parse(&format!("  {}\n", "0f".repeat(32))).is_ok());

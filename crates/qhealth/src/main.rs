@@ -6,12 +6,8 @@
 //! qhealth check
 //! qhealth vault pepper --out /etc/qhome/health.env --env
 //! qhealth vault seal  --in plain.toml --out vault.qhv --pepper /etc/qhome/health.env
-//! qhealth vault open  --in vault.qhv --pepper /etc/qhome/health.env
-//! qhealth vault reset-guard --guard /var/lib/health/vault-guard.json
+//! qhealth vault open  --in vault.qhv --pepper /etc/qhome/health.env --out plain.toml
 //! ```
-//!
-//! The PIN is read from `QHEALTH_PIN` if set, otherwise from standard input
-//! (asked twice when sealing).
 
 #![forbid(unsafe_code)]
 
@@ -97,10 +93,9 @@ fn check() -> Result<(), String> {
 pub fn state(cfg: Config) -> Result<app::Shared, String> {
     let libs = Library::load_all().map_err(|e| format!("content errors:\n  {}", e.join("\n  ")))?;
     let vault = match &cfg.vault {
-        Some(v) => Some(
-            vault_web::VaultRuntime::new(v.clone(), cfg.secure_cookies)
-                .map_err(|e| format!("vault: {e}"))?,
-        ),
+        Some(v) => {
+            Some(vault_web::VaultRuntime::new(v.clone()).map_err(|e| format!("vault: {e}"))?)
+        }
         None => None,
     };
     let account = match &cfg.account {

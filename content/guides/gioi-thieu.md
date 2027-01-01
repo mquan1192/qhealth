@@ -35,13 +35,13 @@ Khi các nguồn khác nhau, chúng tôi nói rõ sự khác nhau thay vì chọ
 
 Trang thuốc chỉ nêu nhóm thuốc, thuốc có cần kê đơn hay không, công dụng thường gặp, ai không được dùng, cảnh báo và tương tác. **Không có liều dùng.** Liều thuốc do bác sĩ kê, theo tờ hướng dẫn sử dụng trong hộp thuốc, và hợp với từng người.
 
-## Khu đơn thuốc của gia đình (khóa bằng mã PIN)
+## Khu đơn thuốc của gia đình (cần đăng nhập)
 
-QHealth có một khu riêng lưu đơn thuốc mẫu của gia đình, khóa bằng mã PIN 6 chữ số.
+QHealth có một khu riêng lưu đơn thuốc mẫu của gia đình. Chỉ tài khoản QHome được bật quyền mới xem được, đăng nhập xong là thấy ngay.
 
 - Dữ liệu đơn thuốc được **mã hóa và lưu trên máy chủ** của gia đình.
 - Dữ liệu này **không bao giờ** nằm trong kho mã nguồn công khai của QHealth; kho mã chỉ có một ví dụ giả để thử.
-- Sau 3 lần nhập sai PIN, khu này tạm khóa, và thời gian khóa tăng dần sau mỗi lần sai tiếp theo.
+- Để màn hình 10 phút không dùng, đơn thuốc tự ẩn; bấm **Xem lại** để hiện ra. Dùng máy chung thì bấm **Đăng xuất** khi xem xong.
 
 Đơn thuốc trong khu này là đơn bác sĩ đã kê cho một người cụ thể. Đừng dùng đơn của người này cho người khác.
 
