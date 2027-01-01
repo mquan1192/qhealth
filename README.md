@@ -10,7 +10,7 @@
 
 <img src="docs/anh/demo.webp" width="270" alt="Ảnh động trên điện thoại: gõ “rau nào nhiều sắt”, xem bảng thực phẩm nhiều sắt, mở một món nấu từng bước, lưu vào Món của tôi, rồi lọc món cho người tiểu đường" />
 
-<sub>Bản 0.1.14 chạy trên khung điện thoại, đăng nhập bằng tài khoản giả, ghép từ ảnh chụp từng bước ngày 31/12/2026. Logo trong các ảnh đã thay bằng logo mới của bản 0.1.15.</sub>
+<sub>Bản 0.1.17 chạy trên khung điện thoại, đăng nhập bằng tài khoản giả, ghép từ ảnh chụp từng bước ngày 01/01/2027.</sub>
 
 </div>
 
@@ -34,8 +34,8 @@
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
 | 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ. Đăng nhập bằng tài khoản được bật quyền là xem được ngay, tự ẩn khi lâu không dùng. |
 | ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.14. |
-| 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
-| 🔠 **Chữ to** | Một nút ở đầu trang, nhớ cho lần sau. |
+| 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. Chọn một lần, các trang QHome khác theo cùng. |
+| 🔠 **Chữ to** | Một nút ở đầu trang (trên điện thoại nằm trong Cài đặt), nhớ cho lần sau và cho các trang QHome khác. |
 | 🖥️ **Vừa mọi màn hình** | Điện thoại một cột, lề gọn. Màn 1080p và 2K có thêm mục lục, nguồn và trang cùng nhóm bên cạnh, bảng chia nhiều cột. |
 
 ## 🧠 Kỹ thuật nổi bật
@@ -62,7 +62,7 @@ flowchart LR
 
 | Mục | Hiện tại (ngày 01/01/2027) |
 |---|---|
-| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.14](https://github.com/mquan1192/qhealth/releases/tag/v0.1.14) (cài 31/12/2026). Bản 0.1.15 (icon mới) chờ cài. Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.16](https://github.com/mquan1192/qhealth/releases/tag/v0.1.16) (cài 01/01/2027). Bản 0.1.17 (đầu trang chung của các trang QHome) chờ cài. Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 239 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 3 trang hỏi đáp, kiểm chứng lời đồn và cách lọc món theo bệnh, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 484 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |

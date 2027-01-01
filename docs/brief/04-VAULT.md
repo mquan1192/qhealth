@@ -14,7 +14,7 @@ Until 0.1.15 a 6-digit PIN came after the sign-in. The owner dropped it on 2027-
 | The file **and** the pepper are stolen | The vault is open. The PIN did not change much here: 1,000,000 PINs can be tried offline. Keep the two in different backups. |
 | Somebody uses a family member's account, or a device that is signed in | The vault is open to them: this is what was given up with the PIN. The Google account behind the sign-in needs two-step verification, the phone a screen lock. The owner can turn the switch off. |
 | Prescriptions left on an unattended screen | The page script removes them after the idle time (`idle_minutes`, 10) without a touch, key or scroll; it reads the clock again when the page comes back from sleep. "Xem lại" asks the server again. Without script the page stays as it is. |
-| The next person in the same browser | "Đăng xuất" is on the page. A page brought back by the "back" button is hidden and asked for again. |
+| The next person in the same browser | "Đăng xuất" is in the account panel of the header (on the page without JavaScript). A page brought back by the "back" button is hidden and asked for again. |
 | Caching and indexing | `Cache-Control: private, no-store`, `X-Robots-Tag: noindex`, `robots.txt` disallows `/don-thuoc`. |
 | Logs | Only the kind of an error; never decrypted text, never who looked. |
 

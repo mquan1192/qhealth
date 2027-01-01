@@ -134,10 +134,12 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 .brand-mark { width: 2rem; height: 2rem; flex: none; }
 .brand-name { font-weight: 800; font-size: 1.2rem; letter-spacing: -.02em; }
 .brand-tag { color: var(--muted); font-size: .9rem; padding-left: .6rem; border-left: 1px solid var(--line); }
-@media (max-width: 40rem) { .brand-tag { display: none; } }
+/* The header stays on one row, also with large text. */
+@media (max-width: 62.49rem) { .brand-tag { display: none; } }
+@media (max-width: 74.99rem) { :root[data-chu-to] .brand-tag { display: none; } }
 
 .search { position: relative; display: flex; flex: 1 1 18rem; max-width: 26rem; order: 3; }
-@media (min-width: 52rem) { .search { order: 0; } }
+@media (min-width: 52rem) { .search { order: 0; flex-basis: 11rem; } }
 .search input, .hero-search input {
   width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface-2);
   border: 1px solid var(--ctl); border-radius: 999px; padding: .55rem 2.75rem .55rem 1rem; min-height: 2.75rem;
@@ -145,12 +147,12 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 :is(.search, .hero-search, .bmi-form, .food-find) input:not([type="radio"]):focus { background: var(--surface); border-color: var(--brand); outline: 3px solid var(--focus); outline-offset: 1px; }
 .search button { position: absolute; right: .3rem; top: 50%; translate: 0 -50%; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 999px; background: transparent; color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 /* The switch: auto (sun with an A), light, dark; the knob is on the choice. */
-.theme { --knob: 2rem; position: relative; display: flex; margin: 0; padding-inline: 3px; isolation: isolate; }
+.theme { --knob: 2rem; --cell: 2.75rem; position: relative; display: flex; flex: none; margin: 0; isolation: isolate; }
 .theme::before { content: ""; position: absolute; z-index: -2; inset: calc((2.75rem - var(--knob)) / 2 - 4px) 0; border: 1px solid var(--muted); border-radius: 999px; background: var(--surface-2); }
-.theme::after { content: ""; position: absolute; z-index: -1; top: calc((2.75rem - var(--knob)) / 2); left: 3px; width: var(--knob); height: var(--knob); border-radius: 50%; background: var(--sw-knob); box-shadow: 0 1px 4px rgb(0 0 0 / 35%); transition: translate .2s ease-out; }
-.theme[data-choice="light"]::after { translate: 100% 0; }
-.theme[data-choice="dark"]::after { translate: 200% 0; }
-.theme button { display: grid; place-items: center; width: var(--knob); height: 2.75rem; padding: 0; border: 0; border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
+.theme::after { content: ""; position: absolute; z-index: -1; top: calc((2.75rem - var(--knob)) / 2); left: calc((var(--cell) - var(--knob)) / 2); width: var(--knob); height: var(--knob); border-radius: 50%; background: var(--sw-knob); box-shadow: 0 1px 4px rgb(0 0 0 / 35%); transition: translate .2s ease-out; }
+.theme[data-choice="light"]::after { translate: var(--cell) 0; }
+.theme[data-choice="dark"]::after { translate: calc(2 * var(--cell)) 0; }
+.theme button { display: grid; place-items: center; width: var(--cell); height: 2.75rem; padding: 0; border: 0; border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
 @media (hover: hover) { .theme button:hover { color: var(--ink); } }
 .theme svg { width: 1.3rem; height: 1.3rem; }
 .theme button[value="auto"] svg { width: 1.55rem; height: 1.55rem; stroke-width: 1.6; }
@@ -160,6 +162,31 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 @media (prefers-reduced-motion: reduce) { .theme::after { transition: none; } }
 @media (forced-colors: active) { .theme::after { border: 2px solid Highlight; } }
 
+/* ---------- the buttons at the right end: contracts/header.md of qhome-network
+   One set of switches: laid out in the header when there is room, in the panel
+   of the button "Cài đặt" below 40rem. menu.js opens the panels; without
+   JavaScript, pointing or focus does. */
+.qh-cum { display: flex; align-items: center; gap: .5rem; flex: none; }
+.qh-m { position: relative; display: inline-flex; }
+.qh-bang { display: none; position: absolute; inset-block-start: calc(100% + 6px); inset-inline-end: 0; z-index: 50; width: max-content; min-width: 13rem; max-width: min(19rem, calc(100vw - 1.5rem)); max-height: calc(100vh - 6rem); max-height: calc(100dvh - 6rem); overflow-y: auto; padding: .5rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+/* The mouse crosses the gap without leaving the menu. */
+.qh-m.qh-mo::after { content: ""; position: absolute; inset: 100% 0 -6px; }
+.qh-m.qh-mo > .qh-bang, html:not(.qh-js) .qh-m:is(:hover, :focus-within) > .qh-bang { display: block; }
+.round { display: inline-grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; padding: 0; border: 1px solid var(--ctl); border-radius: 999px; background: none; color: var(--muted); font: inherit; cursor: pointer; }
+.round svg { width: 1.45rem; height: 1.45rem; }
+.round[aria-expanded="true"] { background: var(--surface-2); color: var(--ink); }
+@media (hover: hover) { .round:hover { color: var(--ink); } }
+@media (min-width: 40rem) {
+  .look > .round, .look-name, .look.qh-mo::after { display: none; }
+  .look { gap: .5rem; align-items: center; }
+  .look > .qh-bang { display: contents !important; }
+}
+@media (max-width: 39.99rem) {
+  html .look.qh-mo > .qh-bang, html:not(.qh-js) .look:is(:hover, :focus-within) > .qh-bang { display: grid; grid-template-columns: auto auto; align-items: center; justify-content: space-between; gap: .35rem 1.25rem; padding: .5rem .75rem; }
+  .look .text-size { justify-self: end; }
+  .look .langs { grid-column: 1 / -1; justify-content: center; }
+}
+
 .langs { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
 .langs a { display: grid; place-items: center; min-width: 2.5rem; min-height: 2.5rem; padding-inline: .35rem; border-radius: 999px; color: var(--muted); font-size: .85rem; font-weight: 650; text-decoration: none; }
 @media (hover: hover) { .langs a:hover { background: var(--surface-2); color: var(--ink); } }
@@ -167,7 +194,7 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 @media (max-width: 40rem) { .head-row { gap: .5rem; } }
 /* Narrow phones: name, languages and switch stay on one row. */
 @media (max-width: 27rem) { .head-glass { padding-inline: .7rem; } .head-row { column-gap: .35rem; } .langs a { min-width: 2.1rem; padding-inline: 0; } }
-@media (max-width: 24rem) { .theme { --knob: 1.85rem; } .langs a { min-width: 1.9rem; font-size: .8125rem; } .brand { gap: .35rem; } .brand-name { font-size: 1.05rem; } }
+@media (max-width: 24rem) { .langs a { min-width: 1.9rem; font-size: .8125rem; } .brand { gap: .35rem; } .brand-name { font-size: 1.05rem; } }
 @media (max-width: 21.5rem) { .head-row:has(.langs) .brand-name { display: none; } }
 
 .instant { position: absolute; top: calc(100% + .35rem); left: 0; right: 0; z-index: 20; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: .35rem; max-height: 70vh; max-height: 70dvh; overflow: auto; }
@@ -1070,9 +1097,11 @@ button.btn { font-size: inherit; }
 
 /* ---------- account and hearts
    data-qid comes from /auth/qid.js once it knows who is there: "in" or "out".
-   Guests see the hearts and "Đăng nhập" only with data-guests. */
-.heart, .mine-link, .login-link, .tile-mine { display: none; }
-:root[data-qid="in"] :is(.heart, .mine-link), :root[data-guests][data-qid="out"] :is(.heart, .login-link) { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; }
+   Guests see the hearts and "Đăng nhập" only with data-guests. Until then the
+   header keeps the place of the button that will most likely come: the server
+   sets data-likely-in for who is signed in at a QHome site. */
+.heart, .me, .login-link, .tile-mine { display: none; }
+:root[data-qid="in"] :is(.heart, .me), :root[data-guests][data-qid="out"] :is(.heart, .login-link) { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; }
 :root[data-qid="in"] .tile-mine { display: flex; }
 /* "Món của tôi" takes its place from the wide tile, so that every row stays full. */
 :root[data-qid="in"] .home-tiles .tile-wide { grid-column: span 1; }
@@ -1094,13 +1123,31 @@ button.btn { font-size: inherit; }
 .food-table th:has(.heart) { position: relative; }
 :root:is([data-qid="in"], [data-guests][data-qid="out"]) .food-table th:has(.heart) { padding-right: 3.4rem; }
 .food-table .heart { position: absolute; right: .25rem; top: 50%; translate: 0 -50%; border-color: transparent; background: transparent; }
-.mine-link, .login-link { min-height: 2.75rem; padding: .3rem .85rem; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: .95rem; text-decoration: none; white-space: nowrap; }
-.mine-link svg { color: var(--c-med); }
-.mine-link[aria-current="page"] path { fill: currentColor; }
-@media (hover: hover) { .mine-link:hover, .login-link:hover { background: var(--surface-2); } }
-@media (max-width: 64rem) { .mine-link { width: 2.75rem; padding: 0; } .mine-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
-/* Phones: "Đăng nhập" and the switches stay on one row beside the mark. */
-@media (max-width: 27rem) { :root[data-guests][data-qid="out"] .brand-name { display: none; } }
+@media (scripting: enabled) {
+  :root[data-likely-in]:not([data-qid]) .me, :root[data-guests]:not([data-qid], [data-likely-in]) .login-link { display: inline-flex; visibility: hidden; }
+}
+.acc { display: flex; flex: none; }
+/* Without JavaScript: to the page of the account. */
+.login-link.plain { display: inline-flex; }
+.login-link { min-height: 2.75rem; align-items: center; justify-content: center; padding: .3rem 1rem; border-radius: 999px; border: 1px solid var(--brand); background: var(--brand); color: var(--brand-ink); font-weight: 600; font-size: .95rem; text-decoration: none; white-space: nowrap; }
+.login-link svg { display: none; width: 1.45rem; height: 1.45rem; }
+/* Phones: a guest sees a person instead of the word; the name stays "Đăng nhập". */
+@media (max-width: 39.99rem) {
+  .login-link { width: 2.75rem; padding: 0; }
+  .login-link span { display: none; }
+  .login-link svg { display: block; }
+}
+.me-open, .me-open[aria-expanded="true"] { background: var(--brand-soft); border-color: var(--brand); color: var(--link); font-weight: 750; font-size: 1.1rem; }
+.me-who { margin: 0; padding: .35rem .6rem .6rem; border-bottom: 1px solid var(--line); line-height: 1.35; }
+.me-who :is(strong, span) { display: block; overflow-wrap: anywhere; }
+.me-who span { color: var(--muted); font-size: .9rem; }
+.me form { margin: 0; }
+.me .qh-bang :is(a, button) { display: flex; align-items: center; gap: .6rem; width: 100%; min-height: 2.75rem; padding: .35rem .6rem; border: 0; border-radius: var(--radius-s); background: none; color: var(--ink); font: inherit; font-weight: 600; text-align: left; text-decoration: none; cursor: pointer; }
+.me .qh-bang svg { flex: none; width: 1.35rem; height: 1.35rem; color: var(--muted); }
+.me .qh-bang a svg { color: var(--c-med); }
+.me .qh-bang a[aria-current] path { fill: currentColor; }
+.me-who { margin-bottom: .35rem; }
+@media (hover: hover) { .me .qh-bang :is(a, button):hover { background: var(--surface-2); } }
 .door-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
 .vault-card .callout strong { overflow-wrap: anywhere; }
 :is(.account, .door-acts) button { cursor: pointer; font-family: inherit; font-size: 1rem; }
@@ -1114,4 +1161,4 @@ button.btn { font-size: inherit; }
 .toast:empty { opacity: 0; }
 @media (max-width: 52rem) { .toast { bottom: calc(6.5rem + env(safe-area-inset-bottom)); } }
 @media (prefers-reduced-motion: reduce) { .heart svg { transition: none; } }
-@media print { .heart, .mine-link, .login-link, .toast { display: none !important; } }
+@media print { .heart, .toast { display: none !important; } }

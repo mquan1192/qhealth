@@ -17,6 +17,7 @@ web/
   templates/         Askama templates
   css/app.css        one stylesheet, light + dark tokens
   js/app.js          instant search, theme switch, click-to-load video
+  js/menu.js, js/qhome-ui.js  header menus and the shared choice, copied unchanged from qhome-network `contracts/header/`
   static/            icons, robots.txt (fixed names; pages link them with ?v=<hash>)
 content/             sources, nutrients, foods, life stages, medicines, supplements, videos, guides
 config/example/      qhealth.toml, vault-sample.toml (fake data)
@@ -36,7 +37,7 @@ One ranking, on the server (`crates/qhealth-content/src/search.rs`): whole words
 
 - CSP: `default-src 'self'`, `script-src 'self'`, `style-src 'self'`, `img-src 'self' data:`, `frame-src https://www.youtube-nocookie.com`, `frame-ancestors 'none'`, `form-action 'self'`, `base-uri 'none'`, `object-src 'none'`. Plus `nosniff`, `Referrer-Policy`, `X-Frame-Options: DENY`, `COOP`, `Permissions-Policy`.
 - Markdown raw HTML is escaped; templates escape by default; the only `|safe` is rendered guide Markdown.
-- Theme by sunrise and sunset in Ho Chi Minh City (`sun.rs`, no location asked); the switch has three places, auto, light and dark; light and dark are kept in cookie `qh_giao_dien` (no tracking). Vault: see [04-VAULT](04-VAULT.md).
+- Theme by sunrise and sunset in Ho Chi Minh City (`sun.rs`, no location asked); the switch has three places, auto, light and dark; the choice and the large text are in the cookie `qhome_ui`, shared by all QHome sites (two characters, `Domain=qhome.cloud`, no tracking), written by `qhome-ui.js` and, without JavaScript, by `/giao-dien` and `/co-chu`. The HTML follows it, so pages are `private, max-age=300` with `Vary: Cookie`. Nothing writes the two cookies of 0.1.16 and older; they count until the first press. Vault: see [04-VAULT](04-VAULT.md).
 - Medicine pages (`gate.rs`): only for signed-in people with the switch `app:health-thuoc` ([06-ACCOUNT](06-ACCOUNT.md)); a light lock, because the texts are in this public repository. Search and suggestions hide medicines and say that there are some. Paracetamol, ibuprofen, aspirin and oresol are open (`OPEN_MEDICINES`): the pages on dengue, flu, measles and first aid send readers there.
 - Vault (`gate.rs`, then `vault_web.rs`): the same kind of door with the switch `app:health-don`; behind it the prescriptions, decrypted for each view; see 04-VAULT.
 - HSTS when `public_origin` is `https://`.

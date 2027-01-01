@@ -111,53 +111,56 @@ function setupSearch(form) {
 // night: the server sends the right theme and today's sunrise and sunset
 // (data-sun: minutes of the day in Vietnam, sun.rs), and this changes it on
 // time while the page stays open. Light and dark stay until changed.
-function setupTheme(form) {
+// Theme and large text are one choice for all QHome sites, in the cookie
+// `qhome_ui` (qhome-ui.js; the server writes the same in app.rs).
+function setupLook(themes, sizes) {
   const root = document.documentElement;
   const [rise, set] = root.dataset.sun.split(",").map((m) => Number(m) * 60);
   const DAY = 86400;
   const clock = () => (Date.now() / 1000 + 7 * 3600) % DAY;
   const bySun = () => { const t = clock(); return t >= rise && t < set ? "light" : "dark"; };
   const untilChange = () => { const t = clock(); return Math.ceil([rise, set, rise + DAY].find((at) => at > t) - t); };
-  const saved = () => document.cookie.match(/(?:^|; )qh_giao_dien=(light|dark)(?:;|$)/)?.[1] ?? "auto";
+  // Without the shared cookie: what the server read from the old ones.
+  let look = { theme: themes.dataset.choice, big: "chuTo" in root.dataset };
   let timer = 0;
-  const show = (choice) => {
-    const theme = choice === "auto" ? bySun() : choice;
+  const show = () => {
+    const theme = look.theme === "auto" ? bySun() : look.theme;
     root.dataset.theme = theme;
     // Same values as `color_scheme` in crates/qhealth/src/pages.rs.
     document.querySelector('meta[name="color-scheme"]').content = `only ${theme}`;
     // And as `theme_color` there.
     document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#0f1513" : "#f6f4ee";
-    form.dataset.choice = choice;
-    form.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.value === choice)));
+    themes.dataset.choice = look.theme;
+    themes.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.value === look.theme)));
+    if (look.big) root.dataset.chuTo = "1"; else delete root.dataset.chuTo;
+    const size = sizes.querySelector("button");
+    size.setAttribute("aria-pressed", String(look.big));
+    size.value = look.big ? "thuong" : "to";
     clearTimeout(timer);
-    if (choice === "auto") timer = setTimeout(refresh, untilChange() * 1000);
+    if (look.theme === "auto") timer = setTimeout(show, untilChange() * 1000);
   };
-  const refresh = () => show(saved());
-  form.addEventListener("submit", (ev) => {
-    const choice = ev.submitter?.value;
-    if (!choice) return;
+  // Another tab, or another QHome site, may have used the switch. When cookies
+  // are blocked the choice of this page stays.
+  const refresh = () => { look = window.qhomeUi.read() ?? look; show(); };
+  const choose = (change) => {
+    look = { ...(window.qhomeUi.read() ?? look), ...change };
+    window.qhomeUi.write(look);
+    show();
+  };
+  themes.addEventListener("submit", (ev) => {
+    const theme = ev.submitter?.value;
+    if (!theme) return;
     ev.preventDefault();
-    const [value, age] = choice === "auto" ? ["", 0] : [choice, 31536000];
-    document.cookie = `qh_giao_dien=${value}; Path=/; Max-Age=${age}; SameSite=Lax`;
-    show(choice);
+    choose({ theme });
   });
-  // A timer sleeps with the device; another tab may have used the switch.
+  sizes.addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    choose({ big: sizes.querySelector("button").value === "to" });
+  });
+  // A timer sleeps with the device.
   document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
   window.addEventListener("pageshow", refresh);
   refresh();
-}
-
-// Large text: the same cookie as `/co-chu` on the server, without a reload.
-function setupTextSize(form) {
-  const button = form.querySelector("button");
-  form.addEventListener("submit", (ev) => {
-    ev.preventDefault();
-    const on = button.getAttribute("aria-pressed") !== "true";
-    document.cookie = `qh_co_chu=${on ? "to" : ""}; Path=/; Max-Age=${on ? 31536000 : 0}; SameSite=Lax`;
-    if (on) document.documentElement.dataset.chuTo = "1"; else delete document.documentElement.dataset.chuTo;
-    button.setAttribute("aria-pressed", String(on));
-    button.value = on ? "thuong" : "to";
-  });
 }
 
 // Dark Reader's dynamic mode obeys <meta name="darkreader-lock">. Its filter and
@@ -612,6 +615,22 @@ function setupVault(box) {
   document.addEventListener("visibilitychange", check);
 }
 
+// ---------------------------------------------------------------- account
+// The button in the header: the first letter of the name; the panel has the
+// name and the email. CSS shows it with data-qid="in".
+function setupAccount(box) {
+  window.qid?.then((me) => {
+    if (!me.signed_in) return;
+    const email = me.email ?? "";
+    const name = me.name?.trim() || email;
+    const open = box.querySelector("button");
+    open.textContent = ([...name][0] ?? "").toLocaleUpperCase("vi");
+    open.setAttribute("aria-label", `${box.dataset.label}: ${name}`);
+    box.querySelector("[data-me-name]").textContent = name;
+    box.querySelector("[data-me-email]").textContent = email === name ? "" : email;
+  });
+}
+
 // ---------------------------------------------------------------- hearts
 // The page is the same for everybody; /auth/qid.js says who is there
 // (window.qid) and sets data-qid on <html>, which shows the hearts.
@@ -679,8 +698,8 @@ function setupHearts(hearts) {
 
 document.querySelectorAll("[data-vault]").forEach(setupVault);
 document.querySelectorAll("form[data-search]").forEach(setupSearch);
-document.querySelectorAll("[data-theme-switch]").forEach(setupTheme);
-document.querySelectorAll("[data-text-size]").forEach(setupTextSize);
+setupLook(document.querySelector("[data-theme-switch]"), document.querySelector("[data-text-size]"));
+document.querySelectorAll("[data-me]").forEach(setupAccount);
 document.querySelectorAll("[data-food-find]").forEach(setupFoodFind);
 ignoreDarkReader();
 document.querySelectorAll("button[data-yt]").forEach(setupVideo);

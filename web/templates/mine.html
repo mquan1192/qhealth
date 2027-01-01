@@ -45,7 +45,7 @@
 <section class="block panel account" aria-labelledby="ac-h">
   <h2 id="ac-h">{{ page.t("Tài khoản") }}</h2>
   <p>{{ page.t("Đang đăng nhập bằng") }} <strong>{{ email }}</strong></p>
-  <form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form>
+  <noscript><form method="post" action="/auth/logout"><button class="btn btn-line">{{ page.t("Đăng xuất") }}</button></form></noscript>
   <h3>{{ page.t("Dữ liệu của bạn") }}</h3>
   <p class="muted">{{ page.t("QHealth chỉ lưu tên món và lúc bạn thêm, trên máy chủ của trang. Người vận hành trang đọc được danh sách này. Không lưu thuốc, bệnh hay đơn thuốc theo tài khoản.") }}</p>
   {% if all > 0 %}<p><a class="btn btn-line" href="{{ page.lang.base() }}/mon-cua-toi/tai-ve">{{ page.t("Tải dữ liệu về") }}</a></p>

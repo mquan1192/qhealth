@@ -16,7 +16,9 @@ use crate::rail::{Near, with_toc};
 use crate::sun::Sun;
 use qhealth_content::emergency::{self, Topic};
 
-pub const PAGE_CACHE: &str = "public, max-age=300";
+/// Private: the HTML follows the visitor's choice of theme and text size, and
+/// a proxy may not look at `Vary`.
+pub const PAGE_CACHE: &str = "private, max-age=300";
 
 /// What the layout needs on every page. Texts in the code and the templates
 /// are Vietnamese; `t`, `f`, `f2` and `h` give them in the page's language.
@@ -40,6 +42,9 @@ pub struct Chrome<'a> {
     pub large: bool,
     pub css: &'a str,
     pub js: &'a str,
+    /// Shared by all QHome sites, copied unchanged from qhome-network.
+    pub js_look: &'a str,
+    pub js_menu: &'a str,
     pub icon: &'a str,
     pub icon_ios: &'a str,
     pub manifest: &'a str,
@@ -50,6 +55,8 @@ pub struct Chrome<'a> {
     pub account: bool,
     /// Guests see "Đăng nhập" and the hearts too.
     pub guests: bool,
+    /// Keeps the place of the account button while nobody knows yet.
+    pub likely_in: bool,
     pub q: String,
     /// Pages of the same group, for the rail.
     pub near: Vec<Near>,
@@ -316,6 +323,8 @@ pub fn chrome<'a>(
         large: s.large_text(),
         css: s.assets.url("css/app.css"),
         js: s.assets.url("js/app.js"),
+        js_look: s.assets.url("js/qhome-ui.js"),
+        js_menu: s.assets.url("js/menu.js"),
         icon: s.assets.url("static/favicon.svg"),
         icon_ios: s.assets.url("static/apple-touch-icon.png"),
         manifest: s.assets.url("static/site.webmanifest"),
@@ -323,6 +332,7 @@ pub fn chrome<'a>(
         noindex: false,
         account: s.account.is_some(),
         guests: s.account.as_ref().is_some_and(|a| a.guests),
+        likely_in: s.likely_signed_in(),
         q: String::new(),
         near: Vec::new(),
     }

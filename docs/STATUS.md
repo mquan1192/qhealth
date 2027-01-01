@@ -4,9 +4,8 @@ Updated: 2027-01-01. Tasks done: [HISTORY.md](HISTORY.md). Why things are as the
 
 ## Now
 
-- Running at the owner's home: 0.1.14, since 2026-12-31 (reported by the operator).
-- On main, waiting for its tag and the install: 0.1.15, only the new icons (T-051).
-- In a PR: 0.1.16, prescriptions right after sign-in, no PIN (T-052).
+- Running at the owner's home: 0.1.16, since 2027-01-01 (reported by the operator).
+- In a PR: 0.1.17, the shared header (T-053). Before it is merged, the new sign-in library without the flash of the sign-in page goes in: waiting for the project QId.
 
 ## Open
 

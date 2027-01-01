@@ -15,10 +15,16 @@ dishes on every device. Both parts are in version 0.1.14
   `health.toml`: an older release refuses unknown keys there, so a roll back
   would fail. No setting: no route, no script,
   no button, and the two parts below are closed.
-- **Pages stay the same for everybody** and can be cached. `/auth/qid.js` asks
+- **Pages say nothing about the person** and the browser may keep them. `/auth/qid.js` asks
   who is there and marks `<html>`; CSS shows the buttons; `app.js` fills the
   hearts. Only `/mon-cua-toi`, `/api/me`, `/api/mon-yeu-thich` and the parts
   below depend on the person, and they are `no-store`.
+- **Header** (the same on all QHome sites): a guest sees "Đăng nhập", on phones a
+  person; who is signed in sees the first letter of the name, with a panel for
+  the name, the email, "Món của tôi" and "Đăng xuất", which is nowhere else.
+  Until `/api/me` answers the place is kept empty; the cookie `qid_sso` only
+  decides how wide (`data-likely-in`) and proves nothing. Without JavaScript:
+  a link to `/mon-cua-toi`, and "Đăng xuất" on the pages themselves.
 - **Only dishes** (`/nau-an`, `/mon-an`) have a heart. Medicines, conditions and
   supplements have none and the server refuses them: the account holds no health
   data.
@@ -30,7 +36,7 @@ dishes on every device. Both parts are in version 0.1.14
   dish is kept. The dish waits in `sessionStorage`, not in the address, so a link
   from elsewhere cannot save one.
 - **Writes** from another site, other QHome sites included, are refused.
-- `QHEALTH_GUEST_LOGIN` is off until the owner opens sign-up.
+- `QHEALTH_GUEST_LOGIN=1` from 0.1.17 on (owner, 2027-01-01); off when it is missing.
 
 ## Medicines and prescriptions
 

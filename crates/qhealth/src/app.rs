@@ -70,7 +70,7 @@ impl Site {
     pub fn theme(&self) -> (&'static str, &'static str, Sun) {
         let now = sun::now();
         let sun = Sun::on(now);
-        let choice = choice_of(&self.headers);
+        let choice = Look::of(&self.headers).theme;
         let theme = if choice == "auto" {
             sun.theme(now)
         } else {
@@ -81,7 +81,14 @@ impl Site {
 
     /// The visitor chose large text.
     pub fn large_text(&self) -> bool {
-        cookie(&self.headers, TEXT_COOKIE) == Some("to")
+        Look::of(&self.headers).large
+    }
+
+    /// Signed in at a QHome site, so most likely here too: the header keeps
+    /// the place of the account button instead of "Đăng nhập" until
+    /// `/auth/qid.js` knows. Never a proof of anything.
+    pub fn likely_signed_in(&self) -> bool {
+        self.account.is_some() && cookie(&self.headers, "qid_sso") == Some("1")
     }
 
     pub fn shared(&self) -> Shared {
@@ -259,22 +266,22 @@ pub struct ThemeQuery {
 
 /// `/giao-dien?chon=auto|light|dark&ve=/path`: the switch, without JavaScript
 /// (`app.js` sets the same cookie). Light and dark stay until the visitor
-/// changes them; auto forgets the choice, and the theme follows the sun.
-async fn theme(Query(q): Query<ThemeQuery>) -> Response {
-    remember(&theme_cookie(&q.chon), &q.ve)
+/// changes them; on auto the theme follows the sun.
+async fn theme(s: Site, Query(q): Query<ThemeQuery>) -> Response {
+    let look = Look {
+        theme: theme_of(&q.chon),
+        ..Look::of(&s.headers)
+    };
+    remember(&look.cookie(&s.cfg), &q.ve)
 }
 
 /// `/co-chu?chon=to|thuong&ve=/path`: large or normal text, without JavaScript.
-async fn text_size(Query(q): Query<ThemeQuery>) -> Response {
-    let (value, age) = if q.chon == "to" {
-        ("to", 31_536_000)
-    } else {
-        ("", 0)
+async fn text_size(s: Site, Query(q): Query<ThemeQuery>) -> Response {
+    let look = Look {
+        large: q.chon == "to",
+        ..Look::of(&s.headers)
     };
-    remember(
-        &format!("{TEXT_COOKIE}={value}; Path=/; Max-Age={age}; SameSite=Lax"),
-        &q.ve,
-    )
+    remember(&look.cookie(&s.cfg), &q.ve)
 }
 
 /// Sets a cookie of the visitor's choice and goes back to the page.
@@ -286,14 +293,6 @@ fn remember(cookie: &str, back: &str) -> Response {
         res.headers_mut().insert(LOCATION, l);
     }
     res
-}
-
-fn theme_cookie(choice: &str) -> String {
-    let (value, age) = match choice {
-        "light" | "dark" => (choice, 31_536_000),
-        _ => ("", 0),
-    };
-    format!("{THEME_COOKIE}={value}; Path=/; Max-Age={age}; SameSite=Lax")
 }
 
 /// A same-site path for a redirect: starts with `/`, the next character is
@@ -309,29 +308,93 @@ pub fn is_local_path(p: &str) -> bool {
 
 /// Reads one cookie value.
 pub fn cookie<'a>(headers: &'a HeaderMap, name: &str) -> Option<&'a str> {
+    cookies(headers, name).next()
+}
+
+/// Every value sent under one name: a browser may hold one for the host and
+/// one for the whole domain.
+fn cookies<'a>(headers: &'a HeaderMap, name: &str) -> impl Iterator<Item = &'a str> {
     headers
         .get_all(COOKIE)
         .iter()
         .filter_map(|v| v.to_str().ok())
         .flat_map(|v| v.split(';'))
         .filter_map(|kv| kv.trim().split_once('='))
-        .find(|(k, _)| *k == name)
+        .filter(move |(k, _)| *k == name)
         .map(|(_, v)| v)
 }
 
-/// Not `qh_theme`: that one, up to 0.1.2, came from a button without "auto",
-/// and would keep old visitors from following the sun.
-const THEME_COOKIE: &str = "qh_giao_dien";
+/// The choice of theme and text size, one for all QHome sites: two characters,
+/// `[ald][01]`. `web/js/qhome-ui.js` reads and writes the same.
+const LOOK_COOKIE: &str = "qhome_ui";
 
-/// Large text: `to`, or no cookie. `app.js` writes the same.
-const TEXT_COOKIE: &str = "qh_co_chu";
+/// Up to 0.1.16 this site kept its own two. They count until the visitor
+/// presses a switch; nothing writes them any more. Not `qh_theme`: that one, up
+/// to 0.1.2, came from a button without "auto".
+const OLD_THEME: &str = "qh_giao_dien";
+const OLD_TEXT: &str = "qh_co_chu";
 
-/// The place of the switch: `light`, `dark`, or `auto` to follow the sun.
-fn choice_of(headers: &HeaderMap) -> &'static str {
-    match cookie(headers, THEME_COOKIE) {
-        Some("light") => "light",
-        Some("dark") => "dark",
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+struct Look {
+    /// The place of the switch: `light`, `dark`, or `auto` to follow the sun.
+    theme: &'static str,
+    large: bool,
+}
+
+fn theme_of(choice: &str) -> &'static str {
+    match choice {
+        "light" => "light",
+        "dark" => "dark",
         _ => "auto",
+    }
+}
+
+impl Look {
+    fn of(headers: &HeaderMap) -> Self {
+        cookies(headers, LOOK_COOKIE)
+            .find_map(Self::parse)
+            .unwrap_or_else(|| Self {
+                theme: theme_of(cookie(headers, OLD_THEME).unwrap_or_default()),
+                large: cookie(headers, OLD_TEXT) == Some("to"),
+            })
+    }
+
+    /// Anything but the two characters counts as no cookie.
+    fn parse(value: &str) -> Option<Self> {
+        let &[theme, large] = value.as_bytes() else {
+            return None;
+        };
+        Some(Self {
+            theme: match theme {
+                b'a' => "auto",
+                b'l' => "light",
+                b'd' => "dark",
+                _ => return None,
+            },
+            large: match large {
+                b'0' => false,
+                b'1' => true,
+                _ => return None,
+            },
+        })
+    }
+
+    fn cookie(self, cfg: &Config) -> String {
+        let theme = &self.theme[..1];
+        let host = cfg
+            .public_origin
+            .split_once("://")
+            .map_or("", |(_, host)| host);
+        let domain = if host == "qhome.cloud" || host.ends_with(".qhome.cloud") {
+            "; Domain=qhome.cloud"
+        } else {
+            ""
+        };
+        let secure = if cfg.secure_cookies { "; Secure" } else { "" };
+        format!(
+            "{LOOK_COOKIE}={theme}{}; Path=/; Max-Age=31536000; SameSite=Lax{domain}{secure}",
+            u8::from(self.large)
+        )
     }
 }
 
@@ -347,7 +410,7 @@ pub fn html(
             [
                 (CONTENT_TYPE, "text/html; charset=utf-8"),
                 (CACHE_CONTROL, cache),
-                // The theme and text cookies change the HTML.
+                // The choice of theme and text size changes the HTML.
                 (axum::http::header::VARY, "Cookie"),
             ],
             body,
@@ -369,22 +432,55 @@ pub fn html(
 mod tests {
     use super::*;
 
-    #[test]
-    fn a_choice_stays_until_auto() {
-        let is = |choice, value: &str, age| {
-            let want = format!("qh_giao_dien={value}; Path=/; Max-Age={age}; SameSite=Lax");
-            assert_eq!(theme_cookie(choice), want);
-        };
-        is("dark", "dark", 31_536_000);
-        is("light", "light", 31_536_000);
-        is("auto", "", 0);
-        is("dark; Domain=x", "", 0);
-
+    fn look(cookies: &str) -> Look {
         let mut h = HeaderMap::new();
-        assert_eq!(choice_of(&h), "auto");
-        h.insert(COOKIE, HeaderValue::from_static("qh_theme=dark"));
-        assert_eq!(choice_of(&h), "auto", "the old cookie");
-        h.insert(COOKIE, HeaderValue::from_static("qh_giao_dien=dark"));
-        assert_eq!(choice_of(&h), "dark");
+        h.insert(COOKIE, HeaderValue::from_str(cookies).unwrap());
+        Look::of(&h)
+    }
+
+    #[test]
+    fn the_shared_cookie_wins_over_the_old_ones() {
+        let is = |theme, large| Look { theme, large };
+        assert_eq!(Look::of(&HeaderMap::new()), is("auto", false));
+        for (cookies, want) in [
+            ("qhome_ui=a0", is("auto", false)),
+            ("qhome_ui=l1", is("light", true)),
+            ("x=1; qhome_ui=d0", is("dark", false)),
+            (
+                "qhome_ui=a0; qh_giao_dien=dark; qh_co_chu=to",
+                is("auto", false),
+            ),
+            ("qh_giao_dien=dark; qh_co_chu=to", is("dark", true)),
+            // Not the two characters: as if it were not there.
+            ("qhome_ui=d; qh_giao_dien=light", is("light", false)),
+            ("qhome_ui=dark", is("auto", false)),
+            ("qhome_ui=x1", is("auto", false)),
+            ("qhome_ui=d2", is("auto", false)),
+            ("qhome_ui=; qhome_ui=d1", is("dark", true)),
+            ("qh_theme=dark", is("auto", false)),
+        ] {
+            assert_eq!(look(cookies), want, "{cookies}");
+        }
+    }
+
+    /// The form of contracts/site.md, rule 13, as `qhome-ui.js` writes it.
+    #[test]
+    fn the_shared_cookie_is_for_all_qhome_sites() {
+        let mut cfg = Config::local();
+        let look = Look {
+            theme: "dark",
+            large: true,
+        };
+        let local = "qhome_ui=d1; Path=/; Max-Age=31536000; SameSite=Lax";
+        assert_eq!(look.cookie(&cfg), local);
+        cfg.secure_cookies = true;
+        for (origin, domain) in [
+            ("https://health.qhome.cloud", "; Domain=qhome.cloud"),
+            ("https://notqhome.cloud", ""),
+            ("https://health.example", ""),
+        ] {
+            cfg.public_origin = origin.into();
+            assert_eq!(look.cookie(&cfg), format!("{local}{domain}; Secure"));
+        }
     }
 }
