@@ -12,7 +12,7 @@ crates/
   qhealth/           binary: config, router, pages, vault pages, CLI
   qhealth-content/   content model, embedded files, validation, search, Markdown
   (vendor/qid-client  sign-in with the QHome account, copied; see 06-ACCOUNT)
-  qhealth-vault/     envelope crypto, vault data model, PIN guard
+  qhealth-vault/     envelope crypto, vault data model
 web/
   templates/         Askama templates
   css/app.css        one stylesheet, light + dark tokens
@@ -38,7 +38,7 @@ One ranking, on the server (`crates/qhealth-content/src/search.rs`): whole words
 - Markdown raw HTML is escaped; templates escape by default; the only `|safe` is rendered guide Markdown.
 - Theme by sunrise and sunset in Ho Chi Minh City (`sun.rs`, no location asked); the switch has three places, auto, light and dark; light and dark are kept in cookie `qh_giao_dien` (no tracking). Vault: see [04-VAULT](04-VAULT.md).
 - Medicine pages (`gate.rs`): only for signed-in people with the switch `app:health-thuoc` ([06-ACCOUNT](06-ACCOUNT.md)); a light lock, because the texts are in this public repository. Search and suggestions hide medicines and say that there are some. Paracetamol, ibuprofen, aspirin and oresol are open (`OPEN_MEDICINES`): the pages on dengue, flu, measles and first aid send readers there.
-- Vault (`gate.rs`, then `vault_web.rs`): the same kind of door with the switch `app:health-don`, before the PIN form; see 04-VAULT.
+- Vault (`gate.rs`, then `vault_web.rs`): the same kind of door with the switch `app:health-don`; behind it the prescriptions, decrypted for each view; see 04-VAULT.
 - HSTS when `public_origin` is `https://`.
 - Videos: no request to YouTube until the visitor clicks; then the `youtube-nocookie.com` player.
 
@@ -48,7 +48,7 @@ CSS/JS/images are embedded with content-hashed names (`app.<16 hex>.css`, `immut
 
 ## Crates (all MIT or Apache-2.0; `deny.toml` enforces licences)
 
-axum, tokio, tower, tower-http (compression), askama, serde, toml, serde_json, pulldown-cmark, sha2; vault: argon2, chacha20poly1305, hkdf, getrandom (RustCrypto); sign-in: openidconnect, reqwest with rustls and ring (through qid-client).
+axum, tokio, tower, tower-http (compression), askama, serde, toml, serde_json, pulldown-cmark, sha2; vault: chacha20poly1305, hkdf, getrandom (RustCrypto); sign-in: openidconnect, reqwest with rustls and ring (through qid-client).
 
 ## Release and deploy
 

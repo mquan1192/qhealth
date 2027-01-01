@@ -5,7 +5,7 @@ The owner (anh Quân) asked, in Vietnamese:
 - Build a health site that gathers **all essential nutrients** and information about **dishes, foods, vitamins and nutrition**.
 - Gather information about **medicines and dietary supplements** a family needs.
 - Study doctors' YouTube channels (starting with `@BacsiTranVanPhucOfficial`) to bring **medical advice**.
-- Keep **sample prescriptions for the family**, locked by a **6-digit PIN**.
+- Keep **sample prescriptions for the family**, locked by a **6-digit PIN** (since 2027-01-01 by sign-in instead, [04-VAULT](04-VAULT.md)).
 - Purpose: know **at roughly what age people need to do what to limit disease**.
 - Find everything from the **Vietnamese Ministry of Health** (menus, nutrition, recommendations).
 - Programme mainly in **Rust**; the agent chooses the best front-end approach.

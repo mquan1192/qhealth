@@ -8,10 +8,9 @@ use tower::ServiceExt;
 
 use crate::config::{Config, VaultConfig};
 use qhealth_content::Lang;
-use qhealth_vault::{KdfParams, Pepper, seal};
+use qhealth_vault::{Pepper, seal};
 
 const SAMPLE: &str = include_str!("../../../config/example/vault-sample.toml");
-const PIN: &str = "246810";
 /// A signed-in person with both switches, for [`as_person`].
 const BOTH: &str = "an health-thuoc,health-don";
 
@@ -34,14 +33,14 @@ fn fixture(name: &str, with_vault: bool) -> Fixture {
     if with_vault {
         let pepper = Pepper::generate().unwrap();
         std::fs::write(dir.join("pepper"), pepper.to_file_text()).unwrap();
-        let env = seal(SAMPLE.as_bytes(), PIN, &pepper, KdfParams::TEST).unwrap();
+        let env = seal(SAMPLE.as_bytes(), &pepper).unwrap();
         std::fs::write(dir.join("vault.qhv"), env.to_file_text()).unwrap();
         cfg.vault = Some(VaultConfig {
             file: dir.join("vault.qhv"),
             pepper_file: Some(dir.join("pepper")),
-            guard_file: dir.join("guard.json"),
+            guard_file: None,
             idle_minutes: 10,
-            max_minutes: 30,
+            max_minutes: None,
         });
     }
     let state = crate::state(cfg).unwrap();
@@ -83,16 +82,6 @@ async fn send(app: &Router, req: Request<Body>) -> (StatusCode, axum::http::Head
         headers,
         String::from_utf8_lossy(&bytes).into_owned(),
     )
-}
-
-fn post_pin(pin: &str, cookie: Option<&str>) -> Request<Body> {
-    let mut b = Request::post("/don-thuoc/mo-khoa")
-        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
-        .header("sec-fetch-site", "same-origin");
-    if let Some(c) = cookie {
-        b = b.header(header::COOKIE, c);
-    }
-    b.body(Body::from(format!("pin={pin}"))).unwrap()
 }
 
 #[tokio::test]
@@ -397,115 +386,6 @@ async fn forced_dark_mode_is_locked_out() {
 }
 
 #[tokio::test]
-async fn vault_not_configured() {
-    let f = fixture("novault", false);
-    let (status, _, body) = get_inside(&f, "/don-thuoc").await;
-    assert_eq!(status, StatusCode::OK);
-    assert!(body.contains("chưa được bật"));
-    let (status, _, _) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(status, StatusCode::NOT_FOUND);
-}
-
-#[tokio::test]
-async fn vault_unlock_view_lock() {
-    let f = fixture("vault", true);
-    let (status, headers, body) = get_inside(&f, "/don-thuoc").await;
-    assert_eq!(status, StatusCode::OK);
-    assert_eq!(headers.get(header::CACHE_CONTROL).unwrap(), "no-store");
-    assert_eq!(headers.get("x-robots-tag").unwrap(), "noindex, nofollow");
-    assert!(body.contains("name=\"pin\""));
-    assert!(!body.contains("Thành viên A"));
-
-    let (status, headers, _) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(status, StatusCode::SEE_OTHER);
-    let set = headers
-        .get(header::SET_COOKIE)
-        .unwrap()
-        .to_str()
-        .unwrap()
-        .to_owned();
-    assert!(
-        set.contains("HttpOnly") && set.contains("SameSite=Strict"),
-        "{set}"
-    );
-    let cookie = set.split(';').next().unwrap().to_owned();
-
-    let req = Request::get("/don-thuoc")
-        .header(header::COOKIE, &cookie)
-        .body(Body::empty())
-        .unwrap();
-    let (status, headers, body) = send_in(&f, req).await;
-    assert_eq!(status, StatusCode::OK);
-    assert_eq!(headers.get(header::CACHE_CONTROL).unwrap(), "no-store");
-    assert!(body.contains("Thành viên A") && body.contains("Thuốc mẫu X 5 mg"));
-
-    let req = Request::post("/don-thuoc/khoa")
-        .header("sec-fetch-site", "same-origin")
-        .header(header::COOKIE, &cookie)
-        .body(Body::empty())
-        .unwrap();
-    let (status, _, _) = send_in(&f, req).await;
-    assert_eq!(status, StatusCode::SEE_OTHER);
-    let req = Request::get("/don-thuoc")
-        .header(header::COOKIE, &cookie)
-        .body(Body::empty())
-        .unwrap();
-    let (_, _, body) = send_in(&f, req).await;
-    assert!(!body.contains("Thành viên A"), "session must end on lock");
-
-    // A made-up session id shows nothing.
-    let req = Request::get("/don-thuoc")
-        .header(header::COOKIE, "qh_vault=00ff")
-        .body(Body::empty())
-        .unwrap();
-    let (_, _, body) = send_in(&f, req).await;
-    assert!(!body.contains("Thành viên A"));
-}
-
-#[tokio::test]
-async fn vault_wrong_pins_lock_out_and_persist() {
-    let f = fixture("vaultlock", true);
-    for left in [2, 1, 0] {
-        let (status, _, body) = send_in(&f, post_pin("000000", None)).await;
-        assert_eq!(status, StatusCode::UNAUTHORIZED);
-        assert!(body.contains(&format!("Còn {left} lần thử")), "{body}");
-    }
-    let (status, _, body) = send_in(&f, post_pin("000000", None)).await;
-    assert_eq!(status, StatusCode::UNAUTHORIZED);
-    assert!(body.contains("Tạm khóa"));
-    // Even the right PIN is refused while locked.
-    let (status, headers, body) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
-    assert!(headers.get(header::SET_COOKIE).is_none());
-    assert!(!body.contains("name=\"pin\""), "no form while locked");
-    let saved = std::fs::read_to_string(f.dir.join("guard.json")).unwrap();
-    assert!(saved.contains("\"failures\":4"), "{saved}");
-}
-
-#[tokio::test]
-async fn vault_rejects_cross_site_and_bad_format() {
-    let f = fixture("vaultcsrf", true);
-    let req = Request::post("/don-thuoc/mo-khoa")
-        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
-        .header("sec-fetch-site", "cross-site")
-        .body(Body::from(format!("pin={PIN}")))
-        .unwrap();
-    let (status, _, _) = send_in(&f, req).await;
-    assert_eq!(status, StatusCode::FORBIDDEN);
-    let req = Request::post("/don-thuoc/mo-khoa")
-        .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
-        .header(header::ORIGIN, "https://evil.example")
-        .body(Body::from(format!("pin={PIN}")))
-        .unwrap();
-    let (status, _, _) = send_in(&f, req).await;
-    assert_eq!(status, StatusCode::FORBIDDEN);
-    let (status, _, _) = send_in(&f, post_pin("12ab56", None)).await;
-    assert_eq!(status, StatusCode::BAD_REQUEST);
-    // A malformed PIN is not counted as a guess.
-    assert!(!f.dir.join("guard.json").exists());
-}
-
-#[tokio::test]
 async fn theme_redirect_rejects_tricks() {
     let f = fixture("redirect", false);
     for ve in [
@@ -523,68 +403,78 @@ async fn theme_redirect_rejects_tricks() {
     assert_eq!(headers.get(header::LOCATION).unwrap(), "/tim-kiem?q=sat");
 }
 
+/// Signed in and switched on is enough: no PIN, no second step.
 #[tokio::test]
-async fn vault_origin_fallback() {
-    let f = fixture("origin", true);
-    let post = |origin: Option<&str>| {
-        let mut b = Request::post("/don-thuoc/mo-khoa")
-            .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded");
-        if let Some(o) = origin {
-            b = b.header(header::ORIGIN, o);
-        }
-        b.body(Body::from(format!("pin={PIN}"))).unwrap()
-    };
-    let (status, _, _) = send_in(&f, post(Some("http://127.0.0.1:8095"))).await;
-    assert_eq!(status, StatusCode::SEE_OTHER, "matching Origin is accepted");
-    let (status, _, _) = send_in(&f, post(None)).await;
-    assert_eq!(
-        status,
-        StatusCode::FORBIDDEN,
-        "no Origin and no Sec-Fetch-Site is refused"
-    );
-}
-
-#[tokio::test]
-async fn vault_guard_reset_and_reload_without_restart() {
-    let f = fixture("reload", true);
-    for _ in 0..4 {
-        send_in(&f, post_pin("000000", None)).await;
-    }
-    let (status, _, _) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(status, StatusCode::TOO_MANY_REQUESTS);
-    // The operator resets the guard file while the server runs.
-    qhealth_vault::Guard::fresh_at(f.dir.join("guard.json"))
-        .reset()
-        .unwrap();
-    let (status, _, _) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(
-        status,
-        StatusCode::SEE_OTHER,
-        "reset takes effect without restart"
-    );
-    // A corrupt guard file closes the vault but not the site.
-    std::fs::write(f.dir.join("guard.json"), "garbage").unwrap();
-    let (status, _, _) = send_in(&f, post_pin(PIN, None)).await;
-    assert_eq!(status, StatusCode::SERVICE_UNAVAILABLE);
-    let (status, _, _) = get(&f.app, "/").await;
+async fn the_prescriptions_open_after_sign_in() {
+    let f = fixture("vault", true);
+    let (status, h, body) = get_inside(&f, "/don-thuoc").await;
     assert_eq!(status, StatusCode::OK);
+    assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+    assert_eq!(h["x-robots-tag"], "noindex, nofollow");
+    assert!(h.get(header::SET_COOKIE).is_none());
+    assert!(body.contains("Thành viên A") && body.contains("Thuốc mẫu X 5 mg"));
+    assert!(body.contains("data-vault data-idle=\"600\"") && body.contains("/auth/logout"));
+    assert!(!body.contains("PIN"));
 }
 
 #[tokio::test]
-async fn vault_bad_content_is_not_logged_and_not_shown() {
-    let f = fixture("badcontent", true);
+async fn nobody_else_sees_the_prescriptions() {
+    let f = fixture("door", true);
+    for base in Lang::SHOWN.iter().map(|l| l.base()) {
+        for (who, want) in [
+            ("", StatusCode::OK),
+            ("binh", StatusCode::FORBIDDEN),
+            ("binh health-thuoc", StatusCode::FORBIDDEN),
+            ("down", StatusCode::SERVICE_UNAVAILABLE),
+        ] {
+            let mut req = Request::get(format!("{base}/don-thuoc"))
+                .body(Body::empty())
+                .unwrap();
+            if !who.is_empty() {
+                req = as_person(req, who);
+            }
+            let (status, h, body) = send(&f.app, req).await;
+            assert_eq!(status, want, "{who}");
+            assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
+            assert_eq!(h["x-robots-tag"], "noindex, nofollow");
+            assert!(!body.contains("Thành viên") && !body.contains("data-vault"));
+        }
+    }
+}
+
+/// A missing, foreign or broken file closes this page only, says nothing of
+/// what is inside, and a good file works without a restart.
+#[tokio::test]
+async fn the_vault_file_is_read_at_every_view() {
+    let f = fixture("file", true);
+    let file = f.dir.join("vault.qhv");
+    let good = std::fs::read_to_string(&file).unwrap();
     let pepper = Pepper::parse(&std::fs::read_to_string(f.dir.join("pepper")).unwrap()).unwrap();
-    let secret = "[[members]]\nid='x'\nname='BÍ MẬT'\n[[prescriptions]]\nmember='nobody'\ntitle='TÊN ĐƠN BÍ MẬT'\ndate='2026-01-01'\n[[prescriptions.items]]\ndrug='d'\n";
-    let env = seal(secret.as_bytes(), PIN, &pepper, KdfParams::TEST).unwrap();
-    std::fs::write(f.dir.join("vault.qhv"), env.to_file_text()).unwrap();
-    let (status, _, body) = send_in(&f, post_pin(PIN, None)).await;
+    let sealed = |text: &str, p: &Pepper| seal(text.as_bytes(), p).unwrap().to_file_text();
+    let secret = "[[members]]\nid='x'\nname='BÍ MẬT'\n[[prescriptions]]\nmember='nobody'\ntitle='ĐƠN BÍ MẬT'\ndate='2026-01-01'\n[[prescriptions.items]]\ndrug='d'\n";
+    for bad in [
+        "garbage".to_owned(),
+        sealed(secret, &pepper),
+        sealed(SAMPLE, &Pepper::generate().unwrap()),
+    ] {
+        std::fs::write(&file, bad).unwrap();
+        let (status, _, body) = get_inside(&f, "/don-thuoc").await;
+        assert_eq!(status, StatusCode::SERVICE_UNAVAILABLE);
+        assert!(body.contains("bị lỗi") && !body.contains("BÍ MẬT"));
+    }
+    std::fs::remove_file(&file).unwrap();
+    let (status, _, body) = get_inside(&f, "/don-thuoc").await;
     assert_eq!(status, StatusCode::SERVICE_UNAVAILABLE);
-    assert!(!body.contains("BÍ MẬT"));
-    let guard = std::fs::read_to_string(f.dir.join("guard.json")).unwrap();
-    assert!(
-        guard.contains("\"failures\":0"),
-        "right PIN is not a failure: {guard}"
-    );
+    assert!(body.contains("Chưa có dữ liệu đơn thuốc"));
+    assert_eq!(get(&f.app, "/").await.0, StatusCode::OK);
+    std::fs::write(&file, good).unwrap();
+    let (_, _, body) = get_inside(&f, "/don-thuoc").await;
+    assert!(body.contains("Thành viên A"));
+
+    let f = fixture("novault", false);
+    let (status, _, body) = get_inside(&f, "/don-thuoc").await;
+    assert_eq!(status, StatusCode::OK);
+    assert!(body.contains("chưa được bật"));
 }
 
 #[test]
@@ -946,25 +836,6 @@ async fn languages_have_their_own_addresses() {
 }
 
 #[tokio::test]
-#[ignore = "hidden language"]
-async fn vault_speaks_the_language_of_the_page() {
-    let f = fixture("vaultlang", true);
-    let post = |pin: &str| {
-        Request::post("/ja/don-thuoc/mo-khoa")
-            .header(header::CONTENT_TYPE, "application/x-www-form-urlencoded")
-            .header("sec-fetch-site", "same-origin")
-            .body(Body::from(format!("pin={pin}")))
-            .unwrap()
-    };
-    let (status, _, body) = send_in(&f, post("000000")).await;
-    assert_eq!(status, StatusCode::UNAUTHORIZED);
-    assert!(body.contains("PINが違います。あと2回"), "{body}");
-    let (status, headers, _) = send_in(&f, post(PIN)).await;
-    assert_eq!(status, StatusCode::SEE_OTHER);
-    assert_eq!(headers.get(header::LOCATION).unwrap(), "/ja/don-thuoc");
-}
-
-#[tokio::test]
 async fn the_footer_shows_the_version_of_the_build() {
     let f = fixture("version", false);
     for (uri, label) in [
@@ -1003,12 +874,6 @@ async fn hidden_languages_lead_to_vietnamese() {
             assert_eq!(status, StatusCode::TEMPORARY_REDIRECT, "{uri}");
             assert_eq!(h[header::LOCATION], to, "{uri}");
         }
-        let mut req = post_pin(PIN, None);
-        *req.uri_mut() = format!("{base}/don-thuoc/mo-khoa").parse().unwrap();
-        let (status, h, _) = send(&f.app, req).await;
-        assert_eq!(status, StatusCode::TEMPORARY_REDIRECT);
-        assert_eq!(h[header::LOCATION], "/don-thuoc/mo-khoa");
-        assert!(h.get(header::SET_COOKIE).is_none());
         for uri in all_pages() {
             let (_, _, body) = get_inside(&f, &uri).await;
             assert!(!body.contains(&format!("\"{base}/")), "{uri}");
@@ -1165,77 +1030,6 @@ async fn https_sites_ask_for_https_only() {
     let app = crate::app::router(crate::state(cfg).unwrap());
     let (_, h, _) = get(&app, "/thuoc").await;
     assert_eq!(h["strict-transport-security"], "max-age=31536000");
-}
-
-/// The vault asks who is there first; the PIN form and the PIN itself are out
-/// of reach until then, in every language.
-#[tokio::test]
-async fn the_vault_has_a_door_before_the_pin() {
-    let f = fixture("door", true);
-    for base in Lang::SHOWN.iter().map(|l| l.base()) {
-        let (status, h, body) = get(&f.app, &format!("{base}/don-thuoc")).await;
-        assert_eq!(status, StatusCode::OK);
-        assert_eq!(h[header::CACHE_CONTROL], crate::gate::CACHE);
-        assert_eq!(h["x-robots-tag"], "noindex, nofollow");
-        assert!(!body.contains("name=\"pin\""));
-    }
-    // Not even the right PIN, and no guess is counted for the family.
-    for pin in [PIN, "000000"] {
-        for (who, want) in [
-            ("", StatusCode::UNAUTHORIZED),
-            ("binh health-thuoc", StatusCode::FORBIDDEN),
-            ("down", StatusCode::SERVICE_UNAVAILABLE),
-        ] {
-            let mut req = post_pin(pin, None);
-            if !who.is_empty() {
-                req = as_person(req, who);
-            }
-            let (status, h, body) = send(&f.app, req).await;
-            assert_eq!(status, want);
-            assert!(h.get(header::SET_COOKIE).is_none() && !body.contains("Thành viên A"));
-        }
-    }
-    assert!(!f.dir.join("guard.json").exists());
-    let (_, _, body) = get_inside(&f, "/don-thuoc").await;
-    assert!(body.contains("name=\"pin\""));
-}
-
-/// The cookie of an open vault is worth nothing without the switch, and
-/// nothing for another account.
-#[tokio::test]
-async fn an_open_vault_belongs_to_one_account() {
-    let f = fixture("owner", true);
-    let (_, h, _) = send_in(&f, post_pin(PIN, None)).await;
-    let set = h[header::SET_COOKIE].to_str().unwrap().to_owned();
-    let cookie = set.split(';').next().unwrap();
-    let show = |who: &str| {
-        let req = Request::get("/don-thuoc")
-            .header(header::COOKIE, cookie)
-            .body(Body::empty())
-            .unwrap();
-        as_person(req, who)
-    };
-    for who in ["an", "an health-thuoc", "down", "binh health-don"] {
-        let (_, _, body) = send(&f.app, show(who)).await;
-        assert!(!body.contains("Thành viên A"), "{who}");
-    }
-    let (_, _, body) = send(&f.app, show("an health-don")).await;
-    assert!(body.contains("Thành viên A"));
-}
-
-/// The open vault tells the script when to hide it; without script it reloads.
-#[tokio::test]
-async fn the_open_vault_knows_when_it_ends() {
-    let f = fixture("idle", true);
-    let (_, h, _) = send_in(&f, post_pin(PIN, None)).await;
-    let set = h[header::SET_COOKIE].to_str().unwrap().to_owned();
-    let req = Request::get("/don-thuoc")
-        .header(header::COOKIE, set.split(';').next().unwrap())
-        .body(Body::empty())
-        .unwrap();
-    let (_, _, body) = send_in(&f, req).await;
-    assert!(body.contains("data-idle=\"600\" data-max=\"1"), "{body}");
-    assert!(body.contains("<noscript><meta http-equiv=\"refresh\" content=\"605\"></noscript>"));
 }
 
 #[tokio::test]

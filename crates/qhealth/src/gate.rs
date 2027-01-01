@@ -7,7 +7,8 @@
 //!   minutes; a sign-in service that does not answer closes it at once.
 //! - Without sign-in set up on the server both parts stay closed.
 //! - For the medicines this is the only lock (the texts are in this public
-//!   repository). For the vault it stands before the PIN.
+//!   repository). The prescriptions are in no repository: the
+//!   server decrypts them for a person who passed.
 
 use askama::Template;
 use axum::http::{HeaderValue, StatusCode};
@@ -50,8 +51,8 @@ pub static VAULT: Door = Door {
     path: "/don-thuoc",
     nav: "",
     title: "Đơn thuốc gia đình",
-    description: "Khu vực riêng, cần đăng nhập và mã PIN.",
-    ask: "Khu vực riêng của gia đình. Đăng nhập bằng tài khoản QHome, rồi nhập mã PIN ở bước sau.",
+    description: "Khu vực riêng, cần đăng nhập.",
+    ask: "Khu vực riêng của gia đình, chỉ mở cho người được cấp quyền. Đăng nhập bằng tài khoản QHome để xem.",
 };
 
 /// Why a door is shut for this visitor.

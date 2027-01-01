@@ -37,15 +37,14 @@ dishes on every device. Both parts are in version 0.1.14
 | Section | Guest, or not switched on | Switched on |
 |---|---|---|
 | `/thuoc` | the four open medicines | all, with `app:health-thuoc` |
-| `/don-thuoc` | closed | with `app:health-don`, then the PIN |
+| `/don-thuoc` | closed | with `app:health-don` |
 
 - `gate.rs` asks `user.may(…)` at every request. Not signed in: a page with the
   way to sign in, also while guest login is off. Not switched on: 403, with the
   account's email. Sign-in service down: 503, closed at once.
 - Losing a permission takes effect within ten minutes.
-- The PIN, the encryption of the vault and the limit of wrong PINs did not
-  change: the PIN is a part of the key. A vault sealed for an older version opens.
-- An open vault belongs to the account that opened it.
+- Since 0.1.16 the prescriptions need no PIN after that (owner, 2027-01-01); the
+  encryption changed with it, see [04-VAULT](04-VAULT.md).
 - Search and suggestions follow the same permission and send `private, no-store`.
 - The two passwords, their page and their limits are gone.
 

@@ -1,33 +1,38 @@
 # 04. The prescription vault (`/don-thuoc`)
 
-Goal: the family's sample prescriptions, readable from any device after entering a 6-digit PIN, without the data ever being public.
+Goal: the family's sample prescriptions, readable from any device by signing in, without the data ever being public.
+
+Until 0.1.15 a 6-digit PIN came after the sign-in. The owner dropped it on 2027-01-01: signing in is enough. The switch `app:health-don` stays, so signing in opens the page only to people the owner switched on.
 
 ## Threats and answers
 
 | Threat | Answer |
 |---|---|
 | The public repository leaks data | Real data never enters git. The repo has only `config/example/vault-sample.toml` (fake). `.gitignore` blocks `*.qhv`, `vault-plain*.toml`, `/data/`. |
-| Someone guesses the PIN online (1,000,000 combinations) | One global, persistent counter (`guard_file`, re-read on every attempt): each attempt is written as a failure **before** the key derivation and cleared on success; 3 free failures, then locks of 1, 2, 4 … minutes up to 24 h; attempts run one at a time in their own task (a second concurrent attempt gets 429), so an aborted request is still counted and cannot pile up key derivations. About 15 guesses on day one, then about one a day. Tested in `guard::tests`. |
-| The vault file is stolen (backup, disk) | Key = HKDF-SHA256(Argon2id(PIN, salt; 64 MiB, t=3), salt = **pepper**). The pepper is a 32-byte file outside the data directory and its backups: without it the file cannot be brute-forced offline. XChaCha20-Poly1305; the header is authenticated (AAD). |
-| A stranger reaches the PIN form | Sign-in with the QHome account and the switch `app:health-don` first (`gate.rs`): without them neither the form nor a posted PIN is looked at, so strangers cannot use up the family's PIN attempts. Sign-in not set up, or the service down: the vault stays closed. |
-| Prescriptions left on an unattended screen | The page script removes them from the page and ends the session after the idle time without a touch, key or scroll, and at the latest after the maximum; it reads the clock again when the page comes back from sleep. Without script the page reloads itself after the idle time. |
-| Session theft | 256-bit random session id in memory only; cookie `__Host-qh_vault`, `HttpOnly`, `Secure`, `SameSite=Strict`; idle 10 min, max 30 min; "Khóa lại" ends it. The session belongs to the account that opened it: signed out, switched off or another account, the cookie opens nothing. |
-| Cross-site form posts | `Sec-Fetch-Site: same-origin` or a matching `Origin` required on POST. |
-| Caching and indexing | `Cache-Control: no-store`, `X-Robots-Tag: noindex`, `robots.txt` disallows `/don-thuoc`. |
-| Lock-out by a guesser (denial of service) | Only somebody with the switch can still do it; the operator runs `qhealth vault reset-guard`. |
+| A stranger opens the page | Sign-in with the QHome account and the switch `app:health-don`, asked at every view (`gate.rs`). Sign-in not set up, or the service down: closed. A switch that is turned off counts within ten minutes. |
+| The vault file is stolen (backup, disk) | Key = HKDF-SHA256 of the **pepper**, 32 random bytes in a file outside the data directory and its backups. Without it the file cannot be read or guessed. XChaCha20-Poly1305; the header is authenticated (AAD). |
+| The file **and** the pepper are stolen | The vault is open. The PIN did not change much here: 1,000,000 PINs can be tried offline. Keep the two in different backups. |
+| Somebody uses a family member's account, or a device that is signed in | The vault is open to them: this is what was given up with the PIN. The Google account behind the sign-in needs two-step verification, the phone a screen lock. The owner can turn the switch off. |
+| Prescriptions left on an unattended screen | The page script removes them after the idle time (`idle_minutes`, 10) without a touch, key or scroll; it reads the clock again when the page comes back from sleep. "Xem lại" asks the server again. Without script the page stays as it is. |
+| The next person in the same browser | "Đăng xuất" is on the page. A page brought back by the "back" button is hidden and asked for again. |
+| Caching and indexing | `Cache-Control: private, no-store`, `X-Robots-Tag: noindex`, `robots.txt` disallows `/don-thuoc`. |
+| Logs | Only the kind of an error; never decrypted text, never who looked. |
 
-## Operator workflow (on a trusted machine)
+## Operator workflow (on the server, or a trusted machine with the same pepper)
 
 ```sh
-qhealth vault pepper --out /etc/qhome/health.env --env          # once; chmod 600, never in backups of the vault
-cp config/example/vault-sample.toml ~/vault-plain.toml          # edit with the real data
-qhealth vault seal --in ~/vault-plain.toml --out vault.qhv --pepper /etc/qhome/health.env
-shred -u ~/vault-plain.toml                                     # delete the plain copy
-qhealth vault open --in vault.qhv --pepper /etc/qhome/health.env --out ~/vault-plain.toml   # to edit later (0600)
+qhealth vault pepper --out /etc/qhome/health.env --env          # only if the server has none; never in backups of the vault
+cp config/example/vault-sample.toml /dev/shm/don.toml           # memory, not disk; edit with the real data
+qhealth vault seal --in /dev/shm/don.toml --out /dev/shm/vault.qhv --pepper /etc/qhome/health.env
+install -m 0600 -o health -g health /dev/shm/vault.qhv /var/lib/health/vault.qhv
+rm /dev/shm/don.toml /dev/shm/vault.qhv
+qhealth vault open --in /var/lib/health/vault.qhv --pepper /etc/qhome/health.env --out /dev/shm/don.toml   # to edit later
 ```
 
-The PIN is asked on standard input without echo (or taken from `QHEALTH_PIN` for scripts; avoid setting it inline, it lands in shell history). Replacing `vault.qhv` on the server and `qhealth vault reset-guard` both take effect on the next attempt, without a restart. A broken guard file closes the vault only; public pages keep working.
+- The file is read at every view: a new one needs no restart. It must belong to the user `health`.
+- `vault open` writes to a **new** file (0600) and never prints the prescriptions.
+- A vault made with a PIN (file version 1, up to 0.1.15) is refused, and the log says so. Open it with the older program and seal it again. An older program refuses a new file in the same way, so after a roll back `/don-thuoc` stays closed until the vault is sealed again with that version.
 
 ## Law (RQ-02 § 3)
 
-Health status is sensitive personal data under Law 91/2025/QH15 and Decree 356/2025/NĐ-CP (in force 1/1/2026). Store only what is needed (no ID or insurance numbers), get each adult's consent (a parent's for a child), and give each person a way to see, correct and delete their records. The vault is a record of past prescriptions, not a template for self-treatment.
+Health status is sensitive personal data under Law 91/2025/QH15 and Decree 356/2025/NĐ-CP (in force 1/1/2026). Store only what is needed (no ID or insurance numbers), get each adult's consent (a parent's for a child), and give each person a way to see, correct and delete their records. Everybody with the switch sees the prescriptions of the whole family. The vault is a record of past prescriptions, not a template for self-treatment.

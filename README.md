@@ -32,7 +32,7 @@
 | 🚑 **Khẩn cấp và sơ cứu** | Gõ "dấu hiệu đột quỵ" hay "hóc dị vật" thì nút gọi 115, 113 và cách sơ cứu hiện lên đầu. |
 | 💊 **Hiểu thuốc trong nhà** | Phần an toàn nằm trên cùng. Trang thuốc không ghi liều dùng. Mục này chỉ mở cho người được bật quyền, trừ paracetamol, ibuprofen, aspirin và oresol. |
 | ⚖️ **Tính BMI** | Theo thang của Bộ Y tế cho người lớn, có vòng eo. |
-| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ, phải đăng nhập, được bật quyền rồi nhập mã PIN 6 số, tự ẩn và khóa lại. |
+| 🔒 **Đơn thuốc riêng** | Mã hóa trên máy chủ. Đăng nhập bằng tài khoản được bật quyền là xem được ngay, tự ẩn khi lâu không dùng. |
 | ❤️ **Món của tôi** | Đăng nhập bằng tài khoản QHome rồi bấm tim: món lưu ở máy tính thì điện thoại cũng có. Tải về hoặc xóa hết lúc nào cũng được. Chỉ lưu món ăn, không lưu thuốc hay bệnh. Có từ bản 0.1.14. |
 | 🌗 **Sáng tối theo mặt trời** | Sáng ban ngày, tối ban đêm theo giờ mặt trời ở TP.HCM, không hỏi vị trí. Công tắc ba nấc: tự động, sáng, tối. |
 | 🔠 **Chữ to** | Một nút ở đầu trang, nhớ cho lần sau. |
@@ -44,7 +44,7 @@
 |---|---|---|---|
 | 🔎 **Hiểu câu hỏi đời thường, không cần AI** | Tự viết bộ xếp hạng: từ hiếm và từ ở tiêu đề nặng điểm hơn, đổi cách nói thường ngày sang từ trong trang, nhận ra tuổi trong câu | Trang đúng nằm trong 3 kết quả đầu ở 216/216 câu thử (Việt 105, Anh 58, Nhật 53; Anh và Nhật nay tạm ẩn) ¹ | [`search.rs`](crates/qhealth-content/src/search.rs) |
 | 🧒 **Tìm kiếm không gợi ý nguy hiểm** | Thuốc không dành cho trẻ em bị loại khỏi kết quả khi câu hỏi nói về trẻ, trừ khi hỏi đúng tên thuốc | Có test: hỏi trẻ bị sốt thì không ra aspirin | [`search_questions.rs`](crates/qhealth-content/tests/search_questions.rs) |
-| 🔐 **PIN chỉ 6 số mà vẫn khó dò** | Argon2id trộn với khóa riêng của máy chủ, mã hóa XChaCha20-Poly1305; bộ đếm nhập sai ghi xuống đĩa trước khi thử | Khoảng 15 lần đoán trong ngày đầu, sau đó chừng 1 lần mỗi ngày; mở đúng mất 0,16 giây | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`guard.rs`](crates/qhealth-vault/src/guard.rs) |
+| 🔐 **Lấy được tệp đơn thuốc cũng không đọc được** | Tệp mã hóa XChaCha20-Poly1305 bằng khóa 256 bit của máy chủ, cất ở nơi khác với tệp; quyền xem được hỏi lại ở mỗi lần mở trang | Có test: sai khóa hoặc tệp bị sửa một ký tự là không mở; tài khoản chưa bật quyền chỉ thấy trang báo | [`envelope.rs`](crates/qhealth-vault/src/envelope.rs), [`gate.rs`](crates/qhealth/src/gate.rs) |
 | 🌏 **Bật, ẩn một thứ tiếng ở một chỗ** | Bản dịch gắn với đúng câu tiếng Việt gốc; thứ tiếng đang bật mà thiếu bản dịch là báo lỗi | Anh và Nhật đang ẩn (`Lang::SHOWN`): địa chỉ `/en`, `/ja` dẫn về trang tiếng Việt | [`i18n.rs`](crates/qhealth-content/src/i18n.rs) |
 | ⚡ **Mở là thấy** | Máy chủ dựng sẵn HTML; nội dung nằm trong file chạy, ảnh món ăn trong thư mục `recipes/` kế bên, không cần cơ sở dữ liệu; không dùng framework giao diện | Trang chủ lần đầu tải 37 KB (HTML, CSS, JS đã nén gzip, chưa kể ảnh món); máy chủ trả trong 0,5 ms (p95) ² | [`app.rs`](crates/qhealth/src/app.rs), [`app.js`](web/js/app.js) |
 | 🛡️ **Ít chỗ để tấn công** | CSP không cho script hay style nội dòng; cấm `unsafe` trong mã Rust của repo; video chỉ gọi YouTube sau khi bấm | Mở trang không gọi máy chủ nào khác | [`app.rs`](crates/qhealth/src/app.rs), [`Cargo.toml`](Cargo.toml) |
@@ -54,7 +54,7 @@
 ```mermaid
 flowchart LR
     C["📚 content/<br/>TOML, Markdown, nguồn"] -->|"qhealth check<br/>rồi biên dịch"| S["🦀 qhealth<br/>một file chạy"]
-    V["🔒 Tệp đơn thuốc<br/>đã mã hóa, ngoài repo"] -->|"PIN + khóa máy chủ"| S
+    V["🔒 Tệp đơn thuốc<br/>đã mã hóa, ngoài repo"] -->|"khóa máy chủ"| S
     S -->|"HTML dựng sẵn"| B["📱 Trình duyệt"]
 ```
 
@@ -74,7 +74,7 @@ Việc còn mở: [`docs/STATUS.md`](docs/STATUS.md). Việc đã làm: [`docs/H
 | | |
 |---|---|
 | <img src="docs/anh/trang-chu-sang.webp" alt="Trang chủ giao diện sáng trên máy bàn" /><br/>Trang chủ, giao diện sáng | <img src="docs/anh/trang-chu-toi.webp" alt="Trang chủ giao diện tối trên máy bàn" /><br/>Trang chủ, giao diện tối |
-| <img src="docs/anh/thuc-pham.webp" alt="Bảng thực phẩm xếp theo lượng sắt" /><br/>Thực phẩm xếp theo lượng sắt | <img src="docs/anh/don-thuoc.webp" alt="Khu đơn thuốc đã mở, dữ liệu giả" /><br/>Khu đơn thuốc sau khi nhập PIN, dữ liệu giả |
+| <img src="docs/anh/thuc-pham.webp" alt="Bảng thực phẩm xếp theo lượng sắt" /><br/>Thực phẩm xếp theo lượng sắt | <img src="docs/anh/don-thuoc.webp" alt="Khu đơn thuốc đã mở, dữ liệu giả" /><br/>Khu đơn thuốc sau khi đăng nhập, dữ liệu giả |
 
 ## 🚀 Chạy thử
 
@@ -96,7 +96,6 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 | Cấu hình | [`config/example/qhealth.toml`](config/example/qhealth.toml) |
 | Tạo, sửa tệp đơn thuốc | `qhealth vault seal`, `qhealth vault open` |
 | Cấu hình đăng nhập (mục thuốc, đơn thuốc, món yêu thích) | `QID_…`, `QHEALTH_GUEST_LOGIN` trong `health.env`, xem [`deploy/README.md`](deploy/README.md) |
-| Gỡ khóa khi nhập sai PIN nhiều lần | `qhealth vault reset-guard --guard <tệp bộ đếm>` |
 
 ## 📁 Cấu trúc
 
@@ -104,7 +103,7 @@ Khu đơn thuốc cần thêm cấu hình và tệp mã hóa: xem [`04-VAULT.md`
 |---|---|
 | `crates/qhealth` | Máy chủ, các trang, dòng lệnh |
 | `crates/qhealth-content` | Mô hình nội dung, kiểm tra, tìm kiếm, bản dịch |
-| `crates/qhealth-vault` | Mã hóa đơn thuốc, chống dò PIN |
+| `crates/qhealth-vault` | Mã hóa đơn thuốc |
 | `vendor/qid-client` | Thư viện đăng nhập chung của QHome, chép từ repo khác, không sửa ở đây |
 | `content/` | Nội dung kèm nguồn; bản dịch ở `content/i18n/` |
 | `web/` | Khung trang, CSS, JavaScript |
@@ -140,7 +139,7 @@ cargo run -p qhealth --locked -- check   # nguồn của toàn bộ nội dung, 
 - Đã thử trên Chromium, Firefox và WebKitGTK (cùng lõi với Safari) trên Linux; chưa thử trên iPhone, máy Mac và điện thoại Android thật.
 - Đăng nhập mới thử với nơi đăng nhập giả, chưa thử với tài khoản thật.
 - Khóa mục thuốc chỉ để người lạ khỏi xem trên web; nội dung thuốc vẫn đọc được trong repo công khai này. Chưa cấu hình đăng nhập trên máy chủ thì mục thuốc và đơn thuốc đóng.
-- Người được bật quyền xem đơn thuốc mà cố tình nhập sai PIN nhiều lần có thể làm khu này bị khóa tạm thời.
+- Đơn thuốc không còn mã PIN: ai dùng được tài khoản đã bật quyền, hoặc điện thoại đang đăng nhập, là xem được.
 - Lịch tiêm chủng theo tuổi lấy từ Thông tư 52/2025; chưa đọc được hướng dẫn lịch tiêm mới của Cục Phòng bệnh.
 - Trang khẩn cấp và sơ cứu do Claude soạn từ nguồn ghi ở cuối trang, chưa có người ngành y đọc duyệt.
 - Bộ lọc món theo bệnh dùng mức cho từng món do QHealth tự chia từ hướng dẫn cho cả ngày, số liệu là ước tính, chưa có người ngành y đọc duyệt.
