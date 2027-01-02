@@ -6,7 +6,7 @@ All content lives in `content/` as TOML (structured items) or Markdown with TOML
 
 | Path | Holds | Page |
 |---|---|---|
-| `content/sources.toml` | `[[source]]`: every cited document | `/nguon` |
+| `content/sources/*.toml` | `[[source]]`: every cited document | `/nguon` |
 | `content/qlaw.toml` | `[[law]]`: legal documents that QLaw holds | links to QLaw on every page |
 | `content/nutrients/*.toml` | `[[nutrient]]` | `/dinh-duong/<slug>` |
 | `content/foods/*.toml` | `[[food]]` with `per_100g` keyed by nutrient slug | `/thuc-pham/<slug>` |

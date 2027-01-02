@@ -1,11 +1,10 @@
 # qhealth status
 
-Updated: 2027-01-01. Tasks done: [HISTORY.md](HISTORY.md). Why things are as they are: [DECISIONS.md](DECISIONS.md).
+Updated: 2027-01-03. Tasks done: [HISTORY.md](HISTORY.md). Why things are as they are: [DECISIONS.md](DECISIONS.md).
 
 ## Now
 
-- Running at the owner's home: 0.1.16, since 2027-01-01 (reported by the operator).
-- Merged, to be installed when the owner calls: 0.1.17, the shared header and sign-in without the flash of the sign-in page (T-053). The install sets `QHEALTH_GUEST_LOGIN=1`.
+- Running at the owner's home: 0.1.17, since 2027-01-01 (reported by the operator, install checks passed).
 
 ## Open
 
