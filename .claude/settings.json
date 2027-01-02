@@ -15,6 +15,8 @@
     "q-write@qkit": true,
     "q-kb@qkit": true,
     "q-research@qkit": true,
-    "q-motion@qkit": true
+    "q-motion@qkit": true,
+    "q-lang@qkit": true,
+    "q-stack@qkit": true
   }
 }

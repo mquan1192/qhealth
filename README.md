@@ -60,9 +60,9 @@ flowchart LR
 
 ## 🚦 Trạng thái
 
-| Mục | Hiện tại (ngày 01/01/2027) |
+| Mục | Hiện tại (ngày 03/01/2027) |
 |---|---|
-| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.16](https://github.com/mquan1192/qhealth/releases/tag/v0.1.16) (cài 01/01/2027). Bản 0.1.17 (đầu trang chung của các trang QHome) chờ cài. Phiên bản đang chạy ghi ở chân trang |
+| Giai đoạn | Đang chạy ở [health.qhome.cloud](https://health.qhome.cloud) bản [0.1.17](https://github.com/mquan1192/qhealth/releases/tag/v0.1.17) (cài 01/01/2027). Phiên bản đang chạy ghi ở chân trang |
 | Đã có | 38 chất dinh dưỡng, 239 thực phẩm, 667 công thức nấu ăn, 30 món ăn Việt, 11 trang bệnh thường gặp, 3 trang hỏi đáp, kiểm chứng lời đồn và cách lọc món theo bệnh, 10 giai đoạn tuổi, 25 thuốc, 20 thực phẩm chức năng, 10 hướng dẫn, trang khẩn cấp và sơ cứu, 7 kênh bác sĩ, 484 nguồn |
 | Tạm ẩn | Tiếng Anh, tiếng Nhật (từ bản 0.1.6). Nội dung mới chỉ cần tiếng Việt |
 | Chưa có | Dùng khi mất mạng |

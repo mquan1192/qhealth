@@ -4,7 +4,10 @@
     "docs",
     "content/guides"
   ],
-  "source_paths": [],
+  "source_paths": [
+    "crates",
+    "web/js"
+  ],
   "network_enabled": false,
   "auto_modify_docs": false,
   "semantic_mode": "approval_required",
